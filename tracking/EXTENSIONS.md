@@ -568,7 +568,7 @@ Copied aliases do not automatically inherit the original file's checks. Drafts a
 | #300 | [HyPhy](../examples/%23300%20HyPhy/README.md) | `.bf` | [hello.bf](../examples/%23300%20HyPhy/hello.bf) | Yes | Yes | existing; Evidence recorded |
 | #301 | [IDL](../examples/%23301%20IDL/README.md) | `.pro` | [hello.pro](../examples/%23301%20IDL/hello.pro) | Yes | Yes | existing; Evidence recorded |
 | #301 | [IDL](../examples/%23301%20IDL/README.md) | `.dlm` | [hello.dlm](../examples/%23301%20IDL/variants/dlm-86f10b11/hello.dlm) | Pending | Pending | adapted; This variant has not been checked again with the original parser, compiler or runtime; the main source's verification does not carry over. The shared library and proprietary IDL SDK are unavailable; the descriptor alone does not implement the routine. |
-| #302 | [IGOR Pro](../examples/%23302%20IGOR%20Pro/README.md) | `.ipf` | [hello.ipf](../examples/%23302%20IGOR%20Pro/hello.ipf) | Pending | Pending | existing; Proprietary Igor Pro and its license are unavailable; compilation and History checks are pending. |
+| #302 | [IGOR Pro](../examples/%23302%20IGOR%20Pro/README.md) | `.ipf` | [hello.ipf](../examples/%23302%20IGOR%20Pro/hello.ipf) | Yes | Yes | existing; Evidence recorded |
 | #303 | [IL Assembly](../examples/%23303%20IL%20Assembly/README.md) | `.il` | [hello.il](../examples/%23303%20IL%20Assembly/hello.il) | Yes | Yes | existing; Evidence recorded |
 | #304 | [INI](../examples/%23304%20INI/README.md) | `.ini` | [hello.ini](../examples/%23304%20INI/hello.ini) | Yes | Yes | existing; Evidence recorded |
 | #304 | [INI](../examples/%23304%20INI/README.md) | `.cfg` | [hello.cfg](../examples/%23304%20INI/variants/cfg-9b787153/hello.cfg) | Yes | Yes | adapted; Evidence recorded |

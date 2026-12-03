@@ -16292,10 +16292,12 @@
       ],
       "creation_status": "existing",
       "artifact_created": true,
-      "syntax_verified": false,
-      "semantic_verified": false,
-      "verification_log": null,
-      "verified_artifact_sha256": {},
+      "syntax_verified": true,
+      "semantic_verified": true,
+      "verification_log": "examples/#302 IGOR Pro/verification/native_20261203_wave800_main.json",
+      "verified_artifact_sha256": {
+        "examples/#302 IGOR Pro/hello.ipf": "024e40884b69746630007fc2487fd7be45c32b96925efa59e13b61f5ffa9193e"
+      },
       "based_on": null,
       "documentation": "examples/#302 IGOR Pro/README.md",
       "supporting_files": [],
@@ -16304,10 +16306,8 @@
       "sources": [
         "https://www.wavemetrics.com/products/igorpro/programming"
       ],
-      "blockers": [
-        "Igor Pro proprietario/licenza non disponibile; compilazione e History pending."
-      ],
-      "notes": "La funzione originale usa Print; rtGlobals=3 sceglie l’accesso moderno rigoroso alle variabili. Nessuna finestra/grafico è necessaria per il risultato."
+      "blockers": [],
+      "notes": "Igor Pro loaded the original hello.ipf as a global procedure and compiled it for execution. The separate test procedure called HelloWorld() and read the resulting Hello, World! line back from the Igor History area. The application exited successfully within an offline virtual display."
     },
     {
       "language_ordinal": 303,

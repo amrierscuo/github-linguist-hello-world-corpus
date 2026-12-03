@@ -17,11 +17,11 @@ The reference contains 563 programming, 71 markup, 184 data, and 18 prose entrie
 | Recorded coverage | Count |
 | --- | ---: |
 | Canonical entries with an artifact or draft | 836 / 836 |
-| Main samples with verified syntax | 816 / 836 |
-| Main samples with verified behavior | 815 / 836 |
+| Main samples with verified syntax | 817 / 836 |
+| Main samples with verified behavior | 816 / 836 |
 | Language and extension pairs with a file | 1738 / 1749 |
 
-Latest verification batch: **2026-11-23**. It added one main behavior check. The corpus now has 815 verified main examples. See the [recorded checks](tracking/VERIFICATION_20261123_815.md) and the [546-example checkpoint](tracking/VERIFICATION_20261105_TARGET546.md).
+Latest verification batch: **2026-12-03**. It added one main behavior check. The corpus now has 816 verified main examples. See the [recorded checks](tracking/VERIFICATION_20261203_816.md) and the [546-example checkpoint](tracking/VERIFICATION_20261105_TARGET546.md).
 
 The [Verse documentary closure](examples/%23750%20Verse/README.md) contributes to the resolved total in the [progress tracker](tracking/progress.json).
 

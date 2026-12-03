@@ -1,0 +1,139 @@
+{
+  "schema_version": 1,
+  "ordinal": 302,
+  "language": "IGOR Pro",
+  "timestamp_utc": "2026-12-03T13:21:42.686483+00:00",
+  "platform": "Linux-6.6.87.2-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+  "syntax_verified": true,
+  "semantic_verified": true,
+  "commands": [
+    {
+      "label": "Run the native Windows program with a private virtual display, network disabled and Wine Mono disabled",
+      "command": [
+        "${SCRATCH}/cache/tools/apt/usr/bin/bwrap",
+        "--ro-bind",
+        "/",
+        "/",
+        "--unshare-user",
+        "--uid",
+        "0",
+        "--gid",
+        "0",
+        "--unshare-net",
+        "--unshare-ipc",
+        "--unshare-pid",
+        "--die-with-parent",
+        "--dev",
+        "/dev",
+        "--proc",
+        "/proc",
+        "--tmpfs",
+        "/tmp",
+        "--tmpfs",
+        "/mnt",
+        "--bind",
+        "${SCRATCH}/302-ufzqpw19",
+        "${SCRATCH}/302-ufzqpw19",
+        "--bind",
+        "${SCRATCH}/igorpro10-license-probe/wine-prefix",
+        "${SCRATCH}/igorpro10-license-probe/wine-prefix",
+        "--ro-bind",
+        "${SCRATCH}/302-ufzqpw19/igor-procedures",
+        "${SCRATCH}/igorpro10-license-probe/wine-prefix/drive_c/users/root/Documents/WaveMetrics/Igor Pro 10 User Files/Igor Procedures",
+        "--chdir",
+        "${SCRATCH}/302-ufzqpw19",
+        "--",
+        "xvfb-run",
+        "-a",
+        "-s",
+        "-screen 0 1024x768x24 -nolisten tcp",
+        "sh",
+        "${SCRATCH}/302-ufzqpw19/igor-launcher.sh",
+        "${SCRATCH}/cache/tools/wine-portable-11.10/dist/wine-11.10-amd64-wow64/bin/wine",
+        "Z:\\var\\tmp\\codex-linguist-800-20261119-1000\\igorpro10-license-probe\\wine-prefix\\drive_c\\Program Files\\WaveMetrics\\Igor Pro 10 Folder\\IgorBinaries_x64\\Igor64.exe",
+        "/I",
+        "/Q",
+        "/UNATTENDED",
+        "/START=3",
+        "/X",
+        "CaptureCorpusHistory()"
+      ],
+      "cwd": "${SCRATCH}/302-ufzqpw19",
+      "timestamp_utc": "2026-12-03T13:22:26.392961+00:00",
+      "timeout_seconds": 300,
+      "exit_code": 0,
+      "stdout": "libEGL warning: DRI3 error: Could not get DRI3 device\nlibEGL warning: Ensure your X server supports DRI3 to get accelerated rendering\n2026-12-03 14:23:33.920: [1] \r\n2026-12-03 14:23:33.922: [2] \r\n2026-12-03 14:23:33.925: [3] \r\n2026-12-03 14:23:35.231: [4] Loading Fonts...\r\n2026-12-03 14:23:35.293: [5] Initializing the menu bar...\r\n2026-12-03 14:23:35.719: [6] Creating command window...\r\nlibEGL warning: DRI3 error: Could not get DRI3 device\nlibEGL warning: Ensure your X server supports DRI3 to get accelerated rendering\n2026-12-03 14:23:41.637: [7] \r\n2026-12-03 14:23:41.658: [8] Setting up random number generator...\r\n2026-12-03 14:23:41.660: [9] \r\n2026-12-03 14:23:41.664: [10] Loading preferences...\r\n2026-12-03 14:23:41.671: [11] \r\n2026-12-03 14:23:41.674: [12] \r\n2026-12-03 14:23:41.676: [13] \r\n2026-12-03 14:23:41.680: [14] \r\n2026-12-03 14:23:41.683: [15] Opening Help Files...\r\n\t2026-12-03 14:23:41.813: Opening help file: 3D Graphics.ihf\r\n\t2026-12-03 14:23:42.790: Opening help file: Advanced Topics.ihf\r\n\t2026-12-03 14:23:43.102: Opening help file: Analysis of Functions.ihf\r\n\t2026-12-03 14:23:43.363: Opening help file: Analysis.ihf\r\n\t2026-12-03 14:23:43.656: Opening help file: Annotations.ihf\r\n\t2026-12-03 14:23:43.956: Opening help file: Category Plots.ihf\r\n\t2026-12-03 14:23:44.240: Opening help file: Commands.ihf\r\n\t2026-12-03 14:23:44.417: Opening help file: Contour Plots.ihf\r\n\t2026-12-03 14:23:44.494: Opening help file: Controls.ihf\r\n\t2026-12-03 14:23:44.606: Opening help file: Curve Fitting.ihf\r\n\t2026-12-03 14:23:44.770: Opening help file: Data Folders.ihf\r\n\t2026-12-03 14:23:44.815: Opening help file: Debugging.ihf\r\n\t2026-12-03 14:23:44.887: Opening help file: Dependencies.ihf\r\n\t2026-12-03 14:23:44.916: Opening help file: Dialog Help.ihf\r\n\t2026-12-03 14:23:44.951: Opening help file: Drawing.ihf\r\n\t2026-12-03 14:23:44.974: Opening help file: Errors.ihf\r\n\t2026-12-03 14:23:44.996: Opening help file: Experiments, Files and Folders.ihf\r\n\t2026-12-03 14:23:45.037: Opening help file: Getting Started.ihf\r\n\t2026-12-03 14:23:45.079: Opening help file: Graphics.ihf\r\n\t2026-12-03 14:23:45.111: Opening help file: Graphs.ihf\r\n\t2026-12-03 14:23:45.215: Opening help file: Igor Filter Design Laboratory.ihf\r\n\t2026-12-03 14:23:45.264: Opening help file: Igor HDF5 Guide.ihf\r\n\t2026-12-03 14:23:45.297: Opening help file: Igor Reference.ihf\r\n\t2026-12-03 14:23:45.485: Opening help file: Igor Shortcuts.ihf\r\n\t2026-12-03 14:23:45.516: Opening help file: Image Plots.ihf\r\n\t2026-12-03 14:23:45.561: Opening help file: Image Processing.ihf\r\n\t2026-12-03 14:23:45.618: Opening help file: Importing and Exporting Data.ihf\r\n\t2026-12-03 14:23:45.657: Opening help file: Interacting with the User.ihf\r\n\t2026-12-03 14:23:45.681: Opening help file: Macros.ihf\r\n\t2026-12-03 14:23:45.714: Opening help file: Multidimensional Waves.ihf\r\n\t2026-12-03 14:23:45.737: Opening help file: Notebooks.ihf\r\n\t2026-12-03 14:23:45.764: Opening help file: Page Layouts.ihf\r\n\t2026-12-03 14:23:45.800: Opening help file: Platform-Related Issues.ihf\r\n\t2026-12-03 14:23:45.826: Opening help file: Procedure Windows.ihf\r\n\t2026-12-03 14:23:45.850: Opening help file: Programming Techniques.ihf\r\n\t2026-12-03 14:23:45.879: Opening help file: Programming.ihf\r\n\t2026-12-03 14:23:45.915: Opening help file: Python Module Reference.ihf\r\n\t2026-12-03 14:23:45.939: Opening help file: Python Overview.ihf\r\n\t2026-12-03 14:23:45.976: Opening help file: Signal Processing.ihf\r\n\t2026-12-03 14:23:46.037: Opening help file: Statistics.ihf\r\n\t2026-12-03 14:23:46.063: Opening help file: Subwindows.ihf\r\n\t2026-12-03 14:23:46.116: Opening help file: Tables.ihf\r\n\t2026-12-03 14:23:46.157: Opening help file: Text Encodings.ihf\r\n\t2026-12-03 14:23:46.189: Opening help file: User-Defined Menus.ihf\r\n\t2026-12-03 14:23:46.215: Opening help file: Using Igor.ihf\r\n\t2026-12-03 14:23:46.249: Opening help file: Variables.ihf\r\n\t2026-12-03 14:23:46.274: Opening help file: Waves.ihf\r\n\t2026-12-03 14:23:46.326: Opening help file: What's Changed Since Igor Pro 10.00.ihf\r\n\t2026-12-03 14:23:46.353: Opening help file: What's New In Igor Pro 10.ihf\r\n\t2026-12-03 14:23:46.379: Opening help file: WM Procedures Index.ihf\r\n\t2026-12-03 14:23:46.427: Opening help file: XOP Index.ihf\r\n2026-12-03 14:23:46.719: [16] \r\n2026-12-03 14:23:46.963: [17] \r\n2026-12-03 14:23:46.966: [18] \r\n2026-12-03 14:23:46.969: [19] \r\n2026-12-03 14:23:46.972: [20] \r\n2026-12-03 14:23:46.975: [21] \r\n2026-12-03 14:23:46.977: [22] \r\n2026-12-03 14:23:46.993: [23] \r\n2026-12-03 14:23:46.997: [24] \r\n2026-12-03 14:23:46.999: [25] \r\n2026-12-03 14:23:47.003: [26] Scanning XOPs...\r\n2026-12-03 14:23:47.010: [27] Scanning DLLs...\r\n2026-12-03 14:23:47.013: [28] Building command help...\r\n2026-12-03 14:23:47.230: [29] \r\n2026-12-03 14:23:47.371: [30] \r\n2026-12-03 14:23:47.376: [31] Opening Global Procedure Files...\r\n\t2026-12-03 14:23:47.376: Opening Global Proc: CaptureCorpusHistory.ipf\r\n\t2026-12-03 14:23:47.401: Opening Global Proc: hello.ipf\r\n\t2026-12-03 14:23:47.425: Opening Global Proc: DemoLoader.ipf\r\n\t2026-12-03 14:23:47.540: Opening Global Proc: GraphBrowser.ipf\r\n\t2026-12-03 14:23:47.586: Opening Global Proc: HDF5 Browser.ipf\r\n\t2026-12-03 14:23:47.622: Opening Global Proc: HDF5 Utilities.ipf\r\n\t2026-12-03 14:23:47.657: Opening Global Proc: WMMenus.ipf\r\n2026-12-03 14:23:47.745: [32] Compiling procedures...\r\n2026-12-03 14:23:48.250: [33] \r\n2026-12-03 14:23:48.253: [34] \r\n2026-12-03 14:23:48.255: [35] \r\n2026-12-03 14:23:48.260: Startup took 18.3725 s.\r\r\nX connection to :99 broken (explicit kill or server shutdown).\r\nX connection to :99 broken (explicit kill or server shutdown).\r\nX connection to :99 broken (explicit kill or server shutdown).\r\n",
+      "stderr": "",
+      "environment": {
+        "PATH": "${SCRATCH}/cache/tools/apt/usr/bin:/usr/bin:/bin",
+        "HOME": "${SCRATCH}/302-ufzqpw19/home",
+        "TMPDIR": "${SCRATCH}/302-ufzqpw19/tmp",
+        "LC_ALL": "C.UTF-8",
+        "LD_LIBRARY_PATH": "${SCRATCH}/cache/tools/apt/lib/x86_64-linux-gnu:${SCRATCH}/cache/tools/apt/lib:${SCRATCH}/cache/tools/apt/usr/lib/x86_64-linux-gnu:${SCRATCH}/cache/tools/apt/usr/lib:${SCRATCH}/cache/tools/apt/usr/lib/x86_64-linux-gnu/pulseaudio:${SCRATCH}/cache/tools/apt/usr/lib/x86_64-linux-gnu/blas:${SCRATCH}/cache/tools/apt/usr/lib/x86_64-linux-gnu/lapack",
+        "WINEPREFIX": "${SCRATCH}/igorpro10-license-probe/wine-prefix",
+        "WINEARCH": "wow64",
+        "WINEDLLOVERRIDES": "mscoree,mshtml=",
+        "WINEDEBUG": "-all",
+        "XDG_RUNTIME_DIR": "${SCRATCH}/302-ufzqpw19/headless-state"
+      }
+    }
+  ],
+  "artifact_sha256": {
+    "examples/#302 IGOR Pro/hello.ipf": "024e40884b69746630007fc2487fd7be45c32b96925efa59e13b61f5ffa9193e"
+  },
+  "fixture_sha256": {
+    "igor-procedures/CaptureCorpusHistory.ipf": {
+      "sha256": "0f2a1c40cc53f7811288c1768b9ce1749c054cad55ff90baa5259ae60f8db5e3",
+      "content_utf8": "#pragma rtGlobals=3\n\nFunction CaptureCorpusHistory()\n    Variable token = CaptureHistoryStart()\n    HelloWorld()\n    String captured = CaptureHistory(token, 1)\n    Variable outputFile\n    Open outputFile as \"Z:\\\\var\\\\tmp\\\\codex-linguist-800-20261119-1000\\\\302-ufzqpw19\\\\history.txt\"\n    fprintf outputFile, \"%s\", captured\n    Close outputFile\n    Execute/P/Q \"Quit/N\"\nEnd\n"
+    },
+    "alsa-null.conf": {
+      "sha256": "d4451aaf42879c7ace71e5262265e76943efe5179d9d4b62470486a1851a2cf7",
+      "content_utf8": "pcm.!default { type null }\n"
+    },
+    "igor-launcher.sh": {
+      "sha256": "7f37165a94d4899d73737c976c5ea79d44f86fa7ab57cfdb390a365236ef2474",
+      "content_utf8": "#!/bin/sh\nset -eu\nexport ALSA_CONFIG_PATH=\"$PWD/alsa-null.conf\"\nexec \"$@\"\n"
+    },
+    "portable-wrapper.sh": {
+      "sha256": "c8874c62ae853ff325dda4a5e0be2ffd41ab875463e2cd7a7cde6fc96a8107d3",
+      "content_utf8": "#!/bin/sh\nset -eu\n\"$@\" &\npid=$!\ntrap 'kill \"$pid\" 2>/dev/null || true' EXIT\nstatus=0\nwait \"$pid\" || status=$?\nif [ -n \"${CORPUS_WINESERVER:-}\" ]; then\n    \"$CORPUS_WINESERVER\" -w\nfi\nexit \"$status\"\n"
+    }
+  },
+  "sources": [
+    "https://www.wavemetrics.com/products/igorpro/programming",
+    "https://docs.wavemetrics.com/igorpro/advanced-topics",
+    "https://docs.wavemetrics.com/igorpro/igor-basics/experiments-files-and-folders",
+    "https://docs.wavemetrics.com/igorpro/commands/capturehistory",
+    "https://docs.wavemetrics.com/igorpro/commands/capturehistorystart",
+    "https://docs.wavemetrics.com/igorpro/commands/execute"
+  ],
+  "previous_verification_log": null,
+  "toolchain_archives": [
+    {
+      "url": "https://downloads.wavemetrics.com/Downloads/Win/setupIgor10.exe",
+      "sha256": "21272122ff7824d94c2f00730d98ad6d71ac02ff59c9dbe29afe7c67e9c78b8f",
+      "program_sha256": "f5defed2beed84cdecfe157b793d909828ad4f7190a1ca57e544816169b7a901"
+    },
+    {
+      "url": "https://github.com/Kron4ek/Wine-Builds/releases/download/11.10/wine-11.10-amd64-wow64.tar.xz",
+      "sha256": "14792da5d655657f81c5a2968d43ed137adcf4a14c5db036d048f54cf4c632f9",
+      "expected_sha256": "14792da5d655657f81c5a2968d43ed137adcf4a14c5db036d048f54cf4c632f9"
+    }
+  ],
+  "ubuntu_archives": [
+    {
+      "name": "bubblewrap",
+      "version": "0.9.0-1ubuntu0.3",
+      "filename": "pool/main/b/bubblewrap/bubblewrap_0.9.0-1ubuntu0.3_amd64.deb",
+      "sha256": "2461f1beee9cb04c8942739fe1a2b37e7b7c2a3d518f0779dc75f9245baa3094",
+      "bytes": 50436,
+      "archive_url": "https://archive.ubuntu.com/ubuntu/pool/main/b/bubblewrap/bubblewrap_0.9.0-1ubuntu0.3_amd64.deb"
+    }
+  ],
+  "virtual_display": "Own Xvfb server with no display attached to the user desktop.",
+  "history_output": "Hello, World!\r",
+  "toolchain": "WaveMetrics Igor Pro 10.5.1.30387 for Windows x86-64 and Wine 11.10",
+  "reproduction_command": "With the original hello.ipf and CaptureCorpusHistory.ipf in the Igor Procedures directory, run Igor64.exe /I /Q /UNATTENDED /START=3 /X \"CaptureCorpusHistory()\"",
+  "semantic_scope": "Igor Pro loaded the original hello.ipf as a global procedure and compiled it for execution. The separate test procedure called HelloWorld() and read the resulting Hello, World! line back from the Igor History area. The application exited successfully within an offline virtual display.",
+  "path_normalization": "Temporary paths use stable placeholders. Source hashes refer to the repository files listed in artifact_sha256."
+}

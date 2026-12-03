@@ -305,7 +305,7 @@ This table reports the main sample's status. Variant states are tracked separate
 | #299 | [Hy](../examples/%23299%20Hy/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
 | #300 | [HyPhy](../examples/%23300%20HyPhy/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
 | #301 | [IDL](../examples/%23301%20IDL/README.md) | Yes | Yes | Yes | 2/2 | Evidence recorded |
-| #302 | [IGOR Pro](../examples/%23302%20IGOR%20Pro/README.md) | Yes | Pending | Pending | 1/1 | Proprietary Igor Pro and its license are unavailable; compilation and History checks are pending. |
+| #302 | [IGOR Pro](../examples/%23302%20IGOR%20Pro/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
 | #303 | [IL Assembly](../examples/%23303%20IL%20Assembly/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
 | #304 | [INI](../examples/%23304%20INI/README.md) | Yes | Yes | Yes | 16/17 | Evidence recorded |
 | #305 | [IRC log](../examples/%23305%20IRC%20log/README.md) | Yes | Yes | Yes | 2/2 | Evidence recorded |
