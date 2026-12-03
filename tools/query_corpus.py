@@ -94,11 +94,16 @@ def load_sources() -> tuple[list[dict], dict[int, list[dict]]]:
 
 def summary(entries: list[dict]) -> dict:
     states = [entry["tracking"] for entry in entries]
+    verified = sum(state["semantic_verified"] for state in states)
+    documentary = sum(state["verification_status"] == "documentary_closed" for state in states)
     return {
         "total": len(entries),
         "artifact_created": sum(state["artifact_created"] for state in states),
         "syntax_verified": sum(state["syntax_verified"] for state in states),
-        "semantic_verified": sum(state["semantic_verified"] for state in states),
+        "semantic_verified": verified,
+        "documentary_closed": documentary,
+        "resolved": verified + documentary,
+        "remaining": len(entries) - verified - documentary,
         "blocked": sum(bool(state["blockers"]) for state in states),
         "verification_basis": "Recorded tracker evidence, not a new execution",
     }
@@ -225,7 +230,9 @@ def main() -> int:
             continue
         if args.type is not None and metadata["type"] != args.type:
             continue
-        if args.status == "pending" and state["syntax_verified"] and state["semantic_verified"]:
+        if args.status == "pending" and (
+            state["semantic_verified"] or state["verification_status"] == "documentary_closed"
+        ):
             continue
         if args.status == "blocked" and not state["blockers"]:
             continue

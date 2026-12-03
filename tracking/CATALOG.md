@@ -753,7 +753,7 @@ This table reports the main sample's status. Variant states are tracked separate
 | #747 | [Velocity Template Language](../examples/%23747%20Velocity%20Template%20Language/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
 | #748 | [Vento](../examples/%23748%20Vento/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
 | #749 | [Verilog](../examples/%23749%20Verilog/README.md) | Yes | Yes | Yes | 2/2 | Evidence recorded |
-| #750 | [Verse](../examples/%23750%20Verse/README.md) | Yes | Pending | Pending | 1/1 | A test UEFN/Verse runtime is unavailable. |
+| #750 | [Verse](../examples/%23750%20Verse/README.md) | Yes | Yes | Not run | 1/1 | Documentary closure for the UEFN behavior |
 | #751 | [Vespa Schema Definition](../examples/%23751%20Vespa%20Schema%20Definition/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
 | #752 | [Vim Help File](../examples/%23752%20Vim%20Help%20File/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
 | #753 | [Vim Snippet](../examples/%23753%20Vim%20Snippet/README.md) | Yes | Yes | Yes | 3/3 | Evidence recorded |

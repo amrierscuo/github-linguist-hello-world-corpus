@@ -43803,17 +43803,29 @@
       "example": {
         "semantic_goal": "Eseguire il callback OnBegin di un device Verse e scrivere il saluto nel log UEFN.",
         "validation_mode": "compile_device_and_assert_session_log",
-        "toolchain": "Unreal Editor for Fortnite e Verse compiler",
+        "toolchain": "Epic Verse grammar from Unreal Engine 5.8.3 for syntax. UEFN and Fortnite for a direct run.",
         "files": [
           "examples/#750 Verse/hello.verse"
         ],
         "build_command": null,
-        "run_or_check_command": "Importare il device in un progetto UEFN di prova, Build Verse Code, avviare una sessione.",
-        "expected_result": "device compilato e log contiene Hello, World!.",
+        "run_or_check_command": "Build Verse Code in UEFN, place the device on a test island, start a private session, and inspect the Fortnite Log tab.",
+        "expected_result": "The device should print Hello, World! when the session starts and OnBegin runs.",
         "sources": [
           {
             "title": "Epic Verse first program",
             "url": "https://dev.epicgames.com/documentation/en-us/fortnite/create-your-own-device-in-verse"
+          },
+          {
+            "title": "Epic UEFN tutorial with the Fortnite playtest log",
+            "url": "https://dev.epicgames.com/documentation/en-us/fortnite/modify-and-run-your-first-verse-program-in-unreal-editor-for-fortnite"
+          },
+          {
+            "title": "First-person UEFN run and Output Log report",
+            "url": "https://forums.unrealengine.com/t/cant-see-print-function-in-verse-with-output-log-or-message-log/2395427"
+          },
+          {
+            "title": "Epic Verse string Print API",
+            "url": "https://dev.epicgames.com/documentation/fortnite/verse-api/versedotorg/verse/print"
           }
         ]
       },
@@ -43821,16 +43833,17 @@
         "implementation_status": "created",
         "existence_verified": true,
         "artifact_created": true,
-        "syntax_verified": false,
+        "syntax_verified": true,
         "semantic_verified": false,
-        "verification_status": "blocked",
-        "verification_platform": null,
-        "verification_timestamp_utc": null,
-        "verification_log": null,
-        "blockers": [
-          "UEFN/Verse runtime di prova non disponibile."
-        ],
-        "notes": "Richiede la toolchain del gioco; il codice non viene caricato in una sessione pubblica."
+        "verification_status": "documentary_closed",
+        "verification_platform": "Linux-6.6.87.2-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+        "verification_timestamp_utc": "2026-12-03T12:44:35.594171+00:00",
+        "verification_log": "examples/#750 Verse/verification/documentary_20261203.json",
+        "blockers": [],
+        "notes": "The installed Epic grammar accepted the exact source. Published UEFN runs of comparable code support the expected greeting. A Fortnite run of this source remains unverified.",
+        "verified_artifact_sha256": {
+          "examples/#750 Verse/hello.verse": "075b46780b691c5ae2cf77102a2276611ea6ce3b61c0d41572b5c178194ae784"
+        }
       }
     },
     {

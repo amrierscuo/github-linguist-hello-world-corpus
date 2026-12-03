@@ -1,0 +1,292 @@
+{
+  "schema_version": 1,
+  "ordinal": 750,
+  "language": "Verse",
+  "timestamp_utc": "2026-11-22T23:33:26.899840+00:00",
+  "platform": "Linux-6.6.87.2-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+  "syntax_verified": true,
+  "semantic_verified": false,
+  "commands": [
+    {
+      "label": "Identify the native C++ compiler",
+      "command": [
+        "${SCRATCH}/cache/tools/apt/usr/bin/bwrap",
+        "--unshare-user",
+        "--unshare-net",
+        "--unshare-pid",
+        "--unshare-ipc",
+        "--die-with-parent",
+        "--ro-bind",
+        "/usr",
+        "/usr",
+        "--ro-bind",
+        "/lib",
+        "/lib",
+        "--ro-bind",
+        "/lib64",
+        "/lib64",
+        "--tmpfs",
+        "/tmp",
+        "--dev",
+        "/dev",
+        "--proc",
+        "/proc",
+        "--ro-bind",
+        "/mnt/c/Program Files/Epic Games/UE_5.8/Engine/Source/Runtime/VerseCompiler/Public/uLang/Parser",
+        "/unreal-grammar",
+        "--bind",
+        "${SCRATCH}/750-6559xlts",
+        "/case",
+        "--chdir",
+        "/case",
+        "--",
+        "/usr/bin/g++",
+        "--version"
+      ],
+      "cwd": "${SCRATCH}/750-6559xlts",
+      "timestamp_utc": "2026-11-22T23:33:26.962805+00:00",
+      "timeout_seconds": 35,
+      "exit_code": 0,
+      "stdout": "g++ (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0\nCopyright (C) 2023 Free Software Foundation, Inc.\nThis is free software; see the source for copying conditions.  There is NO\nwarranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.\n\n",
+      "stderr": "",
+      "environment": {
+        "PATH": "/usr/bin",
+        "HOME": "/case/home",
+        "TMPDIR": "/tmp",
+        "LC_ALL": "C.UTF-8"
+      }
+    },
+    {
+      "label": "Build a terminal probe using the installed Epic Verse grammar",
+      "command": [
+        "${SCRATCH}/cache/tools/apt/usr/bin/bwrap",
+        "--unshare-user",
+        "--unshare-net",
+        "--unshare-pid",
+        "--unshare-ipc",
+        "--die-with-parent",
+        "--ro-bind",
+        "/usr",
+        "/usr",
+        "--ro-bind",
+        "/lib",
+        "/lib",
+        "--ro-bind",
+        "/lib64",
+        "/lib64",
+        "--tmpfs",
+        "/tmp",
+        "--dev",
+        "/dev",
+        "--proc",
+        "/proc",
+        "--ro-bind",
+        "/mnt/c/Program Files/Epic Games/UE_5.8/Engine/Source/Runtime/VerseCompiler/Public/uLang/Parser",
+        "/unreal-grammar",
+        "--bind",
+        "${SCRATCH}/750-6559xlts",
+        "/case",
+        "--chdir",
+        "/case",
+        "--",
+        "/usr/bin/g++",
+        "-std=c++20",
+        "-O2",
+        "-I/case/compat",
+        "-I/unreal-grammar",
+        "/case/verse_grammar_probe.cpp",
+        "-o",
+        "/case/verse-grammar-probe"
+      ],
+      "cwd": "${SCRATCH}/750-6559xlts",
+      "timestamp_utc": "2026-11-22T23:33:28.287424+00:00",
+      "timeout_seconds": 75,
+      "exit_code": 0,
+      "stdout": "",
+      "stderr": "",
+      "environment": {
+        "PATH": "/usr/bin",
+        "HOME": "/case/home",
+        "TMPDIR": "/tmp",
+        "LC_ALL": "C.UTF-8"
+      }
+    },
+    {
+      "label": "Reject a copy with a missing closing parenthesis",
+      "command": [
+        "${SCRATCH}/cache/tools/apt/usr/bin/bwrap",
+        "--unshare-user",
+        "--unshare-net",
+        "--unshare-pid",
+        "--unshare-ipc",
+        "--die-with-parent",
+        "--ro-bind",
+        "/usr",
+        "/usr",
+        "--ro-bind",
+        "/lib",
+        "/lib",
+        "--ro-bind",
+        "/lib64",
+        "/lib64",
+        "--tmpfs",
+        "/tmp",
+        "--dev",
+        "/dev",
+        "--proc",
+        "/proc",
+        "--ro-bind",
+        "/mnt/c/Program Files/Epic Games/UE_5.8/Engine/Source/Runtime/VerseCompiler/Public/uLang/Parser",
+        "/unreal-grammar",
+        "--bind",
+        "${SCRATCH}/750-6559xlts",
+        "/case",
+        "--chdir",
+        "/case",
+        "--",
+        "/case/verse-grammar-probe",
+        "/case/missing-parenthesis.verse"
+      ],
+      "cwd": "${SCRATCH}/750-6559xlts",
+      "timestamp_utc": "2026-11-22T23:33:42.294353+00:00",
+      "timeout_seconds": 35,
+      "exit_code": 1,
+      "stdout": "",
+      "stderr": "S80 7:14 Block starting in \"(\" never ends\n",
+      "environment": {
+        "PATH": "/usr/bin",
+        "HOME": "/case/home",
+        "TMPDIR": "/tmp",
+        "LC_ALL": "C.UTF-8"
+      }
+    },
+    {
+      "label": "Parse the unchanged Verse source with the installed grammar",
+      "command": [
+        "${SCRATCH}/cache/tools/apt/usr/bin/bwrap",
+        "--unshare-user",
+        "--unshare-net",
+        "--unshare-pid",
+        "--unshare-ipc",
+        "--die-with-parent",
+        "--ro-bind",
+        "/usr",
+        "/usr",
+        "--ro-bind",
+        "/lib",
+        "/lib",
+        "--ro-bind",
+        "/lib64",
+        "/lib64",
+        "--tmpfs",
+        "/tmp",
+        "--dev",
+        "/dev",
+        "--proc",
+        "/proc",
+        "--ro-bind",
+        "/mnt/c/Program Files/Epic Games/UE_5.8/Engine/Source/Runtime/VerseCompiler/Public/uLang/Parser",
+        "/unreal-grammar",
+        "--bind",
+        "${SCRATCH}/750-6559xlts",
+        "/case",
+        "--chdir",
+        "/case",
+        "--",
+        "/case/verse-grammar-probe",
+        "/case/hello.verse"
+      ],
+      "cwd": "${SCRATCH}/750-6559xlts",
+      "timestamp_utc": "2026-11-22T23:33:42.367516+00:00",
+      "timeout_seconds": 35,
+      "exit_code": 0,
+      "stdout": "Verse grammar accepted 232 bytes with 33 syntax callbacks\n",
+      "stderr": "",
+      "environment": {
+        "PATH": "/usr/bin",
+        "HOME": "/case/home",
+        "TMPDIR": "/tmp",
+        "LC_ALL": "C.UTF-8"
+      }
+    }
+  ],
+  "artifact_sha256": {
+    "examples/#750 Verse/hello.verse": "075b46780b691c5ae2cf77102a2276611ea6ce3b61c0d41572b5c178194ae784"
+  },
+  "fixture_sha256": {
+    "compat/uLang/Common/Common.h": {
+      "sha256": "f71aa7e667ee7958e606139958ef8c58c368a2de45aa429bd6ff7b35a090876f",
+      "content_utf8": "#pragma once\n#include <cassert>\n#include <cstdlib>\n\n#define ULANG_ASSERT(condition, ...) assert(condition)\n#define ULANG_UNREACHABLE() std::abort()\n"
+    },
+    "missing-parenthesis.verse": {
+      "sha256": "f53f8c48eba1d5e229e109f031db2952fbcfc858a5657e015d67f39e10a2b84d",
+      "content_utf8": "using { /Fortnite.com/Devices }\nusing { /Verse.org/Simulation }\nusing { /UnrealEngine.com/Temporary/Diagnostics }\n\nhello_world_device := class(creative_device):\n    OnBegin<override>()<suspends>:void=\n        Print(\"Hello, World!\"\n"
+    }
+  },
+  "sources": [
+    {
+      "title": "Epic Verse first program",
+      "url": "https://dev.epicgames.com/documentation/en-us/fortnite/create-your-own-device-in-verse"
+    },
+    "https://dev.epicgames.com/documentation/unreal-engine/API/Runtime/VerseCompiler?application_version=5.8",
+    {
+      "title": "Epic UEFN tutorial with the Fortnite playtest log",
+      "url": "https://dev.epicgames.com/documentation/en-us/fortnite/modify-and-run-your-first-verse-program-in-unreal-editor-for-fortnite"
+    },
+    {
+      "title": "First-person UEFN run and Output Log report",
+      "url": "https://forums.unrealengine.com/t/cant-see-print-function-in-verse-with-output-log-or-message-log/2395427"
+    },
+    {
+      "title": "Epic Verse string Print API",
+      "url": "https://dev.epicgames.com/documentation/fortnite/verse-api/versedotorg/verse/print"
+    }
+  ],
+  "previous_verification_log": null,
+  "unreal_build": {
+    "MajorVersion": 5,
+    "MinorVersion": 8,
+    "PatchVersion": 3,
+    "Changelist": 58210709,
+    "CompatibleChangelist": 55116800,
+    "IsLicenseeVersion": 0,
+    "IsPromotedBuild": 1,
+    "BranchName": "++UE5+Release-5.8"
+  },
+  "installed_grammar_sha256": "6593d98f24831e359f721ac6aadaa8f0e9d1ff1b3bbabc05b2f520b36752963b",
+  "installed_compiler_module_sha256": "569d928c47f566de4508f93d6af30a61f7d47d28dbeb8d19b4420b8d3767ff83",
+  "probe_sha256": "fcbd0e9cbb1ec1157ec0627aa75d99c9d45585a2ad801759909977884205c644",
+  "probe_executable_sha256": "f7c5d670379868f51f4f54af255672ca0ce7f396849919bbc27e3ae9861aa941",
+  "semantic_scope": "The installed Epic Verse grammar accepted the unchanged source and rejected the missing-parenthesis control. Type checking against Fortnite device API and the device OnBegin runtime check require UEFN.",
+  "documentary_closure": {
+    "reviewed_at_utc": "2026-12-03T12:44:35.594171+00:00",
+    "corpus_runtime_executed": false,
+    "case_scope": "Fortnite UEFN device in corpus entry #750 Verse",
+    "comparators": [
+      {
+        "url": "https://dev.epicgames.com/documentation/en-us/fortnite/modify-and-run-your-first-verse-program-in-unreal-editor-for-fortnite",
+        "evidence_kind": "publisher playtest walkthrough",
+        "observed_output": [
+          "Hello, world!",
+          "2 + 2 = 4"
+        ],
+        "observation_location": "Fortnite Log tab after Start Game",
+        "match": "Same three module imports, creative_device subclass, OnBegin override and string Print call.",
+        "difference": "The tutorial uses lowercase world and has an additional print. The corpus has one print with an uppercase W."
+      },
+      {
+        "url": "https://forums.unrealengine.com/t/cant-see-print-function-in-verse-with-output-log-or-message-log/2395427",
+        "evidence_kind": "developer-reported PC playtest",
+        "observed_output": "LogVerse: : Hello World",
+        "observation_location": "UEFN Output Log after Launch Session and Start Game",
+        "match": "A creative_device logs its literal through Print inside OnBegin.",
+        "difference": "The forum example repeats the print in a loop and reports a logging regression after a subsequent build."
+      }
+    ],
+    "api_url": "https://dev.epicgames.com/documentation/fortnite/verse-api/versedotorg/verse/print",
+    "inference": "Print writes the passed text. If this device is built, placed and started in a compatible private UEFN playtest, the one Print call is expected to log its exact string literal.",
+    "expected_runtime_message": "Hello, World!",
+    "direct_run_procedure": "Build Verse Code in UEFN, place the device on a test island, start a private session, and inspect the Fortnite Log tab.",
+    "scope_limit": "The local probe parses syntax. UEFN build, device placement and Fortnite runtime output for this corpus file remain unverified."
+  }
+}
