@@ -17469,13 +17469,14 @@
       "example": {
         "semantic_goal": "Eseguire HelloWorld in Igor Pro e scrivere il saluto nella History.",
         "validation_mode": "igor_pro_native_procedure_compile_and_execute",
-        "toolchain": "WaveMetrics Igor Pro; versione da registrare",
+        "toolchain": "WaveMetrics Igor Pro 10.5.1.30387 for Windows x86-64 and Wine 11.10",
         "files": [
           "examples/#302 IGOR Pro/README.md",
-          "examples/#302 IGOR Pro/hello.ipf"
+          "examples/#302 IGOR Pro/hello.ipf",
+          "examples/#302 IGOR Pro/verification/native_20261203_wave800_main.json"
         ],
         "build_command": null,
-        "run_or_check_command": "Caricare hello.ipf nella finestra Procedure; Compile; nel comando Igor: HelloWorld()",
+        "run_or_check_command": "With the original hello.ipf and CaptureCorpusHistory.ipf in the Igor Procedures directory, run Igor64.exe /I /Q /UNATTENDED /START=3 /X \"CaptureCorpusHistory()\"",
         "expected_result": "History contiene Hello, World!.",
         "sources": [
           "https://www.wavemetrics.com/products/igorpro/programming"
@@ -17485,16 +17486,17 @@
         "implementation_status": "created",
         "existence_verified": true,
         "artifact_created": true,
-        "syntax_verified": false,
-        "semantic_verified": false,
-        "verification_status": "blocked",
-        "verification_platform": null,
-        "verification_timestamp_utc": null,
-        "verification_log": null,
-        "blockers": [
-          "Igor Pro proprietario/licenza non disponibile; compilazione e History pending."
-        ],
-        "notes": "La funzione originale usa Print; rtGlobals=3 sceglie l’accesso moderno rigoroso alle variabili. Nessuna finestra/grafico è necessaria per il risultato."
+        "syntax_verified": true,
+        "semantic_verified": true,
+        "verification_status": "verified",
+        "verification_platform": "Linux-6.6.87.2-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+        "verification_timestamp_utc": "2026-12-03T13:21:42.686483+00:00",
+        "verification_log": "examples/#302 IGOR Pro/verification/native_20261203_wave800_main.json",
+        "blockers": [],
+        "notes": "Igor Pro loaded the original hello.ipf as a global procedure and compiled it for execution. The separate test procedure called HelloWorld() and read the resulting Hello, World! line back from the Igor History area. The application exited successfully within an offline virtual display.",
+        "verified_artifact_sha256": {
+          "examples/#302 IGOR Pro/hello.ipf": "024e40884b69746630007fc2487fd7be45c32b96925efa59e13b61f5ffa9193e"
+        }
       }
     },
     {
