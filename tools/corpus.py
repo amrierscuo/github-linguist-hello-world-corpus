@@ -73,12 +73,17 @@ def load_and_audit() -> dict:
         require(entry["folder"] == f"examples/#{ordinal:03d} " + entry["name"].replace("*", "∗"),
                 f"Folder does not preserve canonical order: {label}")
         tracking = entry["tracking"]
+        documentary = tracking["verification_status"] == "documentary_closed"
         for field in ("artifact_created", "syntax_verified", "semantic_verified"):
             require(isinstance(tracking[field], bool), f"Invalid flag {field}: {label}")
         require(not tracking["semantic_verified"] or tracking["syntax_verified"],
                 f"Semantic verification requires syntax verification: {label}")
         require(not tracking["syntax_verified"] or tracking["artifact_created"],
                 f"Verification without an artifact: {label}")
+        if documentary:
+            require(ordinal == 750 and entry["name"] == "Verse" and
+                    tracking["syntax_verified"] and not tracking["semantic_verified"] and not tracking["blockers"],
+                    f"Invalid documentary closure: {label}")
         example = entry["example"]
         if tracking["artifact_created"]:
             require(folder.is_dir(), f"Missing example folder: {label}")
@@ -104,6 +109,15 @@ def load_and_audit() -> dict:
             verified_hashes = tracking.get("verified_artifact_sha256")
             require(isinstance(verified_hashes, dict) and bool(verified_hashes),
                     f"No artifact hashes bound to the recorded verification: {label}")
+            if documentary:
+                evidence = json.loads(log.read_bytes())
+                closure = evidence.get("documentary_closure", {})
+                require(evidence.get("ordinal") == ordinal and evidence.get("syntax_verified") is True
+                        and evidence.get("semantic_verified") is False
+                        and evidence.get("artifact_sha256") == verified_hashes
+                        and closure.get("corpus_runtime_executed") is False
+                        and bool(closure.get("comparators")),
+                        f"Missing or inconsistent documentary evidence: {label}")
             for relative, expected in verified_hashes.items():
                 require(relative in example["files"], f"Verified file is not declared: {relative}")
                 path = inside(relative)
@@ -118,12 +132,17 @@ def progress(tracker: dict) -> dict:
     syntax = sum(state["syntax_verified"] for state in states)
     semantic = sum(state["semantic_verified"] for state in states)
     complete = sum(state["syntax_verified"] and state["semantic_verified"] for state in states)
+    documentary = sum(state["verification_status"] == "documentary_closed" for state in states)
+    resolved = complete + documentary
     return {
         "total": COUNT,
         "not_started": COUNT - created,
         "artifact_created": created,
         "syntax_verified": syntax,
         "semantic_verified": semantic,
+        "documentary_closed": documentary,
+        "resolved": resolved,
+        "remaining": COUNT - resolved,
         "blocked": sum(bool(state["blockers"]) for state in states),
         "completion_percent": round(100 * complete / COUNT, 4),
         "artifact_created_percent": round(100 * created / COUNT, 4),

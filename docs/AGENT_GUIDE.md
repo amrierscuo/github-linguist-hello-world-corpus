@@ -54,10 +54,13 @@ The imported baseline has 836 entries with artifacts or drafts, 518 syntax-verif
 | `artifact_created` | A declared file exists, possibly a draft, template or container |
 | `syntax_verified` | The recorded validator accepted the specified sample/files |
 | `semantic_verified` | The recorded run or native semantic check met its declared goal |
+| `verification_status: documentary_closed` | The Verse example has a recorded syntax check and a conclusion based on published UEFN runs of comparable code |
 | `verification_log` and hashes | Evidence for exact recorded bytes and environment |
 | `blockers` | Missing runtime, host, license, resources or unresolved validation |
 
 Read `validation_mode` and `semantic_goal`: a data format may have a parse/render goal rather than print to a console. A container or projectional model is not interchangeable with a textual program. Verification scope and platform matter.
+
+Documentary closure is available only for #750 Verse. The `resolved` counter includes the closure while `semantic_verified` continues to count observed checks. Run `python tools/query_corpus.py --ordinal 750 --json` to read the evidence record.
 
 Extension coverage is separately tracked: the baseline has 1737 artifact-bearing pairs out of 1749 language/extension pairs. A byte-identical alias file is still pending its own check if the extension record says so. Some languages have no extensions and are recognized through filenames or other rules.
 
