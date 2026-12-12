@@ -590,7 +590,7 @@ This table reports the main sample's status. Variant states are tracked separate
 | #584 | [RAScript](../examples/%23584%20RAScript/README.md) | Yes | Pending | Pending | 1/1 | The RATools compiler is not configured. |
 | #585 | [RBS](../examples/%23585%20RBS/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
 | #586 | [RDoc](../examples/%23586%20RDoc/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
-| #587 | [REALbasic](../examples/%23587%20REALbasic/README.md) | Yes | Pending | Pending | 4/6 | The REALbasic/Xojo compiler and host project are unavailable. |
+| #587 | [REALbasic](../examples/%23587%20REALbasic/README.md) | Yes | Yes | Yes | 4/6 | Evidence recorded |
 | #588 | [REXX](../examples/%23588%20REXX/README.md) | Yes | Yes | Yes | 3/3 | Evidence recorded |
 | #589 | [RMarkdown](../examples/%23589%20RMarkdown/README.md) | Yes | Yes | Yes | 2/2 | Evidence recorded |
 | #590 | [RON](../examples/%23590%20RON/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
@@ -796,7 +796,7 @@ This table reports the main sample's status. Variant states are tracked separate
 | #790 | [XS](../examples/%23790%20XS/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
 | #791 | [XSLT](../examples/%23791%20XSLT/README.md) | Yes | Yes | Yes | 2/2 | Evidence recorded |
 | #792 | [Xmake](../examples/%23792%20Xmake/README.md) | Yes | Yes | Yes | Nomi speciali / altra modalità | Evidence recorded |
-| #793 | [Xojo](../examples/%23793%20Xojo/README.md) | Yes | Pending | Pending | 6/6 | The Xojo IDE and compiler are unavailable; import and invocation are pending. |
+| #793 | [Xojo](../examples/%23793%20Xojo/README.md) | Yes | Yes | Yes | 6/6 | Evidence recorded |
 | #794 | [Xonsh](../examples/%23794%20Xonsh/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
 | #795 | [Xtend](../examples/%23795%20Xtend/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
 | #796 | [YAML](../examples/%23796%20YAML/README.md) | Yes | Yes | Yes | 10/10 | Evidence recorded |

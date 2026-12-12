@@ -32047,10 +32047,12 @@
       ],
       "creation_status": "existing",
       "artifact_created": true,
-      "syntax_verified": false,
-      "semantic_verified": false,
-      "verification_log": null,
-      "verified_artifact_sha256": {},
+      "syntax_verified": true,
+      "semantic_verified": true,
+      "verification_log": "examples/#587 REALbasic/verification/native_20261212_xojo_main.json",
+      "verified_artifact_sha256": {
+        "examples/#587 REALbasic/Greeting.rbbas": "4193a847b09cb2441159516755d19ee2e4383e2e2ed76f2e78066cf75e247f83"
+      },
       "based_on": null,
       "documentation": "examples/#587 REALbasic/README.md",
       "supporting_files": [],
@@ -32066,10 +32068,8 @@
           "url": "https://documentation.xojo.com/topics/code_management/modules.html"
         }
       ],
-      "blockers": [
-        "Compiler REALbasic/Xojo e progetto host non disponibili."
-      ],
-      "notes": "Il file è un modulo esportato; l’applicazione host e il compiler sono requisiti ancora aperti."
+      "blockers": [],
+      "notes": "Xojo 2026r3.1 imported the original Greeting.rbbas module unchanged into a console project and compiled it. Project > Run executed the project in the IDE debugger; App.Run called Greeting.Message() and wrote the returned value as the exact line Hello, World! to greeting.txt. The Xojo.exe process had no .NET runtime module loaded during the check. On opening, Xojo warned that saving would drop items no longer supported; the project was not saved, and the module with its Message method was present and ran."
     },
     {
       "language_ordinal": 587,
@@ -47044,10 +47044,12 @@
       ],
       "creation_status": "existing",
       "artifact_created": true,
-      "syntax_verified": false,
-      "semantic_verified": false,
-      "verification_log": null,
-      "verified_artifact_sha256": {},
+      "syntax_verified": true,
+      "semantic_verified": true,
+      "verification_log": "examples/#793 Xojo/verification/native_20261212_xojo_main.json",
+      "verified_artifact_sha256": {
+        "examples/#793 Xojo/CorpusGreeting.xojo_code": "3a126daaa60d614a3cf2dcf466614c40c735e236f038a835d42ac9c12008aa10"
+      },
       "based_on": null,
       "documentation": "examples/#793 Xojo/README.md",
       "supporting_files": [],
@@ -47056,10 +47058,8 @@
       "sources": [
         "https://docs.xojo.com/getting_started/using_the_xojo_language/modules.html"
       ],
-      "blockers": [
-        "Xojo IDE/compiler non disponibile; import e chiamata pendenti."
-      ],
-      "notes": "File sorgente testuale del modulo con metodo Greeting e tag del formato Xojo. Il modulo restituisce il valore; il progetto ospitante esegue la stampa."
+      "blockers": [],
+      "notes": "Xojo 2026r3.1 imported the original CorpusGreeting.xojo_code module unchanged into a console project and compiled it. Project > Run executed the project in the IDE debugger; App.Run called CorpusGreeting.Greeting() and wrote the returned value as the exact line Hello, World! to greeting.txt. The Xojo.exe process had no .NET runtime module loaded during the check."
     },
     {
       "language_ordinal": 793,

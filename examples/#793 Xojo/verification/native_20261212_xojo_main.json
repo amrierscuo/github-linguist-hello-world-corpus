@@ -1,0 +1,69 @@
+{
+  "schema_version": 1,
+  "ordinal": 793,
+  "language": "Xojo",
+  "timestamp_utc": "2026-12-11T23:54:00+00:00",
+  "timestamp_precision": "minute",
+  "platform": "Windows-11-10.0.26300-AMD64 (Windows 11 Home)",
+  "syntax_verified": true,
+  "semantic_verified": true,
+  "commands": [
+    {
+      "label": "Install the signed official Windows package into a short temporary folder",
+      "command": "Xojo2026r31Setup.exe /VERYSILENT /SUPPRESSMSGBOXES /NORESTART /CURRENTUSER /NOICONS /DIR=<short temporary folder>",
+      "exit_code": 0
+    },
+    {
+      "label": "Open the console project in the Xojo IDE (account sign-in and license acceptance by the repository owner)",
+      "command": "Xojo.exe CorpusConsoleProof793.xojo_project",
+      "exit_code": null
+    },
+    {
+      "label": "Project > Run in the IDE debugger",
+      "command": "Ctrl+R / Run toolbar button",
+      "exit_code": 0,
+      "observed_output_file": "greeting.txt"
+    },
+    {
+      "label": "Check loaded runtime modules of Xojo.exe",
+      "command": "(Get-Process Xojo).Modules | where ModuleName -match '^(clr|coreclr|mscoree|mscorwks|hostfxr|hostpolicy|clrjit)\\.dll$'",
+      "stdout": "",
+      "exit_code": 0
+    }
+  ],
+  "artifact_sha256": {
+    "examples/#793 Xojo/CorpusGreeting.xojo_code": "3a126daaa60d614a3cf2dcf466614c40c735e236f038a835d42ac9c12008aa10"
+  },
+  "fixture_sha256": {
+    "App.xojo_code": {
+      "sha256": "20aa78e42f12233249f196e6ab5dadb84ca5bad2abfd55c36c24d6a33c789cd9"
+    },
+    "CorpusConsoleProof793.xojo_project": {
+      "sha256": "4ac17b6ae8a1dbf7c7fdbb44d206a20524800f74140e7e0b79f98639ab4c9efb",
+      "content_utf8": "Type=Console\nRBProjectVersion=2026.031\nMinIDEVersion=20070100\nOrigIDEVersion=20260301\nClass=App;App.xojo_code;&h0000000000000001;&h0000000000000000;false\nModule=CorpusGreeting;CorpusGreeting.xojo_code;&h0000000000000002;&h0000000000000000;false\nAppProjectWindowCount=0\nBuildAppName=CorpusConsoleProof793\n"
+    }
+  },
+  "guest_output": "Hello, World!\r\n",
+  "guest_output_sha256": "92b772380a3f8e27a93e57e6deeca6c01da07f5aadce78bb2fbb20de10a66925",
+  "sources": [
+    "https://documentation.xojo.com/topics/projects/version_control.html",
+    "https://documentation.xojo.com/getting_started/using_the_xojo_language/modules.html",
+    "https://www.xojo.com/download/"
+  ],
+  "previous_verification_log": null,
+  "toolchain_archives": [
+    {
+      "url": "https://files.xojo.com/Xojo/Xojo2026r31/Xojo2026r31Setup.exe",
+      "release_page": "https://www.xojo.com/download/",
+      "bytes": 1307499208,
+      "sha256": "c0521b7ab99939c075adb8d7a330d36c97e7e8c1be15a8c3982fd800cadaa9b4",
+      "authenticode": "Valid; signer CN=\"Xojo, Inc.\", O=\"Xojo, Inc.\", L=Austin, S=Texas, C=US",
+      "install": "Xojo2026r31Setup.exe /VERYSILENT /SUPPRESSMSGBOXES /NORESTART /CURRENTUSER /NOICONS /DIR=<short temporary folder>"
+    }
+  ],
+  "toolchain": "Xojo 2026 Release 3.1 for Windows x86-64",
+  "reproduction_command": "Open CorpusConsoleProof793.xojo_project (App.xojo_code + original CorpusGreeting.xojo_code) in Xojo 2026r3.1 signed in to a Xojo account, then Project > Run; App.Run writes CorpusGreeting.Greeting() to greeting.txt",
+  "semantic_scope": "Xojo 2026r3.1 imported the original CorpusGreeting.xojo_code module unchanged into a console project and compiled it. Project > Run executed the project in the IDE debugger; App.Run called CorpusGreeting.Greeting() and wrote the returned value as the exact line Hello, World! to greeting.txt. The Xojo.exe process had no .NET runtime module loaded during the check.",
+  "cleanup": "Xojo uninstalled; installer, temporary projects, IDE scratch and profile folders deleted after the check.",
+  "path_normalization": "Source hashes refer to the repository file listed in artifact_sha256. Fixture SHA-256 values bind the exact run inputs. Inline App.xojo_code content is omitted because it contains a machine-specific temporary output path."
+}

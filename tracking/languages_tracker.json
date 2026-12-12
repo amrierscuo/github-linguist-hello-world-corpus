@@ -34105,7 +34105,7 @@
       "example": {
         "semantic_goal": "Importare un modulo REALbasic esportato che restituisce il saluto da Message.",
         "validation_mode": "import_module_compile_and_assert_return",
-        "toolchain": "REALbasic/Xojo con import text project",
+        "toolchain": "Xojo 2026 Release 3.1 for Windows x86-64",
         "files": [
           "examples/#587 REALbasic/Greeting.rbbas",
           "examples/#587 REALbasic/variants/rbfrm-d996a914/hello.rbfrm",
@@ -34115,10 +34115,11 @@
           "examples/#587 REALbasic/variants/rbres-d3a6499f/README.md",
           "examples/#587 REALbasic/variants/rbtbar-bfa28cac/hello.rbtbar",
           "examples/#587 REALbasic/variants/rbtbar-bfa28cac/README.md",
-          "examples/#587 REALbasic/variants/rbuistate-7b025da0/README.md"
+          "examples/#587 REALbasic/variants/rbuistate-7b025da0/README.md",
+          "examples/#587 REALbasic/verification/native_20261212_xojo_main.json"
         ],
         "build_command": null,
-        "run_or_check_command": "Importare Greeting.rbbas e chiamare Greeting.Message in un progetto console di prova.",
+        "run_or_check_command": "Open CorpusConsoleProof587.xojo_project (App.xojo_code + original Greeting.rbbas) in Xojo 2026r3.1 signed in to a Xojo account, then Project > Run; App.Run writes Greeting.Message() to greeting.txt",
         "expected_result": "compilazione del modulo; Message restituisce Hello, World!.",
         "sources": [
           {
@@ -34135,16 +34136,17 @@
         "implementation_status": "created",
         "existence_verified": true,
         "artifact_created": true,
-        "syntax_verified": false,
-        "semantic_verified": false,
-        "verification_status": "blocked",
-        "verification_platform": null,
-        "verification_timestamp_utc": null,
-        "verification_log": null,
-        "blockers": [
-          "Compiler REALbasic/Xojo e progetto host non disponibili."
-        ],
-        "notes": "Il file è un modulo esportato; l’applicazione host e il compiler sono requisiti ancora aperti."
+        "syntax_verified": true,
+        "semantic_verified": true,
+        "verification_status": "verified",
+        "verification_platform": "Windows-11-10.0.26300-AMD64 (Windows 11 Home)",
+        "verification_timestamp_utc": "2026-12-11T23:58:58+00:00",
+        "verification_log": "examples/#587 REALbasic/verification/native_20261212_xojo_main.json",
+        "blockers": [],
+        "notes": "Xojo 2026r3.1 imported the original Greeting.rbbas module unchanged into a console project and compiled it. Project > Run executed the project in the IDE debugger; App.Run called Greeting.Message() and wrote the returned value as the exact line Hello, World! to greeting.txt. The Xojo.exe process had no .NET runtime module loaded during the check. On opening, Xojo warned that saving would drop items no longer supported; the project was not saved, and the module with its Message method was present and ran.",
+        "verified_artifact_sha256": {
+          "examples/#587 REALbasic/Greeting.rbbas": "4193a847b09cb2441159516755d19ee2e4383e2e2ed76f2e78066cf75e247f83"
+        }
       }
     },
     {
@@ -46756,7 +46758,7 @@
       "example": {
         "semantic_goal": "Importare un modulo Xojo che restituisce Hello, World!.",
         "validation_mode": "native_xojo_module",
-        "toolchain": "Xojo IDE/compiler, versione da registrare",
+        "toolchain": "Xojo 2026 Release 3.1 for Windows x86-64",
         "files": [
           "examples/#793 Xojo/CorpusGreeting.xojo_code",
           "examples/#793 Xojo/README.md",
@@ -46769,10 +46771,11 @@
           "examples/#793 Xojo/variants/xojo-toolbar-83916cc0/hello.xojo_toolbar",
           "examples/#793 Xojo/variants/xojo-toolbar-83916cc0/README.md",
           "examples/#793 Xojo/variants/xojo-window-bcc950b1/hello.xojo_window",
-          "examples/#793 Xojo/variants/xojo-window-bcc950b1/README.md"
+          "examples/#793 Xojo/variants/xojo-window-bcc950b1/README.md",
+          "examples/#793 Xojo/verification/native_20261212_xojo_main.json"
         ],
         "build_command": null,
-        "run_or_check_command": "Xojo: importare CorpusGreeting.xojo_code in un progetto Console e chiamare Print(CorpusGreeting.Greeting)",
+        "run_or_check_command": "Open CorpusConsoleProof793.xojo_project (App.xojo_code + original CorpusGreeting.xojo_code) in Xojo 2026r3.1 signed in to a Xojo account, then Project > Run; App.Run writes CorpusGreeting.Greeting() to greeting.txt",
         "expected_result": "CorpusGreeting.Greeting() = Hello, World!.",
         "sources": [
           "https://docs.xojo.com/getting_started/using_the_xojo_language/modules.html"
@@ -46782,16 +46785,17 @@
         "implementation_status": "created",
         "existence_verified": true,
         "artifact_created": true,
-        "syntax_verified": false,
-        "semantic_verified": false,
-        "verification_status": "blocked",
-        "verification_platform": null,
-        "verification_timestamp_utc": null,
-        "verification_log": null,
-        "blockers": [
-          "Xojo IDE/compiler non disponibile; import e chiamata pendenti."
-        ],
-        "notes": "File sorgente testuale del modulo con metodo Greeting e tag del formato Xojo. Il modulo restituisce il valore; il progetto ospitante esegue la stampa."
+        "syntax_verified": true,
+        "semantic_verified": true,
+        "verification_status": "verified",
+        "verification_platform": "Windows-11-10.0.26300-AMD64 (Windows 11 Home)",
+        "verification_timestamp_utc": "2026-12-11T23:54:00+00:00",
+        "verification_log": "examples/#793 Xojo/verification/native_20261212_xojo_main.json",
+        "blockers": [],
+        "notes": "Xojo 2026r3.1 imported the original CorpusGreeting.xojo_code module unchanged into a console project and compiled it. Project > Run executed the project in the IDE debugger; App.Run called CorpusGreeting.Greeting() and wrote the returned value as the exact line Hello, World! to greeting.txt. The Xojo.exe process had no .NET runtime module loaded during the check.",
+        "verified_artifact_sha256": {
+          "examples/#793 Xojo/CorpusGreeting.xojo_code": "3a126daaa60d614a3cf2dcf466614c40c735e236f038a835d42ac9c12008aa10"
+        }
       }
     },
     {
