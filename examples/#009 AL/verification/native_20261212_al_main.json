@@ -1,0 +1,70 @@
+{
+  "schema_version": 1,
+  "ordinal": 9,
+  "language": "AL",
+  "timestamp_utc": "2026-12-12T14:33:00+00:00",
+  "platform": "Windows-11-10.0.26300-AMD64 (Windows 11 Home)",
+  "syntax_verified": true,
+  "semantic_verified": true,
+  "toolchain": "Microsoft AL Compiler 18.1.43.24897 with Business Central 25 symbols; AL Runner 3.0.0-alpha.17 on BC 27.5 artifacts",
+  "toolchain_detail": {
+    "ordinal": 9,
+    "compiler": {
+      "tool": "Microsoft AL Compiler 18.1.43.24897 (alc.dll, NuGet Microsoft.Dynamics.BusinessCentral.Development.Tools 18.1.43.24897)",
+      "nupkg_sha256": "2923cf51858e1a78c508272e83cd3d73943b318c9fb2e6253b22835683a3c18d",
+      "alc_dll_sha256": "5c918aa68bc7bf0e02b4ebc23525eb9aedf94c5eeab07572d4a0381a96d6796b",
+      "authenticode": "Valid; CN=Microsoft Corporation",
+      "runtime": ".NET 10.0.16 runtime, isolated per-user install, removed after the check",
+      "symbols": {
+        "source": "Microsoft public MSSymbols feed (dynamicssmb2 DynamicsBCPublicFeeds)",
+        "Microsoft.Platform.symbols": "25.2.36029 (sha256 9f542a12623f0e61e6d8ddc1e02942fd883d8c79c4988856b7816a4dc831d40b)",
+        "Microsoft.Application.symbols": "25.5.30849.36072 (sha256 d2c38d40df69e71443fa06c155506d2dec9781878d94c29a941dc6b592b4b5b9)",
+        "Microsoft.SystemApplication.symbols": "25.5.30849.36072 (sha256 fb5588d0cbb40bde2e20c81cfb440cfb1e7a8e720d154f5ecad6d544b0324ed3)",
+        "Microsoft.BusinessFoundation.symbols": "25.5.30849.36072 (sha256 eb379479eb43ed00fcb35ef1d4633e3bbeeb9ccb5a69504d1a01dac4179435f1)",
+        "Microsoft.BaseApplication.symbols": "25.5.30849.36072 (sha256 b57084476e6d8019eb949665d35422c0102da05afbbb03c5f073c6b686cfffba)"
+      },
+      "first_attempt": {
+        "command": "alc /project:. /packagecachepath:<symbols> /out:hello.app",
+        "exit": 1,
+        "stdout": "app.json(2,3): error AL1040: The guid number 'c6f9500b-1185-43f3-af08-dfc6e3f8e2d' does not match the expected pattern ... error AL1053: The value '00000000-0000-0000-0000-000000000000' is not valid for the manifest property 'id'.",
+        "fix": "app.json id replaced with a valid random GUID 5b372694-1da2-4675-9449-026a1a3f669a; the .al sources are unchanged"
+      },
+      "compile": {
+        "command": "alc /project:. /packagecachepath:<symbols> /out:hello.app",
+        "exit": 0,
+        "stdout": "Compilation started for project 'Corpus Hello' containing '2' files ... Compilation ended (no diagnostics)",
+        "hello_app_sha256": "69cf9d1c092819667d53bf70f995ca8c7e3a0153945841d37c160cbc127841a5"
+      },
+      "negative_compile": "Copy without ';' after Message(...) and with a stray token -> error AL0111: Semicolon expected; exit 1"
+    },
+    "runtime": {
+      "tool": "AL Runner 3.0.0-alpha.17 (c74b8974d), Windows x64, open source (aldevtools/BusinessCentral.AL.Runner)",
+      "zip_sha256": "3edb7bd9451b8160ed5da7f324f75f9a204e4c8c67baa6e0c267324e3f8130e9",
+      "zip_sha256_matches_release_SHA256SUMS": true,
+      "exe_sha256": "43f804e3dd85af18c114b8fa2c4641742a353edb16b7e723c45403e27ebe3216",
+      "authenticode": "Valid; CN=Stefan Maron Consulting (Azure Trusted Signing)",
+      "target": "BC 27.5.54899.59741, runtime 16.0, Microsoft apps compiled from Microsoft's BC artifact sources, CRONUS W1 demo data and demo license (AL Runner supports BC 27 and later; app.json requires application >= 25.0)",
+      "test_app": {
+        "app.json": "{\n  \"id\": \"3d1f7a52-6c0e-4b8a-9f21-5a7e0c4b9d13\",\n  \"name\": \"Corpus Hello Test\",\n  \"publisher\": \"Hello World Corpus\",\n  \"version\": \"1.0.0.0\",\n  \"platform\": \"25.0.0.0\",\n  \"application\": \"25.0.0.0\",\n  \"idRanges\": [ { \"from\": 50110, \"to\": 50110 } ],\n  \"dependencies\": [\n    { \"id\": \"5b372694-1da2-4675-9449-026a1a3f669a\", \"name\": \"Corpus Hello\", \"publisher\": \"Hello World Corpus\", \"version\": \"1.0.0.0\" }\n  ],\n  \"runtime\": \"14.0\"\n}\n",
+        "HelloTest.Codeunit.al": "codeunit 50110 \"Corpus Hello Test\"\n{\n    Subtype = Test;\n\n    var\n        Shown: Text;\n\n    [Test]\n    [HandlerFunctions('CaptureMessage')]\n    procedure CodeunitShowsHelloWorld()\n    begin\n        Shown := '';\n        Codeunit.Run(Codeunit::\"Corpus Hello\");\n        if Shown <> 'Hello, World!' then\n            Error('Unexpected message: %1', Shown);\n    end;\n\n    [Test]\n    [HandlerFunctions('CaptureMessage')]\n    procedure PageOpenShowsHelloWorld()\n    var\n        HelloPage: TestPage \"Corpus Hello\";\n    begin\n        Shown := '';\n        HelloPage.OpenView();\n        HelloPage.Close();\n        if Shown <> 'Hello, World!' then\n            Error('Unexpected message: %1', Shown);\n    end;\n\n    [MessageHandler]\n    procedure CaptureMessage(Msg: Text[1024])\n    begin\n        Shown := Msg;\n    end;\n}\n",
+        "HelloTest.Codeunit.al_sha256": "868dc5cf6253394a844f9a02b9380232d54dae8221105e2ecf43490624086c46"
+      },
+      "command": "al-runner test <Corpus Hello folder> <Corpus Hello Test folder>",
+      "exit": 0,
+      "result": "PASS CodeunitShowsHelloWorld; PASS PageOpenShowsHelloWorld; Tests: 2 total, 2 passed, 0 failed, 0 not run; Result: PASSED (exit 0)",
+      "negative_control": "Codeunit copy showing 'Hello World' -> both tests FAIL 'Unexpected message: Hello World', exit 1",
+      "caveat": "AL Runner is an independent alpha engine, not the Business Central service tier."
+    }
+  },
+  "artifact_sha256": {
+    "examples/#009 AL/Hello.Codeunit.al": "f886ac696915c0f7a368e55ad4113148082ade7c055c729d76e360b62cabeff9",
+    "examples/#009 AL/Hello.Page.al": "6e1d40a22cb9c8f64e281911e4412e4dfbbcb36701a5b7db23bc7f397f0b93b6",
+    "examples/#009 AL/app.json": "c0817dd0c827dd8ee8b02ef6bc2bfb13447b6a7d5634cc74ca70699e2e8d3488"
+  },
+  "reproduction_command": "alc /project:. /packagecachepath:<BC 25 symbols> /out:hello.app && al-runner test . <test app>",
+  "semantic_scope": "The Microsoft AL compiler 18.1 compiled the codeunit and the page against Business Central 25 symbols with no diagnostics. It first rejected the original app.json because its id was not a valid GUID, so the id was replaced; the AL sources are unchanged. AL Runner, an independent engine that runs AL without a Business Central server, ran two tests on BC 27.5: running the codeunit and opening the page each showed the exact message Hello, World!. A copy showing Hello World made both tests fail, and a copy with a missing semicolon was rejected by the compiler.",
+  "previous_verification_log": "examples/#009 AL/verification.log",
+  "constraint_note": "Run with the repository owner's explicit permission to use an isolated .NET runtime for this entry on 2026-12-12; no desktop window was shown.",
+  "cleanup": "Toolchains, runtimes, symbol packages, artifact caches and temporary projects were deleted after the check.",
+  "path_normalization": "Source hashes refer to the repository files listed in artifact_sha256."
+}

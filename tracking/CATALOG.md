@@ -12,7 +12,7 @@ This table reports the main sample's status. Variant states are tracked separate
 | #006 | [ABNF](../examples/%23006%20ABNF/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
 | #007 | [AGS Script](../examples/%23007%20AGS%20Script/README.md) | Yes | Yes | Yes | 2/2 | Evidence recorded |
 | #008 | [AIDL](../examples/%23008%20AIDL/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
-| #009 | [AL](../examples/%23009%20AL/README.md) | Yes | Pending | Pending | 1/1 | AL compiler alc.exe not found in PATH.; Business Central symbols and sandbox are not configured. |
+| #009 | [AL](../examples/%23009%20AL/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
 | #010 | [ALGOL](../examples/%23010%20ALGOL/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
 | #011 | [AMPL](../examples/%23011%20AMPL/README.md) | Yes | Yes | Yes | 2/2 | Evidence recorded |
 | #012 | [ANTLR](../examples/%23012%20ANTLR/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |

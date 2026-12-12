@@ -456,16 +456,17 @@
       "example": {
         "semantic_goal": "Mostrare Hello, World! nel client Business Central aprendo la pagina Corpus Hello.",
         "validation_mode": "extension_compile_and_interactive_run",
-        "toolchain": "Microsoft AL Language compiler + Business Central 25 symbols and sandbox; AL runtime 14.0",
+        "toolchain": "Microsoft AL Compiler 18.1.43.24897 with Business Central 25 symbols; AL Runner 3.0.0-alpha.17 on BC 27.5 artifacts",
         "files": [
           "examples/#009 AL/app.json",
           "examples/#009 AL/Hello.Codeunit.al",
           "examples/#009 AL/Hello.Page.al",
           "examples/#009 AL/README.md",
-          "examples/#009 AL/verification.log"
+          "examples/#009 AL/verification.log",
+          "examples/#009 AL/verification/native_20261212_al_main.json"
         ],
         "build_command": "alc.exe /project:. /packagecachepath:.alpackages /out:hello.app",
-        "run_or_check_command": "AL: Publish without debugging nella sandbox; aprire pagina 50100 nel client.",
+        "run_or_check_command": "alc /project:. /packagecachepath:<BC 25 symbols> /out:hello.app && al-runner test . <test app>",
         "expected_result": "Dialogo contenente Hello, World! nella sandbox Business Central.",
         "sources": [
           "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/devenv-codeunit-object",
@@ -478,17 +479,19 @@
         "implementation_status": "created",
         "existence_verified": true,
         "artifact_created": true,
-        "syntax_verified": false,
-        "semantic_verified": false,
-        "verification_status": "blocked",
-        "verification_platform": "Windows x64",
-        "verification_timestamp_utc": "2026-10-08T09:33:59+00:00",
-        "verification_log": "examples/#009 AL/verification.log",
-        "blockers": [
-          "AL compiler alc.exe not found in PATH.",
-          "Business Central symbols and sandbox are not configured."
-        ],
-        "notes": "Fonte primaria consultata; compilazione/esecuzione non effettuata. Comandi da completare quando la toolchain sarà disponibile."
+        "syntax_verified": true,
+        "semantic_verified": true,
+        "verification_status": "verified",
+        "verification_platform": "Windows-11-10.0.26300-AMD64 (Windows 11 Home)",
+        "verification_timestamp_utc": "2026-12-12T14:33:00+00:00",
+        "verification_log": "examples/#009 AL/verification/native_20261212_al_main.json",
+        "blockers": [],
+        "notes": "The Microsoft AL compiler 18.1 compiled the codeunit and the page against Business Central 25 symbols with no diagnostics. It first rejected the original app.json because its id was not a valid GUID, so the id was replaced; the AL sources are unchanged. AL Runner, an independent engine that runs AL without a Business Central server, ran two tests on BC 27.5: running the codeunit and opening the page each showed the exact message Hello, World!. A copy showing Hello World made both tests fail, and a copy with a missing semicolon was rejected by the compiler.",
+        "verified_artifact_sha256": {
+          "examples/#009 AL/Hello.Codeunit.al": "f886ac696915c0f7a368e55ad4113148082ade7c055c729d76e360b62cabeff9",
+          "examples/#009 AL/Hello.Page.al": "6e1d40a22cb9c8f64e281911e4412e4dfbbcb36701a5b7db23bc7f397f0b93b6",
+          "examples/#009 AL/app.json": "c0817dd0c827dd8ee8b02ef6bc2bfb13447b6a7d5634cc74ca70699e2e8d3488"
+        }
       }
     },
     {
