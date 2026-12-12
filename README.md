@@ -19,7 +19,7 @@ The reference contains 563 programming, 71 markup, 184 data, and 18 prose entrie
 | Canonical entries with an artifact or draft | 836 / 836 |
 | Main samples with verified syntax | 830 / 836 |
 | Main samples with verified behavior | 830 / 836 |
-| Language and extension pairs with a file | 1738 / 1749 |
+| Language and extension pairs with a file | 1739 / 1749 |
 
 Remaining entries, easiest first. Syntax and behavior are unverified for all six.
 

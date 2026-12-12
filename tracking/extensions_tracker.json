@@ -41371,46 +41371,51 @@
       ],
       "creation_status": "adapted",
       "artifact_created": true,
-      "syntax_verified": false,
-      "semantic_verified": false,
-      "verification_log": null,
-      "verified_artifact_sha256": {},
+      "syntax_verified": true,
+      "semantic_verified": true,
+      "verification_log": "examples/#741 VBA/verification/native_20261212_excel_frm_cls.json",
+      "verified_artifact_sha256": {
+        "examples/#741 VBA/variants/cls-699ea095/hello.cls": "3bb8ac22f64a115cd44a0f5fb556975122264fd71be0b166a82951e6b08bc83a"
+      },
       "based_on": null,
       "documentation": "examples/#741 VBA/variants/cls-699ea095/README.md",
       "supporting_files": [],
-      "validation_command": "Office VBA: import hello.cls, create CorpusGreeting, Debug.Print instance.Message",
-      "expected_result": "Immediate Window Hello, World!",
+      "validation_command": "In the VBA editor: File > Import hello.cls, then Set g = New CorpusGreeting and read g.Message()",
+      "expected_result": "Message() returns exactly Hello, World!.",
       "sources": [
         "https://learn.microsoft.com/en-us/office/vba/language/concepts/getting-started/creating-a-class-module"
       ],
-      "blockers": [
-        "Questa variante non è ancora stata sottoposta al suo parser/compiler/host originale."
-      ],
-      "notes": "Modulo classe VBA esportabile/importabile con attributi di classe e metodo Message."
+      "blockers": [],
+      "notes": "Excel's VBA editor imported the LF-only hello.cls as a standard module and treated the class header as code, which raised Compile error: Expected: end of statement. VBA exports use CR LF, so the file was converted to CR LF with no other byte changed; Excel then imported it as the class module CorpusGreeting, and New CorpusGreeting returned exactly Hello, World! from Message()."
     },
     {
       "language_ordinal": 741,
       "language_name": "VBA",
       "extension": ".frm",
-      "files": [],
-      "creation_status": "blocked",
-      "artifact_created": false,
-      "syntax_verified": false,
-      "semantic_verified": false,
-      "verification_log": null,
-      "verified_artifact_sha256": {},
+      "files": [
+        "examples/#741 VBA/variants/frm-f409e81b/HelloForm.frm"
+      ],
+      "creation_status": "native",
+      "artifact_created": true,
+      "syntax_verified": true,
+      "semantic_verified": true,
+      "verification_log": "examples/#741 VBA/verification/native_20261212_excel_frm_cls.json",
+      "verified_artifact_sha256": {
+        "examples/#741 VBA/variants/frm-f409e81b/HelloForm.frm": "dee4fe5b9943d706254f2817e61171ecf11417e5c9fd5944a14886e34a60806a",
+        "examples/#741 VBA/variants/frm-f409e81b/HelloForm.frx": "5eb7e7f35974582dd7a8b1980715388b1368a87a66b2c5ec2d23d07d8b03daff"
+      },
       "based_on": null,
       "documentation": "examples/#741 VBA/variants/frm-f409e81b/README.md",
-      "supporting_files": [],
-      "validation_command": "Nessun comando eseguito; occorre il generatore/importatore descritto nelle fonti.",
-      "expected_result": "un artefatto genuino esportato/generato dal relativo tool originale",
+      "supporting_files": [
+        "examples/#741 VBA/variants/frm-f409e81b/HelloForm.frx"
+      ],
+      "validation_command": "In the VBA editor: File > Import HelloForm.frm (with HelloForm.frx), then Load HelloForm and read HelloForm.GreetingLabel.Caption",
+      "expected_result": "GreetingLabel shows exactly Hello, World! after Load HelloForm.",
       "sources": [
         "https://learn.microsoft.com/en-us/office/vba/language/reference/user-interface-help/userform-object"
       ],
-      "blockers": [
-        "Un UserForm VBA esportato normalmente richiede il corrispondente stream binario .frx/OleObjectBlob generato da Office. Non viene inventato quel payload."
-      ],
-      "notes": "Suffisso canonico .frm del linguaggio VBA."
+      "blockers": [],
+      "notes": "HelloForm.frm and HelloForm.frx were produced by Excel's VBA editor: a UserForm named HelloForm with caption Greeting, a label named GreetingLabel, and an Initialize handler that sets the label to Hello, World!. The pair was exported with VBComponent.Export, imported into a new workbook, and a harness function ran Load HelloForm and read the label: it returned exactly Hello, World! with form caption Greeting. A copy whose handler set Hello World returned Hello World, so the check depends on the exported code."
     },
     {
       "language_ordinal": 741,

@@ -43310,10 +43310,13 @@
           "examples/#741 VBA/hello.bas",
           "examples/#741 VBA/variants/cls-699ea095/hello.cls",
           "examples/#741 VBA/variants/cls-699ea095/README.md",
+          "examples/#741 VBA/variants/frm-f409e81b/HelloForm.frm",
           "examples/#741 VBA/variants/frm-f409e81b/README.md",
           "examples/#741 VBA/variants/vba-e8141d49/hello.vba",
           "examples/#741 VBA/variants/vba-e8141d49/README.md",
-          "examples/#741 VBA/verification/native_20261118_wave736_main.json"
+          "examples/#741 VBA/verification/native_20261118_wave736_main.json",
+          "examples/#741 VBA/variants/frm-f409e81b/HelloForm.frx",
+          "examples/#741 VBA/verification/native_20261212_excel_frm_cls.json"
         ],
         "build_command": null,
         "run_or_check_command": "cscript.exe //B //Nologo program.vbs",

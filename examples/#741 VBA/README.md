@@ -40,8 +40,8 @@ Verification of the main sample and each variant is recorded separately.
 | Extension | File / status |
 | --- | --- |
 | `.bas` | [hello.bas](hello.bas) Syntax and behavior verified |
-| `.cls` | [hello.cls](variants/cls-699ea095/hello.cls) created; verification pending |
-| `.frm` | artefatto da generare Un UserForm VBA esportato normalmente richiede il corrispondente stream binario .frx/OleObjectBlob generato da Office. Non viene inventato quel payload. |
+| `.cls` | [hello.cls](variants/cls-699ea095/hello.cls) Syntax and behavior verified
+| `.frm` | [HelloForm.frm](variants/frm-f409e81b/HelloForm.frm) Syntax and behavior verified
 | `.vba` | [hello.vba](variants/vba-e8141d49/hello.vba) created; verification pending |
 
 </details>
