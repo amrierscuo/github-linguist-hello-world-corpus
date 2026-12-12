@@ -968,7 +968,7 @@ Copied aliases do not automatically inherit the original file's checks. Drafts a
 | #513 | [Ox](../examples/%23513%20Ox/README.md) | `.ox` | [hello.ox](../examples/%23513%20Ox/hello.ox), [hello.ox](../examples/%23513%20Ox/variants/oxh-134bfc42/hello.ox) | Pending | Pending | existing; The Ox runtime is unavailable. |
 | #513 | [Ox](../examples/%23513%20Ox/README.md) | `.oxh` | [hello.oxh](../examples/%23513%20Ox/variants/oxh-134bfc42/hello.oxh) | Pending | Pending | adapted; This variant has not been checked again with the original parser, compiler or runtime; the main source's verification does not carry over. |
 | #513 | [Ox](../examples/%23513%20Ox/README.md) | `.oxo` | To generate | Pending | Pending | blocked; A compiled Ox object requires the original compiler for the target version. No binary or renamed .ox source was produced. |
-| #514 | [Oxygene](../examples/%23514%20Oxygene/README.md) | `.oxygene` | [Hello.oxygene](../examples/%23514%20Oxygene/Hello.oxygene) | Pending | Pending | existing; The RemObjects Elements compiler and build project are not set up. |
+| #514 | [Oxygene](../examples/%23514%20Oxygene/README.md) | `.oxygene` | [Hello.oxygene](../examples/%23514%20Oxygene/Hello.oxygene) | Yes | Yes | existing; Evidence recorded |
 | #515 | [Oz](../examples/%23515%20Oz/README.md) | `.oz` | [hello.oz](../examples/%23515%20Oz/hello.oz) | Yes | Yes | existing; Evidence recorded |
 | #516 | [P4](../examples/%23516%20P4/README.md) | `.p4` | [hello.p4](../examples/%23516%20P4/hello.p4) | Yes | Yes | existing; Evidence recorded |
 | #517 | [PDDL](../examples/%23517%20PDDL/README.md) | `.pddl` | [hello.pddl](../examples/%23517%20PDDL/hello.pddl), [problem.pddl](../examples/%23517%20PDDL/problem.pddl) | Yes | Yes | existing; Evidence recorded |

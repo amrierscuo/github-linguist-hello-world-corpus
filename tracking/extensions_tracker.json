@@ -27694,25 +27694,28 @@
       ],
       "creation_status": "existing",
       "artifact_created": true,
-      "syntax_verified": false,
-      "semantic_verified": false,
-      "verification_log": null,
-      "verified_artifact_sha256": {},
+      "syntax_verified": true,
+      "semantic_verified": true,
+      "verification_log": "examples/#514 Oxygene/verification/native_20261212_elements_main.json",
+      "verified_artifact_sha256": {
+        "examples/#514 Oxygene/Hello.oxygene": "41325a79921f9345dff3ba21fb55f3ff84d1c6e7dd9c3eecba30d234a9176db9",
+        "examples/#514 Oxygene/Hello.pas": "68265e978656540462e97011183ea43589fb28df8db9319e6eb5a5d29e1b444b"
+      },
       "based_on": null,
       "documentation": "examples/#514 Oxygene/README.md",
-      "supporting_files": [],
-      "validation_command": "ebuild Hello.elements",
-      "expected_result": "programma .NET stampa Hello, World!.",
+      "supporting_files": [
+        "examples/#514 Oxygene/Hello.pas"
+      ],
+      "validation_command": "ebuild Hello.oxygene && Bin\\Release\\Hello.exe",
+      "expected_result": "Hello, World!",
       "sources": [
         {
           "title": "Oxygene language",
           "url": "https://docs.elementscompiler.com/Oxygene/"
         }
       ],
-      "blockers": [
-        "RemObjects Elements compiler e progetto di build non predisposti."
-      ],
-      "notes": "Per completare la build occorre anche un progetto Elements coerente con il compiler disponibile."
+      "blockers": [],
+      "notes": "Elements treats .oxygene as an Oxygene project file, as does the Linguist sample, so Hello.oxygene is now the MSBuild project and the unchanged Oxygene source moved to Hello.pas. RemObjects Elements 14.0 built the project for .NET 10 with no errors. Hello.exe and dotnet Hello.dll each printed exactly Hello, World! followed by CRLF and exited with code 0. A copy with missing semicolons was rejected with semicolon (;) expected."
     },
     {
       "language_ordinal": 515,

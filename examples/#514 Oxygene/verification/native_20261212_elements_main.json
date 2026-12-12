@@ -1,0 +1,64 @@
+{
+  "schema_version": 1,
+  "ordinal": 514,
+  "language": "Oxygene",
+  "timestamp_utc": "2026-12-12T16:16:56Z",
+  "platform": "Windows-11-10.0.26300-AMD64 (Windows 11 Home)",
+  "syntax_verified": true,
+  "semantic_verified": true,
+  "toolchain": "RemObjects Elements 14.0.0.3165 (EBuild and the Oxygene compiler, 30-day trial) targeting .NET 10.0.14",
+  "toolchain_detail": {
+    "installer": "RemObjects Elements with Water - 14.0.0.3165.exe from the trial link RemObjects e-mailed to the repository owner (Stable channel)",
+    "installer_sha256": "4be2a1a491a93e60b4016b08ea2b2bb2aef49ceace16ab975141902dbb924a5c",
+    "installer_size_bytes": 865514585,
+    "signature_note": "Neither the installer nor EBuild.exe or the compiler DLLs carry an Authenticode signature.",
+    "ebuild_exe_sha256": "11a52e4c5f4a51ad000bae6dd827276c64afff5ba6779c0b72b561e158db5cd3",
+    "compiler_dll_sha256": {
+      "RemObjects.Elements.dll": "26decadc9dbcb773418b49a10419b9e6a3ebf754fc7a8d13d9e1d42a3bd9b14f"
+    },
+    "runtime": "Microsoft.NETCore.App 10.0.14 (installed by the Elements setup)",
+    "linguist_reference": "github-linguist samples/Oxygene/Loops.oxygene is an MSBuild project file"
+  },
+  "artifact_sha256": {
+    "examples/#514 Oxygene/Hello.oxygene": "41325a79921f9345dff3ba21fb55f3ff84d1c6e7dd9c3eecba30d234a9176db9",
+    "examples/#514 Oxygene/Hello.pas": "68265e978656540462e97011183ea43589fb28df8db9319e6eb5a5d29e1b444b"
+  },
+  "commands": [
+    {
+      "command": "ebuild Hello.oxygene",
+      "exit_code": 0,
+      "result": "Solution 'Hello' built successfully."
+    },
+    {
+      "command": "Bin\\Release\\Hello.exe",
+      "exit_code": 0,
+      "stdout": "Hello, World!\r\n"
+    },
+    {
+      "command": "dotnet Bin\\Release\\Hello.dll",
+      "exit_code": 0,
+      "stdout": "Hello, World!\r\n"
+    }
+  ],
+  "built_output_sha256": {
+    "Hello.dll": "c8caeca82af9be3a740d5eb484de0dba9034250aabd67b468911ed3839361947",
+    "Hello.exe": "215afd64b6960359a2a6111adb590314ecb63f5fcb6f7a40cec850c540db2a26"
+  },
+  "negative_check": {
+    "change": "removed the semicolons after Console.WriteLine(...) and the method's end",
+    "exit_code": 1,
+    "output": [
+      "E: semicolon (;) expected, got \"end\" [<negative copy>\\Hello.pas (13)]",
+      "E: \"end.\" or implementation section members (types or methods) expected [<negative copy>\\Hello.pas (14)]",
+      "E: \"end\" expected, got end of file [<negative copy>\\Hello.pas (14)]",
+      "   Project 'Hello' failed to build.",
+      "   Solution 'Hello' failed to build project 'Hello'."
+    ]
+  },
+  "reproduction_command": "ebuild Hello.oxygene && Bin\\Release\\Hello.exe",
+  "semantic_scope": "Elements treats .oxygene as an Oxygene project file, as does the Linguist sample, so Hello.oxygene is now the MSBuild project and the unchanged Oxygene source moved to Hello.pas. RemObjects Elements 14.0 built the project for .NET 10 with no errors. Hello.exe and dotnet Hello.dll each printed exactly Hello, World! followed by CRLF and exited with code 0. A copy with missing semicolons was rejected with semicolon (;) expected.",
+  "previous_verification_log": null,
+  "constraint_note": "Run on 2026-12-12 with the repository owner's explicit approval to request the trial with their e-mail and to install Elements (UAC accepted by the owner).",
+  "cleanup": "Elements, the .NET 10 runtime it installed if unused elsewhere, build outputs and the installer were removed after the check.",
+  "path_normalization": "User profile paths are replaced by placeholders."
+}
