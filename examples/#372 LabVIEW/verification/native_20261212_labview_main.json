@@ -1,0 +1,70 @@
+{
+  "schema_version": 1,
+  "ordinal": 372,
+  "language": "LabVIEW",
+  "timestamp_utc": "2026-12-12T17:09:17Z",
+  "platform": "Windows-11-10.0.26300-AMD64 (Windows 11 Home)",
+  "syntax_verified": true,
+  "semantic_verified": true,
+  "toolchain": "NI LabVIEW 2026 Q3 Community Edition 26.3.3f3 (64-bit), driven through its ActiveX server",
+  "toolchain_detail": {
+    "installer": "ni-labview-2026-community_26.3.3_offline.iso downloaded by the repository owner from ni.com with their NI account",
+    "iso_sha256": "3ba826f827d4aea0d7eeb9806fdc4810c41c344add3a16cd6fa609df298c5086",
+    "installer_signature": "Install.exe Authenticode Valid, National Instruments Corporation",
+    "labview_exe_signature": "LabVIEW.exe 26.3.3f3 Authenticode Valid, National Instruments Corporation",
+    "license": "LabVIEW Community Edition, identity-based activation with the owner's NI account (non-commercial use)",
+    "automation": "Python pywin32 win32com.client.Dispatch('LabVIEW.Application')"
+  },
+  "artifact_sha256": {
+    "examples/#372 LabVIEW/Hello.vi": "309999236735fe3e82a3c65ca50712fcda434e203ed6860f2d270e4e9fa208f2",
+    "examples/#372 LabVIEW/Hello.lvproj": "b851e6c7e97a1b6e651023f65ea373788b20e19745f7c19675cc51bde5dd0018",
+    "examples/#372 LabVIEW/Hello.lvlib": "cb69aea89434a1c054d14d101bd3acf43942ef935a487be470b9e7e415698e83",
+    "examples/#372 LabVIEW/Hello.lvclass": "de2b990ce057017bcc9f4176e02ab59c21d0285a44feb20b3cd3d7e4bbb9a535"
+  },
+  "checks": [
+    {
+      "step": "Run Hello.vi after clearing the indicator",
+      "result": {
+        "labview": "26.3.3f3",
+        "vi": "Hello.vi",
+        "exec_state_after": 1,
+        "indicator_reset_to": "",
+        "indicator_after_run": "Hello, World!",
+        "match": true
+      }
+    },
+    {
+      "step": "Control: constant temporarily edited in memory to Hello World (not saved)",
+      "result": {
+        "labview": "26.3.3f3",
+        "vi": "Hello.vi",
+        "exec_state_after": 1,
+        "indicator_reset_to": "",
+        "indicator_after_run": "Hello World",
+        "match": false
+      }
+    },
+    {
+      "step": "Reopen the saved project and run Hello.vi again",
+      "result": {
+        "labview": "26.3.3f3",
+        "qualified_name": "Hello.vi",
+        "library": null,
+        "indicator_after_run": "Hello, World!",
+        "match": true
+      }
+    }
+  ],
+  "container_changes": [
+    "Relative URLs in Hello.lvproj and Hello.lvlib changed from 'Hello.x' to '../Hello.x', the form LabVIEW uses (paths are relative to the container file).",
+    "The project's direct Hello.vi item was removed; the VI is included through Hello.lvlib.",
+    "Hello.lvclass was recreated by LabVIEW because the XML template could not be saved.",
+    "Descriptions were translated to English; all four files were last written or loaded without warnings by LabVIEW 26.3.3f3."
+  ],
+  "reproduction_command": "Open Hello.lvproj in LabVIEW 2026 Q3 and run Hello.vi from Hello.lvlib; or via ActiveX: GetVIReference(Hello.vi), SetControlValue('String',''), Run, GetControlValue('String')",
+  "semantic_scope": "Hello.vi was created in LabVIEW 2026 Q3 Community Edition: a Hello, World! string constant wired to a string indicator named String. Through LabVIEW's ActiveX server the indicator was cleared, the VI was run, and the indicator then held exactly Hello, World!; a temporary in-memory edit to Hello World made the same check fail. Hello.lvproj and Hello.lvlib were opened and saved by LabVIEW after their relative URLs were corrected to ../, and the project loads with no warnings with Hello.vi owned by Hello.lvlib. LabVIEW could not save the original class template (memory or data structure corrupt), so Hello.lvclass was recreated in LabVIEW as an empty class that inherits from LabVIEW Object; it has no methods, so it has no behavior to verify.",
+  "previous_verification_log": null,
+  "constraint_note": "Run on 2026-12-12 with the repository owner's approval to install LabVIEW Community with their NI account and to drive the LabVIEW editor on their visible desktop.",
+  "cleanup": "LabVIEW, the NI support software it installed, the ISO and the work files were removed after the check unless the owner chose to keep them.",
+  "path_normalization": "No user paths are recorded."
+}

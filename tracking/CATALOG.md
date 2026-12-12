@@ -375,7 +375,7 @@ This table reports the main sample's status. Variant states are tracked separate
 | #369 | [LOLCODE](../examples/%23369%20LOLCODE/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
 | #370 | [LSL](../examples/%23370%20LSL/README.md) | Yes | Yes | Yes | 2/2 | Evidence recorded |
 | #371 | [LTspice Symbol](../examples/%23371%20LTspice%20Symbol/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
-| #372 | [LabVIEW](../examples/%23372%20LabVIEW/README.md) | Yes | Pending | Pending | 3/3 | Hello.vi must be created natively. References remain unresolved and the class container needs completion. The XML templates have not been verified in LabVIEW. |
+| #372 | [LabVIEW](../examples/%23372%20LabVIEW/README.md) | Yes | Yes | Yes | 3/3 | Evidence recorded |
 | #373 | [Lambdapi](../examples/%23373%20Lambdapi/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
 | #374 | [Langium](../examples/%23374%20Langium/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
 | #375 | [Lark](../examples/%23375%20Lark/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |

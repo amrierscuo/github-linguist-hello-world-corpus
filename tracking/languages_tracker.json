@@ -21762,37 +21762,42 @@
         "ace_mode": "xml"
       },
       "example": {
-        "semantic_goal": "Preparare i contenitori XML LabVIEW e completare il VI grafico che mostra il saluto.",
-        "validation_mode": "xml_container_template_pending_native_vi",
-        "toolchain": "LabVIEW; modelli XML di contenitore non aperti nell’IDE",
+        "semantic_goal": "Create Hello.vi in LabVIEW, show Hello, World! in a string indicator, and save the project, library and class containers in LabVIEW.",
+        "validation_mode": "native_ide_activex_run",
+        "toolchain": "NI LabVIEW 2026 Q3 Community Edition 26.3.3f3 (64-bit), driven through its ActiveX server",
         "files": [
-          "examples/#372 LabVIEW/Hello.lvclass",
-          "examples/#372 LabVIEW/Hello.lvlib",
+          "examples/#372 LabVIEW/Hello.vi",
           "examples/#372 LabVIEW/Hello.lvproj",
-          "examples/#372 LabVIEW/README.md"
+          "examples/#372 LabVIEW/Hello.lvlib",
+          "examples/#372 LabVIEW/Hello.lvclass",
+          "examples/#372 LabVIEW/README.md",
+          "examples/#372 LabVIEW/verification/native_20261212_labview_main.json"
         ],
         "build_command": null,
-        "run_or_check_command": "Aprire/ricreare Hello.lvproj in LabVIEW, creare Hello.vi seguendo il README, salvare i contenitori ed eseguire il VI.",
-        "expected_result": "Con il VI creato e i riferimenti risolti, l’indicatore stringa mostra Hello, World!.",
+        "run_or_check_command": "Open Hello.lvproj in LabVIEW 2026 Q3 and run Hello.vi from Hello.lvlib; or via ActiveX: GetVIReference(Hello.vi), SetControlValue('String',''), Run, GetControlValue('String')",
+        "expected_result": "The String indicator holds exactly Hello, World! after the VI runs.",
         "sources": [
           "https://github.com/ni/labview-memory-management-tools"
         ]
       },
       "tracking": {
         "implementation_status": "created",
-        "existence_verified": false,
+        "existence_verified": true,
         "artifact_created": true,
-        "syntax_verified": false,
-        "semantic_verified": false,
-        "verification_status": "blocked",
-        "verification_platform": null,
-        "verification_timestamp_utc": null,
-        "verification_log": null,
-        "blockers": [
-          "Hello.vi deve essere creato nativamente; riferimenti irrisolti e contenitore classe da completare.",
-          "Modelli XML non verificati con LabVIEW."
-        ],
-        "notes": "Modelli preliminari dei contenitori richiesti dall’utente, non un VI funzionante. I soli elementi XML non attestano validità LabVIEW."
+        "syntax_verified": true,
+        "semantic_verified": true,
+        "verification_status": "verified",
+        "verification_platform": "Windows-11-10.0.26300-AMD64 (Windows 11 Home)",
+        "verification_timestamp_utc": "2026-12-12T17:09:17Z",
+        "verification_log": "examples/#372 LabVIEW/verification/native_20261212_labview_main.json",
+        "blockers": [],
+        "notes": "Hello.vi was created in LabVIEW 2026 Q3 Community Edition: a Hello, World! string constant wired to a string indicator named String. Through LabVIEW's ActiveX server the indicator was cleared, the VI was run, and the indicator then held exactly Hello, World!; a temporary in-memory edit to Hello World made the same check fail. Hello.lvproj and Hello.lvlib were opened and saved by LabVIEW after their relative URLs were corrected to ../, and the project loads with no warnings with Hello.vi owned by Hello.lvlib. LabVIEW could not save the original class template (memory or data structure corrupt), so Hello.lvclass was recreated in LabVIEW as an empty class that inherits from LabVIEW Object; it has no methods, so it has no behavior to verify.",
+        "verified_artifact_sha256": {
+          "examples/#372 LabVIEW/Hello.vi": "309999236735fe3e82a3c65ca50712fcda434e203ed6860f2d270e4e9fa208f2",
+          "examples/#372 LabVIEW/Hello.lvproj": "b851e6c7e97a1b6e651023f65ea373788b20e19745f7c19675cc51bde5dd0018",
+          "examples/#372 LabVIEW/Hello.lvlib": "cb69aea89434a1c054d14d101bd3acf43942ef935a487be470b9e7e415698e83",
+          "examples/#372 LabVIEW/Hello.lvclass": "de2b990ce057017bcc9f4176e02ab59c21d0285a44feb20b3cd3d7e4bbb9a535"
+        }
       }
     },
     {

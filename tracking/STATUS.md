@@ -3,8 +3,8 @@
 | Coverage | Status |
 | --- | ---: |
 | Canonical entries with artifacts or drafts | 836 / 836 |
-| Entries with syntax verified for the main sample | 827 / 836 |
-| Entries with semantics verified for the main sample | 827 / 836 |
+| Entries with syntax verified for the main sample | 828 / 836 |
+| Entries with semantics verified for the main sample | 828 / 836 |
 | Language and extension pairs with files | 1738 / 1749 |
 | Distinct extensions with primary artifacts | 1480 / 1489 |
 | Pairs still missing an artifact | 11 |
@@ -14,10 +14,9 @@ Extensions are not 836 additional languages, and verifying a language sample doe
 
 [Verse](../examples/%23750%20Verse/README.md) was previously closed by documentary evidence and now has a direct UEFN and Fortnite run. The [progress tracker](progress.json) records the current resolved total.
 
-## Five cases with preliminary artifacts
+## Four cases with preliminary artifacts
 
 - MiniD and Charity: the snippets supplied by the user are preserved as drafts. Their grammar and runtime have not been validated. Charity is not marked as a working program.
-- LabVIEW: XML templates for `.lvproj`, `.lvclass` and `.lvlib`. The graphical VI is missing and must be created in the IDE.
 - JetBrains MPS: an adapted official JetBrains sample with a model, language and solution. MPS generation and execution are pending. The Apache-2.0 license is preserved.
 - Altium Designer: altiumts0.0.89 accepted four original ASCII files in a round trip with content assertions. Importing and reopening them in Altium and generating Gerber output remain pending.
 
