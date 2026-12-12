@@ -93,7 +93,7 @@ Copied aliases do not automatically inherit the original file's checks. Drafts a
 | #048 | [Awk](../examples/%23048%20Awk/README.md) | `.nawk` | [hello.nawk](../examples/%23048%20Awk/variants/ext-nawk-2e6e61776b/hello.nawk) | Yes | Yes | alias; Evidence recorded |
 | #049 | [B](../examples/%23049%20B/README.md) | `.b` | [hello.b](../examples/%23049%20B/hello.b) | Yes | Yes | existing; Evidence recorded |
 | #050 | [B (Formal Method)](../examples/%23050%20B%20%28Formal%20Method%29/README.md) | `.mch` | [HelloWorld.mch](../examples/%23050%20B%20%28Formal%20Method%29/HelloWorld.mch) | Yes | Yes | existing; Evidence recorded |
-| #051 | [B4X](../examples/%23051%20B4X/README.md) | `.bas` | [Main.bas](../examples/%23051%20B4X/Main.bas) | Pending | Pending | existing; B4J.exe toolchain not installed or not available in this isolated verification environment. |
+| #051 | [B4X](../examples/%23051%20B4X/README.md) | `.bas` | [Main.bas](../examples/%23051%20B4X/Main.bas) | Yes | Yes | existing; Evidence recorded |
 | #052 | [BAML](../examples/%23052%20BAML/README.md) | `.baml` | [generators.baml](../examples/%23052%20BAML/baml_src/generators.baml), [hello.baml](../examples/%23052%20BAML/baml_src/hello.baml) | Yes | Yes | existing; Evidence recorded |
 | #053 | [BASIC](../examples/%23053%20BASIC/README.md) | `.bas` | [hello.bas](../examples/%23053%20BASIC/hello.bas) | Yes | Yes | existing; Evidence recorded |
 | #054 | [BBCode](../examples/%23054%20BBCode/README.md) | `.bbcode` | [hello.bbcode](../examples/%23054%20BBCode/hello.bbcode) | Yes | Yes | existing; Evidence recorded |
@@ -125,7 +125,7 @@ Copied aliases do not automatically inherit the original file's checks. Drafts a
 | #072 | [Blueprint](../examples/%23072%20Blueprint/README.md) | `.blp` | [hello.blp](../examples/%23072%20Blueprint/hello.blp) | Yes | Yes | existing; Evidence recorded |
 | #073 | [Bluespec](../examples/%23073%20Bluespec/README.md) | `.bsv` | [Hello.bsv](../examples/%23073%20Bluespec/Hello.bsv) | Yes | Yes | existing; Evidence recorded |
 | #074 | [Bluespec BH](../examples/%23074%20Bluespec%20BH/README.md) | `.bs` | [Hello.bs](../examples/%23074%20Bluespec%20BH/Hello.bs) | Yes | Yes | existing; Evidence recorded |
-| #075 | [Boo](../examples/%23075%20Boo/README.md) | `.boo` | [hello.boo](../examples/%23075%20Boo/hello.boo) | Pending | Pending | existing; Boo/booi and its compatible runtime are unavailable; no Boo compiler was run. |
+| #075 | [Boo](../examples/%23075%20Boo/README.md) | `.boo` | [hello.boo](../examples/%23075%20Boo/hello.boo) | Yes | Yes | existing; Evidence recorded |
 | #076 | [Boogie](../examples/%23076%20Boogie/README.md) | `.bpl` | [hello.bpl](../examples/%23076%20Boogie/hello.bpl) | Yes | Yes | existing; Evidence recorded |
 | #077 | [Brainfuck](../examples/%23077%20Brainfuck/README.md) | `.b` | [hello.b](../examples/%23077%20Brainfuck/variants/ext-b-2e62/hello.b) | Pending | Pending | alias; This variant has not yet been checked with the specified native toolchain. |
 | #077 | [Brainfuck](../examples/%23077%20Brainfuck/README.md) | `.bf` | [hello.bf](../examples/%23077%20Brainfuck/hello.bf) | Yes | Yes | existing; Evidence recorded |
@@ -894,7 +894,7 @@ Copied aliases do not automatically inherit the original file's checks. Drafts a
 | #462 | [Nasal](../examples/%23462%20Nasal/README.md) | `.nas` | [hello.nas](../examples/%23462%20Nasal/hello.nas) | Yes | Yes | existing; Evidence recorded |
 | #463 | [Nearley](../examples/%23463%20Nearley/README.md) | `.ne` | [hello.ne](../examples/%23463%20Nearley/hello.ne) | Yes | Yes | existing; Evidence recorded |
 | #463 | [Nearley](../examples/%23463%20Nearley/README.md) | `.nearley` | [hello.nearley](../examples/%23463%20Nearley/variants/nearley-659604fb/hello.nearley) | Yes | Yes | alias; Evidence recorded |
-| #464 | [Nemerle](../examples/%23464%20Nemerle/README.md) | `.n` | [Hello.n](../examples/%23464%20Nemerle/Hello.n) | Pending | Pending | existing; The Nemerle compiler is not set up. |
+| #464 | [Nemerle](../examples/%23464%20Nemerle/README.md) | `.n` | [Hello.n](../examples/%23464%20Nemerle/Hello.n) | Yes | Yes | existing; Evidence recorded |
 | #465 | [NetLinx](../examples/%23465%20NetLinx/README.md) | `.axs` | [hello.axs](../examples/%23465%20NetLinx/hello.axs), [driver.axs](../examples/%23465%20NetLinx/variants/axi-f70cf351/driver.axs) | Pending | Pending | existing; The AMX compiler and runtime are not set up; no controller or device was connected. |
 | #465 | [NetLinx](../examples/%23465%20NetLinx/README.md) | `.axi` | [hello.axi](../examples/%23465%20NetLinx/variants/axi-f70cf351/hello.axi) | Pending | Pending | adapted; This variant has not been checked again with the original parser, compiler or runtime; the main source's verification does not carry over. |
 | #466 | [NetLinx+ERB](../examples/%23466%20NetLinx%2BERB/README.md) | `.axs.erb` | [hello.axs.erb](../examples/%23466%20NetLinx%2BERB/hello.axs.erb) | Yes | Yes | existing; Evidence recorded |
@@ -1124,7 +1124,7 @@ Copied aliases do not automatically inherit the original file's checks. Drafts a
 | #582 | [R](../examples/%23582%20R/README.md) | `.rhistory` | [hello.rhistory](../examples/%23582%20R/variants/rhistory-375f1003/hello.rhistory) | Pending | Pending | alias; The original parser, compiler or host has not yet checked this variant. |
 | #582 | [R](../examples/%23582%20R/README.md) | `.rsx` | [hello.rsx](../examples/%23582%20R/variants/rsx-7f28a360/hello.rsx) | Pending | Pending | adapted; The original parser, compiler or host has not yet checked this variant. |
 | #583 | [RAML](../examples/%23583%20RAML/README.md) | `.raml` | [hello.raml](../examples/%23583%20RAML/hello.raml) | Yes | Yes | existing; Evidence recorded |
-| #584 | [RAScript](../examples/%23584%20RAScript/README.md) | `.rascript` | [hello.rascript](../examples/%23584%20RAScript/hello.rascript) | Pending | Pending | existing; The RATools compiler is not configured. |
+| #584 | [RAScript](../examples/%23584%20RAScript/README.md) | `.rascript` | [hello.rascript](../examples/%23584%20RAScript/hello.rascript) | Yes | Yes | existing; Evidence recorded |
 | #585 | [RBS](../examples/%23585%20RBS/README.md) | `.rbs` | [hello.rbs](../examples/%23585%20RBS/hello.rbs) | Yes | Yes | existing; Evidence recorded |
 | #586 | [RDoc](../examples/%23586%20RDoc/README.md) | `.rdoc` | [hello.rdoc](../examples/%23586%20RDoc/hello.rdoc) | Yes | Yes | existing; Evidence recorded |
 | #587 | [REALbasic](../examples/%23587%20REALbasic/README.md) | `.rbbas` | [Greeting.rbbas](../examples/%23587%20REALbasic/Greeting.rbbas) | Yes | Yes | existing; Evidence recorded |
@@ -1466,8 +1466,8 @@ Copied aliases do not automatically inherit the original file's checks. Drafts a
 | #734 | [Unity3D Asset](../examples/%23734%20Unity3D%20Asset/README.md) | `.unity` | [hello.unity](../examples/%23734%20Unity3D%20Asset/hello.unity) | Yes | Yes | existing; Evidence recorded |
 | #735 | [Unix Assembly](../examples/%23735%20Unix%20Assembly/README.md) | `.s` | [hello.s](../examples/%23735%20Unix%20Assembly/hello.s) | Yes | Yes | existing; Evidence recorded |
 | #735 | [Unix Assembly](../examples/%23735%20Unix%20Assembly/README.md) | `.ms` | [hello.ms](../examples/%23735%20Unix%20Assembly/variants/ms-5138d9ae/hello.ms) | Pending | Pending | alias; The original parser, compiler or host has not yet checked this variant. |
-| #736 | [Uno](../examples/%23736%20Uno/README.md) | `.uno` | [Hello.uno](../examples/%23736%20Uno/Hello.uno) | Pending | Pending | existing; The Uno/Fuse compiler and backend are not set up. |
-| #737 | [UnrealScript](../examples/%23737%20UnrealScript/README.md) | `.uc` | [Hello.uc](../examples/%23737%20UnrealScript/Hello.uc) | Pending | Pending | existing; The UDK and UnrealScript compiler and the runtime map are unavailable. |
+| #736 | [Uno](../examples/%23736%20Uno/README.md) | `.uno` | [Hello.uno](../examples/%23736%20Uno/Hello.uno) | Yes | Yes | existing; Evidence recorded |
+| #737 | [UnrealScript](../examples/%23737%20UnrealScript/README.md) | `.uc` | [Hello.uc](../examples/%23737%20UnrealScript/Hello.uc) | Yes | Yes | existing; Evidence recorded |
 | #738 | [Untyped Plutus Core](../examples/%23738%20Untyped%20Plutus%20Core/README.md) | `.uplc` | [hello.uplc](../examples/%23738%20Untyped%20Plutus%20Core/hello.uplc) | Yes | Yes | existing; Evidence recorded |
 | #739 | [UrWeb](../examples/%23739%20UrWeb/README.md) | `.ur` | [hello.ur](../examples/%23739%20UrWeb/hello.ur), [hello.ur](../examples/%23739%20UrWeb/variants/urs-27e086e7/hello.ur) | Pending | Pending | existing; The UrWeb compiler, runtime and native dependencies are not set up. |
 | #739 | [UrWeb](../examples/%23739%20UrWeb/README.md) | `.urs` | [hello.urs](../examples/%23739%20UrWeb/variants/urs-27e086e7/hello.urs) | Pending | Pending | adapted; The original parser, compiler or host has not yet checked this variant. |

@@ -1,5 +1,16 @@
 # #464 Nemerle
 
+## Verified on December 12, 2026
+
+The Nemerle compiler ncc 1.2.0.547 compiled the original Hello.n into Hello.exe with exit code 0. Running Hello.exe on .NET Framework 4.8.1 printed the exact line Hello, World! and exited with code 0. A copy with an incomplete definition was rejected with a parse error.
+
+Run `ncc.exe -no-color -out:Hello.exe Hello.n && Hello.exe`.
+
+[Commands, toolchain, output and SHA-256](verification/native_20261212_net_main.json).
+
+<details>
+<summary>Earlier instructions and evidence</summary>
+
 Canonical entry and order from reference/languages.yml. The source and fixtures are original.
 
 ## Goal
@@ -43,4 +54,6 @@ Verification of the main sample and each variant is recorded separately.
 
 | Extension | File / status |
 | --- | --- |
-| `.n` | [Hello.n](Hello.n) created; verification pending |
+| `.n` | [Hello.n](Hello.n) Syntax and behavior verified
+
+</details>

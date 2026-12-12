@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "ordinal": 737,
+  "language": "UnrealScript",
+  "timestamp_utc": "2026-12-12T14:08:44+00:00",
+  "platform": "Windows-11-10.0.26300-AMD64 (Windows 11 Home)",
+  "syntax_verified": true,
+  "semantic_verified": true,
+  "toolchain": "Unreal Development Kit February 2015 (UE3 Version 12791), Win64",
+  "toolchain_detail": {
+    "ordinal": 737,
+    "tool": "Unreal Development Kit February 2015 (UE3 Version 12791), UDK.com make / server",
+    "toolchain_url": "https://archive.org/download/udk3install-2015-02_202203/UDKInstall-2015-02.exe",
+    "toolchain_sha256": "cd80b4ebb5ffabedfd9dd2c673ed05ecde529aa54fbff37d384bdf6f2a9b36ce",
+    "toolchain_sha1": "71f79806a4f6dab673ba85b540ea12629b8bc41e",
+    "authenticode": "Valid; signer CN=Epic Games Inc., Raleigh, NC; Symantec timestamp. Payload extracted with 7-Zip without running the installer.",
+    "udk_exe_sha256": "cf9c7315f1e63ae2eeef497697c102bef832601ad767aa40d5bdae5f74921589",
+    "runtime": "Win64 UDK.exe (mixed-mode, CLR v4.0.30319) on .NET Framework 4.8.1",
+    "fixtures": {
+      "Development/Src/CorpusHello/Classes/CorpusHelloGame.uc": "class CorpusHelloGame extends GameInfo;\n\nevent PostBeginPlay()\n{\n    Super.PostBeginPlay();\n    Spawn(class'Hello');\n    SetTimer(3.0, false, 'QuitProof');\n}\n\nfunction QuitProof()\n{\n    ConsoleCommand(\"exit\");\n}\n",
+      "UDKGame/Config/DefaultEngine.ini addition": "+EditPackages=CorpusHello under [UnrealEd.EditorEngine]"
+    },
+    "commands": [
+      {
+        "command": "Binaries\\Win64\\UDK.com make -unattended -nopause",
+        "exit": 0,
+        "stdout_tail": "--------------------CorpusHello - Release--------------------\nAnalyzing...\nScripts successfully compiled - saving package '...\\UDKGame\\Script\\CorpusHello.u'\n\nSuccess - 0 error(s), 0 warning(s)"
+      },
+      {
+        "command": "Binaries\\Win64\\UDK.com server \"ExampleMap?game=CorpusHello.CorpusHelloGame\" -unattended -nopause -log=corpusrun.log",
+        "exit": 0,
+        "log_excerpt": "Log: Game class is 'CorpusHelloGame'\nScriptLog: Hello, World!\nLog: Closing by request\nLog: appRequestExit(0)\nSuccess - 0 error(s), 2 warning(s)",
+        "warnings_note": "The two warnings and the ScriptWarnings come from the stock ExampleMap/UTGame vehicle factories, not from the corpus package."
+      }
+    ],
+    "corpushello_u_sha256": "4ea2040dba161cb6d652c26cf97600dc8e145dd3fae78a374ac06526aacfe086",
+    "ts": "2026-12-12T14:08:44+00:00",
+    "negative": "Hello.uc copy without ';' after Super.PostBeginPlay() -> \"Error, Missing ';' before 'LogInternal'\", make exit 1; original restored and rebuilt with 0 errors"
+  },
+  "artifact_sha256": {
+    "examples/#737 UnrealScript/Hello.uc": "ae5e2dff58785289a37d0f4299d0acb7d508d5dce7879a4bd05923caad659f97"
+  },
+  "reproduction_command": "UDK.com make -unattended -nopause && UDK.com server \"ExampleMap?game=CorpusHello.CorpusHelloGame\" -unattended -nopause",
+  "semantic_scope": "UDK February 2015 compiled the original Hello.uc in a CorpusHello package with 0 errors and 0 warnings. A dedicated server loaded ExampleMap with a test GameInfo that spawned the Hello actor; its PostBeginPlay wrote the exact line ScriptLog: Hello, World! and the engine exited with code 0. A copy without the semicolon after Super.PostBeginPlay() was rejected with a compile error.",
+  "previous_verification_log": null,
+  "constraint_note": "Run with the repository owner's explicit permission to use an isolated .NET runtime for this entry on 2026-12-12; no desktop window was shown.",
+  "cleanup": "Toolchains, runtimes, temporary projects and outputs were deleted after the check.",
+  "path_normalization": "Source hashes refer to the repository file listed in artifact_sha256."
+}

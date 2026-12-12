@@ -2893,14 +2893,15 @@
       "example": {
         "semantic_goal": "Stampare Hello, World! nel log di una applicazione console non-UI B4J, variante della famiglia B4X.",
         "validation_mode": "native_ide_compile_run",
-        "toolchain": "B4J.exe — non disponibile / non verificata",
+        "toolchain": "B4J 10.70 B4JBuilder with Microsoft OpenJDK 21.0.12.1",
         "files": [
           "examples/#051 B4X/Main.bas",
           "examples/#051 B4X/README.md",
-          "examples/#051 B4X/verification/native.json"
+          "examples/#051 B4X/verification/native.json",
+          "examples/#051 B4X/verification/native_20261212_net_main.json"
         ],
         "build_command": "B4J IDE: compilare il progetto non-UI in Release",
-        "run_or_check_command": "B4J IDE: File > New > Non-UI Project; sostituire il modulo Main con Main.bas; Run in Release; controllare il log.",
+        "run_or_check_command": "B4JBuilder.exe -Task=Build -Project=Hello.b4j && java -jar Objects/Hello.jar",
         "expected_result": "Build riuscita e una riga Hello, World! nel log della applicazione.",
         "sources": [
           "https://www.b4x.com/guides/B4XGettingStarted.html",
@@ -2911,16 +2912,17 @@
         "implementation_status": "created",
         "existence_verified": true,
         "artifact_created": true,
-        "syntax_verified": false,
-        "semantic_verified": false,
-        "verification_status": "blocked",
-        "verification_platform": "Windows x64",
-        "verification_timestamp_utc": "2026-10-08T11:29:36.748546+00:00",
-        "verification_log": "examples/#051 B4X/verification/native.json",
-        "blockers": [
-          "B4J.exe toolchain not installed or not available in this isolated verification environment."
-        ],
-        "notes": "Usa AppStart(Args() As String) per B4J console e Log per il saluto. B4J non è presente e il modulo non è stato compilato. Non è dichiarato un progetto B4A/B4i completo."
+        "syntax_verified": true,
+        "semantic_verified": true,
+        "verification_status": "verified",
+        "verification_platform": "Windows-11-10.0.26300-AMD64 (Windows 11 Home)",
+        "verification_timestamp_utc": "2026-12-12T13:50:14+00:00",
+        "verification_log": "examples/#051 B4X/verification/native_20261212_net_main.json",
+        "blockers": [],
+        "notes": "B4JBuilder 10.70 compiled a non-UI B4J project whose Main module is the original Main.bas, with exit code 0. Running Objects/Hello.jar on OpenJDK 21 printed the exact line Hello, World! and exited with code 0. A malformed project was rejected with a parsing error.",
+        "verified_artifact_sha256": {
+          "examples/#051 B4X/Main.bas": "0231388f1284e09b8997fe30f57e8411de2d951d7bc613d36a7bf6138e606696"
+        }
       }
     },
     {
@@ -4191,13 +4193,14 @@
       "example": {
         "semantic_goal": "Eseguire una concatenazione e print in Boo.",
         "validation_mode": "native_compile_run",
-        "toolchain": "Boo con booi e runtime .NET/Mono compatibile; versione effettiva da registrare",
+        "toolchain": "Boo 2.0.9.5 (booi) on .NET Framework 4.8.1",
         "files": [
           "examples/#075 Boo/README.md",
-          "examples/#075 Boo/hello.boo"
+          "examples/#075 Boo/hello.boo",
+          "examples/#075 Boo/verification/native_20261212_net_main.json"
         ],
         "build_command": null,
-        "run_or_check_command": "booi hello.boo",
+        "run_or_check_command": "booi.exe hello.boo",
         "expected_result": "stdout Hello, World! seguito da newline; exit 0.",
         "sources": [
           "https://github.com/boo-lang/boo",
@@ -4208,16 +4211,17 @@
         "implementation_status": "created",
         "existence_verified": true,
         "artifact_created": true,
-        "syntax_verified": false,
-        "semantic_verified": false,
-        "verification_status": "blocked",
-        "verification_platform": null,
-        "verification_timestamp_utc": null,
-        "verification_log": null,
-        "blockers": [
-          "Boo/booi e il suo runtime compatibile non disponibili; nessun compilatore Boo è stato eseguito."
-        ],
-        "notes": "Il sorgente usa la sintassi originale Boo e l’inferenza del tipo stringa. Non è convertito in Python; la verifica richiede booi autentico."
+        "syntax_verified": true,
+        "semantic_verified": true,
+        "verification_status": "verified",
+        "verification_platform": "Windows-11-10.0.26300-AMD64 (Windows 11 Home)",
+        "verification_timestamp_utc": "2026-12-12T13:42:45+00:00",
+        "verification_log": "examples/#075 Boo/verification/native_20261212_net_main.json",
+        "blockers": [],
+        "notes": "The Boo 2.0.9.5 interpreter booi compiled and ran the original hello.boo on .NET Framework 4.8.1. It printed the exact line Hello, World! and exited with code 0. A copy with an incomplete expression was rejected with BCE0043.",
+        "verified_artifact_sha256": {
+          "examples/#075 Boo/hello.boo": "ddbe41550a692f507a9b921b13bd9857d62e8b917117cfad20cee6772b15aefb"
+        }
       }
     },
     {
@@ -27006,13 +27010,14 @@
       "example": {
         "semantic_goal": "Compilare Nemerle e stampare Hello, World!.",
         "validation_mode": "native_compile_or_interpret",
-        "toolchain": "Compiler Nemerle/.NET originale; versione da registrare",
+        "toolchain": "Nemerle Compiler (ncc) 1.2.0.547 on .NET Framework 4.8.1",
         "files": [
           "examples/#464 Nemerle/Hello.n",
-          "examples/#464 Nemerle/README.md"
+          "examples/#464 Nemerle/README.md",
+          "examples/#464 Nemerle/verification/native_20261212_net_main.json"
         ],
         "build_command": "ncc -out:Hello.exe Hello.n",
-        "run_or_check_command": "Eseguire Hello.exe dopo compilazione.",
+        "run_or_check_command": "ncc.exe -no-color -out:Hello.exe Hello.n && Hello.exe",
         "expected_result": "Hello, World! seguito da newline; exit0.",
         "sources": [
           "https://github.com/rsdn/nemerle",
@@ -27023,16 +27028,17 @@
         "implementation_status": "created",
         "existence_verified": true,
         "artifact_created": true,
-        "syntax_verified": false,
-        "semantic_verified": false,
-        "verification_status": "blocked",
-        "verification_platform": null,
-        "verification_timestamp_utc": null,
-        "verification_log": null,
-        "blockers": [
-          "Compiler Nemerle non preparato."
-        ],
-        "notes": "module Hello espone Main():void; def definisce audience e Console.WriteLine effettua l’IO."
+        "syntax_verified": true,
+        "semantic_verified": true,
+        "verification_status": "verified",
+        "verification_platform": "Windows-11-10.0.26300-AMD64 (Windows 11 Home)",
+        "verification_timestamp_utc": "2026-12-12T13:44:24+00:00",
+        "verification_log": "examples/#464 Nemerle/verification/native_20261212_net_main.json",
+        "blockers": [],
+        "notes": "The Nemerle compiler ncc 1.2.0.547 compiled the original Hello.n into Hello.exe with exit code 0. Running Hello.exe on .NET Framework 4.8.1 printed the exact line Hello, World! and exited with code 0. A copy with an incomplete definition was rejected with a parse error.",
+        "verified_artifact_sha256": {
+          "examples/#464 Nemerle/Hello.n": "fe87b99acedf139baddb80a5996b4039b8510284a8635d943ca6bdad50dcc040"
+        }
       }
     },
     {
@@ -33940,12 +33946,13 @@
       "example": {
         "semantic_goal": "Compilare RAScript in una rich presence che visualizza il saluto.",
         "validation_mode": "compile_rich_presence",
-        "toolchain": "RATools RAScript interpreter/compiler",
+        "toolchain": "RATools 1.17.4 rascript-cli on .NET 10.0.16",
         "files": [
-          "examples/#584 RAScript/hello.rascript"
+          "examples/#584 RAScript/hello.rascript",
+          "examples/#584 RAScript/verification/native_20261212_net_main.json"
         ],
         "build_command": null,
-        "run_or_check_command": "Aprire hello.rascript in RATools e compilare il Rich Presence output.",
+        "run_or_check_command": "rascript-cli -v -i hello.rascript -o out",
         "expected_result": "output Rich Presence con Display: e Hello, World!.",
         "sources": [
           {
@@ -33962,16 +33969,17 @@
         "implementation_status": "created",
         "existence_verified": true,
         "artifact_created": true,
-        "syntax_verified": false,
-        "semantic_verified": false,
-        "verification_status": "blocked",
-        "verification_platform": null,
-        "verification_timestamp_utc": null,
-        "verification_log": null,
-        "blockers": [
-          "RATools compiler non configurato."
-        ],
-        "notes": "Rich presence è una stringa di stato di un gioco: non viene pubblicata o inviata a RetroAchievements."
+        "syntax_verified": true,
+        "semantic_verified": true,
+        "verification_status": "verified",
+        "verification_platform": "Windows-11-10.0.26300-AMD64 (Windows 11 Home)",
+        "verification_timestamp_utc": "2026-12-12T13:45:13+00:00",
+        "verification_log": "examples/#584 RAScript/verification/native_20261212_net_main.json",
+        "blockers": [],
+        "notes": "The official RATools 1.17.4 command-line compiler processed the original hello.rascript with exit code 0. It wrote the Rich Presence file 0-Rich.txt containing Display: followed by Hello, World!. A copy with a missing closing parenthesis was rejected with exit code 2.",
+        "verified_artifact_sha256": {
+          "examples/#584 RAScript/hello.rascript": "69f650b710eb13bf547bc804669de31a6c6f54e5ebda9f02a7a497a02930bddf"
+        }
       }
     },
     {
@@ -43013,13 +43021,14 @@
       "example": {
         "semantic_goal": "Costruire un’applicazione Uno e registrare il saluto dal costruttore.",
         "validation_mode": "native_tool_or_format_consumer",
-        "toolchain": "Fuse Uno compiler/runtime",
+        "toolchain": "Uno 2.9.3 (build 1387), dotnet target on .NET Framework 4.8.1",
         "files": [
           "examples/#736 Uno/Hello.uno",
-          "examples/#736 Uno/README.md"
+          "examples/#736 Uno/README.md",
+          "examples/#736 Uno/verification/native_20261212_net_main.json"
         ],
         "build_command": null,
-        "run_or_check_command": "Creare il progetto Uno con Hello.uno come Application; uno build per il target di prova e avviare.",
+        "run_or_check_command": "uno build dotnet --build-only Hello.unoproj && build\\dotnet\\debug\\Hello.exe",
         "expected_result": "Hello, World!",
         "sources": [
           "https://fuseopen.com/docs/uno/"
@@ -43029,16 +43038,17 @@
         "implementation_status": "created",
         "existence_verified": true,
         "artifact_created": true,
-        "syntax_verified": false,
-        "semantic_verified": false,
-        "verification_status": "blocked",
-        "verification_platform": null,
-        "verification_timestamp_utc": null,
-        "verification_log": null,
-        "blockers": [
-          "Uno/Fuse compiler e backend non predisposti."
-        ],
-        "notes": ""
+        "syntax_verified": true,
+        "semantic_verified": true,
+        "verification_status": "verified",
+        "verification_platform": "Windows-11-10.0.26300-AMD64 (Windows 11 Home)",
+        "verification_timestamp_utc": "2026-12-12T13:47:05+00:00",
+        "verification_log": "examples/#736 Uno/verification/native_20261212_net_main.json",
+        "blockers": [],
+        "notes": "Uno 2.9.3 built the original Hello.uno as the Application of a UnoCore project for the dotnet target with exit code 0. The program ran on a separate invisible Windows desktop and its constructor logged the exact line Hello, World!. The graphical application kept running and was stopped after 15 seconds. A copy with a missing semicolon was rejected with E0000.",
+        "verified_artifact_sha256": {
+          "examples/#736 Uno/Hello.uno": "c23ca56efb74a514aca90680ac6e6a400ba81c97032669517ff2258759dbba15"
+        }
       }
     },
     {
@@ -43061,13 +43071,14 @@
       "example": {
         "semantic_goal": "Compilare un Actor UnrealScript e registrarne il saluto all’avvio.",
         "validation_mode": "native_tool_or_format_consumer",
-        "toolchain": "Unreal Engine3/UDK UnrealScript compiler",
+        "toolchain": "Unreal Development Kit February 2015 (UE3 Version 12791), Win64",
         "files": [
           "examples/#737 UnrealScript/Hello.uc",
-          "examples/#737 UnrealScript/README.md"
+          "examples/#737 UnrealScript/README.md",
+          "examples/#737 UnrealScript/verification/native_20261212_net_main.json"
         ],
         "build_command": null,
-        "run_or_check_command": "Inserire Hello.uc nel pacchetto UDK di prova; UDK make; istanziare l’Actor nella mappa.",
+        "run_or_check_command": "UDK.com make -unattended -nopause && UDK.com server \"ExampleMap?game=CorpusHello.CorpusHelloGame\" -unattended -nopause",
         "expected_result": "Hello, World!",
         "sources": [
           "https://docs.unrealengine.com/udk/Three/UnrealScriptReference.html"
@@ -43077,16 +43088,17 @@
         "implementation_status": "created",
         "existence_verified": true,
         "artifact_created": true,
-        "syntax_verified": false,
-        "semantic_verified": false,
-        "verification_status": "blocked",
-        "verification_platform": null,
-        "verification_timestamp_utc": null,
-        "verification_log": null,
-        "blockers": [
-          "UDK/compiler UnrealScript e mappa runtime non disponibili."
-        ],
-        "notes": ""
+        "syntax_verified": true,
+        "semantic_verified": true,
+        "verification_status": "verified",
+        "verification_platform": "Windows-11-10.0.26300-AMD64 (Windows 11 Home)",
+        "verification_timestamp_utc": "2026-12-12T14:08:44+00:00",
+        "verification_log": "examples/#737 UnrealScript/verification/native_20261212_net_main.json",
+        "blockers": [],
+        "notes": "UDK February 2015 compiled the original Hello.uc in a CorpusHello package with 0 errors and 0 warnings. A dedicated server loaded ExampleMap with a test GameInfo that spawned the Hello actor; its PostBeginPlay wrote the exact line ScriptLog: Hello, World! and the engine exited with code 0. A copy without the semicolon after Super.PostBeginPlay() was rejected with a compile error.",
+        "verified_artifact_sha256": {
+          "examples/#737 UnrealScript/Hello.uc": "ae5e2dff58785289a37d0f4299d0acb7d508d5dce7879a4bd05923caad659f97"
+        }
       }
     },
     {

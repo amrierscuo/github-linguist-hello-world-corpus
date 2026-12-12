@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "ordinal": 584,
+  "language": "RAScript",
+  "timestamp_utc": "2026-12-12T13:45:13+00:00",
+  "platform": "Windows-11-10.0.26300-AMD64 (Windows 11 Home)",
+  "syntax_verified": true,
+  "semantic_verified": true,
+  "toolchain": "RATools 1.17.4 rascript-cli on .NET 10.0.16",
+  "toolchain_detail": {
+    "ordinal": 584,
+    "tool": "RATools 1.17.4 rascript-cli (Jamiras/RATools GitHub release v1.17.4)",
+    "toolchain_url": "https://github.com/Jamiras/RATools/releases/download/v1.17.4/RATools-v1.17.4.zip",
+    "toolchain_sha256": "46cb11ce77f7e044159d243443c45ec086fa4d1a830bde88f2dd773a4abec2bc",
+    "runtime": ".NET 10.0.16 runtime, per-user isolated install via signed dotnet-install.ps1 into a temporary per-user folder",
+    "command": "dotnet rascript-cli.dll -v -i hello.rascript -o out",
+    "exit": 0,
+    "stdout": "Read 50 bytes from hello.rascript\nOutput directory set to: out\nRead 3 lines from hello.rascript\nRead 0 achievements and 0 leaderboards from 0-User.txt\nWrote 0 achievements and 0 leaderboards to 0-User.txt\nWrote 25 bytes to 0-Rich.txt",
+    "output_file": "0-Rich.txt",
+    "output_content": "Display:\r\nHello, World!\r\n",
+    "output_sha256": "1cd97085cf78c2c431c118689971d36367ffcddaaa657b08877e21014e0a5a77",
+    "ts": "2026-12-12T13:45:13+00:00",
+    "negative": "missing closing parenthesis -> '2:23: error: No closing parenthesis found', exit 2"
+  },
+  "artifact_sha256": {
+    "examples/#584 RAScript/hello.rascript": "69f650b710eb13bf547bc804669de31a6c6f54e5ebda9f02a7a497a02930bddf"
+  },
+  "reproduction_command": "rascript-cli -v -i hello.rascript -o out",
+  "semantic_scope": "The official RATools 1.17.4 command-line compiler processed the original hello.rascript with exit code 0. It wrote the Rich Presence file 0-Rich.txt containing Display: followed by Hello, World!. A copy with a missing closing parenthesis was rejected with exit code 2.",
+  "previous_verification_log": null,
+  "constraint_note": "Run with the repository owner's explicit permission to use an isolated .NET runtime for this entry on 2026-12-12; no desktop window was shown.",
+  "cleanup": "Toolchains, runtimes, temporary projects and outputs were deleted after the check.",
+  "path_normalization": "Source hashes refer to the repository file listed in artifact_sha256."
+}

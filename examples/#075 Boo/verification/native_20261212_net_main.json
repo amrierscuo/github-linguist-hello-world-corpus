@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "ordinal": 75,
+  "language": "Boo",
+  "timestamp_utc": "2026-12-12T13:42:45+00:00",
+  "platform": "Windows-11-10.0.26300-AMD64 (Windows 11 Home)",
+  "syntax_verified": true,
+  "semantic_verified": true,
+  "toolchain": "Boo 2.0.9.5 (booi) on .NET Framework 4.8.1",
+  "toolchain_detail": {
+    "ordinal": 75,
+    "tool": "Boo 2.0.9.5 booi.exe (boo-lang/boo release 'unstable', boo-latest.zip)",
+    "toolchain_url": "https://github.com/boo-lang/boo/releases/download/unstable/boo-latest.zip",
+    "toolchain_sha256": "5f9530f4504449f3349abd7b779d3bb5b24f122f13a61564b64607ee3607b069",
+    "booi_sha256": "99289c9b7f1650a7831e371002ce64ce56357e3c244a5375209133342689fb2f",
+    "runtime": ".NET Framework 4.8.1 (Windows built-in, Release 533272)",
+    "command": "booi.exe hello.boo",
+    "exit": 0,
+    "stdout": "Hello, World!\r\n",
+    "stderr": "",
+    "ts": "2026-12-12T13:42:45+00:00",
+    "negative": "bad.boo 'print \"x\" +' -> BCE0043 Unexpected token, exit 127"
+  },
+  "artifact_sha256": {
+    "examples/#075 Boo/hello.boo": "ddbe41550a692f507a9b921b13bd9857d62e8b917117cfad20cee6772b15aefb"
+  },
+  "reproduction_command": "booi.exe hello.boo",
+  "semantic_scope": "The Boo 2.0.9.5 interpreter booi compiled and ran the original hello.boo on .NET Framework 4.8.1. It printed the exact line Hello, World! and exited with code 0. A copy with an incomplete expression was rejected with BCE0043.",
+  "previous_verification_log": null,
+  "constraint_note": "Run with the repository owner's explicit permission to use an isolated .NET runtime for this entry on 2026-12-12; no desktop window was shown.",
+  "cleanup": "Toolchains, runtimes, temporary projects and outputs were deleted after the check.",
+  "path_normalization": "Source hashes refer to the repository file listed in artifact_sha256."
+}

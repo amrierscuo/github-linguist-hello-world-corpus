@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "ordinal": 51,
+  "language": "B4X",
+  "timestamp_utc": "2026-12-12T13:50:14+00:00",
+  "platform": "Windows-11-10.0.26300-AMD64 (Windows 11 Home)",
+  "syntax_verified": true,
+  "semantic_verified": true,
+  "toolchain": "B4J 10.70 B4JBuilder with Microsoft OpenJDK 21.0.12.1",
+  "toolchain_detail": {
+    "ordinal": 51,
+    "tool": "B4J 10.70 B4JBuilder.exe (official installer https://www.b4x.com/b4j/files/B4J.exe)",
+    "toolchain_url": "https://www.b4x.com/b4j/files/B4J.exe",
+    "toolchain_sha256": "f2f551ce8be77005ac91e13eb083674c5d0fdda71bdf35e7b17247c47ec58477",
+    "authenticode": "Valid; ANYWHERE SOFTWARE LTD, Yodfat, IL",
+    "builder_sha256": "39824228b22c5000a0f8b45f1c6c815c8d32413b0b4eab306e3b36b163a1c2c0",
+    "runtime": ".NET Framework 4.8.1 for B4JBuilder; javac/java Microsoft OpenJDK 21.0.12.1",
+    "project_file": "Hello.b4j = header of the official 'Console (Non-UI).b4xtemplate' (attributes region replaced) + Main.bas verbatim",
+    "project_header": "﻿AppType=StandardJava\r\nBuild1=Default,b4j.corpus.hello\r\nGroup=Default Group\r\nLibrary1=jcore\r\nNumberOfFiles=0\r\nNumberOfLibraries=1\r\nNumberOfModules=0\r\nVersion=10.7\r\n@EndOfDesignText@\r\n",
+    "b4xV5.ini": "JavaBin=C:\\Program Files\\Microsoft\\jdk-21.0.12.101-hotspot\\bin",
+    "commands": [
+      {
+        "command": "B4JBuilder.exe -Task=Build -Project=Hello.b4j -ShowWarnings=True",
+        "exit": 0,
+        "stdout_tail": "Jar file created: ...\\Objects\\Hello.jar\nCompleted successfully: 0.89 seconds"
+      },
+      {
+        "command": "java -jar Objects/Hello.jar",
+        "exit": 0,
+        "stdout": "Hello, World!\r\n",
+        "stderr": ""
+      }
+    ],
+    "hello_jar_sha256": "d032104d93a3a900e318f139ebd1b48b76028fe33c5a4d5cf8038e853b46ce91",
+    "ts": "2026-12-12T13:50:14+00:00",
+    "negative": "project without Process_Globals and with 'Log(\"Hello, \" & )' -> 'Error parsing program', exit 1"
+  },
+  "artifact_sha256": {
+    "examples/#051 B4X/Main.bas": "0231388f1284e09b8997fe30f57e8411de2d951d7bc613d36a7bf6138e606696"
+  },
+  "reproduction_command": "B4JBuilder.exe -Task=Build -Project=Hello.b4j && java -jar Objects/Hello.jar",
+  "semantic_scope": "B4JBuilder 10.70 compiled a non-UI B4J project whose Main module is the original Main.bas, with exit code 0. Running Objects/Hello.jar on OpenJDK 21 printed the exact line Hello, World! and exited with code 0. A malformed project was rejected with a parsing error.",
+  "previous_verification_log": "examples/#051 B4X/verification/native.json",
+  "constraint_note": "Run with the repository owner's explicit permission to use an isolated .NET runtime for this entry on 2026-12-12; no desktop window was shown.",
+  "cleanup": "Toolchains, runtimes, temporary projects and outputs were deleted after the check.",
+  "path_normalization": "Source hashes refer to the repository file listed in artifact_sha256."
+}

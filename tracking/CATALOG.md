@@ -54,7 +54,7 @@ This table reports the main sample's status. Variant states are tracked separate
 | #048 | [Awk](../examples/%23048%20Awk/README.md) | Yes | Yes | Yes | 5/5 | Evidence recorded |
 | #049 | [B](../examples/%23049%20B/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
 | #050 | [B (Formal Method)](../examples/%23050%20B%20%28Formal%20Method%29/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
-| #051 | [B4X](../examples/%23051%20B4X/README.md) | Yes | Pending | Pending | 1/1 | B4J.exe toolchain not installed or not available in this isolated verification environment. |
+| #051 | [B4X](../examples/%23051%20B4X/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
 | #052 | [BAML](../examples/%23052%20BAML/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
 | #053 | [BASIC](../examples/%23053%20BASIC/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
 | #054 | [BBCode](../examples/%23054%20BBCode/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
@@ -78,7 +78,7 @@ This table reports the main sample's status. Variant states are tracked separate
 | #072 | [Blueprint](../examples/%23072%20Blueprint/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
 | #073 | [Bluespec](../examples/%23073%20Bluespec/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
 | #074 | [Bluespec BH](../examples/%23074%20Bluespec%20BH/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
-| #075 | [Boo](../examples/%23075%20Boo/README.md) | Yes | Pending | Pending | 1/1 | Boo/booi and its compatible runtime are unavailable; no Boo compiler was run. |
+| #075 | [Boo](../examples/%23075%20Boo/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
 | #076 | [Boogie](../examples/%23076%20Boogie/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
 | #077 | [Brainfuck](../examples/%23077%20Brainfuck/README.md) | Yes | Yes | Yes | 2/2 | Evidence recorded |
 | #078 | [BrighterScript](../examples/%23078%20BrighterScript/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
@@ -467,7 +467,7 @@ This table reports the main sample's status. Variant states are tracked separate
 | #461 | [NWScript](../examples/%23461%20NWScript/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
 | #462 | [Nasal](../examples/%23462%20Nasal/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
 | #463 | [Nearley](../examples/%23463%20Nearley/README.md) | Yes | Yes | Yes | 2/2 | Evidence recorded |
-| #464 | [Nemerle](../examples/%23464%20Nemerle/README.md) | Yes | Pending | Pending | 1/1 | The Nemerle compiler is not set up. |
+| #464 | [Nemerle](../examples/%23464%20Nemerle/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
 | #465 | [NetLinx](../examples/%23465%20NetLinx/README.md) | Yes | Pending | Pending | 2/2 | The AMX compiler and runtime are not set up; no controller or device was connected. |
 | #466 | [NetLinx+ERB](../examples/%23466%20NetLinx%2BERB/README.md) | Yes | Yes | Yes | 2/2 | Evidence recorded |
 | #467 | [NetLogo](../examples/%23467%20NetLogo/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
@@ -587,7 +587,7 @@ This table reports the main sample's status. Variant states are tracked separate
 | #581 | [Quint](../examples/%23581%20Quint/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
 | #582 | [R](../examples/%23582%20R/README.md) | Yes | Yes | Yes | 4/4 | Evidence recorded |
 | #583 | [RAML](../examples/%23583%20RAML/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
-| #584 | [RAScript](../examples/%23584%20RAScript/README.md) | Yes | Pending | Pending | 1/1 | The RATools compiler is not configured. |
+| #584 | [RAScript](../examples/%23584%20RAScript/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
 | #585 | [RBS](../examples/%23585%20RBS/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
 | #586 | [RDoc](../examples/%23586%20RDoc/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
 | #587 | [REALbasic](../examples/%23587%20REALbasic/README.md) | Yes | Yes | Yes | 4/6 | Evidence recorded |
@@ -739,8 +739,8 @@ This table reports the main sample's status. Variant states are tracked separate
 | #733 | [Unified Parallel C](../examples/%23733%20Unified%20Parallel%20C/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
 | #734 | [Unity3D Asset](../examples/%23734%20Unity3D%20Asset/README.md) | Yes | Yes | Yes | 7/7 | Evidence recorded |
 | #735 | [Unix Assembly](../examples/%23735%20Unix%20Assembly/README.md) | Yes | Yes | Yes | 2/2 | Evidence recorded |
-| #736 | [Uno](../examples/%23736%20Uno/README.md) | Yes | Pending | Pending | 1/1 | The Uno/Fuse compiler and backend are not set up. |
-| #737 | [UnrealScript](../examples/%23737%20UnrealScript/README.md) | Yes | Pending | Pending | 1/1 | The UDK and UnrealScript compiler and the runtime map are unavailable. |
+| #736 | [Uno](../examples/%23736%20Uno/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
+| #737 | [UnrealScript](../examples/%23737%20UnrealScript/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
 | #738 | [Untyped Plutus Core](../examples/%23738%20Untyped%20Plutus%20Core/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
 | #739 | [UrWeb](../examples/%23739%20UrWeb/README.md) | Yes | Yes | Yes | 2/2 | Evidence recorded |
 | #740 | [V](../examples/%23740%20V/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |

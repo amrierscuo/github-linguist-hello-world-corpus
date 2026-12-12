@@ -2526,10 +2526,12 @@
       ],
       "creation_status": "existing",
       "artifact_created": true,
-      "syntax_verified": false,
-      "semantic_verified": false,
-      "verification_log": null,
-      "verified_artifact_sha256": {},
+      "syntax_verified": true,
+      "semantic_verified": true,
+      "verification_log": "examples/#051 B4X/verification/native_20261212_net_main.json",
+      "verified_artifact_sha256": {
+        "examples/#051 B4X/Main.bas": "0231388f1284e09b8997fe30f57e8411de2d951d7bc613d36a7bf6138e606696"
+      },
       "based_on": null,
       "documentation": "examples/#051 B4X/README.md",
       "supporting_files": [],
@@ -2539,10 +2541,8 @@
         "https://www.b4x.com/guides/B4XGettingStarted.html",
         "https://www.b4x.com/android/forum/threads/console-application-output-shown-after-command-prompt.167324/"
       ],
-      "blockers": [
-        "B4J.exe toolchain not installed or not available in this isolated verification environment."
-      ],
-      "notes": "Usa AppStart(Args() As String) per B4J console e Log per il saluto. B4J non è presente e il modulo non è stato compilato. Non è dichiarato un progetto B4A/B4i completo."
+      "blockers": [],
+      "notes": "B4JBuilder 10.70 compiled a non-UI B4J project whose Main module is the original Main.bas, with exit code 0. Running Objects/Hello.jar on OpenJDK 21 printed the exact line Hello, World! and exited with code 0. A malformed project was rejected with a parsing error."
     },
     {
       "language_ordinal": 52,
@@ -3414,10 +3414,12 @@
       ],
       "creation_status": "existing",
       "artifact_created": true,
-      "syntax_verified": false,
-      "semantic_verified": false,
-      "verification_log": null,
-      "verified_artifact_sha256": {},
+      "syntax_verified": true,
+      "semantic_verified": true,
+      "verification_log": "examples/#075 Boo/verification/native_20261212_net_main.json",
+      "verified_artifact_sha256": {
+        "examples/#075 Boo/hello.boo": "ddbe41550a692f507a9b921b13bd9857d62e8b917117cfad20cee6772b15aefb"
+      },
       "based_on": null,
       "documentation": "examples/#075 Boo/README.md",
       "supporting_files": [],
@@ -3427,10 +3429,8 @@
         "https://github.com/boo-lang/boo",
         "https://boo-language.github.io/"
       ],
-      "blockers": [
-        "Boo/booi e il suo runtime compatibile non disponibili; nessun compilatore Boo è stato eseguito."
-      ],
-      "notes": "Il sorgente usa la sintassi originale Boo e l’inferenza del tipo stringa. Non è convertito in Python; la verifica richiede booi autentico."
+      "blockers": [],
+      "notes": "The Boo 2.0.9.5 interpreter booi compiled and ran the original hello.boo on .NET Framework 4.8.1. It printed the exact line Hello, World! and exited with code 0. A copy with an incomplete expression was rejected with BCE0043."
     },
     {
       "language_ordinal": 76,
@@ -25598,10 +25598,12 @@
       ],
       "creation_status": "existing",
       "artifact_created": true,
-      "syntax_verified": false,
-      "semantic_verified": false,
-      "verification_log": null,
-      "verified_artifact_sha256": {},
+      "syntax_verified": true,
+      "semantic_verified": true,
+      "verification_log": "examples/#464 Nemerle/verification/native_20261212_net_main.json",
+      "verified_artifact_sha256": {
+        "examples/#464 Nemerle/Hello.n": "fe87b99acedf139baddb80a5996b4039b8510284a8635d943ca6bdad50dcc040"
+      },
       "based_on": null,
       "documentation": "examples/#464 Nemerle/README.md",
       "supporting_files": [],
@@ -25611,10 +25613,8 @@
         "https://github.com/rsdn/nemerle",
         "https://rsdn.org/article/Nemerle/TheNemerleLanguage.xml"
       ],
-      "blockers": [
-        "Compiler Nemerle non preparato."
-      ],
-      "notes": "module Hello espone Main():void; def definisce audience e Console.WriteLine effettua l’IO."
+      "blockers": [],
+      "notes": "The Nemerle compiler ncc 1.2.0.547 compiled the original Hello.n into Hello.exe with exit code 0. Running Hello.exe on .NET Framework 4.8.1 printed the exact line Hello, World! and exited with code 0. A copy with an incomplete definition was rejected with a parse error."
     },
     {
       "language_ordinal": 465,
@@ -31956,10 +31956,12 @@
       ],
       "creation_status": "existing",
       "artifact_created": true,
-      "syntax_verified": false,
-      "semantic_verified": false,
-      "verification_log": null,
-      "verified_artifact_sha256": {},
+      "syntax_verified": true,
+      "semantic_verified": true,
+      "verification_log": "examples/#584 RAScript/verification/native_20261212_net_main.json",
+      "verified_artifact_sha256": {
+        "examples/#584 RAScript/hello.rascript": "69f650b710eb13bf547bc804669de31a6c6f54e5ebda9f02a7a497a02930bddf"
+      },
       "based_on": null,
       "documentation": "examples/#584 RAScript/README.md",
       "supporting_files": [],
@@ -31975,10 +31977,8 @@
           "url": "https://docs.retroachievements.org/developer-docs/ratools.html"
         }
       ],
-      "blockers": [
-        "RATools compiler non configurato."
-      ],
-      "notes": "Rich presence è una stringa di stato di un gioco: non viene pubblicata o inviata a RetroAchievements."
+      "blockers": [],
+      "notes": "The official RATools 1.17.4 command-line compiler processed the original hello.rascript with exit code 0. It wrote the Rich Presence file 0-Rich.txt containing Display: followed by Hello, World!. A copy with a missing closing parenthesis was rejected with exit code 2."
     },
     {
       "language_ordinal": 585,
@@ -41173,10 +41173,12 @@
       ],
       "creation_status": "existing",
       "artifact_created": true,
-      "syntax_verified": false,
-      "semantic_verified": false,
-      "verification_log": null,
-      "verified_artifact_sha256": {},
+      "syntax_verified": true,
+      "semantic_verified": true,
+      "verification_log": "examples/#736 Uno/verification/native_20261212_net_main.json",
+      "verified_artifact_sha256": {
+        "examples/#736 Uno/Hello.uno": "c23ca56efb74a514aca90680ac6e6a400ba81c97032669517ff2258759dbba15"
+      },
       "based_on": null,
       "documentation": "examples/#736 Uno/README.md",
       "supporting_files": [],
@@ -41185,10 +41187,8 @@
       "sources": [
         "https://fuseopen.com/docs/uno/"
       ],
-      "blockers": [
-        "Uno/Fuse compiler e backend non predisposti."
-      ],
-      "notes": ""
+      "blockers": [],
+      "notes": "Uno 2.9.3 built the original Hello.uno as the Application of a UnoCore project for the dotnet target with exit code 0. The program ran on a separate invisible Windows desktop and its constructor logged the exact line Hello, World!. The graphical application kept running and was stopped after 15 seconds. A copy with a missing semicolon was rejected with E0000."
     },
     {
       "language_ordinal": 737,
@@ -41199,10 +41199,12 @@
       ],
       "creation_status": "existing",
       "artifact_created": true,
-      "syntax_verified": false,
-      "semantic_verified": false,
-      "verification_log": null,
-      "verified_artifact_sha256": {},
+      "syntax_verified": true,
+      "semantic_verified": true,
+      "verification_log": "examples/#737 UnrealScript/verification/native_20261212_net_main.json",
+      "verified_artifact_sha256": {
+        "examples/#737 UnrealScript/Hello.uc": "ae5e2dff58785289a37d0f4299d0acb7d508d5dce7879a4bd05923caad659f97"
+      },
       "based_on": null,
       "documentation": "examples/#737 UnrealScript/README.md",
       "supporting_files": [],
@@ -41211,10 +41213,8 @@
       "sources": [
         "https://docs.unrealengine.com/udk/Three/UnrealScriptReference.html"
       ],
-      "blockers": [
-        "UDK/compiler UnrealScript e mappa runtime non disponibili."
-      ],
-      "notes": ""
+      "blockers": [],
+      "notes": "UDK February 2015 compiled the original Hello.uc in a CorpusHello package with 0 errors and 0 warnings. A dedicated server loaded ExampleMap with a test GameInfo that spawned the Hello actor; its PostBeginPlay wrote the exact line ScriptLog: Hello, World! and the engine exited with code 0. A copy without the semicolon after Super.PostBeginPlay() was rejected with a compile error."
     },
     {
       "language_ordinal": 738,

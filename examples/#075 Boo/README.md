@@ -1,5 +1,16 @@
 # #075 Boo
 
+## Verified on December 12, 2026
+
+The Boo 2.0.9.5 interpreter booi compiled and ran the original hello.boo on .NET Framework 4.8.1. It printed the exact line Hello, World! and exited with code 0. A copy with an incomplete expression was rejected with BCE0043.
+
+Run `booi.exe hello.boo`.
+
+[Commands, toolchain, output and SHA-256](verification/native_20261212_net_main.json).
+
+<details>
+<summary>Earlier instructions and evidence</summary>
+
 Canonical entry from the corpus's `reference/languages.yml`. The reference and its order remain unchanged. The source was written for this example.
 
 ## Goal
@@ -39,4 +50,6 @@ Verification of the main sample and each variant is recorded separately.
 
 | Extension | File / status |
 | --- | --- |
-| `.boo` | [hello.boo](hello.boo) created; verification pending |
+| `.boo` | [hello.boo](hello.boo) Syntax and behavior verified
+
+</details>

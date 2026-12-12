@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "ordinal": 464,
+  "language": "Nemerle",
+  "timestamp_utc": "2026-12-12T13:44:24+00:00",
+  "platform": "Windows-11-10.0.26300-AMD64 (Windows 11 Home)",
+  "syntax_verified": true,
+  "semantic_verified": true,
+  "toolchain": "Nemerle Compiler (ncc) 1.2.0.547 on .NET Framework 4.8.1",
+  "toolchain_detail": {
+    "ordinal": 464,
+    "tool": "Nemerle Compiler (ncc) 1.2.0.547, NemerleBinaries-net-4.0-v1.2.547.0.zip",
+    "toolchain_url": "http://nemerle.org/Download/Nightly%20master-NET40-VS2010/build-283/NemerleBinaries-net-4.0-v1.2.547.0.zip",
+    "toolchain_sha256": "96a17e373b307919c7be909dcccdcdb8f30259e5d5d603f861c24f6340d65a14",
+    "toolchain_crosscheck": "Identical SHA-256 to the Internet Archive copy fetched over HTTPS (web.archive.org/web/2020id_/...)",
+    "ncc_sha256": "f3c9294c4520c20855e27ae1d2e357a508a52fd3a2a1a24c500a5556f03c2f91",
+    "runtime": ".NET Framework 4.8.1 (Windows built-in)",
+    "commands": [
+      {
+        "command": "ncc.exe -no-color -out:Hello.exe Hello.n",
+        "exit": 0,
+        "stdout": ""
+      },
+      {
+        "command": "Hello.exe (with Nemerle.dll beside it)",
+        "exit": 0,
+        "stdout": "Hello, World!\r\n",
+        "stderr": ""
+      }
+    ],
+    "hello_exe_sha256": "3678713402bcb7917c91a56aebf7a8b41320516323a21f1b15d95c78d9acb621",
+    "ts": "2026-12-12T13:44:24+00:00",
+    "negative": "bad.n with 'def x = ;' -> parse error, exit 1"
+  },
+  "artifact_sha256": {
+    "examples/#464 Nemerle/Hello.n": "fe87b99acedf139baddb80a5996b4039b8510284a8635d943ca6bdad50dcc040"
+  },
+  "reproduction_command": "ncc.exe -no-color -out:Hello.exe Hello.n && Hello.exe",
+  "semantic_scope": "The Nemerle compiler ncc 1.2.0.547 compiled the original Hello.n into Hello.exe with exit code 0. Running Hello.exe on .NET Framework 4.8.1 printed the exact line Hello, World! and exited with code 0. A copy with an incomplete definition was rejected with a parse error.",
+  "previous_verification_log": null,
+  "constraint_note": "Run with the repository owner's explicit permission to use an isolated .NET runtime for this entry on 2026-12-12; no desktop window was shown.",
+  "cleanup": "Toolchains, runtimes, temporary projects and outputs were deleted after the check.",
+  "path_normalization": "Source hashes refer to the repository file listed in artifact_sha256."
+}

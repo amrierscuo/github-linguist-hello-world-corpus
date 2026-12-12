@@ -1,5 +1,16 @@
 # #051 B4X
 
+## Verified on December 12, 2026
+
+B4JBuilder 10.70 compiled a non-UI B4J project whose Main module is the original Main.bas, with exit code 0. Running Objects/Hello.jar on OpenJDK 21 printed the exact line Hello, World! and exited with code 0. A malformed project was rejected with a parsing error.
+
+Run `B4JBuilder.exe -Task=Build -Project=Hello.b4j && java -jar Objects/Hello.jar`.
+
+[Commands, toolchain, output and SHA-256](verification/native_20261212_net_main.json).
+
+<details>
+<summary>Earlier instructions and evidence</summary>
+
 Voce canonica: `B4X`, tipo `programming`, `language_id: 96642275`.
 
 Print Hello, World! in the log of a B4J console application without a UI, a variant in the B4X family.
@@ -45,4 +56,6 @@ Verification of the main sample and each variant is recorded separately.
 
 | Extension | File / status |
 | --- | --- |
-| `.bas` | [Main.bas](Main.bas) created; verification pending |
+| `.bas` | [Main.bas](Main.bas) Syntax and behavior verified
+
+</details>
