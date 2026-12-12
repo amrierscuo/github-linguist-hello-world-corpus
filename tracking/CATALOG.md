@@ -359,7 +359,7 @@ This table reports the main sample's status. Variant states are tracked separate
 | #353 | [KRL](../examples/%23353%20KRL/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
 | #354 | [Kaitai Struct](../examples/%23354%20Kaitai%20Struct/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
 | #355 | [KakouneScript](../examples/%23355%20KakouneScript/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
-| #356 | [KerboScript](../examples/%23356%20KerboScript/README.md) | Yes | Pending | Pending | 1/1 | Kerbal Space Program with the kOS mod/runtime is not available. |
+| #356 | [KerboScript](../examples/%23356%20KerboScript/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
 | #357 | [KiCad Layout](../examples/%23357%20KiCad%20Layout/README.md) | Yes | Yes | Yes | 3/3 | Evidence recorded |
 | #358 | [KiCad Legacy Layout](../examples/%23358%20KiCad%20Legacy%20Layout/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
 | #359 | [KiCad Schematic](../examples/%23359%20KiCad%20Schematic/README.md) | Yes | Yes | Yes | 3/3 | Evidence recorded |

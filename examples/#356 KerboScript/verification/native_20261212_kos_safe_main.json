@@ -1,0 +1,57 @@
+{
+  "schema_version": 1,
+  "ordinal": 356,
+  "language": "KerboScript",
+  "timestamp_utc": "2026-12-12T18:40:00Z",
+  "platform": "Windows-11-10.0.26300-AMD64 (Windows 11 Home)",
+  "syntax_verified": true,
+  "semantic_verified": true,
+  "toolchain": "kOS 1.6.0.1 (KSP-KOS/KOS release), kOS.Safe.dll compiler and CPU run outside Kerbal Space Program through the project's own integration-test harness",
+  "toolchain_detail": {
+    "release": "https://github.com/KSP-KOS/KOS/releases/tag/1.6.0.1",
+    "zip": "KOS-1.6.0.1.zip",
+    "zip_sha256": "d61eb36652ff94e793e280d5afb49b22abe70451638ed0ac6d2850483d8a3574",
+    "kOS.Safe.dll_sha256": "e96a22b6ef26e039a53f9e5ea85df863b0fe01ec795d29e856ebf5304eec0f67",
+    "ICSharpCode.SharpZipLib.dll_sha256": "40b3d590f95191f3e33e5d00e534fa40f823d9b1bb2a9afe05f139c4e0a3af8d",
+    "harness_reference": "https://github.com/KSP-KOS/KOS/blob/1.6.0.1/src/kOS.Safe.Test/Execution/BaseIntegrationTest.cs",
+    "harness_helpers_sha256": {
+      "kOS.Safe.Test/Execution/Config.cs": "7e5e6def85335b8f91e1043d661c707dbbafb6e3fdfdbc71d08f7f849870197e",
+      "kOS.Safe.Test/Execution/Noop.cs": "6e6368d222f6b72af90613c83f1b08a0a8f85ecd87d6b97d235a0cb9bf3afb26",
+      "kOS.Safe.Test/Execution/Screen.cs": "34e0f063571b6c62a82d6255f5f8f17eac9be3e987410dbc58c46ff5a5f48387"
+    },
+    "harness_program_cs": "using kOS.Safe;\nusing kOS.Safe.Encapsulation;\nusing kOS.Safe.Compilation;\nusing kOS.Safe.Compilation.KS;\nusing kOS.Safe.Execution;\nusing kOS.Safe.Function;\nusing kOS.Safe.Persistence;\nusing kOS.Safe.Utilities;\nusing kOS.Safe.Test;\nusing kOS.Safe.Test.Execution;\nusing System;\nusing System.Collections.Generic;\nusing System.IO;\nusing System.Reflection;\n\n// Mirrors kOS.Safe.Test/Execution/BaseIntegrationTest.cs (KSP-KOS/KOS tag 1.6.0.1) outside NUnit.\npublic static class KosRun\n{\n    public static int Main(string[] args)\n    {\n        string baseDir = Path.GetFullPath(args[0]);\n        string fileName = args[1];\n        SafeHouse.Init(new Config(), new VersionInfo(1, 6, 0, 1), \"\", false, \"./\");\n        SafeHouse.Logger = new NoopLogger();\n        AssemblyWalkAttribute.Walk();\n        var screen = new Screen();\n        var shared = new SafeSharedObjects();\n        shared.FunctionManager = new FunctionManager(shared);\n        shared.GameEventDispatchManager = new NoopGameEventDispatchManager();\n        shared.Processor = new NoopProcessor();\n        shared.ScriptHandler = new KSScript();\n        shared.Screen = screen;\n        shared.UpdateHandler = new UpdateHandler();\n        shared.VolumeMgr = new VolumeManager();\n        shared.FunctionManager.Load();\n        Archive archive = new Archive(baseDir);\n        shared.VolumeMgr.Add(archive);\n        shared.VolumeMgr.SwitchTo(archive);\n        var cpu = new CPU(shared);\n        try\n        {\n            string contents = File.ReadAllText(Path.Combine(baseDir, fileName));\n            GlobalPath path = shared.VolumeMgr.GlobalPathFromObject(\"0:/\" + fileName);\n            var compiled = shared.ScriptHandler.Compile(path, 1, contents, \"program\", new CompilerOptions()\n            {\n                LoadProgramsInSameAddressSpace = false,\n                IsCalledFromRun = false,\n                FuncManager = shared.FunctionManager,\n                BindManager = shared.BindingMgr,\n                AllowClobberBuiltins = SafeHouse.Config.AllowClobberBuiltIns\n            });\n            cpu.Boot();\n            screen.ClearOutput();\n            cpu.GetCurrentContext().AddParts(compiled);\n            shared.UpdateHandler.UpdateFixedObservers(0.01);\n            if (cpu.InstructionsThisUpdate == SafeHouse.Config.InstructionsPerUpdate) throw new Exception(\"Script did not finish\");\n        }\n        catch (Exception e)\n        {\n            Console.WriteLine(\"KOS_ERROR: \" + e.GetType().FullName + \": \" + e.Message);\n            return 1;\n        }\n        var output = (List<string>)typeof(Screen).GetField(\"output\", BindingFlags.NonPublic | BindingFlags.Instance).GetValue(screen);\n        foreach (var line in output) Console.WriteLine(\"OUT[\" + line + \"]\");\n        return 0;\n    }\n}\n",
+    "compiler": "C:\\Windows\\Microsoft.NET\\Framework64\\v4.0.30319\\csc.exe (.NET Framework 4.8)"
+  },
+  "artifact_sha256": {
+    "examples/#356 KerboScript/hello.ks": "fdf0cb44b4c2728c261b7ed2cfab2cb081051322b00d8756a722c709fd0b3f43"
+  },
+  "checks": [
+    {
+      "step": "Compile and run hello.ks",
+      "exit_code": 0,
+      "terminal_lines": [
+        "Hello, World!"
+      ],
+      "match": true
+    },
+    {
+      "step": "Control: name set to Kerbin",
+      "exit_code": 0,
+      "terminal_lines": [
+        "Hello, Kerbin!"
+      ],
+      "match": false
+    },
+    {
+      "step": "Control: final period removed",
+      "exit_code": 1,
+      "result": "kOS.Safe.Exceptions.KOSParseException: Syntax: Unexpected token 'EOF' found. Expected EOI at line 3"
+    }
+  ],
+  "reproduction_command": "kosrun.exe <dir> hello.ks (harness in the evidence record, compiled with .NET Framework csc against kOS.Safe.dll 1.6.0.1)",
+  "semantic_scope": "Kerbal Space Program itself was not used. kOS.Safe.dll from the official kOS 1.6.0.1 release holds the KerboScript compiler and virtual CPU and does not reference Unity or KSP. A console harness that follows kOS.Safe.Test/Execution/BaseIntegrationTest.cs at tag 1.6.0.1 (its Config, Noop and Screen helpers taken verbatim) compiled the exact hello.ks, booted the CPU, ran one update and read the terminal buffer. The buffer held exactly one line, Hello, World!. The same script with name set to Kerbin printed Hello, Kerbin!, and removing the final period raised a KOSParseException.",
+  "previous_verification_log": "examples/#356 KerboScript/verification/native.json",
+  "constraint_note": "Run on 2026-12-12 with the repository owner's approval to download the kOS release. No game files were used.",
+  "cleanup": "The kOS release, the harness build and the work files were removed after the check.",
+  "path_normalization": "No user paths are recorded."
+}

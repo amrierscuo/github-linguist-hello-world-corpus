@@ -1,5 +1,16 @@
 # #356 KerboScript
 
+## Verified on December 12, 2026
+
+Kerbal Space Program itself was not used. kOS.Safe.dll from the official kOS 1.6.0.1 release holds the KerboScript compiler and virtual CPU and does not reference Unity or KSP. A console harness that follows kOS.Safe.Test/Execution/BaseIntegrationTest.cs at tag 1.6.0.1 (its Config, Noop and Screen helpers taken verbatim) compiled the exact hello.ks, booted the CPU, ran one update and read the terminal buffer. The buffer held exactly one line, Hello, World!. The same script with name set to Kerbin printed Hello, Kerbin!, and removing the final period raised a KOSParseException.
+
+Run: kosrun.exe <dir> hello.ks (harness in the evidence record, compiled with .NET Framework csc against kOS.Safe.dll 1.6.0.1).
+
+[Checks, toolchain, harness source and SHA-256](verification/native_20261212_kos_safe_main.json).
+
+<details>
+<summary>Earlier instructions and evidence</summary>
+
 Voce canonica `KerboScript`, tipo `programming`, language_id `59716426`.
 
 Run a KerboScript program that concatenates a variable and prints greetings on the kOS console.
@@ -47,3 +58,5 @@ Verification of the main sample and each variant is recorded separately.
 | Extension | File / status |
 | --- | --- |
 | `.ks` | [hello.ks](hello.ks) created; verification pending |
+
+</details>

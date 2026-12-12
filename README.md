@@ -17,23 +17,22 @@ The reference contains 563 programming, 71 markup, 184 data, and 18 prose entrie
 | Recorded coverage | Count |
 | --- | ---: |
 | Canonical entries with an artifact or draft | 836 / 836 |
-| Main samples with verified syntax | 829 / 836 |
-| Main samples with verified behavior | 829 / 836 |
+| Main samples with verified syntax | 830 / 836 |
+| Main samples with verified behavior | 830 / 836 |
 | Language and extension pairs with a file | 1738 / 1749 |
 
-Remaining entries, easiest first. Syntax and behavior are unverified for all seven.
+Remaining entries, easiest first. Syntax and behavior are unverified for all six.
 
 | Entry | Still to do | Obstacle |
 | --- | --- | --- |
 | #119 [Clarion](examples/%23119%20Clarion/README.md) | Compile and run the program. | Commercial SoftVelocity IDE; a usable trial is not yet confirmed. |
-| #356 [KerboScript](examples/%23356%20KerboScript/README.md) | Run the script in the kOS terminal. | Needs Kerbal Space Program (paid game) plus the free kOS mod. |
 | #683 [Stata](examples/%23683%20Stata/README.md) | Run the do-file and check the output. | Commercial; an evaluation copy must be requested from StataCorp. |
 | #253 [Glyph](examples/%23253%20Glyph/README.md) | Load the script in Pointwise and check `puts`. | Cadence Fidelity Pointwise is commercial; trial only through sales. |
 | #465 [NetLinx](examples/%23465%20NetLinx/README.md) | Compile `hello.axs` and run it on a controller. | AMX NetLinx Studio usually needs a dealer account; behavior needs an AMX controller. |
 | #330 [Jai](examples/%23330%20Jai/README.md) | Compile and run the program. | The compiler is only available in a closed, invitation-only beta. |
 | #179 [EQ](examples/%23179%20EQ/README.md) | Compile and run the program. | The `eqc` compiler is no longer distributed or archived anywhere found so far. |
 
-Latest verification batch: **2026-12-12**. It added one main syntax and behavior check. The corpus now has 829 verified main examples. See the [recorded checks](tracking/VERIFICATION_20261212_829.md) and the [546-example checkpoint](tracking/VERIFICATION_20261105_TARGET546.md).
+Latest verification batch: **2026-12-12**. It added one main syntax and behavior check. The corpus now has 830 verified main examples. See the [recorded checks](tracking/VERIFICATION_20261212_830.md) and the [546-example checkpoint](tracking/VERIFICATION_20261105_TARGET546.md).
 
 The [Verse example](examples/%23750%20Verse/README.md), previously closed by documentary evidence, now has a direct UEFN and Fortnite run. The [progress tracker](tracking/progress.json) records the resolved total.
 

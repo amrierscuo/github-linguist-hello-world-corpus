@@ -20904,17 +20904,18 @@
         "ace_mode": "text"
       },
       "example": {
-        "semantic_goal": "Eseguire un programma KerboScript che concatena una variabile e stampa il saluto sulla console kOS.",
+        "semantic_goal": "Run a KerboScript program that joins a variable into a greeting and prints Hello, World! on the kOS terminal.",
         "validation_mode": "native_kos_kerboscript",
-        "toolchain": "Required genuine toolchain not available/configured — non disponibile / non verificata",
+        "toolchain": "kOS 1.6.0.1 (KSP-KOS/KOS release), kOS.Safe.dll compiler and CPU run outside Kerbal Space Program through the project's own integration-test harness",
         "files": [
           "examples/#356 KerboScript/hello.ks",
           "examples/#356 KerboScript/README.md",
-          "examples/#356 KerboScript/verification/native.json"
+          "examples/#356 KerboScript/verification/native.json",
+          "examples/#356 KerboScript/verification/native_20261212_kos_safe_main.json"
         ],
         "build_command": null,
-        "run_or_check_command": "Nel terminale kOS di KSP: RUNPATH(\"hello.ks\").",
-        "expected_result": "Console kOS emette Hello, World!.",
+        "run_or_check_command": "kosrun.exe <dir> hello.ks (harness in the evidence record, compiled with .NET Framework csc against kOS.Safe.dll 1.6.0.1)",
+        "expected_result": "The kOS terminal shows exactly Hello, World!.",
         "sources": [
           "https://ksp-kos.github.io/KOS/language/variables.html",
           "https://ksp-kos.github.io/KOS/language/flow.html",
@@ -20925,16 +20926,17 @@
         "implementation_status": "created",
         "existence_verified": true,
         "artifact_created": true,
-        "syntax_verified": false,
-        "semantic_verified": false,
-        "verification_status": "blocked",
-        "verification_platform": "Windows x64, Ubuntu 24.04 WSL2 for Linux tools",
-        "verification_timestamp_utc": "2026-10-08T12:46:10.247307+00:00",
-        "verification_log": "examples/#356 KerboScript/verification/native.json",
-        "blockers": [
-          "Kerbal Space Program with the kOS mod/runtime is not available."
-        ],
-        "notes": "SET/TO e PRINT con terminatori . sono sorgente KerboScript. Il gioco/runtime non è disponibile, quindi i flag restano pendenti."
+        "syntax_verified": true,
+        "semantic_verified": true,
+        "verification_status": "verified",
+        "verification_platform": "Windows-11-10.0.26300-AMD64 (Windows 11 Home)",
+        "verification_timestamp_utc": "2026-12-12T18:40:00Z",
+        "verification_log": "examples/#356 KerboScript/verification/native_20261212_kos_safe_main.json",
+        "blockers": [],
+        "notes": "Kerbal Space Program itself was not used. kOS.Safe.dll from the official kOS 1.6.0.1 release holds the KerboScript compiler and virtual CPU and does not reference Unity or KSP. A console harness that follows kOS.Safe.Test/Execution/BaseIntegrationTest.cs at tag 1.6.0.1 (its Config, Noop and Screen helpers taken verbatim) compiled the exact hello.ks, booted the CPU, ran one update and read the terminal buffer. The buffer held exactly one line, Hello, World!. The same script with name set to Kerbin printed Hello, Kerbin!, and removing the final period raised a KOSParseException.",
+        "verified_artifact_sha256": {
+          "examples/#356 KerboScript/hello.ks": "fdf0cb44b4c2728c261b7ed2cfab2cb081051322b00d8756a722c709fd0b3f43"
+        }
       }
     },
     {
