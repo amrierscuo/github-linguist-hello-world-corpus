@@ -17623,6 +17623,7 @@
           "examples/#304 INI/variants/container-f1a82e30/README.md",
           "examples/#304 INI/variants/dof-3be3c923/hello.dof",
           "examples/#304 INI/variants/dof-3be3c923/README.md",
+          "examples/#304 INI/variants/frm-f409e81b/hello.frm",
           "examples/#304 INI/variants/frm-f409e81b/README.md",
           "examples/#304 INI/variants/lektorproject-74dbf384/hello.lektorproject",
           "examples/#304 INI/variants/lektorproject-74dbf384/README.md",
@@ -17647,7 +17648,8 @@
           "examples/#304 INI/variants/url-4058ac74/hello.url",
           "examples/#304 INI/variants/url-4058ac74/README.md",
           "examples/#304 INI/verification/native_20261104_followup_2e636667.json",
-          "examples/#304 INI/verification/native_20261104_followup_2e70726f70657274696573.json"
+          "examples/#304 INI/verification/native_20261104_followup_2e70726f70657274696573.json",
+          "examples/#304 INI/verification/native_20261213_mysql57_view_frm.json"
         ],
         "build_command": null,
         "run_or_check_command": "python --version; python verify.py",

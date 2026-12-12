@@ -44,7 +44,7 @@ Verification of the main sample and each variant is recorded separately.
 | `.cnf` | [hello.cnf](variants/cnf-a92aaf57/hello.cnf) created; verification pending |
 | `.container` | [hello.container](variants/container-f1a82e30/hello.container) created; verification pending |
 | `.dof` | [hello.dof](variants/dof-3be3c923/hello.dof) created; verification pending |
-| `.frm` | The extension includes legacy view descriptor MySQL and binary table file. No genuine export from a compatible server version does not invent internal metadata such as timestamp, checksum or SQL -mode. |
+| `.frm` | [hello.frm](variants/frm-f409e81b/hello.frm) Syntax and behavior verified |
 | `.lektorproject` | [hello.lektorproject](variants/lektorproject-74dbf384/hello.lektorproject) created; verification pending |
 | `.mount` | [tmp-corpus-hello.mount](variants/mount-c89a52c2/tmp-corpus-hello.mount) created; verification pending |
 | `.network` | [hello.network](variants/network-e59c1258/hello.network) created; verification pending |

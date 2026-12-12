@@ -1,5 +1,16 @@
 # 0304: INI: `.frm`
 
+## Latest recorded verification
+
+**Syntax and behavior verified** for `.frm`. hello.frm is the view descriptor that MySQL 5.7.44 wrote for CREATE VIEW hello AS SELECT 'Hello, World!' AS greeting; it is the key=value text format that Linguist classifies as INI. Copied into an empty database of a second, freshly initialized server, SELECT * FROM fresh.hello returned exactly Hello, World! and SHOW CREATE VIEW rebuilt the definition. A copy whose query line said Hello, MySQL! returned Hello, MySQL!, so the server reads the file; a broken TYPE line was rejected, and a copy with the query line removed crashed the server. [Recorded evidence](../../verification/native_20261213_mysql57_view_frm.json).
+
+File: [hello.frm](hello.frm), written by MySQL 5.7.44.
+
+Check: Copy hello.frm into an empty database folder of a MySQL 5.7 server, then run SELECT * FROM <database>.hello.
+
+<details>
+<summary>Earlier status</summary>
+
 Role: Variant with ruolo/formato distinct from the main source.
 
 Provenience: Only block documentation; no artifact with required extension was manufactured.
@@ -25,3 +36,5 @@ Primary sources:
 - https://dev.mysql.com/doc/refman/5.7/en/innodb-multi-versioning.html
 - https://github.com/github-linguist/linguist/blob/main/samples/INI/metrics.frm
 - https://docs.python.org/3/library/configparser.html
+
+</details>

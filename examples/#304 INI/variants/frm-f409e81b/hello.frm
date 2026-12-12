@@ -1,0 +1,15 @@
+TYPE=VIEW
+query=select \'Hello, World!\' AS `greeting`
+md5=1a57316180778752c0da549273354644
+updatable=0
+algorithm=0
+definer_user=root
+definer_host=localhost
+suid=2
+with_check_option=0
+timestamp=2026-12-12 23:37:14
+create-version=1
+source=select \'Hello, World!\' as greeting
+client_cs_name=utf8
+connection_cl_name=utf8_general_ci
+view_body_utf8=select \'Hello, World!\' AS `greeting`

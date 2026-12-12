@@ -16473,27 +16473,29 @@
       "language_ordinal": 304,
       "language_name": "INI",
       "extension": ".frm",
-      "files": [],
-      "creation_status": "blocked",
-      "artifact_created": false,
-      "syntax_verified": false,
-      "semantic_verified": false,
-      "verification_log": null,
-      "verified_artifact_sha256": {},
+      "files": [
+        "examples/#304 INI/variants/frm-f409e81b/hello.frm"
+      ],
+      "creation_status": "native",
+      "artifact_created": true,
+      "syntax_verified": true,
+      "semantic_verified": true,
+      "verification_log": "examples/#304 INI/verification/native_20261213_mysql57_view_frm.json",
+      "verified_artifact_sha256": {
+        "examples/#304 INI/variants/frm-f409e81b/hello.frm": "ff7e368fcccef4987b202726055b36e48acf52db3d8da6e0fcedf0b50ac762e6"
+      },
       "based_on": null,
       "documentation": "examples/#304 INI/variants/frm-f409e81b/README.md",
       "supporting_files": [],
-      "validation_command": "Non eseguito. Requisito per la generazione: L’estensione include descriptor MySQL di vista legacy e file tabella binari. Senza esportazione genuina da una versione compatibile del server non si inventano metadati interni come timestamp, checksum o SQL-mode.",
-      "expected_result": "Da verificare con il formato nativo dopo la risoluzione del blocco.",
+      "validation_command": "Copy hello.frm into an empty database folder of a MySQL 5.7 server, then run SELECT * FROM <database>.hello",
+      "expected_result": "One row with greeting = Hello, World!.",
       "sources": [
         "https://dev.mysql.com/doc/refman/5.7/en/innodb-multi-versioning.html",
         "https://github.com/github-linguist/linguist/blob/main/samples/INI/metrics.frm",
         "https://docs.python.org/3/library/configparser.html"
       ],
-      "blockers": [
-        "L’estensione include descriptor MySQL di vista legacy e file tabella binari. Senza esportazione genuina da una versione compatibile del server non si inventano metadati interni come timestamp, checksum o SQL-mode."
-      ],
-      "notes": "Variante con ruolo/formato distinto dal sorgente principale. Solo documentazione del blocco; nessun artefatto con estensione richiesta è stato fabbricato. Stati separati dal sorgente principale."
+      "blockers": [],
+      "notes": "hello.frm is the view descriptor that MySQL 5.7.44 wrote for CREATE VIEW hello AS SELECT 'Hello, World!' AS greeting; it is the key=value text format that Linguist classifies as INI. Copied into an empty database of a second, freshly initialized server, SELECT * FROM fresh.hello returned exactly Hello, World! and SHOW CREATE VIEW rebuilt the definition. A copy whose query line said Hello, MySQL! returned Hello, MySQL!, so the server reads the file; a broken TYPE line was rejected, and a copy with the query line removed crashed the server."
     },
     {
       "language_ordinal": 304,

@@ -1,10 +1,9 @@
 # Extensions still missing artifacts
 
-**9 language and extension pairs lack an artifact**. Each variant folder documents the procedure or blocker.
+**8 language and extension pairs lack an artifact**. Each variant folder documents the procedure or blocker.
 
 | Number | Language | Extension | Remaining requirement |
 | ---: | --- | --- | --- |
-| #304 | [INI](../examples/%23304%20INI/README.md) | [.frm](../examples/%23304%20INI/variants/frm-f409e81b/README.md) | This extension covers legacy MySQL view descriptors and binary table files. A genuine export from a compatible server version is needed for internal metadata such as timestamps, checksums or SQL mode. |
 | #520 | [PLSQL](../examples/%23520%20PLSQL/README.md) | [.plb](../examples/%23520%20PLSQL/variants/plb-60ff9d11/README.md) | This is output from the PL/SQL wrap utility. The original Oracle wrapper is unavailable, so no wrapped sequence was fabricated. |
 | #570 | [Python](../examples/%23570%20Python/README.md) | [.lmi](../examples/%23570%20Python/variants/lmi-9ebfe6be/README.md) | The canonical Python association is known, but no identified primary source documents the specific producer of this suffix. No arbitrary alias is assumed. |
 | #570 | [Python](../examples/%23570%20Python/README.md) | [.xpy](../examples/%23570%20Python/variants/xpy-ca599cb2/README.md) | The canonical Python association is known, but no identified primary source documents the specific producer of this suffix. No arbitrary alias is assumed. |

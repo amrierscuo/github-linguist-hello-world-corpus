@@ -1,0 +1,61 @@
+{
+  "schema_version": 1,
+  "ordinal": 304,
+  "language": "INI",
+  "timestamp_utc": "2026-12-12T23:37:14Z",
+  "platform": "Windows-11-10.0.26300-AMD64 (Windows 11 Home)",
+  "scope": "Extension pair .frm only; the main sample and other variants keep their earlier records.",
+  "toolchain": "MySQL Community Server 5.7.44 for Win64 (mysqld.exe and mysql.exe from the official mysql-5.7.44-winx64.zip)",
+  "toolchain_detail": {
+    "package_url": "https://cdn.mysql.com/archives/mysql-5.7/mysql-5.7.44-winx64.zip",
+    "package_sha256": "aed661fe8120254a1dc30f5a4d5de346681922f4847cf025e2d4084eca78e70e",
+    "package_md5": "7452012c6c03c05ccda60b0c01626204",
+    "package_size_bytes": 352891656,
+    "install": "Only bin/mysqld.exe, bin/mysql.exe and share/ were extracted; servers ran with --no-defaults --initialize-insecure on 127.0.0.1:33067, no service was created",
+    "client_options": "--default-character-set=utf8"
+  },
+  "artifact_sha256": {
+    "examples/#304 INI/variants/frm-f409e81b/hello.frm": "ff7e368fcccef4987b202726055b36e48acf52db3d8da6e0fcedf0b50ac762e6"
+  },
+  "commands": [
+    {
+      "step": "Server 1: CREATE DATABASE corpus; CREATE VIEW corpus.hello AS SELECT 'Hello, World!' AS greeting; SELECT * FROM corpus.hello",
+      "stdout": "greeting\nHello, World!\n",
+      "exit_code": 0
+    },
+    {
+      "step": "Copy datadir/corpus/hello.frm out of server 1",
+      "sha256": "ff7e368fcccef4987b202726055b36e48acf52db3d8da6e0fcedf0b50ac762e6"
+    },
+    {
+      "step": "Server 2 (freshly initialized): CREATE DATABASE fresh; stop; copy hello.frm into fresh/; start; SELECT * FROM fresh.hello",
+      "stdout": "greeting\nHello, World!\n",
+      "exit_code": 0,
+      "match": true
+    },
+    {
+      "step": "Server 2: SHOW CREATE VIEW fresh.hello",
+      "stdout": "CREATE ALGORITHM=UNDEFINED DEFINER=`root`@`localhost` SQL SECURITY DEFINER VIEW `fresh`.`hello` AS select 'Hello, World!' AS `greeting`",
+      "exit_code": 0
+    },
+    {
+      "step": "Control: copy with Hello, MySQL! in the query line",
+      "stdout": "greeting\nHello, MySQL!\n",
+      "exit_code": 0,
+      "match": false
+    },
+    {
+      "step": "Negative: TYPE=VIEW changed to TYPE=VIWE",
+      "stderr": "ERROR 1273 (HY000) at line 1: Unknown collation '#0' in table 'hello' definition",
+      "exit_code": 1
+    },
+    {
+      "step": "Negative: query= line removed",
+      "stderr": "ERROR 2013 (HY000) at line 1: Lost connection to MySQL server during query (mysqld crashed)",
+      "exit_code": 1
+    }
+  ],
+  "semantic_scope": "hello.frm is the view descriptor that MySQL 5.7.44 wrote for CREATE VIEW hello AS SELECT 'Hello, World!' AS greeting; it is the key=value text format that Linguist classifies as INI. Copied into an empty database of a second, freshly initialized server, SELECT * FROM fresh.hello returned exactly Hello, World! and SHOW CREATE VIEW rebuilt the definition. A copy whose query line said Hello, MySQL! returned Hello, MySQL!, so the server reads the file; a broken TYPE line was rejected, and a copy with the query line removed crashed the server.",
+  "cleanup": "Both servers were stopped; the extracted files, data folders and download were deleted after the check.",
+  "path_normalization": "No user paths are recorded; the file holds only definer root@localhost and the creation time."
+}

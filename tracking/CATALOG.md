@@ -307,7 +307,7 @@ This table reports the main sample's status. Variant states are tracked separate
 | #301 | [IDL](../examples/%23301%20IDL/README.md) | Yes | Yes | Yes | 2/2 | Evidence recorded |
 | #302 | [IGOR Pro](../examples/%23302%20IGOR%20Pro/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
 | #303 | [IL Assembly](../examples/%23303%20IL%20Assembly/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
-| #304 | [INI](../examples/%23304%20INI/README.md) | Yes | Yes | Yes | 16/17 | Evidence recorded |
+| #304 | [INI](../examples/%23304%20INI/README.md) | Yes | Yes | Yes | 17/17 | Evidence recorded |
 | #305 | [IRC log](../examples/%23305%20IRC%20log/README.md) | Yes | Yes | Yes | 2/2 | Evidence recorded |
 | #306 | [ISPC](../examples/%23306%20ISPC/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
 | #307 | [Idris](../examples/%23307%20Idris/README.md) | Yes | Yes | Yes | 2/2 | Evidence recorded |
