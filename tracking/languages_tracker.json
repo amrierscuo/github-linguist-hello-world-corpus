@@ -23789,17 +23789,18 @@
         "ace_mode": "text"
       },
       "example": {
-        "semantic_goal": "Scrivere il saluto nel MAXScript Listener.",
-        "validation_mode": "compile_and_run",
-        "toolchain": "Autodesk 3ds Max MAXScript runtime",
+        "semantic_goal": "Print Hello, World! and a newline in the MAXScript Listener of 3ds Max.",
+        "validation_mode": "native_runtime_listener_log",
+        "toolchain": "Autodesk 3ds Max 2027 (3dsmax.exe 29.3.0.31295), 30-day trial, MAXScript runtime",
         "files": [
           "examples/#408 MAXScript/hello.ms",
           "examples/#408 MAXScript/variants/mcr-27698a41/hello.mcr",
-          "examples/#408 MAXScript/variants/mcr-27698a41/README.md"
+          "examples/#408 MAXScript/variants/mcr-27698a41/README.md",
+          "examples/#408 MAXScript/verification/native_20261212_3dsmax_main.json"
         ],
         "build_command": null,
-        "run_or_check_command": "Eseguire fileIn \"hello.ms\" nel MAXScript Listener di una scena di prova.",
-        "expected_result": "Listener mostra Hello, World! e newline.",
+        "run_or_check_command": "In the MAXScript Listener of 3ds Max: fileIn \"hello.ms\"",
+        "expected_result": "The Listener shows exactly Hello, World! and a newline.",
         "sources": [
           {
             "title": "Autodesk MAXScript format",
@@ -23811,16 +23812,18 @@
         "implementation_status": "created",
         "existence_verified": true,
         "artifact_created": true,
-        "syntax_verified": false,
-        "semantic_verified": false,
-        "verification_status": "blocked",
-        "verification_platform": null,
-        "verification_timestamp_utc": null,
-        "verification_log": null,
-        "blockers": [
-          "Runtime Autodesk 3ds Max non disponibile."
-        ],
-        "notes": "Nessuna operazione sulla scena; la verifica richiede il runtime proprietario MAXScript."
+        "syntax_verified": true,
+        "semantic_verified": true,
+        "verification_status": "verified",
+        "verification_platform": "Windows-11-10.0.26300-AMD64 (Windows 11 Home)",
+        "verification_timestamp_utc": "2026-12-12T17:55:00Z",
+        "verification_log": "examples/#408 MAXScript/verification/native_20261212_3dsmax_main.json",
+        "blockers": [],
+        "notes": "3ds Max 2027 was started with -U MAXScript on a wrapper that opened a Listener log (openLog outputOnly:true), ran fileIn on the exact hello.ms, closed the log and quit. The log held exactly Hello, World! followed by CR LF, and 3ds Max exited with code 0. The same wrapper evaluated the exact hello.mcr and then ran the CorpusGreeting macro with macros.run, which also wrote exactly Hello, World! and CR LF. A control script with an unterminated string raised a MAXScript syntax error.",
+        "verified_artifact_sha256": {
+          "examples/#408 MAXScript/hello.ms": "eb6f9123239c43c7b08f829ba1b8287caa385870d093e3bc74e611846dd5aca4",
+          "examples/#408 MAXScript/variants/mcr-27698a41/hello.mcr": "65a32b61750d64c68133288fc281c3f15a852d8fc444334545b45abebeb3df04"
+        }
       }
     },
     {

@@ -411,7 +411,7 @@ This table reports the main sample's status. Variant states are tracked separate
 | #405 | [M4](../examples/%23405%20M4/README.md) | Yes | Yes | Yes | 2/2 | Evidence recorded |
 | #406 | [M4Sugar](../examples/%23406%20M4Sugar/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
 | #407 | [MATLAB](../examples/%23407%20MATLAB/README.md) | Yes | Yes | Yes | 2/2 | Evidence recorded |
-| #408 | [MAXScript](../examples/%23408%20MAXScript/README.md) | Yes | Pending | Pending | 2/2 | The Autodesk 3ds Max runtime is unavailable. |
+| #408 | [MAXScript](../examples/%23408%20MAXScript/README.md) | Yes | Yes | Yes | 2/2 | Evidence recorded |
 | #409 | [MDX](../examples/%23409%20MDX/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
 | #410 | [MLIR](../examples/%23410%20MLIR/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
 | #411 | [MQL4](../examples/%23411%20MQL4/README.md) | Yes | Yes | Yes | 2/2 | Evidence recorded |

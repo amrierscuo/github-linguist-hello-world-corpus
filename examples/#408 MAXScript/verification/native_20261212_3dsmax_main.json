@@ -1,0 +1,57 @@
+{
+  "schema_version": 1,
+  "ordinal": 408,
+  "language": "MAXScript",
+  "timestamp_utc": "2026-12-12T17:55:00Z",
+  "platform": "Windows-11-10.0.26300-AMD64 (Windows 11 Home)",
+  "syntax_verified": true,
+  "semantic_verified": true,
+  "toolchain": "Autodesk 3ds Max 2027 (3dsmax.exe 29.3.0.31295), 30-day trial, MAXScript runtime",
+  "toolchain_detail": {
+    "installer": "Autodesk_3ds_Max_2027_webinstall.exe downloaded by the repository owner from autodesk.com (free trial, English, Win 64)",
+    "installer_sha256": "2b74870c83fc97ef785dac4423b7d1f8f26554b24891a4672830c2bf9ef656d1",
+    "installer_signature": "Authenticode Valid, Autodesk",
+    "executable_signature": "3dsmax.exe Authenticode Valid, Autodesk",
+    "license": "30-day trial activated by the repository owner with their Autodesk account",
+    "note": "3dsmaxbatch.exe exited with -12 (ADP failed to start) while an interactive 3ds Max session was open, so each check started 3dsmax.exe -q -U MAXScript <wrapper.ms> instead."
+  },
+  "artifact_sha256": {
+    "examples/#408 MAXScript/hello.ms": "eb6f9123239c43c7b08f829ba1b8287caa385870d093e3bc74e611846dd5aca4",
+    "examples/#408 MAXScript/variants/mcr-27698a41/hello.mcr": "65a32b61750d64c68133288fc281c3f15a852d8fc444334545b45abebeb3df04"
+  },
+  "checks": [
+    {
+      "step": "hello.ms through fileIn",
+      "command": "3dsmax.exe -q -U MAXScript wrap_ms.ms",
+      "exit_code": 0,
+      "listener_log_hex": "48656c6c6f2c20576f726c64210d0a",
+      "match": true
+    },
+    {
+      "step": "hello.mcr through fileIn and macros.run",
+      "command": "3dsmax.exe -q -U MAXScript wrap_mcr.ms",
+      "exit_code": 0,
+      "listener_log_hex": "48656c6c6f2c20576f726c64210d0a",
+      "match": true
+    },
+    {
+      "step": "Control: script with an unterminated string",
+      "source": "format \"Hello, World!\\n",
+      "result": "CAUGHT: -- Syntax error: at end of script, expected end of string",
+      "match": false
+    }
+  ],
+  "wrapper": [
+    "openLog <log> mode:\"w\" outputOnly:true",
+    "fileIn <hello.ms>  (or fileIn <hello.mcr>; macros.run \"Corpus Examples\" \"CorpusGreeting\")",
+    "flushLog()",
+    "closeLog()",
+    "quitMax #noPrompt"
+  ],
+  "reproduction_command": "In the MAXScript Listener of 3ds Max: fileIn \"hello.ms\"",
+  "semantic_scope": "3ds Max 2027 was started with -U MAXScript on a wrapper that opened a Listener log (openLog outputOnly:true), ran fileIn on the exact hello.ms, closed the log and quit. The log held exactly Hello, World! followed by CR LF, and 3ds Max exited with code 0. The same wrapper evaluated the exact hello.mcr and then ran the CorpusGreeting macro with macros.run, which also wrote exactly Hello, World! and CR LF. A control script with an unterminated string raised a MAXScript syntax error.",
+  "previous_verification_log": null,
+  "constraint_note": "Run on 2026-12-12 with the repository owner's approval to install the 3ds Max trial with their Autodesk account.",
+  "cleanup": "3ds Max, its installer and the work files were removed after the check unless the owner chose to keep them.",
+  "path_normalization": "No user paths are recorded."
+}

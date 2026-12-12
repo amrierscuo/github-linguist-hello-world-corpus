@@ -1,5 +1,9 @@
 # 0408: MAXScript: `.mcr`
 
+## Latest recorded verification
+
+**Syntax and behavior verified** for `.mcr`. 3ds Max 2027 evaluated the exact hello.mcr and macros.run "Corpus Examples" "CorpusGreeting" wrote exactly Hello, World! and CR LF to the Listener log. [Recorded evidence](../../verification/native_20261212_3dsmax_main.json).
+
 Role: MacroScript MAXScript recordable, print in Listener only on execute.
 
 Origin: Original source written for the specific role of the variant, using the mentioned documentation.
