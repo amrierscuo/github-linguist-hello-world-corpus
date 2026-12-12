@@ -523,7 +523,7 @@ This table reports the main sample's status. Variant states are tracked separate
 | #517 | [PDDL](../examples/%23517%20PDDL/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
 | #518 | [PEG.js](../examples/%23518%20PEG.js/README.md) | Yes | Yes | Yes | 2/2 | Evidence recorded |
 | #519 | [PHP](../examples/%23519%20PHP/README.md) | Yes | Yes | Yes | 10/10 | Evidence recorded |
-| #520 | [PLSQL](../examples/%23520%20PLSQL/README.md) | Yes | Yes | Yes | 15/16 | Evidence recorded |
+| #520 | [PLSQL](../examples/%23520%20PLSQL/README.md) | Yes | Yes | Yes | 16/16 | Evidence recorded |
 | #521 | [PLpgSQL](../examples/%23521%20PLpgSQL/README.md) | Yes | Yes | Yes | 2/2 | Evidence recorded |
 | #522 | [POV-Ray SDL](../examples/%23522%20POV-Ray%20SDL/README.md) | Yes | Yes | Yes | 2/2 | Evidence recorded |
 | #523 | [Pact](../examples/%23523%20Pact/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |

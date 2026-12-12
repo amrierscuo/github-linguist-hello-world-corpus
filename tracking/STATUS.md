@@ -5,9 +5,9 @@
 | Canonical entries with artifacts or drafts | 836 / 836 |
 | Entries with syntax verified for the main sample | 830 / 836 |
 | Entries with semantics verified for the main sample | 830 / 836 |
-| Language and extension pairs with files | 1741 / 1749 |
+| Language and extension pairs with files | 1742 / 1749 |
 | Distinct extensions with primary artifacts | 1480 / 1489 |
-| Pairs still missing an artifact | 8 |
+| Pairs still missing an artifact | 7 |
 
 The 836 entries cover programming languages, data, markup and prose. The 1,749 language and extension pairs count shared suffixes separately.
 Extensions are not 836 additional languages, and verifying a language sample does not verify all its variants.

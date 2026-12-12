@@ -1,0 +1,46 @@
+{
+  "schema_version": 1,
+  "ordinal": 520,
+  "language": "PLSQL",
+  "timestamp_utc": "2026-12-12T23:44:00Z",
+  "platform": "Linux-6.6.87.2-microsoft-standard-WSL2-x86_64 (Ubuntu 24.04 under WSL2 on Windows 11 Home)",
+  "scope": "Creation of the .plb artifact only; no database was run, so nothing here verifies syntax or behavior.",
+  "toolchain": "Oracle PL/SQL Wrapper Release 23.26.4.0.0 - Production, from Oracle AI Database 26ai Free",
+  "toolchain_detail": {
+    "package_url": "https://download.oracle.com/otn-pub/otn_software/db-free/oracle-ai-database-free-26ai-23.26.4-1.el9.x86_64.rpm",
+    "package_sha256": "6da5c76237f8034849da36cd8e8d5f51d750b7ae7ee89248979f29a0ed504b8b",
+    "package_size_bytes": 1528894184,
+    "install": "The RPM payload was extracted with 7z, not installed; bin/wrap ran with ORACLE_HOME set to the extracted home",
+    "wrap_sha256": "bd52df2fa5a7c71f2161a2a4a3807660d161aac373c8086adbc5fbbad7f5d703",
+    "extra_library": "libaio.so.1 from Ubuntu libaio1t64_0.3.113-6build1.1_amd64.deb (sha256 433212b33e26d424605c01cec1de33b63f2cc12870987b4cb7b3625baba66a19), extracted, not installed"
+  },
+  "input": {
+    "path": "examples/#520 PLSQL/variants/prc-8feafefc/hello.prc",
+    "sha256": "387a6fe5d402fcf975bcd53afd3f1c41aeb9aaf50bc576690703ba67afa9f8e9"
+  },
+  "artifact_sha256": {
+    "examples/#520 PLSQL/variants/plb-60ff9d11/hello.plb": "92fdb35b970554d634e558c37150164a81e93f8cc3afb99196394f84e48b87b7"
+  },
+  "commands": [
+    {
+      "step": "wrap iname=hello.sql oname=hello.plb (hello.sql = copy of hello.prc), twice",
+      "stdout_last_line": "Processing hello.sql to hello.plb",
+      "exit_code": 0,
+      "identical_outputs": true
+    },
+    {
+      "step": "Probe: copy without the semicolon after PUT_LINE(...)",
+      "exit_code": 0,
+      "wrapped": true,
+      "note": "No error: the wrapper does not check syntax"
+    },
+    {
+      "step": "Probe: copy without the semicolon after END",
+      "exit_code": 0,
+      "wrapped": true,
+      "note": "No error: the wrapper does not check syntax"
+    }
+  ],
+  "pending": "Load hello.plb into an Oracle Database and run corpus_hello to verify syntax and behavior.",
+  "path_normalization": "No user paths are recorded."
+}

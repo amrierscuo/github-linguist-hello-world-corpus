@@ -1,10 +1,9 @@
 # Extensions still missing artifacts
 
-**8 language and extension pairs lack an artifact**. Each variant folder documents the procedure or blocker.
+**7 language and extension pairs lack an artifact**. Each variant folder documents the procedure or blocker.
 
 | Number | Language | Extension | Remaining requirement |
 | ---: | --- | --- | --- |
-| #520 | [PLSQL](../examples/%23520%20PLSQL/README.md) | [.plb](../examples/%23520%20PLSQL/variants/plb-60ff9d11/README.md) | This is output from the PL/SQL wrap utility. The original Oracle wrapper is unavailable, so no wrapped sequence was fabricated. |
 | #570 | [Python](../examples/%23570%20Python/README.md) | [.lmi](../examples/%23570%20Python/variants/lmi-9ebfe6be/README.md) | The canonical Python association is known, but no identified primary source documents the specific producer of this suffix. No arbitrary alias is assumed. |
 | #570 | [Python](../examples/%23570%20Python/README.md) | [.xpy](../examples/%23570%20Python/variants/xpy-ca599cb2/README.md) | The canonical Python association is known, but no identified primary source documents the specific producer of this suffix. No arbitrary alias is assumed. |
 | #587 | [REALbasic](../examples/%23587%20REALbasic/README.md) | [.rbres](../examples/%23587%20REALbasic/variants/rbres-d3a6499f/README.md) | This REALbasic component or project format requires a genuine export from the historical IDE and any binary data associated with resources or UI state. An .rbbas module cannot substitute for it. |

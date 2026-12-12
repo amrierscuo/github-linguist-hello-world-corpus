@@ -46,7 +46,7 @@ Verification of the main sample and each variant is recorded separately.
 | `.pck` | [hello.pck](variants/pck-1454aec3/hello.pck) created; verification pending |
 | `.pkb` | [hello.pkb](variants/pkb-3cd1ab70/hello.pkb) created; verification pending |
 | `.pks` | [hello.pks](variants/pks-3b8251b6/hello.pks) created; verification pending |
-| `.plb` | artifact to generate PL/SQL wrap utility output, not ordinary text source. The original Oracle wrapper is not available: no wrapped sequence is manufactured. |
+| `.plb` | [hello.plb](variants/plb-60ff9d11/hello.plb) created with Oracle wrap; verification pending |
 | `.plsql` | [hello.plsql](variants/plsql-b119d779/hello.plsql) created; verification pending |
 | `.prc` | [hello.prc](variants/prc-8feafefc/hello.prc) created; verification pending |
 | `.spc` | [hello.spc](variants/spc-3e58c266/hello.spc) created; verification pending |

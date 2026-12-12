@@ -30251,6 +30251,7 @@
           "examples/#520 PLSQL/variants/pks-3b8251b6/hello.pks",
           "examples/#520 PLSQL/variants/pks-3b8251b6/body.sql",
           "examples/#520 PLSQL/variants/pks-3b8251b6/README.md",
+          "examples/#520 PLSQL/variants/plb-60ff9d11/hello.plb",
           "examples/#520 PLSQL/variants/plb-60ff9d11/README.md",
           "examples/#520 PLSQL/variants/plsql-b119d779/hello.plsql",
           "examples/#520 PLSQL/variants/plsql-b119d779/README.md",
@@ -30269,7 +30270,8 @@
           "examples/#520 PLSQL/variants/trg-cb798897/README.md",
           "examples/#520 PLSQL/variants/vw-2cbbc276/hello.vw",
           "examples/#520 PLSQL/variants/vw-2cbbc276/README.md",
-          "examples/#520 PLSQL/verification/native_20261118_wave736_main.json"
+          "examples/#520 PLSQL/verification/native_20261118_wave736_main.json",
+          "examples/#520 PLSQL/verification/creation_20261213_oracle_wrap_plb.json"
         ],
         "build_command": null,
         "run_or_check_command": "mariadb < sql-check.sql in the isolated Oracle-mode test database",

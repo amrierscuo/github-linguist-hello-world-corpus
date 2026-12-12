@@ -28346,26 +28346,28 @@
       "language_ordinal": 520,
       "language_name": "PLSQL",
       "extension": ".plb",
-      "files": [],
-      "creation_status": "blocked",
-      "artifact_created": false,
+      "files": [
+        "examples/#520 PLSQL/variants/plb-60ff9d11/hello.plb"
+      ],
+      "creation_status": "native",
+      "artifact_created": true,
       "syntax_verified": false,
       "semantic_verified": false,
       "verification_log": null,
       "verified_artifact_sha256": {},
-      "based_on": null,
+      "based_on": "examples/#520 PLSQL/variants/prc-8feafefc/hello.prc",
       "documentation": "examples/#520 PLSQL/variants/plb-60ff9d11/README.md",
       "supporting_files": [],
-      "validation_command": "Non eseguito. Requisito per la generazione: Output del PL/SQL wrap utility, non sorgente testuale ordinario. Il wrapper Oracle originale non è disponibile: non si fabbrica una sequenza wrapped.",
-      "expected_result": "Da verificare con il formato nativo dopo la risoluzione del blocco.",
+      "validation_command": "In SQL*Plus connected to Oracle Database: SET SERVEROUTPUT ON, @hello.plb, then EXEC corpus_hello",
+      "expected_result": "Hello, World! printed by DBMS_OUTPUT.",
       "sources": [
         "https://docs.oracle.com/en/database/oracle/oracle-database/19/lnpls/wrapping-pl-sql-source-text-pl-sql-wrapper-utility.html",
         "https://docs.oracle.com/en/database/oracle/oracle-database/23/arpls/DBMS_OUTPUT.html"
       ],
       "blockers": [
-        "Output del PL/SQL wrap utility, non sorgente testuale ordinario. Il wrapper Oracle originale non è disponibile: non si fabbrica una sequenza wrapped."
+        "Needs an Oracle Database to load the wrapped unit and run corpus_hello."
       ],
-      "notes": "Variante con ruolo/formato distinto dal sorgente principale. Solo documentazione del blocco; nessun artefatto con estensione richiesta è stato fabbricato. Stati separati dal sorgente principale."
+      "notes": "hello.plb is the output of Oracle's PL/SQL Wrapper 23.26.4 (wrap iname=hello.sql oname=hello.plb) for the corpus procedure in variants/prc-8feafefc/hello.prc; two runs gave the same bytes. The wrapper is not a syntax checker: it also wrapped copies with a missing semicolon, so syntax and behavior stay unverified until the file is loaded into an Oracle Database and corpus_hello is run."
     },
     {
       "language_ordinal": 520,
