@@ -43,3 +43,6 @@
 
 # This genuine B4J module has no IDE export header for the ambiguous .bas suffix.
 "/examples/#051 B4X/Main.bas" linguist-language=B4X
+
+# GitHub stopped attributing this Tree-sitter query to Tree-sitter Query (observed 2026-12-12); .scm is shared with Scheme.
+"/examples/#725 Tree-sitter Query/hello.scm" linguist-language=tsq
