@@ -1,0 +1,82 @@
+{
+  "schema_version": 1,
+  "ordinal": 513,
+  "language": "Ox",
+  "timestamp_utc": "2026-12-13T00:35:00Z",
+  "platform": "Linux-6.6.87.2-microsoft-standard-WSL2-x86_64 (Ubuntu under WSL2 on Windows 11 Home)",
+  "scope": "Extension pairs .oxo, .ox and .oxh; the main-sample record from November 20, 2026 stays as it is.",
+  "toolchain": "Ox Console 9.30 for Linux (oxl, Ox 9.30 Linux_64/Parallel), from the official oxconsole_9.30-0_amd64.deb",
+  "toolchain_detail": {
+    "package_url": "https://www.doornik.com/download/oxmetrics9/Ox_Console/oxconsole_9.30-0_amd64.deb",
+    "package_sha256": "3e91289a067afb4043a3b716836a4bdb4000e609e3305fab4a8bb3cc33cc3dfb",
+    "package_size_bytes": 20452096,
+    "install": "Extracted with dpkg-deb -x, not installed; the package's own postinst link libox.so.9 -> libox.so.9.3.0 was made inside the extracted tree",
+    "oxl_sha256": "75b7117372ef1e8569728e73134bf734559c93b5d66462318ba1ad0cae2c1916",
+    "libox_sha256": "3f90fa0557869bfc657a8f70960cab58920ff32fc5cae80f6fb7c4489b96e7b8",
+    "oxstd_oxh_sha256": "d70a5332691059f3592b29c36ba0eba22774094773147752ace14660d651c07d",
+    "licence": "Ox Console end-user licence: free for academic research, study or teaching; evaluation use elsewhere"
+  },
+  "artifact_sha256": {
+    "examples/#513 Ox/variants/oxo-fd2a94bd/hello.oxo": "1e6b98240b9b495d95cbc9af912d2fdb1fc028fecbfc11d748d83dc81a40b226",
+    "examples/#513 Ox/hello.ox": "bdef0abb835a3cd933e3ab35458b600f14cf93ff1f371f7bff8cfb69364caf8d",
+    "examples/#513 Ox/variants/oxh-134bfc42/hello.ox": "7376e53d2ed72340807d4a1624eae3d19eb4fc5128a8b367370bbaae6b763c4e",
+    "examples/#513 Ox/variants/oxh-134bfc42/hello.oxh": "7ef5b8be8dfe030114a21a1b9af0459e6ef1017e197027fb3ef474299a53d201"
+  },
+  "commands": [
+    {
+      "step": "oxl -c hello (in /tmp/oxo with hello.ox copied from the main sample), twice",
+      "stdout": "Created oxo file: /tmp/oxo/hello.oxo",
+      "exit_code": 0,
+      "oxo_sha256": [
+        "1e6b98240b9b495d95cbc9af912d2fdb1fc028fecbfc11d748d83dc81a40b226",
+        "1e6b98240b9b495d95cbc9af912d2fdb1fc028fecbfc11d748d83dc81a40b226"
+      ]
+    },
+    {
+      "step": "oxl hello.oxo, in a folder holding only hello.oxo",
+      "stdout": "\nOx 9.30 (Linux_64/Parallel) (C) J.A. Doornik, 1994-2024 (oxlang.dev)\nHello, World!\n",
+      "stderr": "",
+      "exit_code": 0,
+      "match": true
+    },
+    {
+      "step": "Control: object built from a copy printing Hello, Ox!, run alone",
+      "stdout_last_line": "Hello, Ox!",
+      "exit_code": 0,
+      "match": false
+    },
+    {
+      "step": "oxl hello.ox (main sample, unchanged)",
+      "stdout_last_line": "Hello, World!",
+      "stderr": "",
+      "exit_code": 0,
+      "match": true
+    },
+    {
+      "step": "oxl hello.ox in the .oxh variant folder (hello.ox includes hello.oxh)",
+      "stdout_last_line": "Hello, World!",
+      "stderr": "",
+      "exit_code": 0,
+      "match": true
+    },
+    {
+      "step": "Negative: .oxh variant with hello.oxh removed",
+      "stdout": "hello.ox (2): 'hello.oxh' include file not found",
+      "exit_code": 1
+    },
+    {
+      "step": "Negative: hello.oxh without the semicolon after extern Greeting()",
+      "stdout": "hello.ox (3): ';' expected but found  <identifier>",
+      "exit_code": 1
+    },
+    {
+      "step": "Negative: copy without the semicolon after print(...)",
+      "stdout": "hello.ox (5): ';' expected but found  }",
+      "exit_code": 1,
+      "oxo_created": false
+    }
+  ],
+  "semantic_scope": "hello.oxo is the Ox object file that oxl -c produced from the unchanged main sample hello.ox, compiled at the neutral path /tmp/oxo/hello.ox, which the object records. Two builds gave the same bytes. Run on its own in a folder with no .ox source, oxl hello.oxo printed exactly Hello, World! after the Ox banner and exited 0. An object built from a copy that printed Hello, Ox! printed Hello, Ox!, so the output comes from the object; a copy with the semicolon removed failed to compile with ';' expected but found }.",
+  "cleanup": "The extracted package, the download and all work folders were deleted after the check.",
+  "path_normalization": "No user paths are recorded; the object embeds only /tmp/oxo/hello.ox."
+}

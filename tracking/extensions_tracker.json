@@ -27616,25 +27616,26 @@
       ],
       "creation_status": "existing",
       "artifact_created": true,
-      "syntax_verified": false,
-      "semantic_verified": false,
-      "verification_log": null,
-      "verified_artifact_sha256": {},
+      "syntax_verified": true,
+      "semantic_verified": true,
+      "verification_log": "examples/#513 Ox/verification/native_20261213_oxconsole_oxo.json",
+      "verified_artifact_sha256": {
+        "examples/#513 Ox/hello.ox": "bdef0abb835a3cd933e3ab35458b600f14cf93ff1f371f7bff8cfb69364caf8d",
+        "examples/#513 Ox/variants/oxh-134bfc42/hello.ox": "7376e53d2ed72340807d4a1624eae3d19eb4fc5128a8b367370bbaae6b763c4e"
+      },
       "based_on": null,
       "documentation": "examples/#513 Ox/README.md",
       "supporting_files": [],
       "validation_command": "oxl hello.ox",
-      "expected_result": "stdout Hello, World! seguito da newline.",
+      "expected_result": "Hello, World! printed after the Ox banner, exit 0.",
       "sources": [
         {
           "title": "Ox documentation",
           "url": "https://www.doornik.com/ox/ox.html"
         }
       ],
-      "blockers": [
-        "Runtime Ox non disponibile."
-      ],
-      "notes": "Ox è il linguaggio econometrico di Jurgen Doornik; non viene sostituito con un compiler C."
+      "blockers": [],
+      "notes": "Ox Console 9.30 ran the unchanged main sample with oxl hello.ox and printed exactly Hello, World! after the Ox banner, exit 0; the .oxh variant's hello.ox, which includes hello.oxh, printed the same."
     },
     {
       "language_ordinal": 513,
@@ -27645,50 +27646,53 @@
       ],
       "creation_status": "adapted",
       "artifact_created": true,
-      "syntax_verified": false,
-      "semantic_verified": false,
-      "verification_log": null,
-      "verified_artifact_sha256": {},
+      "syntax_verified": true,
+      "semantic_verified": true,
+      "verification_log": "examples/#513 Ox/verification/native_20261213_oxconsole_oxo.json",
+      "verified_artifact_sha256": {
+        "examples/#513 Ox/variants/oxh-134bfc42/hello.oxh": "7ef5b8be8dfe030114a21a1b9af0459e6ef1017e197027fb3ef474299a53d201",
+        "examples/#513 Ox/variants/oxh-134bfc42/hello.ox": "7376e53d2ed72340807d4a1624eae3d19eb4fc5128a8b367370bbaae6b763c4e"
+      },
       "based_on": null,
       "documentation": "examples/#513 Ox/variants/oxh-134bfc42/README.md",
       "supporting_files": [
         "examples/#513 Ox/variants/oxh-134bfc42/hello.ox"
       ],
-      "validation_command": "Ox Console: compilare hello.ox che include hello.oxh",
-      "expected_result": "Hello, World!",
+      "validation_command": "oxl hello.ox (in the variant folder, with hello.oxh beside it)",
+      "expected_result": "Hello, World! printed after the Ox banner, exit 0.",
       "sources": [
         "https://www.doornik.com/ox/",
         "https://www.doornik.com/ox/ox.html"
       ],
-      "blockers": [
-        "La variante non è stata sottoposta a una nuova prova del parser/compiler/runtime originale; le verifiche del sorgente principale non vengono ereditate."
-      ],
-      "notes": "Header Ox con dichiarazione esterna della funzione Greeting; implementazione distinta. Sorgente originale scritto per il ruolo specifico della variante, usando la documentazione citata. Stati separati dal sorgente principale."
+      "blockers": [],
+      "notes": "Ox Console 9.30 ran the variant's hello.ox, which includes hello.oxh for the extern declaration of Greeting, and printed exactly Hello, World!, exit 0. Without hello.oxh the run failed with include file not found; with the semicolon removed from the header it failed with ';' expected."
     },
     {
       "language_ordinal": 513,
       "language_name": "Ox",
       "extension": ".oxo",
-      "files": [],
-      "creation_status": "blocked",
-      "artifact_created": false,
-      "syntax_verified": false,
-      "semantic_verified": false,
-      "verification_log": null,
-      "verified_artifact_sha256": {},
-      "based_on": null,
+      "files": [
+        "examples/#513 Ox/variants/oxo-fd2a94bd/hello.oxo"
+      ],
+      "creation_status": "native",
+      "artifact_created": true,
+      "syntax_verified": true,
+      "semantic_verified": true,
+      "verification_log": "examples/#513 Ox/verification/native_20261213_oxconsole_oxo.json",
+      "verified_artifact_sha256": {
+        "examples/#513 Ox/variants/oxo-fd2a94bd/hello.oxo": "1e6b98240b9b495d95cbc9af912d2fdb1fc028fecbfc11d748d83dc81a40b226"
+      },
+      "based_on": "examples/#513 Ox/hello.ox",
       "documentation": "examples/#513 Ox/variants/oxo-fd2a94bd/README.md",
       "supporting_files": [],
-      "validation_command": "Non eseguito. Requisito per la generazione: Oggetto Ox compilato: richiede compilazione originale della versione target; nessun file binario o sorgente .ox rinominato viene prodotto.",
-      "expected_result": "Da verificare con il formato nativo dopo la risoluzione del blocco.",
+      "validation_command": "oxl hello.oxo (in a folder that holds only hello.oxo)",
+      "expected_result": "Hello, World! printed after the Ox banner, exit 0.",
       "sources": [
         "https://www.doornik.com/page_download.html",
         "https://www.doornik.com/ox/ox.html"
       ],
-      "blockers": [
-        "Oggetto Ox compilato: richiede compilazione originale della versione target; nessun file binario o sorgente .ox rinominato viene prodotto."
-      ],
-      "notes": "Variante con ruolo/formato distinto dal sorgente principale. Solo documentazione del blocco; nessun artefatto con estensione richiesta è stato fabbricato. Stati separati dal sorgente principale."
+      "blockers": [],
+      "notes": "hello.oxo is the Ox object file that oxl -c produced from the unchanged main sample hello.ox, compiled at the neutral path /tmp/oxo/hello.ox, which the object records. Two builds gave the same bytes. Run on its own in a folder with no .ox source, oxl hello.oxo printed exactly Hello, World! after the Ox banner and exited 0. An object built from a copy that printed Hello, Ox! printed Hello, Ox!, so the output comes from the object; a copy with the semicolon removed failed to compile with ';' expected but found }."
     },
     {
       "language_ordinal": 514,

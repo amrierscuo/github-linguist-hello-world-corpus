@@ -1,5 +1,9 @@
 # #513 Ox
 
+## Checked again on December 13, 2026
+
+Ox Console 9.30 ran `oxl hello.ox` natively and printed exactly Hello, World!; it also built and ran `hello.oxo`. [Evidence](verification/native_20261213_oxconsole_oxo.json).
+
 ## Verified on November 20, 2026
 
 The published Ox compiler and runtime loaded their packaged standard library, compiled the original hello.ox and ran its main function. The worker emitted the exact greeting and reported exit code 0 in a headless WSL process.
@@ -39,8 +43,8 @@ Verification of the main sample and each variant is recorded separately.
 
 | Extension | File / status |
 | --- | --- |
-| `.ox` | [hello.ox](hello.ox), [hello.ox](variants/oxh-134bfc42/hello.ox) created; verification pending |
-| `.oxh` | [hello.oxh](variants/oxh-134bfc42/hello.oxh) created; verification pending |
-| `.oxo` | artifact to generate Ox object compiled: requires original compilation of the target version; no binary or .ox source is produced. |
+| `.ox` | [hello.ox](hello.ox), [hello.ox](variants/oxh-134bfc42/hello.ox) Syntax and behavior verified |
+| `.oxh` | [hello.oxh](variants/oxh-134bfc42/hello.oxh) Syntax and behavior verified |
+| `.oxo` | [hello.oxo](variants/oxo-fd2a94bd/hello.oxo) Syntax and behavior verified |
 
 </details>

@@ -2,8 +2,8 @@
   "schema_version": 1,
   "canonical_reference_sha256": "183243e30496ba53f5f8743b0e39c9f0e0bccc5a32639f7b541cc2285db0e043",
   "source_files_sha256": {
-    "tracking/languages_tracker.json": "82fd27292aebf6cb77e895f23d9cc8044d2425eeeba0f5aa56b5b44147633557",
-    "tracking/extensions_tracker.json": "3ccd971e55a6255d354a3e435bce8f549528a983536d5f1ec98554241893b1e4",
+    "tracking/languages_tracker.json": "a1f79c46f4e02879e89e99e5a71025c7097b3efe03ee666d76abf30c3b3d3c71",
+    "tracking/extensions_tracker.json": "55a1b50a3be4b25fc15ebbb7820a1f401042edba12c0e3f1b87f26554437e3aa",
     "tracking/extensions_baseline.json": "c628b8b39a4ed424e768cd1e67a63bba88de6b2ca7d65d48c4408641762e400b",
     "reference/languages.csv": "8a0aa50bd1ae03e2d08fd26a69585d856faf1f4fa867eda3e8dbc4cec2c161e5"
   },
@@ -14083,11 +14083,9 @@
       "semantic_verified": true,
       "verification_status": "verified",
       "blocker_count": 0,
-      "declared_file_count": 6,
-      "extension_pairs_with_artifacts": 2,
-      "missing_extensions": [
-        ".oxo"
-      ]
+      "declared_file_count": 8,
+      "extension_pairs_with_artifacts": 3,
+      "missing_extensions": []
     },
     {
       "ordinal": 514,

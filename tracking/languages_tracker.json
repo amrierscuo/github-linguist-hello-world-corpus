@@ -29797,8 +29797,10 @@
           "examples/#513 Ox/variants/oxh-134bfc42/hello.oxh",
           "examples/#513 Ox/variants/oxh-134bfc42/hello.ox",
           "examples/#513 Ox/variants/oxh-134bfc42/README.md",
+          "examples/#513 Ox/variants/oxo-fd2a94bd/hello.oxo",
           "examples/#513 Ox/variants/oxo-fd2a94bd/README.md",
-          "examples/#513 Ox/verification/native_20261120_wave800_main.json"
+          "examples/#513 Ox/verification/native_20261120_wave800_main.json",
+          "examples/#513 Ox/verification/native_20261213_oxconsole_oxo.json"
         ],
         "build_command": null,
         "run_or_check_command": "node oxrun_worker_runner.cjs oxrun_assets.json hello.ox with the files and digests recorded in the evidence",

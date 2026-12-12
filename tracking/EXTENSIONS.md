@@ -965,9 +965,9 @@ Copied aliases do not automatically inherit the original file's checks. Drafts a
 | #510 | [Org](../examples/%23510%20Org/README.md) | `.org` | [hello.org](../examples/%23510%20Org/hello.org) | Yes | Yes | existing; Evidence recorded |
 | #511 | [OverPy](../examples/%23511%20OverPy/README.md) | `.opy` | [hello.opy](../examples/%23511%20OverPy/hello.opy) | Yes | Yes | existing; Evidence recorded |
 | #512 | [OverpassQL](../examples/%23512%20OverpassQL/README.md) | `.overpassql` | [hello.overpassql](../examples/%23512%20OverpassQL/hello.overpassql) | Yes | Yes | existing; Evidence recorded |
-| #513 | [Ox](../examples/%23513%20Ox/README.md) | `.ox` | [hello.ox](../examples/%23513%20Ox/hello.ox), [hello.ox](../examples/%23513%20Ox/variants/oxh-134bfc42/hello.ox) | Pending | Pending | existing; The Ox runtime is unavailable. |
-| #513 | [Ox](../examples/%23513%20Ox/README.md) | `.oxh` | [hello.oxh](../examples/%23513%20Ox/variants/oxh-134bfc42/hello.oxh) | Pending | Pending | adapted; This variant has not been checked again with the original parser, compiler or runtime; the main source's verification does not carry over. |
-| #513 | [Ox](../examples/%23513%20Ox/README.md) | `.oxo` | To generate | Pending | Pending | blocked; A compiled Ox object requires the original compiler for the target version. No binary or renamed .ox source was produced. |
+| #513 | [Ox](../examples/%23513%20Ox/README.md) | `.ox` | [hello.ox](../examples/%23513%20Ox/hello.ox), [hello.ox](../examples/%23513%20Ox/variants/oxh-134bfc42/hello.ox) | Yes | Yes | existing; Evidence recorded |
+| #513 | [Ox](../examples/%23513%20Ox/README.md) | `.oxh` | [hello.oxh](../examples/%23513%20Ox/variants/oxh-134bfc42/hello.oxh) | Yes | Yes | adapted; Evidence recorded |
+| #513 | [Ox](../examples/%23513%20Ox/README.md) | `.oxo` | [hello.oxo](../examples/%23513%20Ox/variants/oxo-fd2a94bd/hello.oxo) | Yes | Yes | native; Evidence recorded |
 | #514 | [Oxygene](../examples/%23514%20Oxygene/README.md) | `.oxygene` | [Hello.oxygene](../examples/%23514%20Oxygene/Hello.oxygene) | Yes | Yes | existing; Evidence recorded |
 | #515 | [Oz](../examples/%23515%20Oz/README.md) | `.oz` | [hello.oz](../examples/%23515%20Oz/hello.oz) | Yes | Yes | existing; Evidence recorded |
 | #516 | [P4](../examples/%23516%20P4/README.md) | `.p4` | [hello.p4](../examples/%23516%20P4/hello.p4) | Yes | Yes | existing; Evidence recorded |

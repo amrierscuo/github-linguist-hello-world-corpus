@@ -1,5 +1,9 @@
 # 0513: Ox: `.oxh`
 
+## Latest recorded verification
+
+**Syntax and behavior verified** for `.oxh`. Ox Console 9.30 ran the variant's hello.ox, which includes hello.oxh for the extern declaration of Greeting, and printed exactly Hello, World!, exit 0. Without hello.oxh the run failed with include file not found; with the semicolon removed from the header it failed with ';' expected. [Recorded evidence](../../verification/native_20261213_oxconsole_oxo.json).
+
 Role: Header Ox with external statement of the Greeting function; separate implementation.
 
 Origin: Original source written for the specific role of the variant, using the mentioned documentation.
