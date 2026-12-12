@@ -1,5 +1,16 @@
 # #750 Verse
 
+## Verified on December 12, 2026
+
+Unreal Editor for Fortnite 44.00 compiled the original hello.verse in a Blank island project with the result SUCCESS. The hello_world_device was placed on the island and a private edit session was launched in the Fortnite client. When the game started, OnBegin ran and the session log recorded the exact line Hello, World! once, between the WaitingForCameras and Warmup states. A copy with a missing closing parenthesis was rejected with vErr:S80.
+
+Run: UEFN: copy hello.verse into a Blank island project, Compile Verse, place hello_world_device, Launch Session, read the Output Log.
+
+[Commands, toolchain, log excerpt and SHA-256](verification/native_20261212_uefn_main.json).
+
+<details>
+<summary>Earlier instructions and evidence</summary>
+
 The device's `OnBegin` callback calls `Print("Hello, World!")`. The canonical Linguist type is `programming` and its `language_id` is `180832205`.
 
 ## Recorded syntax check
@@ -19,4 +30,6 @@ Build Verse Code in UEFN, place the device on a test island, start a private ses
 
 | Extension | Recorded status |
 | --- | --- |
-| `.verse` | [hello.verse](hello.verse) passed the local grammar check. UEFN runtime behavior has a documentary closure. |
+| `.verse` | [hello.verse](hello.verse) Syntax and behavior verified
+
+</details>

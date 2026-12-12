@@ -18,12 +18,12 @@ The reference contains 563 programming, 71 markup, 184 data, and 18 prose entrie
 | --- | ---: |
 | Canonical entries with an artifact or draft | 836 / 836 |
 | Main samples with verified syntax | 826 / 836 |
-| Main samples with verified behavior | 825 / 836 |
+| Main samples with verified behavior | 826 / 836 |
 | Language and extension pairs with a file | 1738 / 1749 |
 
-Latest verification batch: **2026-12-12**. It added one main behavior check. The corpus now has 825 verified main examples. See the [recorded checks](tracking/VERIFICATION_20261212_825.md) and the [546-example checkpoint](tracking/VERIFICATION_20261105_TARGET546.md).
+Latest verification batch: **2026-12-12**. It added one main behavior check. The corpus now has 826 verified main examples. See the [recorded checks](tracking/VERIFICATION_20261212_826.md) and the [546-example checkpoint](tracking/VERIFICATION_20261105_TARGET546.md).
 
-The [Verse documentary closure](examples/%23750%20Verse/README.md) contributes to the resolved total in the [progress tracker](tracking/progress.json).
+The [Verse example](examples/%23750%20Verse/README.md), previously closed by documentary evidence, now has a direct UEFN and Fortnite run. The [progress tracker](tracking/progress.json) records the resolved total.
 
 Follow the README in each example directory for its commands, expected result, and limitations. An artifact can still be a draft. A syntax check confirms that the stated validator accepts the sample; behavioral verification also checks the intended result. The audits check recorded evidence, file hashes, and counts. Run the individual commands to reproduce an example's result.
 

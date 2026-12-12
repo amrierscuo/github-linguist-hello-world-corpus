@@ -3,7 +3,7 @@
   "pairs_with_artifacts": 1738,
   "pairs_without_artifacts": 11,
   "syntax_verified_pairs": 1014,
-  "semantic_verified_pairs": 963,
+  "semantic_verified_pairs": 964,
   "distinct_extensions": 1489,
   "distinct_extensions_with_primary_artifacts": 1480,
   "distinct_extensions_without_primary_artifacts": 9,

@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "ordinal": 750,
+  "language": "Verse",
+  "timestamp_utc": "2026-12-12T15:46:20.992000+00:00",
+  "platform": "Windows-11-10.0.26300-AMD64 (Windows 11 Home)",
+  "syntax_verified": true,
+  "semantic_verified": true,
+  "toolchain": "Unreal Editor for Fortnite 44.00 (++Fortnite+Release-44.00-CL-61384392, Unreal Engine 6.0.0) with the Fortnite client in a private edit session",
+  "toolchain_detail": {
+    "installer": "Epic Games Launcher (Fortnite and Unreal Editor for Fortnite, free, signed in with the repository owner's Epic account)",
+    "uefn_exe_sha256": "5cf86d9432073f5e352c49c907c6e76d806ca573476216dd90b7d4003bf806d9",
+    "project": "New Blank island template, Lore disabled, hello.verse copied unchanged into Content/ (SHA-256 matches the repository file)",
+    "notes": "The first session attempt timed out while Fortnite installed Easy Anti-Cheat; the second launch connected and ran."
+  },
+  "artifact_sha256": {
+    "examples/#750 Verse/hello.verse": "075b46780b691c5ae2cf77102a2276611ea6ce3b61c0d41572b5c178194ae784"
+  },
+  "commands": [
+    {
+      "step": "Compile Verse",
+      "result": "Global Verse compile (incremental, 1 packages compiled in 998.2 ms) finished: SUCCESS; VerseBuild: SUCCESS -- Build complete."
+    },
+    {
+      "step": "Launch Session (private edit session)",
+      "result": "Session inspector: All content service work finished. Server and client are now running."
+    },
+    {
+      "step": "Session log",
+      "result": "LogVerseFramework: : Hello, World!",
+      "timestamp_utc": "2026-12-12T15:46:20.992000+00:00"
+    }
+  ],
+  "log_excerpt": [
+    "[2026.12.12-15.23.20:560][491]LogValkyrie: Verse compile starting (instigator=User)",
+    "[2026.12.12-15.23.21:704][491]LogSolarisRuntime: Script linking completed successfully.",
+    "[2026.12.12-15.23.21:708][491]LogSolLoadCompiler: Display: Global Verse compile (incremental, 1 packages compiled in 998.2 ms) finished: SUCCESS.",
+    "[2026.12.12-15.23.21:880][491]VerseBuild: Compilation complete.",
+    "[2026.12.12-15.23.21:880][491]VerseBuild: Linking complete.",
+    "[2026.12.12-15.23.21:880][491]VerseBuild: SUCCESS -- Build complete.",
+    "[2026.12.12-15.24.34:046][203]LogValkyrieActivityTracker: Session -> Start Activity: ConnectToBeacon - Connecting to beacon",
+    "[2026.12.12-15.24.34:912][292]LogValkyrieActivityTracker: Session -> Complete Activity: ConnectToBeacon",
+    "[2026.12.12-15.24.34:912][292]LogValkyrieActivityTracker: Session -> Channel State: Completed Successfully",
+    "[2026.12.12-15.24.40:622][965]LogValkyrieActivityTracker: Session -> Start Activity: DistributingToConnectedSession - Sending Project Update",
+    "[2026.12.12-15.24.41:231][967]LogValkyrieActivityTracker: Session -> Complete Activity: DistributingToConnectedSession",
+    "[2026.12.12-15.24.41:231][967]LogValkyrieActivityTracker: Session -> Channel State: Completed Successfully",
+    "[2026.12.12-15.24.41:231][967]LogValkyrieActivityTracker: Session -> Start Activity: LoadingNewContent - Cooking for client and server platforms",
+    "[2026.12.12-15.25.42:962][153]LogValkyrieBeacon: [3997] (ValkyrieBeaconClient_0) MinigameStateChanged: EFortMinigameState::PreGame",
+    "[2026.12.12-15.25.43:774][245]LogValkyrieActivityTracker: Session -> Continue Activity: LoadingNewContent - Cooking for server platforms finished, waiting on client platforms...",
+    "[2026.12.12-15.45.43:233][417]LogValkyrieActivityTracker: Session -> Complete Activity: LoadingNewContent",
+    "[2026.12.12-15.45.43:233][417]LogValkyrieActivityTracker: Session -> Channel State: Completed Successfully",
+    "[2026.12.12-15.46.18:519][884]LogValkyrieBeacon: [3997] (ValkyrieBeaconClient_1) MinigameStateChanged: EFortMinigameState::Setup",
+    "[2026.12.12-15.46.18:520][884]LogValkyrie: [FValkyrieFortniteEditorSpatialMetrics::HandleMinigameStateChanged] Minigame state changed to Setup",
+    "[2026.12.12-15.46.18:520][884]LogValkyrieBeacon: [3997] (ValkyrieBeaconClient_1) MinigameStateChanged: EFortMinigameState::Transitioning",
+    "[2026.12.12-15.46.18:521][884]LogValkyrie: [FValkyrieFortniteEditorSpatialMetrics::HandleMinigameStateChanged] Minigame state changed to Transitioning",
+    "[2026.12.12-15.46.20:479][ 24]LogValkyrieBeacon: [3997] (ValkyrieBeaconClient_1) MinigameStateChanged: EFortMinigameState::WaitingForCameras",
+    "[2026.12.12-15.46.20:479][ 24]LogValkyrie: [FValkyrieFortniteEditorSpatialMetrics::HandleMinigameStateChanged] Minigame state changed to Waiting for Cameras",
+    "[2026.12.12-15.46.20:992][ 60]Verse Diagnostics: ",
+    "[2026.12.12-15.46.20:992][ 60]LogVerseFramework: : Hello, World!",
+    "[2026.12.12-15.46.20:994][ 60]LogValkyrieBeacon: [3997] (ValkyrieBeaconClient_1) MinigameStateChanged: EFortMinigameState::Warmup",
+    "[2026.12.12-15.46.20:994][ 60]LogValkyrie: [FValkyrieFortniteEditorSpatialMetrics::HandleMinigameStateChanged] Minigame state changed to Warmup",
+    "[2026.12.12-15.46.20:994][ 60]LogValkyrieBeacon: [3997] (ValkyrieBeaconClient_1) MinigameStateChanged: EFortMinigameState::InProgress",
+    "[2026.12.12-15.46.20:994][ 60]LogValkyrie: [FValkyrieFortniteEditorSpatialMetrics::HandleMinigameStateChanged] Minigame state changed to In Progress"
+  ],
+  "negative_check": [
+    "[2026.12.12-15.46.59:325][913]LogValkyrie: Verse compile starting (instigator=User)",
+    "[2026.12.12-15.46.59:964][913]VerseBuild: Error: <USERPROFILE>/Documents/Fortnite Projects/CorpusHello/Content/hello.verse(7,14,7,14): Script error 3100: vErr:S80: Block starting in \"(\" never ends",
+    "[2026.12.12-15.46.59:964][913]VerseBuild: Error: <USERPROFILE>/Documents/Fortnite Projects/CorpusHello/Content/hello.verse(7,14,7,14) : Script error 3100: vErr:S80: Block starting in \"(\" never ends",
+    "[2026.12.12-15.47.00:364][913]LogSolLoadCompiler: Display: Global Verse compile (incremental, 1 packages compiled in 914.9 ms) finished: FAILED."
+  ],
+  "reproduction_command": "UEFN: copy hello.verse into a Blank island project, Compile Verse, place hello_world_device, Launch Session, read the Output Log",
+  "semantic_scope": "Unreal Editor for Fortnite 44.00 compiled the original hello.verse in a Blank island project with the result SUCCESS. The hello_world_device was placed on the island and a private edit session was launched in the Fortnite client. When the game started, OnBegin ran and the session log recorded the exact line Hello, World! once, between the WaitingForCameras and Warmup states. A copy with a missing closing parenthesis was rejected with vErr:S80.",
+  "previous_verification_log": "examples/#750 Verse/verification/documentary_20261203.json",
+  "constraint_note": "Run on 2026-12-12 with the repository owner's explicit approval to use their Epic account, UEFN and Fortnite with visible windows.",
+  "cleanup": "Fortnite, UEFN, the test project, Easy Anti-Cheat and local caches were removed after the check unless the owner chose to keep them.",
+  "path_normalization": "User profile paths and the player name are replaced by placeholders in the log excerpt."
+}

@@ -4,7 +4,7 @@
 | --- | ---: |
 | Canonical entries with artifacts or drafts | 836 / 836 |
 | Entries with syntax verified for the main sample | 826 / 836 |
-| Entries with semantics verified for the main sample | 825 / 836 |
+| Entries with semantics verified for the main sample | 826 / 836 |
 | Language and extension pairs with files | 1738 / 1749 |
 | Distinct extensions with primary artifacts | 1480 / 1489 |
 | Pairs still missing an artifact | 11 |
@@ -12,7 +12,7 @@
 The 836 entries cover programming languages, data, markup and prose. The 1,749 language and extension pairs count shared suffixes separately.
 Extensions are not 836 additional languages, and verifying a language sample does not verify all its variants.
 
-[Verse](../examples/%23750%20Verse/README.md) is closed by documentary evidence. The [progress tracker](progress.json) records the current resolved total.
+[Verse](../examples/%23750%20Verse/README.md) was previously closed by documentary evidence and now has a direct UEFN and Fortnite run. The [progress tracker](progress.json) records the current resolved total.
 
 ## Five cases with preliminary artifacts
 

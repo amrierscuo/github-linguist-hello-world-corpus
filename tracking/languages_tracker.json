@@ -43822,12 +43822,13 @@
       "example": {
         "semantic_goal": "Eseguire il callback OnBegin di un device Verse e scrivere il saluto nel log UEFN.",
         "validation_mode": "compile_device_and_assert_session_log",
-        "toolchain": "Epic Verse grammar from Unreal Engine 5.8.3 for syntax. UEFN and Fortnite for a direct run.",
+        "toolchain": "Unreal Editor for Fortnite 44.00 (++Fortnite+Release-44.00-CL-61384392, Unreal Engine 6.0.0) with the Fortnite client in a private edit session",
         "files": [
-          "examples/#750 Verse/hello.verse"
+          "examples/#750 Verse/hello.verse",
+          "examples/#750 Verse/verification/native_20261212_uefn_main.json"
         ],
         "build_command": null,
-        "run_or_check_command": "Build Verse Code in UEFN, place the device on a test island, start a private session, and inspect the Fortnite Log tab.",
+        "run_or_check_command": "UEFN: copy hello.verse into a Blank island project, Compile Verse, place hello_world_device, Launch Session, read the Output Log",
         "expected_result": "The device should print Hello, World! when the session starts and OnBegin runs.",
         "sources": [
           {
@@ -43853,13 +43854,13 @@
         "existence_verified": true,
         "artifact_created": true,
         "syntax_verified": true,
-        "semantic_verified": false,
-        "verification_status": "documentary_closed",
-        "verification_platform": "Linux-6.6.87.2-microsoft-standard-WSL2-x86_64-with-glibc2.39",
-        "verification_timestamp_utc": "2026-12-03T12:44:35.594171+00:00",
-        "verification_log": "examples/#750 Verse/verification/documentary_20261203.json",
+        "semantic_verified": true,
+        "verification_status": "verified",
+        "verification_platform": "Windows-11-10.0.26300-AMD64 (Windows 11 Home)",
+        "verification_timestamp_utc": "2026-12-12T15:46:20.992000+00:00",
+        "verification_log": "examples/#750 Verse/verification/native_20261212_uefn_main.json",
         "blockers": [],
-        "notes": "The installed Epic grammar accepted the exact source. Published UEFN runs of comparable code support the expected greeting. A Fortnite run of this source remains unverified.",
+        "notes": "Unreal Editor for Fortnite 44.00 compiled the original hello.verse in a Blank island project with the result SUCCESS. The hello_world_device was placed on the island and a private edit session was launched in the Fortnite client. When the game started, OnBegin ran and the session log recorded the exact line Hello, World! once, between the WaitingForCameras and Warmup states. A copy with a missing closing parenthesis was rejected with vErr:S80.",
         "verified_artifact_sha256": {
           "examples/#750 Verse/hello.verse": "075b46780b691c5ae2cf77102a2276611ea6ce3b61c0d41572b5c178194ae784"
         }

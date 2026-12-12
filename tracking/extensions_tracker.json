@@ -41952,16 +41952,16 @@
       "creation_status": "existing",
       "artifact_created": true,
       "syntax_verified": true,
-      "semantic_verified": false,
-      "verification_log": "examples/#750 Verse/verification/documentary_20261203.json",
+      "semantic_verified": true,
+      "verification_log": "examples/#750 Verse/verification/native_20261212_uefn_main.json",
       "verified_artifact_sha256": {
         "examples/#750 Verse/hello.verse": "075b46780b691c5ae2cf77102a2276611ea6ce3b61c0d41572b5c178194ae784"
       },
       "based_on": null,
       "documentation": "examples/#750 Verse/README.md",
       "supporting_files": [],
-      "validation_command": "Build Verse Code in UEFN, place the device on a test island, start a private session, and inspect the Fortnite Log tab.",
-      "expected_result": "The device should print Hello, World! when the session starts and OnBegin runs.",
+      "validation_command": "UEFN: copy hello.verse into a Blank island project, Compile Verse, place hello_world_device, Launch Session, read the Output Log",
+      "expected_result": "Hello, World! in the session log when OnBegin runs.",
       "sources": [
         {
           "title": "Epic Verse first program",
@@ -41981,7 +41981,7 @@
         }
       ],
       "blockers": [],
-      "notes": "The installed Epic grammar accepted the exact source. Published UEFN runs of comparable code support the expected greeting. A Fortnite run of this source remains unverified."
+      "notes": "Unreal Editor for Fortnite 44.00 compiled the original hello.verse in a Blank island project with the result SUCCESS. The hello_world_device was placed on the island and a private edit session was launched in the Fortnite client. When the game started, OnBegin ran and the session log recorded the exact line Hello, World! once, between the WaitingForCameras and Warmup states. A copy with a missing closing parenthesis was rejected with vErr:S80."
     },
     {
       "language_ordinal": 751,
