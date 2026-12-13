@@ -1,12 +1,16 @@
 # GitHub Languages observation
 
-REST and GraphQL observation from 2026-10-09T09:00:19.237648+00:00, after pushing commit `a664768c794aa6d6a5ded3a412e748c58939fd31`. At that checkpoint the repository was private, GitHub Pages was disabled, and logos were excluded from the export.
+REST and GraphQL observation from 2026-12-13T13:13:42.431644+00:00, after pushing commit `8c2aba3960724a97100feb167a9933d4f764a092`.
 
-GitHub reported **575 of the 578 expected names** and **273374 bytes**. Lean retained 13966 bytes, or 5.10875%.
+GitHub reported **577 of the 578 expected names** and **285793 bytes**. Lean retained 13966 bytes, or 4.88675%.
+
+ArkTS, Bend and LLVM TableGen, missing in the October 9 observation, are now reported with their own colors and IDs.
+
+Tree-sitter Query is no longer reported. Its only file, `examples/#725 Tree-sitter Query/hello.scm`, shares the `.scm` suffix with Scheme, and the service now assigns it elsewhere. An exact `linguist-language=tsq` override in `.gitattributes` has not yet changed the result. Nothing else was relabeled to raise the count.
 
 B4X appeared after an exact override for the genuine B4J module `examples/#051 B4X/Main.bas`. Its shared suffix was not distinguished without the IDE export header. The source, evidence and native checks remained unchanged. See the [B4X diagnosis](B4X_RECOGNITION.json).
 
-ArkTS, Bend and LLVM TableGen were still missing. They appeared on the official main branch, whose YAML matched the supplied reference byte for byte, but were absent from the published v9.7.0 release. Overrides cannot register new names in the service. The Linguist version deployed by GitHub was not confirmed. Reaching 578 depends on the service adopting these names and must be checked again there. No false label or data format was added to change the count.
+Earlier observation, 2026-10-09 after commit `a664768c794aa6d6a5ded3a412e748c58939fd31`: 575 of 578 names and 273374 bytes. ArkTS, Bend and LLVM TableGen were then missing because they were on Linguist's main branch but not in the published v9.7.0 release.
 
 [REST response](github_languages_current.json), [observed GraphQL colors and IDs](github_catalog_live.json), [mapping of the 578 names](GITHUB_RECOGNITION_TARGETS.json).
 

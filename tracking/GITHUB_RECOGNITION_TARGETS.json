@@ -1,18 +1,16 @@
 {
-  "observed_at_utc": "2026-10-09T09:00:19.237648+00:00",
+  "observed_at_utc": "2026-12-13T13:13:42.431644+00:00",
   "reference_sha256": "183243e30496ba53f5f8743b0e39c9f0e0bccc5a32639f7b541cc2285db0e043",
-  "source_commit_pushed_before_observation": "a664768c794aa6d6a5ded3a412e748c58939fd31",
+  "source_commit_pushed_before_observation": "8c2aba3960724a97100feb167a9933d4f764a092",
   "numbering_policy": "Contiguous dashboard numbers in the relative frozen YAML order of the statistic name itself; original corpus folders and ordinals remain unchanged.",
   "ids_policy": "Dashboard number, original corpus ordinal, upstream numeric Linguist language_id and opaque GitHub GraphQL ID are separate.",
-  "detected_count": 575,
+  "detected_count": 577,
   "expected_count": 578,
   "color_policy": "Present names use actual GitHub GraphQL color including null; pending names use upstream YAML color. Null has neutral UI fallback, not an invented GitHub color.",
   "latest_published_linguist_release": "v9.7.0",
   "deployed_github_linguist_version": "unknown",
   "platform_pending": [
-    "ArkTS",
-    "Bend",
-    "LLVM TableGen"
+    "Tree-sitter Query"
   ],
   "sources": [
     "https://github.com/github-linguist/linguist/releases/tag/v9.7.0",
@@ -44,7 +42,7 @@
       "github_name": "4D",
       "github_color": "#004289",
       "github_graphql_id": "MDg6TGFuZ3VhZ2U3NTE=",
-      "github_bytes": 23,
+      "github_bytes": 57,
       "reported_by_github": true,
       "canonical_members": [
         3
@@ -89,7 +87,7 @@
       "github_name": "AGS Script",
       "github_color": "#B9D9FF",
       "github_graphql_id": "MDg6TGFuZ3VhZ2UzODc=",
-      "github_bytes": 160,
+      "github_bytes": 156,
       "reported_by_github": true,
       "canonical_members": [
         7
@@ -432,11 +430,11 @@
       "canonical_ordinal": 38,
       "linguist_language_id": 56341321,
       "upstream_color": "#0080ff",
-      "github_name": null,
-      "github_color": null,
-      "github_graphql_id": null,
-      "github_bytes": null,
-      "reported_by_github": false,
+      "github_name": "ArkTS",
+      "github_color": "#0080ff",
+      "github_graphql_id": "LAN_kgDNBEg",
+      "github_bytes": 199,
+      "reported_by_github": true,
       "canonical_members": [
         38
       ]
@@ -735,11 +733,11 @@
       "canonical_ordinal": 61,
       "linguist_language_id": 571794812,
       "upstream_color": null,
-      "github_name": null,
-      "github_color": null,
-      "github_graphql_id": null,
-      "github_bytes": null,
-      "reported_by_github": false,
+      "github_name": "Bend",
+      "github_color": "#8b83b5",
+      "github_graphql_id": "LAN_kgDNBFE",
+      "github_bytes": 82,
+      "reported_by_github": true,
       "canonical_members": [
         61
       ]
@@ -1026,7 +1024,7 @@
       "github_name": "C++",
       "github_color": "#f34b7d",
       "github_graphql_id": "MDg6TGFuZ3VhZ2UxNDI=",
-      "github_bytes": 5463,
+      "github_bytes": 5482,
       "reported_by_github": true,
       "canonical_members": [
         85
@@ -1298,7 +1296,7 @@
       "github_name": "Charity",
       "github_color": null,
       "github_graphql_id": "MDg6TGFuZ3VhZ2U0ODE=",
-      "github_bytes": 113,
+      "github_bytes": 17,
       "reported_by_github": true,
       "canonical_members": [
         114
@@ -1930,7 +1928,7 @@
       "github_name": "Dune",
       "github_color": "#89421e",
       "github_graphql_id": "LAN_kgDNA6w",
-      "github_bytes": 42,
+      "github_bytes": 99,
       "reported_by_github": true,
       "canonical_members": [
         171
@@ -2078,7 +2076,7 @@
       "linguist_language_id": 100,
       "upstream_color": "#8847B9",
       "github_name": "Elixir",
-      "github_color": "#6e4a7e",
+      "github_color": "#8847B9",
       "github_graphql_id": "MDg6TGFuZ3VhZ2UyNjM=",
       "github_bytes": 206,
       "reported_by_github": true,
@@ -2201,7 +2199,7 @@
       "github_name": "F*",
       "github_color": "#572e30",
       "github_graphql_id": "MDg6TGFuZ3VhZ2U2ODM=",
-      "github_bytes": 200,
+      "github_bytes": 216,
       "reported_by_github": true,
       "canonical_members": [
         199
@@ -2216,7 +2214,7 @@
       "github_name": "FIRRTL",
       "github_color": "#2f632f",
       "github_graphql_id": "LAN_kgDNA6U",
-      "github_bytes": 580,
+      "github_bytes": 601,
       "reported_by_github": true,
       "canonical_members": [
         201
@@ -2231,7 +2229,7 @@
       "github_name": "FLUX",
       "github_color": "#88ccff",
       "github_graphql_id": "MDg6TGFuZ3VhZ2UzMzk=",
-      "github_bytes": 216,
+      "github_bytes": 309,
       "reported_by_github": true,
       "canonical_members": [
         202
@@ -2623,7 +2621,7 @@
       "github_name": "Game Maker Language",
       "github_color": "#71b417",
       "github_graphql_id": "MDg6TGFuZ3VhZ2UzNTI=",
-      "github_bytes": 67,
+      "github_bytes": 77,
       "reported_by_github": true,
       "canonical_members": [
         234
@@ -2653,7 +2651,7 @@
       "github_name": "Genero per",
       "github_color": "#d8df39",
       "github_graphql_id": "LAN_kgDNA5g",
-      "github_bytes": 119,
+      "github_bytes": 114,
       "reported_by_github": true,
       "canonical_members": [
         238
@@ -3776,11 +3774,11 @@
       "canonical_ordinal": 368,
       "linguist_language_id": 184265095,
       "upstream_color": "#6E8B3D",
-      "github_name": null,
-      "github_color": null,
-      "github_graphql_id": null,
-      "github_bytes": null,
-      "reported_by_github": false,
+      "github_name": "LLVM TableGen",
+      "github_color": "#6E8B3D",
+      "github_graphql_id": "LAN_kgDNBFM",
+      "github_bytes": 122,
+      "reported_by_github": true,
       "canonical_members": [
         368
       ]
@@ -3824,7 +3822,7 @@
       "github_name": "LabVIEW",
       "github_color": "#fede06",
       "github_graphql_id": "MDg6TGFuZ3VhZ2UzODY=",
-      "github_bytes": 1015,
+      "github_bytes": 10214,
       "reported_by_github": true,
       "canonical_members": [
         372
@@ -3897,7 +3895,7 @@
       "linguist_language_id": 197,
       "upstream_color": null,
       "github_name": "Lean",
-      "github_color": null,
+      "github_color": "#3d6ac9",
       "github_graphql_id": "MDg6TGFuZ3VhZ2U0NDk=",
       "github_bytes": 13966,
       "reported_by_github": true,
@@ -3915,7 +3913,7 @@
       "github_name": "Leo",
       "github_color": "#C4FFC2",
       "github_graphql_id": "LAN_kgDNBAE",
-      "github_bytes": 178,
+      "github_bytes": 206,
       "reported_by_github": true,
       "canonical_members": [
         380
@@ -4655,7 +4653,7 @@
       "github_name": "Mojo",
       "github_color": "#ff4c1f",
       "github_graphql_id": "LAN_kgDNA6A",
-      "github_bytes": 38,
+      "github_bytes": 39,
       "reported_by_github": true,
       "canonical_members": [
         442
@@ -4955,7 +4953,7 @@
       "github_name": "NetLogo",
       "github_color": "#ff6375",
       "github_graphql_id": "MDg6TGFuZ3VhZ2UzMzE=",
-      "github_bytes": 445,
+      "github_bytes": 735,
       "reported_by_github": true,
       "canonical_members": [
         467
@@ -4983,7 +4981,7 @@
       "linguist_language_id": 506780613,
       "upstream_color": "#3ac486",
       "github_name": "Nextflow",
-      "github_color": "#3ac486",
+      "github_color": "#0DC09D",
       "github_graphql_id": "MDg6TGFuZ3VhZ2U2NjY=",
       "github_bytes": 161,
       "reported_by_github": true,
@@ -5285,7 +5283,7 @@
       "github_name": "Opal",
       "github_color": "#f7ede0",
       "github_graphql_id": "MDg6TGFuZ3VhZ2UzOTM=",
-      "github_bytes": 52,
+      "github_bytes": 51,
       "reported_by_github": true,
       "canonical_members": [
         498
@@ -5360,7 +5358,7 @@
       "github_name": "OverPy",
       "github_color": "#78b355",
       "github_graphql_id": "LAN_kgDNBC0",
-      "github_bytes": 83,
+      "github_bytes": 84,
       "reported_by_github": true,
       "canonical_members": [
         511
@@ -5405,7 +5403,7 @@
       "github_name": "Oxygene",
       "github_color": "#cdd0e3",
       "github_graphql_id": "MDg6TGFuZ3VhZ2UzMjA=",
-      "github_bytes": 244,
+      "github_bytes": 828,
       "reported_by_github": true,
       "canonical_members": [
         514
@@ -5435,7 +5433,7 @@
       "github_name": "P4",
       "github_color": "#7055b5",
       "github_graphql_id": "MDg6TGFuZ3VhZ2U2Mzg=",
-      "github_bytes": 857,
+      "github_bytes": 921,
       "reported_by_github": true,
       "canonical_members": [
         516
@@ -5495,7 +5493,7 @@
       "github_name": "PLSQL",
       "github_color": "#dad8d8",
       "github_graphql_id": "MDg6TGFuZ3VhZ2U0NTM=",
-      "github_bytes": 1567,
+      "github_bytes": 1851,
       "reported_by_github": true,
       "canonical_members": [
         520
@@ -5540,7 +5538,7 @@
       "github_name": "Pact",
       "github_color": "#F7A8B8",
       "github_graphql_id": "LAN_kgDNA4w",
-      "github_bytes": 60,
+      "github_bytes": 52,
       "reported_by_github": true,
       "canonical_members": [
         523
@@ -5602,7 +5600,7 @@
       "github_name": "Pascal",
       "github_color": "#E3F171",
       "github_graphql_id": "MDg6TGFuZ3VhZ2UzMDk=",
-      "github_bytes": 723,
+      "github_bytes": 967,
       "reported_by_github": true,
       "canonical_members": [
         529
@@ -6251,7 +6249,7 @@
       "github_name": "RPGLE",
       "github_color": "#2BDE21",
       "github_graphql_id": "LAN_kgDNAzU",
-      "github_bytes": 169,
+      "github_bytes": 292,
       "reported_by_github": true,
       "canonical_members": [
         593
@@ -6356,7 +6354,7 @@
       "github_name": "Reason",
       "github_color": "#ff5847",
       "github_graphql_id": "MDg6TGFuZ3VhZ2U2MDQ=",
-      "github_bytes": 18,
+      "github_bytes": 140,
       "reported_by_github": true,
       "canonical_members": [
         603
@@ -6552,7 +6550,7 @@
       "github_name": "Roc",
       "github_color": "#7c38f5",
       "github_graphql_id": "LAN_kgDNA6I",
-      "github_bytes": 87,
+      "github_bytes": 244,
       "reported_by_github": true,
       "canonical_members": [
         621
@@ -6659,7 +6657,7 @@
       "github_name": "SAS",
       "github_color": "#B34936",
       "github_graphql_id": "MDg6TGFuZ3VhZ2UzNzI=",
-      "github_bytes": 99,
+      "github_bytes": 45,
       "reported_by_github": true,
       "canonical_members": [
         629
@@ -6734,7 +6732,7 @@
       "github_name": "SQLPL",
       "github_color": "#e38c00",
       "github_graphql_id": "MDg6TGFuZ3VhZ2U0NTE=",
-      "github_bytes": 145,
+      "github_bytes": 152,
       "reported_by_github": true,
       "canonical_members": [
         637
@@ -6929,7 +6927,7 @@
       "github_name": "ShaderLab",
       "github_color": "#222c37",
       "github_graphql_id": "MDg6TGFuZ3VhZ2U2Mzk=",
-      "github_bytes": 151,
+      "github_bytes": 388,
       "reported_by_github": true,
       "canonical_members": [
         655
@@ -7370,7 +7368,7 @@
       "github_name": "Sway",
       "github_color": "#00F58C",
       "github_graphql_id": "LAN_kgDNA4A",
-      "github_bytes": 54,
+      "github_bytes": 70,
       "reported_by_github": true,
       "canonical_members": [
         692
@@ -7430,7 +7428,7 @@
       "github_name": "TL-Verilog",
       "github_color": "#C40023",
       "github_graphql_id": "LAN_kgDNA4s",
-      "github_bytes": 224,
+      "github_bytes": 255,
       "reported_by_github": true,
       "canonical_members": [
         697
@@ -7475,7 +7473,7 @@
       "github_name": "TXL",
       "github_color": "#0178b8",
       "github_graphql_id": "MDg6TGFuZ3VhZ2UyOTE=",
-      "github_bytes": 207,
+      "github_bytes": 205,
       "reported_by_github": true,
       "canonical_members": [
         705
@@ -7653,11 +7651,11 @@
       "canonical_ordinal": 725,
       "linguist_language_id": 436081647,
       "upstream_color": "#8ea64c",
-      "github_name": "Tree-sitter Query",
-      "github_color": "#8ea64c",
-      "github_graphql_id": "LAN_kgDNA-0",
-      "github_bytes": 107,
-      "reported_by_github": true,
+      "github_name": null,
+      "github_color": null,
+      "github_graphql_id": null,
+      "github_bytes": null,
+      "reported_by_github": false,
       "canonical_members": [
         725
       ]
@@ -7823,7 +7821,7 @@
       "github_name": "VBA",
       "github_color": "#867db1",
       "github_graphql_id": "MDg6TGFuZ3VhZ2U3MjY=",
-      "github_bytes": 776,
+      "github_bytes": 1373,
       "reported_by_github": true,
       "canonical_members": [
         741
@@ -7853,7 +7851,7 @@
       "github_name": "VCL",
       "github_color": "#148AA8",
       "github_graphql_id": "MDg6TGFuZ3VhZ2UzNzY=",
-      "github_bytes": 240,
+      "github_bytes": 241,
       "reported_by_github": true,
       "canonical_members": [
         743
@@ -8500,7 +8498,7 @@
       "github_name": "Zimpl",
       "github_color": "#d67711",
       "github_graphql_id": "MDg6TGFuZ3VhZ2UzNzU=",
-      "github_bytes": 819,
+      "github_bytes": 840,
       "reported_by_github": true,
       "canonical_members": [
         808
@@ -8650,7 +8648,7 @@
       "github_name": "ooc",
       "github_color": "#b0b77e",
       "github_graphql_id": "MDg6TGFuZ3VhZ2UxODk=",
-      "github_bytes": 55,
+      "github_bytes": 91,
       "reported_by_github": true,
       "canonical_members": [
         827

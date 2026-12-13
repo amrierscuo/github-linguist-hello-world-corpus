@@ -4,7 +4,7 @@
 
 Explore GitHub Linguist through small examples and recorded verification evidence. The dashboard lists **578 names**, numbered **#001 through #578**, with search, language colors, and detail views that work on phones. It opens in the full list by default; Compact view shows 60 names per page.
 
-The recorded GitHub observation found **575 names** in the repository language statistics. ArkTS, Bend, and LLVM TableGen are marked separately because they appear in the frozen reference but were absent from that observation. These counts describe the snapshot and the observation.
+The latest GitHub observation (2026-12-13) found **577 of the 578 names** in the repository language statistics. Tree-sitter Query is marked separately: its `.scm` file is now attributed elsewhere by the service. These counts describe the snapshot and the observation.
 
 ## Corpus and reproducibility
 
@@ -20,8 +20,9 @@ The reference contains 563 programming, 71 markup, 184 data, and 18 prose entrie
 | Main samples with verified syntax | 830 / 836 |
 | Main samples with verified behavior | 830 / 836 |
 | Language and extension pairs with a file | 1745 / 1749 |
+| Dex names reported in GitHub language statistics ([observation](tracking/GITHUB_CURRENT.md), 2026-12-13) | 577 / 578 |
 
-Remaining entries, easiest first. Syntax and behavior are unverified for all six.
+Remaining main entries, easiest first. Syntax and behavior are unverified for all six.
 
 | Entry | Still to do | Obstacle |
 | --- | --- | --- |
@@ -31,6 +32,15 @@ Remaining entries, easiest first. Syntax and behavior are unverified for all six
 | #465 [NetLinx](examples/%23465%20NetLinx/README.md) | Compile `hello.axs` and run it on a controller. | AMX NetLinx Studio usually needs a dealer account; behavior needs an AMX controller. |
 | #330 [Jai](examples/%23330%20Jai/README.md) | Compile and run the program. | The compiler is only available in a closed, invitation-only beta. |
 | #179 [EQ](examples/%23179%20EQ/README.md) | Compile and run the program. | The `eqc` compiler is no longer distributed or archived anywhere found so far. |
+
+Language and extension pairs still without a file (4 of 1749). Each variant folder documents the blocker.
+
+| Entry | Extension | Still to do | Obstacle |
+| --- | --- | --- | --- |
+| #756 [Visual Basic 6.0](examples/%23756%20Visual%20Basic%206.0/README.md) | [`.Dsr`](examples/%23756%20Visual%20Basic%206.0/variants/dsr-56141c9c/README.md) | Save a DataReport designer from the VB6 IDE. | The VB6 IDE is no longer sold or distributed; the binary `.dsx` companion cannot be produced without it. |
+| #587 [REALbasic](examples/%23587%20REALbasic/README.md) | [`.rbres`](examples/%23587%20REALbasic/variants/rbres-d3a6499f/README.md) | Export a resource file from REALbasic or Real Studio. | Old Real Studio releases are not offered for direct download; the format is binary. |
+| #587 [REALbasic](examples/%23587%20REALbasic/README.md) | [`.rbuistate`](examples/%23587%20REALbasic/variants/rbuistate-7b025da0/README.md) | Let the REALbasic IDE save its UI state for a project. | Same IDE requirement; current Xojo writes `.xojo_uistate` instead. |
+| #775 [Wolfram Language](examples/%23775%20Wolfram%20Language/README.md) | [`.nbp`](examples/%23775%20Wolfram%20Language/variants/nbp-033a34e8/README.md) | Save a Player notebook from Mathematica. | Needs a paid Wolfram product; no genuine `.nbp` was found in public repositories. |
 
 Latest verification batch: **2026-12-12**. It added one main syntax and behavior check. The corpus now has 830 verified main examples. See the [recorded checks](tracking/VERIFICATION_20261212_830.md) and the [546-example checkpoint](tracking/VERIFICATION_20261105_TARGET546.md).
 

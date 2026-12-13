@@ -1,7 +1,7 @@
 {
-  "observed_at_utc": "2026-10-09T09:00:19.237648+00:00",
+  "observed_at_utc": "2026-12-13T13:13:42.431644+00:00",
   "repository": "amrierscuo/github-linguist-hello-world-corpus",
-  "source_commit_pushed_before_observation": "a664768c794aa6d6a5ded3a412e748c58939fd31",
+  "source_commit_pushed_before_observation": "8c2aba3960724a97100feb167a9933d4f764a092",
   "cache_commit_is_exposed_by_api": false,
   "sources": [
     "https://docs.github.com/en/graphql/reference/objects#language",
@@ -10,13 +10,11 @@
   "id_note": "GitHub GraphQL IDs are opaque IDs; language_id from the frozen Linguist YAML and dashboard ordinal are separate identifiers.",
   "reference_sha256": "183243e30496ba53f5f8743b0e39c9f0e0bccc5a32639f7b541cc2285db0e043",
   "expected_count": 578,
-  "detected_count": 575,
+  "detected_count": 577,
   "missing": [
-    "ArkTS",
-    "Bend",
-    "LLVM TableGen"
+    "Tree-sitter Query"
   ],
-  "total_bytes": 273374,
+  "total_bytes": 285793,
   "languages": [
     {
       "name": "1C Enterprise",
@@ -28,7 +26,7 @@
       "name": "4D",
       "color": "#004289",
       "id": "MDg6TGFuZ3VhZ2U3NTE=",
-      "bytes": 23
+      "bytes": 57
     },
     {
       "name": "ABAP",
@@ -41,6 +39,72 @@
       "color": "#555e25",
       "id": "MDg6TGFuZ3VhZ2U3ODA=",
       "bytes": 210
+    },
+    {
+      "name": "AGS Script",
+      "color": "#B9D9FF",
+      "id": "MDg6TGFuZ3VhZ2UzODc=",
+      "bytes": 156
+    },
+    {
+      "name": "AIDL",
+      "color": "#34EB6B",
+      "id": "MDg6TGFuZ3VhZ2U3OTg=",
+      "bytes": 192
+    },
+    {
+      "name": "AL",
+      "color": "#3AA2B5",
+      "id": "MDg6TGFuZ3VhZ2U3NzE=",
+      "bytes": 335
+    },
+    {
+      "name": "ALGOL",
+      "color": "#D1E0DB",
+      "id": "LAN_kgDNBCE",
+      "bytes": 61
+    },
+    {
+      "name": "AMPL",
+      "color": "#E6EFBB",
+      "id": "MDg6TGFuZ3VhZ2U0NTc=",
+      "bytes": 82
+    },
+    {
+      "name": "ANTLR",
+      "color": "#9DC3FF",
+      "id": "MDg6TGFuZ3VhZ2UzMjE=",
+      "bytes": 72
+    },
+    {
+      "name": "API Blueprint",
+      "color": "#2ACCA8",
+      "id": "MDg6TGFuZ3VhZ2U0NjY=",
+      "bytes": 130
+    },
+    {
+      "name": "APL",
+      "color": "#5A8164",
+      "id": "MDg6TGFuZ3VhZ2UzOTQ=",
+      "bytes": 44
+    },
+    {
+      "name": "ASL",
+      "color": null,
+      "id": "MDg6TGFuZ3VhZ2U3NjU=",
+      "bytes": 366
+    },
+    {
+      "name": "ASP.NET",
+      "color": "#9400ff",
+      "id": "MDg6TGFuZ3VhZ2U3NjQ=",
+      "bytes": 1103
+    },
+    {
+      "name": "ATS",
+      "color": "#1ac620",
+      "id": "MDg6TGFuZ3VhZ2UzNDQ=",
+      "bytes": 402
     },
     {
       "name": "ActionScript",
@@ -61,28 +125,10 @@
       "bytes": 611
     },
     {
-      "name": "AGS Script",
-      "color": "#B9D9FF",
-      "id": "MDg6TGFuZ3VhZ2UzODc=",
-      "bytes": 160
-    },
-    {
-      "name": "AIDL",
-      "color": "#34EB6B",
-      "id": "MDg6TGFuZ3VhZ2U3OTg=",
-      "bytes": 192
-    },
-    {
       "name": "Aiken",
       "color": "#640ff8",
       "id": "LAN_kgDNA_0",
       "bytes": 242
-    },
-    {
-      "name": "AL",
-      "color": "#3AA2B5",
-      "id": "MDg6TGFuZ3VhZ2U3NzE=",
-      "bytes": 335
     },
     {
       "name": "Aleo",
@@ -91,22 +137,10 @@
       "bytes": 196
     },
     {
-      "name": "ALGOL",
-      "color": "#D1E0DB",
-      "id": "LAN_kgDNBCE",
-      "bytes": 61
-    },
-    {
       "name": "Alloy",
       "color": "#64C800",
       "id": "MDg6TGFuZ3VhZ2UzNTc=",
       "bytes": 299
-    },
-    {
-      "name": "AMPL",
-      "color": "#E6EFBB",
-      "id": "MDg6TGFuZ3VhZ2U0NTc=",
-      "bytes": 82
     },
     {
       "name": "AngelScript",
@@ -127,28 +161,10 @@
       "bytes": 136
     },
     {
-      "name": "ANTLR",
-      "color": "#9DC3FF",
-      "id": "MDg6TGFuZ3VhZ2UzMjE=",
-      "bytes": 72
-    },
-    {
       "name": "Apex",
       "color": "#1797c0",
       "id": "MDg6TGFuZ3VhZ2UyNzA=",
       "bytes": 340
-    },
-    {
-      "name": "API Blueprint",
-      "color": "#2ACCA8",
-      "id": "MDg6TGFuZ3VhZ2U0NjY=",
-      "bytes": 130
-    },
-    {
-      "name": "APL",
-      "color": "#5A8164",
-      "id": "MDg6TGFuZ3VhZ2UzOTQ=",
-      "bytes": 44
     },
     {
       "name": "AppleScript",
@@ -163,16 +179,10 @@
       "bytes": 22
     },
     {
-      "name": "ASL",
-      "color": null,
-      "id": "MDg6TGFuZ3VhZ2U3NjU=",
-      "bytes": 366
-    },
-    {
-      "name": "ASP.NET",
-      "color": "#9400ff",
-      "id": "MDg6TGFuZ3VhZ2U3NjQ=",
-      "bytes": 1103
+      "name": "ArkTS",
+      "color": "#0080ff",
+      "id": "LAN_kgDNBEg",
+      "bytes": 199
     },
     {
       "name": "AspectJ",
@@ -197,12 +207,6 @@
       "color": "#ff0000",
       "id": "MDg6TGFuZ3VhZ2U2OTM=",
       "bytes": 57
-    },
-    {
-      "name": "ATS",
-      "color": "#1ac620",
-      "id": "MDg6TGFuZ3VhZ2UzNDQ=",
-      "bytes": 402
     },
     {
       "name": "Augeas",
@@ -247,12 +251,6 @@
       "bytes": 99
     },
     {
-      "name": "Ballerina",
-      "color": "#FF5000",
-      "id": "MDg6TGFuZ3VhZ2U2NTU=",
-      "bytes": 119
-    },
-    {
       "name": "BAML",
       "color": "#a855f7",
       "id": "LAN_kgDNBCY",
@@ -265,16 +263,28 @@
       "bytes": 37
     },
     {
-      "name": "Batchfile",
-      "color": "#C1F12E",
-      "id": "MDg6TGFuZ3VhZ2U0NjM=",
-      "bytes": 144
-    },
-    {
       "name": "BBCode",
       "color": "#CAFF42",
       "id": "LAN_kgDNBDQ",
       "bytes": 21
+    },
+    {
+      "name": "BQN",
+      "color": "#2b7067",
+      "id": "LAN_kgDNA6k",
+      "bytes": 59
+    },
+    {
+      "name": "Ballerina",
+      "color": "#FF5000",
+      "id": "MDg6TGFuZ3VhZ2U2NTU=",
+      "bytes": 119
+    },
+    {
+      "name": "Batchfile",
+      "color": "#C1F12E",
+      "id": "MDg6TGFuZ3VhZ2U0NjM=",
+      "bytes": 144
     },
     {
       "name": "Beef",
@@ -287,6 +297,12 @@
       "color": null,
       "id": "MDg6TGFuZ3VhZ2U0NTg=",
       "bytes": 70
+    },
+    {
+      "name": "Bend",
+      "color": "#8b83b5",
+      "id": "LAN_kgDNBFE",
+      "bytes": 82
     },
     {
       "name": "Berry",
@@ -361,12 +377,6 @@
       "bytes": 785
     },
     {
-      "name": "BQN",
-      "color": "#2b7067",
-      "id": "LAN_kgDNA6k",
-      "bytes": 59
-    },
-    {
       "name": "Brainfuck",
       "color": "#2F2530",
       "id": "MDg6TGFuZ3VhZ2U0NDY=",
@@ -406,13 +416,61 @@
       "name": "C++",
       "color": "#f34b7d",
       "id": "MDg6TGFuZ3VhZ2UxNDI=",
-      "bytes": 5463
+      "bytes": 5482
     },
     {
       "name": "C3",
       "color": "#2563eb",
       "id": "LAN_kgDNBAw",
       "bytes": 83
+    },
+    {
+      "name": "CAP CDS",
+      "color": "#0092d1",
+      "id": "LAN_kgDNA1Q",
+      "bytes": 133
+    },
+    {
+      "name": "CLIPS",
+      "color": "#00A300",
+      "id": "MDg6TGFuZ3VhZ2UyODg=",
+      "bytes": 156
+    },
+    {
+      "name": "CMake",
+      "color": "#DA3434",
+      "id": "MDg6TGFuZ3VhZ2U0NDA=",
+      "bytes": 380
+    },
+    {
+      "name": "COBOL",
+      "color": null,
+      "id": "MDg6TGFuZ3VhZ2UzMTI=",
+      "bytes": 654
+    },
+    {
+      "name": "CQL",
+      "color": "#006091",
+      "id": "LAN_kgDNBBU",
+      "bytes": 447
+    },
+    {
+      "name": "CSS",
+      "color": "#663399",
+      "id": "MDg6TGFuZ3VhZ2UzMDg=",
+      "bytes": 239
+    },
+    {
+      "name": "CUE",
+      "color": "#5886E1",
+      "id": "MDg6TGFuZ3VhZ2U4MDE=",
+      "bytes": 107
+    },
+    {
+      "name": "CWeb",
+      "color": "#00007a",
+      "id": "MDg6TGFuZ3VhZ2U2NDI=",
+      "bytes": 177
     },
     {
       "name": "Cadence",
@@ -431,12 +489,6 @@
       "color": "#00868B",
       "id": "LAN_kgDNBBY",
       "bytes": 40
-    },
-    {
-      "name": "CAP CDS",
-      "color": "#0092d1",
-      "id": "LAN_kgDNA1Q",
-      "bytes": 133
     },
     {
       "name": "Cap'n Proto",
@@ -472,7 +524,7 @@
       "name": "Charity",
       "color": null,
       "id": "MDg6TGFuZ3VhZ2U0ODE=",
-      "bytes": 113
+      "bytes": 17
     },
     {
       "name": "ChucK",
@@ -523,12 +575,6 @@
       "bytes": 127
     },
     {
-      "name": "CLIPS",
-      "color": "#00A300",
-      "id": "MDg6TGFuZ3VhZ2UyODg=",
-      "bytes": 156
-    },
-    {
       "name": "Clojure",
       "color": "#db5855",
       "id": "MDg6TGFuZ3VhZ2UxODA=",
@@ -545,18 +591,6 @@
       "color": "#0009b5",
       "id": "LAN_kgDNBAU",
       "bytes": 59
-    },
-    {
-      "name": "CMake",
-      "color": "#DA3434",
-      "id": "MDg6TGFuZ3VhZ2U0NDA=",
-      "bytes": 380
-    },
-    {
-      "name": "COBOL",
-      "color": null,
-      "id": "MDg6TGFuZ3VhZ2UzMTI=",
-      "bytes": 654
     },
     {
       "name": "CodeQL",
@@ -607,12 +641,6 @@
       "bytes": 106
     },
     {
-      "name": "CQL",
-      "color": "#006091",
-      "id": "LAN_kgDNBBU",
-      "bytes": 447
-    },
-    {
       "name": "Crystal",
       "color": "#000100",
       "id": "MDg6TGFuZ3VhZ2UzMzg=",
@@ -637,34 +665,16 @@
       "bytes": 123
     },
     {
-      "name": "CSS",
-      "color": "#663399",
-      "id": "MDg6TGFuZ3VhZ2UzMDg=",
-      "bytes": 239
-    },
-    {
       "name": "Cuda",
       "color": "#3A4E3A",
       "id": "MDg6TGFuZ3VhZ2UzNjg=",
       "bytes": 812
     },
     {
-      "name": "CUE",
-      "color": "#5886E1",
-      "id": "MDg6TGFuZ3VhZ2U4MDE=",
-      "bytes": 107
-    },
-    {
       "name": "Curry",
       "color": "#531242",
       "id": "LAN_kgDNAz0",
       "bytes": 74
-    },
-    {
-      "name": "CWeb",
-      "color": "#00007a",
-      "id": "MDg6TGFuZ3VhZ2U2NDI=",
-      "bytes": 177
     },
     {
       "name": "Cycript",
@@ -695,6 +705,24 @@
       "color": "#526ee8",
       "id": "LAN_kgDNA4k",
       "bytes": 50
+    },
+    {
+      "name": "DIGITAL Command Language",
+      "color": null,
+      "id": "MDg6TGFuZ3VhZ2U0NjU=",
+      "bytes": 71
+    },
+    {
+      "name": "DM",
+      "color": "#447265",
+      "id": "MDg6TGFuZ3VhZ2UzMjQ=",
+      "bytes": 70
+    },
+    {
+      "name": "DTrace",
+      "color": null,
+      "id": "MDg6TGFuZ3VhZ2U0NTQ=",
+      "bytes": 87
     },
     {
       "name": "Dafny",
@@ -733,18 +761,6 @@
       "bytes": 52
     },
     {
-      "name": "DIGITAL Command Language",
-      "color": null,
-      "id": "MDg6TGFuZ3VhZ2U0NjU=",
-      "bytes": 71
-    },
-    {
-      "name": "DM",
-      "color": "#447265",
-      "id": "MDg6TGFuZ3VhZ2UzMjQ=",
-      "bytes": 70
-    },
-    {
       "name": "Dockerfile",
       "color": "#384d54",
       "id": "MDg6TGFuZ3VhZ2U1MzU=",
@@ -757,16 +773,10 @@
       "bytes": 64
     },
     {
-      "name": "DTrace",
-      "color": null,
-      "id": "MDg6TGFuZ3VhZ2U0NTQ=",
-      "bytes": 87
-    },
-    {
       "name": "Dune",
       "color": "#89421e",
       "id": "LAN_kgDNA6w",
-      "bytes": 42
+      "bytes": 99
     },
     {
       "name": "Dylan",
@@ -781,22 +791,28 @@
       "bytes": 25
     },
     {
-      "name": "Earthly",
-      "color": "#2af0ff",
-      "id": "LAN_kgDNAy0",
-      "bytes": 147
-    },
-    {
-      "name": "eC",
-      "color": "#913960",
-      "id": "MDg6TGFuZ3VhZ2UyNzE=",
-      "bytes": 294
-    },
-    {
       "name": "ECL",
       "color": "#8a1267",
       "id": "MDg6TGFuZ3VhZ2UyODE=",
       "bytes": 167
+    },
+    {
+      "name": "EJS",
+      "color": "#a91e50",
+      "id": "MDg6TGFuZ3VhZ2U1Mzg=",
+      "bytes": 101
+    },
+    {
+      "name": "EQ",
+      "color": "#a78649",
+      "id": "MDg6TGFuZ3VhZ2U1MDc=",
+      "bytes": 100
+    },
+    {
+      "name": "Earthly",
+      "color": "#2af0ff",
+      "id": "LAN_kgDNAy0",
+      "bytes": 147
     },
     {
       "name": "Edge",
@@ -817,14 +833,8 @@
       "bytes": 118
     },
     {
-      "name": "EJS",
-      "color": "#a91e50",
-      "id": "MDg6TGFuZ3VhZ2U1Mzg=",
-      "bytes": 101
-    },
-    {
       "name": "Elixir",
-      "color": "#6e4a7e",
+      "color": "#8847B9",
       "id": "MDg6TGFuZ3VhZ2UyNjM=",
       "bytes": 206
     },
@@ -853,12 +863,6 @@
       "bytes": 56
     },
     {
-      "name": "EQ",
-      "color": "#a78649",
-      "id": "MDg6TGFuZ3VhZ2U1MDc=",
-      "bytes": 100
-    },
-    {
       "name": "Erlang",
       "color": "#B83998",
       "id": "MDg6TGFuZ3VhZ2UxNTM=",
@@ -880,7 +884,25 @@
       "name": "F*",
       "color": "#572e30",
       "id": "MDg6TGFuZ3VhZ2U2ODM=",
-      "bytes": 200
+      "bytes": 216
+    },
+    {
+      "name": "FIRRTL",
+      "color": "#2f632f",
+      "id": "LAN_kgDNA6U",
+      "bytes": 601
+    },
+    {
+      "name": "FLUX",
+      "color": "#88ccff",
+      "id": "MDg6TGFuZ3VhZ2UzMzk=",
+      "bytes": 309
+    },
+    {
+      "name": "FPP",
+      "color": "#d37327",
+      "id": "LAN_kgDNBD4",
+      "bytes": 133
     },
     {
       "name": "Factor",
@@ -919,12 +941,6 @@
       "bytes": 21
     },
     {
-      "name": "FIRRTL",
-      "color": "#2f632f",
-      "id": "LAN_kgDNA6U",
-      "bytes": 580
-    },
-    {
       "name": "Flix",
       "color": "#d44a45",
       "id": "LAN_kgDNBA8",
@@ -937,12 +953,6 @@
       "bytes": 26
     },
     {
-      "name": "FLUX",
-      "color": "#88ccff",
-      "id": "MDg6TGFuZ3VhZ2UzMzk=",
-      "bytes": 216
-    },
-    {
       "name": "Forth",
       "color": "#341708",
       "id": "MDg6TGFuZ3VhZ2UyOTM=",
@@ -953,12 +963,6 @@
       "color": "#4d41b1",
       "id": "MDg6TGFuZ3VhZ2UxNzg=",
       "bytes": 1097
-    },
-    {
-      "name": "FPP",
-      "color": "#d37327",
-      "id": "LAN_kgDNBD4",
-      "bytes": 133
     },
     {
       "name": "FreeBASIC",
@@ -989,12 +993,6 @@
       "color": "#D08CF2",
       "id": "MDg6TGFuZ3VhZ2U1NDI=",
       "bytes": 57
-    },
-    {
-      "name": "Game Maker Language",
-      "color": "#71b417",
-      "id": "MDg6TGFuZ3VhZ2UzNTI=",
-      "bytes": 67
     },
     {
       "name": "GAML",
@@ -1039,6 +1037,24 @@
       "bytes": 668
     },
     {
+      "name": "GLSL",
+      "color": "#5686a5",
+      "id": "MDg6TGFuZ3VhZ2U0NTI=",
+      "bytes": 7191
+    },
+    {
+      "name": "GSC",
+      "color": "#FF6800",
+      "id": "LAN_kgDNAzY",
+      "bytes": 137
+    },
+    {
+      "name": "Game Maker Language",
+      "color": "#71b417",
+      "id": "MDg6TGFuZ3VhZ2UzNTI=",
+      "bytes": 77
+    },
+    {
       "name": "Genero 4gl",
       "color": "#63408e",
       "id": "LAN_kgDNA5o",
@@ -1048,7 +1064,7 @@
       "name": "Genero per",
       "color": "#d8df39",
       "id": "LAN_kgDNA5g",
-      "bytes": 119
+      "bytes": 114
     },
     {
       "name": "Genie",
@@ -1073,12 +1089,6 @@
       "color": "#ffaff3",
       "id": "LAN_kgDNAzk",
       "bytes": 65
-    },
-    {
-      "name": "GLSL",
-      "color": "#5686a5",
-      "id": "MDg6TGFuZ3VhZ2U0NTI=",
-      "bytes": 7191
     },
     {
       "name": "Glyph",
@@ -1141,10 +1151,28 @@
       "bytes": 477
     },
     {
-      "name": "GSC",
-      "color": "#FF6800",
-      "id": "LAN_kgDNAzY",
-      "bytes": 137
+      "name": "HCL",
+      "color": "#844FBA",
+      "id": "MDg6TGFuZ3VhZ2U0Nzk=",
+      "bytes": 711
+    },
+    {
+      "name": "HIP",
+      "color": "#4F3A4F",
+      "id": "LAN_kgDNA_4",
+      "bytes": 876
+    },
+    {
+      "name": "HLSL",
+      "color": "#aace60",
+      "id": "MDg6TGFuZ3VhZ2U0OTc=",
+      "bytes": 1761
+    },
+    {
+      "name": "HTML",
+      "color": "#e34c26",
+      "id": "MDg6TGFuZ3VhZ2U0MTc=",
+      "bytes": 3415
     },
     {
       "name": "Hack",
@@ -1189,46 +1217,16 @@
       "bytes": 777
     },
     {
-      "name": "HCL",
-      "color": "#844FBA",
-      "id": "MDg6TGFuZ3VhZ2U0Nzk=",
-      "bytes": 711
-    },
-    {
-      "name": "HIP",
-      "color": "#4F3A4F",
-      "id": "LAN_kgDNA_4",
-      "bytes": 876
-    },
-    {
       "name": "HiveQL",
       "color": "#dce200",
       "id": "MDg6TGFuZ3VhZ2U2NzM=",
       "bytes": 96
     },
     {
-      "name": "HLSL",
-      "color": "#aace60",
-      "id": "MDg6TGFuZ3VhZ2U0OTc=",
-      "bytes": 1761
-    },
-    {
       "name": "HolyC",
       "color": "#ffefaf",
       "id": "MDg6TGFuZ3VhZ2U3MTA=",
       "bytes": 96
-    },
-    {
-      "name": "hoon",
-      "color": "#00b171",
-      "id": "LAN_kgDNAz4",
-      "bytes": 47
-    },
-    {
-      "name": "HTML",
-      "color": "#e34c26",
-      "id": "MDg6TGFuZ3VhZ2U0MTc=",
-      "bytes": 3415
     },
     {
       "name": "Hurl",
@@ -1255,12 +1253,6 @@
       "bytes": 146
     },
     {
-      "name": "Idris",
-      "color": "#b30000",
-      "id": "MDg6TGFuZ3VhZ2UzMzI=",
-      "bytes": 159
-    },
-    {
       "name": "IGOR Pro",
       "color": "#0000cc",
       "id": "MDg6TGFuZ3VhZ2UzOTY=",
@@ -1273,6 +1265,24 @@
       "bytes": 311
     },
     {
+      "name": "ISPC",
+      "color": "#2D68B1",
+      "id": "LAN_kgDNA_M",
+      "bytes": 54
+    },
+    {
+      "name": "Idris",
+      "color": "#b30000",
+      "id": "MDg6TGFuZ3VhZ2UzMzI=",
+      "bytes": 159
+    },
+    {
+      "name": "ImHex Pattern Language",
+      "color": "#3a6be0",
+      "id": "LAN_kgDNBD0",
+      "bytes": 95
+    },
+    {
       "name": "ImageJ Macro",
       "color": "#99AAFF",
       "id": "MDg6TGFuZ3VhZ2U3Nzk=",
@@ -1283,12 +1293,6 @@
       "color": "#16cec6",
       "id": "LAN_kgDNA3I",
       "bytes": 28
-    },
-    {
-      "name": "ImHex Pattern Language",
-      "color": "#3a6be0",
-      "id": "LAN_kgDNBD0",
-      "bytes": 95
     },
     {
       "name": "Inform 7",
@@ -1327,16 +1331,28 @@
       "bytes": 500
     },
     {
-      "name": "ISPC",
-      "color": "#2D68B1",
-      "id": "LAN_kgDNA_M",
-      "bytes": 54
-    },
-    {
       "name": "J",
       "color": "#9EEDFF",
       "id": "MDg6TGFuZ3VhZ2UzMTU=",
       "bytes": 131
+    },
+    {
+      "name": "JASS",
+      "color": "#FF0303",
+      "id": "LAN_kgDNBDk",
+      "bytes": 93
+    },
+    {
+      "name": "JCL",
+      "color": "#d90e09",
+      "id": "LAN_kgDNA38",
+      "bytes": 166
+    },
+    {
+      "name": "JSONiq",
+      "color": "#40d47e",
+      "id": "MDg6TGFuZ3VhZ2UzNjE=",
+      "bytes": 16
     },
     {
       "name": "Jac",
@@ -1363,12 +1379,6 @@
       "bytes": 304
     },
     {
-      "name": "JASS",
-      "color": "#FF0303",
-      "id": "LAN_kgDNBDk",
-      "bytes": 93
-    },
-    {
       "name": "Java",
       "color": "#b07219",
       "id": "MDg6TGFuZ3VhZ2UxNTg=",
@@ -1379,12 +1389,6 @@
       "color": "#f1e05a",
       "id": "MDg6TGFuZ3VhZ2UxNDA=",
       "bytes": 13148
-    },
-    {
-      "name": "JCL",
-      "color": "#d90e09",
-      "id": "LAN_kgDNA38",
-      "bytes": 166
     },
     {
       "name": "JetBrains MPS",
@@ -1403,18 +1407,6 @@
       "color": "#843179",
       "id": "MDg6TGFuZ3VhZ2U2NDA=",
       "bytes": 145
-    },
-    {
-      "name": "jq",
-      "color": "#c7254e",
-      "id": "MDg6TGFuZ3VhZ2U3ODg=",
-      "bytes": 24
-    },
-    {
-      "name": "JSONiq",
-      "color": "#40d47e",
-      "id": "MDg6TGFuZ3VhZ2UzNjE=",
-      "bytes": 16
     },
     {
       "name": "Jsonnet",
@@ -1441,6 +1433,24 @@
       "bytes": 222
     },
     {
+      "name": "KCL",
+      "color": "#7ABABF",
+      "id": "LAN_kgDNBBk",
+      "bytes": 102
+    },
+    {
+      "name": "KFramework",
+      "color": "#4195c5",
+      "id": "LAN_kgDNBBo",
+      "bytes": 144
+    },
+    {
+      "name": "KRL",
+      "color": "#28430A",
+      "id": "MDg6TGFuZ3VhZ2UzMzA=",
+      "bytes": 140
+    },
+    {
       "name": "Kaitai Struct",
       "color": "#773b37",
       "id": "MDg6TGFuZ3VhZ2U3NzA=",
@@ -1453,22 +1463,10 @@
       "bytes": 28
     },
     {
-      "name": "KCL",
-      "color": "#7ABABF",
-      "id": "LAN_kgDNBBk",
-      "bytes": 102
-    },
-    {
       "name": "KerboScript",
       "color": "#41adf0",
       "id": "LAN_kgDNA34",
       "bytes": 51
-    },
-    {
-      "name": "KFramework",
-      "color": "#4195c5",
-      "id": "LAN_kgDNBBo",
-      "bytes": 144
     },
     {
       "name": "Kit",
@@ -1477,16 +1475,16 @@
       "bytes": 61
     },
     {
-      "name": "Koka",
-      "color": "#215166",
-      "id": "LAN_kgDNA_w",
-      "bytes": 80
-    },
-    {
       "name": "KoLMafia ASH",
       "color": "#B9D9B9",
       "id": "LAN_kgDNBBA",
       "bytes": 86
+    },
+    {
+      "name": "Koka",
+      "color": "#215166",
+      "id": "LAN_kgDNA_w",
+      "bytes": 80
     },
     {
       "name": "Kotlin",
@@ -1495,22 +1493,40 @@
       "bytes": 202
     },
     {
-      "name": "KRL",
-      "color": "#28430A",
-      "id": "MDg6TGFuZ3VhZ2UzMzA=",
-      "bytes": 140
+      "name": "LFE",
+      "color": "#4C3023",
+      "id": "MDg6TGFuZ3VhZ2U1NzI=",
+      "bytes": 97
     },
     {
-      "name": "kvlang",
-      "color": "#1da6e0",
-      "id": "LAN_kgDNAzI",
-      "bytes": 51
+      "name": "LLVM",
+      "color": "#185619",
+      "id": "MDg6TGFuZ3VhZ2U0NDM=",
+      "bytes": 353
+    },
+    {
+      "name": "LLVM TableGen",
+      "color": "#6E8B3D",
+      "id": "LAN_kgDNBFM",
+      "bytes": 122
+    },
+    {
+      "name": "LOLCODE",
+      "color": "#cc9900",
+      "id": "MDg6TGFuZ3VhZ2UzOTk=",
+      "bytes": 124
+    },
+    {
+      "name": "LSL",
+      "color": "#3d9970",
+      "id": "MDg6TGFuZ3VhZ2UzOTc=",
+      "bytes": 250
     },
     {
       "name": "LabVIEW",
       "color": "#fede06",
       "id": "MDg6TGFuZ3VhZ2UzODY=",
-      "bytes": 1015
+      "bytes": 10214
     },
     {
       "name": "Lambdapi",
@@ -1538,7 +1554,7 @@
     },
     {
       "name": "Lean",
-      "color": null,
+      "color": "#3d6ac9",
       "id": "MDg6TGFuZ3VhZ2U0NDk=",
       "bytes": 13966
     },
@@ -1546,7 +1562,7 @@
       "name": "Leo",
       "color": "#C4FFC2",
       "id": "LAN_kgDNBAE",
-      "bytes": 178
+      "bytes": 206
     },
     {
       "name": "Less",
@@ -1559,12 +1575,6 @@
       "color": "#DBCA00",
       "id": "MDg6TGFuZ3VhZ2U0NzQ=",
       "bytes": 1432
-    },
-    {
-      "name": "LFE",
-      "color": "#4C3023",
-      "id": "MDg6TGFuZ3VhZ2U1NzI=",
-      "bytes": 97
     },
     {
       "name": "LigoLANG",
@@ -1621,12 +1631,6 @@
       "bytes": 56
     },
     {
-      "name": "LLVM",
-      "color": "#185619",
-      "id": "MDg6TGFuZ3VhZ2U0NDM=",
-      "bytes": 353
-    },
-    {
       "name": "Lobster",
       "color": "#f95428",
       "id": "LAN_kgDNBDU",
@@ -1645,12 +1649,6 @@
       "bytes": 196
     },
     {
-      "name": "LOLCODE",
-      "color": "#cc9900",
-      "id": "MDg6TGFuZ3VhZ2UzOTk=",
-      "bytes": 124
-    },
-    {
       "name": "LookML",
       "color": "#652B81",
       "id": "MDg6TGFuZ3VhZ2UzODU=",
@@ -1661,12 +1659,6 @@
       "color": null,
       "id": "MDg6TGFuZ3VhZ2U0MDk=",
       "bytes": 215
-    },
-    {
-      "name": "LSL",
-      "color": "#3d9970",
-      "id": "MDg6TGFuZ3VhZ2UzOTc=",
-      "bytes": 250
     },
     {
       "name": "Lua",
@@ -1691,6 +1683,48 @@
       "color": null,
       "id": "MDg6TGFuZ3VhZ2U0OTY=",
       "bytes": 256
+    },
+    {
+      "name": "MATLAB",
+      "color": "#e16737",
+      "id": "MDg6TGFuZ3VhZ2UyNDc=",
+      "bytes": 46
+    },
+    {
+      "name": "MAXScript",
+      "color": "#00a6a6",
+      "id": "MDg6TGFuZ3VhZ2U0OTA=",
+      "bytes": 150
+    },
+    {
+      "name": "MDX",
+      "color": "#fcb32c",
+      "id": "LAN_kgDNA4c",
+      "bytes": 51
+    },
+    {
+      "name": "MLIR",
+      "color": "#5EC8DB",
+      "id": "MDg6TGFuZ3VhZ2U3MjA=",
+      "bytes": 338
+    },
+    {
+      "name": "MQL4",
+      "color": "#62A8D6",
+      "id": "MDg6TGFuZ3VhZ2U1MTM=",
+      "bytes": 121
+    },
+    {
+      "name": "MQL5",
+      "color": "#4A76B8",
+      "id": "MDg6TGFuZ3VhZ2U1MTQ=",
+      "bytes": 359
+    },
+    {
+      "name": "MTML",
+      "color": "#b7e1f4",
+      "id": "MDg6TGFuZ3VhZ2U0Mjk=",
+      "bytes": 71
     },
     {
       "name": "Macaulay2",
@@ -1729,40 +1763,16 @@
       "bytes": 783
     },
     {
-      "name": "MATLAB",
-      "color": "#e16737",
-      "id": "MDg6TGFuZ3VhZ2UyNDc=",
-      "bytes": 46
-    },
-    {
       "name": "Max",
       "color": "#c4a79c",
       "id": "MDg6TGFuZ3VhZ2UyODA=",
       "bytes": 4761
     },
     {
-      "name": "MAXScript",
-      "color": "#00a6a6",
-      "id": "MDg6TGFuZ3VhZ2U0OTA=",
-      "bytes": 150
-    },
-    {
-      "name": "mcfunction",
-      "color": "#E22837",
-      "id": "MDg6TGFuZ3VhZ2U2OTc=",
-      "bytes": 68
-    },
-    {
-      "name": "mdsvex",
-      "color": "#5f9ea0",
-      "id": "LAN_kgDNA-4",
-      "bytes": 59
-    },
-    {
-      "name": "MDX",
-      "color": "#fcb32c",
-      "id": "LAN_kgDNA4c",
-      "bytes": 51
+      "name": "MeTTa",
+      "color": "#6a5acd",
+      "id": "LAN_kgDNBCU",
+      "bytes": 28
     },
     {
       "name": "Mercury",
@@ -1787,12 +1797,6 @@
       "color": "#8f14e9",
       "id": "MDg6TGFuZ3VhZ2U0ODc=",
       "bytes": 305
-    },
-    {
-      "name": "MeTTa",
-      "color": "#6a5acd",
-      "id": "LAN_kgDNBCU",
-      "bytes": 28
     },
     {
       "name": "MiniD",
@@ -1825,18 +1829,6 @@
       "bytes": 63
     },
     {
-      "name": "mIRC Script",
-      "color": "#3d57c3",
-      "id": "MDg6TGFuZ3VhZ2U3Mjc=",
-      "bytes": 40
-    },
-    {
-      "name": "MLIR",
-      "color": "#5EC8DB",
-      "id": "MDg6TGFuZ3VhZ2U3MjA=",
-      "bytes": 338
-    },
-    {
       "name": "Modelica",
       "color": "#de1d31",
       "id": "MDg6TGFuZ3VhZ2U0MTY=",
@@ -1864,7 +1856,7 @@
       "name": "Mojo",
       "color": "#ff4c1f",
       "id": "LAN_kgDNA6A",
-      "bytes": 38
+      "bytes": 39
     },
     {
       "name": "Monkey",
@@ -1909,30 +1901,6 @@
       "bytes": 254
     },
     {
-      "name": "MQL4",
-      "color": "#62A8D6",
-      "id": "MDg6TGFuZ3VhZ2U1MTM=",
-      "bytes": 121
-    },
-    {
-      "name": "MQL5",
-      "color": "#4A76B8",
-      "id": "MDg6TGFuZ3VhZ2U1MTQ=",
-      "bytes": 359
-    },
-    {
-      "name": "MTML",
-      "color": "#b7e1f4",
-      "id": "MDg6TGFuZ3VhZ2U0Mjk=",
-      "bytes": 71
-    },
-    {
-      "name": "mupad",
-      "color": "#244963",
-      "id": "MDg6TGFuZ3VhZ2U0NDg=",
-      "bytes": 24
-    },
-    {
       "name": "Mustache",
       "color": "#724b3b",
       "id": "MDg6TGFuZ3VhZ2U3NzY=",
@@ -1943,12 +1911,6 @@
       "color": null,
       "id": "MDg6TGFuZ3VhZ2U0NTY=",
       "bytes": 51
-    },
-    {
-      "name": "Nasal",
-      "color": "#1d2c4e",
-      "id": "LAN_kgDNA1k",
-      "bytes": 57
     },
     {
       "name": "NASL",
@@ -1963,6 +1925,30 @@
       "bytes": 59
     },
     {
+      "name": "NMODL",
+      "color": "#00356B",
+      "id": "LAN_kgDNA6g",
+      "bytes": 70
+    },
+    {
+      "name": "NSIS",
+      "color": null,
+      "id": "MDg6TGFuZ3VhZ2U0Mzg=",
+      "bytes": 411
+    },
+    {
+      "name": "NWScript",
+      "color": "#111522",
+      "id": "MDg6TGFuZ3VhZ2U3NzM=",
+      "bytes": 92
+    },
+    {
+      "name": "Nasal",
+      "color": "#1d2c4e",
+      "id": "LAN_kgDNA1k",
+      "bytes": 57
+    },
+    {
       "name": "Nearley",
       "color": "#990000",
       "id": "MDg6TGFuZ3VhZ2U2NTc=",
@@ -1973,12 +1959,6 @@
       "color": "#3d3c6e",
       "id": "MDg6TGFuZ3VhZ2UyNTA=",
       "bytes": 149
-    },
-    {
-      "name": "nesC",
-      "color": "#94B0C7",
-      "id": "MDg6TGFuZ3VhZ2UzMjI=",
-      "bytes": 277
     },
     {
       "name": "NetLinx",
@@ -1996,7 +1976,7 @@
       "name": "NetLogo",
       "color": "#ff6375",
       "id": "MDg6TGFuZ3VhZ2UzMzE=",
-      "bytes": 445
+      "bytes": 735
     },
     {
       "name": "NewLisp",
@@ -2006,7 +1986,7 @@
     },
     {
       "name": "Nextflow",
-      "color": "#3ac486",
+      "color": "#0DC09D",
       "id": "MDg6TGFuZ3VhZ2U2NjY=",
       "bytes": 161
     },
@@ -2035,22 +2015,10 @@
       "bytes": 49
     },
     {
-      "name": "NMODL",
-      "color": "#00356B",
-      "id": "LAN_kgDNA6g",
-      "bytes": 70
-    },
-    {
       "name": "Noir",
       "color": "#2f1f49",
       "id": "LAN_kgDNA68",
       "bytes": 95
-    },
-    {
-      "name": "NSIS",
-      "color": null,
-      "id": "MDg6TGFuZ3VhZ2U0Mzg=",
-      "bytes": 411
     },
     {
       "name": "Nu",
@@ -2071,16 +2039,34 @@
       "bytes": 52
     },
     {
-      "name": "NWScript",
-      "color": "#111522",
-      "id": "MDg6TGFuZ3VhZ2U3NzM=",
-      "bytes": 92
+      "name": "OCaml",
+      "color": "#ef7a08",
+      "id": "MDg6TGFuZ3VhZ2UxNTk=",
+      "bytes": 811
+    },
+    {
+      "name": "OMNeT++ MSG",
+      "color": "#a0e0a0",
+      "id": "LAN_kgDNA_Q",
+      "bytes": 140
+    },
+    {
+      "name": "OMNeT++ NED",
+      "color": "#08607c",
+      "id": "LAN_kgDNA_Y",
+      "bytes": 310
     },
     {
       "name": "Oberon",
       "color": null,
       "id": "LAN_kgDNA6M",
       "bytes": 86
+    },
+    {
+      "name": "ObjectScript",
+      "color": "#424893",
+      "id": "MDg6TGFuZ3VhZ2U3MDY=",
+      "bytes": 109
     },
     {
       "name": "Objective-C",
@@ -2101,18 +2087,6 @@
       "bytes": 550
     },
     {
-      "name": "ObjectScript",
-      "color": "#424893",
-      "id": "MDg6TGFuZ3VhZ2U3MDY=",
-      "bytes": 109
-    },
-    {
-      "name": "OCaml",
-      "color": "#ef7a08",
-      "id": "MDg6TGFuZ3VhZ2UxNTk=",
-      "bytes": 811
-    },
-    {
       "name": "Odin",
       "color": "#60AFFE",
       "id": "MDg6TGFuZ3VhZ2U3NTA=",
@@ -2125,24 +2099,6 @@
       "bytes": 339
     },
     {
-      "name": "OMNeT++ MSG",
-      "color": "#a0e0a0",
-      "id": "LAN_kgDNA_Q",
-      "bytes": 140
-    },
-    {
-      "name": "OMNeT++ NED",
-      "color": "#08607c",
-      "id": "LAN_kgDNA_Y",
-      "bytes": 310
-    },
-    {
-      "name": "ooc",
-      "color": "#b0b77e",
-      "id": "MDg6TGFuZ3VhZ2UxODk=",
-      "bytes": 55
-    },
-    {
       "name": "Opa",
       "color": null,
       "id": "MDg6TGFuZ3VhZ2UyNjI=",
@@ -2152,7 +2108,7 @@
       "name": "Opal",
       "color": "#f7ede0",
       "id": "MDg6TGFuZ3VhZ2UzOTM=",
-      "bytes": 52
+      "bytes": 51
     },
     {
       "name": "Open Policy Agent",
@@ -2179,16 +2135,16 @@
       "bytes": 65
     },
     {
+      "name": "OverPy",
+      "color": "#78b355",
+      "id": "LAN_kgDNBC0",
+      "bytes": 84
+    },
+    {
       "name": "OverpassQL",
       "color": "#cce2aa",
       "id": "LAN_kgDNA_c",
       "bytes": 58
-    },
-    {
-      "name": "OverPy",
-      "color": "#78b355",
-      "id": "LAN_kgDNBC0",
-      "bytes": 83
     },
     {
       "name": "Ox",
@@ -2200,7 +2156,7 @@
       "name": "Oxygene",
       "color": "#cdd0e3",
       "id": "MDg6TGFuZ3VhZ2UzMjA=",
-      "bytes": 244
+      "bytes": 828
     },
     {
       "name": "Oz",
@@ -2212,13 +2168,49 @@
       "name": "P4",
       "color": "#7055b5",
       "id": "MDg6TGFuZ3VhZ2U2Mzg=",
-      "bytes": 857
+      "bytes": 921
+    },
+    {
+      "name": "PDDL",
+      "color": "#0d00ff",
+      "id": "LAN_kgDNA20",
+      "bytes": 369
+    },
+    {
+      "name": "PEG.js",
+      "color": "#234d6b",
+      "id": "MDg6TGFuZ3VhZ2U4MDA=",
+      "bytes": 104
+    },
+    {
+      "name": "PHP",
+      "color": "#4F5D95",
+      "id": "MDg6TGFuZ3VhZ2UxNTE=",
+      "bytes": 1042
+    },
+    {
+      "name": "PLSQL",
+      "color": "#dad8d8",
+      "id": "MDg6TGFuZ3VhZ2U0NTM=",
+      "bytes": 1851
+    },
+    {
+      "name": "PLpgSQL",
+      "color": "#336790",
+      "id": "MDg6TGFuZ3VhZ2U0NTA=",
+      "bytes": 616
+    },
+    {
+      "name": "POV-Ray SDL",
+      "color": "#6bac65",
+      "id": "MDg6TGFuZ3VhZ2U0OTQ=",
+      "bytes": 600
     },
     {
       "name": "Pact",
       "color": "#F7A8B8",
       "id": "LAN_kgDNA4w",
-      "bytes": 60
+      "bytes": 52
     },
     {
       "name": "Pan",
@@ -2242,25 +2234,13 @@
       "name": "Pascal",
       "color": "#E3F171",
       "id": "MDg6TGFuZ3VhZ2UzMDk=",
-      "bytes": 723
+      "bytes": 967
     },
     {
       "name": "Pawn",
       "color": "#dbb284",
       "id": "MDg6TGFuZ3VhZ2UzNDE=",
       "bytes": 572
-    },
-    {
-      "name": "PDDL",
-      "color": "#0d00ff",
-      "id": "LAN_kgDNA20",
-      "bytes": 369
-    },
-    {
-      "name": "PEG.js",
-      "color": "#234d6b",
-      "id": "MDg6TGFuZ3VhZ2U4MDA=",
-      "bytes": 104
     },
     {
       "name": "Pep8",
@@ -2273,12 +2253,6 @@
       "color": "#0298c3",
       "id": "MDg6TGFuZ3VhZ2UxNDc=",
       "bytes": 1580
-    },
-    {
-      "name": "PHP",
-      "color": "#4F5D95",
-      "id": "MDg6TGFuZ3VhZ2UxNTE=",
-      "bytes": 1042
     },
     {
       "name": "PicoLisp",
@@ -2303,18 +2277,6 @@
       "color": "#6b9543",
       "id": "LAN_kgDNA6Y",
       "bytes": 43
-    },
-    {
-      "name": "PLpgSQL",
-      "color": "#336790",
-      "id": "MDg6TGFuZ3VhZ2U0NTA=",
-      "bytes": 616
-    },
-    {
-      "name": "PLSQL",
-      "color": "#dad8d8",
-      "id": "MDg6TGFuZ3VhZ2U0NTM=",
-      "bytes": 1567
     },
     {
       "name": "PogoScript",
@@ -2345,12 +2307,6 @@
       "color": "#da291c",
       "id": "MDg6TGFuZ3VhZ2U0MjM=",
       "bytes": 1110
-    },
-    {
-      "name": "POV-Ray SDL",
-      "color": "#6bac65",
-      "id": "MDg6TGFuZ3VhZ2U0OTQ=",
-      "bytes": 600
     },
     {
       "name": "Power Query",
@@ -2449,28 +2405,22 @@
       "bytes": 8063
     },
     {
-      "name": "q",
-      "color": "#0040cd",
-      "id": "MDg6TGFuZ3VhZ2U2NzQ=",
-      "bytes": 163
-    },
-    {
       "name": "Q#",
       "color": "#fed659",
       "id": "MDg6TGFuZ3VhZ2U3Njk=",
       "bytes": 115
     },
     {
-      "name": "QMake",
-      "color": null,
-      "id": "MDg6TGFuZ3VhZ2U0MzU=",
-      "bytes": 186
-    },
-    {
       "name": "QML",
       "color": "#44a51c",
       "id": "MDg6TGFuZ3VhZ2U0MjU=",
       "bytes": 862
+    },
+    {
+      "name": "QMake",
+      "color": null,
+      "id": "MDg6TGFuZ3VhZ2U0MzU=",
+      "bytes": 186
     },
     {
       "name": "Qt Script",
@@ -2509,6 +2459,48 @@
       "bytes": 275
     },
     {
+      "name": "RAML",
+      "color": "#77d9fb",
+      "id": "MDg6TGFuZ3VhZ2U0ODU=",
+      "bytes": 180
+    },
+    {
+      "name": "RAScript",
+      "color": "#2C97FA",
+      "id": "LAN_kgDNBCI",
+      "bytes": 50
+    },
+    {
+      "name": "REALbasic",
+      "color": null,
+      "id": "MDg6TGFuZ3VhZ2UzMzQ=",
+      "bytes": 724
+    },
+    {
+      "name": "REXX",
+      "color": "#d90e09",
+      "id": "MDg6TGFuZ3VhZ2U1MDg=",
+      "bytes": 60
+    },
+    {
+      "name": "RPC",
+      "color": null,
+      "id": "MDg6TGFuZ3VhZ2U2NjQ=",
+      "bytes": 29
+    },
+    {
+      "name": "RPGLE",
+      "color": "#2BDE21",
+      "id": "LAN_kgDNAzU",
+      "bytes": 292
+    },
+    {
+      "name": "RUNOFF",
+      "color": "#665a4e",
+      "id": "MDg6TGFuZ3VhZ2U1MTE=",
+      "bytes": 92
+    },
+    {
       "name": "Racket",
       "color": "#3c5caa",
       "id": "MDg6TGFuZ3VhZ2UyMzU=",
@@ -2527,34 +2519,22 @@
       "bytes": 957
     },
     {
-      "name": "RAML",
-      "color": "#77d9fb",
-      "id": "MDg6TGFuZ3VhZ2U0ODU=",
-      "bytes": 180
-    },
-    {
       "name": "Rascal",
       "color": "#fffaa0",
       "id": "MDg6TGFuZ3VhZ2U1MTY=",
       "bytes": 91
     },
     {
-      "name": "RAScript",
-      "color": "#2C97FA",
-      "id": "LAN_kgDNBCI",
-      "bytes": 50
-    },
-    {
-      "name": "REALbasic",
-      "color": null,
-      "id": "MDg6TGFuZ3VhZ2UzMzQ=",
-      "bytes": 724
+      "name": "ReScript",
+      "color": "#ed5051",
+      "id": "MDg6TGFuZ3VhZ2U3NzI=",
+      "bytes": 121
     },
     {
       "name": "Reason",
       "color": "#ff5847",
       "id": "MDg6TGFuZ3VhZ2U2MDQ=",
-      "bytes": 18
+      "bytes": 140
     },
     {
       "name": "Rebol",
@@ -2591,18 +2571,6 @@
       "color": null,
       "id": "MDg6TGFuZ3VhZ2U0NjE=",
       "bytes": 962
-    },
-    {
-      "name": "ReScript",
-      "color": "#ed5051",
-      "id": "MDg6TGFuZ3VhZ2U3NzI=",
-      "bytes": 121
-    },
-    {
-      "name": "REXX",
-      "color": "#d90e09",
-      "id": "MDg6TGFuZ3VhZ2U1MDg=",
-      "bytes": 60
     },
     {
       "name": "Rez",
@@ -2644,7 +2612,7 @@
       "name": "Roc",
       "color": "#7c38f5",
       "id": "LAN_kgDNA6I",
-      "bytes": 87
+      "bytes": 244
     },
     {
       "name": "Rocq Prover",
@@ -2671,34 +2639,64 @@
       "bytes": 59
     },
     {
-      "name": "RPC",
-      "color": null,
-      "id": "MDg6TGFuZ3VhZ2U2NjQ=",
-      "bytes": 29
-    },
-    {
-      "name": "RPGLE",
-      "color": "#2BDE21",
-      "id": "LAN_kgDNAzU",
-      "bytes": 169
-    },
-    {
       "name": "Ruby",
       "color": "#701516",
       "id": "MDg6TGFuZ3VhZ2UxNDE=",
       "bytes": 3960
     },
     {
-      "name": "RUNOFF",
-      "color": "#665a4e",
-      "id": "MDg6TGFuZ3VhZ2U1MTE=",
-      "bytes": 92
-    },
-    {
       "name": "Rust",
       "color": "#dea584",
       "id": "MDg6TGFuZ3VhZ2UyNDk=",
       "bytes": 2008
+    },
+    {
+      "name": "SAS",
+      "color": "#B34936",
+      "id": "MDg6TGFuZ3VhZ2UzNzI=",
+      "bytes": 45
+    },
+    {
+      "name": "SCSS",
+      "color": "#c6538c",
+      "id": "MDg6TGFuZ3VhZ2U2MDU=",
+      "bytes": 77
+    },
+    {
+      "name": "SIP",
+      "color": "#4E8D83",
+      "id": "LAN_kgDNBEA",
+      "bytes": 156
+    },
+    {
+      "name": "SMT",
+      "color": null,
+      "id": "MDg6TGFuZ3VhZ2U0Nzc=",
+      "bytes": 411
+    },
+    {
+      "name": "SQF",
+      "color": "#3F3F3F",
+      "id": "MDg6TGFuZ3VhZ2UzODg=",
+      "bytes": 159
+    },
+    {
+      "name": "SQLPL",
+      "color": "#e38c00",
+      "id": "MDg6TGFuZ3VhZ2U0NTE=",
+      "bytes": 152
+    },
+    {
+      "name": "SRecode Template",
+      "color": "#348a34",
+      "id": "MDg6TGFuZ3VhZ2U1MDQ=",
+      "bytes": 105
+    },
+    {
+      "name": "SWIG",
+      "color": null,
+      "id": "MDg6TGFuZ3VhZ2U3NDc=",
+      "bytes": 249
     },
     {
       "name": "Sage",
@@ -2717,12 +2715,6 @@
       "color": "#57bcad",
       "id": "LAN_kgDNBDc",
       "bytes": 71
-    },
-    {
-      "name": "SAS",
-      "color": "#B34936",
-      "id": "MDg6TGFuZ3VhZ2UzNzI=",
-      "bytes": 99
     },
     {
       "name": "Sass",
@@ -2761,18 +2753,6 @@
       "bytes": 266
     },
     {
-      "name": "SCSS",
-      "color": "#c6538c",
-      "id": "MDg6TGFuZ3VhZ2U2MDU=",
-      "bytes": 77
-    },
-    {
-      "name": "sed",
-      "color": "#64b970",
-      "id": "MDg6TGFuZ3VhZ2U2NzE=",
-      "bytes": 25
-    },
-    {
       "name": "Self",
       "color": "#0579aa",
       "id": "MDg6TGFuZ3VhZ2UxODI=",
@@ -2782,7 +2762,7 @@
       "name": "ShaderLab",
       "color": "#222c37",
       "id": "MDg6TGFuZ3VhZ2U2Mzk=",
-      "bytes": 151
+      "bytes": 388
     },
     {
       "name": "Shell",
@@ -2815,12 +2795,6 @@
       "bytes": 77
     },
     {
-      "name": "SIP",
-      "color": "#4E8D83",
-      "id": "LAN_kgDNBEA",
-      "bytes": 156
-    },
-    {
       "name": "Slang",
       "color": "#1fbec9",
       "id": "LAN_kgDNA_A",
@@ -2851,6 +2825,12 @@
       "bytes": 167
     },
     {
+      "name": "SmPL",
+      "color": "#c94949",
+      "id": "MDg6TGFuZ3VhZ2U3MTg=",
+      "bytes": 51
+    },
+    {
       "name": "Smali",
       "color": null,
       "id": "MDg6TGFuZ3VhZ2U0NzY=",
@@ -2875,18 +2855,6 @@
       "bytes": 77
     },
     {
-      "name": "SmPL",
-      "color": "#c94949",
-      "id": "MDg6TGFuZ3VhZ2U3MTg=",
-      "bytes": 51
-    },
-    {
-      "name": "SMT",
-      "color": null,
-      "id": "MDg6TGFuZ3VhZ2U0Nzc=",
-      "bytes": 411
-    },
-    {
       "name": "Solidity",
       "color": "#AA6746",
       "id": "MDg6TGFuZ3VhZ2U2NjU=",
@@ -2899,28 +2867,10 @@
       "bytes": 181
     },
     {
-      "name": "SQF",
-      "color": "#3F3F3F",
-      "id": "MDg6TGFuZ3VhZ2UzODg=",
-      "bytes": 159
-    },
-    {
-      "name": "SQLPL",
-      "color": "#e38c00",
-      "id": "MDg6TGFuZ3VhZ2U0NTE=",
-      "bytes": 145
-    },
-    {
       "name": "Squirrel",
       "color": "#800000",
       "id": "MDg6TGFuZ3VhZ2UzMTA=",
       "bytes": 26
-    },
-    {
-      "name": "SRecode Template",
-      "color": "#348a34",
-      "id": "MDg6TGFuZ3VhZ2U1MDQ=",
-      "bytes": 105
     },
     {
       "name": "Stan",
@@ -2986,7 +2936,7 @@
       "name": "Sway",
       "color": "#00F58C",
       "id": "LAN_kgDNA4A",
-      "bytes": 54
+      "bytes": 70
     },
     {
       "name": "Swift",
@@ -2995,16 +2945,40 @@
       "bytes": 44
     },
     {
-      "name": "SWIG",
-      "color": null,
-      "id": "MDg6TGFuZ3VhZ2U3NDc=",
-      "bytes": 249
-    },
-    {
       "name": "SystemVerilog",
       "color": "#DAE1C2",
       "id": "MDg6TGFuZ3VhZ2UzNTA=",
       "bytes": 535
+    },
+    {
+      "name": "TI Program",
+      "color": "#A0AA87",
+      "id": "MDg6TGFuZ3VhZ2U1MTU=",
+      "bytes": 36
+    },
+    {
+      "name": "TL-Verilog",
+      "color": "#C40023",
+      "id": "LAN_kgDNA4s",
+      "bytes": 255
+    },
+    {
+      "name": "TLA",
+      "color": "#4b0079",
+      "id": "MDg6TGFuZ3VhZ2U1MDA=",
+      "bytes": 225
+    },
+    {
+      "name": "TSQL",
+      "color": "#e38c00",
+      "id": "MDg6TGFuZ3VhZ2U3MDU=",
+      "bytes": 92
+    },
+    {
+      "name": "TXL",
+      "color": "#0178b8",
+      "id": "MDg6TGFuZ3VhZ2UyOTE=",
+      "bytes": 205
     },
     {
       "name": "Tact",
@@ -3031,6 +3005,12 @@
       "bytes": 568
     },
     {
+      "name": "TeX",
+      "color": "#3D6117",
+      "id": "MDg6TGFuZ3VhZ2UzMTg=",
+      "bytes": 2437
+    },
+    {
       "name": "Tea",
       "color": null,
       "id": "MDg6TGFuZ3VhZ2U0MzA=",
@@ -3043,46 +3023,16 @@
       "bytes": 119
     },
     {
-      "name": "templ",
-      "color": "#66D0DD",
-      "id": "LAN_kgDNA6Q",
-      "bytes": 73
-    },
-    {
       "name": "Terra",
       "color": "#00004c",
       "id": "MDg6TGFuZ3VhZ2U0OTk=",
       "bytes": 91
     },
     {
-      "name": "TeX",
-      "color": "#3D6117",
-      "id": "MDg6TGFuZ3VhZ2UzMTg=",
-      "bytes": 2437
-    },
-    {
       "name": "Thrift",
       "color": "#D12127",
       "id": "MDg6TGFuZ3VhZ2U0MDU=",
       "bytes": 103
-    },
-    {
-      "name": "TI Program",
-      "color": "#A0AA87",
-      "id": "MDg6TGFuZ3VhZ2U1MTU=",
-      "bytes": 36
-    },
-    {
-      "name": "TL-Verilog",
-      "color": "#C40023",
-      "id": "LAN_kgDNA4s",
-      "bytes": 224
-    },
-    {
-      "name": "TLA",
-      "color": "#4b0079",
-      "id": "MDg6TGFuZ3VhZ2U1MDA=",
-      "bytes": 225
     },
     {
       "name": "Toit",
@@ -3097,18 +3047,6 @@
       "bytes": 108
     },
     {
-      "name": "Tree-sitter Query",
-      "color": "#8ea64c",
-      "id": "LAN_kgDNA-0",
-      "bytes": 107
-    },
-    {
-      "name": "TSQL",
-      "color": "#e38c00",
-      "id": "MDg6TGFuZ3VhZ2U3MDU=",
-      "bytes": 92
-    },
-    {
       "name": "Turing",
       "color": "#cf142b",
       "id": "MDg6TGFuZ3VhZ2UyNTc=",
@@ -3119,12 +3057,6 @@
       "color": "#c1d026",
       "id": "MDg6TGFuZ3VhZ2U2MjI=",
       "bytes": 47
-    },
-    {
-      "name": "TXL",
-      "color": "#0178b8",
-      "id": "MDg6TGFuZ3VhZ2UyOTE=",
-      "bytes": 207
     },
     {
       "name": "TypeScript",
@@ -3143,12 +3075,6 @@
       "color": "#239dad",
       "id": "LAN_kgDNA5U",
       "bytes": 108
-    },
-    {
-      "name": "ucode",
-      "color": "#00b8d4",
-      "id": "LAN_kgDNBDE",
-      "bytes": 53
     },
     {
       "name": "Uno",
@@ -3181,16 +3107,10 @@
       "bytes": 55
     },
     {
-      "name": "Vala",
-      "color": "#a56de2",
-      "id": "MDg6TGFuZ3VhZ2UyMzc=",
-      "bytes": 253
-    },
-    {
       "name": "VBA",
       "color": "#867db1",
       "id": "MDg6TGFuZ3VhZ2U3MjY=",
-      "bytes": 776
+      "bytes": 1373
     },
     {
       "name": "VBScript",
@@ -3202,7 +3122,19 @@
       "name": "VCL",
       "color": "#148AA8",
       "id": "MDg6TGFuZ3VhZ2UzNzY=",
-      "bytes": 240
+      "bytes": 241
+    },
+    {
+      "name": "VHDL",
+      "color": "#adb2cb",
+      "id": "MDg6TGFuZ3VhZ2UxODc=",
+      "bytes": 2318
+    },
+    {
+      "name": "Vala",
+      "color": "#a56de2",
+      "id": "MDg6TGFuZ3VhZ2UyMzc=",
+      "bytes": 253
     },
     {
       "name": "Velocity Template Language",
@@ -3229,22 +3161,16 @@
       "bytes": 232
     },
     {
-      "name": "VHDL",
-      "color": "#adb2cb",
-      "id": "MDg6TGFuZ3VhZ2UxODc=",
-      "bytes": 2318
+      "name": "Vim Snippet",
+      "color": "#199f4b",
+      "id": "MDg6TGFuZ3VhZ2U3MjQ=",
+      "bytes": 108
     },
     {
       "name": "Vim Script",
       "color": "#199f4b",
       "id": "MDg6TGFuZ3VhZ2U1Njk=",
       "bytes": 914
-    },
-    {
-      "name": "Vim Snippet",
-      "color": "#199f4b",
-      "id": "MDg6TGFuZ3VhZ2U3MjQ=",
-      "bytes": 108
     },
     {
       "name": "Visual Basic .NET",
@@ -3283,6 +3209,12 @@
       "bytes": 223
     },
     {
+      "name": "WGSL",
+      "color": "#1a5e9a",
+      "id": "LAN_kgDNA4o",
+      "bytes": 312
+    },
+    {
       "name": "WebAssembly",
       "color": "#04133b",
       "id": "MDg6TGFuZ3VhZ2U2NTA=",
@@ -3295,22 +3227,10 @@
       "bytes": 107
     },
     {
-      "name": "WGSL",
-      "color": "#1a5e9a",
-      "id": "LAN_kgDNA4o",
-      "bytes": 312
-    },
-    {
       "name": "Whiley",
       "color": "#d5c397",
       "id": "LAN_kgDNA1c",
       "bytes": 66
-    },
-    {
-      "name": "wisp",
-      "color": "#7582D1",
-      "id": "MDg6TGFuZ3VhZ2UzMDU=",
-      "bytes": 32
     },
     {
       "name": "Witcher Script",
@@ -3343,34 +3263,10 @@
       "bytes": 205
     },
     {
-      "name": "xBase",
-      "color": "#403a40",
-      "id": "MDg6TGFuZ3VhZ2UzMjY=",
-      "bytes": 273
-    },
-    {
       "name": "XC",
       "color": "#99DA07",
       "id": "MDg6TGFuZ3VhZ2UzMDY=",
       "bytes": 84
-    },
-    {
-      "name": "Xmake",
-      "color": "#22a079",
-      "id": "LAN_kgDNA-s",
-      "bytes": 64
-    },
-    {
-      "name": "Xojo",
-      "color": "#81bd41",
-      "id": "MDg6TGFuZ3VhZ2UzODE=",
-      "bytes": 1085
-    },
-    {
-      "name": "Xonsh",
-      "color": "#285EEF",
-      "id": "MDg6TGFuZ3VhZ2U3ODk=",
-      "bytes": 53
     },
     {
       "name": "XProc",
@@ -3397,16 +3293,28 @@
       "bytes": 726
     },
     {
+      "name": "Xmake",
+      "color": "#22a079",
+      "id": "LAN_kgDNA-s",
+      "bytes": 64
+    },
+    {
+      "name": "Xojo",
+      "color": "#81bd41",
+      "id": "MDg6TGFuZ3VhZ2UzODE=",
+      "bytes": 1085
+    },
+    {
+      "name": "Xonsh",
+      "color": "#285EEF",
+      "id": "MDg6TGFuZ3VhZ2U3ODk=",
+      "bytes": 53
+    },
+    {
       "name": "Xtend",
       "color": "#24255d",
       "id": "MDg6TGFuZ3VhZ2UyODk=",
       "bytes": 139
-    },
-    {
-      "name": "Yacc",
-      "color": "#4B6C4B",
-      "id": "MDg6TGFuZ3VhZ2U0NzM=",
-      "bytes": 1485
     },
     {
       "name": "YARA",
@@ -3421,6 +3329,12 @@
       "bytes": 90
     },
     {
+      "name": "Yacc",
+      "color": "#4B6C4B",
+      "id": "MDg6TGFuZ3VhZ2U0NzM=",
+      "bytes": 1485
+    },
+    {
       "name": "Yul",
       "color": "#794932",
       "id": "LAN_kgDNA1Y",
@@ -3431,6 +3345,12 @@
       "color": "#0d665e",
       "id": "MDg6TGFuZ3VhZ2U2OTk=",
       "bytes": 14541
+    },
+    {
+      "name": "ZIL",
+      "color": "#dc75e5",
+      "id": "MDg6TGFuZ3VhZ2U2OTg=",
+      "bytes": 319
     },
     {
       "name": "Zeek",
@@ -3457,16 +3377,106 @@
       "bytes": 672
     },
     {
-      "name": "ZIL",
-      "color": "#dc75e5",
-      "id": "MDg6TGFuZ3VhZ2U2OTg=",
-      "bytes": 319
-    },
-    {
       "name": "Zimpl",
       "color": "#d67711",
       "id": "MDg6TGFuZ3VhZ2UzNzU=",
-      "bytes": 819
+      "bytes": 840
+    },
+    {
+      "name": "eC",
+      "color": "#913960",
+      "id": "MDg6TGFuZ3VhZ2UyNzE=",
+      "bytes": 294
+    },
+    {
+      "name": "hoon",
+      "color": "#00b171",
+      "id": "LAN_kgDNAz4",
+      "bytes": 47
+    },
+    {
+      "name": "jq",
+      "color": "#c7254e",
+      "id": "MDg6TGFuZ3VhZ2U3ODg=",
+      "bytes": 24
+    },
+    {
+      "name": "kvlang",
+      "color": "#1da6e0",
+      "id": "LAN_kgDNAzI",
+      "bytes": 51
+    },
+    {
+      "name": "mIRC Script",
+      "color": "#3d57c3",
+      "id": "MDg6TGFuZ3VhZ2U3Mjc=",
+      "bytes": 40
+    },
+    {
+      "name": "mcfunction",
+      "color": "#E22837",
+      "id": "MDg6TGFuZ3VhZ2U2OTc=",
+      "bytes": 68
+    },
+    {
+      "name": "mdsvex",
+      "color": "#5f9ea0",
+      "id": "LAN_kgDNA-4",
+      "bytes": 59
+    },
+    {
+      "name": "mupad",
+      "color": "#244963",
+      "id": "MDg6TGFuZ3VhZ2U0NDg=",
+      "bytes": 24
+    },
+    {
+      "name": "nesC",
+      "color": "#94B0C7",
+      "id": "MDg6TGFuZ3VhZ2UzMjI=",
+      "bytes": 277
+    },
+    {
+      "name": "ooc",
+      "color": "#b0b77e",
+      "id": "MDg6TGFuZ3VhZ2UxODk=",
+      "bytes": 91
+    },
+    {
+      "name": "q",
+      "color": "#0040cd",
+      "id": "MDg6TGFuZ3VhZ2U2NzQ=",
+      "bytes": 163
+    },
+    {
+      "name": "sed",
+      "color": "#64b970",
+      "id": "MDg6TGFuZ3VhZ2U2NzE=",
+      "bytes": 25
+    },
+    {
+      "name": "templ",
+      "color": "#66D0DD",
+      "id": "LAN_kgDNA6Q",
+      "bytes": 73
+    },
+    {
+      "name": "ucode",
+      "color": "#00b8d4",
+      "id": "LAN_kgDNBDE",
+      "bytes": 53
+    },
+    {
+      "name": "wisp",
+      "color": "#7582D1",
+      "id": "MDg6TGFuZ3VhZ2UzMDU=",
+      "bytes": 32
+    },
+    {
+      "name": "xBase",
+      "color": "#403a40",
+      "id": "MDg6TGFuZ3VhZ2UzMjY=",
+      "bytes": 273
     }
   ]
 }
