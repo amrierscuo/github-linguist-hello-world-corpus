@@ -6,7 +6,7 @@ GitHub reported **577 of the 578 expected names** and **285793 bytes**. Lean ret
 
 ArkTS, Bend and LLVM TableGen, missing in the October 9 observation, are now reported with their own colors and IDs.
 
-Tree-sitter Query is no longer reported. Its only file, `examples/#725 Tree-sitter Query/hello.scm`, shares the `.scm` suffix with Scheme, and the service now assigns it elsewhere. An exact `linguist-language=tsq` override in `.gitattributes` has not yet changed the result. Nothing else was relabeled to raise the count.
+Tree-sitter Query is no longer reported. Linguist changed its type from `programming` to `data` in [github-linguist/linguist#8251](https://github.com/github-linguist/linguist/pull/8251), released in v9.8.x, and data languages are left out of repository statistics by default. The exact override for `examples/#725 Tree-sitter Query/hello.scm` now also sets `linguist-detectable=true`, as the [override documentation](https://github.com/github-linguist/linguist/blob/main/docs/overrides.md#detectable) describes. Its effect must be checked in a new observation. Nothing else was relabeled to raise the count.
 
 B4X appeared after an exact override for the genuine B4J module `examples/#051 B4X/Main.bas`. Its shared suffix was not distinguished without the IDE export header. The source, evidence and native checks remained unchanged. See the [B4X diagnosis](B4X_RECOGNITION.json).
 

@@ -4,7 +4,7 @@
 
 Explore GitHub Linguist through small examples and recorded verification evidence. The dashboard lists **578 names**, numbered **#001 through #578**, with search, language colors, and detail views that work on phones. It opens in the full list by default; Compact view shows 60 names per page.
 
-The latest GitHub observation (2026-12-13) found **577 of the 578 names** in the repository language statistics. Tree-sitter Query is marked separately: its `.scm` file is now attributed elsewhere by the service. These counts describe the snapshot and the observation.
+The latest GitHub observation (2026-12-13) found **577 of the 578 names** in the repository language statistics. Tree-sitter Query is marked separately: Linguist now classifies it as data, which statistics leave out unless the file is marked detectable. These counts describe the snapshot and the observation.
 
 ## Corpus and reproducibility
 
