@@ -1,0 +1,12 @@
+{
+  "upstream": "https://github.com/apache/openoffice/tree/30cfceefd6634e67bbf5f36b0ee5e46cb0260bcb/main/migrationanalysis/src/wizard",
+  "upstream_commit": "30cfceefd6634e67bbf5f36b0ee5e46cb0260bcb",
+  "also_published_as": "https://github.com/github-linguist/linguist/blob/2a012047317c77edbaed2cf56eaa88c3aa17c29f/samples/Visual%20Basic%206.0/Wizard.Dsr",
+  "license": "Apache-2.0",
+  "copyright": "Licensed to the Apache Software Foundation (ASF) under one or more contributor license agreements.",
+  "modification": "None. Wizard.Dsr and its binary designer cache Wizard.DCA are byte-identical copies of the Apache OpenOffice files; the ASF license header in Wizard.Dsr is preserved.",
+  "files_sha256": {
+    "Wizard.Dsr": "1c88db0066901b87a84b50d888fc0944d63a59f576b4c97c53e9c32319b3ba6d",
+    "Wizard.DCA": "a13111b727812c50de93117c36facbc990cd4abb379072d5e27d43be0c9c0eff"
+  }
+}

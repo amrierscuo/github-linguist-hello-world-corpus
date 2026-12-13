@@ -42,7 +42,7 @@ Verification of the main sample and each variant is recorded separately.
 | `.bas` | [hello.bas](hello.bas) Syntax and behavior verified |
 | `.cls` | [hello.cls](variants/cls-699ea095/hello.cls) created; verification pending |
 | `.ctl` | [hello.ctl](variants/ctl-04279ee3/hello.ctl) created; verification pending |
-| `.Dsr` | created by Designer DataReport VB6: an original export of IDE and its stream designer .dsx. is not invented a OLE serialization. |
+| `.Dsr` | [Wizard.Dsr](variants/dsr-56141c9c/Wizard.Dsr) third-party Apache OpenOffice designer (Apache-2.0); verification pending |
 | `.frm` | [hello.frm](variants/frm-f409e81b/hello.frm) created; verification pending |
 
 </details>

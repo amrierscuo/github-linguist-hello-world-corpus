@@ -42423,25 +42423,33 @@
       "language_ordinal": 756,
       "language_name": "Visual Basic 6.0",
       "extension": ".Dsr",
-      "files": [],
-      "creation_status": "blocked",
-      "artifact_created": false,
+      "files": [
+        "examples/#756 Visual Basic 6.0/variants/dsr-56141c9c/Wizard.Dsr"
+      ],
+      "creation_status": "upstream_project",
+      "artifact_created": true,
       "syntax_verified": false,
       "semantic_verified": false,
       "verification_log": null,
       "verified_artifact_sha256": {},
       "based_on": null,
       "documentation": "examples/#756 Visual Basic 6.0/variants/dsr-56141c9c/README.md",
-      "supporting_files": [],
-      "validation_command": "Nessun comando eseguito; occorre il generatore/importatore descritto nelle fonti.",
-      "expected_result": "un artefatto genuino esportato/generato dal relativo tool originale",
+      "supporting_files": [
+        "examples/#756 Visual Basic 6.0/variants/dsr-56141c9c/Wizard.DCA",
+        "examples/#756 Visual Basic 6.0/variants/dsr-56141c9c/LICENSE-Apache-OpenOffice-Apache-2.0.txt",
+        "examples/#756 Visual Basic 6.0/variants/dsr-56141c9c/source_provenance.json"
+      ],
+      "validation_command": "VB6 IDE: add Wizard.Dsr to an Add-In project with the upstream Wizard.frm and Wizard.bas, then compile",
+      "expected_result": "the IDE loads the AnalysisWizard Add-In designer without errors",
       "sources": [
+        "https://github.com/apache/openoffice/tree/trunk/main/migrationanalysis/src/wizard",
+        "https://github.com/github-linguist/linguist/tree/main/samples/Visual%20Basic%206.0",
         "https://learn.microsoft.com/en-us/previous-versions/visualstudio/visual-basic-6/visual-basic-6-support-policy"
       ],
       "blockers": [
-        "Designer DataReport VB6: occorre un export originale dell’IDE e il relativo stream designer .dsx. Non viene inventata una serializzazione OLE."
+        "The VB6 IDE is no longer sold or distributed, so this third-party designer has not been loaded by its original host."
       ],
-      "notes": "Suffisso canonico .Dsr del linguaggio Visual Basic 6.0."
+      "notes": "Genuine VB6 Add-In designer and binary designer cache from Apache OpenOffice (Apache-2.0), byte-identical; also a Linguist sample. Documented exception to the original-example rule: no original .Dsr can be produced without the VB6 IDE."
     },
     {
       "language_ordinal": 756,
