@@ -1,7 +1,7 @@
 {
-  "observed_at_utc": "2026-12-13T13:13:42.431644+00:00",
+  "observed_at_utc": "2026-12-13T14:17:32.573687+00:00",
   "repository": "amrierscuo/github-linguist-hello-world-corpus",
-  "source_commit_pushed_before_observation": "8c2aba3960724a97100feb167a9933d4f764a092",
+  "source_commit_pushed_before_observation": "8d462972b53ba941e30994e6f36f1ffbe593f5f8",
   "cache_commit_is_exposed_by_api": false,
   "sources": [
     "https://docs.github.com/en/graphql/reference/objects#language",
@@ -10,11 +10,9 @@
   "id_note": "GitHub GraphQL IDs are opaque IDs; language_id from the frozen Linguist YAML and dashboard ordinal are separate identifiers.",
   "reference_sha256": "183243e30496ba53f5f8743b0e39c9f0e0bccc5a32639f7b541cc2285db0e043",
   "expected_count": 578,
-  "detected_count": 577,
-  "missing": [
-    "Tree-sitter Query"
-  ],
-  "total_bytes": 285793,
+  "detected_count": 578,
+  "missing": [],
+  "total_bytes": 289891,
   "languages": [
     {
       "name": "1C Enterprise",
@@ -2402,7 +2400,7 @@
       "name": "Python",
       "color": "#3572A5",
       "id": "MDg6TGFuZ3VhZ2UxNDU=",
-      "bytes": 8063
+      "bytes": 8331
     },
     {
       "name": "Q#",
@@ -3047,6 +3045,12 @@
       "bytes": 108
     },
     {
+      "name": "Tree-sitter Query",
+      "color": "#8ea64c",
+      "id": "LAN_kgDNA-0",
+      "bytes": 107
+    },
+    {
       "name": "Turing",
       "color": "#cf142b",
       "id": "MDg6TGFuZ3VhZ2UyNTc=",
@@ -3182,7 +3186,7 @@
       "name": "Visual Basic 6.0",
       "color": "#2c6353",
       "id": "LAN_kgDNA2o",
-      "bytes": 884
+      "bytes": 4607
     },
     {
       "name": "Volt",

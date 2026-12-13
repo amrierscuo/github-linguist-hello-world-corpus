@@ -1,17 +1,15 @@
 {
-  "observed_at_utc": "2026-12-13T13:13:42.431644+00:00",
+  "observed_at_utc": "2026-12-13T14:17:32.573687+00:00",
   "reference_sha256": "183243e30496ba53f5f8743b0e39c9f0e0bccc5a32639f7b541cc2285db0e043",
-  "source_commit_pushed_before_observation": "8c2aba3960724a97100feb167a9933d4f764a092",
+  "source_commit_pushed_before_observation": "8d462972b53ba941e30994e6f36f1ffbe593f5f8",
   "numbering_policy": "Contiguous dashboard numbers in the relative frozen YAML order of the statistic name itself; original corpus folders and ordinals remain unchanged.",
   "ids_policy": "Dashboard number, original corpus ordinal, upstream numeric Linguist language_id and opaque GitHub GraphQL ID are separate.",
-  "detected_count": 577,
+  "detected_count": 578,
   "expected_count": 578,
   "color_policy": "Present names use actual GitHub GraphQL color including null; pending names use upstream YAML color. Null has neutral UI fallback, not an invented GitHub color.",
   "latest_published_linguist_release": "v9.7.0",
   "deployed_github_linguist_version": "unknown",
-  "platform_pending": [
-    "Tree-sitter Query"
-  ],
+  "platform_pending": [],
   "sources": [
     "https://github.com/github-linguist/linguist/releases/tag/v9.7.0",
     "https://github.com/github-linguist/linguist/blob/main/docs/overrides.md#detectable",
@@ -6021,7 +6019,7 @@
       "github_name": "Python",
       "github_color": "#3572A5",
       "github_graphql_id": "MDg6TGFuZ3VhZ2UxNDU=",
-      "github_bytes": 8063,
+      "github_bytes": 8331,
       "reported_by_github": true,
       "canonical_members": [
         478,
@@ -7651,11 +7649,11 @@
       "canonical_ordinal": 725,
       "linguist_language_id": 436081647,
       "upstream_color": "#8ea64c",
-      "github_name": null,
-      "github_color": null,
-      "github_graphql_id": null,
-      "github_bytes": null,
-      "reported_by_github": false,
+      "github_name": "Tree-sitter Query",
+      "github_color": "#8ea64c",
+      "github_graphql_id": "LAN_kgDNA-0",
+      "github_bytes": 107,
+      "reported_by_github": true,
       "canonical_members": [
         725
       ]
@@ -8001,7 +7999,7 @@
       "github_name": "Visual Basic 6.0",
       "github_color": "#2c6353",
       "github_graphql_id": "LAN_kgDNA2o",
-      "github_bytes": 884,
+      "github_bytes": 4607,
       "reported_by_github": true,
       "canonical_members": [
         756

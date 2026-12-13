@@ -1,12 +1,12 @@
 # GitHub Languages observation
 
-REST and GraphQL observation from 2026-12-13T13:13:42.431644+00:00, after pushing commit `8c2aba3960724a97100feb167a9933d4f764a092`.
+REST and GraphQL observation from 2026-12-13T14:17:32.573687+00:00, after pushing commit `8d462972b53ba941e30994e6f36f1ffbe593f5f8`.
 
-GitHub reported **577 of the 578 expected names** and **285793 bytes**. Lean retained 13966 bytes, or 4.88675%.
+GitHub reported **all 578 expected names** and **289891 bytes**. Lean retained 13966 bytes, or 4.81767%.
 
 ArkTS, Bend and LLVM TableGen, missing in the October 9 observation, are now reported with their own colors and IDs.
 
-Tree-sitter Query is no longer reported. Linguist changed its type from `programming` to `data` in [github-linguist/linguist#8251](https://github.com/github-linguist/linguist/pull/8251), released in v9.8.x, and data languages are left out of repository statistics by default. The exact override for `examples/#725 Tree-sitter Query/hello.scm` now also sets `linguist-detectable=true`, as the [override documentation](https://github.com/github-linguist/linguist/blob/main/docs/overrides.md#detectable) describes. Its effect must be checked in a new observation. Nothing else was relabeled to raise the count.
+Tree-sitter Query is reported again, with 107 bytes. Linguist changed its type from `programming` to `data` in [github-linguist/linguist#8251](https://github.com/github-linguist/linguist/pull/8251), released in v9.8.x, and data languages are left out of repository statistics by default. The exact override for `examples/#725 Tree-sitter Query/hello.scm` therefore also sets `linguist-detectable=true`, as the [override documentation](https://github.com/github-linguist/linguist/blob/main/docs/overrides.md#detectable) describes. The previous observation of the same day, after commit `8c2aba3960724a97100feb167a9933d4f764a092`, found 577 names before this override. Nothing else was relabeled to raise the count.
 
 B4X appeared after an exact override for the genuine B4J module `examples/#051 B4X/Main.bas`. Its shared suffix was not distinguished without the IDE export header. The source, evidence and native checks remained unchanged. See the [B4X diagnosis](B4X_RECOGNITION.json).
 

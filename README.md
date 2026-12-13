@@ -4,7 +4,7 @@
 
 Explore GitHub Linguist through small examples and recorded verification evidence. The dashboard lists **578 names**, numbered **#001 through #578**, with search, language colors, and detail views that work on phones. It opens in the full list by default; Compact view shows 60 names per page.
 
-The latest GitHub observation (2026-12-13) found **577 of the 578 names** in the repository language statistics. Tree-sitter Query is marked separately: Linguist now classifies it as data, which statistics leave out unless the file is marked detectable. These counts describe the snapshot and the observation.
+The latest GitHub observation (2026-12-13) found **all 578 names** in the repository language statistics. Tree-sitter Query, which Linguist now classifies as data, is counted because its sample is marked detectable. These counts describe the snapshot and the observation.
 
 ## Corpus and reproducibility
 
@@ -20,7 +20,7 @@ The reference contains 563 programming, 71 markup, 184 data, and 18 prose entrie
 | Main samples with verified syntax | 830 / 836 |
 | Main samples with verified behavior | 830 / 836 |
 | Language and extension pairs with a file | 1746 / 1749 |
-| Dex names reported in GitHub language statistics ([observation](tracking/GITHUB_CURRENT.md), 2026-12-13) | 577 / 578 |
+| Dex names reported in GitHub language statistics ([observation](tracking/GITHUB_CURRENT.md), 2026-12-13) | 578 / 578 |
 
 Remaining main entries, easiest first. Syntax and behavior are unverified for all six.
 
