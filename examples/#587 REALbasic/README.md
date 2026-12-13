@@ -43,8 +43,8 @@ Verification of the main sample and each variant is recorded separately.
 | `.rbbas` | [Greeting.rbbas](Greeting.rbbas) Syntax and behavior verified
 | `.rbfrm` | [hello.rbfrm](variants/rbfrm-d996a914/hello.rbfrm) created; verification pending |
 | `.rbmnu` | [hello.rbmnu](variants/rbmnu-7e96a970/hello.rbmnu) created; verification pending |
-| `.rbres` | artifact to generate componente/progetto format specific REALbasic: a real export of the historical IDE is necessary and, for risorse/stato UI, any associated binary data; a .rbbas module is not a substitute. |
+| `.rbres` | [ParseSocket.rbres](variants/rbres-d3a6499f/ParseSocket.rbres) third-party Real Studio file from ParseSocket (MIT); verification pending |
 | `.rbtbar` | [hello.rbtbar](variants/rbtbar-bfa28cac/hello.rbtbar) created; verification pending |
-| `.rbuistate` | artifact to generate componente/progetto format specific REALbasic: a real export of the historical IDE is necessary and, for risorse/stato UI, any associated binary data; a .rbbas module is not a substitute. |
+| `.rbuistate` | [ParseSocket.rbuistate](variants/rbuistate-7b025da0/ParseSocket.rbuistate) third-party Real Studio file from ParseSocket (MIT); verification pending |
 
 </details>

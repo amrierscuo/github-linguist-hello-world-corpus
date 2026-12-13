@@ -1,0 +1,10 @@
+{
+  "upstream": "https://github.com/charonn0/ParseSocket/blob/e8b992afb11b80a28cd33ac00b035cd7e7139669/ParseSocket.rbres",
+  "upstream_commit": "e8b992afb11b80a28cd33ac00b035cd7e7139669",
+  "license": "MIT",
+  "copyright": "Copyright (c) 2012 Derk Jochems",
+  "modification": "None. Bytes are identical to upstream.",
+  "files_sha256": {
+    "ParseSocket.rbres": "ceaa1c615bcb1302379a24b0a032d8ea0ed431aa97159610052085860accd794"
+  }
+}

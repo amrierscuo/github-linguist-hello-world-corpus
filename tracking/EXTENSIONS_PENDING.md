@@ -1,8 +1,3 @@
 # Extensions still missing artifacts
 
-**2 language and extension pairs lack an artifact**. Each variant folder documents the procedure or blocker.
-
-| Number | Language | Extension | Remaining requirement |
-| ---: | --- | --- | --- |
-| #587 | [REALbasic](../examples/%23587%20REALbasic/README.md) | [.rbres](../examples/%23587%20REALbasic/variants/rbres-d3a6499f/README.md) | This REALbasic component or project format requires a genuine export from the historical IDE and any binary data associated with resources or UI state. An .rbbas module cannot substitute for it. |
-| #587 | [REALbasic](../examples/%23587%20REALbasic/README.md) | [.rbuistate](../examples/%23587%20REALbasic/variants/rbuistate-7b025da0/README.md) | This REALbasic component or project format requires a genuine export from the historical IDE and any binary data associated with resources or UI state. An .rbbas module cannot substitute for it. |
+**No language and extension pair lacks an artifact.** All 1749 pairs have a file. Verification of each pair is recorded separately in [EXTENSIONS.md](EXTENSIONS.md).

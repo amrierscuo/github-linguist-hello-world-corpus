@@ -32167,26 +32167,31 @@
       "language_ordinal": 587,
       "language_name": "REALbasic",
       "extension": ".rbres",
-      "files": [],
-      "creation_status": "blocked",
-      "artifact_created": false,
+      "files": [
+        "examples/#587 REALbasic/variants/rbres-d3a6499f/ParseSocket.rbres"
+      ],
+      "creation_status": "upstream_project",
+      "artifact_created": true,
       "syntax_verified": false,
       "semantic_verified": false,
       "verification_log": null,
       "verified_artifact_sha256": {},
       "based_on": null,
       "documentation": "examples/#587 REALbasic/variants/rbres-d3a6499f/README.md",
-      "supporting_files": [],
-      "validation_command": "Nessun comando eseguito; occorre il generatore/importatore descritto nelle fonti.",
-      "expected_result": "un artefatto genuino esportato/generato dal relativo tool originale",
+      "supporting_files": [
+        "examples/#587 REALbasic/variants/rbres-d3a6499f/LICENSE-ParseSocket-MIT.md",
+        "examples/#587 REALbasic/variants/rbres-d3a6499f/source_provenance.json"
+      ],
+      "validation_command": "Real Studio: open ParseSocket.rbvcp from the upstream project with this file next to it",
+      "expected_result": "Real Studio opens ParseSocket.rbvcp and uses this resource file without errors",
       "sources": [
-        "https://documentation.xojo.com/topics/projects/version_control.html",
-        "https://documentation.xojo.com/topics/code_management/modules.html"
+        "https://github.com/charonn0/ParseSocket",
+        "https://www.xojo.com/download/archives.php"
       ],
       "blockers": [
-        "Formato componente/progetto REALbasic specifico: occorre un export reale dell’IDE storico e, per risorse/stato UI, eventuali dati binari associati; un modulo .rbbas non è un sostituto."
+        "Real Studio needs a license that is no longer sold and its trial key service is offline, so the original IDE has not loaded this file."
       ],
-      "notes": "Suffisso canonico .rbres del linguaggio REALbasic."
+      "notes": "Genuine Real Studio project resource file from ParseSocket by Derk Jochems (MIT, 2012), byte-identical. Documented exception to the original-example rule."
     },
     {
       "language_ordinal": 587,
@@ -32219,26 +32224,31 @@
       "language_ordinal": 587,
       "language_name": "REALbasic",
       "extension": ".rbuistate",
-      "files": [],
-      "creation_status": "blocked",
-      "artifact_created": false,
+      "files": [
+        "examples/#587 REALbasic/variants/rbuistate-7b025da0/ParseSocket.rbuistate"
+      ],
+      "creation_status": "upstream_project",
+      "artifact_created": true,
       "syntax_verified": false,
       "semantic_verified": false,
       "verification_log": null,
       "verified_artifact_sha256": {},
       "based_on": null,
       "documentation": "examples/#587 REALbasic/variants/rbuistate-7b025da0/README.md",
-      "supporting_files": [],
-      "validation_command": "Nessun comando eseguito; occorre il generatore/importatore descritto nelle fonti.",
-      "expected_result": "un artefatto genuino esportato/generato dal relativo tool originale",
+      "supporting_files": [
+        "examples/#587 REALbasic/variants/rbuistate-7b025da0/LICENSE-ParseSocket-MIT.md",
+        "examples/#587 REALbasic/variants/rbuistate-7b025da0/source_provenance.json"
+      ],
+      "validation_command": "Real Studio: open ParseSocket.rbvcp from the upstream project with this file next to it",
+      "expected_result": "Real Studio restores the saved window and tab layout when it opens ParseSocket.rbvcp",
       "sources": [
-        "https://documentation.xojo.com/topics/projects/version_control.html",
-        "https://documentation.xojo.com/topics/code_management/modules.html"
+        "https://github.com/charonn0/ParseSocket",
+        "https://www.xojo.com/download/archives.php"
       ],
       "blockers": [
-        "Formato componente/progetto REALbasic specifico: occorre un export reale dell’IDE storico e, per risorse/stato UI, eventuali dati binari associati; un modulo .rbbas non è un sostituto."
+        "Real Studio needs a license that is no longer sold and its trial key service is offline, so the original IDE has not loaded this file."
       ],
-      "notes": "Suffisso canonico .rbuistate del linguaggio REALbasic."
+      "notes": "Genuine Real Studio IDE UI state file from ParseSocket by Derk Jochems (MIT, 2012), byte-identical. Documented exception to the original-example rule."
     },
     {
       "language_ordinal": 588,

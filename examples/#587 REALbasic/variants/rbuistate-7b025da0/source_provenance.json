@@ -1,0 +1,10 @@
+{
+  "upstream": "https://github.com/charonn0/ParseSocket/blob/e8b992afb11b80a28cd33ac00b035cd7e7139669/.ParseSocket.rbuistate",
+  "upstream_commit": "e8b992afb11b80a28cd33ac00b035cd7e7139669",
+  "license": "MIT",
+  "copyright": "Copyright (c) 2012 Derk Jochems",
+  "modification": "Only the leading dot of the upstream name `.ParseSocket.rbuistate` was dropped, so the file is not hidden. Bytes are identical.",
+  "files_sha256": {
+    "ParseSocket.rbuistate": "d41bf8a07bf14a8b719a548edee3f917c257f48669c4118ffcbd45bf58cd4bcb"
+  }
+}

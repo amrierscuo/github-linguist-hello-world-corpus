@@ -19,7 +19,7 @@ The reference contains 563 programming, 71 markup, 184 data, and 18 prose entrie
 | Canonical entries with an artifact or draft | 836 / 836 |
 | Main samples with verified syntax | 830 / 836 |
 | Main samples with verified behavior | 830 / 836 |
-| Language and extension pairs with a file | 1747 / 1749 |
+| Language and extension pairs with a file | 1749 / 1749 |
 | Dex names reported in GitHub language statistics ([observation](tracking/GITHUB_CURRENT.md), 2026-12-13) | 578 / 578 |
 
 Remaining main entries, easiest first. Syntax and behavior are unverified for all six.
@@ -33,12 +33,7 @@ Remaining main entries, easiest first. Syntax and behavior are unverified for al
 | #330 [Jai](examples/%23330%20Jai/README.md) | Compile and run the program. | The compiler is only available in a closed, invitation-only beta. |
 | #179 [EQ](examples/%23179%20EQ/README.md) | Compile and run the program. | The `eqc` compiler is no longer distributed or archived anywhere found so far. |
 
-Language and extension pairs still without a file (2 of 1749). Each variant folder documents the blocker.
-
-| Entry | Extension | Still to do | Obstacle |
-| --- | --- | --- | --- |
-| #587 [REALbasic](examples/%23587%20REALbasic/README.md) | [`.rbres`](examples/%23587%20REALbasic/variants/rbres-d3a6499f/README.md) | Export a resource file from REALbasic or Real Studio. | Old Real Studio releases are not offered for direct download; the format is binary. |
-| #587 [REALbasic](examples/%23587%20REALbasic/README.md) | [`.rbuistate`](examples/%23587%20REALbasic/variants/rbuistate-7b025da0/README.md) | Let the REALbasic IDE save its UI state for a project. | Same IDE requirement; current Xojo writes `.xojo_uistate` instead. |
+Every one of the 1749 language and extension pairs now has a file. Four of them are genuine third-party files used because the original tool cannot be obtained: VB6 `.Dsr`, Wolfram `.nbp`, and REALbasic `.rbres` and `.rbuistate`. Each variant folder documents the source and license.
 
 Latest verification batch: **2026-12-12**. It added one main syntax and behavior check. The corpus now has 830 verified main examples. See the [recorded checks](tracking/VERIFICATION_20261212_830.md) and the [546-example checkpoint](tracking/VERIFICATION_20261105_TARGET546.md).
 
