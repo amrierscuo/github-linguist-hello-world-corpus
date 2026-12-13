@@ -28156,23 +28156,23 @@
       ],
       "creation_status": "adapted",
       "artifact_created": true,
-      "syntax_verified": false,
-      "semantic_verified": false,
-      "verification_log": null,
-      "verified_artifact_sha256": {},
+      "syntax_verified": true,
+      "semantic_verified": true,
+      "verification_log": "examples/#520 PLSQL/verification/native_20261213_oracle_free_plsql.json",
+      "verified_artifact_sha256": {
+        "examples/#520 PLSQL/variants/pls-3dffc841/hello.pls": "964f21462fc46b2baa6d32ce9273cfee5c17434b080cdf0be23fd1fdfd402459"
+      },
       "based_on": null,
       "documentation": "examples/#520 PLSQL/variants/pls-3dffc841/README.md",
       "supporting_files": [],
-      "validation_command": "SQL*Plus di test: SET SERVEROUTPUT ON; @hello.pls",
-      "expected_result": "Hello, World!",
+      "validation_command": "In SQL*Plus on Oracle Database, in an empty schema with SERVEROUTPUT ON: @hello.pls",
+      "expected_result": "Hello, World! with no compilation errors.",
       "sources": [
         "https://docs.oracle.com/en/database/oracle/oracle-database/19/lnpls/overview.html",
         "https://docs.oracle.com/en/database/oracle/oracle-database/23/arpls/DBMS_OUTPUT.html"
       ],
-      "blockers": [
-        "La variante non è stata sottoposta a una nuova prova del parser/compiler/runtime originale; le verifiche del sorgente principale non vengono ereditate."
-      ],
-      "notes": "Blocco anonimo PL/SQL senza direttive client SET; stesso linguaggio SQL procedurale. Sorgente originale scritto per il ruolo specifico della variante, usando la documentazione citata. Stati separati dal sorgente principale."
+      "blockers": [],
+      "notes": "Oracle AI Database 26ai Free 23.26.4 ran @hello.pls in an empty schema and printed exactly Hello, World!, with no compilation errors or invalid objects."
     },
     {
       "language_ordinal": 520,
@@ -28183,25 +28183,26 @@
       ],
       "creation_status": "adapted",
       "artifact_created": true,
-      "syntax_verified": false,
-      "semantic_verified": false,
-      "verification_log": null,
-      "verified_artifact_sha256": {},
+      "syntax_verified": true,
+      "semantic_verified": true,
+      "verification_log": "examples/#520 PLSQL/verification/native_20261213_oracle_free_plsql.json",
+      "verified_artifact_sha256": {
+        "examples/#520 PLSQL/variants/bdy-4c34a409/hello.bdy": "f6a36a006932ec10430d11941fbe58c44dfe97ad99ceca59d5157e010e2f1e3d",
+        "examples/#520 PLSQL/variants/bdy-4c34a409/spec.sql": "9e49e46c4d7bf9942c9bdbe3e271b7d1ca0c148a21a228b2dfce95fd81d05ff1"
+      },
       "based_on": null,
       "documentation": "examples/#520 PLSQL/variants/bdy-4c34a409/README.md",
       "supporting_files": [
         "examples/#520 PLSQL/variants/bdy-4c34a409/spec.sql"
       ],
-      "validation_command": "SQL*Plus di test: @spec.sql; @hello.bdy; SELECT corpus_greeting.greeting FROM dual",
-      "expected_result": "Hello, World!",
+      "validation_command": "In SQL*Plus on Oracle Database, in an empty schema with SERVEROUTPUT ON: @spec.sql then @hello.bdy then SELECT corpus_greeting.greeting FROM dual;",
+      "expected_result": "Hello, World! with no compilation errors.",
       "sources": [
         "https://docs.oracle.com/en/database/oracle/oracle-database/19/lnpls/plsql-packages.html",
         "https://docs.oracle.com/en/database/oracle/oracle-database/23/arpls/DBMS_OUTPUT.html"
       ],
-      "blockers": [
-        "La variante non è stata sottoposta a una nuova prova del parser/compiler/runtime originale; le verifiche del sorgente principale non vengono ereditate."
-      ],
-      "notes": "Corpo package PL/SQL con implementazione; specifica separata. Sorgente originale scritto per il ruolo specifico della variante, usando la documentazione citata. Stati separati dal sorgente principale."
+      "blockers": [],
+      "notes": "Oracle AI Database 26ai Free 23.26.4 ran @spec.sql then @hello.bdy then SELECT corpus_greeting.greeting FROM dual; in an empty schema and printed exactly Hello, World!, with no compilation errors or invalid objects."
     },
     {
       "language_ordinal": 520,
@@ -28212,23 +28213,23 @@
       ],
       "creation_status": "adapted",
       "artifact_created": true,
-      "syntax_verified": false,
-      "semantic_verified": false,
-      "verification_log": null,
-      "verified_artifact_sha256": {},
+      "syntax_verified": true,
+      "semantic_verified": true,
+      "verification_log": "examples/#520 PLSQL/verification/native_20261213_oracle_free_plsql.json",
+      "verified_artifact_sha256": {
+        "examples/#520 PLSQL/variants/ddl-8bc7bf69/hello.ddl": "bba0aa465e33298bbd0c860af4dfde16757d151f074cbfac49c2e410585a0388"
+      },
       "based_on": null,
       "documentation": "examples/#520 PLSQL/variants/ddl-8bc7bf69/README.md",
       "supporting_files": [],
-      "validation_command": "Oracle DB schema temporaneo isolato: @hello.ddl; leggere default nel dictionary; eliminare schema di test",
-      "expected_result": "Default message = Hello, World!",
+      "validation_command": "In SQL*Plus on Oracle Database, in an empty schema with SERVEROUTPUT ON: @hello.ddl then INSERT INTO corpus_greeting VALUES (DEFAULT); SELECT message FROM corpus_greeting;",
+      "expected_result": "Hello, World! with no compilation errors.",
       "sources": [
         "https://docs.oracle.com/en/database/oracle/oracle-database/19/sqlrf/CREATE-TABLE.html",
         "https://docs.oracle.com/en/database/oracle/oracle-database/23/arpls/DBMS_OUTPUT.html"
       ],
-      "blockers": [
-        "La variante non è stata sottoposta a una nuova prova del parser/compiler/runtime originale; le verifiche del sorgente principale non vengono ereditate."
-      ],
-      "notes": "Script DDL con tabella privata di test e default del saluto. Sorgente originale scritto per il ruolo specifico della variante, usando la documentazione citata. Stati separati dal sorgente principale."
+      "blockers": [],
+      "notes": "Oracle AI Database 26ai Free 23.26.4 ran @hello.ddl then INSERT INTO corpus_greeting VALUES (DEFAULT); SELECT message FROM corpus_greeting; in an empty schema and printed exactly Hello, World!, with no compilation errors or invalid objects."
     },
     {
       "language_ordinal": 520,
@@ -28239,23 +28240,23 @@
       ],
       "creation_status": "adapted",
       "artifact_created": true,
-      "syntax_verified": false,
-      "semantic_verified": false,
-      "verification_log": null,
-      "verified_artifact_sha256": {},
+      "syntax_verified": true,
+      "semantic_verified": true,
+      "verification_log": "examples/#520 PLSQL/verification/native_20261213_oracle_free_plsql.json",
+      "verified_artifact_sha256": {
+        "examples/#520 PLSQL/variants/fnc-45334aa2/hello.fnc": "cf780ca738d44e7db6b6bf32a3939ad3895579089e5675843c65245eeea9b7c6"
+      },
       "based_on": null,
       "documentation": "examples/#520 PLSQL/variants/fnc-45334aa2/README.md",
       "supporting_files": [],
-      "validation_command": "SQL*Plus di test: @hello.fnc; SELECT corpus_greeting FROM dual",
-      "expected_result": "Hello, World!",
+      "validation_command": "In SQL*Plus on Oracle Database, in an empty schema with SERVEROUTPUT ON: @hello.fnc then SELECT corpus_greeting FROM dual;",
+      "expected_result": "Hello, World! with no compilation errors.",
       "sources": [
         "https://docs.oracle.com/en/database/oracle/oracle-database/19/lnpls/plsql-subprograms.html",
         "https://docs.oracle.com/en/database/oracle/oracle-database/23/arpls/DBMS_OUTPUT.html"
       ],
-      "blockers": [
-        "La variante non è stata sottoposta a una nuova prova del parser/compiler/runtime originale; le verifiche del sorgente principale non vengono ereditate."
-      ],
-      "notes": "Funzione stored PL/SQL del saluto. Sorgente originale scritto per il ruolo specifico della variante, usando la documentazione citata. Stati separati dal sorgente principale."
+      "blockers": [],
+      "notes": "Oracle AI Database 26ai Free 23.26.4 ran @hello.fnc then SELECT corpus_greeting FROM dual; in an empty schema and printed exactly Hello, World!, with no compilation errors or invalid objects."
     },
     {
       "language_ordinal": 520,
@@ -28266,23 +28267,23 @@
       ],
       "creation_status": "adapted",
       "artifact_created": true,
-      "syntax_verified": false,
-      "semantic_verified": false,
-      "verification_log": null,
-      "verified_artifact_sha256": {},
+      "syntax_verified": true,
+      "semantic_verified": true,
+      "verification_log": "examples/#520 PLSQL/verification/native_20261213_oracle_free_plsql.json",
+      "verified_artifact_sha256": {
+        "examples/#520 PLSQL/variants/pck-1454aec3/hello.pck": "45a13a5f73eaa6f1bae49ee8151b5577934a9ab08d762e3d0efb4293438e76ff"
+      },
       "based_on": null,
       "documentation": "examples/#520 PLSQL/variants/pck-1454aec3/README.md",
       "supporting_files": [],
-      "validation_command": "SQL*Plus di test: @hello.pck; SELECT corpus_greeting.greeting FROM dual",
-      "expected_result": "Hello, World!",
+      "validation_command": "In SQL*Plus on Oracle Database, in an empty schema with SERVEROUTPUT ON: @hello.pck then SELECT corpus_greeting.greeting FROM dual;",
+      "expected_result": "Hello, World! with no compilation errors.",
       "sources": [
         "https://docs.oracle.com/en/database/oracle/oracle-database/19/lnpls/plsql-packages.html",
         "https://docs.oracle.com/en/database/oracle/oracle-database/23/arpls/DBMS_OUTPUT.html"
       ],
-      "blockers": [
-        "La variante non è stata sottoposta a una nuova prova del parser/compiler/runtime originale; le verifiche del sorgente principale non vengono ereditate."
-      ],
-      "notes": "Script package completo con specifica e corpo, distinto dai singoli file spec/body. Sorgente originale scritto per il ruolo specifico della variante, usando la documentazione citata. Stati separati dal sorgente principale."
+      "blockers": [],
+      "notes": "Oracle AI Database 26ai Free 23.26.4 ran @hello.pck then SELECT corpus_greeting.greeting FROM dual; in an empty schema and printed exactly Hello, World!, with no compilation errors or invalid objects."
     },
     {
       "language_ordinal": 520,
@@ -28293,25 +28294,26 @@
       ],
       "creation_status": "adapted",
       "artifact_created": true,
-      "syntax_verified": false,
-      "semantic_verified": false,
-      "verification_log": null,
-      "verified_artifact_sha256": {},
+      "syntax_verified": true,
+      "semantic_verified": true,
+      "verification_log": "examples/#520 PLSQL/verification/native_20261213_oracle_free_plsql.json",
+      "verified_artifact_sha256": {
+        "examples/#520 PLSQL/variants/pkb-3cd1ab70/hello.pkb": "f6a36a006932ec10430d11941fbe58c44dfe97ad99ceca59d5157e010e2f1e3d",
+        "examples/#520 PLSQL/variants/pkb-3cd1ab70/spec.sql": "9e49e46c4d7bf9942c9bdbe3e271b7d1ca0c148a21a228b2dfce95fd81d05ff1"
+      },
       "based_on": null,
       "documentation": "examples/#520 PLSQL/variants/pkb-3cd1ab70/README.md",
       "supporting_files": [
         "examples/#520 PLSQL/variants/pkb-3cd1ab70/spec.sql"
       ],
-      "validation_command": "SQL*Plus di test: @spec.sql; @hello.pkb; SELECT corpus_greeting.greeting FROM dual",
-      "expected_result": "Hello, World!",
+      "validation_command": "In SQL*Plus on Oracle Database, in an empty schema with SERVEROUTPUT ON: @spec.sql then @hello.pkb then SELECT corpus_greeting.greeting FROM dual;",
+      "expected_result": "Hello, World! with no compilation errors.",
       "sources": [
         "https://docs.oracle.com/en/database/oracle/oracle-database/19/lnpls/plsql-packages.html",
         "https://docs.oracle.com/en/database/oracle/oracle-database/23/arpls/DBMS_OUTPUT.html"
       ],
-      "blockers": [
-        "La variante non è stata sottoposta a una nuova prova del parser/compiler/runtime originale; le verifiche del sorgente principale non vengono ereditate."
-      ],
-      "notes": "Corpo package PL/SQL con implementazione; specifica separata. Sorgente originale scritto per il ruolo specifico della variante, usando la documentazione citata. Stati separati dal sorgente principale."
+      "blockers": [],
+      "notes": "Oracle AI Database 26ai Free 23.26.4 ran @spec.sql then @hello.pkb then SELECT corpus_greeting.greeting FROM dual; in an empty schema and printed exactly Hello, World!, with no compilation errors or invalid objects."
     },
     {
       "language_ordinal": 520,
@@ -28322,25 +28324,26 @@
       ],
       "creation_status": "adapted",
       "artifact_created": true,
-      "syntax_verified": false,
-      "semantic_verified": false,
-      "verification_log": null,
-      "verified_artifact_sha256": {},
+      "syntax_verified": true,
+      "semantic_verified": true,
+      "verification_log": "examples/#520 PLSQL/verification/native_20261213_oracle_free_plsql.json",
+      "verified_artifact_sha256": {
+        "examples/#520 PLSQL/variants/pks-3b8251b6/hello.pks": "9e49e46c4d7bf9942c9bdbe3e271b7d1ca0c148a21a228b2dfce95fd81d05ff1",
+        "examples/#520 PLSQL/variants/pks-3b8251b6/body.sql": "f6a36a006932ec10430d11941fbe58c44dfe97ad99ceca59d5157e010e2f1e3d"
+      },
       "based_on": null,
       "documentation": "examples/#520 PLSQL/variants/pks-3b8251b6/README.md",
       "supporting_files": [
         "examples/#520 PLSQL/variants/pks-3b8251b6/body.sql"
       ],
-      "validation_command": "SQL*Plus di test: @hello.pks; @body.sql; SELECT corpus_greeting.greeting FROM dual",
-      "expected_result": "Hello, World!",
+      "validation_command": "In SQL*Plus on Oracle Database, in an empty schema with SERVEROUTPUT ON: @hello.pks then @body.sql then SELECT corpus_greeting.greeting FROM dual;",
+      "expected_result": "Hello, World! with no compilation errors.",
       "sources": [
         "https://docs.oracle.com/en/database/oracle/oracle-database/19/lnpls/plsql-packages.html",
         "https://docs.oracle.com/en/database/oracle/oracle-database/23/arpls/DBMS_OUTPUT.html"
       ],
-      "blockers": [
-        "La variante non è stata sottoposta a una nuova prova del parser/compiler/runtime originale; le verifiche del sorgente principale non vengono ereditate."
-      ],
-      "notes": "Specifica package PL/SQL con sola firma; corpo separato. Sorgente originale scritto per il ruolo specifico della variante, usando la documentazione citata. Stati separati dal sorgente principale."
+      "blockers": [],
+      "notes": "Oracle AI Database 26ai Free 23.26.4 ran @hello.pks then @body.sql then SELECT corpus_greeting.greeting FROM dual; in an empty schema and printed exactly Hello, World!, with no compilation errors or invalid objects."
     },
     {
       "language_ordinal": 520,
@@ -28351,23 +28354,23 @@
       ],
       "creation_status": "native",
       "artifact_created": true,
-      "syntax_verified": false,
-      "semantic_verified": false,
-      "verification_log": null,
-      "verified_artifact_sha256": {},
+      "syntax_verified": true,
+      "semantic_verified": true,
+      "verification_log": "examples/#520 PLSQL/verification/native_20261213_oracle_free_plsql.json",
+      "verified_artifact_sha256": {
+        "examples/#520 PLSQL/variants/plb-60ff9d11/hello.plb": "92fdb35b970554d634e558c37150164a81e93f8cc3afb99196394f84e48b87b7"
+      },
       "based_on": "examples/#520 PLSQL/variants/prc-8feafefc/hello.prc",
       "documentation": "examples/#520 PLSQL/variants/plb-60ff9d11/README.md",
       "supporting_files": [],
-      "validation_command": "In SQL*Plus connected to Oracle Database: SET SERVEROUTPUT ON, @hello.plb, then EXEC corpus_hello",
-      "expected_result": "Hello, World! printed by DBMS_OUTPUT.",
+      "validation_command": "In SQL*Plus on Oracle Database, in an empty schema with SERVEROUTPUT ON: @hello.plb then EXEC corpus_hello",
+      "expected_result": "Hello, World! with no compilation errors.",
       "sources": [
         "https://docs.oracle.com/en/database/oracle/oracle-database/19/lnpls/wrapping-pl-sql-source-text-pl-sql-wrapper-utility.html",
         "https://docs.oracle.com/en/database/oracle/oracle-database/23/arpls/DBMS_OUTPUT.html"
       ],
-      "blockers": [
-        "Needs an Oracle Database to load the wrapped unit and run corpus_hello."
-      ],
-      "notes": "hello.plb is the output of Oracle's PL/SQL Wrapper 23.26.4 (wrap iname=hello.sql oname=hello.plb) for the corpus procedure in variants/prc-8feafefc/hello.prc; two runs gave the same bytes. The wrapper is not a syntax checker: it also wrapped copies with a missing semicolon, so syntax and behavior stay unverified until the file is loaded into an Oracle Database and corpus_hello is run."
+      "blockers": [],
+      "notes": "Oracle AI Database 26ai Free 23.26.4 ran @hello.plb then EXEC corpus_hello in an empty schema and printed exactly Hello, World!, with no compilation errors or invalid objects."
     },
     {
       "language_ordinal": 520,
@@ -28378,23 +28381,23 @@
       ],
       "creation_status": "adapted",
       "artifact_created": true,
-      "syntax_verified": false,
-      "semantic_verified": false,
-      "verification_log": null,
-      "verified_artifact_sha256": {},
+      "syntax_verified": true,
+      "semantic_verified": true,
+      "verification_log": "examples/#520 PLSQL/verification/native_20261213_oracle_free_plsql.json",
+      "verified_artifact_sha256": {
+        "examples/#520 PLSQL/variants/plsql-b119d779/hello.plsql": "964f21462fc46b2baa6d32ce9273cfee5c17434b080cdf0be23fd1fdfd402459"
+      },
       "based_on": null,
       "documentation": "examples/#520 PLSQL/variants/plsql-b119d779/README.md",
       "supporting_files": [],
-      "validation_command": "SQL*Plus di test: SET SERVEROUTPUT ON; @hello.plsql",
-      "expected_result": "Hello, World!",
+      "validation_command": "In SQL*Plus on Oracle Database, in an empty schema with SERVEROUTPUT ON: @hello.plsql",
+      "expected_result": "Hello, World! with no compilation errors.",
       "sources": [
         "https://docs.oracle.com/en/database/oracle/oracle-database/19/lnpls/overview.html",
         "https://docs.oracle.com/en/database/oracle/oracle-database/23/arpls/DBMS_OUTPUT.html"
       ],
-      "blockers": [
-        "La variante non è stata sottoposta a una nuova prova del parser/compiler/runtime originale; le verifiche del sorgente principale non vengono ereditate."
-      ],
-      "notes": "Blocco anonimo PL/SQL senza direttive client SET; stesso linguaggio SQL procedurale. Sorgente originale scritto per il ruolo specifico della variante, usando la documentazione citata. Stati separati dal sorgente principale."
+      "blockers": [],
+      "notes": "Oracle AI Database 26ai Free 23.26.4 ran @hello.plsql in an empty schema and printed exactly Hello, World!, with no compilation errors or invalid objects."
     },
     {
       "language_ordinal": 520,
@@ -28405,23 +28408,23 @@
       ],
       "creation_status": "adapted",
       "artifact_created": true,
-      "syntax_verified": false,
-      "semantic_verified": false,
-      "verification_log": null,
-      "verified_artifact_sha256": {},
+      "syntax_verified": true,
+      "semantic_verified": true,
+      "verification_log": "examples/#520 PLSQL/verification/native_20261213_oracle_free_plsql.json",
+      "verified_artifact_sha256": {
+        "examples/#520 PLSQL/variants/prc-8feafefc/hello.prc": "387a6fe5d402fcf975bcd53afd3f1c41aeb9aaf50bc576690703ba67afa9f8e9"
+      },
       "based_on": null,
       "documentation": "examples/#520 PLSQL/variants/prc-8feafefc/README.md",
       "supporting_files": [],
-      "validation_command": "SQL*Plus di test: SET SERVEROUTPUT ON; @hello.prc; EXEC corpus_hello",
-      "expected_result": "Hello, World!",
+      "validation_command": "In SQL*Plus on Oracle Database, in an empty schema with SERVEROUTPUT ON: @hello.prc then EXEC corpus_hello",
+      "expected_result": "Hello, World! with no compilation errors.",
       "sources": [
         "https://docs.oracle.com/en/database/oracle/oracle-database/19/lnpls/plsql-subprograms.html",
         "https://docs.oracle.com/en/database/oracle/oracle-database/23/arpls/DBMS_OUTPUT.html"
       ],
-      "blockers": [
-        "La variante non è stata sottoposta a una nuova prova del parser/compiler/runtime originale; le verifiche del sorgente principale non vengono ereditate."
-      ],
-      "notes": "Procedura stored PL/SQL con DBMS_OUTPUT. Sorgente originale scritto per il ruolo specifico della variante, usando la documentazione citata. Stati separati dal sorgente principale."
+      "blockers": [],
+      "notes": "Oracle AI Database 26ai Free 23.26.4 ran @hello.prc then EXEC corpus_hello in an empty schema and printed exactly Hello, World!, with no compilation errors or invalid objects."
     },
     {
       "language_ordinal": 520,
@@ -28432,25 +28435,26 @@
       ],
       "creation_status": "adapted",
       "artifact_created": true,
-      "syntax_verified": false,
-      "semantic_verified": false,
-      "verification_log": null,
-      "verified_artifact_sha256": {},
+      "syntax_verified": true,
+      "semantic_verified": true,
+      "verification_log": "examples/#520 PLSQL/verification/native_20261213_oracle_free_plsql.json",
+      "verified_artifact_sha256": {
+        "examples/#520 PLSQL/variants/spc-3e58c266/hello.spc": "9e49e46c4d7bf9942c9bdbe3e271b7d1ca0c148a21a228b2dfce95fd81d05ff1",
+        "examples/#520 PLSQL/variants/spc-3e58c266/body.sql": "f6a36a006932ec10430d11941fbe58c44dfe97ad99ceca59d5157e010e2f1e3d"
+      },
       "based_on": null,
       "documentation": "examples/#520 PLSQL/variants/spc-3e58c266/README.md",
       "supporting_files": [
         "examples/#520 PLSQL/variants/spc-3e58c266/body.sql"
       ],
-      "validation_command": "SQL*Plus di test: @hello.spc; @body.sql; SELECT corpus_greeting.greeting FROM dual",
-      "expected_result": "Hello, World!",
+      "validation_command": "In SQL*Plus on Oracle Database, in an empty schema with SERVEROUTPUT ON: @hello.spc then @body.sql then SELECT corpus_greeting.greeting FROM dual;",
+      "expected_result": "Hello, World! with no compilation errors.",
       "sources": [
         "https://docs.oracle.com/en/database/oracle/oracle-database/19/lnpls/plsql-packages.html",
         "https://docs.oracle.com/en/database/oracle/oracle-database/23/arpls/DBMS_OUTPUT.html"
       ],
-      "blockers": [
-        "La variante non è stata sottoposta a una nuova prova del parser/compiler/runtime originale; le verifiche del sorgente principale non vengono ereditate."
-      ],
-      "notes": "Specifica package PL/SQL con sola firma; corpo separato. Sorgente originale scritto per il ruolo specifico della variante, usando la documentazione citata. Stati separati dal sorgente principale."
+      "blockers": [],
+      "notes": "Oracle AI Database 26ai Free 23.26.4 ran @hello.spc then @body.sql then SELECT corpus_greeting.greeting FROM dual; in an empty schema and printed exactly Hello, World!, with no compilation errors or invalid objects."
     },
     {
       "language_ordinal": 520,
@@ -28467,25 +28471,31 @@
       ],
       "creation_status": "existing",
       "artifact_created": true,
-      "syntax_verified": false,
-      "semantic_verified": false,
-      "verification_log": null,
-      "verified_artifact_sha256": {},
+      "syntax_verified": true,
+      "semantic_verified": true,
+      "verification_log": "examples/#520 PLSQL/verification/native_20261213_oracle_free_plsql.json",
+      "verified_artifact_sha256": {
+        "examples/#520 PLSQL/hello.sql": "4dc4612c1a6e0c621ba83ff89b51622f4afe1cadfaab672d811fbb0e4586170b",
+        "examples/#520 PLSQL/variants/bdy-4c34a409/spec.sql": "9e49e46c4d7bf9942c9bdbe3e271b7d1ca0c148a21a228b2dfce95fd81d05ff1",
+        "examples/#520 PLSQL/variants/pkb-3cd1ab70/spec.sql": "9e49e46c4d7bf9942c9bdbe3e271b7d1ca0c148a21a228b2dfce95fd81d05ff1",
+        "examples/#520 PLSQL/variants/pks-3b8251b6/body.sql": "f6a36a006932ec10430d11941fbe58c44dfe97ad99ceca59d5157e010e2f1e3d",
+        "examples/#520 PLSQL/variants/spc-3e58c266/body.sql": "f6a36a006932ec10430d11941fbe58c44dfe97ad99ceca59d5157e010e2f1e3d",
+        "examples/#520 PLSQL/variants/tpb-372a8945/spec.sql": "46d2c6fc2d3679f20679adba899888e35f962b6b096af4014e456c64f3d2430f",
+        "examples/#520 PLSQL/variants/tps-599a8ac3/body.sql": "5db31c9025f7b67703917765657beb9a3bdcb0026b7914b1f5bc0abc2714881d"
+      },
       "based_on": null,
       "documentation": "examples/#520 PLSQL/README.md",
       "supporting_files": [],
-      "validation_command": "sqlplus <connessione-di-prova> @hello.sql",
-      "expected_result": "DBMS_OUTPUT contiene Hello, World!.",
+      "validation_command": "In SQL*Plus on Oracle Database, in an empty schema with SERVEROUTPUT ON: @hello.sql",
+      "expected_result": "Hello, World! with no compilation errors.",
       "sources": [
         {
           "title": "Oracle DBMS_OUTPUT",
           "url": "https://docs.oracle.com/en/database/oracle/oracle-database/23/arpls/DBMS_OUTPUT.html"
         }
       ],
-      "blockers": [
-        "Oracle Database di prova e client SQL*Plus non disponibili."
-      ],
-      "notes": "SET SERVEROUTPUT è una direttiva SQL*Plus; non sono necessarie tabelle o mutazioni di dati."
+      "blockers": [],
+      "notes": "Oracle AI Database 26ai Free 23.26.4 ran @hello.sql in an empty schema and printed exactly Hello, World!, with no compilation errors or invalid objects."
     },
     {
       "language_ordinal": 520,
@@ -28496,25 +28506,26 @@
       ],
       "creation_status": "adapted",
       "artifact_created": true,
-      "syntax_verified": false,
-      "semantic_verified": false,
-      "verification_log": null,
-      "verified_artifact_sha256": {},
+      "syntax_verified": true,
+      "semantic_verified": true,
+      "verification_log": "examples/#520 PLSQL/verification/native_20261213_oracle_free_plsql.json",
+      "verified_artifact_sha256": {
+        "examples/#520 PLSQL/variants/tpb-372a8945/hello.tpb": "5db31c9025f7b67703917765657beb9a3bdcb0026b7914b1f5bc0abc2714881d",
+        "examples/#520 PLSQL/variants/tpb-372a8945/spec.sql": "46d2c6fc2d3679f20679adba899888e35f962b6b096af4014e456c64f3d2430f"
+      },
       "based_on": null,
       "documentation": "examples/#520 PLSQL/variants/tpb-372a8945/README.md",
       "supporting_files": [
         "examples/#520 PLSQL/variants/tpb-372a8945/spec.sql"
       ],
-      "validation_command": "Oracle schema isolato: @spec.sql; @hello.tpb; SELECT corpus_greeting('World').greeting() FROM dual",
-      "expected_result": "Hello, World!",
+      "validation_command": "In SQL*Plus on Oracle Database, in an empty schema with SERVEROUTPUT ON: @spec.sql then @hello.tpb then SELECT corpus_greeting('World').greeting() FROM dual;",
+      "expected_result": "Hello, World! with no compilation errors.",
       "sources": [
         "https://docs.oracle.com/en/database/oracle/oracle-database/19/lnpls/overview-of-pl-sql-object-types.html",
         "https://docs.oracle.com/en/database/oracle/oracle-database/23/arpls/DBMS_OUTPUT.html"
       ],
-      "blockers": [
-        "La variante non è stata sottoposta a una nuova prova del parser/compiler/runtime originale; le verifiche del sorgente principale non vengono ereditate."
-      ],
-      "notes": "Corpo object type PL/SQL con metodo greeting. Sorgente originale scritto per il ruolo specifico della variante, usando la documentazione citata. Stati separati dal sorgente principale."
+      "blockers": [],
+      "notes": "Oracle AI Database 26ai Free 23.26.4 ran @spec.sql then @hello.tpb then SELECT corpus_greeting('World').greeting() FROM dual; in an empty schema and printed exactly Hello, World!, with no compilation errors or invalid objects."
     },
     {
       "language_ordinal": 520,
@@ -28525,25 +28536,26 @@
       ],
       "creation_status": "adapted",
       "artifact_created": true,
-      "syntax_verified": false,
-      "semantic_verified": false,
-      "verification_log": null,
-      "verified_artifact_sha256": {},
+      "syntax_verified": true,
+      "semantic_verified": true,
+      "verification_log": "examples/#520 PLSQL/verification/native_20261213_oracle_free_plsql.json",
+      "verified_artifact_sha256": {
+        "examples/#520 PLSQL/variants/tps-599a8ac3/hello.tps": "46d2c6fc2d3679f20679adba899888e35f962b6b096af4014e456c64f3d2430f",
+        "examples/#520 PLSQL/variants/tps-599a8ac3/body.sql": "5db31c9025f7b67703917765657beb9a3bdcb0026b7914b1f5bc0abc2714881d"
+      },
       "based_on": null,
       "documentation": "examples/#520 PLSQL/variants/tps-599a8ac3/README.md",
       "supporting_files": [
         "examples/#520 PLSQL/variants/tps-599a8ac3/body.sql"
       ],
-      "validation_command": "Oracle schema isolato: @hello.tps; @body.sql; SELECT corpus_greeting('World').greeting() FROM dual",
-      "expected_result": "Hello, World!",
+      "validation_command": "In SQL*Plus on Oracle Database, in an empty schema with SERVEROUTPUT ON: @hello.tps then @body.sql then SELECT corpus_greeting('World').greeting() FROM dual;",
+      "expected_result": "Hello, World! with no compilation errors.",
       "sources": [
         "https://docs.oracle.com/en/database/oracle/oracle-database/19/lnpls/overview-of-pl-sql-object-types.html",
         "https://docs.oracle.com/en/database/oracle/oracle-database/23/arpls/DBMS_OUTPUT.html"
       ],
-      "blockers": [
-        "La variante non è stata sottoposta a una nuova prova del parser/compiler/runtime originale; le verifiche del sorgente principale non vengono ereditate."
-      ],
-      "notes": "Specifica di object type PL/SQL; dichiarazione del metodo. Sorgente originale scritto per il ruolo specifico della variante, usando la documentazione citata. Stati separati dal sorgente principale."
+      "blockers": [],
+      "notes": "Oracle AI Database 26ai Free 23.26.4 ran @hello.tps then @body.sql then SELECT corpus_greeting('World').greeting() FROM dual; in an empty schema and printed exactly Hello, World!, with no compilation errors or invalid objects."
     },
     {
       "language_ordinal": 520,
@@ -28554,23 +28566,23 @@
       ],
       "creation_status": "adapted",
       "artifact_created": true,
-      "syntax_verified": false,
-      "semantic_verified": false,
-      "verification_log": null,
-      "verified_artifact_sha256": {},
+      "syntax_verified": true,
+      "semantic_verified": true,
+      "verification_log": "examples/#520 PLSQL/verification/native_20261213_oracle_free_plsql.json",
+      "verified_artifact_sha256": {
+        "examples/#520 PLSQL/variants/trg-cb798897/hello.trg": "6cc616bc64aa4c04d9d3929b1a4145fe2ee63ec18908bb661cebb081e26f9ee8"
+      },
       "based_on": null,
       "documentation": "examples/#520 PLSQL/variants/trg-cb798897/README.md",
       "supporting_files": [],
-      "validation_command": "Oracle schema temporaneo: creare corpus_events(message VARCHAR2(30)); @hello.trg; INSERT con valore null; SELECT message",
-      "expected_result": "Riga contenente Hello, World! dopo trigger",
+      "validation_command": "In SQL*Plus on Oracle Database, in an empty schema with SERVEROUTPUT ON: @hello.trg then INSERT INTO corpus_events (message) VALUES (NULL); SELECT message FROM corpus_events;",
+      "expected_result": "Hello, World! with no compilation errors.",
       "sources": [
         "https://docs.oracle.com/en/database/oracle/oracle-database/19/lnpls/plsql-triggers.html",
         "https://docs.oracle.com/en/database/oracle/oracle-database/23/arpls/DBMS_OUTPUT.html"
       ],
-      "blockers": [
-        "La variante non è stata sottoposta a una nuova prova del parser/compiler/runtime originale; le verifiche del sorgente principale non vengono ereditate."
-      ],
-      "notes": "Trigger PL/SQL di test su una tabella dedicata; nessun DB reale viene modificato in preparazione. Sorgente originale scritto per il ruolo specifico della variante, usando la documentazione citata. Stati separati dal sorgente principale."
+      "blockers": [],
+      "notes": "Oracle AI Database 26ai Free 23.26.4 ran @hello.trg then INSERT INTO corpus_events (message) VALUES (NULL); SELECT message FROM corpus_events; in an empty schema and printed exactly Hello, World!, with no compilation errors or invalid objects."
     },
     {
       "language_ordinal": 520,
@@ -28581,23 +28593,23 @@
       ],
       "creation_status": "adapted",
       "artifact_created": true,
-      "syntax_verified": false,
-      "semantic_verified": false,
-      "verification_log": null,
-      "verified_artifact_sha256": {},
+      "syntax_verified": true,
+      "semantic_verified": true,
+      "verification_log": "examples/#520 PLSQL/verification/native_20261213_oracle_free_plsql.json",
+      "verified_artifact_sha256": {
+        "examples/#520 PLSQL/variants/vw-2cbbc276/hello.vw": "a065b7b395c301f6d8081a3738feb91b8be2a94cd1fa311b440a34c1c87545bf"
+      },
       "based_on": null,
       "documentation": "examples/#520 PLSQL/variants/vw-2cbbc276/README.md",
       "supporting_files": [],
-      "validation_command": "Oracle schema temporaneo: @hello.vw; SELECT message FROM corpus_greeting",
-      "expected_result": "Hello, World!",
+      "validation_command": "In SQL*Plus on Oracle Database, in an empty schema with SERVEROUTPUT ON: @hello.vw then SELECT message FROM corpus_greeting;",
+      "expected_result": "Hello, World! with no compilation errors.",
       "sources": [
         "https://docs.oracle.com/en/database/oracle/oracle-database/19/sqlrf/CREATE-VIEW.html",
         "https://docs.oracle.com/en/database/oracle/oracle-database/23/arpls/DBMS_OUTPUT.html"
       ],
-      "blockers": [
-        "La variante non è stata sottoposta a una nuova prova del parser/compiler/runtime originale; le verifiche del sorgente principale non vengono ereditate."
-      ],
-      "notes": "View SQL Oracle: proiezione del saluto, non blocco anonimo. Sorgente originale scritto per il ruolo specifico della variante, usando la documentazione citata. Stati separati dal sorgente principale."
+      "blockers": [],
+      "notes": "Oracle AI Database 26ai Free 23.26.4 ran @hello.vw then SELECT message FROM corpus_greeting; in an empty schema and printed exactly Hello, World!, with no compilation errors or invalid objects."
     },
     {
       "language_ordinal": 521,

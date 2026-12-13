@@ -1,5 +1,9 @@
 # 0520: PLSQL: `.spc`
 
+## Latest recorded verification
+
+**Syntax and behavior verified** for `.spc`. Oracle AI Database 26ai Free 23.26.4 ran @hello.spc then @body.sql then SELECT corpus_greeting.greeting FROM dual; in an empty schema and printed exactly Hello, World!, with no compilation errors. [Recorded evidence](../../verification/native_20261213_oracle_free_plsql.json).
+
 Ruolo: Specifica package PL/SQL con sola firma; corpo separato.
 
 Origin: Original source written for the specific role of the variant, using the mentioned documentation.

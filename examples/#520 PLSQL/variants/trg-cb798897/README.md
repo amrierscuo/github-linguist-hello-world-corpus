@@ -1,5 +1,9 @@
 # 0520: PLSQL: `.trg`
 
+## Latest recorded verification
+
+**Syntax and behavior verified** for `.trg`. Oracle AI Database 26ai Free 23.26.4 ran @hello.trg then INSERT INTO corpus_events (message) VALUES (NULL); SELECT message FROM corpus_events; in an empty schema and printed exactly Hello, World!, with no compilation errors. [Recorded evidence](../../verification/native_20261213_oracle_free_plsql.json).
+
 Role: Trigger PL/SQL test on a dedicated table; no real DB is modified in preparation.
 
 Origin: Original source written for the specific role of the variant, using the mentioned documentation.

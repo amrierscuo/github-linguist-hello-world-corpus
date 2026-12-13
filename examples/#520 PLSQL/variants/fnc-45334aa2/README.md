@@ -1,5 +1,9 @@
 # 0520: PLSQL: `.fnc`
 
+## Latest recorded verification
+
+**Syntax and behavior verified** for `.fnc`. Oracle AI Database 26ai Free 23.26.4 ran @hello.fnc then SELECT corpus_greeting FROM dual; in an empty schema and printed exactly Hello, World!, with no compilation errors. [Recorded evidence](../../verification/native_20261213_oracle_free_plsql.json).
+
 Role: Stored PL/SQL function of greeting.
 
 Origin: Original source written for the specific role of the variant, using the mentioned documentation.

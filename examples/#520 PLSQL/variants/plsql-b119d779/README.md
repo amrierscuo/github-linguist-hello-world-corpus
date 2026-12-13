@@ -1,5 +1,9 @@
 # 0520: PLSQL: `.plsql`
 
+## Latest recorded verification
+
+**Syntax and behavior verified** for `.plsql`. Oracle AI Database 26ai Free 23.26.4 ran @hello.plsql in an empty schema and printed exactly Hello, World!, with no compilation errors. [Recorded evidence](../../verification/native_20261213_oracle_free_plsql.json).
+
 Role: Anonymous block PL/SQL without SET client directives; same SQL procedural language.
 
 Origin: Original source written for the specific role of the variant, using the mentioned documentation.

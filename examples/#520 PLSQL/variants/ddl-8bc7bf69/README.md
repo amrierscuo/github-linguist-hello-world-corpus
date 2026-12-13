@@ -1,5 +1,9 @@
 # 0520: PLSQL: `.ddl`
 
+## Latest recorded verification
+
+**Syntax and behavior verified** for `.ddl`. Oracle AI Database 26ai Free 23.26.4 ran @hello.ddl then INSERT INTO corpus_greeting VALUES (DEFAULT); SELECT message FROM corpus_greeting; in an empty schema and printed exactly Hello, World!, with no compilation errors. [Recorded evidence](../../verification/native_20261213_oracle_free_plsql.json).
+
 Role: Script DDL with private test table and greeting default.
 
 Origin: Original source written for the specific role of the variant, using the mentioned documentation.

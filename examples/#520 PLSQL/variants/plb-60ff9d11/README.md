@@ -1,12 +1,8 @@
 # 0520: PLSQL: `.plb`
 
-## Latest recorded status
+## Latest recorded verification
 
-**Artifact created; syntax and behavior not yet verified.** hello.plb is the output of Oracle's PL/SQL Wrapper 23.26.4 (wrap iname=hello.sql oname=hello.plb) for the corpus procedure in variants/prc-8feafefc/hello.prc; two runs gave the same bytes. The wrapper is not a syntax checker: it also wrapped copies with a missing semicolon, so syntax and behavior stay unverified until the file is loaded into an Oracle Database and corpus_hello is run. [Creation record](../../verification/creation_20261213_oracle_wrap_plb.json).
-
-File: [hello.plb](hello.plb).
-
-Check still to run: In SQL*Plus connected to Oracle Database: SET SERVEROUTPUT ON, @hello.plb, then EXEC corpus_hello.
+**Syntax and behavior verified** for `.plb`. Oracle AI Database 26ai Free 23.26.4 ran @hello.plb then EXEC corpus_hello in an empty schema and printed exactly Hello, World!, with no compilation errors. [Recorded evidence](../../verification/native_20261213_oracle_free_plsql.json).
 
 <details>
 <summary>Earlier status</summary>

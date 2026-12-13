@@ -1,5 +1,9 @@
 # 0520: PLSQL: `.prc`
 
+## Latest recorded verification
+
+**Syntax and behavior verified** for `.prc`. Oracle AI Database 26ai Free 23.26.4 ran @hello.prc then EXEC corpus_hello in an empty schema and printed exactly Hello, World!, with no compilation errors. [Recorded evidence](../../verification/native_20261213_oracle_free_plsql.json).
+
 Ruolo: Procedura stored PL/SQL con DBMS_OUTPUT.
 
 Origin: Original source written for the specific role of the variant, using the mentioned documentation.

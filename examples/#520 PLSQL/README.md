@@ -1,5 +1,9 @@
 # #520 PLSQL
 
+## Checked again on December 13, 2026
+
+Oracle AI Database 26ai Free 23.26.4 ran the unchanged `hello.sql` and all 15 variants in an empty schema; each printed exactly Hello, World! with no compilation errors. [Evidence](verification/native_20261213_oracle_free_plsql.json).
+
 ## Verified on November 18, 2026
 
 The published Oracle-compatible engine executed the unchanged anonymous PL/SQL block. A fixture package captured the argument that the original block passed to DBMS_OUTPUT.PUT_LINE.
@@ -39,21 +43,21 @@ Verification of the main sample and each variant is recorded separately.
 
 | Extension | File / status |
 | --- | --- |
-| `.pls` | [hello.pls](variants/pls-3dffc841/hello.pls) created; verification pending |
-| `.bdy` | [hello.bdy](variants/bdy-4c34a409/hello.bdy) created; verification pending |
-| `.ddl` | [hello.ddl](variants/ddl-8bc7bf69/hello.ddl) created; verification pending |
-| `.fnc` | [hello.fnc](variants/fnc-45334aa2/hello.fnc) created; verification pending |
-| `.pck` | [hello.pck](variants/pck-1454aec3/hello.pck) created; verification pending |
-| `.pkb` | [hello.pkb](variants/pkb-3cd1ab70/hello.pkb) created; verification pending |
-| `.pks` | [hello.pks](variants/pks-3b8251b6/hello.pks) created; verification pending |
-| `.plb` | [hello.plb](variants/plb-60ff9d11/hello.plb) created with Oracle wrap; verification pending |
-| `.plsql` | [hello.plsql](variants/plsql-b119d779/hello.plsql) created; verification pending |
-| `.prc` | [hello.prc](variants/prc-8feafefc/hello.prc) created; verification pending |
-| `.spc` | [hello.spc](variants/spc-3e58c266/hello.spc) created; verification pending |
-| `.sql` | [hello.sql](hello.sql), [spec.sql](variants/bdy-4c34a409/spec.sql), [spec.sql](variants/pkb-3cd1ab70/spec.sql), [body.sql](variants/pks-3b8251b6/body.sql), [body.sql](variants/spc-3e58c266/body.sql), [spec.sql](variants/tpb-372a8945/spec.sql), [body.sql](variants/tps-599a8ac3/body.sql) created; verification pending |
-| `.tpb` | [hello.tpb](variants/tpb-372a8945/hello.tpb) created; verification pending |
-| `.tps` | [hello.tps](variants/tps-599a8ac3/hello.tps) created; verification pending |
-| `.trg` | [hello.trg](variants/trg-cb798897/hello.trg) created; verification pending |
-| `.vw` | [hello.vw](variants/vw-2cbbc276/hello.vw) created; verification pending |
+| `.pls` | [hello.pls](variants/pls-3dffc841/hello.pls) Syntax and behavior verified |
+| `.bdy` | [hello.bdy](variants/bdy-4c34a409/hello.bdy) Syntax and behavior verified |
+| `.ddl` | [hello.ddl](variants/ddl-8bc7bf69/hello.ddl) Syntax and behavior verified |
+| `.fnc` | [hello.fnc](variants/fnc-45334aa2/hello.fnc) Syntax and behavior verified |
+| `.pck` | [hello.pck](variants/pck-1454aec3/hello.pck) Syntax and behavior verified |
+| `.pkb` | [hello.pkb](variants/pkb-3cd1ab70/hello.pkb) Syntax and behavior verified |
+| `.pks` | [hello.pks](variants/pks-3b8251b6/hello.pks) Syntax and behavior verified |
+| `.plb` | [hello.plb](variants/plb-60ff9d11/hello.plb) Syntax and behavior verified |
+| `.plsql` | [hello.plsql](variants/plsql-b119d779/hello.plsql) Syntax and behavior verified |
+| `.prc` | [hello.prc](variants/prc-8feafefc/hello.prc) Syntax and behavior verified |
+| `.spc` | [hello.spc](variants/spc-3e58c266/hello.spc) Syntax and behavior verified |
+| `.sql` | [hello.sql](hello.sql), [spec.sql](variants/bdy-4c34a409/spec.sql), [spec.sql](variants/pkb-3cd1ab70/spec.sql), [body.sql](variants/pks-3b8251b6/body.sql), [body.sql](variants/spc-3e58c266/body.sql), [spec.sql](variants/tpb-372a8945/spec.sql), [body.sql](variants/tps-599a8ac3/body.sql) Syntax and behavior verified |
+| `.tpb` | [hello.tpb](variants/tpb-372a8945/hello.tpb) Syntax and behavior verified |
+| `.tps` | [hello.tps](variants/tps-599a8ac3/hello.tps) Syntax and behavior verified |
+| `.trg` | [hello.trg](variants/trg-cb798897/hello.trg) Syntax and behavior verified |
+| `.vw` | [hello.vw](variants/vw-2cbbc276/hello.vw) Syntax and behavior verified |
 
 </details>

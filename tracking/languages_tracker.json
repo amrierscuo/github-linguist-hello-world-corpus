@@ -30271,7 +30271,8 @@
           "examples/#520 PLSQL/variants/vw-2cbbc276/hello.vw",
           "examples/#520 PLSQL/variants/vw-2cbbc276/README.md",
           "examples/#520 PLSQL/verification/native_20261118_wave736_main.json",
-          "examples/#520 PLSQL/verification/creation_20261213_oracle_wrap_plb.json"
+          "examples/#520 PLSQL/verification/creation_20261213_oracle_wrap_plb.json",
+          "examples/#520 PLSQL/verification/native_20261213_oracle_free_plsql.json"
         ],
         "build_command": null,
         "run_or_check_command": "mariadb < sql-check.sql in the isolated Oracle-mode test database",

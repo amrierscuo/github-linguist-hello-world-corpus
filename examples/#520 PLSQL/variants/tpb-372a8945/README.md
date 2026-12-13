@@ -1,5 +1,9 @@
 # 0520: PLSQL: `.tpb`
 
+## Latest recorded verification
+
+**Syntax and behavior verified** for `.tpb`. Oracle AI Database 26ai Free 23.26.4 ran @spec.sql then @hello.tpb then SELECT corpus_greeting('World').greeting() FROM dual; in an empty schema and printed exactly Hello, World!, with no compilation errors. [Recorded evidence](../../verification/native_20261213_oracle_free_plsql.json).
+
 Ruolo: Corpo object type PL/SQL con metodo greeting.
 
 Origin: Original source written for the specific role of the variant, using the mentioned documentation.

@@ -1,0 +1,438 @@
+{
+  "schema_version": 1,
+  "ordinal": 520,
+  "language": "PLSQL",
+  "timestamp_utc": "2026-12-13T00:20:00Z",
+  "platform": "Linux-6.6.87.2-microsoft-standard-WSL2-x86_64 (Ubuntu 24.04 under WSL2 on Windows 11 Home)",
+  "scope": "All 16 PLSQL extension pairs, including the main sample hello.sql; the main-sample record from November 18, 2026 stays as it is.",
+  "toolchain": "Oracle AI Database 26ai Free Release 23.26.4.0.0 - Develop, Learn, and Run for Free Version 23.26.4.0.0",
+  "toolchain_detail": {
+    "package_url": "https://download.oracle.com/otn-pub/otn_software/db-free/oracle-ai-database-free-26ai-23.26.4-1.el9.x86_64.rpm",
+    "package_sha256": "6da5c76237f8034849da36cd8e8d5f51d750b7ae7ee89248979f29a0ed504b8b",
+    "install": "RPM payload extracted with 7z to /opt/oracle in WSL Ubuntu with the repository owner's approval; oradism set root:dba 4750 as root.sh does; database FREE with PDB FREEPDB1 created by dbca -silent from FREE_Database.dbc; libaio.so.1 taken from Ubuntu libaio1t64",
+    "sqlplus_sha256": "1108d86811c18b9c01cdaed9b9f09b2310849131b1dfa505abb6f94fbf6a8d7c",
+    "oracle_sha256": "c90004817237a07b2dc62cfc72588e2381c68cd9022b2d5d00aea2ed95428a1d"
+  },
+  "procedure": "sqlplus -S / as sysdba, ALTER SESSION SET CONTAINER=FREEPDB1, ALTER SESSION SET CURRENT_SCHEMA=corpus_t (a fresh empty schema for every case), SET SERVEROUTPUT ON, then @ each file and the call listed in the case. Every case also required zero rows in DBA_ERRORS and zero invalid objects for the schema.",
+  "cases": [
+    {
+      "extension": ".sql",
+      "folder": ".",
+      "files": [
+        "hello.sql"
+      ],
+      "sha256": {
+        "hello.sql": "4dc4612c1a6e0c621ba83ff89b51622f4afe1cadfaab672d811fbb0e4586170b"
+      },
+      "after": "",
+      "exit_code": 0,
+      "output_lines": [
+        "Hello, World!",
+        "COMPILE_ERRORS=0",
+        "INVALID=0"
+      ],
+      "expected": "Hello, World!",
+      "match": true
+    },
+    {
+      "extension": ".pls",
+      "folder": "variants/pls-3dffc841",
+      "files": [
+        "hello.pls"
+      ],
+      "sha256": {
+        "hello.pls": "964f21462fc46b2baa6d32ce9273cfee5c17434b080cdf0be23fd1fdfd402459"
+      },
+      "after": "",
+      "exit_code": 0,
+      "output_lines": [
+        "Hello, World!",
+        "COMPILE_ERRORS=0",
+        "INVALID=0"
+      ],
+      "expected": "Hello, World!",
+      "match": true
+    },
+    {
+      "extension": ".plsql",
+      "folder": "variants/plsql-b119d779",
+      "files": [
+        "hello.plsql"
+      ],
+      "sha256": {
+        "hello.plsql": "964f21462fc46b2baa6d32ce9273cfee5c17434b080cdf0be23fd1fdfd402459"
+      },
+      "after": "",
+      "exit_code": 0,
+      "output_lines": [
+        "Hello, World!",
+        "COMPILE_ERRORS=0",
+        "INVALID=0"
+      ],
+      "expected": "Hello, World!",
+      "match": true
+    },
+    {
+      "extension": ".prc",
+      "folder": "variants/prc-8feafefc",
+      "files": [
+        "hello.prc"
+      ],
+      "sha256": {
+        "hello.prc": "387a6fe5d402fcf975bcd53afd3f1c41aeb9aaf50bc576690703ba67afa9f8e9"
+      },
+      "after": "EXEC corpus_hello",
+      "exit_code": 0,
+      "output_lines": [
+        "Hello, World!",
+        "COMPILE_ERRORS=0",
+        "INVALID=0"
+      ],
+      "expected": "Hello, World!",
+      "match": true
+    },
+    {
+      "extension": ".plb",
+      "folder": "variants/plb-60ff9d11",
+      "files": [
+        "hello.plb"
+      ],
+      "sha256": {
+        "hello.plb": "92fdb35b970554d634e558c37150164a81e93f8cc3afb99196394f84e48b87b7"
+      },
+      "after": "EXEC corpus_hello",
+      "exit_code": 0,
+      "output_lines": [
+        "Hello, World!",
+        "COMPILE_ERRORS=0",
+        "INVALID=0"
+      ],
+      "expected": "Hello, World!",
+      "match": true
+    },
+    {
+      "extension": ".fnc",
+      "folder": "variants/fnc-45334aa2",
+      "files": [
+        "hello.fnc"
+      ],
+      "sha256": {
+        "hello.fnc": "cf780ca738d44e7db6b6bf32a3939ad3895579089e5675843c65245eeea9b7c6"
+      },
+      "after": "SELECT corpus_greeting FROM dual;",
+      "exit_code": 0,
+      "output_lines": [
+        "Hello, World!",
+        "COMPILE_ERRORS=0",
+        "INVALID=0"
+      ],
+      "expected": "Hello, World!",
+      "match": true
+    },
+    {
+      "extension": ".pck",
+      "folder": "variants/pck-1454aec3",
+      "files": [
+        "hello.pck"
+      ],
+      "sha256": {
+        "hello.pck": "45a13a5f73eaa6f1bae49ee8151b5577934a9ab08d762e3d0efb4293438e76ff"
+      },
+      "after": "SELECT corpus_greeting.greeting FROM dual;",
+      "exit_code": 0,
+      "output_lines": [
+        "Hello, World!",
+        "COMPILE_ERRORS=0",
+        "INVALID=0"
+      ],
+      "expected": "Hello, World!",
+      "match": true
+    },
+    {
+      "extension": ".bdy",
+      "folder": "variants/bdy-4c34a409",
+      "files": [
+        "spec.sql",
+        "hello.bdy"
+      ],
+      "sha256": {
+        "spec.sql": "9e49e46c4d7bf9942c9bdbe3e271b7d1ca0c148a21a228b2dfce95fd81d05ff1",
+        "hello.bdy": "f6a36a006932ec10430d11941fbe58c44dfe97ad99ceca59d5157e010e2f1e3d"
+      },
+      "after": "SELECT corpus_greeting.greeting FROM dual;",
+      "exit_code": 0,
+      "output_lines": [
+        "Hello, World!",
+        "COMPILE_ERRORS=0",
+        "INVALID=0"
+      ],
+      "expected": "Hello, World!",
+      "match": true
+    },
+    {
+      "extension": ".pkb",
+      "folder": "variants/pkb-3cd1ab70",
+      "files": [
+        "spec.sql",
+        "hello.pkb"
+      ],
+      "sha256": {
+        "spec.sql": "9e49e46c4d7bf9942c9bdbe3e271b7d1ca0c148a21a228b2dfce95fd81d05ff1",
+        "hello.pkb": "f6a36a006932ec10430d11941fbe58c44dfe97ad99ceca59d5157e010e2f1e3d"
+      },
+      "after": "SELECT corpus_greeting.greeting FROM dual;",
+      "exit_code": 0,
+      "output_lines": [
+        "Hello, World!",
+        "COMPILE_ERRORS=0",
+        "INVALID=0"
+      ],
+      "expected": "Hello, World!",
+      "match": true
+    },
+    {
+      "extension": ".pks",
+      "folder": "variants/pks-3b8251b6",
+      "files": [
+        "hello.pks",
+        "body.sql"
+      ],
+      "sha256": {
+        "hello.pks": "9e49e46c4d7bf9942c9bdbe3e271b7d1ca0c148a21a228b2dfce95fd81d05ff1",
+        "body.sql": "f6a36a006932ec10430d11941fbe58c44dfe97ad99ceca59d5157e010e2f1e3d"
+      },
+      "after": "SELECT corpus_greeting.greeting FROM dual;",
+      "exit_code": 0,
+      "output_lines": [
+        "Hello, World!",
+        "COMPILE_ERRORS=0",
+        "INVALID=0"
+      ],
+      "expected": "Hello, World!",
+      "match": true
+    },
+    {
+      "extension": ".spc",
+      "folder": "variants/spc-3e58c266",
+      "files": [
+        "hello.spc",
+        "body.sql"
+      ],
+      "sha256": {
+        "hello.spc": "9e49e46c4d7bf9942c9bdbe3e271b7d1ca0c148a21a228b2dfce95fd81d05ff1",
+        "body.sql": "f6a36a006932ec10430d11941fbe58c44dfe97ad99ceca59d5157e010e2f1e3d"
+      },
+      "after": "SELECT corpus_greeting.greeting FROM dual;",
+      "exit_code": 0,
+      "output_lines": [
+        "Hello, World!",
+        "COMPILE_ERRORS=0",
+        "INVALID=0"
+      ],
+      "expected": "Hello, World!",
+      "match": true
+    },
+    {
+      "extension": ".tps",
+      "folder": "variants/tps-599a8ac3",
+      "files": [
+        "hello.tps",
+        "body.sql"
+      ],
+      "sha256": {
+        "hello.tps": "46d2c6fc2d3679f20679adba899888e35f962b6b096af4014e456c64f3d2430f",
+        "body.sql": "5db31c9025f7b67703917765657beb9a3bdcb0026b7914b1f5bc0abc2714881d"
+      },
+      "after": "SELECT corpus_greeting('World').greeting() FROM dual;",
+      "exit_code": 0,
+      "output_lines": [
+        "Hello, World!",
+        "COMPILE_ERRORS=0",
+        "INVALID=0"
+      ],
+      "expected": "Hello, World!",
+      "match": true
+    },
+    {
+      "extension": ".tpb",
+      "folder": "variants/tpb-372a8945",
+      "files": [
+        "spec.sql",
+        "hello.tpb"
+      ],
+      "sha256": {
+        "spec.sql": "46d2c6fc2d3679f20679adba899888e35f962b6b096af4014e456c64f3d2430f",
+        "hello.tpb": "5db31c9025f7b67703917765657beb9a3bdcb0026b7914b1f5bc0abc2714881d"
+      },
+      "after": "SELECT corpus_greeting('World').greeting() FROM dual;",
+      "exit_code": 0,
+      "output_lines": [
+        "Hello, World!",
+        "COMPILE_ERRORS=0",
+        "INVALID=0"
+      ],
+      "expected": "Hello, World!",
+      "match": true
+    },
+    {
+      "extension": ".trg",
+      "folder": "variants/trg-cb798897",
+      "files": [
+        "hello.trg"
+      ],
+      "sha256": {
+        "hello.trg": "6cc616bc64aa4c04d9d3929b1a4145fe2ee63ec18908bb661cebb081e26f9ee8"
+      },
+      "after": "INSERT INTO corpus_events (message) VALUES (NULL);\nSELECT message FROM corpus_events;",
+      "exit_code": 0,
+      "output_lines": [
+        "Hello, World!",
+        "COMPILE_ERRORS=0",
+        "INVALID=0"
+      ],
+      "expected": "Hello, World!",
+      "match": true
+    },
+    {
+      "extension": ".ddl",
+      "folder": "variants/ddl-8bc7bf69",
+      "files": [
+        "hello.ddl"
+      ],
+      "sha256": {
+        "hello.ddl": "bba0aa465e33298bbd0c860af4dfde16757d151f074cbfac49c2e410585a0388"
+      },
+      "after": "INSERT INTO corpus_greeting VALUES (DEFAULT);\nSELECT message FROM corpus_greeting;",
+      "exit_code": 0,
+      "output_lines": [
+        "Hello, World!",
+        "COMPILE_ERRORS=0",
+        "INVALID=0"
+      ],
+      "expected": "Hello, World!",
+      "match": true
+    },
+    {
+      "extension": ".vw",
+      "folder": "variants/vw-2cbbc276",
+      "files": [
+        "hello.vw"
+      ],
+      "sha256": {
+        "hello.vw": "a065b7b395c301f6d8081a3738feb91b8be2a94cd1fa311b440a34c1c87545bf"
+      },
+      "after": "SELECT message FROM corpus_greeting;",
+      "exit_code": 0,
+      "output_lines": [
+        "Hello, World!",
+        "COMPILE_ERRORS=0",
+        "INVALID=0"
+      ],
+      "expected": "Hello, World!",
+      "match": true
+    }
+  ],
+  "negatives": [
+    {
+      "label": "pls without semicolon",
+      "extension": ".pls",
+      "folder": "variants/pls-3dffc841",
+      "files": [
+        "hello.pls"
+      ],
+      "sha256": {
+        "hello.pls": "c3b4fc731fe22032fd090a352259c8854b6ebc70daae8cee34b63dd068bd558b"
+      },
+      "after": "",
+      "exit_code": 2,
+      "output_lines": [
+        "END;",
+        "*",
+        "ERROR at line 3:",
+        "ORA-06550: line 3, column 1:",
+        "PLS-00103: Encountered the symbol \"END\" when expecting one of the following:",
+        ":= . ( % ;",
+        "The symbol \";\" was substituted for \"END\" to continue.",
+        "Help: https://docs.oracle.com/error-help/db/ora-06550/"
+      ],
+      "expected": "Hello, World!",
+      "match": false
+    },
+    {
+      "label": "prc without final semicolon",
+      "extension": ".prc",
+      "folder": "variants/prc-8feafefc",
+      "files": [
+        "hello.prc"
+      ],
+      "sha256": {
+        "hello.prc": "e8a9a98ab6f1ca453972cd508f60ac968eca112e8bb6f374e3a0674f7ef74ebf"
+      },
+      "after": "EXEC corpus_hello",
+      "exit_code": 2,
+      "output_lines": [
+        "Warning: Procedure created with compilation errors.",
+        "BEGIN corpus_hello; END;",
+        "      *",
+        "ERROR at line 1:",
+        "ORA-06550: line 1, column 7:",
+        "PLS-00905: object CORPUS_T.CORPUS_HELLO is invalid",
+        "ORA-06550: line 1, column 7:",
+        "PL/SQL: Statement ignored",
+        "Help: https://docs.oracle.com/error-help/db/ora-06550/"
+      ],
+      "expected": "Hello, World!",
+      "match": false
+    },
+    {
+      "label": "plb with one wrapped byte changed",
+      "extension": ".plb",
+      "folder": "variants/plb-60ff9d11",
+      "files": [
+        "hello.plb"
+      ],
+      "sha256": {
+        "hello.plb": "0fbad5f9fcf671ae459507df60812017741866e1a2b28aba407745418d5059f0"
+      },
+      "after": "EXEC corpus_hello",
+      "exit_code": 2,
+      "output_lines": [
+        "Warning: Procedure created with compilation errors.",
+        "BEGIN corpus_hello; END;",
+        "      *",
+        "ERROR at line 1:",
+        "ORA-06550: line 1, column 7:",
+        "PLS-00905: object CORPUS_T.CORPUS_HELLO is invalid",
+        "ORA-06550: line 1, column 7:",
+        "PL/SQL: Statement ignored",
+        "Help: https://docs.oracle.com/error-help/db/ora-06550/"
+      ],
+      "expected": "Hello, World!",
+      "match": false
+    },
+    {
+      "label": "vw without table after FROM",
+      "extension": ".vw",
+      "folder": "variants/vw-2cbbc276",
+      "files": [
+        "hello.vw"
+      ],
+      "sha256": {
+        "hello.vw": "d922bc91c869a68dcc0c0ee1bb698c1f9a351053e629b59d407b26e5a6a53afd"
+      },
+      "after": "SELECT message FROM corpus_greeting;",
+      "exit_code": 2,
+      "output_lines": [
+        "CREATE OR REPLACE VIEW corpus_greeting AS SELECT 'Hello, World!' AS message FROM",
+        "                                                                               *",
+        "ERROR at line 1:",
+        "ORA-00903: invalid table name",
+        "Help: https://docs.oracle.com/error-help/db/ora-00903/"
+      ],
+      "expected": "Hello, World!",
+      "match": false
+    }
+  ],
+  "cleanup": "The database was shut down; /opt/oracle, /etc/oratab, the dba and oper groups, the extracted package and the download were removed after the check.",
+  "path_normalization": "No user paths are recorded."
+}
