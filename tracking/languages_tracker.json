@@ -33165,6 +33165,7 @@
           "examples/#570 Python/variants/gyp-1f20e4eb/README.md",
           "examples/#570 Python/variants/gypi-f4577eb6/hello.gypi",
           "examples/#570 Python/variants/gypi-f4577eb6/README.md",
+          "examples/#570 Python/variants/lmi-9ebfe6be/hello.lmi",
           "examples/#570 Python/variants/lmi-9ebfe6be/README.md",
           "examples/#570 Python/variants/py3-2398b90a/hello.py3",
           "examples/#570 Python/variants/py3-2398b90a/README.md",
@@ -33197,7 +33198,8 @@
           "examples/#570 Python/verification/native_20261104_followup_2e707977.json",
           "examples/#570 Python/verification/native_20261104_followup_drivers/2e77736769/verify_wsgi.py",
           "examples/#570 Python/verification/native_20261104_followup_2e77736769.json",
-          "examples/#570 Python/verification/native_20261213_python_xpy.json"
+          "examples/#570 Python/verification/native_20261213_python_xpy.json",
+          "examples/#570 Python/verification/native_20261213_lmishell_lmi.json"
         ],
         "build_command": null,
         "run_or_check_command": "python hello.py",

@@ -573,7 +573,7 @@ This table reports the main sample's status. Variant states are tracked separate
 | #567 | [PureBasic](../examples/%23567%20PureBasic/README.md) | Yes | Yes | Yes | 2/2 | Evidence recorded |
 | #568 | [PureScript](../examples/%23568%20PureScript/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
 | #569 | [Pyret](../examples/%23569%20Pyret/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
-| #570 | [Python](../examples/%23570%20Python/README.md) | Yes | Yes | Yes | 16/17 | Evidence recorded |
+| #570 | [Python](../examples/%23570%20Python/README.md) | Yes | Yes | Yes | 17/17 | Evidence recorded |
 | #571 | [Python console](../examples/%23571%20Python%20console/README.md) | Yes | Yes | Yes | Nomi speciali / altra modalità | Evidence recorded |
 | #572 | [Python traceback](../examples/%23572%20Python%20traceback/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
 | #573 | [Q#](../examples/%23573%20Q%23/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |

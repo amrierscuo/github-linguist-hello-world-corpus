@@ -1,5 +1,16 @@
 # 0570: Python: `.lmi`
 
+## Latest recorded verification
+
+**Syntax and behavior verified** for `.lmi`. Linguist added .lmi for scripts run by lmishell, the OpenLMI shell that wraps the Python interpreter. lmishell from openlmi-tools 0.10.4 (Python 2.7.15 with pywbem 0.7.0 and M2Crypto 0.36.0) ran lmishell hello.lmi and printed exactly Hello, World!, exit 0. A script printing type(connect).__name__ printed function, so the code ran inside the lmishell namespace rather than plain Python; a copy with Hello, LMIShell! printed that, and a copy missing the closing parenthesis failed with SyntaxError. [Recorded evidence](../../verification/native_20261213_lmishell_lmi.json).
+
+File: [hello.lmi](hello.lmi). Sources: [Linguist pull request 816](https://github.com/github-linguist/linguist/pull/816), [openlmi-tools on PyPI](https://pypi.org/project/openlmi-tools/0.10.4/) and [OpenLMI documentation](https://github.com/openlmi/openlmi-doc).
+
+Check: `lmishell hello.lmi`.
+
+<details>
+<summary>Earlier status</summary>
+
 Canon suffix .lmi of the Python language.
 
 Provenience: original example written for the role of this suffix.
@@ -19,3 +30,5 @@ The Python canonical association is known, but the specific producer of this suf
 Primary sources:
 
 - [https://docs.python.org/3/tutorial/inputoutput.html](https://docs.python.org/3/tutorial/inputoutput.html)
+
+</details>

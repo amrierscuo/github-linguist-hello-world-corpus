@@ -31196,25 +31196,29 @@
       "language_ordinal": 570,
       "language_name": "Python",
       "extension": ".lmi",
-      "files": [],
-      "creation_status": "blocked",
-      "artifact_created": false,
-      "syntax_verified": false,
-      "semantic_verified": false,
-      "verification_log": null,
-      "verified_artifact_sha256": {},
+      "files": [
+        "examples/#570 Python/variants/lmi-9ebfe6be/hello.lmi"
+      ],
+      "creation_status": "adapted",
+      "artifact_created": true,
+      "syntax_verified": true,
+      "semantic_verified": true,
+      "verification_log": "examples/#570 Python/verification/native_20261213_lmishell_lmi.json",
+      "verified_artifact_sha256": {
+        "examples/#570 Python/variants/lmi-9ebfe6be/hello.lmi": "6d40e6d9b10dc0f23e679308d14c39522e3596134ab5855784e206f533cf3943"
+      },
       "based_on": null,
       "documentation": "examples/#570 Python/variants/lmi-9ebfe6be/README.md",
       "supporting_files": [],
-      "validation_command": "Nessun comando eseguito; occorre il generatore/importatore descritto nelle fonti.",
-      "expected_result": "un artefatto genuino esportato/generato dal relativo tool originale",
+      "validation_command": "lmishell hello.lmi",
+      "expected_result": "stdout Hello, World!",
       "sources": [
-        "https://docs.python.org/3/tutorial/inputoutput.html"
+        "https://github.com/github-linguist/linguist/pull/816",
+        "https://pypi.org/project/openlmi-tools/0.10.4/",
+        "https://github.com/openlmi/openlmi-doc"
       ],
-      "blockers": [
-        "L’associazione canonica Python è nota, ma il produttore specifico di questo suffisso non è documentato da una fonte primaria identificata; non viene assunto un alias arbitrario."
-      ],
-      "notes": "Suffisso canonico .lmi del linguaggio Python."
+      "blockers": [],
+      "notes": "Linguist added .lmi for scripts run by lmishell, the OpenLMI shell that wraps the Python interpreter. lmishell from openlmi-tools 0.10.4 (Python 2.7.15 with pywbem 0.7.0 and M2Crypto 0.36.0) ran lmishell hello.lmi and printed exactly Hello, World!, exit 0. A script printing type(connect).__name__ printed function, so the code ran inside the lmishell namespace rather than plain Python; a copy with Hello, LMIShell! printed that, and a copy missing the closing parenthesis failed with SyntaxError."
     },
     {
       "language_ordinal": 570,

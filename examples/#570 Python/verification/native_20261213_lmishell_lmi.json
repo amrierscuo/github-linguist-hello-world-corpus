@@ -1,0 +1,55 @@
+{
+  "schema_version": 1,
+  "ordinal": 570,
+  "language": "Python",
+  "timestamp_utc": "2026-12-13T13:40:00Z",
+  "platform": "Linux-6.6.87.2-microsoft-standard-WSL2-x86_64 (Ubuntu 24.04 under WSL2 on Windows 11 Home)",
+  "scope": "Extension pair .lmi only.",
+  "toolchain": "lmishell from openlmi-tools 0.10.4 on CPython 2.7.15 (conda-forge), pywbem 0.7.0, M2Crypto 0.36.0",
+  "toolchain_detail": {
+    "openlmi_tools_sdist": {
+      "url": "https://files.pythonhosted.org/packages/source/o/openlmi-tools/openlmi-tools-0.10.4.tar.gz",
+      "sha256": "b4645728e3715103c8d8af87fa19e4c95099d9585c59933206c269aa7aea8d89"
+    },
+    "pywbem_sdist": {
+      "url": "https://files.pythonhosted.org/packages/source/p/pywbem/pywbem-0.7.0.tar.gz",
+      "sha256": "414f2cebabc0824e1d834809a27842cf698af19b23b61691a4ee76105b9cdcbd"
+    },
+    "environment": "micromamba 2.10.0 (sha256 701f39c06f8e6a670a0e186c8479b9e5c0502a2f0cda6cef65d83bdd2875e8bd) created python=2.7 m2crypto readline from conda-forge; the sources ran from PYTHONPATH without installation"
+  },
+  "artifact_sha256": {
+    "examples/#570 Python/variants/lmi-9ebfe6be/hello.lmi": "6d40e6d9b10dc0f23e679308d14c39522e3596134ab5855784e206f533cf3943"
+  },
+  "sources": [
+    "https://github.com/github-linguist/linguist/pull/816",
+    "https://pypi.org/project/openlmi-tools/0.10.4/",
+    "https://github.com/openlmi/openlmi-doc"
+  ],
+  "commands": [
+    {
+      "step": "python lmishell hello.lmi",
+      "stdout": "Hello, World!\n",
+      "exit_code": 0,
+      "match": true
+    },
+    {
+      "step": "Probe: lmishell script printing type(connect).__name__",
+      "stdout": "function\n",
+      "exit_code": 0
+    },
+    {
+      "step": "Control: copy printing Hello, LMIShell!",
+      "stdout": "Hello, LMIShell!\n",
+      "exit_code": 0,
+      "match": false
+    },
+    {
+      "step": "Negative: copy missing the closing parenthesis",
+      "stderr_last_line": "SyntaxError: invalid syntax",
+      "exit_code": 1
+    }
+  ],
+  "semantic_scope": "Linguist added .lmi for scripts run by lmishell, the OpenLMI shell that wraps the Python interpreter. lmishell from openlmi-tools 0.10.4 (Python 2.7.15 with pywbem 0.7.0 and M2Crypto 0.36.0) ran lmishell hello.lmi and printed exactly Hello, World!, exit 0. A script printing type(connect).__name__ printed function, so the code ran inside the lmishell namespace rather than plain Python; a copy with Hello, LMIShell! printed that, and a copy missing the closing parenthesis failed with SyntaxError.",
+  "cleanup": "The micromamba environment, the conda environment, the sources and the downloads were deleted after the check.",
+  "path_normalization": "No user paths are recorded."
+}

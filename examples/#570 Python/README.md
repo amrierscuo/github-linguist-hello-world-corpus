@@ -46,7 +46,7 @@ Verification of the main sample and each variant is recorded separately.
 | `.fcgi` | [hello.fcgi](variants/fcgi-209194e4/hello.fcgi) created; verification pending |
 | `.gyp` | [hello.gyp](variants/gyp-1f20e4eb/hello.gyp) created; verification pending |
 | `.gypi` | [hello.gypi](variants/gypi-f4577eb6/hello.gypi) created; verification pending |
-| `.lmi` | The Python canonical association is known, but the specific producer of this suffix is not documented by an identified primary source; an arbitrary alias is not assumed. |
+| `.lmi` | [hello.lmi](variants/lmi-9ebfe6be/hello.lmi) Syntax and behavior verified |
 | `.py3` | [hello.py3](variants/py3-2398b90a/hello.py3) syntax and behavior verified |
 | `.pyde` | [hello.pyde](variants/pyde-38b52298/hello.pyde) created; verification pending |
 | `.pyi` | [hello.pyi](variants/pyi-974aaf0c/hello.pyi) created; verification pending |

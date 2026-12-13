@@ -1,11 +1,11 @@
 {
   "canonical_language_extension_pairs": 1749,
-  "pairs_with_artifacts": 1744,
-  "pairs_without_artifacts": 5,
-  "syntax_verified_pairs": 1045,
-  "semantic_verified_pairs": 993,
+  "pairs_with_artifacts": 1745,
+  "pairs_without_artifacts": 4,
+  "syntax_verified_pairs": 1046,
+  "semantic_verified_pairs": 994,
   "distinct_extensions": 1489,
-  "distinct_extensions_with_primary_artifacts": 1484,
-  "distinct_extensions_without_primary_artifacts": 5,
+  "distinct_extensions_with_primary_artifacts": 1485,
+  "distinct_extensions_without_primary_artifacts": 4,
   "basis": "Original examples, drafts/templates and added variants count as artifacts; verification is separate and variant-specific."
 }
