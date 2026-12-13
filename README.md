@@ -17,25 +17,25 @@ The reference contains 563 programming, 71 markup, 184 data, and 18 prose entrie
 | Recorded coverage | Count |
 | --- | ---: |
 | Canonical entries with an artifact or draft | 836 / 836 |
-| Main samples with verified syntax | 830 / 836 |
+| Main samples with verified syntax | 831 / 836 |
 | Main samples with verified behavior | 830 / 836 |
 | Language and extension pairs with a file | 1749 / 1749 |
 | Dex names reported in GitHub language statistics ([observation](tracking/GITHUB_CURRENT.md), 2026-12-13) | 578 / 578 |
 
-Remaining main entries, easiest first. Syntax and behavior are unverified for all six.
+Remaining main entries, easiest first. Syntax is verified only for NetLinx; behavior is unverified for all six.
 
 | Entry | Still to do | Obstacle |
 | --- | --- | --- |
 | #119 [Clarion](examples/%23119%20Clarion/README.md) | Compile and run the program. | Commercial SoftVelocity IDE; a usable trial is not yet confirmed. |
 | #683 [Stata](examples/%23683%20Stata/README.md) | Run the do-file and check the output. | Commercial; an evaluation copy must be requested from StataCorp. |
 | #253 [Glyph](examples/%23253%20Glyph/README.md) | Load the script in Pointwise and check `puts`. | Cadence Fidelity Pointwise is commercial; trial only through sales. |
-| #465 [NetLinx](examples/%23465%20NetLinx/README.md) | Compile `hello.axs` and run it on a controller. | AMX NetLinx Studio usually needs a dealer account; behavior needs an AMX controller. |
+| #465 [NetLinx](examples/%23465%20NetLinx/README.md) | Run the compiled program on a controller. The official compiler already accepted `hello.axs`. | Behavior needs an AMX NetLinx controller. |
 | #330 [Jai](examples/%23330%20Jai/README.md) | Compile and run the program. | The compiler is only available in a closed, invitation-only beta. |
 | #179 [EQ](examples/%23179%20EQ/README.md) | Compile and run the program. | The `eqc` compiler is no longer distributed or archived anywhere found so far. |
 
 Every one of the 1749 language and extension pairs now has a file. Four of them are genuine third-party files used because the original tool cannot be obtained: VB6 `.Dsr`, Wolfram `.nbp`, and REALbasic `.rbres` and `.rbuistate`. Each variant folder documents the source and license.
 
-Latest verification batch: **2026-12-12**. It added one main syntax and behavior check. The corpus now has 830 verified main examples. See the [recorded checks](tracking/VERIFICATION_20261212_830.md) and the [546-example checkpoint](tracking/VERIFICATION_20261105_TARGET546.md).
+Latest verification batch: **2026-12-13**. The official AMX compiler verified the NetLinx syntax; behavior still needs a controller. The corpus now has 831 main examples with verified syntax and 830 with verified behavior. See the [recorded checks](tracking/VERIFICATION_20261213_NETLINX.md) and the [546-example checkpoint](tracking/VERIFICATION_20261105_TARGET546.md).
 
 The [Verse example](examples/%23750%20Verse/README.md), previously closed by documentary evidence, now has a direct UEFN and Fortnite run. The [progress tracker](tracking/progress.json) records the resolved total.
 

@@ -1,0 +1,68 @@
+{
+  "schema_version": 1,
+  "ordinal": 465,
+  "language": "NetLinx",
+  "timestamp_utc": "2026-12-13T15:02:21.087259+00:00",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "syntax_verified": true,
+  "semantic_verified": false,
+  "scope": "The official AMX NetLinx compiler accepted the main program and the .axi variant driver with 0 errors and 0 warnings and produced token files. A broken copy was rejected. Nothing ran on a NetLinx controller, so the diagnostic output was not observed.",
+  "toolchain": {
+    "name": "AMX NetLinx Studio 3.5 build 960, command-line compiler nlrc.exe",
+    "compiler_version": "2.5.2.300",
+    "installer": "NetLinxStudioSetup_3_5_960.zip from Harman's NetLinx Studio 3 help-center article (https://harman.helpjuice.com/en_US/netlinx-studio-3)",
+    "installer_sha256": "3f2eb6da1e50dd79643a77ea10e14b4b5a64d85185bab1ad226c2738c37b3973",
+    "compiler_sha256": "584253685f5bd47a231afba55a55900e47a6e805289d7e0e1052d8aaa1c29282"
+  },
+  "commands": [
+    {
+      "label": "Compile the main program",
+      "command": [
+        "${PROGRAMFILES_X86}\\Common Files\\AMXShare\\COM\\nlrc.exe",
+        "${SCRATCH}\\hello.axs"
+      ],
+      "exit_code": 0,
+      "stdout": "---- Starting NetLinx Compile - Version[2.5.2.300] ----\n${SCRATCH}\\hello.axs - 0 error(s), 0 warning(s)\nCompiled Code takes 8629 bytes of memory\nNetLinx Compile Complete ----------\n",
+      "outputs": {
+        "hello.tkn": 8629,
+        "hello.tko": 23827
+      }
+    },
+    {
+      "label": "Compile the .axi variant through its driver",
+      "command": [
+        "${PROGRAMFILES_X86}\\Common Files\\AMXShare\\COM\\nlrc.exe",
+        "${SCRATCH}\\axi\\driver.axs"
+      ],
+      "exit_code": 0,
+      "stdout": "---- Starting NetLinx Compile - Version[2.5.2.300] ----\n${SCRATCH}\\axi\\driver.axs - 0 error(s), 0 warning(s)\nCompiled Code takes 8788 bytes of memory\nNetLinx Compile Complete ----------\n"
+    },
+    {
+      "label": "Negative control: misspelled SEND_STRING",
+      "command": [
+        "${PROGRAMFILES_X86}\\Common Files\\AMXShare\\COM\\nlrc.exe",
+        "${SCRATCH}\\neg\\bad.axs"
+      ],
+      "exit_code": 1,
+      "stdout": "ERROR: ${SCRATCH}\\neg\\bad.axs(4): C10233: Symbol [SEND_STRNG] not defined\n${SCRATCH}\\neg\\bad.axs - 1 error(s), 0 warning(s)\n"
+    }
+  ],
+  "artifact_sha256": {
+    "examples/#465 NetLinx/hello.axs": "15301c39d67ffd79dc4f98490e07b56a710e75ee5ee63d842a4ce6c8a01dd08a"
+  },
+  "variant_artifact_sha256": {
+    "examples/#465 NetLinx/variants/axi-f70cf351/hello.axi": "659530a33cde8889dd81a15934209d09fee090ff23e22ef51174995ae668b5b2",
+    "examples/#465 NetLinx/variants/axi-f70cf351/driver.axs": "d7f6df75a1927e6c9c3be0ca8b75a6fc288b03fb6b20a8e3f4513a677f445720"
+  },
+  "sources": [
+    {
+      "title": "NetLinx Studio 3 download (Harman)",
+      "url": "https://harman.helpjuice.com/en_US/netlinx-studio-3"
+    },
+    {
+      "title": "NetLinx language reference",
+      "url": "https://www.amx.com/ko/site_elements/amx-language-reference-guide-netlinx-programming-language"
+    }
+  ],
+  "path_normalization": "Program-files and scratch paths normalized; compile timestamps removed; source bytes unmodified."
+}

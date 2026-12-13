@@ -27077,15 +27077,16 @@
       "example": {
         "semantic_goal": "Eseguire il codice startup NetLinx che scrive Hello, World! sul canale diagnostico0.",
         "validation_mode": "native_compile_or_interpret",
-        "toolchain": "AMX NetLinx Studio/compiler e controller o runtime compatibile; versione da registrare",
+        "toolchain": "AMX NetLinx Studio 3.5.960, compiler nlrc.exe 2.5.2.300; a NetLinx controller for behavior",
         "files": [
           "examples/#465 NetLinx/README.md",
           "examples/#465 NetLinx/hello.axs",
           "examples/#465 NetLinx/variants/axi-f70cf351/hello.axi",
           "examples/#465 NetLinx/variants/axi-f70cf351/driver.axs",
-          "examples/#465 NetLinx/variants/axi-f70cf351/README.md"
+          "examples/#465 NetLinx/variants/axi-f70cf351/README.md",
+          "examples/#465 NetLinx/verification/native_20261213_nlrc_main.json"
         ],
-        "build_command": null,
+        "build_command": "nlrc.exe \"hello.axs\"",
         "run_or_check_command": "Compilare hello.axs ed eseguire DEFINE_START nel runtime NetLinx.",
         "expected_result": "Canale diagnostico0 mostra Hello, World!.",
         "sources": [
@@ -27096,16 +27097,19 @@
         "implementation_status": "created",
         "existence_verified": true,
         "artifact_created": true,
-        "syntax_verified": false,
+        "syntax_verified": true,
         "semantic_verified": false,
-        "verification_status": "blocked",
-        "verification_platform": null,
-        "verification_timestamp_utc": null,
-        "verification_log": null,
+        "verification_status": "syntax_only",
+        "verification_platform": "Windows-11-10.0.26300-SP0",
+        "verification_timestamp_utc": "2026-12-13T15:02:21.087259+00:00",
+        "verification_log": "examples/#465 NetLinx/verification/native_20261213_nlrc_main.json",
         "blockers": [
-          "Compiler/runtime AMX non preparati; nessun controller o dispositivo collegato."
+          "Behavior not verified: no AMX NetLinx controller is available to run DEFINE_START and show the diagnostic output."
         ],
-        "notes": "PROGRAM_NAME e DEFINE_START definiscono il programma. SEND_STRING0 usa una string expression NetLinx con il valore del saluto."
+        "notes": "The official AMX NetLinx compiler 2.5.2.300 (NetLinx Studio 3.5.960) compiled hello.axs with 0 errors and 0 warnings; a misspelled copy was rejected. PROGRAM_NAME and DEFINE_START define the program; SEND_STRING 0 sends the greeting to the diagnostic device.",
+        "verified_artifact_sha256": {
+          "examples/#465 NetLinx/hello.axs": "15301c39d67ffd79dc4f98490e07b56a710e75ee5ee63d842a4ce6c8a01dd08a"
+        }
       }
     },
     {

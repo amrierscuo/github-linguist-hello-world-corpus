@@ -10,23 +10,25 @@ PROGRAM_NAME and DEFINE_START define the program. SEND_STRING0 uses a NetLinx ex
 
 ## Toolchain and reproduction
 
-AMX NetLinx Studio/compiler e controller o runtime compatibile; versione da registrare
+AMX NetLinx Studio 3.5 build 960, from Harman's [NetLinx Studio 3 article](https://harman.helpjuice.com/en_US/netlinx-studio-3). Its command-line compiler is `nlrc.exe` 2.5.2.300, installed under `Common Files\AMXShare\COM`.
 
-Commands from the example folder; use tools installed in PATH and a temporary copy for build/output. The test dependencies are isolated in work.
+From a temporary copy of the example folder:
 
 ```text
-Compilare hello.axs ed eseguire DEFINE_START nel runtime NetLinx.
+nlrc.exe "hello.axs"
 ```
+
+Then load the token file on a NetLinx controller and run DEFINE_START.
 
 ## Expected result and status
 
-Diagnostic channel0 shows Hello, World!.
+The compiler reports 0 errors and 0 warnings and writes `hello.tkn`. On a controller, the diagnostic device 0 shows Hello, World!.
 
-Artifact created: yes. syntax verified: no. behavior verified: no.
+Artifact created: yes. Syntax verified: yes. Behavior verified: no.
 
-Documented source; no original parser/compiler/runtime performed for this item.
+The compiler accepted `hello.axs` with 0 errors and 0 warnings (8629 bytes of compiled code). A copy with `SEND_STRING` misspelled was rejected with error C10233. See the [evidence](verification/native_20261213_nlrc_main.json).
 
-Commitments: Compiler/runtime AMX unprepared; no controller or connected device.
+Remaining requirement: no AMX NetLinx controller is available, so DEFINE_START has not run and the diagnostic output was not observed.
 
 ## Primary sources
 
@@ -38,5 +40,5 @@ Verification of the main sample and each variant is recorded separately.
 
 | Extension | File / status |
 | --- | --- |
-| `.axs` | [hello.axs](hello.axs), [driver.axs](variants/axi-f70cf351/driver.axs) created; verification pending |
-| `.axi` | [hello.axi](variants/axi-f70cf351/hello.axi) created; verification pending |
+| `.axs` | [hello.axs](hello.axs), [driver.axs](variants/axi-f70cf351/driver.axs) syntax verified with nlrc 2.5.2.300; behavior pending |
+| `.axi` | [hello.axi](variants/axi-f70cf351/hello.axi) syntax verified with nlrc 2.5.2.300; behavior pending |

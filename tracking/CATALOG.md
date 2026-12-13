@@ -468,7 +468,7 @@ This table reports the main sample's status. Variant states are tracked separate
 | #462 | [Nasal](../examples/%23462%20Nasal/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
 | #463 | [Nearley](../examples/%23463%20Nearley/README.md) | Yes | Yes | Yes | 2/2 | Evidence recorded |
 | #464 | [Nemerle](../examples/%23464%20Nemerle/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
-| #465 | [NetLinx](../examples/%23465%20NetLinx/README.md) | Yes | Pending | Pending | 2/2 | The AMX compiler and runtime are not set up; no controller or device was connected. |
+| #465 | [NetLinx](../examples/%23465%20NetLinx/README.md) | Yes | Yes | Pending | 2/2 | Compiled by the AMX NetLinx compiler 2.5.2.300; no controller to run it. |
 | #466 | [NetLinx+ERB](../examples/%23466%20NetLinx%2BERB/README.md) | Yes | Yes | Yes | 2/2 | Evidence recorded |
 | #467 | [NetLogo](../examples/%23467%20NetLogo/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
 | #468 | [NewLisp](../examples/%23468%20NewLisp/README.md) | Yes | Yes | Yes | 3/3 | Evidence recorded |

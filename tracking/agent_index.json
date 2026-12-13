@@ -2,15 +2,15 @@
   "schema_version": 1,
   "canonical_reference_sha256": "183243e30496ba53f5f8743b0e39c9f0e0bccc5a32639f7b541cc2285db0e043",
   "source_files_sha256": {
-    "tracking/languages_tracker.json": "55fee0c48f8cef05729545e122a967f1eba3e17a3cd93fa431197f1b99b1ea2a",
-    "tracking/extensions_tracker.json": "b8bdbbb5c9965f41d2f100e08e87036241277d321c74e934b85edcedafe79b17",
+    "tracking/languages_tracker.json": "90668074913c5cd0f4c3f3fc6b2359c2d0a4a49e2d4f83772f4f7ed2cf8b0316",
+    "tracking/extensions_tracker.json": "e9abd8dee52b7ae8b5e69afa89cca9e8b44066646a0275df5c0d72ade877db1b",
     "tracking/extensions_baseline.json": "c628b8b39a4ed424e768cd1e67a63bba88de6b2ca7d65d48c4408641762e400b",
     "reference/languages.csv": "8a0aa50bd1ae03e2d08fd26a69585d856faf1f4fa867eda3e8dbc4cec2c161e5"
   },
   "summary": {
     "total": 836,
     "artifact_created": 836,
-    "syntax_verified": 830,
+    "syntax_verified": 831,
     "semantic_verified": 830,
     "documentary_closed": 0,
     "resolved": 830,
@@ -12781,11 +12781,11 @@
       "implementation_status": "created",
       "existence_verified": true,
       "artifact_created": true,
-      "syntax_verified": false,
+      "syntax_verified": true,
       "semantic_verified": false,
-      "verification_status": "blocked",
+      "verification_status": "syntax_only",
       "blocker_count": 1,
-      "declared_file_count": 5,
+      "declared_file_count": 6,
       "extension_pairs_with_artifacts": 2,
       "missing_extensions": []
     },

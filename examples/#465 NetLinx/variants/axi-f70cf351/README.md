@@ -4,21 +4,23 @@ Role: Includes NetLinx with Greeting function, .axs driver distinct from the mai
 
 Origin: Original source written for the specific role of the variant, using the mentioned documentation.
 
-Required toolchain: AMX NetLinx Studio/compiler e controller o runtime compatibile; versione da registrare. The exact toolchain version for this variant was not verified in this batch.
+Toolchain: AMX NetLinx Studio 3.5 build 960, command-line compiler `nlrc.exe` 2.5.2.300.
 
-Proposed verification procedure, not performed, by the directory of the variant:
+Check performed, from a temporary copy of the variant folder:
 
 ```text
-NetLinx Studio: compilare driver.axs e usare controller/emulatore di test
+nlrc.exe "driver.axs"
 ```
 
-Expected result: Hello, World! in local serial log
+Result: `driver.axs`, which includes `hello.axi`, compiled with 0 errors and 0 warnings (8788 bytes of compiled code). See the [evidence](../../verification/native_20261213_nlrc_main.json).
 
-Individual status: artifact created `true`, syntax verified `false`, behavior verified `false`. Greeting data or configuration alone does not establish execution.
+Expected result on a controller: Hello, World! on the diagnostic device 0.
+
+Individual status: artifact created `true`, syntax verified `true`, behavior verified `false`.
 
 Blockers:
 
-- The variant has not been subject to a new test of the original parser/compiler/runtime; the verifications of the main source are not inherited.
+- No AMX NetLinx controller is available, so the compiled driver has not run.
 
 SHA-256 of variant files:
 

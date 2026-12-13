@@ -25634,20 +25634,23 @@
       ],
       "creation_status": "existing",
       "artifact_created": true,
-      "syntax_verified": false,
+      "syntax_verified": true,
       "semantic_verified": false,
-      "verification_log": null,
-      "verified_artifact_sha256": {},
+      "verification_log": "examples/#465 NetLinx/verification/native_20261213_nlrc_main.json",
+      "verified_artifact_sha256": {
+        "examples/#465 NetLinx/hello.axs": "15301c39d67ffd79dc4f98490e07b56a710e75ee5ee63d842a4ce6c8a01dd08a",
+        "examples/#465 NetLinx/variants/axi-f70cf351/driver.axs": "d7f6df75a1927e6c9c3be0ca8b75a6fc288b03fb6b20a8e3f4513a677f445720"
+      },
       "based_on": null,
       "documentation": "examples/#465 NetLinx/README.md",
       "supporting_files": [],
-      "validation_command": "Compilare hello.axs ed eseguire DEFINE_START nel runtime NetLinx.",
+      "validation_command": "nlrc.exe \"hello.axs\" and nlrc.exe \"driver.axs\" (NetLinx Studio 3.5.960, compiler 2.5.2.300); then run on a NetLinx controller",
       "expected_result": "Canale diagnostico0 mostra Hello, World!.",
       "sources": [
         "https://www.amx.com/ko/site_elements/amx-language-reference-guide-netlinx-programming-language"
       ],
       "blockers": [
-        "Compiler/runtime AMX non preparati; nessun controller o dispositivo collegato."
+        "Behavior not verified: no AMX NetLinx controller is available to run DEFINE_START and show the diagnostic output."
       ],
       "notes": "PROGRAM_NAME e DEFINE_START definiscono il programma. SEND_STRING0 usa una string expression NetLinx con il valore del saluto."
     },
@@ -25660,23 +25663,25 @@
       ],
       "creation_status": "adapted",
       "artifact_created": true,
-      "syntax_verified": false,
+      "syntax_verified": true,
       "semantic_verified": false,
-      "verification_log": null,
-      "verified_artifact_sha256": {},
+      "verification_log": "examples/#465 NetLinx/verification/native_20261213_nlrc_main.json",
+      "verified_artifact_sha256": {
+        "examples/#465 NetLinx/variants/axi-f70cf351/hello.axi": "659530a33cde8889dd81a15934209d09fee090ff23e22ef51174995ae668b5b2"
+      },
       "based_on": null,
       "documentation": "examples/#465 NetLinx/variants/axi-f70cf351/README.md",
       "supporting_files": [
         "examples/#465 NetLinx/variants/axi-f70cf351/driver.axs"
       ],
-      "validation_command": "NetLinx Studio: compilare driver.axs e usare controller/emulatore di test",
+      "validation_command": "nlrc.exe \"driver.axs\" with hello.axi next to it (NetLinx Studio 3.5.960, compiler 2.5.2.300); then run on a NetLinx controller",
       "expected_result": "Hello, World! nel log seriale locale",
       "sources": [
         "https://www.amx.com/en/site_elements/netlinx-programming-language-reference-guide",
         "https://www.amx.com/ko/site_elements/amx-language-reference-guide-netlinx-programming-language"
       ],
       "blockers": [
-        "La variante non è stata sottoposta a una nuova prova del parser/compiler/runtime originale; le verifiche del sorgente principale non vengono ereditate."
+        "Behavior not verified: no AMX NetLinx controller is available to run DEFINE_START and show the diagnostic output."
       ],
       "notes": "Include NetLinx con funzione del saluto, driver .axs distinto dal programma principale. Sorgente originale scritto per il ruolo specifico della variante, usando la documentazione citata. Stati separati dal sorgente principale."
     },
