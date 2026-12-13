@@ -5,9 +5,9 @@
 | Canonical entries with artifacts or drafts | 836 / 836 |
 | Entries with syntax verified for the main sample | 830 / 836 |
 | Entries with semantics verified for the main sample | 830 / 836 |
-| Language and extension pairs with files | 1746 / 1749 |
-| Distinct extensions with primary artifacts | 1486 / 1489 |
-| Pairs still missing an artifact | 3 |
+| Language and extension pairs with files | 1747 / 1749 |
+| Distinct extensions with primary artifacts | 1487 / 1489 |
+| Pairs still missing an artifact | 2 |
 
 The 836 entries cover programming languages, data, markup and prose. The 1,749 language and extension pairs count shared suffixes separately.
 Extensions are not 836 additional languages, and verifying a language sample does not verify all its variants.
@@ -20,7 +20,10 @@ Extensions are not 836 additional languages, and verifying a language sample doe
 - JetBrains MPS: an adapted official JetBrains sample with a model, language and solution. MPS generation and execution are pending. The Apache-2.0 license is preserved.
 - Altium Designer: altiumts0.0.89 accepted four original ASCII files in a round trip with content assertions. Importing and reopening them in Altium and generating Gerber output remain pending.
 
-One extension pair uses a third-party file instead of an original example: Visual Basic 6.0 [`.Dsr`](../examples/%23756%20Visual%20Basic%206.0/variants/dsr-56141c9c/README.md) is a genuine Add-In designer from Apache OpenOffice, kept byte-identical under Apache-2.0, because no original `.Dsr` can be produced without the VB6 IDE. Its loading in VB6 is pending.
+Two extension pairs use a third-party file instead of an original example:
+
+- Visual Basic 6.0 [`.Dsr`](../examples/%23756%20Visual%20Basic%206.0/variants/dsr-56141c9c/README.md) is a genuine Add-In designer from Apache OpenOffice, kept byte-identical under Apache-2.0, because no original `.Dsr` can be produced without the VB6 IDE. Its loading in VB6 is pending.
+- Wolfram Language [`.nbp`](../examples/%23775%20Wolfram%20Language/variants/nbp-033a34e8/README.md) is a genuine Player notebook by Jason Gross under MIT, because Wolfram Engine 15.0 exports `.nbp` only as a plain `.nb` without the Player signature. Wolfram Engine parsed it; opening it in Wolfram Player is pending.
 
 ## Browse the records
 

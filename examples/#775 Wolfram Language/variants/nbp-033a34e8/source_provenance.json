@@ -1,0 +1,11 @@
+{
+  "upstream": "https://github.com/JasonGross/principle-of-least-action/blob/d671ed1eca1c153368c4a4c776b601c888a0f16e/Principle%20of%20Least%20Action.nbp",
+  "upstream_commit": "d671ed1eca1c153368c4a4c776b601c888a0f16e",
+  "file_added_upstream_in": "d4b41948a79a83dabd61e3f699f0c6b989ff8325",
+  "license": "MIT",
+  "copyright": "Copyright (c) 2023 Jason Gross",
+  "modification": "None except the file name: 'Principle of Least Action.nbp' is stored as PrincipleOfLeastAction.nbp. Bytes are identical to upstream.",
+  "files_sha256": {
+    "PrincipleOfLeastAction.nbp": "48ca5a1e37e7da95c59d1a846a0a6b9a9422771c89878c53d12916eb68505a48"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "variant_extension": ".nbp",
+  "timestamp_utc": "2026-12-13T14:40:21.132435+00:00",
+  "scope": "Wolfram Engine imported the file as a notebook expression and found the Player notebook signature. Opening it in Wolfram Player and checking the signature were not done.",
+  "toolchain": {
+    "name": "Wolfram Engine (free license for developers)",
+    "version": "15.0.0 for Microsoft Windows (64-bit) (June 2, 2026)",
+    "runtime_sha256": "117e4008f8bf1f20a47f001fb45fb71e103f26214a760c2455c7aa632e74c62b",
+    "verifier_sha256": "332a1bac44171142d681ab59dc6064d9a74f548d4b8ce87f2990ea3bfa12bead"
+  },
+  "artifact_sha256": {
+    "examples/#775 Wolfram Language/variants/nbp-033a34e8/PrincipleOfLeastAction.nbp": "48ca5a1e37e7da95c59d1a846a0a6b9a9422771c89878c53d12916eb68505a48"
+  },
+  "commands": [
+    {
+      "command": [
+        "<PROGRAMFILES>\\Wolfram Research\\Wolfram Engine\\15.0\\wolframscript.exe",
+        "-file",
+        "verify_nbp.wls",
+        "PrincipleOfLeastAction.nbp"
+      ],
+      "exit_code": 0,
+      "stdout": "head=Notebook\ncells=163\ntitle=The Principle of Least Action\nsignature=True\nplayerDockedCells=True\n",
+      "stderr": ""
+    }
+  ],
+  "verifier_source": "verify_nbp.wls in this variant folder (SHA-256 332a1bac44171142d681ab59dc6064d9a74f548d4b8ce87f2990ea3bfa12bead).",
+  "engine_export_check": "Export[\"hello.nbp\", Notebook[...]] in the same Engine wrote a plain .nb notebook with no NotebookSignature, so the Engine cannot produce a genuine .nbp; that output was not kept.",
+  "syntax_verified": true,
+  "semantic_verified": false,
+  "sha256": {
+    "examples/#775 Wolfram Language/variants/nbp-033a34e8/PrincipleOfLeastAction.nbp": "48ca5a1e37e7da95c59d1a846a0a6b9a9422771c89878c53d12916eb68505a48"
+  },
+  "path_normalization": "Workspace and program paths normalized; source bytes unmodified."
+}

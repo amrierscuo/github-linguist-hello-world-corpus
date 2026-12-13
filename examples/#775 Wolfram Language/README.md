@@ -52,7 +52,7 @@ Verification of the main sample and each variant is recorded separately.
 | `.ma` | [hello.ma](variants/ma-bf225f29/hello.ma) created; verification pending |
 | `.mt` | [hello.mt](variants/mt-d80ef8fe/hello.mt) created; verification pending |
 | `.nb` | [hello.nb](variants/nb-af372417/hello.nb) created; verification pending |
-| `.nbp` | artefatto da generare Formato Wolfram Player/proprietario: richiede un export/conversione reale del frontend compatibile. Non viene rinominato il codice .wl come documento serializzato. |
+| `.nbp` | [PrincipleOfLeastAction.nbp](variants/nbp-033a34e8/PrincipleOfLeastAction.nbp) third-party Player notebook by Jason Gross (MIT); syntax verified with Wolfram Engine, behavior pending |
 | `.wl` | [hello.wl](hello.wl) verified |
 | `.wls` | [hello.wls](variants/wls-852bcca4/hello.wls) created; verification pending |
 | `.wlt` | [hello.wlt](variants/wlt-5420c4e1/hello.wlt) created; verification pending |
