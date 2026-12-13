@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "ordinal": 570,
+  "language": "Python",
+  "timestamp_utc": "2026-12-13T00:30:00Z",
+  "platform": "Windows-11-10.0.26300-AMD64 (Windows 11 Home)",
+  "scope": "Extension pair .xpy only.",
+  "toolchain": "CPython 3.13.7 (python -I)",
+  "artifact_sha256": {
+    "examples/#570 Python/variants/xpy-ca599cb2/hello.xpy": "bd3ef2275ab03ebedbb00970969fbd72d601c79fbb3ba6a159a44541dec41936"
+  },
+  "sources": [
+    "https://github.com/antelopeusersgroup/antelope_contrib/blob/master/first/makes/antelopemakerules.common",
+    "https://github.com/antelopeusersgroup/antelope_contrib/blob/master/first/python_template/xpy.contrib",
+    "https://github.com/antelopeusersgroup/antelope_contrib/blob/master/bin/utility/pftidy/pftidy.xpy",
+    "https://github.com/github-linguist/linguist/pull/111"
+  ],
+  "commands": [
+    {
+      "step": "python -I -c ast.parse(hello.xpy)",
+      "exit_code": 0
+    },
+    {
+      "step": "python -I hello.xpy",
+      "stdout": "Hello, World!\n",
+      "exit_code": 0,
+      "match": true
+    },
+    {
+      "step": "Control: copy with greeting(\"Antelope\")",
+      "stdout": "Hello, Antelope!\n",
+      "exit_code": 0,
+      "match": false
+    },
+    {
+      "step": "Negative: copy missing the closing parenthesis",
+      "stderr_last_line": "SyntaxError: '(' was never closed",
+      "exit_code": 1
+    }
+  ],
+  "semantic_scope": "hello.xpy follows the Antelope convention in the official antelope_contrib repository: a .xpy file is plain Python source without a shebang, and the Antelope make rule builds the program by concatenating the Antelope xpy template, xpy.contrib and the .xpy file. Python 3.13.7 parsed the file and ran it, printing exactly Hello, World!; a copy with greeting(\"Antelope\") printed Hello, Antelope!, and a copy missing the closing parenthesis failed with SyntaxError: '(' was never closed. The commercial Antelope base template was not available, so the concatenated program was not built.",
+  "cleanup": "Work files were deleted after the check.",
+  "path_normalization": "No user paths are recorded."
+}

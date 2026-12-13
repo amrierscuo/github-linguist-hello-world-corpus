@@ -573,7 +573,7 @@ This table reports the main sample's status. Variant states are tracked separate
 | #567 | [PureBasic](../examples/%23567%20PureBasic/README.md) | Yes | Yes | Yes | 2/2 | Evidence recorded |
 | #568 | [PureScript](../examples/%23568%20PureScript/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
 | #569 | [Pyret](../examples/%23569%20Pyret/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
-| #570 | [Python](../examples/%23570%20Python/README.md) | Yes | Yes | Yes | 15/17 | Evidence recorded |
+| #570 | [Python](../examples/%23570%20Python/README.md) | Yes | Yes | Yes | 16/17 | Evidence recorded |
 | #571 | [Python console](../examples/%23571%20Python%20console/README.md) | Yes | Yes | Yes | Nomi speciali / altra modalità | Evidence recorded |
 | #572 | [Python traceback](../examples/%23572%20Python%20traceback/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
 | #573 | [Q#](../examples/%23573%20Q%23/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
@@ -790,7 +790,7 @@ This table reports the main sample's status. Variant states are tracked separate
 | #784 | [XCompose](../examples/%23784%20XCompose/README.md) | Yes | Yes | Yes | Nomi speciali / altra modalità | Evidence recorded |
 | #785 | [XML](../examples/%23785%20XML/README.md) | Yes | Yes | Yes | 112/112 | Evidence recorded |
 | #786 | [XML Property List](../examples/%23786%20XML%20Property%20List/README.md) | Yes | Yes | Yes | 7/7 | Evidence recorded |
-| #787 | [XPages](../examples/%23787%20XPages/README.md) | Yes | Yes | Yes | 1/2 | Evidence recorded |
+| #787 | [XPages](../examples/%23787%20XPages/README.md) | Yes | Yes | Yes | 2/2 | Evidence recorded |
 | #788 | [XProc](../examples/%23788%20XProc/README.md) | Yes | Yes | Yes | 2/2 | Evidence recorded |
 | #789 | [XQuery](../examples/%23789%20XQuery/README.md) | Yes | Yes | Yes | 5/5 | Evidence recorded |
 | #790 | [XS](../examples/%23790%20XS/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |

@@ -31487,25 +31487,30 @@
       "language_ordinal": 570,
       "language_name": "Python",
       "extension": ".xpy",
-      "files": [],
-      "creation_status": "blocked",
-      "artifact_created": false,
-      "syntax_verified": false,
-      "semantic_verified": false,
-      "verification_log": null,
-      "verified_artifact_sha256": {},
+      "files": [
+        "examples/#570 Python/variants/xpy-ca599cb2/hello.xpy"
+      ],
+      "creation_status": "adapted",
+      "artifact_created": true,
+      "syntax_verified": true,
+      "semantic_verified": true,
+      "verification_log": "examples/#570 Python/verification/native_20261213_python_xpy.json",
+      "verified_artifact_sha256": {
+        "examples/#570 Python/variants/xpy-ca599cb2/hello.xpy": "bd3ef2275ab03ebedbb00970969fbd72d601c79fbb3ba6a159a44541dec41936"
+      },
       "based_on": null,
       "documentation": "examples/#570 Python/variants/xpy-ca599cb2/README.md",
       "supporting_files": [],
-      "validation_command": "Nessun comando eseguito; occorre il generatore/importatore descritto nelle fonti.",
-      "expected_result": "un artefatto genuino esportato/generato dal relativo tool originale",
+      "validation_command": "python hello.xpy",
+      "expected_result": "stdout Hello, World!",
       "sources": [
-        "https://docs.python.org/3/tutorial/inputoutput.html"
+        "https://github.com/antelopeusersgroup/antelope_contrib/blob/master/first/makes/antelopemakerules.common",
+        "https://github.com/antelopeusersgroup/antelope_contrib/blob/master/first/python_template/xpy.contrib",
+        "https://github.com/antelopeusersgroup/antelope_contrib/blob/master/bin/utility/pftidy/pftidy.xpy",
+        "https://github.com/github-linguist/linguist/pull/111"
       ],
-      "blockers": [
-        "L’associazione canonica Python è nota, ma il produttore specifico di questo suffisso non è documentato da una fonte primaria identificata; non viene assunto un alias arbitrario."
-      ],
-      "notes": "Suffisso canonico .xpy del linguaggio Python."
+      "blockers": [],
+      "notes": "hello.xpy follows the Antelope convention in the official antelope_contrib repository: a .xpy file is plain Python source without a shebang, and the Antelope make rule builds the program by concatenating the Antelope xpy template, xpy.contrib and the .xpy file. Python 3.13.7 parsed the file and ran it, printing exactly Hello, World!; a copy with greeting(\"Antelope\") printed Hello, Antelope!, and a copy missing the closing parenthesis failed with SyntaxError: '(' was never closed. The commercial Antelope base template was not available, so the concatenated program was not built."
     },
     {
       "language_ordinal": 572,
@@ -46782,25 +46787,31 @@
       "language_ordinal": 787,
       "language_name": "XPages",
       "extension": ".xsp.metadata",
-      "files": [],
-      "creation_status": "blocked",
-      "artifact_created": false,
-      "syntax_verified": false,
+      "files": [
+        "examples/#787 XPages/variants/xsp-metadata-e08462cd/Greeting.xsp.metadata"
+      ],
+      "creation_status": "adapted",
+      "artifact_created": true,
+      "syntax_verified": true,
       "semantic_verified": false,
-      "verification_log": null,
-      "verified_artifact_sha256": {},
-      "based_on": null,
+      "verification_log": "examples/#787 XPages/verification/native_20261213_dxl_dtd_xsp_metadata.json",
+      "verified_artifact_sha256": {
+        "examples/#787 XPages/variants/xsp-metadata-e08462cd/Greeting.xsp.metadata": "ef947e07be73fe58e81424f9efba26035de499faa81cfc84f1933a6e21ec71db"
+      },
+      "based_on": "examples/#787 XPages/Greeting.xsp",
       "documentation": "examples/#787 XPages/variants/xsp-metadata-e08462cd/README.md",
       "supporting_files": [],
-      "validation_command": "Nessun comando eseguito; occorre il generatore/importatore descritto nelle fonti.",
-      "expected_result": "un artefatto genuino esportato/generato dal relativo tool originale",
+      "validation_command": "Validate against HCL domino_9_0_1.dtd (DXL) with a DOCTYPE added to a temporary copy",
+      "expected_result": "Valid DXL note.",
       "sources": [
+        "https://github.com/HCL-TECH-SOFTWARE/domino-jnx/blob/main/test/it-domino-jnx/src/test/resources/dxl/xmlschemas/domino_9_0_1.dtd",
+        "https://github.com/github-linguist/linguist/blob/main/samples/XPages/navbar.xsp.metadata",
         "https://help.hcl-software.com/dom_designer/10.0.1/basic/H_CUSTOM_CONTROLS_IN_ECLIPSE.html"
       ],
       "blockers": [
-        "Designer XPages metadata con schema/versione proprietari non identificati: manca una struttura attendibile per questo suffisso composto e non viene rinominato il control .xsp."
+        "No behavior to run: the file is design metadata. Domino Designer itself was not used."
       ],
-      "notes": "Suffisso canonico .xsp.metadata del linguaggio XPages."
+      "notes": "Greeting.xsp.metadata is the Domino Designer sidecar note for the main sample Greeting.xsp, written in DXL like the Linguist sample navbar.xsp.metadata: a note of class form with the $Flags value used for XPage design notes, $TITLE and $FileNames naming Greeting.xsp. It leaves out the replica ID, UNID, timestamps and signer that only Designer can assign. The .NET XmlReader validated it against HCL's official domino_9_0_1.dtd: valid, and the Linguist sample is valid too; a copy with class=\"xpage\" and a copy with an undeclared child element were rejected. This checks syntax only: the file holds design metadata and has no behavior to run."
     },
     {
       "language_ordinal": 788,

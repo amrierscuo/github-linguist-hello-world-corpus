@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "ordinal": 787,
+  "language": "XPages",
+  "timestamp_utc": "2026-12-13T13:10:00Z",
+  "platform": "Windows-11-10.0.26300-AMD64 (Windows 11 Home)",
+  "scope": "Extension pair .xsp.metadata only; syntax only.",
+  "toolchain": "Windows PowerShell 5.1 with .NET Framework 4 System.Xml.XmlReader (DtdProcessing=Parse, ValidationType=DTD)",
+  "toolchain_detail": {
+    "dtd_url": "https://github.com/HCL-TECH-SOFTWARE/domino-jnx/blob/main/test/it-domino-jnx/src/test/resources/dxl/xmlschemas/domino_9_0_1.dtd",
+    "dtd_sha256": "eb11c8302af7179bb1c6c9148071b5254c6fb534bd91b4646cc86c4902db64cf",
+    "dtd_licence": "Apache-2.0 (HCL-TECH-SOFTWARE/domino-jnx)",
+    "method": "A temporary copy received <!DOCTYPE note SYSTEM \"domino_9_0_1.dtd\"> after the XML declaration and was read to the end with validation events collected"
+  },
+  "artifact_sha256": {
+    "examples/#787 XPages/variants/xsp-metadata-e08462cd/Greeting.xsp.metadata": "ef947e07be73fe58e81424f9efba26035de499faa81cfc84f1933a6e21ec71db"
+  },
+  "reference_sample": {
+    "url": "https://github.com/github-linguist/linguist/blob/main/samples/XPages/navbar.xsp.metadata",
+    "sha256": "9026079e182360fab53b8ea097f2cd716536eb02a6b5c255fab451d02e931a4f",
+    "result": "VALID"
+  },
+  "commands": [
+    {
+      "step": "Validate Greeting.xsp.metadata",
+      "result": "VALID",
+      "exit_code": 0
+    },
+    {
+      "step": "Validate the Linguist sample navbar.xsp.metadata",
+      "result": "VALID",
+      "exit_code": 0
+    },
+    {
+      "step": "Negative: class=\"xpage\"",
+      "result": "Error: 'xpage' is not in the enumeration list.",
+      "exit_code": 1
+    },
+    {
+      "step": "Negative: <title> inside <item>",
+      "result": "Error: The element 'item' has invalid child element 'title'.",
+      "exit_code": 1
+    }
+  ],
+  "semantic_scope": "Greeting.xsp.metadata is the Domino Designer sidecar note for the main sample Greeting.xsp, written in DXL like the Linguist sample navbar.xsp.metadata: a note of class form with the $Flags value used for XPage design notes, $TITLE and $FileNames naming Greeting.xsp. It leaves out the replica ID, UNID, timestamps and signer that only Designer can assign. The .NET XmlReader validated it against HCL's official domino_9_0_1.dtd: valid, and the Linguist sample is valid too; a copy with class=\"xpage\" and a copy with an undeclared child element were rejected. This checks syntax only: the file holds design metadata and has no behavior to run.",
+  "cleanup": "Work files and the downloaded DTD were deleted after the check.",
+  "path_normalization": "No user paths are recorded."
+}

@@ -57,4 +57,4 @@ Verification of the main sample and each variant is recorded separately.
 | `.spec` | [hello.spec](variants/spec-98ef28e4/hello.spec) created; verification pending |
 | `.tac` | [hello.tac](variants/tac-49a38cd6/hello.tac) created; verification pending |
 | `.wsgi` | [hello.wsgi](variants/wsgi-89e83bb6/hello.wsgi) syntax and behavior verified |
-| `.xpy` | The Python canonical association is known, but the specific producer of this suffix is not documented by an identified primary source; an arbitrary alias is not assumed. |
+| `.xpy` | [hello.xpy](variants/xpy-ca599cb2/hello.xpy) Syntax and behavior verified |

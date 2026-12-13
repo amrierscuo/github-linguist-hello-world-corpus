@@ -50,6 +50,6 @@ Verification of the main sample and each variant is recorded separately.
 | Extension | File / status |
 | --- | --- |
 | `.xsp-config` | [Greeting.xsp-config](Greeting.xsp-config) Syntax and behavior verified |
-| `.xsp.metadata` | artifact to generate Designer XPages metadata with schema/versione unidentified owners: there is a reliable structure for this compound suffix and no .xsp. control is renamed |
+| `.xsp.metadata` | [Greeting.xsp.metadata](variants/xsp-metadata-e08462cd/Greeting.xsp.metadata) Syntax verified against the DXL DTD; no behavior to run |
 
 </details>

@@ -33189,13 +33189,15 @@
           "examples/#570 Python/variants/tac-49a38cd6/README.md",
           "examples/#570 Python/variants/wsgi-89e83bb6/hello.wsgi",
           "examples/#570 Python/variants/wsgi-89e83bb6/README.md",
+          "examples/#570 Python/variants/xpy-ca599cb2/hello.xpy",
           "examples/#570 Python/variants/xpy-ca599cb2/README.md",
           "examples/#570 Python/verification/native_20261104_followup_drivers/2e636769/verify_cgi.py",
           "examples/#570 Python/verification/native_20261104_followup_2e636769.json",
           "examples/#570 Python/verification/native_20261104_followup_2e707933.json",
           "examples/#570 Python/verification/native_20261104_followup_2e707977.json",
           "examples/#570 Python/verification/native_20261104_followup_drivers/2e77736769/verify_wsgi.py",
-          "examples/#570 Python/verification/native_20261104_followup_2e77736769.json"
+          "examples/#570 Python/verification/native_20261104_followup_2e77736769.json",
+          "examples/#570 Python/verification/native_20261213_python_xpy.json"
         ],
         "build_command": null,
         "run_or_check_command": "python hello.py",
@@ -46462,8 +46464,10 @@
           "examples/#787 XPages/Greeting.xsp",
           "examples/#787 XPages/Greeting.xsp-config",
           "examples/#787 XPages/README.md",
+          "examples/#787 XPages/variants/xsp-metadata-e08462cd/Greeting.xsp.metadata",
           "examples/#787 XPages/variants/xsp-metadata-e08462cd/README.md",
-          "examples/#787 XPages/verification/native_20261119_wave800_main.json"
+          "examples/#787 XPages/verification/native_20261119_wave800_main.json",
+          "examples/#787 XPages/verification/native_20261213_dxl_dtd_xsp_metadata.json"
         ],
         "build_command": null,
         "run_or_check_command": "java -cp <JSF and Tomcat dependencies> XPagesTest.java",
