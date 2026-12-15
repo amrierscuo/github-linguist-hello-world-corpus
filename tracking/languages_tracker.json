@@ -19307,13 +19307,13 @@
       "example": {
         "semantic_goal": "Stampare Hello, World! da main Jai usando il modulo Basic.",
         "validation_mode": "compile_and_run",
-        "toolchain": "Compilatore Jai e libreria Basic della distribuzione autorizzata",
+        "toolchain": "Jacket 0.46.1, an independent and unofficial Jai compiler/interpreter with its bundled Basic standard library",
         "files": [
           "examples/#330 Jai/hello.jai"
         ],
-        "build_command": null,
-        "run_or_check_command": "jai hello.jai\n./hello",
-        "expected_result": "compilazione riuscita e saluto con newline.",
+        "build_command": "jaic hello.jai -exe build\\hello.exe -intermediate_path build\\obj",
+        "run_or_check_command": "jaic -check hello.jai\njaic -interp hello.jai\njaic hello.jai -exe build\\hello.exe -intermediate_path build\\obj\nbuild\\hello.exe",
+        "expected_result": "The unchanged sample passes the syntax check and prints exactly Hello, World! followed by a newline in both interpreter and native executable runs.",
         "sources": [
           {
             "title": "Linguist sorgenti Jai di riferimento",
@@ -19322,6 +19322,14 @@
           {
             "title": "Jai progetto dell’autore",
             "url": "https://www.jai-lang.org/"
+          },
+          {
+            "title": "Jacket source repository",
+            "url": "https://github.com/matteopolak/jacket"
+          },
+          {
+            "title": "Jacket 0.46.1 release",
+            "url": "https://github.com/matteopolak/jacket/releases/tag/v0.46.1"
           }
         ]
       },
@@ -19329,16 +19337,17 @@
         "implementation_status": "created",
         "existence_verified": true,
         "artifact_created": true,
-        "syntax_verified": false,
-        "semantic_verified": false,
-        "verification_status": "blocked",
-        "verification_platform": null,
-        "verification_timestamp_utc": null,
-        "verification_log": null,
-        "blockers": [
-          "Distribuzione del compilatore Jai non disponibile nell’ambiente."
-        ],
-        "notes": "Il compilatore Jai non viene sostituito con un simulatore. Sintassi proposta sulla base degli esempi disponibili; compilazione e modulo Basic rimangono da verificare."
+        "syntax_verified": true,
+        "semantic_verified": true,
+        "verification_status": "verified",
+        "verification_platform": "Microsoft Windows 10.0.26300, X64",
+        "verification_timestamp_utc": "2026-12-15T13:15:17.8262419+00:00",
+        "verification_log": "examples/#330 Jai/verification/native_20261215_jacket_main.json",
+        "blockers": [],
+        "notes": "The unchanged sample passed jaic 0.46.1 syntax checking, interpreter execution and native Windows compilation/run. Jacket is an independent, unofficial Jai implementation; compatibility with Thekla's official Jai distribution remains untested.",
+        "verified_artifact_sha256": {
+          "examples/#330 Jai/hello.jai": "6cb94314acaebba406846ca0442f613b9909a0d98a1a6285949efeb6937819cd"
+        }
       }
     },
     {

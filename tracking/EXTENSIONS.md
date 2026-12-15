@@ -654,7 +654,7 @@ Copied aliases do not automatically inherit the original file's checks. Drafts a
 | #327 | [JSONLD](../examples/%23327%20JSONLD/README.md) | `.jsonld` | [hello.jsonld](../examples/%23327%20JSONLD/hello.jsonld) | Yes | Yes | existing; Evidence recorded |
 | #328 | [JSONiq](../examples/%23328%20JSONiq/README.md) | `.jq` | [hello.jq](../examples/%23328%20JSONiq/hello.jq) | Yes | Yes | existing; Evidence recorded |
 | #329 | [Jac](../examples/%23329%20Jac/README.md) | `.jac` | [hello.jac](../examples/%23329%20Jac/hello.jac) | Yes | Yes | existing; Evidence recorded |
-| #330 | [Jai](../examples/%23330%20Jai/README.md) | `.jai` | [hello.jai](../examples/%23330%20Jai/hello.jai) | Pending | Pending | existing; A Jai compiler distribution is unavailable in this environment. |
+| #330 | [Jai](../examples/%23330%20Jai/README.md) | `.jai` | [hello.jai](../examples/%23330%20Jai/hello.jai) | Yes | Yes | existing; Jacket 0.46.1 independent, unofficial toolchain evidence recorded. |
 | #331 | [Janet](../examples/%23331%20Janet/README.md) | `.janet` | [hello.janet](../examples/%23331%20Janet/hello.janet) | Yes | Yes | existing; Evidence recorded |
 | #332 | [Jasmin](../examples/%23332%20Jasmin/README.md) | `.j` | [Hello.j](../examples/%23332%20Jasmin/Hello.j) | Yes | Yes | existing; Evidence recorded |
 | #333 | [Java](../examples/%23333%20Java/README.md) | `.java` | [Hello.java](../examples/%23333%20Java/Hello.java) | Yes | Yes | existing; Evidence recorded |

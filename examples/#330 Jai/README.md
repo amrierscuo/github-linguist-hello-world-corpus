@@ -1,33 +1,31 @@
 # #330 Jai
 
-Print Hello, World! from main Jai using the Basic module.
+## Goal
 
-Canonical type `programming`, language_id `70127133`.
+Print `Hello, World!` from the Jai `main` procedure using the `Basic` module.
 
-Toolchain provided: Jai Filler and Basic Library of the authorized distribution.
+## Verification
 
-From the example directory:
+The unchanged [`hello.jai`](hello.jai) passed a syntax check, ran in the interpreter, and compiled to a native Windows executable with [Jacket](https://github.com/matteopolak/jacket) 0.46.1 and its bundled `Basic` standard library. The interpreter and native executable each printed exactly `Hello, World!` followed by a newline.
 
-```sh
-jai hello.jai
-./hello
-```
+Jacket is an independent, unofficial Jai implementation. This check verifies compatibility with Jacket, not with Thekla's official Jai distribution. No .NET runtime, desktop application, or popup was used.
 
-Expected result: successful compilation and greeting with newline.
+- Compiler check: `jaic -check hello.jai`
+- Interpreter run: `jaic -interp hello.jai`
+- Native build: `jaic hello.jai -exe build\hello.exe -intermediate_path build\obj`
+- Native run: `build\hello.exe`
 
-The Jai compiler is not replaced with a simulator. syntax proposed on the basis of the available examples; compilation and Basic form remain to be checked.
+Full commands, outputs, exit codes, hashes, platform and release provenance are in [the evidence record](verification/native_20261215_jacket_main.json).
 
-Initial state: created; syntax and behavioral verification pending. Distribution of the Jai unavailable compiler in the environment.
+## Sources
 
-Sources:
-
-- [Linguist — sorgenti Jai di riferimento](https://github.com/github-linguist/linguist/tree/main/samples/Jai)
-- [Jai — progetto dell’autore](https://www.jai-lang.org/)
+- [GitHub Linguist Jai samples](https://github.com/github-linguist/linguist/tree/main/samples/Jai)
+- [Jai project](https://www.jai-lang.org/)
+- [Jacket source repository](https://github.com/matteopolak/jacket)
+- [Jacket 0.46.1 release](https://github.com/matteopolak/jacket/releases/tag/v0.46.1)
 
 ## Extension coverage
 
-Verification of the main sample and each variant is recorded separately.
-
 | Extension | File / status |
 | --- | --- |
-| `.jai` | [hello.jai](hello.jai) created; verification pending |
+| `.jai` | [hello.jai](hello.jai) syntax and behavior verified with Jacket 0.46.1; see [evidence](verification/native_20261215_jacket_main.json) |

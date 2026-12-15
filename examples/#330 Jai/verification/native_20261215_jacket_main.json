@@ -1,0 +1,105 @@
+{
+  "schema_version": 1,
+  "ordinal": 330,
+  "language": "Jai",
+  "timestamp_utc": "2026-12-15T13:15:17.8262419Z",
+  "platform": "Microsoft Windows 10.0.26300, X64",
+  "syntax_verified": true,
+  "semantic_verified": true,
+  "scope": "The unchanged main sample passed Jacket's syntax check, ran in Jacket's Jai interpreter, and compiled to a native Windows executable. The interpreter and native executable each printed exactly Hello, World! followed by LF. Jacket is an independent, unofficial Jai implementation; this does not establish compatibility with Thekla's official Jai distribution.",
+  "toolchain": {
+    "name": "Jacket independent Jai toolchain",
+    "version": "0.46.1",
+    "compiler": "jaic",
+    "compiler_version": "jaic 0.46.1",
+    "release_url": "https://github.com/matteopolak/jacket/releases/tag/v0.46.1",
+    "release_published_utc": "2026-12-14T08:45:17Z",
+    "release_tag": "v0.46.1",
+    "release_commit": "ffaf8af",
+    "release_tag_signature_verified_by_github": true,
+    "release_asset": "jacket-windows-x64.zip",
+    "release_asset_sha256": "7998b8cb34d353027ed805f5c9e97311c4bf1c497deff22891ee9461033d774f",
+    "github_published_asset_digest": "sha256:7998b8cb34d353027ed805f5c9e97311c4bf1c497deff22891ee9461033d774f",
+    "jaic_sha256": "87963f26bcee21cae273869c7f5860d3c5b4d90bc0de69dbf5ad016c74d4289d",
+    "license": "AGPL-3.0-or-later with runtime library exception; used locally and not redistributed"
+  },
+  "commands": [
+    {
+      "label": "Identify compiler version",
+      "command": ["${TOOLCHAIN}\\jaic.exe", "-version"],
+      "exit_code": 0,
+      "stdout": "jaic 0.46.1\n",
+      "stderr": ""
+    },
+    {
+      "label": "Check Jai syntax",
+      "command": ["${TOOLCHAIN}\\jaic.exe", "-check", "hello.jai"],
+      "working_directory": "${SCRATCH}",
+      "completed_utc": "2026-12-15T13:14:49.0878377Z",
+      "exit_code": 0,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "label": "Run in the Jai interpreter",
+      "command": ["${TOOLCHAIN}\\jaic.exe", "-interp", "hello.jai"],
+      "working_directory": "${SCRATCH}",
+      "completed_utc": "2026-12-15T13:14:58.4241374Z",
+      "exit_code": 0,
+      "stdout": "Hello, World!\n",
+      "stdout_bytes_hex": "48656C6C6F2C20576F726C64210A",
+      "stdout_sha256": "c98c24b677eff44860afea6f493bbaec5bb1c4cbb209c6fc2bbb47f66ff2ad31",
+      "stderr": ""
+    },
+    {
+      "label": "Compile a native Windows executable",
+      "command": ["${TOOLCHAIN}\\jaic.exe", "hello.jai", "-exe", "build\\hello.exe", "-intermediate_path", "build\\obj"],
+      "working_directory": "${SCRATCH}",
+      "completed_utc": "2026-12-15T13:15:10.3967203Z",
+      "exit_code": 0,
+      "stdout": "",
+      "stderr": "",
+      "outputs": {
+        "build/hello.exe": {
+          "bytes": 353792,
+          "sha256": "2fb7a159f53223dec1d1ccad7dac9269e7a86765f8db40e74b1f3f809356fd9d"
+        }
+      }
+    },
+    {
+      "label": "Run the native executable",
+      "command": ["${SCRATCH}\\build\\hello.exe"],
+      "working_directory": "${SCRATCH}",
+      "completed_utc": "2026-12-15T13:15:17.8262419Z",
+      "exit_code": 0,
+      "stdout": "Hello, World!\n",
+      "stdout_bytes_hex": "48656C6C6F2C20576F726C64210A",
+      "stdout_sha256": "c98c24b677eff44860afea6f493bbaec5bb1c4cbb209c6fc2bbb47f66ff2ad31",
+      "stderr": ""
+    }
+  ],
+  "artifact_sha256": {
+    "examples/#330 Jai/hello.jai": "6cb94314acaebba406846ca0442f613b9909a0d98a1a6285949efeb6937819cd"
+  },
+  "scratch_copy_sha256": "6cb94314acaebba406846ca0442f613b9909a0d98a1a6285949efeb6937819cd",
+  "source_modified": false,
+  "sources": [
+    {
+      "title": "GitHub Linguist Jai samples",
+      "url": "https://github.com/github-linguist/linguist/tree/main/samples/Jai"
+    },
+    {
+      "title": "Jai project",
+      "url": "https://www.jai-lang.org/"
+    },
+    {
+      "title": "Jacket source repository",
+      "url": "https://github.com/matteopolak/jacket"
+    },
+    {
+      "title": "Jacket 0.46.1 release",
+      "url": "https://github.com/matteopolak/jacket/releases/tag/v0.46.1"
+    }
+  ],
+  "path_normalization": "The toolchain and scratch directories are represented by placeholders. The release archive, extracted binaries, copied source, logs and native executable were removed after the evidence was recorded. No toolchain or build output is included in the repository."
+}

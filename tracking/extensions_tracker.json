@@ -18765,15 +18765,17 @@
       ],
       "creation_status": "existing",
       "artifact_created": true,
-      "syntax_verified": false,
-      "semantic_verified": false,
-      "verification_log": null,
-      "verified_artifact_sha256": {},
+      "syntax_verified": true,
+      "semantic_verified": true,
+      "verification_log": "examples/#330 Jai/verification/native_20261215_jacket_main.json",
+      "verified_artifact_sha256": {
+        "examples/#330 Jai/hello.jai": "6cb94314acaebba406846ca0442f613b9909a0d98a1a6285949efeb6937819cd"
+      },
       "based_on": null,
       "documentation": "examples/#330 Jai/README.md",
       "supporting_files": [],
-      "validation_command": "jai hello.jai\n./hello",
-      "expected_result": "compilazione riuscita e saluto con newline.",
+      "validation_command": "jaic -check hello.jai; jaic -interp hello.jai; jaic hello.jai -exe build\\hello.exe -intermediate_path build\\obj; build\\hello.exe",
+      "expected_result": "Jacket 0.46.1 accepts the Jai source; the interpreter and native Windows executable each print Hello, World! followed by a newline.",
       "sources": [
         {
           "title": "Linguist sorgenti Jai di riferimento",
@@ -18782,12 +18784,18 @@
         {
           "title": "Jai progetto dell’autore",
           "url": "https://www.jai-lang.org/"
+        },
+        {
+          "title": "Jacket source repository",
+          "url": "https://github.com/matteopolak/jacket"
+        },
+        {
+          "title": "Jacket 0.46.1 release",
+          "url": "https://github.com/matteopolak/jacket/releases/tag/v0.46.1"
         }
       ],
-      "blockers": [
-        "Distribuzione del compilatore Jai non disponibile nell’ambiente."
-      ],
-      "notes": "Il compilatore Jai non viene sostituito con un simulatore. Sintassi proposta sulla base degli esempi disponibili; compilazione e modulo Basic rimangono da verificare."
+      "blockers": [],
+      "notes": "Verified with Jacket, an independent and unofficial Jai implementation. This does not claim verification with Thekla's official compiler."
     },
     {
       "language_ordinal": 331,

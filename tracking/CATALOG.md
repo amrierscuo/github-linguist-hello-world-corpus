@@ -333,7 +333,7 @@ This table reports the main sample's status. Variant states are tracked separate
 | #327 | [JSONLD](../examples/%23327%20JSONLD/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
 | #328 | [JSONiq](../examples/%23328%20JSONiq/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
 | #329 | [Jac](../examples/%23329%20Jac/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
-| #330 | [Jai](../examples/%23330%20Jai/README.md) | Yes | Pending | Pending | 1/1 | A Jai compiler distribution is unavailable in this environment. |
+| #330 | [Jai](../examples/%23330%20Jai/README.md) | Yes | Yes | Yes | 1/1 | Verified with the independent, unofficial Jacket 0.46.1 toolchain; official Jai compatibility remains untested. |
 | #331 | [Janet](../examples/%23331%20Janet/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
 | #332 | [Jasmin](../examples/%23332%20Jasmin/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
 | #333 | [Java](../examples/%23333%20Java/README.md) | Yes | Yes | Yes | 3/3 | Evidence recorded |

@@ -3,8 +3,8 @@
 | Coverage | Status |
 | --- | ---: |
 | Canonical entries with artifacts or drafts | 836 / 836 |
-| Entries with syntax verified for the main sample | 831 / 836 |
-| Entries with semantics verified for the main sample | 830 / 836 |
+| Entries with syntax verified for the main sample | 832 / 836 |
+| Entries with semantics verified for the main sample | 831 / 836 |
 | Language and extension pairs with files | 1749 / 1749 |
 | Distinct extensions with primary artifacts | 1489 / 1489 |
 | Pairs still missing an artifact | 0 |
