@@ -5971,33 +5971,39 @@
       ],
       "creation_status": "existing",
       "artifact_created": true,
-      "syntax_verified": false,
+      "syntax_verified": true,
       "semantic_verified": false,
-      "verification_log": null,
-      "verified_artifact_sha256": {},
+      "verification_log": "examples/#119 Clarion/verification/clarion2java_20261215.json",
+      "verified_artifact_sha256": {
+        "examples/#119 Clarion/hello.clw": "6213c4c543483a42642fb41cf3c08bb16177b046bad0bd9e8fa66f1d0e7cc133"
+      },
       "based_on": null,
       "documentation": "examples/#119 Clarion/README.md",
       "supporting_files": [],
-      "validation_command": "Compilare hello.clw come sorgente principale di un progetto PROGRAM nell’IDE Clarion; eseguire il programma prodotto.",
-      "expected_result": "dialogo Windows con titolo Greeting, testo Hello, World! e pulsante OK; chiudendo il dialogo il programma termina.",
+      "validation_command": "java -cp <generated-classes>;<Clarion2Java JARs> clarion.Main",
+      "expected_result": "A Windows dialog with title Greeting, text Hello, World!, and an OK button; closing the dialog should end the program.",
       "sources": [
         {
-          "title": "Clarion PROGRAM, testo del Language Reference",
+          "title": "Clarion PROGRAM Language Reference",
           "url": "https://www.clarion.help/doku.php?id=program_declare_a_program_.htm"
         },
         {
-          "title": "Clarion MESSAGE, testo del Language Reference",
+          "title": "Clarion MESSAGE Language Reference",
           "url": "https://clarion.help/doku.php?id=message_return_message_box_response_.htm"
         },
         {
           "title": "SoftVelocity Clarion",
           "url": "https://www.softvelocity.com/clarion.html"
+        },
+        {
+          "title": "Clarion2Java project files",
+          "url": "https://sourceforge.net/projects/clarion2java/files/"
         }
       ],
       "blockers": [
-        "Toolchain specifica non ancora eseguita su questo esempio; sintassi e semantica restano da verificare."
+        "The expected dialog was observed, but natural process exit after dismissing it was not confirmed; the execution session was stopped by the runner."
       ],
-      "notes": "Le direttive e le istruzioni sono indentate: la colonna iniziale è riservata alle etichette. I testi del Language Reference sono ripubblicati da Clarion Community Help. La verifica richiede l’ambiente proprietario."
+      "notes": "Syntax was accepted by Clarion2Java 1.5 (compiler 1.19), an independent third-party Clarion-to-Java implementation. The generated Java displayed the expected dialog; SoftVelocity Clarion was not tested. See the verification record for the bundled-jar mismatch, discarded example launch, exact hashes and scope limitation."
     },
     {
       "language_ordinal": 120,

@@ -1,0 +1,139 @@
+{
+  "schema_version": 1,
+  "ordinal": 119,
+  "language": "Clarion",
+  "recorded_utc": "2026-12-15T16:17:46Z",
+  "platform": "Windows 11 build 26300, AMD64",
+  "syntax_verified": true,
+  "semantic_verified": false,
+  "scope": "The unchanged .clw sample was accepted by Clarion2Java's Clarion compiler, translated to Java, and the generated class compiled. A user-provided screenshot shows the expected dialog title, message and OK button. The run remained active when checked after the capture and was stopped by the runner, so natural termination after closing the dialog is not confirmed. Clarion2Java is an independent third-party implementation; SoftVelocity Clarion was not tested.",
+  "toolchain": {
+    "name": "Clarion2Java independent Clarion-to-Java compiler and runtime",
+    "bundle_version": "1.5",
+    "compiler_version": "1.19",
+    "runtime_version": "1.53",
+    "system_runtime_version": "1.11",
+    "sourceforge_files": "https://sourceforge.net/projects/clarion2java/files/",
+    "archive": "clarion2java-1.5-bin.zip",
+    "archive_sha256": "8ed6e8da08ae403c95618ea9983c76cb188c9583dd6ebd806a4d78f77e901b01",
+    "license": "LGPL-3.0; local use only, bundle not redistributed",
+    "official_softvelocity_toolchain": false,
+    "compiler_jar_sha256": "e0cb70d3c1fff5ec47b71834f428dff67a77248547ee460e39bdda5b1f5a093a",
+    "runtime_jar_sha256": "11f6ef925fe3574d21d6c44ddf54131b02f35d21f2bfd473df5f53a70a4e2e73",
+    "system_runtime_jar_sha256": "cfd0180c1bcfa57935d92f37b12e30f91fc8795e6a20916ebd7c35ccdc7f9296"
+  },
+  "java": {
+    "distribution": "Microsoft OpenJDK",
+    "version": "21.0.12.1",
+    "javac_version": "21.0.12.1",
+    "architecture": "64-bit"
+  },
+  "commands": [
+    {
+      "label": "Translate unchanged Clarion source to Java",
+      "command": [
+        "java",
+        "-cp",
+        "<all JARs in TOOLCHAIN/jar joined with the platform classpath separator>",
+        "org.jclarion.clarion.compile.ClarionCompiler",
+        "<SCRATCH>/source",
+        "hello.clw",
+        "<SCRATCH>/generated"
+      ],
+      "working_directory": "<SCRATCH>",
+      "completed_utc": "2026-12-15T16:06:40.898997Z",
+      "exit_code": 0,
+      "stdout": "1 Files loaded\nWrote 1 java file(s)\nTotal run time:0.0087s\n",
+      "stderr": "",
+      "generated": {
+        "clarion/Main.java": {
+          "bytes": 644,
+          "sha256": "993782db1c4d40102895f4e6a5ee128247c85b1a5d00104140b1d70472e64495"
+        }
+      }
+    },
+    {
+      "label": "Compile generated Java source",
+      "command": [
+        "javac",
+        "-encoding",
+        "UTF-8",
+        "-cp",
+        "<all Clarion2Java JARs>",
+        "-d",
+        "<SCRATCH>/classes",
+        "<SCRATCH>/generated/clarion/Main.java"
+      ],
+      "completed_utc": "2026-12-15T16:07:09.162436Z",
+      "exit_code": 0,
+      "stdout": "",
+      "stderr": "",
+      "generated": {
+        "classes/clarion/Main.class": {
+          "bytes": 1157,
+          "sha256": "ea4e2a1015a7dc851728f5e4ff07ab6ed011e7a3f111258e5fa64a54c6972b38"
+        }
+      }
+    },
+    {
+      "label": "Run generated Java class with generated classes first on the classpath",
+      "command": [
+        "java",
+        "-cp",
+        "<SCRATCH>/classes;<all Clarion2Java JARs>",
+        "clarion.Main"
+      ],
+      "screenshot_observed_utc": "2026-12-15T16:13:40.869103Z",
+      "exit_code": null,
+      "stdout": "",
+      "stderr": "",
+      "observed_dialog": {
+        "title": "Greeting",
+        "text": "Hello, World!",
+        "button": "OK",
+        "evidence": "examples/#119 Clarion/verification/hello_dialog_user_capture.png",
+        "evidence_sha256": "a642d8bfd16b97a436cc7a15bb997b06b4ae30abaae190f9a57f328cc24f8ed2"
+      },
+      "termination": "The execution session was still active after the screenshot and was stopped with Ctrl+C. Natural process exit after dialog dismissal was not verified."
+    }
+  ],
+  "discarded_attempts": [
+    {
+      "label": "Documented java -jar invocation",
+      "command_template": "java -jar <TOOLCHAIN>/jar/clarion-compile-1.19.jar <source-dir> hello.clw <target-dir>",
+      "completed_utc": "2026-12-15T16:06:29.120881Z",
+      "exit_code": 1,
+      "reason": "The compiler JAR manifest references clarion-runtime-1.52.jar, which is absent from the bundle; the included runtime is 1.53. Re-running with the bundle's explicit complete classpath succeeded.",
+      "stderr_excerpt": "NoClassDefFoundError: org/jclarion/clarion/lang/ClarionCompileError"
+    },
+    {
+      "label": "Runtime launch with bundled example JARs before generated classes",
+      "result": "A bundled Database Manager dialog appeared instead of this sample's Greeting dialog. The run was discarded; the corrected run put generated classes first.",
+      "discarded_log_sha256": "8d6ffadf15774cbade95ac92e6ea9b9a292266918609c6dffeccd8b7ee504e8d"
+    }
+  ],
+  "artifact_sha256": {
+    "examples/#119 Clarion/hello.clw": "6213c4c543483a42642fb41cf3c08bb16177b046bad0bd9e8fa66f1d0e7cc133"
+  },
+  "scratch_copy_sha256": "6213c4c543483a42642fb41cf3c08bb16177b046bad0bd9e8fa66f1d0e7cc133",
+  "source_modified": false,
+  "sources": [
+    {
+      "title": "Clarion PROGRAM reference",
+      "url": "https://www.clarion.help/doku.php?id=program_declare_a_program_.htm"
+    },
+    {
+      "title": "Clarion MESSAGE reference",
+      "url": "https://clarion.help/doku.php?id=message_return_message_box_response_.htm"
+    },
+    {
+      "title": "SoftVelocity Clarion",
+      "url": "https://www.softvelocity.com/clarion.html"
+    },
+    {
+      "title": "Clarion2Java files",
+      "url": "https://sourceforge.net/projects/clarion2java/files/"
+    }
+  ],
+  "path_normalization": "The downloaded bundle, copied source, generated Java, class files and logs stayed in a temporary work directory and are not included in the repository. Only the user-provided dialog capture and this evidence record are retained. The source file is byte-identical to the canonical example."
+}
