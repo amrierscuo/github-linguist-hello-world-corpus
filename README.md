@@ -22,14 +22,23 @@ The reference contains 563 programming, 71 markup, 184 data, and 18 prose entrie
 | Language and extension pairs with a file | 1749 / 1749 |
 | Dex names reported in GitHub language statistics ([observation](tracking/GITHUB_CURRENT.md), 2026-12-13) | 578 / 578 |
 
-Four main entries still need semantic verification. Clarion and NetLinx have syntax checks but their complete behavior remains pending.
+Two main entries still need syntax verification, and four need semantic verification. An entry can appear in both tables when both stages remain incomplete.
 
-| Entry | Still to do | Obstacle |
+### Syntax verification pending (2)
+
+| Entry | Check needed | Blocker |
 | --- | --- | --- |
-| #119 [Clarion](examples/%23119%20Clarion/README.md) | Confirm natural process exit after dismissing the observed `Greeting` dialog. | The third-party Java runtime run remained active; native SoftVelocity Clarion is still untested. |
-| #253 [Glyph](examples/%23253%20Glyph/README.md) | Load the script in Pointwise and check `puts`. | Cadence Fidelity Pointwise is commercial; trial only through sales. |
-| #465 [NetLinx](examples/%23465%20NetLinx/README.md) | Run the compiled program on a controller. The official compiler already accepted `hello.axs`. | Behavior needs an AMX NetLinx controller. |
-| #179 [EQ](examples/%23179%20EQ/README.md) | Compile and run the program. | The `eqc` compiler is no longer distributed or archived anywhere found so far. |
+| #179 [EQ](examples/%23179%20EQ/README.md) | Identify the native Jkop EQ compiler and compile `Greeting.eq`. | The compiler and runtime have not been identified. |
+| #253 [Glyph](examples/%23253%20Glyph/README.md) | Validate `hello.glf` with Pointwise and PWI_Glyph 2. | The Pointwise runtime is unavailable; a generic Tcl shell is not equivalent. |
+
+### Semantic verification pending (4)
+
+| Entry | Behavior to confirm | Blocker |
+| --- | --- | --- |
+| #119 [Clarion](examples/%23119%20Clarion/README.md) | Confirm the program exits naturally after the `Greeting` dialog closes. | Clarion2Java displayed the dialog, but the runner had to interrupt its session; native SoftVelocity Clarion remains untested. |
+| #179 [EQ](examples/%23179%20EQ/README.md) | Call `Greeting.value()` in the native EQ harness and confirm the exact string. | The Jkop EQ compiler/runtime is unidentified; syntax is pending too. |
+| #253 [Glyph](examples/%23253%20Glyph/README.md) | Load PWI_Glyph and observe `puts` print `Hello, World!`. | Pointwise/PWI_Glyph is unavailable; syntax is pending too. |
+| #465 [NetLinx](examples/%23465%20NetLinx/README.md) | Run the compiled program on an AMX controller and observe diagnostic0. | The official compiler accepted `hello.axs`; an AMX controller is needed for behavior. |
 
 Every one of the 1749 language and extension pairs now has a file. Four of them are genuine third-party files used because the original tool cannot be obtained: VB6 `.Dsr`, Wolfram `.nbp`, and REALbasic `.rbres` and `.rbuistate`. Each variant folder documents the source and license.
 
