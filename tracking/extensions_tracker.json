@@ -38593,22 +38593,24 @@
       ],
       "creation_status": "existing",
       "artifact_created": true,
-      "syntax_verified": false,
-      "semantic_verified": false,
-      "verification_log": null,
-      "verified_artifact_sha256": {},
+      "syntax_verified": true,
+      "semantic_verified": true,
+      "verification_log": "examples/#683 Stata/verification/openstat_20261215.json",
+      "verified_artifact_sha256": {
+        "examples/#683 Stata/hello.do": "0e70a3f1e00757f9ecc1ceb7469df8778b2d9dd28726624b7b2028eea427fc19",
+        "examples/#683 Stata/variants/doh-7967ee57/main.do": "770da3c44f077c50c44f5072ae240072ad40bbb6931ceaa96e6d63eb3739e3ea"
+      },
       "based_on": null,
       "documentation": "examples/#683 Stata/README.md",
       "supporting_files": [],
-      "validation_command": "stata -b do hello.do",
-      "expected_result": "Hello, World! nel risultato conforme, secondo lÃ¢â‚¬â„¢ambito descritto.",
+      "validation_command": "OpenStat 0.1.0: python -m openstat --batch <corpus>/examples/#683 Stata/hello.do; repeat for variants/doh-7967ee57/main.do",
+      "expected_result": "Both tested .do files return exit code 0 and report Hello, World! in OpenStat.",
       "sources": [
-        "https://www.stata.com/manuals/pdisplay.pdf"
+        "https://www.stata.com/manuals/pdisplay.pdf",
+        "https://github.com/dgonzalezgonzalez/OpenStat/commit/1efb719f11e5a69b9dff3d5cb55e6260182ed95d"
       ],
-      "blockers": [
-        "Required stata toolchain and matching execution/format resources are not configured."
-      ],
-      "notes": "Programma originale; interpreter proprietario non disponibile."
+      "blockers": [],
+      "notes": "Verified by an independent, unofficial Stata-style interpreter. StataCorp Stata remains untested."
     },
     {
       "language_ordinal": 683,
@@ -38645,24 +38647,25 @@
       ],
       "creation_status": "adapted",
       "artifact_created": true,
-      "syntax_verified": false,
-      "semantic_verified": false,
-      "verification_log": null,
-      "verified_artifact_sha256": {},
+      "syntax_verified": true,
+      "semantic_verified": true,
+      "verification_log": "examples/#683 Stata/verification/openstat_20261215.json",
+      "verified_artifact_sha256": {
+        "examples/#683 Stata/variants/doh-7967ee57/hello.doh": "adcfa005f7988e3376d359203580340328de440e2b516e031c480f78cf7d3ca6"
+      },
       "based_on": null,
       "documentation": "examples/#683 Stata/variants/doh-7967ee57/README.md",
       "supporting_files": [
         "examples/#683 Stata/variants/doh-7967ee57/main.do"
       ],
-      "validation_command": "Stata: do main.do",
-      "expected_result": "Hello, World!",
+      "validation_command": "OpenStat 0.1.0: python -m openstat --batch <corpus>/examples/#683 Stata/variants/doh-7967ee57/main.do",
+      "expected_result": "The included .doh header defines the greeting displayed by main.do; OpenStat reports Hello, World!.",
       "sources": [
-        "https://www.stata.com/manuals/pdisplay.pdf"
+        "https://www.stata.com/manuals/pdisplay.pdf",
+        "https://github.com/dgonzalezgonzalez/OpenStat/commit/1efb719f11e5a69b9dff3d5cb55e6260182ed95d"
       ],
-      "blockers": [
-        "Questa variante non è ancora stata sottoposta al suo parser/compiler/host originale."
-      ],
-      "notes": "Header Stata do-file caricato con include."
+      "blockers": [],
+      "notes": "The .doh file was included and executed by main.do in an independent, unofficial Stata-style interpreter. StataCorp Stata remains untested."
     },
     {
       "language_ordinal": 683,

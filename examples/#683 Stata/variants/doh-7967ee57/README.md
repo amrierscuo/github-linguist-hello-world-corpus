@@ -6,17 +6,17 @@ Provenience: original example written for the role of this suffix.
 
 Artefatto principale: `hello.doh`.
 
-Control provided, from the folder of the variant:
+From the OpenStat source checkout, run the companion `.do` file with this folder as its working directory:
 
 ```text
-Stata: do main.do
+python -m openstat --batch "<corpus>/examples/#683 Stata/variants/doh-7967ee57/main.do" --json "<temporary-directory>/variant_result.json" --cwd "<corpus>/examples/#683 Stata/variants/doh-7967ee57"
 ```
 
 Expected result: Hello, World!.
 
-Status: created; syntax and behavior not verified.
+Status: syntax and behavior verified with OpenStat 0.1.0. The independent, unofficial Stata-style interpreter included `hello.doh` and reported `Hello, World!` with exit code 0. This does not verify StataCorp's official runtime or general Stata compatibility. See the [run evidence](../../verification/openstat_20261215.json).
 
-This variant has not yet been subjected to its original parser/compiler/host.
+OpenStat is not a drop-in replacement for Stata. No GUI, popup or .NET runtime was used.
 
 Primary sources:
 

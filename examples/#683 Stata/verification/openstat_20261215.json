@@ -1,0 +1,102 @@
+{
+  "schema_version": 1,
+  "ordinal": 683,
+  "language": "Stata",
+  "timestamp_utc": "2026-12-15T15:39:36.5716192Z",
+  "platform": "Microsoft Windows 11 build 26300, X64",
+  "python": {
+    "version": "3.13.9",
+    "distribution": "Anaconda",
+    "architecture": "64-bit"
+  },
+  "syntax_verified": true,
+  "semantic_verified": true,
+  "scope": "The unchanged main hello.do passed through OpenStat's Stata-style interpreter. A second run executed variants/doh-7967ee57/main.do, which includes hello.doh. Both returned rc 0 and the OpenStat JSON reports contained exactly Hello, World!. This verifies only the bounded commands in these files with OpenStat, an independent unofficial implementation. StataCorp Stata was not installed or tested, so broader Stata compatibility is not established.",
+  "toolchain": {
+    "name": "OpenStat independent Stata-style interpreter",
+    "version": "0.1.0",
+    "repository_commit": "1efb719f11e5a69b9dff3d5cb55e6260182ed95d",
+    "repository_url": "https://github.com/dgonzalezgonzalez/OpenStat/commit/1efb719f11e5a69b9dff3d5cb55e6260182ed95d",
+    "license": "MIT",
+    "official_stata": false
+  },
+  "runtime": {
+    "numpy": "2.3.5",
+    "pandas": "2.3.3",
+    "scipy": "1.16.3",
+    "statsmodels": "0.14.5"
+  },
+  "commands": [
+    {
+      "label": "Run canonical Stata do-file",
+      "command": [
+        "python",
+        "-m",
+        "openstat",
+        "--batch",
+        "<corpus>/examples/#683 Stata/hello.do",
+        "--json",
+        "<work>/openstat_stata_20261215/result.json",
+        "--cwd",
+        "<work>/openstat_stata_20261215/run"
+      ],
+      "working_directory": "<work>/openstat_stata_20261215/source",
+      "started_utc": "2026-12-15T15:37:11.3619679Z",
+      "completed_utc": "2026-12-15T15:37:13.0737821Z",
+      "exit_code": 0,
+      "stdout_observed": "Hello, World!",
+      "stderr": "",
+      "openstat_report": {
+        "version": "0.1.0",
+        "rc": 0,
+        "line": null,
+        "output": "Hello, World!",
+        "observations": 0,
+        "variables": [],
+        "r": {},
+        "e": {}
+      }
+    },
+    {
+      "label": "Run the .do file that includes the .doh header",
+      "command": [
+        "python",
+        "-m",
+        "openstat",
+        "--batch",
+        "<corpus>/examples/#683 Stata/variants/doh-7967ee57/main.do",
+        "--json",
+        "<work>/openstat_stata_20261215/variant_result.json",
+        "--cwd",
+        "<corpus>/examples/#683 Stata/variants/doh-7967ee57"
+      ],
+      "working_directory": "<work>/openstat_stata_20261215/source",
+      "started_utc": "2026-12-15T15:39:35.2430273Z",
+      "completed_utc": "2026-12-15T15:39:36.5716192Z",
+      "exit_code": 0,
+      "stdout_observed": "Hello, World!",
+      "stderr": "",
+      "openstat_report": {
+        "version": "0.1.0",
+        "rc": 0,
+        "line": null,
+        "output": "Hello, World!",
+        "observations": 0,
+        "variables": [],
+        "r": {},
+        "e": {}
+      }
+    }
+  ],
+  "artifact_sha256": {
+    "examples/#683 Stata/hello.do": "0e70a3f1e00757f9ecc1ceb7469df8778b2d9dd28726624b7b2028eea427fc19",
+    "examples/#683 Stata/variants/doh-7967ee57/main.do": "770da3c44f077c50c44f5072ae240072ad40bbb6931ceaa96e6d63eb3739e3ea",
+    "examples/#683 Stata/variants/doh-7967ee57/hello.doh": "adcfa005f7988e3376d359203580340328de440e2b516e031c480f78cf7d3ca6"
+  },
+  "source_modified": false,
+  "sources": [
+    "https://www.stata.com/manuals/pdisplay.pdf",
+    "https://github.com/dgonzalezgonzalez/OpenStat/commit/1efb719f11e5a69b9dff3d5cb55e6260182ed95d"
+  ],
+  "path_normalization": "The OpenStat checkout, Python environment, scratch directories and generated JSON reports are represented by placeholders and kept outside the corpus. The OpenStat source checkout was used directly; package installation was not needed. No GUI, popup or .NET runtime was used."
+}

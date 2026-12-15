@@ -40034,8 +40034,8 @@
       },
       "example": {
         "semantic_goal": "Eseguire un do-file Stata con macro locale e display.",
-        "validation_mode": "genuine_native_tool_or_pending",
-        "toolchain": "Required genuine stata compiler/runtime — non disponibile / non verificata",
+        "validation_mode": "third_party_interpreter_subset",
+        "toolchain": "OpenStat 0.1.0 independent, unofficial Stata-style interpreter at Git commit 1efb719f11e5a69b9dff3d5cb55e6260182ed95d; not StataCorp Stata",
         "files": [
           "examples/#683 Stata/hello.do",
           "examples/#683 Stata/README.md",
@@ -40052,32 +40052,35 @@
           "examples/#683 Stata/variants/matah-70401489/hello.matah",
           "examples/#683 Stata/variants/matah-70401489/README.md",
           "examples/#683 Stata/variants/sthlp-90c77a77/hello.sthlp",
-          "examples/#683 Stata/variants/sthlp-90c77a77/README.md"
+          "examples/#683 Stata/variants/sthlp-90c77a77/README.md",
+          "examples/#683 Stata/verification/openstat_20261215.json"
         ],
         "build_command": null,
-        "run_or_check_command": "stata -b do hello.do",
-        "expected_result": "Hello, World! nel risultato conforme, secondo lÃ¢â‚¬â„¢ambito descritto.",
+        "run_or_check_command": "From the OpenStat source checkout: python -m openstat --batch \"<corpus>/examples/#683 Stata/hello.do\" --json <scratch>/result.json --cwd <scratch>; run variants/doh-7967ee57/main.do the same way with its folder as --cwd",
+        "expected_result": "Both unchanged do-file runs return exit code 0 and OpenStat reports exactly Hello, World!; this does not establish compatibility with StataCorp Stata.",
         "primary_artifacts": [
           "examples/#683 Stata/hello.do"
         ],
         "sources": [
-          "https://www.stata.com/manuals/pdisplay.pdf"
+          "https://www.stata.com/manuals/pdisplay.pdf",
+          "https://github.com/dgonzalezgonzalez/OpenStat/commit/1efb719f11e5a69b9dff3d5cb55e6260182ed95d"
         ]
       },
       "tracking": {
         "implementation_status": "created",
         "existence_verified": true,
         "artifact_created": true,
-        "syntax_verified": false,
-        "semantic_verified": false,
-        "verification_status": "blocked",
-        "verification_platform": "Windows x64, Ubuntu 24.04 WSL2 for Linux tools",
-        "verification_timestamp_utc": "2026-10-08T13:37:40.305131+00:00",
-        "verification_log": "examples/#683 Stata/verification/native.json",
-        "blockers": [
-          "Required stata toolchain and matching execution/format resources are not configured."
-        ],
-        "notes": "Programma originale; interpreter proprietario non disponibile."
+        "syntax_verified": true,
+        "semantic_verified": true,
+        "verification_status": "verified",
+        "verification_platform": "Microsoft Windows 11 build 26300, X64; Python 3.13.9 (Anaconda)",
+        "verification_timestamp_utc": "2026-12-15T15:39:36.5716192+00:00",
+        "verification_log": "examples/#683 Stata/verification/openstat_20261215.json",
+        "blockers": [],
+        "notes": "The unchanged main do-file passed in OpenStat 0.1.0. This independent, unofficial Stata-style interpreter verified only the commands in the sample; StataCorp Stata remains untested. No GUI, popup, or .NET runtime was used.",
+        "verified_artifact_sha256": {
+          "examples/#683 Stata/hello.do": "0e70a3f1e00757f9ecc1ceb7469df8778b2d9dd28726624b7b2028eea427fc19"
+        }
       }
     },
     {

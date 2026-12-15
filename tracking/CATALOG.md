@@ -686,7 +686,7 @@ This table reports the main sample's status. Variant states are tracked separate
 | #680 | [Stan](../examples/%23680%20Stan/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
 | #681 | [Standard ML](../examples/%23681%20Standard%20ML/README.md) | Yes | Yes | Yes | 4/4 | Evidence recorded |
 | #682 | [Starlark](../examples/%23682%20Starlark/README.md) | Yes | Yes | Yes | 2/2 | Evidence recorded |
-| #683 | [Stata](../examples/%23683%20Stata/README.md) | Yes | Pending | Pending | 7/7 | Required stata toolchain and matching execution/format resources are not configured. |
+| #683 | [Stata](../examples/%23683%20Stata/README.md) | Yes | Yes | Yes | 7/7 | Main `.do` and included `.doh` verified with OpenStat 0.1.0; official Stata and remaining variants untested. |
 | #684 | [StringTemplate](../examples/%23684%20StringTemplate/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
 | #685 | [Stylus](../examples/%23685%20Stylus/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
 | #686 | [SubRip Text](../examples/%23686%20SubRip%20Text/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |

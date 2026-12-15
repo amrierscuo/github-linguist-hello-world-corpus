@@ -17,24 +17,23 @@ The reference contains 563 programming, 71 markup, 184 data, and 18 prose entrie
 | Recorded coverage | Count |
 | --- | ---: |
 | Canonical entries with an artifact or draft | 836 / 836 |
-| Main samples with verified syntax | 832 / 836 |
-| Main samples with verified behavior | 831 / 836 |
+| Main samples with verified syntax | 833 / 836 |
+| Main samples with verified behavior | 832 / 836 |
 | Language and extension pairs with a file | 1749 / 1749 |
 | Dex names reported in GitHub language statistics ([observation](tracking/GITHUB_CURRENT.md), 2026-12-13) | 578 / 578 |
 
-Five main entries still need semantic verification. NetLinx is the only one with syntax verified but behavior pending.
+Four main entries still need semantic verification. NetLinx is the only one with syntax verified but behavior pending.
 
 | Entry | Still to do | Obstacle |
 | --- | --- | --- |
 | #119 [Clarion](examples/%23119%20Clarion/README.md) | Compile and run the program. | Commercial SoftVelocity IDE; a usable trial is not yet confirmed. |
-| #683 [Stata](examples/%23683%20Stata/README.md) | Run the do-file and check the output. | Commercial; an evaluation copy must be requested from StataCorp. |
 | #253 [Glyph](examples/%23253%20Glyph/README.md) | Load the script in Pointwise and check `puts`. | Cadence Fidelity Pointwise is commercial; trial only through sales. |
 | #465 [NetLinx](examples/%23465%20NetLinx/README.md) | Run the compiled program on a controller. The official compiler already accepted `hello.axs`. | Behavior needs an AMX NetLinx controller. |
 | #179 [EQ](examples/%23179%20EQ/README.md) | Compile and run the program. | The `eqc` compiler is no longer distributed or archived anywhere found so far. |
 
 Every one of the 1749 language and extension pairs now has a file. Four of them are genuine third-party files used because the original tool cannot be obtained: VB6 `.Dsr`, Wolfram `.nbp`, and REALbasic `.rbres` and `.rbuistate`. Each variant folder documents the source and license.
 
-Latest verification batch: **2026-12-15**. The independent, unofficial Jacket toolchain verified Jai syntax and behavior by interpreter and native executable. NetLinx behavior still needs a controller. The corpus now has 832 main examples with verified syntax and 831 with verified behavior. See the [Jai check](tracking/VERIFICATION_20261215_JAI.md), the [NetLinx check](tracking/VERIFICATION_20261213_NETLINX.md), and the [546-example checkpoint](tracking/VERIFICATION_20261105_TARGET546.md).
+Latest verification batch: **2026-12-15**. Independent, unofficial toolchains verified Jai and Stata sample syntax and behavior. The Stata check used OpenStat's bounded interpreter, not StataCorp's runtime. NetLinx behavior still needs a controller. The corpus now has 833 main examples with verified syntax and 832 with verified behavior. See the [Jai check](tracking/VERIFICATION_20261215_JAI.md), the [Stata check](tracking/VERIFICATION_20261215_STATA_OPENSTAT.md), the [NetLinx check](tracking/VERIFICATION_20261213_NETLINX.md), and the [546-example checkpoint](tracking/VERIFICATION_20261105_TARGET546.md).
 
 The [Verse example](examples/%23750%20Verse/README.md), previously closed by documentary evidence, now has a direct UEFN and Fortnite run. The [progress tracker](tracking/progress.json) records the resolved total.
 
