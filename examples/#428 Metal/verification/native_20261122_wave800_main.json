@@ -108,8 +108,8 @@
     "build_command": "xcrun -sdk macosx metal -c hello.metal -o hello.air && xcrun -sdk macosx metallib hello.air -o hello.metallib",
     "expected_result": "Hello, World!"
   },
-  "source_commit": "9c6c61df12a183d74e2179e3a2457d805f03ba69",
-  "workflow_commit": "37dd2d196e326fe29d2863ac344adf9f733490ba",
+  "source_commit": "a91731886334b03a56b71325010fea8034b8a4f3",
+  "workflow_commit": "cc4337a97cc5d2096adfe64772443258695c68d9",
   "workflow_run": "https://github.com/amrierscuo/github-linguist-hello-world-corpus/actions/runs/45046147262",
   "path_normalization": "Temporary paths use stable placeholders. Source hashes refer to the repository files listed in artifact_sha256."
 }

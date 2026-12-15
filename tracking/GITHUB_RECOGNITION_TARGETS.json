@@ -1,7 +1,7 @@
 {
   "observed_at_utc": "2026-12-13T14:17:32.573687+00:00",
   "reference_sha256": "183243e30496ba53f5f8743b0e39c9f0e0bccc5a32639f7b541cc2285db0e043",
-  "source_commit_pushed_before_observation": "8d462972b53ba941e30994e6f36f1ffbe593f5f8",
+  "source_commit_pushed_before_observation": "11ca23ca343cc732f114e89adede20091a5eb43b",
   "numbering_policy": "Contiguous dashboard numbers in the relative frozen YAML order of the statistic name itself; original corpus folders and ordinals remain unchanged.",
   "ids_policy": "Dashboard number, original corpus ordinal, upstream numeric Linguist language_id and opaque GitHub GraphQL ID are separate.",
   "detected_count": 578,

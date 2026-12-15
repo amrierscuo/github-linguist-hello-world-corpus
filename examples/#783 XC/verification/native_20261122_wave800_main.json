@@ -67,7 +67,7 @@
     "https://www.xmos.com/software-tools",
     "https://www.xmos.com/documentation/XM-014363-PC/html/tools-guide/tools-ref/cmd-line-tools/xcc-manual/xcc-manual.html"
   ],
-  "workflow_commit": "28b427ff59c5741f8d4e8d82e2de5c243735bbaa",
+  "workflow_commit": "609581fb91cac31a5fbd8f3836bf1f55442503a4",
   "workflow_run": "https://github.com/amrierscuo/github-linguist-hello-world-corpus/actions/runs/45048216881",
   "path_normalization": "Temporary paths use stable placeholders. Source hashes refer to the repository files listed in artifact_sha256."
 }
