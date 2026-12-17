@@ -19314,13 +19314,13 @@
       "example": {
         "semantic_goal": "Stampare Hello, World! da main Jai usando il modulo Basic.",
         "validation_mode": "compile_and_run",
-        "toolchain": "Jacket 0.46.1, an independent and unofficial Jai compiler/interpreter with its bundled Basic standard library",
+        "toolchain": "Official Jai compiler and Basic module from Thekla's authorized (closed beta) distribution; Jacket 0.46.1 was run as an unofficial reference only",
         "files": [
           "examples/#330 Jai/hello.jai"
         ],
-        "build_command": "jaic hello.jai -exe build\\hello.exe -intermediate_path build\\obj",
-        "run_or_check_command": "jaic -check hello.jai\njaic -interp hello.jai\njaic hello.jai -exe build\\hello.exe -intermediate_path build\\obj\nbuild\\hello.exe",
-        "expected_result": "The unchanged sample passes the syntax check and prints exactly Hello, World! followed by a newline in both interpreter and native executable runs.",
+        "build_command": null,
+        "run_or_check_command": "jai hello.jai\n./hello",
+        "expected_result": "The official compiler builds the unchanged sample and the program prints Hello, World! followed by a newline.",
         "sources": [
           {
             "title": "Linguist sorgenti Jai di riferimento",
@@ -19344,14 +19344,16 @@
         "implementation_status": "created",
         "existence_verified": true,
         "artifact_created": true,
-        "syntax_verified": true,
-        "semantic_verified": true,
-        "verification_status": "verified",
+        "syntax_verified": false,
+        "semantic_verified": false,
+        "verification_status": "blocked",
         "verification_platform": "Microsoft Windows 10.0.26300, X64",
         "verification_timestamp_utc": "2026-12-15T13:15:17.8262419+00:00",
         "verification_log": "examples/#330 Jai/verification/native_20261215_jacket_main.json",
-        "blockers": [],
-        "notes": "The unchanged sample passed jaic 0.46.1 syntax checking, interpreter execution and native Windows compilation/run. Jacket is an independent, unofficial Jai implementation; compatibility with Thekla's official Jai distribution remains untested.",
+        "blockers": [
+          "Official Jai compiler not run: Thekla's Jai distribution is a closed beta and is not available in this environment. The recorded Jacket 0.46.1 run used an independent, unofficial implementation and is kept as reference evidence only."
+        ],
+        "notes": "Reopened as pending on 2026-12-17. Corpus policy counts only a language's official or reference toolchain as verification. Jacket 0.46.1 (independent, unofficial) accepted the unchanged sample, ran it in its interpreter and built a native Windows executable that printed Hello, World!; that record stays in the evidence log but is not counted. Compatibility with Thekla's official compiler remains untested.",
         "verified_artifact_sha256": {
           "examples/#330 Jai/hello.jai": "6cb94314acaebba406846ca0442f613b9909a0d98a1a6285949efeb6937819cd"
         }
@@ -40041,8 +40043,8 @@
       },
       "example": {
         "semantic_goal": "Eseguire un do-file Stata con macro locale e display.",
-        "validation_mode": "third_party_interpreter_subset",
-        "toolchain": "OpenStat 0.1.0 independent, unofficial Stata-style interpreter at Git commit 1efb719f11e5a69b9dff3d5cb55e6260182ed95d; not StataCorp Stata",
+        "validation_mode": "genuine_native_tool_or_pending",
+        "toolchain": "StataCorp Stata (licensed official runtime); OpenStat 0.1.0 was run as an unofficial reference only",
         "files": [
           "examples/#683 Stata/hello.do",
           "examples/#683 Stata/README.md",
@@ -40063,8 +40065,8 @@
           "examples/#683 Stata/verification/openstat_20261215.json"
         ],
         "build_command": null,
-        "run_or_check_command": "From the OpenStat source checkout: python -m openstat --batch \"<corpus>/examples/#683 Stata/hello.do\" --json <scratch>/result.json --cwd <scratch>; run variants/doh-7967ee57/main.do the same way with its folder as --cwd",
-        "expected_result": "Both unchanged do-file runs return exit code 0 and OpenStat reports exactly Hello, World!; this does not establish compatibility with StataCorp Stata.",
+        "run_or_check_command": "stata -b do hello.do",
+        "expected_result": "StataCorp Stata runs the unchanged do-file in batch mode and the log shows Hello, World!.",
         "primary_artifacts": [
           "examples/#683 Stata/hello.do"
         ],
@@ -40077,14 +40079,16 @@
         "implementation_status": "created",
         "existence_verified": true,
         "artifact_created": true,
-        "syntax_verified": true,
-        "semantic_verified": true,
-        "verification_status": "verified",
+        "syntax_verified": false,
+        "semantic_verified": false,
+        "verification_status": "blocked",
         "verification_platform": "Microsoft Windows 11 build 26300, X64; Python 3.13.9 (Anaconda)",
         "verification_timestamp_utc": "2026-12-15T15:39:36.5716192+00:00",
         "verification_log": "examples/#683 Stata/verification/openstat_20261215.json",
-        "blockers": [],
-        "notes": "The unchanged main do-file passed in OpenStat 0.1.0. This independent, unofficial Stata-style interpreter verified only the commands in the sample; StataCorp Stata remains untested. No GUI, popup, or .NET runtime was used.",
+        "blockers": [
+          "StataCorp Stata not run: the official runtime is proprietary and requires a license that is not available in this environment. The recorded OpenStat 0.1.0 run covered only the sample's commands in an experimental, unofficial interpreter and is kept as reference evidence only."
+        ],
+        "notes": "Reopened as pending on 2026-12-17. Corpus policy counts only a language's official or reference toolchain as verification. OpenStat 0.1.0 (independent, unofficial, experimental; Git commit 1efb719) ran the unchanged main do-file and the .doh companion and reported Hello, World! with exit code 0; that record stays in the evidence log but is not counted. StataCorp Stata remains untested.",
         "verified_artifact_sha256": {
           "examples/#683 Stata/hello.do": "0e70a3f1e00757f9ecc1ceb7469df8778b2d9dd28726624b7b2028eea427fc19"
         }

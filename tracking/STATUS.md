@@ -3,8 +3,8 @@
 | Coverage | Status |
 | --- | ---: |
 | Canonical entries with artifacts or drafts | 836 / 836 |
-| Entries with syntax verified for the main sample | 833 / 836 |
-| Entries with semantics verified for the main sample | 832 / 836 |
+| Entries with syntax verified for the main sample | 832 / 836 |
+| Entries with semantics verified for the main sample | 830 / 836 |
 | Language and extension pairs with files | 1749 / 1749 |
 | Distinct extensions with primary artifacts | 1489 / 1489 |
 | Pairs still missing an artifact | 0 |
@@ -37,7 +37,7 @@ New aliases are byte-identical copies of the corresponding sources. Other varian
 Formats that require native generation retain a documented blocker instead of an empty file or fabricated binary.
 Verification flags stay false until a real parser, compiler or consumer passes a recorded check.
 
-The READMEs list the commands. Toolchains, build outputs and caches stay outside the corpus. Logs preserve actual outputs, exit codes, timestamps and hashes; local path prefixes are normalized where noted. Stata #683 is verified only within OpenStat's independent subset; the official Stata runtime remains untested.
+The READMEs list the commands. Toolchains, build outputs and caches stay outside the corpus. Logs preserve actual outputs, exit codes, timestamps and hashes; local path prefixes are normalized where noted. Jai #330 and Stata #683 are pending: their only recorded runs used unofficial implementations (Jacket 0.46.1 and OpenStat 0.1.0), which since 2026-12-17 are kept as reference evidence and not counted.
 Text-mode capture may normalize CRLF to LF. Changes to verified sources require a new check.
 
 The original YAML reference retains SHA-256 `183243e30496ba53f5f8743b0e39c9f0e0bccc5a32639f7b541cc2285db0e043`.

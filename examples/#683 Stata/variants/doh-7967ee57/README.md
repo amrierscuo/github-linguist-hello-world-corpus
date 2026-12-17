@@ -14,7 +14,7 @@ python -m openstat --batch "<corpus>/examples/#683 Stata/variants/doh-7967ee57/m
 
 Expected result: Hello, World!.
 
-Status: syntax and behavior verified with OpenStat 0.1.0. The independent, unofficial Stata-style interpreter included `hello.doh` and reported `Hello, World!` with exit code 0. This does not verify StataCorp's official runtime or general Stata compatibility. See the [run evidence](../../verification/openstat_20261215.json).
+Status: syntax and behavior **pending**; StataCorp Stata has not run this file. Reference run only (not counted since 2026-12-17): OpenStat 0.1.0, an independent, unofficial Stata-style interpreter, included `hello.doh` and reported `Hello, World!` with exit code 0. This does not verify StataCorp's official runtime or general Stata compatibility. See the [run evidence](../../verification/openstat_20261215.json).
 
 OpenStat is not a drop-in replacement for Stata. No GUI, popup or .NET runtime was used.
 

@@ -18771,12 +18771,10 @@
       ],
       "creation_status": "existing",
       "artifact_created": true,
-      "syntax_verified": true,
-      "semantic_verified": true,
+      "syntax_verified": false,
+      "semantic_verified": false,
       "verification_log": "examples/#330 Jai/verification/native_20261215_jacket_main.json",
-      "verified_artifact_sha256": {
-        "examples/#330 Jai/hello.jai": "6cb94314acaebba406846ca0442f613b9909a0d98a1a6285949efeb6937819cd"
-      },
+      "verified_artifact_sha256": {},
       "based_on": null,
       "documentation": "examples/#330 Jai/README.md",
       "supporting_files": [],
@@ -18800,8 +18798,10 @@
           "url": "https://github.com/matteopolak/jacket/releases/tag/v0.46.1"
         }
       ],
-      "blockers": [],
-      "notes": "Verified with Jacket, an independent and unofficial Jai implementation. This does not claim verification with Thekla's official compiler."
+      "blockers": [
+        "Official Jai compiler not run: Thekla's Jai distribution is a closed beta and is not available in this environment. The recorded Jacket 0.46.1 run used an independent, unofficial implementation and is kept as reference evidence only."
+      ],
+      "notes": "Pending: only an unofficial Jacket 0.46.1 run is recorded; it is reference evidence, not verification."
     },
     {
       "language_ordinal": 331,
@@ -38599,13 +38599,10 @@
       ],
       "creation_status": "existing",
       "artifact_created": true,
-      "syntax_verified": true,
-      "semantic_verified": true,
+      "syntax_verified": false,
+      "semantic_verified": false,
       "verification_log": "examples/#683 Stata/verification/openstat_20261215.json",
-      "verified_artifact_sha256": {
-        "examples/#683 Stata/hello.do": "0e70a3f1e00757f9ecc1ceb7469df8778b2d9dd28726624b7b2028eea427fc19",
-        "examples/#683 Stata/variants/doh-7967ee57/main.do": "770da3c44f077c50c44f5072ae240072ad40bbb6931ceaa96e6d63eb3739e3ea"
-      },
+      "verified_artifact_sha256": {},
       "based_on": null,
       "documentation": "examples/#683 Stata/README.md",
       "supporting_files": [],
@@ -38615,8 +38612,10 @@
         "https://www.stata.com/manuals/pdisplay.pdf",
         "https://github.com/dgonzalezgonzalez/OpenStat/commit/1efb719f11e5a69b9dff3d5cb55e6260182ed95d"
       ],
-      "blockers": [],
-      "notes": "Verified by an independent, unofficial Stata-style interpreter. StataCorp Stata remains untested."
+      "blockers": [
+        "StataCorp Stata not run: the official runtime is proprietary and requires a license that is not available in this environment. The recorded OpenStat 0.1.0 run covered only the sample's commands in an experimental, unofficial interpreter and is kept as reference evidence only."
+      ],
+      "notes": "Pending: only an unofficial OpenStat 0.1.0 run is recorded; it is reference evidence, not verification."
     },
     {
       "language_ordinal": 683,
@@ -38653,12 +38652,10 @@
       ],
       "creation_status": "adapted",
       "artifact_created": true,
-      "syntax_verified": true,
-      "semantic_verified": true,
+      "syntax_verified": false,
+      "semantic_verified": false,
       "verification_log": "examples/#683 Stata/verification/openstat_20261215.json",
-      "verified_artifact_sha256": {
-        "examples/#683 Stata/variants/doh-7967ee57/hello.doh": "adcfa005f7988e3376d359203580340328de440e2b516e031c480f78cf7d3ca6"
-      },
+      "verified_artifact_sha256": {},
       "based_on": null,
       "documentation": "examples/#683 Stata/variants/doh-7967ee57/README.md",
       "supporting_files": [
@@ -38670,8 +38667,10 @@
         "https://www.stata.com/manuals/pdisplay.pdf",
         "https://github.com/dgonzalezgonzalez/OpenStat/commit/1efb719f11e5a69b9dff3d5cb55e6260182ed95d"
       ],
-      "blockers": [],
-      "notes": "The .doh file was included and executed by main.do in an independent, unofficial Stata-style interpreter. StataCorp Stata remains untested."
+      "blockers": [
+        "StataCorp Stata not run: the official runtime is proprietary and requires a license that is not available in this environment. The recorded OpenStat 0.1.0 run covered only the sample's commands in an experimental, unofficial interpreter and is kept as reference evidence only."
+      ],
+      "notes": "Pending: only an unofficial OpenStat 0.1.0 run is recorded; it is reference evidence, not verification."
     },
     {
       "language_ordinal": 683,

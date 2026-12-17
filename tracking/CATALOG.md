@@ -333,7 +333,7 @@ This table reports the main sample's status. Variant states are tracked separate
 | #327 | [JSONLD](../examples/%23327%20JSONLD/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
 | #328 | [JSONiq](../examples/%23328%20JSONiq/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
 | #329 | [Jac](../examples/%23329%20Jac/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
-| #330 | [Jai](../examples/%23330%20Jai/README.md) | Yes | Yes | Yes | 1/1 | Verified with the independent, unofficial Jacket 0.46.1 toolchain; official Jai compatibility remains untested. |
+| #330 | [Jai](../examples/%23330%20Jai/README.md) | Yes | Pending | Pending | 1/1 | Official Jai compiler (closed beta) not run; unofficial Jacket 0.46.1 run kept as reference only. |
 | #331 | [Janet](../examples/%23331%20Janet/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
 | #332 | [Jasmin](../examples/%23332%20Jasmin/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
 | #333 | [Java](../examples/%23333%20Java/README.md) | Yes | Yes | Yes | 3/3 | Evidence recorded |
@@ -686,7 +686,7 @@ This table reports the main sample's status. Variant states are tracked separate
 | #680 | [Stan](../examples/%23680%20Stan/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
 | #681 | [Standard ML](../examples/%23681%20Standard%20ML/README.md) | Yes | Yes | Yes | 4/4 | Evidence recorded |
 | #682 | [Starlark](../examples/%23682%20Starlark/README.md) | Yes | Yes | Yes | 2/2 | Evidence recorded |
-| #683 | [Stata](../examples/%23683%20Stata/README.md) | Yes | Yes | Yes | 7/7 | Main `.do` and included `.doh` verified with OpenStat 0.1.0; official Stata and remaining variants untested. |
+| #683 | [Stata](../examples/%23683%20Stata/README.md) | Yes | Pending | Pending | 7/7 | StataCorp Stata (licensed) not run; unofficial OpenStat 0.1.0 run kept as reference only. |
 | #684 | [StringTemplate](../examples/%23684%20StringTemplate/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
 | #685 | [Stylus](../examples/%23685%20Stylus/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
 | #686 | [SubRip Text](../examples/%23686%20SubRip%20Text/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
