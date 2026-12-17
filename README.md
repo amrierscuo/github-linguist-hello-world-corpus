@@ -28,7 +28,7 @@ Two main entries still need syntax verification, and four need semantic verifica
 
 | Entry | Check needed | Blocker |
 | --- | --- | --- |
-| #179 [EQ](examples/%23179%20EQ/README.md) | Identify the native Jkop EQ compiler and compile `Greeting.eq`. | The compiler and runtime have not been identified. |
+| #179 [EQ](examples/%23179%20EQ/README.md) | Identify the native Jkop EQ compiler and compile `Greeting.eq`. | The compiler is `eqc` from the Eqela EDK, which is no longer distributed. Author sources support the syntax form (documentary only). |
 | #253 [Glyph](examples/%23253%20Glyph/README.md) | Validate `hello.glf` with Pointwise and PWI_Glyph 2. | The Pointwise runtime is unavailable; a generic Tcl shell is not equivalent. |
 
 ### Semantic verification pending (4)
@@ -36,7 +36,7 @@ Two main entries still need syntax verification, and four need semantic verifica
 | Entry | Behavior to confirm | Blocker |
 | --- | --- | --- |
 | #119 [Clarion](examples/%23119%20Clarion/README.md) | Confirm the program exits naturally after the `Greeting` dialog closes. | Clarion2Java displayed the dialog, but the runner had to interrupt its session; native SoftVelocity Clarion remains untested. |
-| #179 [EQ](examples/%23179%20EQ/README.md) | Call `Greeting.value()` in the native EQ harness and confirm the exact string. | The Jkop EQ compiler/runtime is unidentified; syntax is pending too. |
+| #179 [EQ](examples/%23179%20EQ/README.md) | Call `Greeting.value()` in the native EQ harness and confirm the exact string. | `eqc` (Eqela EDK) is no longer distributed; syntax is pending too. |
 | #253 [Glyph](examples/%23253%20Glyph/README.md) | Load PWI_Glyph and observe `puts` print `Hello, World!`. | Pointwise/PWI_Glyph is unavailable; syntax is pending too. |
 | #465 [NetLinx](examples/%23465%20NetLinx/README.md) | Run the compiled program on an AMX controller and observe diagnostic0. | The official compiler accepted `hello.axs`; an AMX controller is needed for behavior. |
 
