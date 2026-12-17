@@ -5971,12 +5971,10 @@
       ],
       "creation_status": "existing",
       "artifact_created": true,
-      "syntax_verified": true,
+      "syntax_verified": false,
       "semantic_verified": false,
       "verification_log": "examples/#119 Clarion/verification/clarion2java_20261215.json",
-      "verified_artifact_sha256": {
-        "examples/#119 Clarion/hello.clw": "6213c4c543483a42642fb41cf3c08bb16177b046bad0bd9e8fa66f1d0e7cc133"
-      },
+      "verified_artifact_sha256": {},
       "based_on": null,
       "documentation": "examples/#119 Clarion/README.md",
       "supporting_files": [],
@@ -6001,9 +5999,9 @@
         }
       ],
       "blockers": [
-        "The expected dialog was observed, but natural process exit after dismissing it was not confirmed; the execution session was stopped by the runner."
+        "SoftVelocity Clarion not run: the native compiler is commercial and not available in this environment. The recorded Clarion2Java 1.5 run used an independent, third-party implementation and is kept as reference evidence only; in that run natural process exit after the dialog was also not confirmed."
       ],
-      "notes": "Syntax was accepted by Clarion2Java 1.5 (compiler 1.19), an independent third-party Clarion-to-Java implementation. The generated Java displayed the expected dialog; SoftVelocity Clarion was not tested. See the verification record for the bundled-jar mismatch, discarded example launch, exact hashes and scope limitation."
+      "notes": "Pending: only an unofficial Clarion2Java 1.5 run is recorded; it is reference evidence, not verification."
     },
     {
       "language_ordinal": 120,

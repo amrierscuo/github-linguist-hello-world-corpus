@@ -6800,12 +6800,12 @@
       "example": {
         "semantic_goal": "Show Hello, World! in a Clarion message window and terminate after it closes.",
         "validation_mode": "compile_and_observe_dialog",
-        "toolchain": "Clarion2Java 1.5 (third-party compiler/runtime; SoftVelocity Clarion not tested)",
+        "toolchain": "SoftVelocity Clarion for Windows (native compiler and runtime); Clarion2Java 1.5 was run as an unofficial reference only",
         "files": [
           "examples/#119 Clarion/hello.clw"
         ],
-        "build_command": "java -cp <Clarion2Java JARs> org.jclarion.clarion.compile.ClarionCompiler <source-dir> hello.clw <generated-dir>; then compile generated Java with javac 21.0.12.1.",
-        "run_or_check_command": "java -cp <generated-classes>;<Clarion2Java JARs> clarion.Main",
+        "build_command": "Build hello.clw as a Clarion PROGRAM in the SoftVelocity Clarion IDE or its command-line build.",
+        "run_or_check_command": "Run the built hello.exe, close the dialog with OK and confirm that the process exits.",
         "expected_result": "A Windows dialog with title Greeting, text Hello, World!, and an OK button; closing the dialog should end the program.",
         "sources": [
           {
@@ -6830,16 +6830,16 @@
         "implementation_status": "created",
         "existence_verified": true,
         "artifact_created": true,
-        "syntax_verified": true,
+        "syntax_verified": false,
         "semantic_verified": false,
-        "verification_status": "syntax_only",
+        "verification_status": "blocked",
         "verification_platform": "Windows 11 build 26300, AMD64; Microsoft OpenJDK 21.0.12.1",
         "verification_timestamp_utc": "2026-12-15T16:13:40.869103+00:00",
         "verification_log": "examples/#119 Clarion/verification/clarion2java_20261215.json",
         "blockers": [
-          "The expected dialog was observed, but natural process exit after dismissing it was not confirmed; the execution session was stopped by the runner."
+          "SoftVelocity Clarion not run: the native compiler is commercial and not available in this environment. The recorded Clarion2Java 1.5 run used an independent, third-party implementation and is kept as reference evidence only; in that run natural process exit after the dialog was also not confirmed."
         ],
-        "notes": "Syntax was accepted by Clarion2Java 1.5 (compiler 1.19), an independent third-party Clarion-to-Java implementation. The generated Java displayed the expected dialog; SoftVelocity Clarion was not tested. See the verification record for the bundled-jar mismatch, discarded example launch, exact hashes and scope limitation.",
+        "notes": "Reopened as pending for syntax on 2026-12-17. Corpus policy counts only a language's official or reference toolchain as verification. Clarion2Java 1.5 (compiler 1.19), an independent third-party implementation, accepted the unchanged sample and its generated Java displayed the expected Greeting dialog; that record stays in the evidence log but is not counted. SoftVelocity Clarion remains untested.",
         "verified_artifact_sha256": {
           "examples/#119 Clarion/hello.clw": "6213c4c543483a42642fb41cf3c08bb16177b046bad0bd9e8fa66f1d0e7cc133"
         }

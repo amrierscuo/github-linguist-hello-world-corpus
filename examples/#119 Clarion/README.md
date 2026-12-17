@@ -8,11 +8,15 @@ Canonical type: `programming`; GitHub Linguist `language_id`: `59`.
 
 [`hello.clw`](hello.clw) is the unchanged sample. Its Clarion directives and statements are indented because column one is reserved for labels.
 
-## Toolchain and verification
+## Status
+
+Syntax and behavior: **pending**. SoftVelocity Clarion, the native toolchain, has not built this sample. Since 2026-12-17 the corpus counts only a language's official or reference toolchain as verification, so the Clarion2Java run below is kept as reference evidence and is not counted.
+
+## Reference run with an unofficial implementation
 
 The recommended native toolchain is Clarion for Windows by SoftVelocity. It was not available for this check. The unchanged source was instead translated by **Clarion2Java 1.5** (compiler 1.19, runtime 1.53, system runtime 1.11), an independent third-party implementation. The generated Java compiled with Microsoft OpenJDK 21.0.12.1.
 
-The user-provided [dialog capture](verification/hello_dialog_user_capture.png) shows the expected title `Greeting`, text `Hello, World!`, and `OK` button. This verifies the displayed output through Clarion2Java, not compatibility with SoftVelocity Clarion. The Java run was still active when checked after the screenshot and was stopped by the runner, so natural process exit after dismissing the dialog remains unverified. Accordingly, syntax is verified and semantic verification remains pending.
+The user-provided [dialog capture](verification/hello_dialog_user_capture.png) shows the expected title `Greeting`, text `Hello, World!`, and `OK` button. This verifies the displayed output through Clarion2Java, not compatibility with SoftVelocity Clarion. The Java run was still active when checked after the screenshot and was stopped by the runner, so natural process exit after dismissing the dialog remains unverified. This reference run is not counted as syntax or semantic verification.
 
 The verification record includes the exact commands, tool versions, hashes, the discarded launch that selected a bundled sample instead of the generated class, and the initial manifest classpath failure. The downloaded LGPL-3.0 bundle and build products are not included in this repository.
 
@@ -31,4 +35,4 @@ A Windows dialog titled `Greeting` displays `Hello, World!` and an `OK` button. 
 
 | Extension | File | Status |
 | --- | --- | --- |
-| `.clw` | [`hello.clw`](hello.clw) | Syntax verified; semantics pending natural-exit confirmation |
+| `.clw` | [`hello.clw`](hello.clw) | Created; verification pending (unofficial Clarion2Java [reference run](verification/clarion2java_20261215.json) only) |

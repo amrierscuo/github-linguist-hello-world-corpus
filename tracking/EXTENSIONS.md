@@ -211,7 +211,7 @@ Copied aliases do not automatically inherit the original file's checks. Drafts a
 | #116 | [ChucK](../examples/%23116%20ChucK/README.md) | `.ck` | [hello.ck](../examples/%23116%20ChucK/hello.ck) | Yes | Yes | existing; Evidence recorded |
 | #117 | [Circom](../examples/%23117%20Circom/README.md) | `.circom` | [hello.circom](../examples/%23117%20Circom/hello.circom) | Yes | Yes | existing; Evidence recorded |
 | #118 | [Cirru](../examples/%23118%20Cirru/README.md) | `.cirru` | [hello.cirru](../examples/%23118%20Cirru/hello.cirru) | Yes | Yes | existing; Evidence recorded |
-| #119 | [Clarion](../examples/%23119%20Clarion/README.md) | `.clw` | [hello.clw](../examples/%23119%20Clarion/hello.clw) | Pending | Pending | existing; The specific toolchain has not run this sample; syntax and semantics still need verification. |
+| #119 | [Clarion](../examples/%23119%20Clarion/README.md) | `.clw` | [hello.clw](../examples/%23119%20Clarion/hello.clw) | Pending | Pending | existing; SoftVelocity Clarion not run; unofficial Clarion2Java 1.5 run kept as reference only. |
 | #120 | [Clarity](../examples/%23120%20Clarity/README.md) | `.clar` | [hello.clar](../examples/%23120%20Clarity/hello.clar) | Yes | Yes | existing; Evidence recorded |
 | #121 | [Classic ASP](../examples/%23121%20Classic%20ASP/README.md) | `.asp` | [hello.asp](../examples/%23121%20Classic%20ASP/hello.asp) | Yes | Yes | existing; Evidence recorded |
 | #122 | [Clean](../examples/%23122%20Clean/README.md) | `.icl` | [Hello.icl](../examples/%23122%20Clean/Hello.icl), [Consumer.icl](../examples/%23122%20Clean/variants/ext-dcl-2e64636c/Consumer.icl), [Greeting.icl](../examples/%23122%20Clean/variants/ext-dcl-2e64636c/Greeting.icl) | Pending | Pending | existing; Checks pending |

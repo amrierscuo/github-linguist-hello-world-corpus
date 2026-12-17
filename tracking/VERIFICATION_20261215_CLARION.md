@@ -14,3 +14,7 @@ Full commands, timestamps, hashes, limitations and discarded attempts are in the
 - The documented `java -jar` compiler command failed because the compiler manifest names `clarion-runtime-1.52.jar`, while this bundle contains runtime 1.53. Supplying the bundle's JARs explicitly on the classpath allowed the unchanged sample to compile.
 - One exploratory launch put the example JARs before the generated classes and opened the bundled Database Manager instead. That run was discarded. The accepted launch puts the generated classes first and the screenshot shows the expected `Greeting` dialog.
 - The canonical `.clw` file was not modified; its SHA-256 is `6213c4c543483a42642fb41cf3c08bb16177b046bad0bd9e8fa66f1d0e7cc133`.
+
+## Update on December 17, 2026
+
+This run is no longer counted as syntax verification. The corpus now counts only a language's official or reference toolchain, and Clarion2Java is an independent third-party implementation. #119 Clarion is pending for both syntax and behavior; the evidence record is kept as reference. The corpus has 831 main samples with verified syntax and 830 with verified behavior.

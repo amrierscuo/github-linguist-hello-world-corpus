@@ -17,17 +17,18 @@ The reference contains 563 programming, 71 markup, 184 data, and 18 prose entrie
 | Recorded coverage | Count |
 | --- | ---: |
 | Canonical entries with an artifact or draft | 836 / 836 |
-| Main samples with verified syntax | 832 / 836 |
+| Main samples with verified syntax | 831 / 836 |
 | Main samples with verified behavior | 830 / 836 |
 | Language and extension pairs with a file | 1749 / 1749 |
 | Dex names reported in GitHub language statistics ([observation](tracking/GITHUB_CURRENT.md), 2026-12-13) | 578 / 578 |
 
-Four main entries still need syntax verification, and six need semantic verification. An entry can appear in both tables when both stages remain incomplete.
+Five main entries still need syntax verification, and six need semantic verification. An entry can appear in both tables when both stages remain incomplete.
 
-### Syntax verification pending (4)
+### Syntax verification pending (5)
 
 | Entry | Check needed | Blocker |
 | --- | --- | --- |
+| #119 [Clarion](examples/%23119%20Clarion/README.md) | Build `hello.clw` with SoftVelocity Clarion. | The native compiler is commercial and unavailable. Only an unofficial Clarion2Java 1.5 run is recorded, kept as reference evidence. |
 | #179 [EQ](examples/%23179%20EQ/README.md) | Identify the native Jkop EQ compiler and compile `Greeting.eq`. | The compiler is `eqc` from the Eqela EDK, which is no longer distributed. Author sources support the syntax form (documentary only). |
 | #253 [Glyph](examples/%23253%20Glyph/README.md) | Validate `hello.glf` with Pointwise and PWI_Glyph 2. | The Pointwise runtime is unavailable; a generic Tcl shell is not equivalent. |
 | #330 [Jai](examples/%23330%20Jai/README.md) | Compile `hello.jai` with Thekla's official Jai compiler. | The official compiler is a closed beta. Only an unofficial Jacket 0.46.1 run is recorded, kept as reference evidence. |
@@ -37,7 +38,7 @@ Four main entries still need syntax verification, and six need semantic verifica
 
 | Entry | Behavior to confirm | Blocker |
 | --- | --- | --- |
-| #119 [Clarion](examples/%23119%20Clarion/README.md) | Confirm the program exits naturally after the `Greeting` dialog closes. | Clarion2Java displayed the dialog, but the runner had to interrupt its session; native SoftVelocity Clarion remains untested. |
+| #119 [Clarion](examples/%23119%20Clarion/README.md) | Confirm the program exits naturally after the `Greeting` dialog closes. | SoftVelocity Clarion unavailable; syntax is pending too. The unofficial Clarion2Java reference run showed the dialog but did not confirm natural exit. |
 | #179 [EQ](examples/%23179%20EQ/README.md) | Call `Greeting.value()` in the native EQ harness and confirm the exact string. | `eqc` (Eqela EDK) is no longer distributed; syntax is pending too. |
 | #253 [Glyph](examples/%23253%20Glyph/README.md) | Load PWI_Glyph and observe `puts` print `Hello, World!`. | Pointwise/PWI_Glyph is unavailable; syntax is pending too. |
 | #330 [Jai](examples/%23330%20Jai/README.md) | Run the officially compiled program and confirm `Hello, World!` plus newline. | Official compiler unavailable (closed beta); syntax is pending too. |
@@ -46,7 +47,7 @@ Four main entries still need syntax verification, and six need semantic verifica
 
 Every one of the 1749 language and extension pairs now has a file. Four of them are genuine third-party files used because the original tool cannot be obtained: VB6 `.Dsr`, Wolfram `.nbp`, and REALbasic `.rbres` and `.rbuistate`. Each variant folder documents the source and license.
 
-Policy change on **2026-12-17**: only a language's official or reference toolchain counts as verification. Jai and Stata were reopened as pending because their only recorded runs used independent, unofficial implementations (Jacket 0.46.1 and OpenStat 0.1.0). Those runs stay in the evidence logs as reference. Latest verification batch: **2026-12-15**. Clarion2Java accepted the unchanged Clarion source and displayed its expected dialog, but natural exit remains unverified; the native SoftVelocity toolchain was not tested. NetLinx behavior still needs a controller. The corpus now has 832 main examples with verified syntax and 830 with verified behavior. See the [Jai reference run](tracking/VERIFICATION_20261215_JAI.md), the [Stata reference run](tracking/VERIFICATION_20261215_STATA_OPENSTAT.md), the [Clarion check](tracking/VERIFICATION_20261215_CLARION.md), the [NetLinx check](tracking/VERIFICATION_20261213_NETLINX.md), and the [546-example checkpoint](tracking/VERIFICATION_20261105_TARGET546.md).
+Policy change on **2026-12-17**: only a language's official or reference toolchain counts as verification. Jai, Stata and Clarion syntax were reopened as pending because their only recorded runs used independent, unofficial implementations (Jacket 0.46.1, OpenStat 0.1.0 and Clarion2Java 1.5). Those runs stay in the evidence logs as reference. Latest verification batch: **2026-12-15**. NetLinx behavior still needs a controller. The corpus now has 831 main examples with verified syntax and 830 with verified behavior. See the [Jai reference run](tracking/VERIFICATION_20261215_JAI.md), the [Stata reference run](tracking/VERIFICATION_20261215_STATA_OPENSTAT.md), the [Clarion reference run](tracking/VERIFICATION_20261215_CLARION.md), the [NetLinx check](tracking/VERIFICATION_20261213_NETLINX.md), and the [546-example checkpoint](tracking/VERIFICATION_20261105_TARGET546.md).
 
 The [Verse example](examples/%23750%20Verse/README.md), previously closed by documentary evidence, now has a direct UEFN and Fortnite run. The [progress tracker](tracking/progress.json) records the resolved total.
 
