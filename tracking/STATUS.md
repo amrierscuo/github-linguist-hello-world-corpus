@@ -20,11 +20,12 @@ Extensions are not 836 additional languages, and verifying a language sample doe
 - JetBrains MPS: an adapted official JetBrains sample with a model, language and solution. MPS generation and execution are pending. The Apache-2.0 license is preserved.
 - Altium Designer: altiumts0.0.89 accepted four original ASCII files in a round trip with content assertions. Importing and reopening them in Altium and generating Gerber output remain pending.
 
-Four extension pairs use a third-party file instead of an original example:
+Three extension pairs use a third-party file instead of an original example:
 
 - Visual Basic 6.0 [`.Dsr`](../examples/%23756%20Visual%20Basic%206.0/variants/dsr-56141c9c/README.md) is a genuine Add-In designer from Apache OpenOffice, kept byte-identical under Apache-2.0, because no original `.Dsr` can be produced without the VB6 IDE. Its loading in VB6 is pending.
-- Wolfram Language [`.nbp`](../examples/%23775%20Wolfram%20Language/variants/nbp-033a34e8/README.md) is a genuine Player notebook by Jason Gross under MIT, because Wolfram Engine 15.0 exports `.nbp` only as a plain `.nb` without the Player signature. Wolfram Engine parsed it; opening it in Wolfram Player is pending.
 - REALbasic [`.rbres`](../examples/%23587%20REALbasic/variants/rbres-d3a6499f/README.md) and [`.rbuistate`](../examples/%23587%20REALbasic/variants/rbuistate-7b025da0/README.md) come from the ParseSocket project by Derk Jochems under MIT, because Real Studio needs a license that is no longer sold. Loading them in Real Studio is pending.
+
+Wolfram Language [`.nbp`](../examples/%23775%20Wolfram%20Language/variants/nbp-033a34e8/README.md) used a third-party Player notebook until 2026-12-17. It is now a minimal, unsigned Hello World notebook, because a signed Player notebook can no longer be produced; its checks are pending.
 
 ## Browse the records
 

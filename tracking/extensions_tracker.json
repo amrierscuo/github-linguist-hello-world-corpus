@@ -43258,34 +43258,29 @@
       "language_name": "Wolfram Language",
       "extension": ".nbp",
       "files": [
-        "examples/#775 Wolfram Language/variants/nbp-033a34e8/PrincipleOfLeastAction.nbp"
+        "examples/#775 Wolfram Language/variants/nbp-033a34e8/hello.nbp"
       ],
-      "creation_status": "upstream_project",
+      "creation_status": "alias",
       "artifact_created": true,
-      "syntax_verified": true,
+      "syntax_verified": false,
       "semantic_verified": false,
-      "verification_log": "examples/#775 Wolfram Language/variants/nbp-033a34e8/verification/native.json",
-      "verified_artifact_sha256": {
-        "examples/#775 Wolfram Language/variants/nbp-033a34e8/PrincipleOfLeastAction.nbp": "48ca5a1e37e7da95c59d1a846a0a6b9a9422771c89878c53d12916eb68505a48"
-      },
-      "based_on": null,
+      "verification_log": null,
+      "verified_artifact_sha256": {},
+      "based_on": "examples/#775 Wolfram Language/variants/nb-af372417/hello.nb",
       "documentation": "examples/#775 Wolfram Language/variants/nbp-033a34e8/README.md",
       "supporting_files": [
-        "examples/#775 Wolfram Language/variants/nbp-033a34e8/verify_nbp.wls",
-        "examples/#775 Wolfram Language/variants/nbp-033a34e8/LICENSE-JasonGross-MIT.txt",
-        "examples/#775 Wolfram Language/variants/nbp-033a34e8/source_provenance.json"
+        "examples/#775 Wolfram Language/variants/nbp-033a34e8/verify_nbp.wls"
       ],
-      "validation_command": "wolframscript -file verify_nbp.wls PrincipleOfLeastAction.nbp (Import as NB, count cells, check the NotebookSignature line)",
-      "expected_result": "Notebook expression, 163 styled cells, title The Principle of Least Action, Player notebook signature present",
+      "validation_command": "wolframscript -file verify_nbp.wls hello.nbp (Import as NB, read the Text cell, check for the NotebookSignature line)",
+      "expected_result": "Notebook expression whose Text cell reads Hello, World!; no Player signature (unsigned)",
       "sources": [
-        "https://github.com/JasonGross/principle-of-least-action",
         "https://reference.wolfram.com/language/guide/ListingOfAllFormats.html",
         "https://reference.wolfram.com/language/ref/format/NB.html"
       ],
       "blockers": [
-        "Not opened in Wolfram Player and the Player signature was not validated; Wolfram Engine has no NBP export format."
+        "A genuine Player notebook needs a Wolfram NotebookSignature, which only Wolfram's discontinued Player publishing tools could add; Wolfram Engine has no NBP export format. This minimal Hello World notebook is unsigned and has not been checked with Wolfram Engine or opened in Wolfram Player."
       ],
-      "notes": "Genuine Mathematica 7 Player notebook by Jason Gross (MIT), byte-identical, renamed without spaces. Documented exception to the original-example rule: Wolfram Engine 15.0 exports .nbp only as a plain .nb without the NotebookSignature."
+      "notes": "Minimal Hello World notebook (same content as the .nb variant) stored with the .nbp extension. On 2026-12-17 it replaced the third-party Player notebook by Jason Gross (232 KB, not a Hello World); the former file stays in the Git history and its Wolfram Engine record in verification/native.json."
     },
     {
       "language_ordinal": 775,
