@@ -10,7 +10,9 @@ ae205eec7d6d2b409da9b815763e3f756c8634218329d9ec21555a889bae31e9  docs/LICENSING
 e5c434e69a2d343fbb01248df059d0103197bb714c25df1af21f028d654780a7  docs/evidence/glyph-pointwise/1-launch.png
 a0246ec215e7dd14fd821d47746dc6a50cae2f629365ba08b1a2d188a337bd3d  docs/evidence/glyph-pointwise/2-choose-pointwise.png
 22ffc034070855778896df4a259c3e931367097f2332967522e756217ae6586a  docs/evidence/glyph-pointwise/3-blank-after-click.png
-148ef55aca295b32644e115548939df5d285bc26f24bcfcee538ac6634aacf60  docs/evidence/glyph-pointwise/README.md
+645ac4d2adc3d10135fbb795fdd1cf44fa0e4923ae6a7768f2a2c8ec1bf321a1  docs/evidence/glyph-pointwise/4-fidelity-cfd-blank.png
+8a82a727270f3580cf234fa70f335c2676ff80ade5062f06e568b0135731be71  docs/evidence/glyph-pointwise/5-file-manager-blank.png
+6cd91d238b9b852821959ad6a68f173c56413d3c34f4b91ba5baa90b5e3b4a9f  docs/evidence/glyph-pointwise/README.md
 40f1e104595e83bade732883c02a2efc982093e23f3e19bd7476cf0c21ac2eb9  examples/#001 1C Enterprise/README.md
 f3053f60f7efff41871593a995c39b6eff624af2df2a1858c071b90aff39dc5e  examples/#001 1C Enterprise/hello.os
 72b492b673981fbc12993e926461283137c5c4c66386dffb25a23bc48e319b7b  examples/#001 1C Enterprise/variants/ext-bsl-2e62736c/README.md

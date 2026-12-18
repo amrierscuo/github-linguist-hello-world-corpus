@@ -22,6 +22,17 @@ Personal account details were cropped out or masked.
 
    ![Blank page after the click, with the single request](3-blank-after-click.png)
 
-No Pointwise session started, so `hello.glf` could not be run. A request to the Cadence
+4. On 2026-12-18 the same response body came back, and the other apps in the chooser fail
+   the same way: Fidelity CFD (`appid=fidelity`) and even File Manager (`appid=explorer`)
+   leave a blank page with the response
+   `{"status":"ERROR","statusCode":"500","message":"Inside /applink/url,Error received from util.generateAppStreamLink with error Unable to allocate remote resource. Try again."}`.
+   The attempts were made at about 11:00 UTC, off-peak for the US region. No OnCloud app
+   can be started from this subscription, so the problem is not specific to Pointwise.
+
+   ![Fidelity CFD also stays blank](4-fidelity-cfd-blank.png)
+
+   ![File Manager also stays blank](5-file-manager-blank.png)
+
+No OnCloud session started, so `hello.glf` could not be run. A request to the Cadence
 University Program has had no reply as of 2026-12-18. Progress is tracked in
 [issue 3](https://github.com/amrierscuo/github-linguist-hello-world-corpus/issues/3).
