@@ -1,10 +1,10 @@
 # #707 Talon
 
-## Verification status
+## Verified on December 18, 2026 with Talon 1.0.0
 
-Syntax and behavior: **pending**. Talon Voice, the official toolchain, has not run this sample. Since 2026-12-17 the corpus counts only a language's official or reference toolchain as verification. The a community tree-sitter grammar with a probe run recorded below used an independent, unofficial implementation, so it is kept as reference evidence and is not counted (reopened on 2026-12-18).
+Talon 1.0.0 loaded the unchanged `hello.talon` from its user folder on Windows 11, with its Conformer D2 speech engine. It came from the official Windows installer on talonvoice.com, which installed version 0.4.0; that version updated itself to 1.0.0 at its first start. In Talon's REPL, `sim("hello world")` reported that the phrase matches the `hello world` rule in `user\hello.talon`. `mimic("hello world")`, which hands the words to Talon as if they had been spoken, then made Talon type Hello, World! into a focused text box ([screenshot](verification/native_20261218_talon.png)). No microphone was used. [Evidence](verification/native_20261218_talon.json).
 
-## Reference run on November 19, 2026 (unofficial, not counted)
+## Earlier run on November 19, 2026 (community tree-sitter grammar, unofficial, superseded)
 
 The compatible grammar resolved the exact spoken phrase binding to the insert action and decoded its string argument. The test exercises the file’s command mapping headlessly.
 
@@ -53,6 +53,6 @@ Verification of the main sample and each variant is recorded separately.
 
 | Extension | File / status |
 | --- | --- |
-| `.talon` | [hello.talon](hello.talon) created; verification pending (unofficial reference run only) |
+| `.talon` | [hello.talon](hello.talon) Syntax and behavior verified |
 
 </details>

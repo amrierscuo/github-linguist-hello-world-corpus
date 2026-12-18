@@ -2,7 +2,7 @@
 
 Since 2026-12-17 the corpus counts only a language's official or reference toolchain as verification. That rule had been applied only to Jai, Stata and Clarion. This audit read the recorded toolchain and evidence log of every verified main sample and applied the rule to all of them.
 
-Main samples after the audit: **776 / 836** with verified syntax (was 831) and **773 / 836** with verified behavior (was 830). After the [second pass](#second-pass-later-on-2026-12-18): **787 / 836** and **777 / 836**.
+Main samples after the audit: **776 / 836** with verified syntax (was 831) and **773 / 836** with verified behavior (was 830). After the [second pass](#second-pass-later-on-2026-12-18): **788 / 836** and **778 / 836**.
 
 ## How to tell what ran a sample
 
@@ -56,7 +56,7 @@ The only recorded run used an independent, unofficial implementation. It stays i
 | #696 [TI Program](../examples/%23696%20TI%20Program/README.md) | TI's calculators or official TI software | ti842py |
 | #699 [TMDL](../examples/%23699%20TMDL/README.md) (verified on 2026-12-18; see the [second pass](#second-pass-later-on-2026-12-18)) | Power BI Desktop or Analysis Services | sidemantic 0.13.1 with DuckDB |
 | #702 [TSQL](../examples/%23702%20TSQL/README.md) | Microsoft SQL Server | AlaSQL 4.23.1 |
-| #707 [Talon](../examples/%23707%20Talon/README.md) | Talon Voice | A community tree-sitter grammar with a probe |
+| #707 [Talon](../examples/%23707%20Talon/README.md) (verified on 2026-12-18; see the [second pass](#second-pass-later-on-2026-12-18)) | Talon Voice | A community tree-sitter grammar with a probe |
 | #734 [Unity3D Asset](../examples/%23734%20Unity3D%20Asset/README.md) | The Unity Editor | UnityParser 1.0.0 |
 | #741 [VBA](../examples/%23741%20VBA/README.md) (verified on 2026-12-18; see the [second pass](#second-pass-later-on-2026-12-18)) | Microsoft Office VBA | VBScript (cscript.exe) with a Debug fixture |
 | #756 [Visual Basic 6.0](../examples/%23756%20Visual%20Basic%206.0/README.md) | Microsoft Visual Basic 6.0 | VB6 Studio Web 0.6.0 |
@@ -88,9 +88,9 @@ The only recorded run used an independent, unofficial implementation. It stays i
 
 A second pass ran the official tools that can be obtained for free on Windows, and applied the rule to the entries the first pass had left as doubtful. Each run below used the unchanged main sample; its evidence log records the tool version, the commands, the output and the SHA-256 of the checked files. Variants were not part of these runs.
 
-Main samples after the second pass: **787 / 836** with verified syntax and **777 / 836** with verified behavior.
+Main samples after the second pass: **788 / 836** with verified syntax and **778 / 836** with verified behavior.
 
-### Verified with the official toolchain (22)
+### Verified with the official toolchain (23)
 
 | Entry | Official toolchain run | Result | Superseded run |
 | --- | --- | --- | --- |
@@ -112,6 +112,7 @@ Main samples after the second pass: **787 / 836** with verified syntax and **777
 | #676 [SourcePawn](../examples/%23676%20SourcePawn/README.md) | SourceMod 1.12.0.7265 with Metamod:Source 1.12 on a Half-Life 2: Deathmatch dedicated server | Plugin printed Hello, World! on the server console | pysmx compatible VM |
 | #699 [TMDL](../examples/%23699%20TMDL/README.md) | Power BI Desktop 2.161.851.0 (Analysis Services engine 17.0.103.16); syntax with Microsoft's Tabular Object Model 19.84.1 | EVALUATE ROW("Hello", Greeting[Hello]) returned Hello, World!; Validate() reported no errors | sidemantic 0.13.1 with DuckDB |
 | #702 [TSQL](../examples/%23702%20TSQL/README.md) | Microsoft SQL Server 2022 LocalDB 16.0.1000.6 | One row, greeting = Hello, World! | AlaSQL 4.23.1 |
+| #707 [Talon](../examples/%23707%20Talon/README.md) | Talon 1.0.0 with its Conformer D2 speech engine | mimic("hello world") typed Hello, World! into a text box | A community tree-sitter grammar with a probe |
 | #741 [VBA](../examples/%23741%20VBA/README.md) | Microsoft Excel for Microsoft 365 16.0.20625.20232, VBA 7.1 editor | HelloWorld printed Hello, World! in the Immediate window | VBScript (cscript.exe) with a Debug fixture |
 | #773 [Windows Registry Entries](../examples/%23773%20Windows%20Registry%20Entries/README.md) | Windows reg.exe 10.0.26100.8457 | reg query returned REG_SZ Hello, World! | reged from chntpw |
 | #821 [mIRC Script](../examples/%23821%20mIRC%20Script/README.md) | mIRC 7.86 (evaluation copy, portable mode) | /hello wrote Hello, World! to the Status window | Mirage 0.1.1 |

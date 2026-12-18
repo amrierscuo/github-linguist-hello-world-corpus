@@ -41523,33 +41523,34 @@
       "example": {
         "semantic_goal": "Inserire Hello, World! quando Talon riconosce il comando hello world.",
         "validation_mode": "native_talon_action",
-        "toolchain": "Talon Voice (official toolchain, not yet run); a community tree-sitter grammar with a probe was run as an unofficial reference only",
+        "toolchain": "Talon 1.0.0 (Talon Voice, LLC) with its Conformer D2 speech engine, on Windows 11",
         "files": [
           "examples/#707 Talon/README.md",
           "examples/#707 Talon/hello.talon",
-          "examples/#707 Talon/verification/native_20261119_wave800_main.json"
+          "examples/#707 Talon/verification/native_20261119_wave800_main.json",
+          "examples/#707 Talon/verification/native_20261218_talon.json",
+          "examples/#707 Talon/verification/native_20261218_talon.png"
         ],
         "build_command": null,
-        "run_or_check_command": "Check the unchanged sample with Talon Voice and confirm the expected result.",
-        "expected_result": "Testo inserito Hello, World!.",
+        "run_or_check_command": "Copy hello.talon into Talon's user folder and start Talon; with a text box focused, run sim(\"hello world\"); mimic(\"hello world\") in Talon's REPL.",
+        "expected_result": "Talon matches the phrase hello world to the rule in hello.talon and inserts Hello, World! into the focused window.",
         "sources": [
-          "https://talonvoice.com/docs/"
+          "https://talonvoice.com/docs/",
+          "https://talonvoice.com/"
         ]
       },
       "tracking": {
         "implementation_status": "created",
         "existence_verified": true,
         "artifact_created": true,
-        "syntax_verified": false,
-        "semantic_verified": false,
-        "verification_status": "blocked",
-        "verification_platform": "Linux-6.6.87.2-microsoft-standard-WSL2-x86_64-with-glibc2.39",
-        "verification_timestamp_utc": "2026-11-19T13:55:26.140157+00:00",
-        "verification_log": "examples/#707 Talon/verification/native_20261119_wave800_main.json",
-        "blockers": [
-          "Talon Voice not run. The recorded a community tree-sitter grammar with a probe run used an independent, unofficial implementation and is kept as reference evidence only."
-        ],
-        "notes": "Reopened as pending on 2026-12-18 by the toolchain audit. Corpus policy counts only a language's official or reference toolchain as verification. The a community tree-sitter grammar with a probe run stays in the evidence log as reference but is not counted. Talon Voice remains untested.",
+        "syntax_verified": true,
+        "semantic_verified": true,
+        "verification_status": "verified",
+        "verification_platform": "Microsoft Windows 11 Home 10.0.26300 x64 (native)",
+        "verification_timestamp_utc": "2026-12-18T20:04:16Z",
+        "verification_log": "examples/#707 Talon/verification/native_20261218_talon.json",
+        "blockers": [],
+        "notes": "Verified on 2026-12-18 with Talon 1.0.0 and its Conformer D2 speech engine: Talon loaded the unchanged hello.talon from its user folder, sim(\"hello world\") in Talon's REPL reported the matching rule, and mimic(\"hello world\") made Talon type Hello, World! into a focused text box. The earlier run with a community tree-sitter grammar (2026-11-19) stays as reference.",
         "verified_artifact_sha256": {
           "examples/#707 Talon/hello.talon": "ae24d25a5cda3a0ec068a5c8f5003ce5272c68ecea718835f48a7e27e80956b1"
         }

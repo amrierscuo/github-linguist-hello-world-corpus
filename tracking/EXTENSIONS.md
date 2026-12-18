@@ -1404,7 +1404,7 @@ Copied aliases do not automatically inherit the original file's checks. Drafts a
 | #704 | [TSX](../examples/%23704%20TSX/README.md) | `.tsx` | [hello.tsx](../examples/%23704%20TSX/hello.tsx) | Yes | Yes | existing; Evidence recorded |
 | #705 | [TXL](../examples/%23705%20TXL/README.md) | `.txl` | [hello.txl](../examples/%23705%20TXL/hello.txl) | Yes | Yes | existing; Evidence recorded |
 | #706 | [Tact](../examples/%23706%20Tact/README.md) | `.tact` | [hello.tact](../examples/%23706%20Tact/hello.tact) | Yes | Yes | existing; Evidence recorded |
-| #707 | [Talon](../examples/%23707%20Talon/README.md) | `.talon` | [hello.talon](../examples/%23707%20Talon/hello.talon) | Pending | Pending | existing; Talon Voice not run; unofficial a community tree-sitter grammar with a probe run kept as reference only. |
+| #707 | [Talon](../examples/%23707%20Talon/README.md) | `.talon` | [hello.talon](../examples/%23707%20Talon/hello.talon) | Yes | Yes | existing; Evidence recorded |
 | #708 | [Tape](../examples/%23708%20Tape/README.md) | `.tape` | [hello.tape](../examples/%23708%20Tape/hello.tape) | Yes | Yes | existing; Evidence recorded |
 | #709 | [Tcl](../examples/%23709%20Tcl/README.md) | `.tcl` | [hello.tcl](../examples/%23709%20Tcl/hello.tcl), [main.tcl](../examples/%23709%20Tcl/variants/tm-cb765f5d/main.tcl) | Pending | Pending | existing; Checks pending |
 | #709 | [Tcl](../examples/%23709%20Tcl/README.md) | `.adp` | [hello.adp](../examples/%23709%20Tcl/variants/adp-fdf7bf5a/hello.adp) | Pending | Pending | adapted; The original parser, compiler or host has not yet checked this variant. |

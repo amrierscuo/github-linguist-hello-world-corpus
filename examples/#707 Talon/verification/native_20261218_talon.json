@@ -1,0 +1,62 @@
+{
+  "schema_version": 1,
+  "ordinal": 707,
+  "language": "Talon",
+  "timestamp_utc": "2026-12-18T20:04:16Z",
+  "platform": "Microsoft Windows 11 Home 10.0.26300 x64, standard user session; Talon was installed machine-wide for this run",
+  "scope": "Main sample hello.talon loaded unchanged by Talon from its user folder; the phrase hello world was given to Talon with mimic() from Talon's own REPL. No microphone was used.",
+  "toolchain": "Talon 1.0.0 (Talon Voice, LLC) with its speech engine Conformer D2 (2026-05-27)",
+  "toolchain_detail": {
+    "package": "talon-windows.exe, Authenticode Valid, signer Talon Voice, LLC",
+    "package_url": "https://talonvoice.com/dl/latest/talon-windows.exe",
+    "package_bytes": 35579608,
+    "package_sha256": "a53de39111d2b7182b924920994c216dd55dc1e62048a3802b7918efd6fac5ae",
+    "install_command": "talon-windows.exe /S",
+    "install_exit_code": 0,
+    "installed_version": "0.4.0",
+    "update": "At its first start, after its license was accepted, Talon 0.4.0 downloaded its 1.0.0 update (625 MB, shown in its Talon Update window) and installed it into the program folder. Talon 1.0.0 then started and showed its license again, which was accepted. The speech engine came with the update; no separate engine download was made.",
+    "talon_exe": {
+      "version_in_talon_log": "Talon Version: 1.0.0",
+      "sha256": "079535f438dbdf7d03022f402a69e62efefc1a18b8a978d096dde196b0273211",
+      "signature": "Valid, Talon Voice, LLC"
+    },
+    "talon_log_lines": [
+      "init: Talon Version: 1.0.0",
+      "init: [+] user\\hello.talon",
+      "speech_system: (SpeechSystem) Activating speech engine: W2lEngine(Conformer D2 (2026-05-27))",
+      "microphone: System Default chosen, but no microphones found",
+      "init: free-threaded: True"
+    ],
+    "repl": "<talon home>\\venv\\3.14\\Scripts\\repl.bat, the REPL that Talon creates in its home folder"
+  },
+  "procedure": "hello.talon was copied byte-identical to <talon home>\\user\\hello.talon, Talon's user folder, and Talon was started from a standard user session; talon.log lists user\\hello.talon among the loaded user modules. A harness window (Windows Forms, one text box) took the keyboard focus, and Talon's REPL then received one line with stdin redirected from a file. sim() prints the rule that matches a phrase; mimic() hands the words to Talon as if they had been spoken, so the matching command runs. After a few seconds the harness window saved the text box's content and a picture of itself, and closed.",
+  "repl_input": "sim(\"hello world\"); mimic(\"hello world\"); import time; time.sleep(2); print(\"repl done\")",
+  "cases": [
+    {
+      "extension": ".talon",
+      "folder": ".",
+      "files": [
+        "hello.talon"
+      ],
+      "sha256": {
+        "hello.talon": "ae24d25a5cda3a0ec068a5c8f5003ce5272c68ecea718835f48a7e27e80956b1"
+      },
+      "command": "mimic(\"hello world\")",
+      "repl_exit_code": 0,
+      "repl_output_lines": [
+        "[1] \"hello world\"",
+        "   path: user\\hello.talon",
+        "   rule: \"hello world\"",
+        "repl done"
+      ],
+      "text_box_text": "Hello, World!",
+      "text_box_utf8_hex": "48656c6c6f2c20576f726c6421",
+      "screenshot": "native_20261218_talon.png",
+      "screenshot_sha256": "e65522a8b42bda29cb2cd579a2024bc36dfa8ecb2492896440bc993db5b8608a",
+      "expected": "Talon matches the phrase hello world to the rule in hello.talon, and its insert action types Hello, World! into the focused window",
+      "match": true
+    }
+  ],
+  "notes": "The REPL writes its output to stderr; the lines above are that output. An attempt with Talon 0.4.0, made while the update was downloading, left the text box empty. The next attempt typed ello, World!: the harness window had been left in menu mode by the Alt key it pressed to take the focus, and that swallowed the first key. The harness then pressed Escape after taking the focus, and the run recorded here typed the full text.",
+  "path_normalization": "Talon's home folder (%APPDATA%\\Talon) is shown as <talon home>."
+}

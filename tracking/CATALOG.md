@@ -710,7 +710,7 @@ This table reports the main sample's status. Variant states are tracked separate
 | #704 | [TSX](../examples/%23704%20TSX/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
 | #705 | [TXL](../examples/%23705%20TXL/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
 | #706 | [Tact](../examples/%23706%20Tact/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
-| #707 | [Talon](../examples/%23707%20Talon/README.md) | Yes | Pending | Pending | 1/1 | Talon Voice not run; unofficial a community tree-sitter grammar with a probe run kept as reference only. |
+| #707 | [Talon](../examples/%23707%20Talon/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
 | #708 | [Tape](../examples/%23708%20Tape/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
 | #709 | [Tcl](../examples/%23709%20Tcl/README.md) | Yes | Yes | Yes | 6/6 | Evidence recorded |
 | #710 | [Tcsh](../examples/%23710%20Tcsh/README.md) | Yes | Yes | Yes | 2/2 | Evidence recorded |

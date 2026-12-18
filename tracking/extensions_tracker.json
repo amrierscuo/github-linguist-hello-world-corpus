@@ -39568,22 +39568,23 @@
       ],
       "creation_status": "existing",
       "artifact_created": true,
-      "syntax_verified": false,
-      "semantic_verified": false,
-      "verification_log": "examples/#707 Talon/verification/native_20261119_wave800_main.json",
-      "verified_artifact_sha256": {},
+      "syntax_verified": true,
+      "semantic_verified": true,
+      "verification_log": "examples/#707 Talon/verification/native_20261218_talon.json",
+      "verified_artifact_sha256": {
+        "examples/#707 Talon/hello.talon": "ae24d25a5cda3a0ec068a5c8f5003ce5272c68ecea718835f48a7e27e80956b1"
+      },
       "based_on": null,
       "documentation": "examples/#707 Talon/README.md",
       "supporting_files": [],
-      "validation_command": "Talon: caricare hello.talon nel profilo di prova e pronunciare hello world",
-      "expected_result": "Testo inserito Hello, World!.",
+      "validation_command": "Talon 1.0.0: hello.talon in Talon's user folder; with a text box focused, sim(\"hello world\"); mimic(\"hello world\") in Talon's REPL",
+      "expected_result": "Talon matches the phrase hello world to the rule in hello.talon and inserts Hello, World! into the focused window.",
       "sources": [
-        "https://talonvoice.com/docs/"
+        "https://talonvoice.com/docs/",
+        "https://talonvoice.com/"
       ],
-      "blockers": [
-        "Talon Voice not run. Only an unofficial a community tree-sitter grammar with a probe run is recorded; it is reference evidence, not verification."
-      ],
-      "notes": "Pending: only an unofficial a community tree-sitter grammar with a probe run is recorded; it is reference evidence, not verification."
+      "blockers": [],
+      "notes": "Talon 1.0.0 with its Conformer D2 speech engine: sim matched the rule in the unchanged hello.talon, and mimic(\"hello world\") typed Hello, World! into a focused text box."
     },
     {
       "language_ordinal": 708,
