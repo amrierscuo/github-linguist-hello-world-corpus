@@ -1,0 +1,72 @@
+{
+  "schema_version": 1,
+  "ordinal": 365,
+  "language": "Kusto",
+  "timestamp_utc": "2026-12-18T20:28:47Z",
+  "platform": "GitHub-hosted runner, image ubuntu-24.04 version 20261129.29.1 (Ubuntu 24.04.5 LTS, x86_64)",
+  "scope": "Main sample hello.kql run unchanged with its official toolchain in a manually started GitHub Actions job.",
+  "toolchain": "Azure Data Explorer Kusto emulator for Linux (kustainer-linux), engine BuildVersion 1.0.9848.8634",
+  "toolchain_detail": {
+    "image": "mcr.microsoft.com/azuredataexplorer/kustainer-linux@sha256:0d7d506f2297f20f4108837bb39c04c4faf49bc040de2e4ac6ffe71fc60dc85d",
+    "license": "Microsoft's emulator EULA, accepted for this run with ACCEPT_EULA=Y",
+    "show_version": {
+      "BuildVersion": "1.0.9848.8634",
+      "BuildTime": "2026-12-18T04:47:48Z",
+      "ServiceType": "Engine",
+      "ProductVersion": "2026.12.18.0439-2650-54ccfb2-master",
+      "ServiceOffering": ""
+    }
+  },
+  "ci": {
+    "workflow": ".github/workflows/verify-official.yml",
+    "workflow_commit": "6ffed7e998af8ea886a10fadb1205c8193b5e4bd",
+    "run_url": "https://github.com/amrierscuo/github-linguist-hello-world-corpus/actions/runs/50381851932",
+    "job_url": "https://github.com/amrierscuo/github-linguist-hello-world-corpus/actions/runs/50381851932/job/155436492816",
+    "artifact": "kusto",
+    "retention": "GitHub keeps a run's log and artifacts for a limited time (90 days by default); this file keeps the output that the verification rests on."
+  },
+  "procedure": "The job started the emulator container, waited until .show version answered on /v1/rest/mgmt, and sent the unchanged contents of hello.kql to /v1/rest/query on the database NetDefaultDB.",
+  "cases": [
+    {
+      "extension": ".kql",
+      "folder": ".",
+      "files": [
+        "hello.kql"
+      ],
+      "sha256": {
+        "hello.kql": "70a3f13183759f7b0b96a2d2ef87da52e07baa0cfadc89a08880c41a92a66b01"
+      },
+      "commands": [
+        "docker run -d --name kusto -e ACCEPT_EULA=Y -m 4G -p 8080:8080 mcr.microsoft.com/azuredataexplorer/kustainer-linux:latest",
+        "curl -X POST -H 'Content-Type: application/json' --data-binary @request.json http://localhost:8080/v1/rest/query"
+      ],
+      "request": {
+        "db": "NetDefaultDB",
+        "csl": "print greeting = strcat(\"Hello, \", \"World!\")\n"
+      },
+      "result_table": {
+        "columns": [
+          {
+            "name": "greeting",
+            "type": "string"
+          }
+        ],
+        "rows": [
+          [
+            "Hello, World!"
+          ]
+        ]
+      },
+      "query_status": {
+        "SeverityName": "Info",
+        "StatusCode": 0,
+        "StatusDescription": "Query completed successfully"
+      },
+      "expected": "The query returns one row with the string column greeting = Hello, World!.",
+      "result": "verified"
+    }
+  ],
+  "syntax_verified": true,
+  "semantic_verified": true,
+  "notes": "Syntax was checked earlier with Microsoft's Kusto.Language parser 12.4.1; see verification/toolchain.json."
+}

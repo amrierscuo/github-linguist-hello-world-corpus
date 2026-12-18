@@ -1,10 +1,10 @@
 # #669 Smali
 
-## Verification status
+## Verified on December 18, 2026 with smali 2.5.2 and the Android Runtime of Android 14
 
-Syntax: **verified** with smali 2.5.2 ([evidence](verification/native_20261118_main.json)). Behavior: **pending**: the Android Runtime (ART), the official runtime, has not run this sample. Since 2026-12-17 the corpus counts only a language's official or reference toolchain as verification. The behavior check recorded below used dex2jar 2.4 on a JVM, which is not the official runtime, so it is kept as reference evidence and is not counted (reopened on 2026-12-18).
+smali 2.5.2 assembled the unchanged `Hello.smali` into `hello.dex` on a GitHub-hosted Ubuntu 24.04 runner. The Android Runtime (ART) of Android 14 (API 34, `google_apis` x86_64 system image, build UE1A.230829.050) in the official Android Emulator 37.3.10.0 then ran it with `dalvikvm -cp /data/local/tmp/hello.dex Hello`, which printed Hello, World! and a newline. [Workflow run](https://github.com/amrierscuo/github-linguist-hello-world-corpus/actions/runs/50381851932) from [verify-official.yml](../../.github/workflows/verify-official.yml). [Evidence](verification/native_20261218_art.json).
 
-## Run on November 18, 2026 (syntax counted; behavior check unofficial, not counted)
+## Earlier run on November 18, 2026 (smali 2.5.2 syntax check; dex2jar behavior check, unofficial; superseded)
 
 Smali compiled the unchanged input into DEX. dex2jar translated that DEX into executable JVM bytecode, and executing its main produced the greeting.
 
@@ -43,6 +43,6 @@ Verification of the main sample and each variant is recorded separately.
 
 | Extension | File / status |
 | --- | --- |
-| `.smali` | [Hello.smali](Hello.smali) syntax verified; behavior pending (unofficial reference run only) |
+| `.smali` | [Hello.smali](Hello.smali) Syntax and behavior verified |
 
 </details>

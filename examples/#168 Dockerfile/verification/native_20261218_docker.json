@@ -1,0 +1,81 @@
+{
+  "schema_version": 1,
+  "ordinal": 168,
+  "language": "Dockerfile",
+  "timestamp_utc": "2026-12-18T20:34:05Z",
+  "platform": "GitHub-hosted runner, image ubuntu-24.04 version 20261129.29.1 (Ubuntu 24.04.5 LTS, x86_64)",
+  "scope": "Main sample Dockerfile run unchanged with its official toolchain in a manually started GitHub Actions job.",
+  "toolchain": "Docker Engine 28.0.4 - Community, BuildKit builder, containerd v2.4.2, runc 1.5.3",
+  "toolchain_detail": {
+    "docker_version": [
+      "Client: Docker Engine - Community",
+      " Version:           28.0.4",
+      " API version:       1.48",
+      " Go version:        go1.23.7",
+      " Git commit:        b8034c0",
+      " Built:             Tue Mar 25 15:07:16 2025",
+      " OS/Arch:           linux/amd64",
+      " Context:           default",
+      "",
+      "Server: Docker Engine - Community",
+      " Engine:",
+      "  Version:          28.0.4",
+      "  API version:      1.48 (minimum version 1.24)",
+      "  Go version:       go1.23.7",
+      "  Git commit:       6430e49",
+      "  Built:            Tue Mar 25 15:07:16 2025",
+      "  OS/Arch:          linux/amd64",
+      "  Experimental:     false",
+      " containerd:",
+      "  Version:          v2.4.2",
+      "  GitCommit:        b7a25261e029d68978bbf290df0a62fc819b3c51",
+      " runc:",
+      "  Version:          1.5.3",
+      "  GitCommit:        v1.5.3-0-g46365c62",
+      " docker-init:",
+      "  Version:          0.19.0",
+      "  GitCommit:        de40ad0"
+    ],
+    "base_image": "docker.io/library/alpine:3.22.2@sha256:4b7ce07002c69e8f3d704a9c5d6fd3053be500b7f1c69fc0d80990c2ad8dd412",
+    "built_image": "sha256:3a27858333506a439eda21bd9a3a28729eb4c3de4769448fdcdd61fea19539bb",
+    "build_log_lines": [
+      "#3 [internal] load metadata for docker.io/library/alpine:3.22.2",
+      "#5 [1/1] FROM docker.io/library/alpine:3.22.2@sha256:4b7ce07002c69e8f3d704a9c5d6fd3053be500b7f1c69fc0d80990c2ad8dd412",
+      "#6 writing image sha256:3a27858333506a439eda21bd9a3a28729eb4c3de4769448fdcdd61fea19539bb done",
+      "#6 naming to docker.io/library/corpus-hello done"
+    ]
+  },
+  "ci": {
+    "workflow": ".github/workflows/verify-official.yml",
+    "workflow_commit": "5b99ed70db3868f8e22aec45f56c79236c279681",
+    "run_url": "https://github.com/amrierscuo/github-linguist-hello-world-corpus/actions/runs/50382879186",
+    "job_url": "https://github.com/amrierscuo/github-linguist-hello-world-corpus/actions/runs/50382879186/job/155440108429",
+    "artifact": "dockerfile",
+    "retention": "GitHub keeps a run's log and artifacts for a limited time (90 days by default); this file keeps the output that the verification rests on."
+  },
+  "procedure": "The job checked out the repository, printed the SHA-256 of the unchanged Dockerfile and the Docker version, built the image from the sample folder without the build cache, and ran it once. stdout was saved to a file and printed as hex.",
+  "cases": [
+    {
+      "extension": "Dockerfile (file name)",
+      "folder": ".",
+      "files": [
+        "Dockerfile"
+      ],
+      "sha256": {
+        "Dockerfile": "0844c698d5b57de9917f49b6955e71c0c8231ddc34b1e015f3e1e7c4662b77ba"
+      },
+      "commands": [
+        "docker build --no-cache --progress=plain -t corpus-hello -f Dockerfile .",
+        "docker run --rm corpus-hello"
+      ],
+      "exit_code": 0,
+      "stdout": "Hello, World!\n",
+      "stdout_utf8_hex": "48656c6c6f2c20576f726c64210a",
+      "expected": "docker build succeeds; the container prints Hello, World! and a newline and exits with code 0.",
+      "result": "verified"
+    }
+  ],
+  "syntax_verified": true,
+  "semantic_verified": true,
+  "notes": "The first attempt (run 50381851932) built and ran the image too, but its step stopped before docker run because it read the base image digest with docker image inspect, which BuildKit does not keep in the local image store. The workflow now reads the digest from the build log; the run recorded here is the rerun. The .dockerfile and .containerfile variants were not part of this run."
+}

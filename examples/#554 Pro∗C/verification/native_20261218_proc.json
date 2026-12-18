@@ -1,0 +1,85 @@
+{
+  "schema_version": 1,
+  "ordinal": 554,
+  "language": "Pro*C",
+  "timestamp_utc": "2026-12-18T20:28:21Z",
+  "platform": "GitHub-hosted runner, image ubuntu-24.04 version 20261129.29.1 (Ubuntu 24.04.5 LTS, x86_64)",
+  "scope": "Main sample hello.pc run unchanged with its official toolchain in a manually started GitHub Actions job.",
+  "toolchain": "Oracle Pro*C/C++ Release 23.26.4.0.0 (Oracle Instant Client 23.26.4 Precompiler package) with GCC 13.3.0",
+  "toolchain_detail": {
+    "packages": [
+      {
+        "file": "instantclient-basic-linux.x64-23.26.4.0.0.zip",
+        "url": "https://download.oracle.com/otn_software/linux/instantclient/2326400/instantclient-basic-linux.x64-23.26.4.0.0.zip",
+        "bytes": 137184838,
+        "sha256": "cab59aa3b411b3b50898e456fa9aabfe48d67e25cbc1bb23303800390ce7de26"
+      },
+      {
+        "file": "instantclient-sdk-linux.x64-23.26.4.0.0.zip",
+        "url": "https://download.oracle.com/otn_software/linux/instantclient/2326400/instantclient-sdk-linux.x64-23.26.4.0.0.zip",
+        "bytes": 1093434,
+        "sha256": "75b7b72c378693eca8f3e0502f2d035612baec43be1e75760839cc87c437fb01"
+      },
+      {
+        "file": "instantclient-precomp-linux.x64-23.26.4.0.0.zip",
+        "url": "https://download.oracle.com/otn_software/linux/instantclient/2326400/instantclient-precomp-linux.x64-23.26.4.0.0.zip",
+        "bytes": 7001406,
+        "sha256": "435ced099035c0b0ec883b9a65aeee00a79c022a7855839b7c66b90c86ccdadf"
+      }
+    ],
+    "license": "Oracle Technology Network License for Oracle Instant Client, accepted for this run",
+    "proc_banner": [
+      "Pro*C/C++: Release 23.26.4.0.0 - Production on Fri Dec 18 20:28:18 2026",
+      "Version 23.26.4.0.0",
+      "Copyright (c) 1982, 2026, Oracle and/or its affiliates.  All rights reserved."
+    ],
+    "parse_mode": "full (the default); the fallback to parse=partial was not needed",
+    "gcc": "gcc (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0",
+    "gcc_output": "",
+    "system_packages": "libaio1t64 from Ubuntu, with libaio.so.1 linked to libaio.so.1t64, which the Instant Client loads"
+  },
+  "ci": {
+    "workflow": ".github/workflows/verify-official.yml",
+    "workflow_commit": "6ffed7e998af8ea886a10fadb1205c8193b5e4bd",
+    "run_url": "https://github.com/amrierscuo/github-linguist-hello-world-corpus/actions/runs/50381851932",
+    "job_url": "https://github.com/amrierscuo/github-linguist-hello-world-corpus/actions/runs/50381851932/job/155436492322",
+    "artifact": "proc",
+    "retention": "GitHub keeps a run's log and artifacts for a limited time (90 days by default); this file keeps the output that the verification rests on."
+  },
+  "procedure": "The job downloaded the Instant Client Basic, SDK and Precompiler packages from Oracle, ran proc on the unchanged hello.pc with the system include folders of the runner's GCC, compiled the generated C file with the SDK headers, linked it with libclntsh and ran the program once.",
+  "generated_c": {
+    "file": "hello.c",
+    "bytes": 3539,
+    "sha256": "2c2c9f6e571d9b10ffe957c006a611271030a1596b8f66e9bda9cd43185f388c",
+    "contains": [
+      "Pro*C runtime declarations such as sqlcxt and struct sqlcxp",
+      "char greeting[14] = \"Hello, World!\";",
+      "puts(greeting);"
+    ]
+  },
+  "cases": [
+    {
+      "extension": ".pc",
+      "folder": ".",
+      "files": [
+        "hello.pc"
+      ],
+      "sha256": {
+        "hello.pc": "91d874ab714e9d776fa0355487bb9291a8baea005be0bb4b2c30944d081b2af6"
+      },
+      "commands": [
+        "proc iname=hello.pc oname=hello.c \"sys_include=(/usr/include,/usr/include/x86_64-linux-gnu,<gcc -print-file-name=include>)\"",
+        "gcc -I<instantclient>/sdk/include hello.c -L<instantclient> -lclntsh -o hello",
+        "./hello"
+      ],
+      "exit_code": 0,
+      "stdout": "Hello, World!\n",
+      "stdout_utf8_hex": "48656c6c6f2c20576f726c64210a",
+      "expected": "Pro*C precompiles hello.pc without errors; the compiled program prints Hello, World! and a newline and exits with code 0.",
+      "result": "verified"
+    }
+  ],
+  "syntax_verified": true,
+  "semantic_verified": true,
+  "notes": "No Oracle Database was used: the sample has no EXEC SQL statement that needs a connection."
+}

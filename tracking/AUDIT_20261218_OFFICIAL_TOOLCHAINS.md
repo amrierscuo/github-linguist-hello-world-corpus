@@ -2,11 +2,11 @@
 
 Since 2026-12-17 the corpus counts only a language's official or reference toolchain as verification. That rule had been applied only to Jai, Stata and Clarion. This audit read the recorded toolchain and evidence log of every verified main sample and applied the rule to all of them.
 
-Main samples after the audit: **776 / 836** with verified syntax (was 831) and **773 / 836** with verified behavior (was 830). After the [second pass](#second-pass-later-on-2026-12-18): **788 / 836** and **778 / 836**.
+Main samples after the audit: **776 / 836** with verified syntax (was 831) and **773 / 836** with verified behavior (was 830). After the [second pass](#second-pass-later-on-2026-12-18): **788 / 836** and **778 / 836**. After the [third pass](#third-pass-github-actions-later-on-2026-12-18): **793 / 836** and **786 / 836**. After the [third pass](#third-pass-github-actions-later-on-2026-12-18): **793 / 836** and **786 / 836**.
 
 ## How to tell what ran a sample
 
-Each entry's `toolchain` field in [languages_tracker.json](languages_tracker.json) and its linked evidence log name the tool, version, commands, exit codes, output and the SHA-256 of the files that were checked. The corpus records these logs itself; no CI reruns the toolchains. Anyone can rerun a sample whose official toolchain is free with the recorded commands, and the SHA-256 values show whether a file changed since its check.
+Each entry's `toolchain` field in [languages_tracker.json](languages_tracker.json) and its linked evidence log name the tool, version, commands, exit codes, output and the SHA-256 of the files that were checked. The corpus records these logs itself. Since the third pass, a manual GitHub Actions workflow, [verify-official.yml](../.github/workflows/verify-official.yml), also runs the samples whose official toolchain installs on GitHub-hosted runners; its run logs are public for a limited time, and the evidence logs keep their output. Anyone can rerun a sample whose official toolchain is free with the recorded commands, and the SHA-256 values show whether a file changed since its check.
 
 ## Reopened: syntax and behavior pending (55)
 
@@ -36,7 +36,7 @@ The only recorded run used an independent, unofficial implementation. It stays i
 | #371 [LTspice Symbol](../examples/%23371%20LTspice%20Symbol/README.md) | LTspice | spicelib 1.6.4 |
 | #389 [Liquid](../examples/%23389%20Liquid/README.md) | Shopify's Liquid reference implementation (Ruby gem) | LiquidJS 10.30.0 |
 | #399 [LookML](../examples/%23399%20LookML/README.md) | Looker | lkml 1.3.7 with SQLite |
-| #407 [MATLAB](../examples/%23407%20MATLAB/README.md) | MATLAB | GNU Octave 8.4.0 |
+| #407 [MATLAB](../examples/%23407%20MATLAB/README.md) (verified on 2026-12-18; see the [third pass](#third-pass-github-actions-later-on-2026-12-18)) | MATLAB | GNU Octave 8.4.0 |
 | #423 [Max](../examples/%23423%20Max/README.md) | Cycling '74 Max | Pure Data with a Max message-graph adapter |
 | #429 [Microsoft Developer Studio Project](../examples/%23429%20Microsoft%20Developer%20Studio%20Project/README.md) | Microsoft Visual C++ 6.0 (Developer Studio) | A custom VC6 project reader with GCC |
 | #433 [MiniYAML](../examples/%23433%20MiniYAML/README.md) | OpenRA's own MiniYaml loader | cnc-formats 0.1.0-alpha.5 |
@@ -44,14 +44,14 @@ The only recorded run used an independent, unofficial implementation. It stays i
 | #503 [OpenEdge ABL](../examples/%23503%20OpenEdge%20ABL/README.md) | Progress OpenEdge | The Golden Code FWD 4.0.0 converter |
 | #525 [Papyrus](../examples/%23525%20Papyrus/README.md) | The Papyrus compiler of Bethesda's Creation Kit | Caprica 0.3.0 |
 | #549 [Power Query](../examples/%23549%20Power%20Query/README.md) | Microsoft Power Query (Excel or Power BI Desktop) | pqtools 0.8.0 |
-| #554 [Pro*C](../examples/%23554%20Pro%E2%88%97C/README.md) | The Oracle Pro*C/C++ precompiler | PostgreSQL ECPG |
+| #554 [Pro*C](../examples/%23554%20Pro%E2%88%97C/README.md) (verified on 2026-12-18; see the [third pass](#third-pass-github-actions-later-on-2026-12-18)) | The Oracle Pro*C/C++ precompiler | PostgreSQL ECPG |
 | #579 [Quartus Simulation IP](../examples/%23579%20Quartus%20Simulation%20IP/README.md) | Intel Quartus Prime | Icarus Verilog 12.0 with a Tcl fixture |
 | #580 [QuickBASIC](../examples/%23580%20QuickBASIC/README.md) | Microsoft QuickBASIC | FreeBASIC 1.10.1 in QB mode |
 | #593 [RPGLE](../examples/%23593%20RPGLE/README.md) | The IBM i ILE RPG compiler | JaRIKo 1.5.0 |
 | #614 [Rez](../examples/%23614%20Rez/README.md) | Apple Rez (Xcode or MPW) | Retro68 Rez |
 | #629 [SAS](../examples/%23629%20SAS/README.md) | SAS | StatLang 0.2.0 |
 | #635 [SQF](../examples/%23635%20SQF/README.md) | Arma 3 | SQF-VM 2.0.0 |
-| #637 [SQLPL](../examples/%23637%20SQLPL/README.md) | IBM Db2 | HSQLDB 2.7.4 |
+| #637 [SQLPL](../examples/%23637%20SQLPL/README.md) (verified on 2026-12-18; see the [third pass](#third-pass-github-actions-later-on-2026-12-18)) | IBM Db2 | HSQLDB 2.7.4 |
 | #655 [ShaderLab](../examples/%23655%20ShaderLab/README.md) | Unity | ShaderLabParser 0.1.0 with glslang |
 | #696 [TI Program](../examples/%23696%20TI%20Program/README.md) | TI's calculators or official TI software | ti842py |
 | #699 [TMDL](../examples/%23699%20TMDL/README.md) (verified on 2026-12-18; see the [second pass](#second-pass-later-on-2026-12-18)) | Power BI Desktop or Analysis Services | sidemantic 0.13.1 with DuckDB |
@@ -67,7 +67,7 @@ The only recorded run used an independent, unofficial implementation. It stays i
 | #787 [XPages](../examples/%23787%20XPages/README.md) | HCL Domino | Mojarra JSF 2.2.20 with an XPages tag mapping |
 | #821 [mIRC Script](../examples/%23821%20mIRC%20Script/README.md) (verified on 2026-12-18; see the [second pass](#second-pass-later-on-2026-12-18)) | mIRC | Mirage 0.1.1 |
 | #822 [mcfunction](../examples/%23822%20mcfunction/README.md) | Minecraft: Java Edition | MCFunction Interpreter 0.1.0 |
-| #824 [mupad](../examples/%23824%20mupad/README.md) | MuPAD (MATLAB Symbolic Math Toolbox) | Giac 1.9.0 in MuPAD mode |
+| #824 [mupad](../examples/%23824%20mupad/README.md) (verified on 2026-12-18; see the [third pass](#third-pass-github-actions-later-on-2026-12-18)) | MuPAD (MATLAB Symbolic Math Toolbox) | Giac 1.9.0 in MuPAD mode |
 | #829 [q](../examples/%23829%20q/README.md) | KX kdb+ | PeachQ |
 
 ## Reopened: behavior pending, syntax kept (2)
@@ -75,7 +75,7 @@ The only recorded run used an independent, unofficial implementation. It stays i
 | Entry | Syntax verified with | Behavior needs | Unofficial reference run |
 | --- | --- | --- | --- |
 | #180 [Eagle](../examples/%23180%20Eagle/README.md) | The vendor EAGLE 7.7.0 DTD | Autodesk EAGLE | eagle-viewer 1.0.0 |
-| #365 [Kusto](../examples/%23365%20Kusto/README.md) | Microsoft's Kusto.Language parser 12.4.1 | Azure Data Explorer or the Kusto emulator | chDB 3.7.1 (ClickHouse KQL compatibility) |
+| #365 [Kusto](../examples/%23365%20Kusto/README.md) (verified on 2026-12-18; see the [third pass](#third-pass-github-actions-later-on-2026-12-18)) | Microsoft's Kusto.Language parser 12.4.1 | Azure Data Explorer or the Kusto emulator | chDB 3.7.1 (ClickHouse KQL compatibility) |
 
 ## Other corrections
 
@@ -124,7 +124,7 @@ The recorded run used an independent, unofficial implementation. It stays in the
 
 | Entry | Official toolchain needed | Unofficial reference run |
 | --- | --- | --- |
-| #168 [Dockerfile](../examples/%23168%20Dockerfile/README.md) | Docker (docker build) | Google Kaniko v1.23.2 |
+| #168 [Dockerfile](../examples/%23168%20Dockerfile/README.md) (verified on 2026-12-18; see the [third pass](#third-pass-github-actions-later-on-2026-12-18)) | Docker (docker build) | Google Kaniko v1.23.2 |
 | #233 [GSC](../examples/%23233%20GSC/README.md) | The Call of Duty engine's own GSC compiler and runtime | xensik GSC Tool 1.5.1.359 |
 | #488 [Oberon](../examples/%23488%20Oberon/README.md) | An ETH Oberon system (Oberon-2 compiler) | Vishap Oberon Compiler (voc) |
 
@@ -138,6 +138,31 @@ Syntax was checked with the language's own compiler or parser. The behavior chec
 | #078 [BrighterScript](../examples/%23078%20BrighterScript/README.md) | BrighterScript 0.73.5 (bsc) | A Roku device | brs 0.45.0 |
 | #461 [NWScript](../examples/%23461%20NWScript/README.md) | The official NWScript compiler bundled with nwn.py 0.0.23 | Neverwinter Nights: Enhanced Edition | the nwn.py compatible NWScript VM |
 | #560 [Propeller Spin](../examples/%23560%20Propeller%20Spin/README.md) | The original OpenSpin compiler | A Parallax Propeller (P8X32A) chip | spin2cpp 7.8.0 and GNU C |
-| #669 [Smali](../examples/%23669%20Smali/README.md) | Smali 2.5.2 | The Android Runtime (ART) | dex2jar 2.4 on a JVM |
+| #669 [Smali](../examples/%23669%20Smali/README.md) (verified on 2026-12-18; see the [third pass](#third-pass-github-actions-later-on-2026-12-18)) | Smali 2.5.2 | The Android Runtime (ART) | dex2jar 2.4 on a JVM |
 | #675 [Soong](../examples/%23675%20Soong/README.md) | The AOSP Blueprint parser | Soong in an AOSP build | a minimal genrule fixture with Ninja 1.11.1 |
-| #697 [TL-Verilog](../examples/%23697%20TL-Verilog/README.md) | The TL-X.org SVGen compiler fork 8b0a745130a3 | Redwood EDA SandPiper | Icarus Verilog on adapted SVGen output |
+| #697 [TL-Verilog](../examples/%23697%20TL-Verilog/README.md) (verified on 2026-12-18; see the [third pass](#third-pass-github-actions-later-on-2026-12-18)) | The TL-X.org SVGen compiler fork 8b0a745130a3 | Redwood EDA SandPiper | Icarus Verilog on adapted SVGen output |
+
+## Third pass: GitHub Actions, later on 2026-12-18
+
+A third pass ran official toolchains that GitHub-hosted runners can install, with the manual workflow [verify-official.yml](../.github/workflows/verify-official.yml). Each job ran the unchanged main sample and printed the tool version, the sample's SHA-256 and the output. The evidence logs keep that output and link the public run. Running a job accepted, for that run, the license or terms of the tool it installs: Oracle Instant Client, IBM Db2 Community Edition, Microsoft's Kusto emulator, the Android SDK, MathWorks' terms for public projects, and Redwood EDA's SandPiper SaaS terms. Variants were not part of these runs.
+
+Main samples after the third pass: **793 / 836** with verified syntax and **786 / 836** with verified behavior.
+
+### Verified with the official toolchain on GitHub-hosted runners (8)
+
+| Entry | Official toolchain run | Result | Superseded run |
+| --- | --- | --- | --- |
+| #168 [Dockerfile](../examples/%23168%20Dockerfile/README.md) | Docker Engine 28.0.4 (BuildKit) | docker run printed Hello, World! | Google Kaniko v1.23.2 |
+| #365 [Kusto](../examples/%23365%20Kusto/README.md) | Kusto emulator for Linux, engine 1.0.9848.8634 | One row, greeting = Hello, World! | chDB 3.7.1 (ClickHouse KQL compatibility) |
+| #407 [MATLAB](../examples/%23407%20MATLAB/README.md) | MATLAB R2026b Update 3 (also R2023b and R2021a) | Printed Hello, World! | GNU Octave 8.4.0 |
+| #554 [Pro*C](../examples/%23554%20Pro%E2%88%97C/README.md) | Oracle Pro*C/C++ 23.26.4.0.0 (Instant Client 23.26.4) with GCC 13.3.0 | Precompiled; the program printed Hello, World! | PostgreSQL ECPG |
+| #637 [SQLPL](../examples/%23637%20SQLPL/README.md) | IBM Db2 Community Edition 12.1.6.0 | CALL returned GREETING = Hello, World! | HSQLDB 2.7.4 |
+| #669 [Smali](../examples/%23669%20Smali/README.md) | smali 2.5.2; Android Runtime of Android 14 (API 34) in the Android Emulator 37.3.10.0 | dalvikvm printed Hello, World! | dex2jar 2.4 on a JVM |
+| #697 [TL-Verilog](../examples/%23697%20TL-Verilog/README.md) | Redwood EDA SandPiper 1.15 (sandpiper-saas 1.1.1), simulated with Verilator 5.020 | Simulation printed Hello, World! | Icarus Verilog on adapted SVGen output |
+| #824 [mupad](../examples/%23824%20mupad/README.md) | MuPAD 23.2.0 kernel from MATLAB R2023b (also MuPAD 8.7.0 from R2021a), terminal mode | read("hello.mu") printed "Hello, World!" | Giac 1.9.0 in MuPAD mode |
+
+### Tried on a GitHub-hosted runner, still pending (1)
+
+| Entry | Official toolchain run | Result |
+| --- | --- | --- |
+| #614 [Rez](../examples/%23614%20Rez/README.md) | Apple Rez from Xcode 16.4 on macOS 15.8.3 | Stopped at `#include "Types.r"`: current Xcode ships no Types.r and no `'TEXT'` declaration, so the check needs MPW's Types.r. See the [attempt log](../examples/%23614%20Rez/verification/native_20261218_rez_xcode_attempt.json). |

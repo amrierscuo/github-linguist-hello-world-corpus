@@ -1,10 +1,10 @@
 # #168 Dockerfile
 
-## Verification status
+## Verified on December 18, 2026 with Docker Engine 28.0.4
 
-Syntax and behavior: **pending**. Docker (docker build), the official toolchain, has not run this sample. Since 2026-12-17 the corpus counts only a language's official or reference toolchain as verification. The Google Kaniko v1.23.2 run recorded below used an independent, unofficial implementation, so it is kept as reference evidence and is not counted (reopened on 2026-12-18).
+Docker Engine 28.0.4 built the unchanged `Dockerfile` with `docker build --no-cache` on a GitHub-hosted Ubuntu 24.04 runner, pulling `alpine:3.22.2` (digest `sha256:4b7ce07002c6…`). `docker run --rm` then started the image, whose `printf` printed Hello, World! and a newline, exit code 0. [Workflow run](https://github.com/amrierscuo/github-linguist-hello-world-corpus/actions/runs/50382879186) from [verify-official.yml](../../.github/workflows/verify-official.yml). [Evidence](verification/native_20261218_docker.json).
 
-## Reference run on November 18, 2026 (unofficial, not counted)
+## Earlier run on November 18, 2026 (Google Kaniko v1.23.2, unofficial, superseded)
 
 Kaniko built the original Dockerfile to a local OCI-compatible image. The actual image’s declared command ran in its unpacked root filesystem and printed the exact greeting.
 

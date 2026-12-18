@@ -1,10 +1,10 @@
 # #365 Kusto
 
-## Verification status
+## Verified on December 18, 2026 with the Kusto emulator
 
-Syntax: **verified** with Microsoft's Kusto.Language parser 12.4.1 ([evidence](verification/toolchain.json)). Behavior: **pending**: Azure Data Explorer or the Kusto emulator, the official toolchain, has not run this sample. Since 2026-12-17 the corpus counts only a language's official or reference toolchain as verification. The chDB 3.7.1 (ClickHouse KQL compatibility) run recorded below used an independent, unofficial implementation, so it is kept as reference evidence and is not counted (reopened on 2026-12-18).
+Microsoft's Kusto emulator for Linux (Azure Data Explorer engine 1.0.9848.8634) ran the unchanged `hello.kql` on a GitHub-hosted Ubuntu 24.04 runner. The file was sent as is to the emulator's REST query endpoint, on its default database NetDefaultDB. The result was one table with one `string` column, `greeting`, and one row: Hello, World!. Syntax was also checked with Microsoft's Kusto.Language parser 12.4.1 ([evidence](verification/toolchain.json)). [Workflow run](https://github.com/amrierscuo/github-linguist-hello-world-corpus/actions/runs/50381851932) from [verify-official.yml](../../.github/workflows/verify-official.yml). [Evidence](verification/native_20261218_kusto_emulator.json).
 
-## Reference run on November 18, 2026 (unofficial, not counted)
+## Earlier run on November 18, 2026 (chDB 3.7.1, unofficial, superseded)
 
 ClickHouse’s KQL-compatible runtime evaluated the exact original query and returned the greeting under its declared column.
 
@@ -58,6 +58,6 @@ Verification of the main sample and each variant is recorded separately.
 | Extension | File / status |
 | --- | --- |
 | `.csl` | [hello.csl](variants/csl-341667e5/hello.csl) created; verification pending |
-| `.kql` | [hello.kql](hello.kql) syntax verified; behavior pending (unofficial reference run only) |
+| `.kql` | [hello.kql](hello.kql) Syntax and behavior verified |
 
 </details>

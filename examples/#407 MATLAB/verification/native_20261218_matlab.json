@@ -1,0 +1,67 @@
+{
+  "schema_version": 1,
+  "ordinal": 407,
+  "language": "MATLAB",
+  "timestamp_utc": "2026-12-18T20:29:50Z",
+  "platform": "GitHub-hosted runner, image ubuntu-24.04 version 20261129.29.1 (Ubuntu 24.04.5 LTS, x86_64)",
+  "scope": "Main sample hello.m run unchanged with its official toolchain in a manually started GitHub Actions job.",
+  "toolchain": "MATLAB 26.2.0.3476561 (R2026b) Update 3",
+  "toolchain_detail": {
+    "install": "matlab-actions/setup-matlab@v2 (MathWorks), products MATLAB and Symbolic_Math_Toolbox",
+    "run": "matlab-actions/run-command@v2 (MathWorks), which starts MATLAB in batch mode",
+    "license": "MathWorks' license for public projects on GitHub-hosted runners, accepted for this run",
+    "releases": {
+      "R2026b": {
+        "matlab": "26.2.0.3476561 (R2026b) Update 3",
+        "symbolic_math_toolbox": "26.2 (R2026b)",
+        "stdout": "Hello, World!\n",
+        "stdout_utf8_hex": "48656c6c6f2c20576f726c64210a"
+      },
+      "R2023b": {
+        "matlab": "23.2.0.3097123 (R2023b) Update 11",
+        "symbolic_math_toolbox": "23.2 (R2023b)",
+        "stdout": "Hello, World!\n",
+        "stdout_utf8_hex": "48656c6c6f2c20576f726c64210a"
+      },
+      "R2021a": {
+        "matlab": "9.10.0.2198249 (R2021a) Update 8",
+        "symbolic_math_toolbox": "8.7 (R2021a)",
+        "stdout": "Hello, World!\n",
+        "stdout_utf8_hex": "48656c6c6f2c20576f726c64210a"
+      }
+    }
+  },
+  "ci": {
+    "workflow": ".github/workflows/verify-official.yml",
+    "workflow_commit": "6ffed7e998af8ea886a10fadb1205c8193b5e4bd",
+    "run_url": "https://github.com/amrierscuo/github-linguist-hello-world-corpus/actions/runs/50381851932",
+    "job_url": "https://github.com/amrierscuo/github-linguist-hello-world-corpus/actions/runs/50381851932/job/155436492990",
+    "artifact": "matlab",
+    "retention": "GitHub keeps a run's log and artifacts for a limited time (90 days by default); this file keeps the output that the verification rests on.",
+    "note": "R2023b and R2021a ran in https://github.com/amrierscuo/github-linguist-hello-world-corpus/actions/runs/50383195723 (workflow commit a000931990de8420882026fee8451749aadf7ef4)."
+  },
+  "procedure": "A check script changed to the sample folder and ran the unchanged hello.m with run(), capturing the Command Window output with evalc; it printed the captured text and its hex.",
+  "cases": [
+    {
+      "extension": ".m",
+      "folder": ".",
+      "files": [
+        "hello.m"
+      ],
+      "sha256": {
+        "hello.m": "a7c821fc75515533494fb9259e141f9a8206c7aeb15bccdc251747f60d440b60"
+      },
+      "commands": [
+        "txt = evalc('run(''hello.m'')')"
+      ],
+      "exit_code": 0,
+      "stdout": "Hello, World!\n",
+      "stdout_utf8_hex": "48656c6c6f2c20576f726c64210a",
+      "expected": "Prints Hello, World! and a newline.",
+      "result": "verified"
+    }
+  ],
+  "syntax_verified": true,
+  "semantic_verified": true,
+  "notes": "The same check ran in three releases; all three printed the same 14 bytes."
+}

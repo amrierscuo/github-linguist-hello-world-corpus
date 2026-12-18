@@ -728,7 +728,7 @@ Copied aliases do not automatically inherit the original file's checks. Drafts a
 | #364 | [Kotlin](../examples/%23364%20Kotlin/README.md) | `.ktm` | [hello.ktm](../examples/%23364%20Kotlin/variants/ktm-5ead4c6e/hello.ktm) | Pending | Pending | alias; The official Vim filetype detector confirmed the Kotlin lexical association. Direct acceptance of the .ktm suffix by a modern Kotlin toolchain was not verified. |
 | #364 | [Kotlin](../examples/%23364%20Kotlin/README.md) | `.kts` | [hello.kts](../examples/%23364%20Kotlin/variants/kts-f3ce7309/hello.kts) | Pending | Pending | adapted; This variant has not been checked again with the original parser, compiler or runtime; the main source's verification does not carry over. |
 | #365 | [Kusto](../examples/%23365%20Kusto/README.md) | `.csl` | [hello.csl](../examples/%23365%20Kusto/variants/csl-341667e5/hello.csl) | Pending | Pending | alias; This variant has not been checked again with the original parser, compiler or runtime; the main source's verification does not carry over. |
-| #365 | [Kusto](../examples/%23365%20Kusto/README.md) | `.kql` | [hello.kql](../examples/%23365%20Kusto/hello.kql) | Yes | Pending | existing; behavior needs Azure Data Explorer or the Kusto emulator; unofficial chDB 3.7.1 (ClickHouse KQL compatibility) run kept as reference only. |
+| #365 | [Kusto](../examples/%23365%20Kusto/README.md) | `.kql` | [hello.kql](../examples/%23365%20Kusto/hello.kql) | Yes | Yes | existing; Evidence recorded |
 | #366 | [LFE](../examples/%23366%20LFE/README.md) | `.lfe` | [hello.lfe](../examples/%23366%20LFE/hello.lfe) | Yes | Yes | existing; Evidence recorded |
 | #367 | [LLVM](../examples/%23367%20LLVM/README.md) | `.ll` | [hello.ll](../examples/%23367%20LLVM/hello.ll) | Yes | Yes | existing; Evidence recorded |
 | #368 | [LLVM TableGen](../examples/%23368%20LLVM%20TableGen/README.md) | `.td` | [hello.td](../examples/%23368%20LLVM%20TableGen/hello.td) | Yes | Yes | existing; Evidence recorded |
@@ -799,7 +799,7 @@ Copied aliases do not automatically inherit the original file's checks. Drafts a
 | #405 | [M4](../examples/%23405%20M4/README.md) | `.mc` | [hello.mc](../examples/%23405%20M4/variants/mc-77075759/hello.mc) | Pending | Pending | adapted; This variant has not been checked again with the original parser, compiler or runtime; the main source's verification does not carry over. |
 | #406 | [M4Sugar](../examples/%23406%20M4Sugar/README.md) | `.m4` | [hello.m4](../examples/%23406%20M4Sugar/hello.m4) | Yes | Yes | existing; Evidence recorded |
 | #407 | [MATLAB](../examples/%23407%20MATLAB/README.md) | `.matlab` | [hello.matlab](../examples/%23407%20MATLAB/variants/matlab-67b3d23b/hello.matlab) | Pending | Pending | alias; This variant has not been checked again with the original parser, compiler or runtime; the main source's verification does not carry over. |
-| #407 | [MATLAB](../examples/%23407%20MATLAB/README.md) | `.m` | [hello.m](../examples/%23407%20MATLAB/hello.m) | Pending | Pending | existing; MATLAB not run; unofficial GNU Octave 8.4.0 run kept as reference only. |
+| #407 | [MATLAB](../examples/%23407%20MATLAB/README.md) | `.m` | [hello.m](../examples/%23407%20MATLAB/hello.m) | Yes | Yes | existing; Evidence recorded |
 | #408 | [MAXScript](../examples/%23408%20MAXScript/README.md) | `.ms` | [hello.ms](../examples/%23408%20MAXScript/hello.ms) | Yes | Yes | existing; Evidence recorded |
 | #408 | [MAXScript](../examples/%23408%20MAXScript/README.md) | `.mcr` | [hello.mcr](../examples/%23408%20MAXScript/variants/mcr-27698a41/hello.mcr) | Yes | Yes | adapted; Evidence recorded |
 | #409 | [MDX](../examples/%23409%20MDX/README.md) | `.mdx` | [hello.mdx](../examples/%23409%20MDX/hello.mdx) | Yes | Yes | existing; Evidence recorded |
@@ -1065,7 +1065,7 @@ Copied aliases do not automatically inherit the original file's checks. Drafts a
 | #551 | [PowerShell](../examples/%23551%20PowerShell/README.md) | `.psm1` | [hello.psm1](../examples/%23551%20PowerShell/variants/psm1-51d244a0/hello.psm1) | Yes | Yes | adapted; Evidence recorded |
 | #552 | [Praat](../examples/%23552%20Praat/README.md) | `.praat` | [hello.praat](../examples/%23552%20Praat/hello.praat) | Yes | Yes | existing; Evidence recorded |
 | #553 | [Prisma](../examples/%23553%20Prisma/README.md) | `.prisma` | [hello.prisma](../examples/%23553%20Prisma/hello.prisma) | Yes | Yes | existing; Evidence recorded |
-| #554 | [Pro*C](../examples/%23554%20Pro%E2%88%97C/README.md) | `.pc` | [hello.pc](../examples/%23554%20Pro%E2%88%97C/hello.pc) | Pending | Pending | existing; The Oracle Pro*C/C++ precompiler not run; unofficial PostgreSQL ECPG run kept as reference only. |
+| #554 | [Pro*C](../examples/%23554%20Pro%E2%88%97C/README.md) | `.pc` | [hello.pc](../examples/%23554%20Pro%E2%88%97C/hello.pc) | Yes | Yes | existing; Evidence recorded |
 | #555 | [Processing](../examples/%23555%20Processing/README.md) | `.pde` | [Hello.pde](../examples/%23555%20Processing/Hello/Hello.pde) | Yes | Yes | existing; Evidence recorded |
 | #557 | [Proguard](../examples/%23557%20Proguard/README.md) | `.pro` | [hello.pro](../examples/%23557%20Proguard/hello.pro) | Yes | Yes | existing; Evidence recorded |
 | #558 | [Prolog](../examples/%23558%20Prolog/README.md) | `.pl` | [hello.pl](../examples/%23558%20Prolog/hello.pl) | Yes | Yes | existing; Evidence recorded |
@@ -1187,7 +1187,7 @@ Copied aliases do not automatically inherit the original file's checks. Drafts a
 | #612 | [Ren'Py](../examples/%23612%20Ren%27Py/README.md) | `.rpy` | [script.rpy](../examples/%23612%20Ren%27Py/game/script.rpy) | Yes | Yes | existing; Evidence recorded |
 | #613 | [RenderScript](../examples/%23613%20RenderScript/README.md) | `.rs` | [hello.rs](../examples/%23613%20RenderScript/hello.rs), [main.rs](../examples/%23613%20RenderScript/variants/rsh-e00ceaaf/main.rs) | Pending | Pending | existing; Required llvm-rs-cc compiler/runtime and matching host resources are not available/configured. |
 | #613 | [RenderScript](../examples/%23613%20RenderScript/README.md) | `.rsh` | [hello.rsh](../examples/%23613%20RenderScript/variants/rsh-e00ceaaf/hello.rsh) | Pending | Pending | adapted; The original parser, compiler or host has not yet checked this variant. |
-| #614 | [Rez](../examples/%23614%20Rez/README.md) | `.r` | [hello.r](../examples/%23614%20Rez/hello.r) | Pending | Pending | existing; Apple Rez (Xcode or MPW) not run; unofficial Retro68 Rez run kept as reference only. |
+| #614 | [Rez](../examples/%23614%20Rez/README.md) | `.r` | [hello.r](../examples/%23614%20Rez/hello.r) | Pending | Pending | existing; Apple Rez with MPW's Types.r not run: Xcode 16.4's Rez stops at Types.r, which current Xcode no longer ships; unofficial Retro68 Rez run kept as reference only. |
 | #615 | [Rhai](../examples/%23615%20Rhai/README.md) | `.rhai` | [hello.rhai](../examples/%23615%20Rhai/hello.rhai) | Yes | Yes | existing; Evidence recorded |
 | #616 | [Rich Text Format](../examples/%23616%20Rich%20Text%20Format/README.md) | `.rtf` | [hello.rtf](../examples/%23616%20Rich%20Text%20Format/hello.rtf) | Yes | Yes | existing; Evidence recorded |
 | #617 | [Ring](../examples/%23617%20Ring/README.md) | `.ring` | [hello.ring](../examples/%23617%20Ring/hello.ring) | Yes | Yes | existing; Evidence recorded |
@@ -1291,7 +1291,7 @@ Copied aliases do not automatically inherit the original file's checks. Drafts a
 | #636 | [SQL](../examples/%23636%20SQL/README.md) | `.udf` | [hello.udf](../examples/%23636%20SQL/variants/udf-94d3d68a/hello.udf) | Pending | Pending | adapted; The original parser, compiler or host has not yet checked this variant. |
 | #636 | [SQL](../examples/%23636%20SQL/README.md) | `.viw` | [hello.viw](../examples/%23636%20SQL/variants/viw-71592285/hello.viw) | Yes | Yes | adapted; Evidence recorded |
 | #637 | [SQLPL](../examples/%23637%20SQLPL/README.md) | `.sql` | [hello.sql](../examples/%23637%20SQLPL/variants/sql-614f3a43/hello.sql) | Pending | Pending | alias; The original parser, compiler or host has not yet checked this variant. |
-| #637 | [SQLPL](../examples/%23637%20SQLPL/README.md) | `.db2` | [hello.db2](../examples/%23637%20SQLPL/hello.db2) | Pending | Pending | existing; IBM Db2 not run; unofficial HSQLDB 2.7.4 run kept as reference only. |
+| #637 | [SQLPL](../examples/%23637%20SQLPL/README.md) | `.db2` | [hello.db2](../examples/%23637%20SQLPL/hello.db2) | Yes | Yes | existing; Evidence recorded |
 | #638 | [SRecode Template](../examples/%23638%20SRecode%20Template/README.md) | `.srt` | [hello.srt](../examples/%23638%20SRecode%20Template/hello.srt) | Yes | Yes | existing; Evidence recorded |
 | #640 | [STAR](../examples/%23640%20STAR/README.md) | `.star` | [hello.star](../examples/%23640%20STAR/hello.star) | Yes | Yes | existing; Evidence recorded |
 | #641 | [STL](../examples/%23641%20STL/README.md) | `.stl` | [hello.stl](../examples/%23641%20STL/hello.stl) | Yes | Yes | existing; Evidence recorded |
@@ -1348,7 +1348,7 @@ Copied aliases do not automatically inherit the original file's checks. Drafts a
 | #666 | [Slim](../examples/%23666%20Slim/README.md) | `.slim` | [hello.slim](../examples/%23666%20Slim/hello.slim) | Yes | Yes | existing; Evidence recorded |
 | #667 | [Slint](../examples/%23667%20Slint/README.md) | `.slint` | [hello.slint](../examples/%23667%20Slint/hello.slint) | Yes | Yes | existing; Evidence recorded |
 | #668 | [SmPL](../examples/%23668%20SmPL/README.md) | `.cocci` | [hello.cocci](../examples/%23668%20SmPL/hello.cocci) | Yes | Yes | existing; Evidence recorded |
-| #669 | [Smali](../examples/%23669%20Smali/README.md) | `.smali` | [Hello.smali](../examples/%23669%20Smali/Hello.smali) | Yes | Pending | existing; behavior needs the Android Runtime (ART); unofficial dex2jar 2.4 on a JVM check kept as reference only. |
+| #669 | [Smali](../examples/%23669%20Smali/README.md) | `.smali` | [Hello.smali](../examples/%23669%20Smali/Hello.smali) | Yes | Yes | existing; Evidence recorded |
 | #670 | [Smalltalk](../examples/%23670%20Smalltalk/README.md) | `.st` | [hello.st](../examples/%23670%20Smalltalk/hello.st) | Yes | Yes | existing; Evidence recorded |
 | #670 | [Smalltalk](../examples/%23670%20Smalltalk/README.md) | `.cs` | [hello.cs](../examples/%23670%20Smalltalk/variants/cs-a9f0f152/hello.cs) | Pending | Pending | adapted; The original parser, compiler or host has not yet checked this variant. |
 | #671 | [Smarty](../examples/%23671%20Smarty/README.md) | `.tpl` | [hello.tpl](../examples/%23671%20Smarty/hello.tpl) | Yes | Yes | existing; Evidence recorded |
@@ -1392,7 +1392,7 @@ Copied aliases do not automatically inherit the original file's checks. Drafts a
 | #695 | [SystemVerilog](../examples/%23695%20SystemVerilog/README.md) | `.vh` | [hello.vh](../examples/%23695%20SystemVerilog/variants/vh-02180d63/hello.vh) | Pending | Pending | adapted; The original parser, compiler or host has not yet checked this variant. |
 | #696 | [TI Program](../examples/%23696%20TI%20Program/README.md) | `.8xp` | [hello.8xp](../examples/%23696%20TI%20Program/variants/8xp-e496e607/hello.8xp) | Pending | Pending | native; TI's calculators or official TI software not run; unofficial tivars 1.1.1 run kept as reference only. |
 | #696 | [TI Program](../examples/%23696%20TI%20Program/README.md) | `.8xp.txt` | [hello.8xp.txt](../examples/%23696%20TI%20Program/hello.8xp.txt) | Pending | Pending | existing; TI's calculators or official TI software not run; unofficial ti842py run kept as reference only. |
-| #697 | [TL-Verilog](../examples/%23697%20TL-Verilog/README.md) | `.tlv` | [hello.tlv](../examples/%23697%20TL-Verilog/hello.tlv) | Yes | Pending | existing; behavior needs Redwood EDA SandPiper; unofficial Icarus Verilog on adapted SVGen output check kept as reference only. |
+| #697 | [TL-Verilog](../examples/%23697%20TL-Verilog/README.md) | `.tlv` | [hello.tlv](../examples/%23697%20TL-Verilog/hello.tlv) | Yes | Yes | existing; Evidence recorded |
 | #698 | [TLA](../examples/%23698%20TLA/README.md) | `.tla` | [Hello.tla](../examples/%23698%20TLA/Hello.tla) | Yes | Yes | existing; Evidence recorded |
 | #699 | [TMDL](../examples/%23699%20TMDL/README.md) | `.tmdl` | [model.tmdl](../examples/%23699%20TMDL/model.tmdl), [Greeting.tmdl](../examples/%23699%20TMDL/tables/Greeting.tmdl) | Yes | Yes | existing; Evidence recorded |
 | #700 | [TOML](../examples/%23700%20TOML/README.md) | `.toml` | [hello.toml](../examples/%23700%20TOML/hello.toml) | Yes | Yes | existing; Evidence recorded |
@@ -1735,7 +1735,7 @@ Copied aliases do not automatically inherit the original file's checks. Drafts a
 | #821 | [mIRC Script](../examples/%23821%20mIRC%20Script/README.md) | `.mrc` | [hello.mrc](../examples/%23821%20mIRC%20Script/hello.mrc) | Yes | Yes | existing; Evidence recorded |
 | #822 | [mcfunction](../examples/%23822%20mcfunction/README.md) | `.mcfunction` | [hello.mcfunction](../examples/%23822%20mcfunction/hello.mcfunction) | Yes | Yes | existing; Evidence recorded |
 | #823 | [mdsvex](../examples/%23823%20mdsvex/README.md) | `.svx` | [hello.svx](../examples/%23823%20mdsvex/hello.svx) | Yes | Yes | existing; Evidence recorded |
-| #824 | [mupad](../examples/%23824%20mupad/README.md) | `.mu` | [hello.mu](../examples/%23824%20mupad/hello.mu) | Pending | Pending | existing; MuPAD (MATLAB Symbolic Math Toolbox) not run; unofficial Giac 1.9.0 in MuPAD mode run kept as reference only. |
+| #824 | [mupad](../examples/%23824%20mupad/README.md) | `.mu` | [hello.mu](../examples/%23824%20mupad/hello.mu) | Yes | Yes | existing; Evidence recorded |
 | #825 | [nanorc](../examples/%23825%20nanorc/README.md) | `.nanorc` | [hello.nanorc](../examples/%23825%20nanorc/hello.nanorc) | Yes | Yes | existing; Evidence recorded |
 | #826 | [nesC](../examples/%23826%20nesC/README.md) | `.nc` | [HelloAppC.nc](../examples/%23826%20nesC/HelloAppC.nc), [HelloC.nc](../examples/%23826%20nesC/HelloC.nc) | Yes | Yes | existing; Evidence recorded |
 | #827 | [ooc](../examples/%23827%20ooc/README.md) | `.ooc` | [hello.ooc](../examples/%23827%20ooc/hello.ooc) | Yes | Yes | existing; Evidence recorded |

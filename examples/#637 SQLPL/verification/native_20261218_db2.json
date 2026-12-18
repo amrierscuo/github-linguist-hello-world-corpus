@@ -1,0 +1,63 @@
+{
+  "schema_version": 1,
+  "ordinal": 637,
+  "language": "SQLPL",
+  "timestamp_utc": "2026-12-18T20:31:03Z",
+  "platform": "GitHub-hosted runner, image ubuntu-24.04 version 20261129.29.1 (Ubuntu 24.04.5 LTS, x86_64)",
+  "scope": "Main sample hello.db2 run unchanged with its official toolchain in a manually started GitHub Actions job.",
+  "toolchain": "IBM Db2 Community Edition 12.1.6.0 (DB2 v12.1.6.0, s2610161644, Fix Pack 0), 64-bit Linux",
+  "toolchain_detail": {
+    "image": "icr.io/db2_community/db2@sha256:8819c196d520b02669422122e60c80c39f83cc9b82e4e36c9a233eb8d634cc8e",
+    "license": "IBM Db2 Community Edition license, accepted for this run with LICENSE=accept",
+    "db2level": "DB21085I  This instance or install (instance name, where applicable: \"db2inst1\") uses \"64\" bits and DB2 code release \"SQL12016\" with level identifier \"02070110\". Informational tokens are \"DB2 v12.1.6.0\", \"s2610161644\", \"DYN2610161644AMD64\", and Fix Pack \"0\". Product is installed at \"/opt/ibm/db2/V12.1\".",
+    "database": "CORPUS, created by the container at its first start; the instance password was a random value made for this run and not recorded"
+  },
+  "ci": {
+    "workflow": ".github/workflows/verify-official.yml",
+    "workflow_commit": "6ffed7e998af8ea886a10fadb1205c8193b5e4bd",
+    "run_url": "https://github.com/amrierscuo/github-linguist-hello-world-corpus/actions/runs/50381851932",
+    "job_url": "https://github.com/amrierscuo/github-linguist-hello-world-corpus/actions/runs/50381851932/job/155436492845",
+    "artifact": "sqlpl",
+    "retention": "GitHub keeps a run's log and artifacts for a limited time (90 days by default); this file keeps the output that the verification rests on."
+  },
+  "procedure": "The job started IBM's Db2 Community Edition container with a new database CORPUS, waited for its setup to complete, copied the unchanged hello.db2 into the container and ran it with the Db2 command line processor as the instance owner, then called the procedure.",
+  "cases": [
+    {
+      "extension": ".db2",
+      "folder": ".",
+      "files": [
+        "hello.db2"
+      ],
+      "sha256": {
+        "hello.db2": "c55e4740aa4e5219fe0e088e5b65551464ee9bc543a93270c6319643462b9dd8"
+      },
+      "commands": [
+        "db2 connect to CORPUS",
+        "db2 -tvf /tmp/hello.db2",
+        "db2 \"CALL corpus_greeting(?)\""
+      ],
+      "clp_output": [
+        "   Database Connection Information",
+        " Database server        = DB2/LINUXX8664 12.1.6.0",
+        " SQL authorization ID   = DB2INST1",
+        " Local database alias   = CORPUS",
+        "CREATE PROCEDURE corpus_greeting(OUT greeting VARCHAR(13))",
+        "LANGUAGE SQL",
+        "BEGIN ATOMIC",
+        "    SET greeting = 'Hello, ' || 'World!';",
+        "END",
+        "DB20000I  The SQL command completed successfully.",
+        "  Value of output parameters",
+        "  --------------------------",
+        "  Parameter Name  : GREETING",
+        "  Parameter Value : Hello, World!",
+        "  Return Status = 0"
+      ],
+      "expected": "The procedure is created, and CALL corpus_greeting(?) returns the OUT parameter GREETING = Hello, World!.",
+      "result": "verified"
+    }
+  ],
+  "syntax_verified": true,
+  "semantic_verified": true,
+  "notes": "The procedure body uses BEGIN ATOMIC and the || operator; Db2 accepted both."
+}

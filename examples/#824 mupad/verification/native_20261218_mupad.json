@@ -1,0 +1,75 @@
+{
+  "schema_version": 1,
+  "ordinal": 824,
+  "language": "mupad",
+  "timestamp_utc": "2026-12-18T20:52:34Z",
+  "platform": "GitHub-hosted runner, image ubuntu-24.04 version 20261129.29.1 (Ubuntu 24.04.5 LTS, x86_64)",
+  "scope": "Main sample hello.mu run unchanged with its official toolchain in a manually started GitHub Actions job.",
+  "toolchain": "MuPAD kernel (mupkern) of MATLAB R2023b Symbolic Math Toolbox 23.2, MuPAD version 23.2.0, terminal mode",
+  "toolchain_detail": {
+    "matlab": "23.2.0.3097123 (R2023b) Update 11",
+    "symbolic_math_toolbox": "23.2 (R2023b)",
+    "kernel": "<matlabroot>/bin/glnxa64/mupkern, started with -l <matlabroot>/toolbox/symbolic/mupad/lib",
+    "kernel_banner": [
+      "Symbolic Math Toolbox",
+      "MuPAD version 23.2.0 (R2023b)",
+      "Copyright 1997-2023 MathWorks, Inc"
+    ],
+    "install": "matlab-actions/setup-matlab@v2 (MathWorks), release R2023b, products MATLAB and Symbolic_Math_Toolbox",
+    "run": "matlab-actions/run-command@v2 (MathWorks), which starts MATLAB in batch mode; the kernel was started from that session with system()",
+    "license": "MathWorks' license for public projects on GitHub-hosted runners, accepted for this run",
+    "why_terminal_mode": "When MATLAB runs MuPAD code through read(symengine, ...) or evalin(symengine, ...), the output of MuPAD's print is not shown in the Command Window or captured by evalc, so it could not be observed that way. MuPAD's own terminal mode prints it; MuPAD also reports that its protocol function is only supported in the terminal version.",
+    "other_releases": {
+      "R2021a": {
+        "matlab": "9.10.0.2198249 (R2021a) Update 8",
+        "symbolic_math_toolbox": "8.7 (R2021a)",
+        "exit_code": 0,
+        "session": "Symbolic Math Toolbox\nMuPAD version 8.7.0 (R2021a)\nCopyright 1997-2020 MathWorks, Inc\n\n>> read(\"hello.mu\"):\n\"Hello, World!\"\n>> quit\n",
+        "session_utf8_hex": "53796d626f6c6963204d61746820546f6f6c626f780a4d755041442076657273696f6e20382e372e302028523230323161290a436f7079726967687420313939372d32303230204d617468576f726b732c20496e630a0a3e3e2072656164282268656c6c6f2e6d7522293a0a2248656c6c6f2c20576f726c6421220a3e3e20717569740a"
+      },
+      "R2026b": "MATLAB 26.2.0.3476561 (R2026b) Update 3: read(symengine, 'hello.mu') failed with \"Undefined function 'read' for input arguments of type 'symbolicEngine'\", and the installation has no mupkern program, so this release cannot run MuPAD files."
+    }
+  },
+  "ci": {
+    "workflow": ".github/workflows/verify-official.yml",
+    "workflow_commit": "427d15866728dd79bc0e645ed57ce7870786100f",
+    "run_url": "https://github.com/amrierscuo/github-linguist-hello-world-corpus/actions/runs/50385797457",
+    "job_url": "https://github.com/amrierscuo/github-linguist-hello-world-corpus/actions/runs/50385797457/job/155450430609",
+    "artifact": "matlab-R2023b",
+    "retention": "GitHub keeps a run's log and artifacts for a limited time (90 days by default); this file keeps the output that the verification rests on.",
+    "note": "R2021a: https://github.com/amrierscuo/github-linguist-hello-world-corpus/actions/runs/50385797457/job/155450430133; R2026b: https://github.com/amrierscuo/github-linguist-hello-world-corpus/actions/runs/50385797457/job/155450430684."
+  },
+  "procedure": "A MATLAB check script started the symbolic engine with sym(1), read the unchanged hello.mu with read(symengine, 'hello.mu'), and read a copy with the closing parenthesis removed, which MuPAD rejected. It then started MuPAD's kernel in terminal mode with system() and gave it two lines on standard input: read(\"hello.mu\"): and quit. The kernel's whole terminal session was saved.",
+  "cases": [
+    {
+      "extension": ".mu",
+      "folder": ".",
+      "files": [
+        "hello.mu"
+      ],
+      "sha256": {
+        "hello.mu": "dfed36a1f32f9d18ddbe5ae1bdc2c507879953c18ff35f02f684656e67ddc7b3"
+      },
+      "commands": [
+        "s = sym(1)",
+        "read(symengine, 'hello.mu')",
+        "printf 'read(\"hello.mu\"):\\nquit\\n' | mupkern -l <matlabroot>/toolbox/symbolic/mupad/lib"
+      ],
+      "exit_code": 0,
+      "stdout": "Symbolic Math Toolbox\nMuPAD version 23.2.0 (R2023b)\nCopyright 1997-2023 MathWorks, Inc\n\n>> read(\"hello.mu\"):\n\"Hello, World!\"\n>> quit\n",
+      "stdout_utf8_hex": "53796d626f6c6963204d61746820546f6f6c626f780a4d755041442076657273696f6e2032332e322e302028523230323362290a436f7079726967687420313939372d32303233204d617468576f726b732c20496e630a0a3e3e2072656164282268656c6c6f2e6d7522293a0a2248656c6c6f2c20576f726c6421220a3e3e20717569740a",
+      "syntax_checks": {
+        "read_symengine_hello_mu": "no error",
+        "broken_copy": {
+          "content": "print(\"Hello, World!\"",
+          "error": "Invalid input. Expected ')'."
+        }
+      },
+      "expected": "MuPAD's print shows the string Hello, World!, in the double quotes MuPAD uses when it prints a string.",
+      "result": "verified"
+    }
+  ],
+  "syntax_verified": true,
+  "semantic_verified": true,
+  "notes": "stdout is the kernel's whole terminal session: its banner, the echoed input lines, and the line \"Hello, World!\" that print wrote."
+}

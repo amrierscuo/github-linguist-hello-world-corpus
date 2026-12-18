@@ -1,0 +1,86 @@
+{
+  "schema_version": 1,
+  "ordinal": 697,
+  "language": "TL-Verilog",
+  "timestamp_utc": "2026-12-18T20:34:29Z",
+  "platform": "GitHub-hosted runner, image ubuntu-24.04 version 20261129.29.1 (Ubuntu 24.04.5 LTS, x86_64)",
+  "scope": "Main sample hello.tlv run unchanged with its official toolchain in a manually started GitHub Actions job.",
+  "toolchain": "Redwood EDA SandPiper(TM) 1.15-2026/12/06-beta-Pro through sandpiper-saas 1.1.1; Verilator 5.020 for simulation",
+  "toolchain_detail": {
+    "sandpiper_saas": "sandpiper-saas 1.1.1 from PyPI (author Redwood EDA, LLC); it sends the source to Redwood EDA's compile service and returns the generated files",
+    "terms": "SandPiper SaaS asks once whether its Terms of Service (https://makerchip.com/terms/) are accepted; the job answered y",
+    "sandpiper_output": [
+      "Please review our Terms of Service: https://makerchip.com/terms/.",
+      "Have you read and do you accept these Terms of Service? [y/N]: INFORM(0) (PROD_INFO):",
+      "\tSandPiper(TM) 1.15-2026/12/06-beta-Pro from Redwood EDA, LLC",
+      "\t(DEV) Run as: \"java -jar sandpiper.jar --outdir=out --nopath -i hello.tlv -o hello.sv",
+      "\tFor help, including product info, run with -h.",
+      "",
+      "INFORM(0) (LICENSE):",
+      "\tLicensed to \"Redwood EDA, LLC\" as: Full Edition.",
+      "",
+      "INFORM(0) (FILES):",
+      "\tReading \"hello.tlv\"",
+      "\tto produce:",
+      "\t\tTranslated HDL File: \"out/hello.sv\"",
+      "\t\tGenerated HDL File: \"out/hello_gen.sv\"",
+      "",
+      "INFORM(0) (VERSION): File 'hello.tlv' Line 1 (char 14)",
+      "\t+-------------vv--------------------------",
+      "\t>\\TLV_version 1a: tl-x.org",
+      "\t+-------------^^--------------------------",
+      "\tThis version of SandPiper(1.15-2026/12/06-beta-Pro) can read this TL-X Version (1a),",
+      "\tbut your version and license support TL-X 1d.",
+      "\tTo up-rev this file to TL-X 1d use \"--scrub\".",
+      "",
+      "You have agreed to our Terms of Service here: https://makerchip.com/terms."
+    ],
+    "generated_files": {
+      "hello.sv": {
+        "bytes": 325,
+        "sha256": "2f63226f9de7916e2445a8997f69e8de995da214fb7ab1442344aa90d5502759",
+        "text": "`line 2 \"hello.tlv\" 0\n//_\\SV\nmodule hello;\nwire [103:0] message;\ninitial begin\n  #1; $display(\"%s\", message); $finish;\nend\n`include \"hello_gen.sv\" //_\\TLV\n   //_|greeting\n      //_@0\n         assign GREETING_message_a0[103:0] = 104'h48656c6c6f2c20576f726c6421;\n         assign message = GREETING_message_a0;\n//_\\SV\nendmodule\n"
+      },
+      "hello_gen.sv": {
+        "bytes": 2637,
+        "sha256": "4430928488ed3721fe6bb06ceb2842809c453655c5c8d74e94ef574a8ecd4000"
+      }
+    },
+    "verilator": "Verilator 5.020 2024-01-01 rev (Debian 5.020-1)",
+    "verilator_info": "During the build Verilator showed the $info line that SandPiper puts in hello_gen.sv: SandPiper configuration: simulation; X-injection."
+  },
+  "ci": {
+    "workflow": ".github/workflows/verify-official.yml",
+    "workflow_commit": "5b99ed70db3868f8e22aec45f56c79236c279681",
+    "run_url": "https://github.com/amrierscuo/github-linguist-hello-world-corpus/actions/runs/50382885147",
+    "job_url": "https://github.com/amrierscuo/github-linguist-hello-world-corpus/actions/runs/50382885147/job/155440129551",
+    "artifact": "tlverilog",
+    "retention": "GitHub keeps a run's log and artifacts for a limited time (90 days by default); this file keeps the output that the verification rests on."
+  },
+  "procedure": "The job installed sandpiper-saas in a virtual environment, compiled the unchanged hello.tlv to hello.sv and hello_gen.sv, installed Verilator from Ubuntu, built the generated SystemVerilog as a binary and ran it once.",
+  "cases": [
+    {
+      "extension": ".tlv",
+      "folder": ".",
+      "files": [
+        "hello.tlv"
+      ],
+      "sha256": {
+        "hello.tlv": "3db4db31c5753c70e763f41c4a8b109f44ad21e04818dd2c218b45c4882c120a"
+      },
+      "commands": [
+        "printf 'y\\n' | sandpiper-saas -i hello.tlv -o hello.sv",
+        "verilator --binary --top-module hello -Wno-fatal -Wno-lint -Wno-style hello.sv",
+        "./obj_dir/Vhello"
+      ],
+      "exit_code": 0,
+      "stdout": "Hello, World!\n- hello.tlv:6: Verilog $finish\n",
+      "stdout_utf8_hex": "48656c6c6f2c20576f726c64210a2d2068656c6c6f2e746c763a363a20566572696c6f67202466696e6973680a",
+      "expected": "SandPiper compiles hello.tlv without errors; simulating the generated SystemVerilog prints Hello, World!.",
+      "result": "verified"
+    }
+  ],
+  "syntax_verified": true,
+  "semantic_verified": true,
+  "notes": "The first line of stdout is the sample's $display. The second line is Verilator's notice that $finish ran. SandPiper reported that hello.tlv uses TL-X version 1a, which it reads, and that its license supports 1d; that is information, not an error. The first attempt (run 50381851932) stopped at SandPiper's terms prompt, which had no answer."
+}

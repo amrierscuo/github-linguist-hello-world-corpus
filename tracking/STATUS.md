@@ -3,15 +3,15 @@
 | Coverage | Status |
 | --- | ---: |
 | Canonical entries with artifacts or drafts | 836 / 836 |
-| Entries with syntax verified for the main sample | 788 / 836 |
-| Entries with semantics verified for the main sample | 778 / 836 |
+| Entries with syntax verified for the main sample | 793 / 836 |
+| Entries with semantics verified for the main sample | 786 / 836 |
 | Language and extension pairs with files | 1749 / 1749 |
 | Distinct extensions with primary artifacts | 1489 / 1489 |
 | Pairs still missing an artifact | 0 |
 
 The 836 entries cover programming languages, data, markup and prose. The 1,749 language and extension pairs count shared suffixes separately.
 Extensions are not 836 additional languages, and verifying a language sample does not verify all its variants.
-Only a language's official or reference toolchain counts as verification. The [toolchain audit of 2026-12-18](AUDIT_20261218_OFFICIAL_TOOLCHAINS.md) reopened 57 entries whose only recorded run used an unofficial implementation. A second pass the same day verified 23 samples with their official tools and reopened 10 more.
+Only a language's official or reference toolchain counts as verification. The [toolchain audit of 2026-12-18](AUDIT_20261218_OFFICIAL_TOOLCHAINS.md) reopened 57 entries whose only recorded run used an unofficial implementation. A second pass the same day verified 23 samples with their official tools and reopened 10 more. A third pass, run with GitHub Actions, verified 8 more.
 
 [Verse](../examples/%23750%20Verse/README.md) was previously closed by documentary evidence and now has a direct UEFN and Fortnite run. The [progress tracker](progress.json) records the current resolved total.
 

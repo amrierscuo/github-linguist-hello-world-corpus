@@ -1,10 +1,10 @@
 # #407 MATLAB
 
-## Verification status
+## Verified on December 18, 2026 with MATLAB R2026b
 
-Syntax and behavior: **pending**. MATLAB, the official toolchain, has not run this sample. Since 2026-12-17 the corpus counts only a language's official or reference toolchain as verification. The GNU Octave 8.4.0 run recorded below used an independent, unofficial implementation, so it is kept as reference evidence and is not counted (reopened on 2026-12-18).
+MATLAB R2026b Update 3 (26.2.0.3476561) ran the unchanged `hello.m` on a GitHub-hosted Ubuntu 24.04 runner; it printed Hello, World! and a newline. MATLAB was installed with MathWorks' setup-matlab action and run with its run-command action. MATLAB R2023b Update 11 and R2021a Update 8 printed the same. [Workflow run](https://github.com/amrierscuo/github-linguist-hello-world-corpus/actions/runs/50381851932) from [verify-official.yml](../../.github/workflows/verify-official.yml). [Evidence](verification/native_20261218_matlab.json).
 
-## Reference run on November 18, 2026 (unofficial, not counted)
+## Earlier run on November 18, 2026 (GNU Octave 8.4.0, unofficial, superseded)
 
 GNU Octave executed the original MATLAB-compatible disp script and printed the exact greeting.
 
@@ -45,6 +45,6 @@ Verification of the main sample and each variant is recorded separately.
 | Extension | File / status |
 | --- | --- |
 | `.matlab` | [hello.matlab](variants/matlab-67b3d23b/hello.matlab) created; verification pending |
-| `.m` | [hello.m](hello.m) created; verification pending (unofficial reference run only) |
+| `.m` | [hello.m](hello.m) Syntax and behavior verified |
 
 </details>

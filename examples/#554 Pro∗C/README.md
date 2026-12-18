@@ -1,10 +1,10 @@
 # #554 Pro*C
 
-## Verification status
+## Verified on December 18, 2026 with Oracle Pro*C/C++ 23.26.4
 
-Syntax and behavior: **pending**. The Oracle Pro*C/C++ precompiler, the official toolchain, has not run this sample. Since 2026-12-17 the corpus counts only a language's official or reference toolchain as verification. The PostgreSQL ECPG run recorded below used an independent, unofficial implementation, so it is kept as reference evidence and is not counted (reopened on 2026-12-18).
+Oracle's Pro*C/C++ precompiler, Release 23.26.4.0.0 from the Oracle Instant Client 23.26.4 Precompiler package, precompiled the unchanged `hello.pc` with full C parsing on a GitHub-hosted Ubuntu 24.04 runner. GCC 13.3.0 compiled the generated `hello.c` and linked it with the Instant Client's `libclntsh`; the program printed Hello, World! and a newline, exit code 0. The sample needs no database connection: it declares the host variable `greeting` in a declare section and prints it. [Workflow run](https://github.com/amrierscuo/github-linguist-hello-world-corpus/actions/runs/50381851932) from [verify-official.yml](../../.github/workflows/verify-official.yml). [Evidence](verification/native_20261218_proc.json).
 
-## Reference run on November 18, 2026 (unofficial, not counted)
+## Earlier run on November 18, 2026 (PostgreSQL ECPG, unofficial, superseded)
 
 The compatible embedded-SQL precompiler translated the unmodified source and preserved its declared C host variable. Running the generated executable printed the exact greeting.
 
@@ -57,6 +57,6 @@ Verification of the main sample and each variant is recorded separately.
 
 | Extension | File / status |
 | --- | --- |
-| `.pc` | [hello.pc](hello.pc) created; verification pending (unofficial reference run only) |
+| `.pc` | [hello.pc](hello.pc) Syntax and behavior verified |
 
 </details>

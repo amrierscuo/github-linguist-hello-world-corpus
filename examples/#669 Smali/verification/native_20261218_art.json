@@ -1,0 +1,66 @@
+{
+  "schema_version": 1,
+  "ordinal": 669,
+  "language": "Smali",
+  "timestamp_utc": "2026-12-18T20:29:37Z",
+  "platform": "GitHub-hosted runner, image ubuntu-24.04 version 20261129.29.1 (Ubuntu 24.04.5 LTS, x86_64)",
+  "scope": "Main sample Hello.smali run unchanged with its official toolchain in a manually started GitHub Actions job.",
+  "toolchain": "smali 2.5.2 (assembler) and the Android Runtime (ART) of Android 14, API 34, in the Android Emulator 37.3.10.0",
+  "toolchain_detail": {
+    "smali_jar": {
+      "url": "https://bitbucket.org/JesusFreke/smali/downloads/smali-2.5.2.jar",
+      "sha256": "9544299578b16f771d8aa8eaefe0d3718ca03478c16f3c356f2fcf1366bfb116"
+    },
+    "java": [
+      "openjdk version \"17.0.21.1\" 2026-11-17",
+      "OpenJDK Runtime Environment Temurin-17.0.21.1+2 (build 17.0.21.1+2)",
+      "OpenJDK 64-Bit Server VM Temurin-17.0.21.1+2 (build 17.0.21.1+2, mixed mode, sharing)"
+    ],
+    "dex": {
+      "file": "hello.dex",
+      "bytes": 648,
+      "sha256": "6d25c80ab7f3dba2bc316dd69f4252747848d56f8458078bd77c7f9947e3b7ac"
+    },
+    "emulator": "Android Emulator 37.3.10.0 (build_id 16970787), started by reactivecircus/android-emulator-runner@v2 with -no-window -gpu swiftshader_indirect -no-snapshot; boot completed in about 29 s",
+    "system_image": "system-images;android-34;google_apis;x86_64 from sdkmanager (Android SDK license accepted for this run)",
+    "device_properties": {
+      "ro.build.fingerprint": "google/sdk_gphone64_x86_64/emu64xa:14/UE1A.230829.050/12077443:userdebug/dev-keys",
+      "ro.build.version.sdk": "34",
+      "persist.sys.dalvik.vm.lib.2": "libart.so"
+    }
+  },
+  "ci": {
+    "workflow": ".github/workflows/verify-official.yml",
+    "workflow_commit": "6ffed7e998af8ea886a10fadb1205c8193b5e4bd",
+    "run_url": "https://github.com/amrierscuo/github-linguist-hello-world-corpus/actions/runs/50381851932",
+    "job_url": "https://github.com/amrierscuo/github-linguist-hello-world-corpus/actions/runs/50381851932/job/155436492726",
+    "artifact": "smali",
+    "retention": "GitHub keeps a run's log and artifacts for a limited time (90 days by default); this file keeps the output that the verification rests on."
+  },
+  "procedure": "The job assembled the unchanged Hello.smali with smali 2.5.2, enabled KVM, booted an Android 14 emulator, pushed hello.dex to /data/local/tmp and ran its Hello class with dalvikvm, the command-line launcher of the Android Runtime.",
+  "cases": [
+    {
+      "extension": ".smali",
+      "folder": ".",
+      "files": [
+        "Hello.smali"
+      ],
+      "sha256": {
+        "Hello.smali": "63dea45069051727869c30e5ef637fb1636507dc8f9305e580f433e27d9879b3"
+      },
+      "commands": [
+        "java -jar smali-2.5.2.jar assemble Hello.smali -o hello.dex",
+        "adb push hello.dex /data/local/tmp/hello.dex",
+        "adb shell dalvikvm -cp /data/local/tmp/hello.dex Hello"
+      ],
+      "exit_code": 0,
+      "stdout": "Hello, World!\n",
+      "stdout_utf8_hex": "48656c6c6f2c20576f726c64210a",
+      "expected": "smali assembles a valid DEX; ART runs Hello.main, which prints Hello, World! and a newline.",
+      "result": "verified"
+    }
+  ],
+  "syntax_verified": true,
+  "semantic_verified": true,
+  "notes": "Each script line of the emulator step runs as its own command, and a non-zero exit fails the step; the step passed. persist.sys.dalvik.vm.lib.2 = libart.so shows that the runtime is ART."
+}

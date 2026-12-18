@@ -1,10 +1,10 @@
 # #637 SQLPL
 
-## Verification status
+## Verified on December 18, 2026 with IBM Db2 Community Edition 12.1.6.0
 
-Syntax and behavior: **pending**. IBM Db2, the official toolchain, has not run this sample. Since 2026-12-17 the corpus counts only a language's official or reference toolchain as verification. The HSQLDB 2.7.4 run recorded below used an independent, unofficial implementation, so it is kept as reference evidence and is not counted (reopened on 2026-12-18).
+IBM Db2 Community Edition 12.1.6.0, in IBM's container image, ran the unchanged `hello.db2` with `db2 -tvf` on a GitHub-hosted Ubuntu 24.04 runner. The file's `--#SET TERMINATOR @` line set the statement terminator, and `CREATE PROCEDURE corpus_greeting` completed (DB20000I). `CALL corpus_greeting(?)` returned the output parameter GREETING = Hello, World!, return status 0. [Workflow run](https://github.com/amrierscuo/github-linguist-hello-world-corpus/actions/runs/50381851932) from [verify-official.yml](../../.github/workflows/verify-official.yml). [Evidence](verification/native_20261218_db2.json).
 
-## Reference run on November 18, 2026 (unofficial, not counted)
+## Earlier run on November 18, 2026 (HSQLDB 2.7.4, unofficial, superseded)
 
 The compatible SQL/PSM engine created the procedure and invoked it through JDBC. The registered OUT parameter returned the exact greeting.
 
@@ -54,6 +54,6 @@ Verification of the main sample and each variant is recorded separately.
 | Extension | File / status |
 | --- | --- |
 | `.sql` | [hello.sql](variants/sql-614f3a43/hello.sql) created; verification pending |
-| `.db2` | [hello.db2](hello.db2) created; verification pending (unofficial reference run only) |
+| `.db2` | [hello.db2](hello.db2) Syntax and behavior verified |
 
 </details>

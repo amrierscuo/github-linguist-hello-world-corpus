@@ -20883,25 +20883,24 @@
       "creation_status": "existing",
       "artifact_created": true,
       "syntax_verified": true,
-      "semantic_verified": false,
-      "verification_log": "examples/#365 Kusto/verification/toolchain.json",
+      "semantic_verified": true,
+      "verification_log": "examples/#365 Kusto/verification/native_20261218_kusto_emulator.json",
       "verified_artifact_sha256": {
         "examples/#365 Kusto/hello.kql": "70a3f13183759f7b0b96a2d2ef87da52e07baa0cfadc89a08880c41a92a66b01"
       },
       "based_on": null,
       "documentation": "examples/#365 Kusto/README.md",
       "supporting_files": [],
-      "validation_command": "pwsh -NoProfile -File verify.ps1 /path/to/Kusto.Language.dll",
-      "expected_result": "Parser e analizzatore producono zero diagnostiche; engine atteso: una riga greeting=Hello, World!.",
+      "validation_command": "POST {\"db\": \"NetDefaultDB\", \"csl\": <contents of hello.kql>} to the Kusto emulator's /v1/rest/query endpoint",
+      "expected_result": "The query returns one row with the string column greeting = Hello, World!.",
       "sources": [
         "https://learn.microsoft.com/en-us/kusto/query/print-operator",
         "https://learn.microsoft.com/en-us/kusto/query/strcat-function",
-        "https://github.com/microsoft/Kusto-Query-Language"
+        "https://github.com/microsoft/Kusto-Query-Language",
+        "https://learn.microsoft.com/en-us/azure/data-explorer/kusto-emulator-overview"
       ],
-      "blockers": [
-        "Azure Data Explorer or the Kusto emulator not run for behavior; only an unofficial chDB 3.7.1 (ClickHouse KQL compatibility) run is recorded."
-      ],
-      "notes": "Syntax verified by Microsoft's Kusto.Language parser 12.4.1. Behavior pending: only an unofficial chDB 3.7.1 (ClickHouse KQL compatibility) run is recorded; it is reference evidence, not verification."
+      "blockers": [],
+      "notes": "Verified on 2026-12-18 with Microsoft's Kusto emulator for Linux (engine 1.0.9848.8634) on a GitHub-hosted Ubuntu 24.04 runner: the unchanged hello.kql returned one row, greeting = Hello, World!. Syntax was also checked with Microsoft's Kusto.Language parser 12.4.1. The chDB 3.7.1 run (2026-11-18) stays as reference."
     },
     {
       "language_ordinal": 366,
@@ -22865,15 +22864,17 @@
       ],
       "creation_status": "existing",
       "artifact_created": true,
-      "syntax_verified": false,
-      "semantic_verified": false,
-      "verification_log": "examples/#407 MATLAB/verification/native_20261118_main.json",
-      "verified_artifact_sha256": {},
+      "syntax_verified": true,
+      "semantic_verified": true,
+      "verification_log": "examples/#407 MATLAB/verification/native_20261218_matlab.json",
+      "verified_artifact_sha256": {
+        "examples/#407 MATLAB/hello.m": "a7c821fc75515533494fb9259e141f9a8206c7aeb15bccdc251747f60d440b60"
+      },
       "based_on": null,
       "documentation": "examples/#407 MATLAB/README.md",
       "supporting_files": [],
-      "validation_command": "octave --no-gui --quiet hello.m",
-      "expected_result": "stdout Hello, World! e LF.",
+      "validation_command": "In MATLAB, from the sample folder: run('hello.m')",
+      "expected_result": "Prints Hello, World! and a newline.",
       "sources": [
         {
           "title": "MathWorks disp",
@@ -22882,12 +22883,11 @@
         {
           "title": "GNU Octave manuale",
           "url": "https://docs.octave.org/latest/"
-        }
+        },
+        "https://github.com/matlab-actions/setup-matlab"
       ],
-      "blockers": [
-        "MATLAB not run. Only an unofficial GNU Octave 8.4.0 run is recorded; it is reference evidence, not verification."
-      ],
-      "notes": "Pending: only an unofficial GNU Octave 8.4.0 run is recorded; it is reference evidence, not verification."
+      "blockers": [],
+      "notes": "Verified on 2026-12-18 with MATLAB R2026b Update 3 on a GitHub-hosted Ubuntu 24.04 runner: run('hello.m') printed Hello, World!. R2023b Update 11 and R2021a Update 8 printed the same. The GNU Octave 8.4.0 run (2026-11-18) stays as reference."
     },
     {
       "language_ordinal": 408,
@@ -30404,22 +30404,23 @@
       ],
       "creation_status": "existing",
       "artifact_created": true,
-      "syntax_verified": false,
-      "semantic_verified": false,
-      "verification_log": "examples/#554 Pro∗C/verification/native_20261118_wave736_main.json",
-      "verified_artifact_sha256": {},
+      "syntax_verified": true,
+      "semantic_verified": true,
+      "verification_log": "examples/#554 Pro∗C/verification/native_20261218_proc.json",
+      "verified_artifact_sha256": {
+        "examples/#554 Pro∗C/hello.pc": "91d874ab714e9d776fa0355487bb9291a8baea005be0bb4b2c30944d081b2af6"
+      },
       "based_on": null,
       "documentation": "examples/#554 Pro∗C/README.md",
       "supporting_files": [],
-      "validation_command": "./hello",
-      "expected_result": "Hello, World! seguito da newline; exit0.",
+      "validation_command": "proc iname=hello.pc oname=hello.c sys_include=(<system include dirs>); gcc -I<Instant Client sdk/include> hello.c -L<Instant Client> -lclntsh -o hello; ./hello",
+      "expected_result": "Pro*C precompiles hello.pc without errors; the compiled program prints Hello, World! and a newline and exits with code 0.",
       "sources": [
-        "https://docs.oracle.com/en/database/oracle/oracle-database/19/lnpcc/c-c-programmers-guide.pdf"
+        "https://docs.oracle.com/en/database/oracle/oracle-database/19/lnpcc/c-c-programmers-guide.pdf",
+        "https://www.oracle.com/database/technologies/instant-client/linux-x86-64-downloads.html"
       ],
-      "blockers": [
-        "The Oracle Pro*C/C++ precompiler not run. Only an unofficial PostgreSQL ECPG run is recorded; it is reference evidence, not verification."
-      ],
-      "notes": "Pending: only an unofficial PostgreSQL ECPG run is recorded; it is reference evidence, not verification."
+      "blockers": [],
+      "notes": "Verified on 2026-12-18 with Oracle Pro*C/C++ 23.26.4.0.0 from the Oracle Instant Client 23.26.4 Precompiler package on a GitHub-hosted Ubuntu 24.04 runner: proc precompiled the unchanged hello.pc with full C parsing, GCC 13.3.0 built the result against libclntsh, and the program printed Hello, World!. The PostgreSQL ECPG run (2026-11-18) stays as reference."
     },
     {
       "language_ordinal": 555,
@@ -33778,15 +33779,15 @@
       "based_on": null,
       "documentation": "examples/#614 Rez/README.md",
       "supporting_files": [],
-      "validation_command": "Rez -i /path/to/MacSDK/RezHeaders hello.r -o build/hello.rsrc; DeRez -only TEXT build/hello.rsrc",
-      "expected_result": "Hello, World! nell’output o nel dato conforme, secondo l’ambito descritto.",
+      "validation_command": "Rez -i <MPW RIncludes> -useDF -o hello.rsrc hello.r; DeRez -useDF hello.rsrc",
+      "expected_result": "DeRez shows resource 'TEXT' (128) with the data Hello, World!.",
       "sources": [
         "https://developer.apple.com/library/archive/documentation/DeveloperTools/Conceptual/Cpp/Resources/Resources.html"
       ],
       "blockers": [
-        "Apple Rez (Xcode or MPW) not run. Only an unofficial Retro68 Rez run is recorded; it is reference evidence, not verification."
+        "Apple Rez with MPW's Types.r not run. Xcode 16.4's Rez stops at #include \"Types.r\" because current Xcode ships no Types.r and no 'TEXT' declaration (checked on 2026-12-18). The recorded Retro68 Rez run used an independent, unofficial implementation and is kept as reference evidence only."
       ],
-      "notes": "Pending: only an unofficial Retro68 Rez run is recorded; it is reference evidence, not verification."
+      "notes": "Pending: Xcode 16.4's Rez cannot compile the sample without MPW's Types.r (2026-12-18). Only an unofficial Retro68 Rez run is recorded; it is reference evidence, not verification."
     },
     {
       "language_ordinal": 615,
@@ -36523,22 +36524,23 @@
       ],
       "creation_status": "existing",
       "artifact_created": true,
-      "syntax_verified": false,
-      "semantic_verified": false,
-      "verification_log": "examples/#637 SQLPL/verification/native_20261118_wave736_main.json",
-      "verified_artifact_sha256": {},
+      "syntax_verified": true,
+      "semantic_verified": true,
+      "verification_log": "examples/#637 SQLPL/verification/native_20261218_db2.json",
+      "verified_artifact_sha256": {
+        "examples/#637 SQLPL/hello.db2": "c55e4740aa4e5219fe0e088e5b65551464ee9bc543a93270c6319643462b9dd8"
+      },
       "based_on": null,
       "documentation": "examples/#637 SQLPL/README.md",
       "supporting_files": [],
-      "validation_command": "db2 -td@ -vf hello.db2",
-      "expected_result": "Il parametro OUT greeting vale Hello, World! dopo CALL corpus_greeting(?).",
+      "validation_command": "db2 connect to CORPUS; db2 -tvf hello.db2; db2 \"CALL corpus_greeting(?)\"",
+      "expected_result": "The procedure is created, and CALL corpus_greeting(?) returns the OUT parameter GREETING = Hello, World!.",
       "sources": [
-        "https://www.ibm.com/docs/en/db2-for-zos/12.0.0?topic=procedures-sql-procedure-body"
+        "https://www.ibm.com/docs/en/db2-for-zos/12.0.0?topic=procedures-sql-procedure-body",
+        "https://www.ibm.com/db2"
       ],
-      "blockers": [
-        "IBM Db2 not run. Only an unofficial HSQLDB 2.7.4 run is recorded; it is reference evidence, not verification."
-      ],
-      "notes": "Pending: only an unofficial HSQLDB 2.7.4 run is recorded; it is reference evidence, not verification."
+      "blockers": [],
+      "notes": "Verified on 2026-12-18 with IBM Db2 Community Edition 12.1.6.0 on a GitHub-hosted Ubuntu 24.04 runner: db2 -tvf created the procedure from the unchanged hello.db2, and CALL corpus_greeting(?) returned GREETING = Hello, World!. The HSQLDB 2.7.4 run (2026-11-18) stays as reference."
     },
     {
       "language_ordinal": 638,
@@ -38041,26 +38043,26 @@
       "creation_status": "existing",
       "artifact_created": true,
       "syntax_verified": true,
-      "semantic_verified": false,
-      "verification_log": "examples/#669 Smali/verification/native_20261118_main.json",
+      "semantic_verified": true,
+      "verification_log": "examples/#669 Smali/verification/native_20261218_art.json",
       "verified_artifact_sha256": {
         "examples/#669 Smali/Hello.smali": "63dea45069051727869c30e5ef637fb1636507dc8f9305e580f433e27d9879b3"
       },
       "based_on": null,
       "documentation": "examples/#669 Smali/README.md",
       "supporting_files": [],
-      "validation_command": "smali assemble Hello.smali -o build/hello.dex",
-      "expected_result": "DEX valido; main stampa Hello, World! sul runtime Android.",
+      "validation_command": "java -jar smali-2.5.2.jar assemble Hello.smali -o hello.dex; adb push hello.dex /data/local/tmp/; adb shell dalvikvm -cp /data/local/tmp/hello.dex Hello",
+      "expected_result": "smali assembles a valid DEX; ART runs Hello.main, which prints Hello, World! and a newline.",
       "sources": [
         {
           "title": "Smali",
           "url": "https://github.com/google/smali"
-        }
+        },
+        "https://source.android.com/docs/core/runtime",
+        "https://developer.android.com/studio/run/emulator-commandline"
       ],
-      "blockers": [
-        "the Android Runtime (ART) not run for behavior; only an unofficial dex2jar 2.4 on a JVM check is recorded."
-      ],
-      "notes": "Syntax verified by smali 2.5.2. Behavior pending: only an unofficial dex2jar 2.4 on a JVM check is recorded; it is reference evidence, not verification."
+      "blockers": [],
+      "notes": "Verified on 2026-12-18 on a GitHub-hosted Ubuntu 24.04 runner: smali 2.5.2 assembled the unchanged Hello.smali, and the Android Runtime of Android 14 (API 34) in the Android Emulator 37.3.10.0 ran it with dalvikvm; it printed Hello, World!. The dex2jar 2.4 on a JVM check (2026-11-18) stays as reference."
     },
     {
       "language_ordinal": 670,
@@ -39248,23 +39250,24 @@
       "creation_status": "existing",
       "artifact_created": true,
       "syntax_verified": true,
-      "semantic_verified": false,
-      "verification_log": "examples/#697 TL-Verilog/verification/native_20261119_wave800_main.json",
+      "semantic_verified": true,
+      "verification_log": "examples/#697 TL-Verilog/verification/native_20261218_sandpiper.json",
       "verified_artifact_sha256": {
         "examples/#697 TL-Verilog/hello.tlv": "3db4db31c5753c70e763f41c4a8b109f44ad21e04818dd2c218b45c4882c120a"
       },
       "based_on": null,
       "documentation": "examples/#697 TL-Verilog/README.md",
       "supporting_files": [],
-      "validation_command": "sandpiper-saas -i hello.tlv -o build/hello.sv; iverilog -g2012 -o build/hello.vvp build/hello.sv; vvp build/hello.vvp",
-      "expected_result": "Hello, World! nel risultato conforme, secondo l’ambito descritto.",
+      "validation_command": "sandpiper-saas -i hello.tlv -o hello.sv; verilator --binary --top-module hello hello.sv; ./obj_dir/Vhello",
+      "expected_result": "SandPiper compiles hello.tlv without errors; simulating the generated SystemVerilog prints Hello, World!.",
       "sources": [
-        "https://github.com/TL-X-org/tlv-comp"
+        "https://github.com/TL-X-org/tlv-comp",
+        "https://pypi.org/project/sandpiper-saas/",
+        "https://www.redwoodeda.com/",
+        "https://verilator.org/guide/latest/"
       ],
-      "blockers": [
-        "Redwood EDA SandPiper not run for behavior; only an unofficial Icarus Verilog on adapted SVGen output check is recorded."
-      ],
-      "notes": "Syntax verified by the TL-X.org SVGen compiler fork 8b0a745130a3. Behavior pending: only an unofficial Icarus Verilog on adapted SVGen output check is recorded; it is reference evidence, not verification."
+      "blockers": [],
+      "notes": "Verified on 2026-12-18 with Redwood EDA SandPiper 1.15, reached through sandpiper-saas 1.1.1, on a GitHub-hosted Ubuntu 24.04 runner: SandPiper compiled the unchanged hello.tlv without errors, and Verilator 5.020 simulated the generated SystemVerilog, which printed Hello, World!. The TL-X.org SVGen syntax check and the Icarus Verilog behavior check (2026-11-19) stay as reference."
     },
     {
       "language_ordinal": 698,
@@ -48639,22 +48642,23 @@
       ],
       "creation_status": "existing",
       "artifact_created": true,
-      "syntax_verified": false,
-      "semantic_verified": false,
-      "verification_log": "examples/#824 mupad/verification/native_20261119_wave756_main.json",
-      "verified_artifact_sha256": {},
+      "syntax_verified": true,
+      "semantic_verified": true,
+      "verification_log": "examples/#824 mupad/verification/native_20261218_mupad.json",
+      "verified_artifact_sha256": {
+        "examples/#824 mupad/hello.mu": "dfed36a1f32f9d18ddbe5ae1bdc2c507879953c18ff35f02f684656e67ddc7b3"
+      },
       "based_on": null,
       "documentation": "examples/#824 mupad/README.md",
       "supporting_files": [],
-      "validation_command": "Caricare/eseguire hello.mu in MuPAD e registrare la rappresentazione della stringa.",
-      "expected_result": "MuPAD print mostra il valore stringa Hello, World!, eventualmente delimitato da virgolette.",
+      "validation_command": "From a MATLAB R2023b session: printf 'read(\"hello.mu\"):\\nquit\\n' | <matlabroot>/bin/glnxa64/mupkern -l <matlabroot>/toolbox/symbolic/mupad/lib",
+      "expected_result": "MuPAD's print shows the string Hello, World!, in the double quotes MuPAD uses when it prints a string.",
       "sources": [
-        "https://www.mathworks.com/help/symbolic/mupad.html"
+        "https://www.mathworks.com/help/symbolic/mupad.html",
+        "https://www.mathworks.com/help/releases/R2023b/symbolic/read.html"
       ],
-      "blockers": [
-        "MuPAD (MATLAB Symbolic Math Toolbox) not run. Only an unofficial Giac 1.9.0 in MuPAD mode run is recorded; it is reference evidence, not verification."
-      ],
-      "notes": "Pending: only an unofficial Giac 1.9.0 in MuPAD mode run is recorded; it is reference evidence, not verification."
+      "blockers": [],
+      "notes": "Verified on 2026-12-18 on a GitHub-hosted Ubuntu 24.04 runner with the MuPAD kernel of MATLAB R2023b (MuPAD 23.2.0), started in terminal mode from a MATLAB session: read(\"hello.mu\") printed \"Hello, World!\". MATLAB R2021a (MuPAD 8.7.0) printed the same. In both releases read(symengine, 'hello.mu') read the file without error, and a copy without its closing parenthesis was rejected. MATLAB R2026b no longer runs MuPAD files. The Giac 1.9.0 run (2026-11-19) stays as reference."
     },
     {
       "language_ordinal": 825,

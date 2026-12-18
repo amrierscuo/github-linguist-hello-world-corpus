@@ -1,10 +1,10 @@
 # #697 TL-Verilog
 
-## Verification status
+## Verified on December 18, 2026 with Redwood EDA SandPiper 1.15
 
-Syntax: **verified** with the TL-X.org SVGen compiler fork 8b0a745130a3 ([evidence](verification/native_20261119_wave800_main.json)). Behavior: **pending**: Redwood EDA SandPiper, the official runtime, has not run this sample. Since 2026-12-17 the corpus counts only a language's official or reference toolchain as verification. The behavior check recorded below used Icarus Verilog on adapted SVGen output, which is not the official runtime, so it is kept as reference evidence and is not counted (reopened on 2026-12-18).
+Redwood EDA's SandPiper 1.15 (2026/12/06 beta) compiled the unchanged `hello.tlv` without errors, reached through the sandpiper-saas 1.1.1 client, which sends the file to Redwood EDA's compile service. It produced `hello.sv` and `hello_gen.sv`. Verilator 5.020 built and simulated the generated SystemVerilog on a GitHub-hosted Ubuntu 24.04 runner; the simulation printed Hello, World!, followed by Verilator's own `$finish` notice. [Workflow run](https://github.com/amrierscuo/github-linguist-hello-world-corpus/actions/runs/50382885147) from [verify-official.yml](../../.github/workflows/verify-official.yml). [Evidence](verification/native_20261218_sandpiper.json).
 
-## Run on November 19, 2026 (syntax counted; behavior check unofficial, not counted)
+## Earlier run on November 19, 2026 (TL-X.org SVGen syntax check; Icarus Verilog behavior check, unofficial; superseded)
 
 The upstream compiler lowered the 1a greeting design. The verification adapted its legacy net declaration for Icarus Verilog, which simulated the generated design and emitted the exact greeting.
 
@@ -63,6 +63,6 @@ Verification of the main sample and each variant is recorded separately.
 
 | Extension | File / status |
 | --- | --- |
-| `.tlv` | [hello.tlv](hello.tlv) syntax verified; behavior pending (unofficial reference run only) |
+| `.tlv` | [hello.tlv](hello.tlv) Syntax and behavior verified |
 
 </details>
