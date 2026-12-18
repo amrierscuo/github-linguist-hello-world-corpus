@@ -1,0 +1,97 @@
+{
+  "schema_version": 1,
+  "ordinal": 676,
+  "language": "SourcePawn",
+  "timestamp_utc": "2026-12-18T13:50:24Z",
+  "platform": "Microsoft Windows 11 Home 10.0.26300 x64 (native)",
+  "scope": "Main sample hello.sp: compiled with the SourceMod compiler and loaded as a plugin on a Source dedicated server. The .inc variant and its main.sp were not part of this run.",
+  "toolchain": "SourceMod 1.12.0.7265 (spcomp64 and runtime) with Metamod:Source 1.12.0-dev+1231 on the Half-Life 2: Deathmatch dedicated server build 11345306 (srcds_win64.exe)",
+  "toolchain_detail": {
+    "sourcemod_url": "https://sm.alliedmods.net/smdrop/1.12/sourcemod-1.12.0-git7265-windows.zip",
+    "sourcemod_sha256": "63dbf5da2557c10b3986791fd29e5b95e9282777837769ef29378bb0e1fc7784",
+    "metamod_url": "https://mms.alliedmods.net/mmsdrop/1.12/mmsource-1.12.0-git1231-windows.zip",
+    "metamod_sha256": "9ea0df1022e49af680a0abfd037f91ffc331f6bda113e161d2c460e3a76fce32",
+    "server": "Half-Life 2: Deathmatch Dedicated Server, Steam app 232370, installed with SteamCMD (anonymous login) from https://steamcdn-a.akamaihd.net/client/installer/steamcmd.zip (sha256 7669b170dee42db8ee2273775ed7dfb2d173bdba1b849f70d2c7b379290bce13; steamcmd.exe Authenticode valid, Valve)",
+    "spcomp64_sha256": "2354b0375df7bb13f43f7774acf613ff80305ac403466a2d392dd707c7d9bb72",
+    "sourcemod_config_change": "addons/sourcemod/configs/core.cfg: DisableAutoUpdate set to yes, so the server made no update requests during the run"
+  },
+  "procedure": "spcomp64 hello.sp -i<SourceMod include> -ohello.smx in a scratch copy of the sample (byte-identical); hello.smx copied to addons/sourcemod/plugins; srcds_win64.exe started with the arguments below, bound to 127.0.0.1 in LAN mode with console logging; after the map loaded, version, meta version, sm version and sm plugins list were sent over RCON on 127.0.0.1, then quit.",
+  "compile": {
+    "command": "spcomp64 hello.sp -i<SourceMod include> -ohello.smx",
+    "exit_code": 0,
+    "stdout": "SourcePawn Compiler 1.12.0.7265\nCopyright (c) 1997-2006 ITB CompuPhase\nCopyright (c) 2004-2024 AlliedModders LLC\n\nCode size:         3536 bytes\nData size:         2296 bytes\nStack/heap size:      16452 bytes\nTotal requirements:   22284 bytes\n",
+    "stderr": "",
+    "smx_sha256": "0fcebe6b83eb3d4f03f26220feca02cfd82bf5a3422457a3f54a116db0894597"
+  },
+  "server_arguments": [
+    "-console",
+    "-game",
+    "hl2mp",
+    "-ip",
+    "127.0.0.1",
+    "-port",
+    "27115",
+    "-nohltv",
+    "-condebug",
+    "-norestart",
+    "+sv_lan",
+    "1",
+    "+maxplayers",
+    "2",
+    "+map",
+    "dm_lockdown",
+    "+rcon_password",
+    "<random rcon password>"
+  ],
+  "cases": [
+    {
+      "extension": ".sp",
+      "folder": ".",
+      "files": [
+        "hello.sp"
+      ],
+      "sha256": {
+        "hello.sp": "9adce853405e56e1a5d37b2f24f6a1fa26ce44f253b085c06b5e4749fba1ff21"
+      },
+      "after": "",
+      "exit_code": 0,
+      "output_lines": [
+        "Network: IP 127.0.0.1, mode MP, dedicated Yes, ports 27115 SV / 27005 CL",
+        "[META] Loaded 1 plugin.",
+        "Hello, World!",
+        "[META] Loaded 0 plugins (1 already loaded)"
+      ],
+      "expected": "Plugin compiled; the server console shows Hello, World! when the plugin loads",
+      "match": true
+    }
+  ],
+  "console_log": [
+    "Parent cvar in server.dll not allowed (hl2mp_bot_debug_ammo_scavenging)",
+    "Unable to load plugin \"addons/metamod/bin/server\"",
+    "maxplayers set to 2",
+    "maxplayers set to 2",
+    "Network: IP 127.0.0.1, mode MP, dedicated Yes, ports 27115 SV / 27005 CL",
+    "[META] Loaded 1 plugin.",
+    "Hello, World!",
+    "Using map cycle file 'cfg/mapcycle_default.txt'.  ('cfg\\mapcycle.txt' was not found.)",
+    "Error loading cfg/vscript_convar_allowlist.txt",
+    "VSCRIPT: Started VScript virtual machine using script language 'Squirrel'",
+    "Script not found (scripts/vscripts/mapspawn.nut) ",
+    "Set motd from file 'cfg/motd_default.txt'.  ('cfg/motd.txt' was not found.)",
+    "Set motd_text from file 'cfg/motd_text_default.txt'.  ('cfg/motd_text.txt' was not found.)",
+    "SV_ActivateServer: setting tickrate to 66.7",
+    "'server.cfg' not present; not executing.",
+    "Server is hibernating",
+    "[META] Loaded 0 plugins (1 already loaded)",
+    "Shutdown function ShutdownMixerControls() not in list!!!"
+  ],
+  "rcon": {
+    "version": "Build Label:          11345306   # Uniquely identifies each build\nNetwork PatchVersion: 11345306   # Determines client and server compatibility\nProtocol version:           24   # High level network protocol version\nServer version:       11345306\nServer AppID:           232370\n",
+    "meta version": " Metamod:Source Version Information\n    Metamod:Source version 1.12.0-dev+1231\n    Plugin interface version: 16:14\n    SourceHook version: 5:5\n    Loaded As: Valve Server Plugin\n    Compiled on: Nov 25 2026 18:06:01\n    Built from: https://github.com/alliedmodders/metamod-source/commit/a78d029\n    Build ID: 1231:a78d029\n    http://www.metamodsource.net/\n",
+    "sm version": " SourceMod Version Information:\n    SourceMod Version: 1.12.0.7265\n    SourcePawn Engine: 1.12.0.7265, interp-x86 (build 1.12.0.7265 NO JIT)\n    SourcePawn API: v1 = 5, v2 = 16\n    Compiled on: Dec  9 2026 05:03:35\n    Built from: https://github.com/alliedmodders/sourcemod/commit/334baf647\n    Build ID: 7265:334baf647\n    http://www.sourcemod.net/\n",
+    "sm plugins list": "[SM] Listing 18 plugins:\n  01 \"Admin File Reader\" (1.12.0.7265) by AlliedModders LLC\n  02 \"Admin Help\" (1.12.0.7265) by AlliedModders LLC\n  03 \"Admin Menu\" (1.12.0.7265) by AlliedModders LLC\n  04 \"Anti-Flood\" (1.12.0.7265) by AlliedModders LLC\n  05 \"Basic Ban Commands\" (1.12.0.7265) by AlliedModders LLC\n  06 \"Basic Chat\" (1.12.0.7265) by AlliedModders LLC\n  07 \"Basic Comm Control\" (1.12.0.7265) by AlliedModders LLC\n  08 \"Basic Commands\" (1.12.0.7265) by AlliedModders LLC\n  09 \"Basic Info Triggers\" (1.12.0.7265) by AlliedModders LLC\n  10 \"Basic Votes\" (1.12.0.7265) by AlliedModders LLC\n  11 \"Client Preferences\" (1.12.0.7265) by AlliedModders LLC\n  12 \"Fun Commands\" (1.12.0.7265) by AlliedModders LLC\n  13 \"Fun Votes\" (1.12.0.7265) by AlliedModders LLC\n  14 \"hello.smx\"\n  15 \"Nextmap\" (1.12.0.7265) by AlliedModders LLC\n  16 \"Player Commands\" (1.12.0.7265) by AlliedModders LLC\n  17 \"Reserved Slots\" (1.12.0.7265) by AlliedModders LLC\n  18 \"Sound Commands\" (1.12.0.7265) by AlliedModders LLC\n"
+  },
+  "notes": "Unable to load plugin \"addons/metamod/bin/server\" is the 32-bit Metamod loader entry; the 64-bit server loads addons/metamod_x64.vdf instead ([META] Loaded 1 plugin). A first run at 2026-12-18T13:47:45Z with SourceMod automatic updates on printed the same Hello, World! line, but the server did not exit within 60 seconds after quit and was stopped.",
+  "cleanup": "The server exited with code 0 after quit; the server, SteamCMD and SourceMod folders were removed afterwards.",
+  "path_normalization": "Scratch paths are shown as <work>; the RCON password was random and is not recorded."
+}

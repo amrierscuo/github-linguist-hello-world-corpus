@@ -39727,16 +39727,17 @@
       "example": {
         "semantic_goal": "Compilare un plugin SourcePawn che stampa il saluto al suo caricamento.",
         "validation_mode": "compile_plugin_and_assert_server_console",
-        "toolchain": "Syntax: AlliedModders spcomp 1.12.0.7260 (official). Behavior: a SourceMod game server (official, not yet run); the pysmx compatible VM was run as an unofficial reference only",
+        "toolchain": "SourceMod 1.12.0.7265 (spcomp64 and runtime) with Metamod:Source 1.12.0 on the Half-Life 2: Deathmatch dedicated server (srcds_win64)",
         "files": [
           "examples/#676 SourcePawn/hello.sp",
           "examples/#676 SourcePawn/variants/inc-dd126fb7/hello.inc",
           "examples/#676 SourcePawn/variants/inc-dd126fb7/main.sp",
           "examples/#676 SourcePawn/variants/inc-dd126fb7/README.md",
-          "examples/#676 SourcePawn/verification/native_20261118_wave736_main.json"
+          "examples/#676 SourcePawn/verification/native_20261118_wave736_main.json",
+          "examples/#676 SourcePawn/verification/native_20261218_sourcemod_hl2dm.json"
         ],
-        "build_command": null,
-        "run_or_check_command": "Behavior: check the unchanged sample with a SourceMod game server and confirm the expected result. Syntax: see the recorded AlliedModders spcomp 1.12.0.7260 check.",
+        "build_command": "spcomp64 hello.sp -i<SourceMod include> -ohello.smx",
+        "run_or_check_command": "Copy hello.smx to addons/sourcemod/plugins, start srcds_win64 -game hl2mp +map dm_lockdown with Metamod:Source and SourceMod, and read the server console",
         "expected_result": "plugin compilato e console server contiene Hello, World!.",
         "sources": [
           {
@@ -39754,15 +39755,13 @@
         "existence_verified": true,
         "artifact_created": true,
         "syntax_verified": true,
-        "semantic_verified": false,
-        "verification_status": "syntax_only",
-        "verification_platform": "Linux-6.6.87.2-microsoft-standard-WSL2-x86_64-with-glibc2.39",
-        "verification_timestamp_utc": "2026-11-18T21:03:27.605119+00:00",
-        "verification_log": "examples/#676 SourcePawn/verification/native_20261118_wave736_main.json",
-        "blockers": [
-          "a SourceMod game server not run for behavior. The recorded the pysmx compatible VM check is not the official runtime and is kept as reference evidence only."
-        ],
-        "notes": "Behavior reopened as pending on 2026-12-18 by the second pass of the toolchain audit. Corpus policy counts only a language's official or reference toolchain as verification. Syntax stays verified by AlliedModders spcomp 1.12.0.7260. The the pysmx compatible VM behavior check stays in the evidence log as reference but is not counted.",
+        "semantic_verified": true,
+        "verification_status": "verified",
+        "verification_platform": "Microsoft Windows 11 Home 10.0.26300 x64 (native)",
+        "verification_timestamp_utc": "2026-12-18T13:50:24Z",
+        "verification_log": "examples/#676 SourcePawn/verification/native_20261218_sourcemod_hl2dm.json",
+        "blockers": [],
+        "notes": "Verified on 2026-12-18 with SourceMod 1.12.0.7265: spcomp64 compiled the unchanged hello.sp, and the plugin printed Hello, World! on a Half-Life 2: Deathmatch dedicated server with Metamod:Source 1.12. The earlier pysmx compatible VM run of 2026-11-18 stays as reference.",
         "verified_artifact_sha256": {
           "examples/#676 SourcePawn/hello.sp": "9adce853405e56e1a5d37b2f24f6a1fa26ce44f253b085c06b5e4749fba1ff21"
         }

@@ -3,12 +3,12 @@
   "not_started": 0,
   "artifact_created": 836,
   "syntax_verified": 780,
-  "semantic_verified": 767,
+  "semantic_verified": 768,
   "documentary_closed": 0,
-  "resolved": 767,
-  "remaining": 69,
-  "blocked": 69,
-  "completion_percent": 91.7464,
+  "resolved": 768,
+  "remaining": 68,
+  "blocked": 68,
+  "completion_percent": 91.866,
   "artifact_created_percent": 100.0,
   "completion_basis": "syntax_verified AND semantic_verified"
 }

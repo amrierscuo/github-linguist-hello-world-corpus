@@ -2,7 +2,7 @@
 
 Since 2026-12-17 the corpus counts only a language's official or reference toolchain as verification. That rule had been applied only to Jai, Stata and Clarion. This audit read the recorded toolchain and evidence log of every verified main sample and applied the rule to all of them.
 
-Main samples after the audit: **776 / 836** with verified syntax (was 831) and **773 / 836** with verified behavior (was 830). After the [second pass](#second-pass-later-on-2026-12-18): **780 / 836** and **767 / 836**.
+Main samples after the audit: **776 / 836** with verified syntax (was 831) and **773 / 836** with verified behavior (was 830). After the [second pass](#second-pass-later-on-2026-12-18): **780 / 836** and **768 / 836**.
 
 ## How to tell what ran a sample
 
@@ -88,9 +88,9 @@ The only recorded run used an independent, unofficial implementation. It stays i
 
 A second pass ran the official tools that can be obtained for free on Windows, and applied the rule to the entries the first pass had left as doubtful. Each run below used the unchanged main sample; its evidence log records the tool version, the commands, the output and the SHA-256 of the checked files. Variants were not part of these runs.
 
-Main samples after the second pass: **780 / 836** with verified syntax and **767 / 836** with verified behavior.
+Main samples after the second pass: **780 / 836** with verified syntax and **768 / 836** with verified behavior.
 
-### Verified with the official toolchain (13)
+### Verified with the official toolchain (14)
 
 | Entry | Official toolchain run | Result | Superseded run |
 | --- | --- | --- | --- |
@@ -103,6 +103,7 @@ Main samples after the second pass: **780 / 836** with verified syntax and **767
 | #460 [NSIS](../examples/%23460%20NSIS/README.md) | NSIS 3.11 | Installer showed the Hello, World! message box | makensis 3.09 build with a 7-Zip decompile |
 | #549 [Power Query](../examples/%23549%20Power%20Query/README.md) | Power Query in Microsoft 365 Excel 16.0.20625.20232 | Query returned Hello, World! | pqtools 0.8.0 |
 | #652 [Scheme](../examples/%23652%20Scheme/README.md) | Chez Scheme 10.4.1 | Printed Hello, World! | Racket 8.18 racket/base subset |
+| #676 [SourcePawn](../examples/%23676%20SourcePawn/README.md) | SourceMod 1.12.0.7265 with Metamod:Source 1.12 on a Half-Life 2: Deathmatch dedicated server | Plugin printed Hello, World! on the server console | pysmx compatible VM |
 | #699 [TMDL](../examples/%23699%20TMDL/README.md) | Microsoft's Tabular Object Model 19.84.1 (syntax only) | Model loaded; Validate() reported no errors. Behavior still needs Power BI Desktop or Analysis Services | sidemantic 0.13.1 with DuckDB (kept as reference) |
 | #702 [TSQL](../examples/%23702%20TSQL/README.md) | Microsoft SQL Server 2022 LocalDB 16.0.1000.6 | One row, greeting = Hello, World! | AlaSQL 4.23.1 |
 | #773 [Windows Registry Entries](../examples/%23773%20Windows%20Registry%20Entries/README.md) | Windows reg.exe 10.0.26100.8457 | reg query returned REG_SZ Hello, World! | reged from chntpw |
@@ -121,7 +122,7 @@ The recorded run used an independent, unofficial implementation. It stays in the
 | #385 [Limbo](../examples/%23385%20Limbo/README.md) | Inferno (Vita Nuova) limbo and emu | Infernode Limbo compiler and Dis VM |
 | #488 [Oberon](../examples/%23488%20Oberon/README.md) | An ETH Oberon system (Oberon-2 compiler) | Vishap Oberon Compiler (voc) |
 
-### Reopened: behavior pending, syntax kept (9)
+### Reopened: behavior pending, syntax kept (8)
 
 Syntax was checked with the language's own compiler or parser. The behavior check did not use the official runtime, so it is kept as reference only.
 
@@ -134,5 +135,4 @@ Syntax was checked with the language's own compiler or parser. The behavior chec
 | #560 [Propeller Spin](../examples/%23560%20Propeller%20Spin/README.md) | The original OpenSpin compiler | A Parallax Propeller (P8X32A) chip | spin2cpp 7.8.0 and GNU C |
 | #669 [Smali](../examples/%23669%20Smali/README.md) | Smali 2.5.2 | The Android Runtime (ART) | dex2jar 2.4 on a JVM |
 | #675 [Soong](../examples/%23675%20Soong/README.md) | The AOSP Blueprint parser | Soong in an AOSP build | a minimal genrule fixture with Ninja 1.11.1 |
-| #676 [SourcePawn](../examples/%23676%20SourcePawn/README.md) | AlliedModders spcomp 1.12.0.7260 | A SourceMod game server | the pysmx compatible VM |
 | #697 [TL-Verilog](../examples/%23697%20TL-Verilog/README.md) | The TL-X.org SVGen compiler fork 8b0a745130a3 | Redwood EDA SandPiper | Icarus Verilog on adapted SVGen output |

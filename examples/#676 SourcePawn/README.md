@@ -1,10 +1,10 @@
 # #676 SourcePawn
 
-## Verification status
+## Verified on December 18, 2026 with SourceMod 1.12
 
-Syntax: **verified** with AlliedModders spcomp 1.12.0.7260 ([evidence](verification/native_20261118_wave736_main.json)). Behavior: **pending**: a SourceMod game server, the official runtime, has not run this sample. Since 2026-12-17 the corpus counts only a language's official or reference toolchain as verification. The behavior check recorded below used the pysmx compatible VM, which is not the official runtime, so it is kept as reference evidence and is not counted (reopened on 2026-12-18).
+SourceMod 1.12.0.7265 compiled the unchanged `hello.sp` with spcomp64. Loaded as a plugin on a Half-Life 2: Deathmatch dedicated server (build 11345306) with Metamod:Source 1.12, it printed Hello, World! on the server console, and `sm plugins list` showed `hello.smx`. [Evidence](verification/native_20261218_sourcemod_hl2dm.json).
 
-## Run on November 18, 2026 (syntax counted; behavior check unofficial, not counted)
+## Earlier run on November 18, 2026 (spcomp 1.12 with the pysmx compatible VM, superseded)
 
 The released compiler compiled the original plugin. The published compatible VM executed the actual SMX OnPluginStart entry point and emitted the exact greeting.
 

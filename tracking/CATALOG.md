@@ -679,7 +679,7 @@ This table reports the main sample's status. Variant states are tracked separate
 | #673 | [Snakemake](../examples/%23673%20Snakemake/README.md) | Yes | Yes | Yes | 2/2 | Evidence recorded |
 | #674 | [Solidity](../examples/%23674%20Solidity/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
 | #675 | [Soong](../examples/%23675%20Soong/README.md) | Yes | Yes | Pending | Nomi speciali / altra modalità | Behavior needs Soong in an AOSP build; syntax verified by the AOSP Blueprint parser; unofficial a minimal genrule fixture with Ninja 1.11.1 check kept as reference only. |
-| #676 | [SourcePawn](../examples/%23676%20SourcePawn/README.md) | Yes | Yes | Pending | 2/2 | Behavior needs a SourceMod game server; syntax verified by AlliedModders spcomp 1.12.0.7260; unofficial the pysmx compatible VM check kept as reference only. |
+| #676 | [SourcePawn](../examples/%23676%20SourcePawn/README.md) | Yes | Yes | Yes | 2/2 | Evidence recorded |
 | #677 | [SpiceDB Schema](../examples/%23677%20SpiceDB%20Schema/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
 | #678 | [Spline Font Database](../examples/%23678%20Spline%20Font%20Database/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
 | #679 | [Squirrel](../examples/%23679%20Squirrel/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
