@@ -33,7 +33,7 @@ jobs:
           sha256sum Dockerfile | tee "$out/sha256.txt"
           docker version | tee "$out/docker_version.txt"
           docker build --no-cache --progress=plain -t corpus-hello -f Dockerfile . 2>&1 | tee "$out/build.txt"
-          docker image inspect alpine:3.22.2 --format '{{index .RepoDigests 0}}' | tee "$out/base_digest.txt"
+          { grep -o 'alpine:3.22.2@sha256:[0-9a-f]*' "$out/build.txt" | head -1 || true; } | tee "$out/base_digest.txt"
           docker run --rm corpus-hello > "$out/stdout.txt"
           echo "exit=$?" | tee "$out/exit.txt"
           echo "=== stdout"; cat "$out/stdout.txt"; echo "=== stdout hex"; od -An -tx1 "$out/stdout.txt"
@@ -122,8 +122,8 @@ jobs:
           . "$RUNNER_TEMP/venv/bin/activate"
           pip install --quiet sandpiper-saas
           pip show sandpiper-saas | tee "$out/sandpiper_saas.txt"
-          sandpiper-saas --help || true
-          sandpiper-saas -i hello.tlv -o hello.sv 2>&1 | tee "$out/sandpiper.txt"
+          # SandPiper SaaS asks once whether its Terms of Service (https://makerchip.com/terms/) are accepted.
+          printf 'y\n' | sandpiper-saas -i hello.tlv -o hello.sv 2>&1 | tee "$out/sandpiper.txt"
           ls -la | tee "$out/files.txt"
           for f in *.sv *.vh; do
             if [ -f "$f" ]; then echo "=== $f"; cat "$f"; cp "$f" "$out/"; fi
