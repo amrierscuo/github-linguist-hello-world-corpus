@@ -388,7 +388,7 @@ This table reports the main sample's status. Variant states are tracked separate
 | #382 | [Lex](../examples/%23382%20Lex/README.md) | Yes | Yes | Yes | 2/2 | Evidence recorded |
 | #383 | [LigoLANG](../examples/%23383%20LigoLANG/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
 | #384 | [LilyPond](../examples/%23384%20LilyPond/README.md) | Yes | Yes | Yes | 2/2 | Evidence recorded |
-| #385 | [Limbo](../examples/%23385%20Limbo/README.md) | Yes | Pending | Pending | 2/2 | Inferno (Vita Nuova) limbo and emu not run; unofficial Infernode Limbo compiler and Dis VM run kept as reference only. |
+| #385 | [Limbo](../examples/%23385%20Limbo/README.md) | Yes | Yes | Yes | 2/2 | Evidence recorded |
 | #386 | [Linear Programming](../examples/%23386%20Linear%20Programming/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
 | #387 | [Linker Script](../examples/%23387%20Linker%20Script/README.md) | Yes | Yes | Yes | 3/3 | Evidence recorded |
 | #388 | [Linux Kernel Module](../examples/%23388%20Linux%20Kernel%20Module/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |

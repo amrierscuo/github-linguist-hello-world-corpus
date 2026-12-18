@@ -21699,7 +21699,7 @@
       "blockers": [
         "Compilatore Limbo e VM Dis Inferno non disponibili; import Sys/Draw e runtime pending."
       ],
-      "notes": "init espone l’interfaccia della shell Inferno e carica il modulo Sys autentico. Sys/Draw interfaces provengono dal runtime; non sono stub inclusi nel corpus."
+      "notes": "The main file hello.b is verified on its own (Inferno Fourth Edition (20091218), 2026-12-18; see the language entry). This pair also holds hello.b of the .m variant, which has not been checked with the official toolchain, so the pair stays pending."
     },
     {
       "language_ordinal": 385,

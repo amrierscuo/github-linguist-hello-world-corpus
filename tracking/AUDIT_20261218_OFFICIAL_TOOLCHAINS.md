@@ -2,7 +2,7 @@
 
 Since 2026-12-17 the corpus counts only a language's official or reference toolchain as verification. That rule had been applied only to Jai, Stata and Clarion. This audit read the recorded toolchain and evidence log of every verified main sample and applied the rule to all of them.
 
-Main samples after the audit: **776 / 836** with verified syntax (was 831) and **773 / 836** with verified behavior (was 830). After the [second pass](#second-pass-later-on-2026-12-18): **780 / 836** and **769 / 836**.
+Main samples after the audit: **776 / 836** with verified syntax (was 831) and **773 / 836** with verified behavior (was 830). After the [second pass](#second-pass-later-on-2026-12-18): **781 / 836** and **770 / 836**.
 
 ## How to tell what ran a sample
 
@@ -88,9 +88,9 @@ The only recorded run used an independent, unofficial implementation. It stays i
 
 A second pass ran the official tools that can be obtained for free on Windows, and applied the rule to the entries the first pass had left as doubtful. Each run below used the unchanged main sample; its evidence log records the tool version, the commands, the output and the SHA-256 of the checked files. Variants were not part of these runs.
 
-Main samples after the second pass: **780 / 836** with verified syntax and **769 / 836** with verified behavior.
+Main samples after the second pass: **781 / 836** with verified syntax and **770 / 836** with verified behavior.
 
-### Verified with the official toolchain (15)
+### Verified with the official toolchain (16)
 
 | Entry | Official toolchain run | Result | Superseded run |
 | --- | --- | --- | --- |
@@ -99,6 +99,7 @@ Main samples after the second pass: **780 / 836** with verified syntax and **769
 | #132 [ColdFusion CFC](../examples/%23132%20ColdFusion%20CFC/README.md) | Adobe ColdFusion 2025.0.15 (developer profile) | hello() and hello("Reader") checked; HTTP 200, Hello, World! | Lucee Express 6.2.9.4 |
 | #314 [Inno Setup](../examples/%23314%20Inno%20Setup/README.md) | Inno Setup 6.7.4 (ISCC and the compiled setup) | Setup showed the Hello, World! message box when the wizard initialized | the Binary Refinery IFPS decoder |
 | #371 [LTspice Symbol](../examples/%23371%20LTspice%20Symbol/README.md) | LTspice 26.2.1 | Netlisted in a schematic; symbol drawn with the visible value Hello, World! | spicelib 1.6.4 |
+| #385 [Limbo](../examples/%23385%20Limbo/README.md) | Vita Nuova's Inferno Fourth Edition (20091218), hosted emu for Windows | limbo hello.b, then hello.dis printed Hello, World! | Infernode Limbo compiler and Dis VM |
 | #389 [Liquid](../examples/%23389%20Liquid/README.md) | Shopify Liquid 5.14.1 (Ruby gem) on Ruby 4.0.10 | Three renders, strict parsing | LiquidJS 10.30.0 |
 | #433 [MiniYAML](../examples/%23433%20MiniYAML/README.md) | OpenRA release-20250330 (OpenRA's MiniYaml loader) | Node Greeting with Text: Hello, World! | cnc-formats 0.1.0-alpha.5 |
 | #460 [NSIS](../examples/%23460%20NSIS/README.md) | NSIS 3.11 | Installer showed the Hello, World! message box | makensis 3.09 build with a 7-Zip decompile |
@@ -110,7 +111,7 @@ Main samples after the second pass: **780 / 836** with verified syntax and **769
 | #773 [Windows Registry Entries](../examples/%23773%20Windows%20Registry%20Entries/README.md) | Windows reg.exe 10.0.26100.8457 | reg query returned REG_SZ Hello, World! | reged from chntpw |
 | #822 [mcfunction](../examples/%23822%20mcfunction/README.md) | Minecraft: Java Edition 26.4.1 dedicated server | Storage corpus:hello held "Hello, World!" | MCFunction Interpreter 0.1.0 |
 
-### Reopened: syntax and behavior pending (6)
+### Reopened: syntax and behavior pending (5)
 
 The recorded run used an independent, unofficial implementation. It stays in the evidence log as reference and is not counted.
 
@@ -120,7 +121,6 @@ The recorded run used an independent, unofficial implementation. It stays in the
 | #135 [Component Pascal](../examples/%23135%20Component%20Pascal/README.md) | BlackBox Component Builder | Gardens Point Component Pascal JVM v1.4.07 |
 | #168 [Dockerfile](../examples/%23168%20Dockerfile/README.md) | Docker (docker build) | Google Kaniko v1.23.2 |
 | #233 [GSC](../examples/%23233%20GSC/README.md) | The Call of Duty engine's own GSC compiler and runtime | xensik GSC Tool 1.5.1.359 |
-| #385 [Limbo](../examples/%23385%20Limbo/README.md) | Inferno (Vita Nuova) limbo and emu | Infernode Limbo compiler and Dis VM |
 | #488 [Oberon](../examples/%23488%20Oberon/README.md) | An ETH Oberon system (Oberon-2 compiler) | Vishap Oberon Compiler (voc) |
 
 ### Reopened: behavior pending, syntax kept (7)

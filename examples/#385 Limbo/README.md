@@ -1,10 +1,10 @@
 # #385 Limbo
 
-## Verification status
+## Verified on December 18, 2026 with Inferno Fourth Edition
 
-Syntax and behavior: **pending**. Inferno (Vita Nuova) limbo and emu, the official toolchain, has not run this sample. Since 2026-12-17 the corpus counts only a language's official or reference toolchain as verification. The Infernode Limbo compiler and Dis VM run recorded below used an independent, unofficial implementation, so it is kept as reference evidence and is not counted (reopened on 2026-12-18).
+Vita Nuova's Inferno Fourth Edition (20091218), the hosted emulator for Windows from the official distribution, compiled the unchanged `hello.b` with its own Limbo compiler (`limbo hello.b`) and ran `hello.dis` in the Dis virtual machine on Windows 11. The program printed Hello, World! followed by a newline. [Evidence](verification/native_20261218_inferno_4e_limbo.json).
 
-## Reference run on November 19, 2026 (unofficial, not counted)
+## Earlier run on November 19, 2026 (Infernode Limbo compiler and Dis VM, unofficial, superseded)
 
 The compatible native Limbo compiler compiled the original module and the real Dis emulator invoked its init function, emitting the exact greeting.
 

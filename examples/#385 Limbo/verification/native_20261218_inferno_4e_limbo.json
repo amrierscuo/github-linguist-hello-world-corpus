@@ -1,0 +1,80 @@
+{
+  "schema_version": 1,
+  "ordinal": 385,
+  "language": "Limbo",
+  "timestamp_utc": "2026-12-18T15:52:56Z",
+  "platform": "Microsoft Windows 11 Home 10.0.26300 x64, standard user; the 32-bit emu.exe ran under WOW64 from the unpacked distribution, nothing was installed",
+  "scope": "Main sample hello.b compiled and run unchanged. The .m variant was not part of this run.",
+  "toolchain": "Inferno Fourth Edition (20091218) by Vita Nuova (hosted emu.exe for Windows with the distribution's Limbo compiler)",
+  "toolchain_detail": {
+    "package": "inferno.zip, the Fourth Edition snapshot with pre-compiled Windows executables, from the Vita Nuova downloads page",
+    "package_url": "https://vitanuova.com/dist/4e/inferno.zip",
+    "package_page": "https://vitanuova.com/inferno/downloads.html",
+    "package_size": 64123822,
+    "package_sha256": "33f6e65a6e2ee64ffdf0edb969ad8888351d8696a06db9b76d73532ed1b91ea3",
+    "version_h": "#define VERSION\t\"Fourth Edition (20091218)\"",
+    "emu_banner": "Inferno Fourth Edition (20091218) main (pid=2624) interp",
+    "files_sha256": {
+      "Nt/386/bin/emu.exe": "75c388cece71c721dab69e6a613e82fbcf98a9dc046ac12d9a7f5e1c212ec38a",
+      "dis/limbo.dis": "3ad2b3a3654427502be40d6a4c47e3eaab6044d763fecb402c3eecab7400af59",
+      "dis/sh.dis": "1ad25728443319c61191605677f45fa4e94a251e991431ae8c4a4854a8ee0f02",
+      "dis/emuinit.dis": "51d47a53b81e47186e8da3413f2df067315e882f3bdbe918a65a6691e787dcca",
+      "module/sys.m": "4a93dac628ac52710c77927bcde9db60325c039618565515722902f624d66c76",
+      "module/draw.m": "9ce6e3b64075cf22b04b7489a7ba2133d5e247018d60ec72954eb0ed446701e6"
+    }
+  },
+  "procedure": "inferno.zip unpacked; hello.b copied byte-identical to /usr/corpus inside the Inferno root; emu -v -r <inferno root> sh -c 'cd /usr/corpus; limbo hello.b' compiled it with /dis/limbo.dis of the distribution; emu -v -r <inferno root> sh -c 'cd /usr/corpus; ./hello; ./hello > out.txt' ran hello.dis in the Dis virtual machine; the work folder was removed afterwards.",
+  "cases": [
+    {
+      "extension": ".b",
+      "folder": ".",
+      "files": [
+        "hello.b"
+      ],
+      "sha256": {
+        "hello.b": "aad0676a4f4d15fc631c51c3543141e77763337b62eebf8763392a9650791c28"
+      },
+      "hello_dis_sha256": "4993ab62e5a48852ee6bd5012a44d3c3867cf3ed49b151636ac947804f4b7036",
+      "hello_dis_size": 127,
+      "compile": {
+        "argv": [
+          "emu.exe",
+          "-v",
+          "-r",
+          "<inferno root>",
+          "sh",
+          "-c",
+          "cd /usr/corpus; limbo hello.b"
+        ],
+        "stdin": "open pipe, closed after emu exited",
+        "exit_code": 0,
+        "killed_after_timeout": false,
+        "seconds": 2.34,
+        "stdout": "Inferno Fourth Edition (20091218) main (pid=2624) interp\nInitial Dis: \"/dis/emuinit.dis\"\n",
+        "stderr": ""
+      },
+      "run": {
+        "argv": [
+          "emu.exe",
+          "-v",
+          "-r",
+          "<inferno root>",
+          "sh",
+          "-c",
+          "cd /usr/corpus; ./hello; ./hello > out.txt"
+        ],
+        "stdin": "open pipe, closed after emu exited",
+        "exit_code": 0,
+        "killed_after_timeout": false,
+        "seconds": 2.26,
+        "stdout": "Inferno Fourth Edition (20091218) main (pid=17040) interp\nInitial Dis: \"/dis/emuinit.dis\"\nHello, World!\n",
+        "stderr": ""
+      },
+      "out_txt": "Hello, World!\n",
+      "out_txt_hex": "48656c6c6f2c20576f726c64210a",
+      "expected": "Hello, World! followed by a newline",
+      "match": true
+    }
+  ],
+  "path_normalization": "The Inferno root folder is shown as <inferno root> and the account name as <user>."
+}

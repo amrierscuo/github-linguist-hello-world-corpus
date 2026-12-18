@@ -22557,17 +22557,18 @@
       "example": {
         "semantic_goal": "Compilare un modulo Limbo per Inferno che usa Sys->print.",
         "validation_mode": "inferno_limbo_compile_and_dis_execute",
-        "toolchain": "Inferno (Vita Nuova) limbo and emu (official toolchain, not yet run); Infernode Limbo compiler and Dis VM was run as an unofficial reference only",
+        "toolchain": "Inferno Fourth Edition (20091218) by Vita Nuova (hosted emu.exe for Windows with the distribution's Limbo compiler) on Windows 11",
         "files": [
           "examples/#385 Limbo/README.md",
           "examples/#385 Limbo/hello.b",
           "examples/#385 Limbo/variants/m-f7140aa0/hello.m",
           "examples/#385 Limbo/variants/m-f7140aa0/hello.b",
           "examples/#385 Limbo/variants/m-f7140aa0/README.md",
-          "examples/#385 Limbo/verification/native_20261119_wave800_main.json"
+          "examples/#385 Limbo/verification/native_20261119_wave800_main.json",
+          "examples/#385 Limbo/verification/native_20261218_inferno_4e_limbo.json"
         ],
-        "build_command": null,
-        "run_or_check_command": "Check the unchanged sample with Inferno (Vita Nuova) limbo and emu and confirm the expected result.",
+        "build_command": "limbo hello.b, inside Inferno: emu -r <inferno root> sh -c 'cd <dir>; limbo hello.b'",
+        "run_or_check_command": "emu -r <inferno root> sh -c 'cd <dir>; ./hello'",
         "expected_result": "Modulo carica Sys e scrive Hello, World! più newline.",
         "sources": [
           "https://www.vitanuova.com/inferno/limbo.html",
@@ -22578,16 +22579,14 @@
         "implementation_status": "created",
         "existence_verified": true,
         "artifact_created": true,
-        "syntax_verified": false,
-        "semantic_verified": false,
-        "verification_status": "blocked",
-        "verification_platform": "Linux-6.6.87.2-microsoft-standard-WSL2-x86_64-with-glibc2.39",
-        "verification_timestamp_utc": "2026-11-19T13:29:18.533597+00:00",
-        "verification_log": "examples/#385 Limbo/verification/native_20261119_wave800_main.json",
-        "blockers": [
-          "Inferno (Vita Nuova) limbo and emu not run. The recorded Infernode Limbo compiler and Dis VM run used an independent, unofficial implementation and is kept as reference evidence only."
-        ],
-        "notes": "Reopened as pending on 2026-12-18 by the second pass of the toolchain audit. Corpus policy counts only a language's official or reference toolchain as verification. The Infernode Limbo compiler and Dis VM run stays in the evidence log as reference but is not counted. Inferno (Vita Nuova) limbo and emu remains untested.",
+        "syntax_verified": true,
+        "semantic_verified": true,
+        "verification_status": "verified",
+        "verification_platform": "Microsoft Windows 11 Home 10.0.26300 x64 (native)",
+        "verification_timestamp_utc": "2026-12-18T15:52:56Z",
+        "verification_log": "examples/#385 Limbo/verification/native_20261218_inferno_4e_limbo.json",
+        "blockers": [],
+        "notes": "Verified on 2026-12-18 with Inferno Fourth Edition (20091218) by Vita Nuova (hosted emu.exe for Windows with the distribution's Limbo compiler) on Windows 11: the Limbo compiler of the distribution compiled the unchanged hello.b, and hello.dis printed Hello, World! followed by a newline in the Dis virtual machine. The earlier Infernode Limbo compiler and Dis VM run of 2026-11-19 stays as reference.",
         "verified_artifact_sha256": {
           "examples/#385 Limbo/hello.b": "aad0676a4f4d15fc631c51c3543141e77763337b62eebf8763392a9650791c28"
         }
