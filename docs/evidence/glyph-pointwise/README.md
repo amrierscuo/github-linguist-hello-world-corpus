@@ -1,0 +1,27 @@
+# Glyph: Pointwise does not start on Cadence OnCloud
+
+Screenshots taken on 2026-12-18 in Microsoft Edge on Windows 11. They show why the
+[#253 Glyph](../../../examples/%23253%20Glyph/README.md) sample is still pending.
+Personal account details were cropped out or masked.
+
+1. An academic **CFD Simulation** OnCloud subscription is active, with 0 of 30 hours used.
+   **LAUNCH** opens the Cadence OnCloud app chooser.
+
+   ![LAUNCH on the CFD Simulation product](1-launch.png)
+
+2. The chooser lists **Fidelity Pointwise** under Meshing. Its tile has no icon,
+   unlike Fidelity CFD.
+
+   ![Fidelity Pointwise tile without an icon](2-choose-pointwise.png)
+
+3. After a click on Fidelity Pointwise the page stays blank. The only network request is
+   `url?appid=Pointwise&product=cfdec`. In earlier attempts (2026-12-15) its response body
+   reported status `ERROR`, code 500, "Unable to allocate remote resource. Try again."
+   Tracking-prevention exceptions for both Cadence hosts and the official FAQ steps
+   did not change the result.
+
+   ![Blank page after the click, with the single request](3-blank-after-click.png)
+
+No Pointwise session started, so `hello.glf` could not be run. A request to the Cadence
+University Program has had no reply as of 2026-12-18. Progress is tracked in
+[issue 3](https://github.com/amrierscuo/github-linguist-hello-world-corpus/issues/3).
