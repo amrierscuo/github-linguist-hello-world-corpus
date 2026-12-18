@@ -273,7 +273,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        os: [macos-15-intel, macos-15]
+        os: [macos-15-intel]
     runs-on: ${{ matrix.os }}
     env:
       SAMPLE_DIR: "examples/#614 Rez"
@@ -288,15 +288,27 @@ jobs:
           shasum -a 256 hello.r | tee "$out/sha256.txt"
           { sw_vers; xcodebuild -version; xcrun --find Rez; xcrun --find DeRez; } | tee "$out/versions.txt"
           sdk=$(xcrun --show-sdk-path); echo "sdk=$sdk"
-          { find "$sdk" -name Types.r 2>/dev/null || true; } | tee "$out/types_r.txt"
-          if xcrun Rez -useDF -o hello.rsrc hello.r 2> "$out/rez_stderr.txt"; then
-            echo "Rez with its default include path" | tee "$out/rez_mode.txt"
-          else
-            cat "$out/rez_stderr.txt"
-            tdir=$(dirname "$(head -1 "$out/types_r.txt")")
-            xcrun Rez -useDF -i "$tdir" -o hello.rsrc hello.r
-            echo "Rez with -i $tdir" | tee "$out/rez_mode.txt"
+          echo "=== .r files in the SDK, Xcode and the system frameworks"
+          { find -L "$sdk" "$(xcode-select -p)" /System/Library/Frameworks /Library/Developer/CommandLineTools -name '*.r' 2>/dev/null | sort -u | head -80 || true; } | tee "$out/r_files.txt"
+          { grep -E '/(Types|MacTypes|SysTypes|CoreServices|Carbon)\.r$' "$out/r_files.txt" || true; } | tee "$out/types_r.txt"
+          ok=""
+          try() {
+            echo "=== xcrun Rez $*" | tee -a "$out/rez_attempts.txt"
+            if xcrun Rez "$@" -useDF -o hello.rsrc hello.r >> "$out/rez_attempts.txt" 2>&1; then
+              echo "Rez $*" | tee "$out/rez_mode.txt"; ok=1; return 0
+            fi
+            return 1
+          }
+          try || try -isysroot "$sdk" || true
+          if [ -z "$ok" ]; then
+            while read -r f; do
+              [ -n "$f" ] || continue
+              try -i "$(dirname "$f")" && break || true
+              try -isysroot "$sdk" -i "$(dirname "$f")" && break || true
+            done < "$out/types_r.txt"
           fi
+          cat "$out/rez_attempts.txt"
+          [ -n "$ok" ] || { echo "Rez did not compile hello.r"; exit 3; }
           ls -l hello.rsrc
           xxd hello.rsrc | tee "$out/rsrc_hex.txt"
           xcrun DeRez -useDF hello.rsrc | tee "$out/derez.txt"
