@@ -288,9 +288,15 @@ jobs:
           shasum -a 256 hello.r | tee "$out/sha256.txt"
           { sw_vers; xcodebuild -version; xcrun --find Rez; xcrun --find DeRez; } | tee "$out/versions.txt"
           sdk=$(xcrun --show-sdk-path); echo "sdk=$sdk"
-          echo "=== .r files in the SDK, Xcode and the system frameworks"
-          { find -L "$sdk" "$(xcode-select -p)" /System/Library/Frameworks /Library/Developer/CommandLineTools -name '*.r' 2>/dev/null | sort -u | head -80 || true; } | tee "$out/r_files.txt"
-          { grep -E '/(Types|MacTypes|SysTypes|CoreServices|Carbon)\.r$' "$out/r_files.txt" || true; } | tee "$out/types_r.txt"
+          ls -d /Applications/Xcode*.app /Library/Developer/CommandLineTools/SDKs/* 2>/dev/null | tee "$out/xcodes.txt" || true
+          echo "=== Types.r and related Rez headers anywhere in Xcode, the SDKs and the system"
+          { find /Applications/Xcode*.app /Library/Developer /System/Library/Frameworks /usr/include /usr/local/include \
+              \( -name 'Types.r' -o -name 'MacTypes.r' -o -name 'CoreServices.r' -o -name 'CarbonCore.r' -o -name 'Carbon.r' \) 2>/dev/null \
+              | grep -v '/Versions/' | sort -u | head -60 || true; } | tee "$out/r_files.txt"
+          echo "=== Rez headers in this SDK that define the TEXT type"
+          { grep -rlE --include='*.r' "type +'TEXT'" "$sdk/System/Library/Frameworks" 2>/dev/null | grep -v '/Versions/' | sort -u | head -20 || true; } | tee "$out/text_type.txt"
+          { grep -E '/Types\.r$' "$out/r_files.txt" || true; } | tee "$out/types_r.txt"
+          while read -r f; do [ -n "$f" ] && { echo "=== $f"; head -40 "$f"; }; done < "$out/types_r.txt"
           ok=""
           try() {
             echo "=== xcrun Rez $*" | tee -a "$out/rez_attempts.txt"
