@@ -1,0 +1,46 @@
+{
+  "schema_version": 1,
+  "ordinal": 741,
+  "language": "VBA",
+  "timestamp_utc": "2026-12-18T16:07:54Z",
+  "platform": "Microsoft Windows 11 Home 10.0.26300 x64, standard user, interactive desktop",
+  "scope": "Main sample hello.bas imported unchanged and its HelloWorld procedure run. The variants were not part of this run; .frm and .cls keep their record of 2026-12-12.",
+  "toolchain": "Microsoft Excel for Microsoft 365 (EXCEL.EXE 16.0.20625.20232) with the VBA 7.1 editor (VBE7.DLL 7.01.1164)",
+  "toolchain_detail": {
+    "excel_exe": {
+      "file_version": "16.0.20625.20232",
+      "signature": "Valid"
+    },
+    "vbe7_dll": {
+      "file_version": "7.01.1164",
+      "sha256": "849fbc043bd6a1d5a38c68b6218050225e8151337c5f7e15a2b9b63e4eaa8d48",
+      "signature": "Valid"
+    },
+    "office": {
+      "version_to_report": "16.0.20625.20232",
+      "platform": "x64",
+      "product_release_ids": "O365ProPlusRetail"
+    },
+    "automation": "None: the VBA editor was used through its own menus; VBA project access stayed off."
+  },
+  "procedure": "New blank workbook in Excel; View Code on the Sheet1 tab opened the VBA editor; File > Import File imported hello.bas as a standard module (Module1, since the file has no VB_Name attribute); in the Immediate window (View > Immediate Window) the statement HelloWorld ran the procedure; the editor window was saved as PNG and its Immediate window text transcribed from it; the workbook was closed without saving.",
+  "cases": [
+    {
+      "extension": ".bas",
+      "folder": ".",
+      "files": [
+        "hello.bas"
+      ],
+      "sha256": {
+        "hello.bas": "2d8b60a6dac247917e0fe3a497e901430668af0fdfaeca8421dd7a429d0ba9d3"
+      },
+      "immediate_window_text": "HelloWorld\nHello, World!",
+      "immediate_window_text_source": "transcribed from the window capture (the VBA editor has no way to save the Immediate window)",
+      "expected": "Debug.Print writes Hello, World! to the Immediate window.",
+      "match": true,
+      "screenshot": "native_20261218_excel_vbe_immediate.png",
+      "screenshot_sha256": "15e213d3d179617e7f9fb7c46834358a01a23bab44d720654d987a0328fea83a"
+    }
+  ],
+  "path_normalization": "No user paths are recorded."
+}

@@ -1472,7 +1472,7 @@ Copied aliases do not automatically inherit the original file's checks. Drafts a
 | #739 | [UrWeb](../examples/%23739%20UrWeb/README.md) | `.ur` | [hello.ur](../examples/%23739%20UrWeb/hello.ur), [hello.ur](../examples/%23739%20UrWeb/variants/urs-27e086e7/hello.ur) | Pending | Pending | existing; The UrWeb compiler, runtime and native dependencies are not set up. |
 | #739 | [UrWeb](../examples/%23739%20UrWeb/README.md) | `.urs` | [hello.urs](../examples/%23739%20UrWeb/variants/urs-27e086e7/hello.urs) | Pending | Pending | adapted; The original parser, compiler or host has not yet checked this variant. |
 | #740 | [V](../examples/%23740%20V/README.md) | `.v` | [hello.v](../examples/%23740%20V/hello.v) | Yes | Yes | existing; Evidence recorded |
-| #741 | [VBA](../examples/%23741%20VBA/README.md) | `.bas` | [hello.bas](../examples/%23741%20VBA/hello.bas) | Pending | Pending | existing; Microsoft Office VBA not run; unofficial VBScript (cscript.exe) with a Debug fixture run kept as reference only. |
+| #741 | [VBA](../examples/%23741%20VBA/README.md) | `.bas` | [hello.bas](../examples/%23741%20VBA/hello.bas) | Yes | Yes | existing; Evidence recorded |
 | #741 | [VBA](../examples/%23741%20VBA/README.md) | `.cls` | [hello.cls](../examples/%23741%20VBA/variants/cls-699ea095/hello.cls) | Yes | Yes | adapted; Evidence recorded |
 | #741 | [VBA](../examples/%23741%20VBA/README.md) | `.frm` | [HelloForm.frm](../examples/%23741%20VBA/variants/frm-f409e81b/HelloForm.frm) | Yes | Yes | native; Evidence recorded |
 | #741 | [VBA](../examples/%23741%20VBA/README.md) | `.vba` | [hello.vba](../examples/%23741%20VBA/variants/vba-e8141d49/hello.vba) | Pending | Pending | alias; The original parser, compiler or host has not yet checked this variant. |

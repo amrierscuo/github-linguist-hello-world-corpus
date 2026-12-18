@@ -2,7 +2,7 @@
 
 Since 2026-12-17 the corpus counts only a language's official or reference toolchain as verification. That rule had been applied only to Jai, Stata and Clarion. This audit read the recorded toolchain and evidence log of every verified main sample and applied the rule to all of them.
 
-Main samples after the audit: **776 / 836** with verified syntax (was 831) and **773 / 836** with verified behavior (was 830). After the [second pass](#second-pass-later-on-2026-12-18): **782 / 836** and **771 / 836**.
+Main samples after the audit: **776 / 836** with verified syntax (was 831) and **773 / 836** with verified behavior (was 830). After the [second pass](#second-pass-later-on-2026-12-18): **783 / 836** and **772 / 836**.
 
 ## How to tell what ran a sample
 
@@ -58,7 +58,7 @@ The only recorded run used an independent, unofficial implementation. It stays i
 | #702 [TSQL](../examples/%23702%20TSQL/README.md) | Microsoft SQL Server | AlaSQL 4.23.1 |
 | #707 [Talon](../examples/%23707%20Talon/README.md) | Talon Voice | A community tree-sitter grammar with a probe |
 | #734 [Unity3D Asset](../examples/%23734%20Unity3D%20Asset/README.md) | The Unity Editor | UnityParser 1.0.0 |
-| #741 [VBA](../examples/%23741%20VBA/README.md) | Microsoft Office VBA | VBScript (cscript.exe) with a Debug fixture |
+| #741 [VBA](../examples/%23741%20VBA/README.md) (verified on 2026-12-18; see the [second pass](#second-pass-later-on-2026-12-18)) | Microsoft Office VBA | VBScript (cscript.exe) with a Debug fixture |
 | #756 [Visual Basic 6.0](../examples/%23756%20Visual%20Basic%206.0/README.md) | Microsoft Visual Basic 6.0 | VB6 Studio Web 0.6.0 |
 | #773 [Windows Registry Entries](../examples/%23773%20Windows%20Registry%20Entries/README.md) | Windows Registry Editor or reg.exe | reged from chntpw |
 | #774 [Witcher Script](../examples/%23774%20Witcher%20Script/README.md) | The Witcher 3 script compiler (game or REDkit) | A tree-sitter WitcherScript grammar with a probe |
@@ -81,16 +81,16 @@ The only recorded run used an independent, unofficial implementation. It stays i
 
 - #520 [PLSQL](../examples/%23520%20PLSQL/README.md): the tracker still pointed to a MariaDB ORACLE-mode run. It now points to the Oracle AI Database 26ai Free 23.26.4 run of 2026-12-13, which ran the unchanged `hello.sql`.
 - #431 [MiniD](../examples/%23431%20MiniD/README.md) stays verified: Croc is the renamed continuation of MiniD by its original author.
-- #741 [VBA](../examples/%23741%20VBA/README.md): the `.frm` and `.cls` variants stay verified by Microsoft Excel (VBA 7.1). The main `hello.bas` is pending.
+- #741 [VBA](../examples/%23741%20VBA/README.md): the `.frm` and `.cls` variants stay verified by Microsoft Excel (VBA 7.1). The main `hello.bas` was verified on 2026-12-18 with Excel's VBA editor; see the [second pass](#second-pass-later-on-2026-12-18).
 - #787 [XPages](../examples/%23787%20XPages/README.md): the `.xsp.metadata` variant stays syntax-verified against HCL's official Domino DTD. The main sample is pending.
 
 ## Second pass, later on 2026-12-18
 
 A second pass ran the official tools that can be obtained for free on Windows, and applied the rule to the entries the first pass had left as doubtful. Each run below used the unchanged main sample; its evidence log records the tool version, the commands, the output and the SHA-256 of the checked files. Variants were not part of these runs.
 
-Main samples after the second pass: **782 / 836** with verified syntax and **771 / 836** with verified behavior.
+Main samples after the second pass: **783 / 836** with verified syntax and **772 / 836** with verified behavior.
 
-### Verified with the official toolchain (17)
+### Verified with the official toolchain (18)
 
 | Entry | Official toolchain run | Result | Superseded run |
 | --- | --- | --- | --- |
@@ -109,6 +109,7 @@ Main samples after the second pass: **782 / 836** with verified syntax and **771
 | #676 [SourcePawn](../examples/%23676%20SourcePawn/README.md) | SourceMod 1.12.0.7265 with Metamod:Source 1.12 on a Half-Life 2: Deathmatch dedicated server | Plugin printed Hello, World! on the server console | pysmx compatible VM |
 | #699 [TMDL](../examples/%23699%20TMDL/README.md) | Microsoft's Tabular Object Model 19.84.1 (syntax only) | Model loaded; Validate() reported no errors. Behavior still needs Power BI Desktop or Analysis Services | sidemantic 0.13.1 with DuckDB (kept as reference) |
 | #702 [TSQL](../examples/%23702%20TSQL/README.md) | Microsoft SQL Server 2022 LocalDB 16.0.1000.6 | One row, greeting = Hello, World! | AlaSQL 4.23.1 |
+| #741 [VBA](../examples/%23741%20VBA/README.md) | Microsoft Excel for Microsoft 365 16.0.20625.20232, VBA 7.1 editor | HelloWorld printed Hello, World! in the Immediate window | VBScript (cscript.exe) with a Debug fixture |
 | #773 [Windows Registry Entries](../examples/%23773%20Windows%20Registry%20Entries/README.md) | Windows reg.exe 10.0.26100.8457 | reg query returned REG_SZ Hello, World! | reged from chntpw |
 | #822 [mcfunction](../examples/%23822%20mcfunction/README.md) | Minecraft: Java Edition 26.4.1 dedicated server | Storage corpus:hello held "Hello, World!" | MCFunction Interpreter 0.1.0 |
 

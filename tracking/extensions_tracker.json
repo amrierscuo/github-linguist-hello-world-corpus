@@ -41410,14 +41410,16 @@
       ],
       "creation_status": "existing",
       "artifact_created": true,
-      "syntax_verified": false,
-      "semantic_verified": false,
-      "verification_log": "examples/#741 VBA/verification/native_20261118_wave736_main.json",
-      "verified_artifact_sha256": {},
+      "syntax_verified": true,
+      "semantic_verified": true,
+      "verification_log": "examples/#741 VBA/verification/native_20261218_excel_vbe_hello_bas.json",
+      "verified_artifact_sha256": {
+        "examples/#741 VBA/hello.bas": "2d8b60a6dac247917e0fe3a497e901430668af0fdfaeca8421dd7a429d0ba9d3"
+      },
       "based_on": null,
       "documentation": "examples/#741 VBA/README.md",
       "supporting_files": [],
-      "validation_command": "Importare hello.bas, eseguire HelloWorld e leggere la Immediate Window.",
+      "validation_command": "VBA editor: File > Import File hello.bas, then type HelloWorld in the Immediate window",
       "expected_result": "Hello, World! nella finestra immediata.",
       "sources": [
         {
@@ -41425,10 +41427,8 @@
           "url": "https://learn.microsoft.com/en-us/office/vba/language/reference/user-interface-help/print-method"
         }
       ],
-      "blockers": [
-        "Microsoft Office VBA not run. Only an unofficial VBScript (cscript.exe) with a Debug fixture run is recorded; it is reference evidence, not verification."
-      ],
-      "notes": "Pending: only an unofficial VBScript (cscript.exe) with a Debug fixture run is recorded; it is reference evidence, not verification."
+      "blockers": [],
+      "notes": "Microsoft Excel for Microsoft 365 (EXCEL.EXE 16.0.20625.20232) with the VBA 7.1 editor (VBE7.DLL 7.01.1164) on Windows 11: the unchanged hello.bas was imported, and HelloWorld printed Hello, World! in the Immediate window."
     },
     {
       "language_ordinal": 741,

@@ -744,7 +744,7 @@ This table reports the main sample's status. Variant states are tracked separate
 | #738 | [Untyped Plutus Core](../examples/%23738%20Untyped%20Plutus%20Core/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
 | #739 | [UrWeb](../examples/%23739%20UrWeb/README.md) | Yes | Yes | Yes | 2/2 | Evidence recorded |
 | #740 | [V](../examples/%23740%20V/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
-| #741 | [VBA](../examples/%23741%20VBA/README.md) | Yes | Pending | Pending | 4/4 | Microsoft Office VBA not run; unofficial VBScript (cscript.exe) with a Debug fixture run kept as reference only. |
+| #741 | [VBA](../examples/%23741%20VBA/README.md) | Yes | Yes | Yes | 4/4 | Evidence recorded |
 | #742 | [VBScript](../examples/%23742%20VBScript/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
 | #743 | [VCL](../examples/%23743%20VCL/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
 | #744 | [VHDL](../examples/%23744%20VHDL/README.md) | Yes | Yes | Yes | 8/8 | Evidence recorded |
