@@ -1,0 +1,63 @@
+{
+  "schema_version": 1,
+  "ordinal": 135,
+  "language": "Component Pascal",
+  "timestamp_utc": "2026-12-18T16:04:30Z",
+  "platform": "Microsoft Windows 11 Home 10.0.26300 x64, standard user, interactive desktop; BlackBox ran from the unpacked portable zip with /PORTABLE, nothing was installed",
+  "scope": "Main sample Hello.cp compiled and its exported command Hello.Say executed. The .cps variant was not part of this run.",
+  "toolchain": "BlackBox Component Builder 1.7.2 (BlackBox Framework Center)",
+  "toolchain_detail": {
+    "package": "blackbox-1.7.2.zip, the portable Windows build of the stable 1.7.2 release",
+    "package_url": "https://blackboxframework.org/stable/blackbox-1.7.2.zip",
+    "package_page": "https://blackbox.oberon.org/download",
+    "package_size": 6816472,
+    "package_sha256": "15fd97c5fda35d76ddce205482c3ca37d3a0687aff1946e18501582dffbaffcc",
+    "blackbox_exe_sha256": "7bbc5a010f3f329df33b3dfde5f8be73ebcec0ea9f1d4bee4b2ec7e0f1ee39b1",
+    "blackbox_exe_sha256_matches_published_file": true,
+    "launch": "BlackBox.exe /PORTABLE /USE <work> /O <work>\\Hello.cp /O <work>\\Run.txt"
+  },
+  "procedure": "BlackBox started with Hello.cp and a text Run.txt (Hello.Say) open; BlackBox asked once each to create the Sym and Code folders in the work folder (OK); Dev > Compile on the Hello.cp window; Edit > Select All on Run.txt and Dev > Execute; the Log window was saved as plain text with File > Save Copy As and the BlackBox window saved as PNG; BlackBox was closed and the work folder removed.",
+  "cases": [
+    {
+      "extension": ".cp",
+      "folder": ".",
+      "files": [
+        "Hello.cp"
+      ],
+      "sha256": {
+        "Hello.cp": "62422c43b8fbd5a25120b7629d67814ae414e89f1d2d327f2ae061d22a3e4fe7"
+      },
+      "compiled_files": [
+        {
+          "path": "<work>\\Code\\Hello.ocf",
+          "size": 539,
+          "sha256": "6afdd933c403cd18a4724ffe3665ef759ac9295fb5cd0053c14527c29b14aa85"
+        }
+      ],
+      "log_text": "compiling \"Hello\"\r\n  new symbol file   32   0\r\nHello, World!\r\n",
+      "log_text_source": "Log window saved by BlackBox as plain text (File > Save Copy As) to <work>\\Log.txt",
+      "expected": "The compiler accepts the module and Hello.Say writes Hello, World! and a line break to the Log.",
+      "match": true,
+      "screenshot": "native_20261218_blackbox_log.png",
+      "screenshot_sha256": "c1f0caad6eb9d5942aa68e07a46098feefcb8c57e941af7cba397de90b8fd880"
+    }
+  ],
+  "files_written_during_run": [
+    {
+      "path": "<work>\\Log.txt",
+      "size": 62,
+      "sha256": "d27dfba7859f0155a1ee29af3a71171db93f948ad784b001b1f6b761a4e0df44"
+    },
+    {
+      "path": "<work>\\Code\\Hello.ocf",
+      "size": 539,
+      "sha256": "6afdd933c403cd18a4724ffe3665ef759ac9295fb5cd0053c14527c29b14aa85"
+    },
+    {
+      "path": "<work>\\Sym\\Hello.osf",
+      "size": 20,
+      "sha256": "3d28b25203263517a719d37eb84d6591aa0559fa1a326a85ffbe08c90eee70b8"
+    }
+  ],
+  "path_normalization": "The work folder is shown as <work> and the BlackBox folder as <blackbox>."
+}

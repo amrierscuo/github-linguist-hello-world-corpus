@@ -7166,24 +7166,24 @@
       ],
       "creation_status": "existing",
       "artifact_created": true,
-      "syntax_verified": false,
-      "semantic_verified": false,
-      "verification_log": "examples/#135 Component Pascal/verification/native_20261118_wave736_main.json",
-      "verified_artifact_sha256": {},
+      "syntax_verified": true,
+      "semantic_verified": true,
+      "verification_log": "examples/#135 Component Pascal/verification/native_20261218_blackbox_172.json",
+      "verified_artifact_sha256": {
+        "examples/#135 Component Pascal/Hello.cp": "62422c43b8fbd5a25120b7629d67814ae414e89f1d2d327f2ae061d22a3e4fe7"
+      },
       "based_on": null,
       "documentation": "examples/#135 Component Pascal/README.md",
       "supporting_files": [],
-      "validation_command": "BlackBox Component Builder: aprire Hello.cp come modulo di una copia di lavoro; compilare il modulo; invocare il comando Hello.Say e controllare il log.",
+      "validation_command": "BlackBox: open Hello.cp, Dev > Compile, then execute Hello.Say (Dev > Execute) and read the Log",
       "expected_result": "Modulo compilato; comando Hello.Say disponibile; log con Hello, World! e newline.",
       "sources": [
         "https://blackboxframework.org/",
         "https://github.com/BlackBoxCenter/blackbox",
         "https://www.oberon.ch/pdf/CP-Lang.pdf"
       ],
-      "blockers": [
-        "BlackBox Component Builder not run. Only an unofficial Gardens Point Component Pascal JVM v1.4.07 run is recorded; it is reference evidence, not verification."
-      ],
-      "notes": "Pending: only an unofficial Gardens Point Component Pascal JVM v1.4.07 run is recorded; it is reference evidence, not verification."
+      "blockers": [],
+      "notes": "BlackBox Component Builder 1.7.2 (BlackBox Framework Center) on Windows 11: the unchanged Hello.cp compiled, and Hello.Say wrote Hello, World! to the Log."
     },
     {
       "language_ordinal": 135,

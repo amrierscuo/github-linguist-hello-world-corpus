@@ -7826,17 +7826,19 @@
       "example": {
         "semantic_goal": "Esportare il comando Hello.Say in Component Pascal e scrivere Hello, World! nel log BlackBox.",
         "validation_mode": "native_blackbox_component_pascal",
-        "toolchain": "BlackBox Component Builder (official toolchain, not yet run); Gardens Point Component Pascal JVM v1.4.07 was run as an unofficial reference only",
+        "toolchain": "BlackBox Component Builder 1.7.2 (BlackBox Framework Center) on Windows 11",
         "files": [
           "examples/#135 Component Pascal/Hello.cp",
           "examples/#135 Component Pascal/README.md",
           "examples/#135 Component Pascal/verification/native.json",
           "examples/#135 Component Pascal/variants/ext-cps-2e637073/hello.cps",
           "examples/#135 Component Pascal/variants/ext-cps-2e637073/README.md",
-          "examples/#135 Component Pascal/verification/native_20261118_wave736_main.json"
+          "examples/#135 Component Pascal/verification/native_20261118_wave736_main.json",
+          "examples/#135 Component Pascal/verification/native_20261218_blackbox_172.json",
+          "examples/#135 Component Pascal/verification/native_20261218_blackbox_log.png"
         ],
-        "build_command": null,
-        "run_or_check_command": "Check the unchanged sample with BlackBox Component Builder and confirm the expected result.",
+        "build_command": "BlackBox Dev > Compile on Hello.cp",
+        "run_or_check_command": "BlackBox: open Hello.cp, Dev > Compile, then execute Hello.Say (Dev > Execute) and read the Log",
         "expected_result": "Modulo compilato; comando Hello.Say disponibile; log con Hello, World! e newline.",
         "sources": [
           "https://blackboxframework.org/",
@@ -7848,16 +7850,14 @@
         "implementation_status": "created",
         "existence_verified": true,
         "artifact_created": true,
-        "syntax_verified": false,
-        "semantic_verified": false,
-        "verification_status": "blocked",
-        "verification_platform": "Linux-6.6.87.2-microsoft-standard-WSL2-x86_64-with-glibc2.39",
-        "verification_timestamp_utc": "2026-11-18T21:32:25.541510+00:00",
-        "verification_log": "examples/#135 Component Pascal/verification/native_20261118_wave736_main.json",
-        "blockers": [
-          "BlackBox Component Builder not run. The recorded Gardens Point Component Pascal JVM v1.4.07 run used an independent, unofficial implementation and is kept as reference evidence only."
-        ],
-        "notes": "Reopened as pending on 2026-12-18 by the second pass of the toolchain audit. Corpus policy counts only a language's official or reference toolchain as verification. The Gardens Point Component Pascal JVM v1.4.07 run stays in the evidence log as reference but is not counted. BlackBox Component Builder remains untested.",
+        "syntax_verified": true,
+        "semantic_verified": true,
+        "verification_status": "verified",
+        "verification_platform": "Microsoft Windows 11 Home 10.0.26300 x64 (native)",
+        "verification_timestamp_utc": "2026-12-18T16:04:30Z",
+        "verification_log": "examples/#135 Component Pascal/verification/native_20261218_blackbox_172.json",
+        "blockers": [],
+        "notes": "Verified on 2026-12-18 with BlackBox Component Builder 1.7.2 (BlackBox Framework Center) on Windows 11: BlackBox compiled the unchanged Hello.cp, and the command Hello.Say wrote Hello, World! to the Log. The earlier Gardens Point Component Pascal JVM v1.4.07 run of 2026-11-18 stays as reference.",
         "verified_artifact_sha256": {
           "examples/#135 Component Pascal/Hello.cp": "62422c43b8fbd5a25120b7629d67814ae414e89f1d2d327f2ae061d22a3e4fe7"
         }

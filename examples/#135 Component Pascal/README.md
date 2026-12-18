@@ -1,10 +1,10 @@
 # #135 Component Pascal
 
-## Verification status
+## Verified on December 18, 2026 with BlackBox Component Builder 1.7.2
 
-Syntax and behavior: **pending**. BlackBox Component Builder, the official toolchain, has not run this sample. Since 2026-12-17 the corpus counts only a language's official or reference toolchain as verification. The Gardens Point Component Pascal JVM v1.4.07 run recorded below used an independent, unofficial implementation, so it is kept as reference evidence and is not counted (reopened on 2026-12-18).
+BlackBox Component Builder 1.7.2 (BlackBox Framework Center) compiled the unchanged `Hello.cp` (Dev > Compile) on Windows 11, and executing the exported command `Hello.Say` (Dev > Execute) wrote Hello, World! to the BlackBox Log. [Evidence](verification/native_20261218_blackbox_172.json), [screenshot](verification/native_20261218_blackbox_log.png).
 
-## Reference run on November 18, 2026 (unofficial, not counted)
+## Earlier run on November 18, 2026 (Gardens Point Component Pascal JVM v1.4.07, unofficial, superseded)
 
 The compatible Component Pascal JVM compiler compiled the original module. Calling its exported Say procedure executed the original code, with a recorded headless StdLog adapter.
 
@@ -65,7 +65,7 @@ Verification of the main sample and each variant is recorded separately.
 
 | Extension | File / status |
 | --- | --- |
-| `.cp` | [Hello.cp](Hello.cp) created; verification pending (unofficial reference run only) |
+| `.cp` | [Hello.cp](Hello.cp) Syntax and behavior verified |
 | `.cps` | [hello.cps](variants/ext-cps-2e637073/hello.cps) created; verification pending |
 
 </details>

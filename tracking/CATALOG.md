@@ -138,7 +138,7 @@ This table reports the main sample's status. Variant states are tracked separate
 | #132 | [ColdFusion CFC](../examples/%23132%20ColdFusion%20CFC/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
 | #133 | [Common Lisp](../examples/%23133%20Common%20Lisp/README.md) | Yes | Yes | Yes | 8/8 | Evidence recorded |
 | #134 | [Common Workflow Language](../examples/%23134%20Common%20Workflow%20Language/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
-| #135 | [Component Pascal](../examples/%23135%20Component%20Pascal/README.md) | Yes | Pending | Pending | 2/2 | BlackBox Component Builder not run; unofficial Gardens Point Component Pascal JVM v1.4.07 run kept as reference only. |
+| #135 | [Component Pascal](../examples/%23135%20Component%20Pascal/README.md) | Yes | Yes | Yes | 2/2 | Evidence recorded |
 | #136 | [Cooklang](../examples/%23136%20Cooklang/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
 | #137 | [Cool](../examples/%23137%20Cool/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
 | #138 | [Cpp-ObjDump](../examples/%23138%20Cpp-ObjDump/README.md) | Yes | Yes | Yes | 5/5 | Evidence recorded |

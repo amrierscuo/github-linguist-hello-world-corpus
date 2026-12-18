@@ -2,7 +2,7 @@
 
 Since 2026-12-17 the corpus counts only a language's official or reference toolchain as verification. That rule had been applied only to Jai, Stata and Clarion. This audit read the recorded toolchain and evidence log of every verified main sample and applied the rule to all of them.
 
-Main samples after the audit: **776 / 836** with verified syntax (was 831) and **773 / 836** with verified behavior (was 830). After the [second pass](#second-pass-later-on-2026-12-18): **781 / 836** and **770 / 836**.
+Main samples after the audit: **776 / 836** with verified syntax (was 831) and **773 / 836** with verified behavior (was 830). After the [second pass](#second-pass-later-on-2026-12-18): **782 / 836** and **771 / 836**.
 
 ## How to tell what ran a sample
 
@@ -88,15 +88,16 @@ The only recorded run used an independent, unofficial implementation. It stays i
 
 A second pass ran the official tools that can be obtained for free on Windows, and applied the rule to the entries the first pass had left as doubtful. Each run below used the unchanged main sample; its evidence log records the tool version, the commands, the output and the SHA-256 of the checked files. Variants were not part of these runs.
 
-Main samples after the second pass: **781 / 836** with verified syntax and **770 / 836** with verified behavior.
+Main samples after the second pass: **782 / 836** with verified syntax and **771 / 836** with verified behavior.
 
-### Verified with the official toolchain (16)
+### Verified with the official toolchain (17)
 
 | Entry | Official toolchain run | Result | Superseded run |
 | --- | --- | --- | --- |
 | #037 [Arc](../examples/%23037%20Arc/README.md) | Arc 3.2 (arclanguage.org) on Racket 9.3 | Printed Hello, World! | Anarki on Racket 8.18 |
 | #131 [ColdFusion](../examples/%23131%20ColdFusion/README.md) | Adobe ColdFusion 2025.0.15 (developer profile) | HTTP 200, text/plain, Hello, World! | Lucee Express 6.2.9.4 |
 | #132 [ColdFusion CFC](../examples/%23132%20ColdFusion%20CFC/README.md) | Adobe ColdFusion 2025.0.15 (developer profile) | hello() and hello("Reader") checked; HTTP 200, Hello, World! | Lucee Express 6.2.9.4 |
+| #135 [Component Pascal](../examples/%23135%20Component%20Pascal/README.md) | BlackBox Component Builder 1.7.2 | Compiled; Hello.Say wrote Hello, World! to the Log | Gardens Point Component Pascal JVM v1.4.07 |
 | #314 [Inno Setup](../examples/%23314%20Inno%20Setup/README.md) | Inno Setup 6.7.4 (ISCC and the compiled setup) | Setup showed the Hello, World! message box when the wizard initialized | the Binary Refinery IFPS decoder |
 | #371 [LTspice Symbol](../examples/%23371%20LTspice%20Symbol/README.md) | LTspice 26.2.1 | Netlisted in a schematic; symbol drawn with the visible value Hello, World! | spicelib 1.6.4 |
 | #385 [Limbo](../examples/%23385%20Limbo/README.md) | Vita Nuova's Inferno Fourth Edition (20091218), hosted emu for Windows | limbo hello.b, then hello.dis printed Hello, World! | Infernode Limbo compiler and Dis VM |
@@ -111,14 +112,13 @@ Main samples after the second pass: **781 / 836** with verified syntax and **770
 | #773 [Windows Registry Entries](../examples/%23773%20Windows%20Registry%20Entries/README.md) | Windows reg.exe 10.0.26100.8457 | reg query returned REG_SZ Hello, World! | reged from chntpw |
 | #822 [mcfunction](../examples/%23822%20mcfunction/README.md) | Minecraft: Java Edition 26.4.1 dedicated server | Storage corpus:hello held "Hello, World!" | MCFunction Interpreter 0.1.0 |
 
-### Reopened: syntax and behavior pending (5)
+### Reopened: syntax and behavior pending (4)
 
 The recorded run used an independent, unofficial implementation. It stays in the evidence log as reference and is not counted.
 
 | Entry | Official toolchain needed | Unofficial reference run |
 | --- | --- | --- |
 | #121 [Classic ASP](../examples/%23121%20Classic%20ASP/README.md) | Microsoft IIS with Classic ASP | Windows Script Host cscript.exe with a Response fixture |
-| #135 [Component Pascal](../examples/%23135%20Component%20Pascal/README.md) | BlackBox Component Builder | Gardens Point Component Pascal JVM v1.4.07 |
 | #168 [Dockerfile](../examples/%23168%20Dockerfile/README.md) | Docker (docker build) | Google Kaniko v1.23.2 |
 | #233 [GSC](../examples/%23233%20GSC/README.md) | The Call of Duty engine's own GSC compiler and runtime | xensik GSC Tool 1.5.1.359 |
 | #488 [Oberon](../examples/%23488%20Oberon/README.md) | An ETH Oberon system (Oberon-2 compiler) | Vishap Oberon Compiler (voc) |
