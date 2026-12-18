@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "ordinal": 296,
+  "language": "HolyC",
+  "timestamp_utc": "2026-12-18T18:05:32Z",
+  "platform": "TempleOS V5.03 in QEMU 11.2.0 (TCG, no hardware acceleration) on Microsoft Windows 11 Home 10.0.26300 x64",
+  "scope": "Main sample hello.hc compiled and run unchanged by TempleOS's own HolyC compiler (ExeFile). Only the main sample was part of this run.",
+  "toolchain": "TempleOS V5.03, official ISO booted as a live CD",
+  "toolchain_detail": {
+    "iso_url": "https://templeos.org/Downloads/TempleOS.ISO",
+    "iso_bytes": 17350656,
+    "iso_md5": "2facf5d7cfa08de4c47aede4a64cfb44",
+    "iso_md5_published": "https://templeos.org/Downloads/md5sums.txt (matches)",
+    "iso_sha256": "5d0fc944e5d89c155c0fc17c148646715bc1db6fa5750c0b913772cfec19ba26",
+    "version_on_screen": "TempleOS V5.03",
+    "emulator": "QEMU emulator version 11.2.0 (v11.2.0-12142-g6a538989ad), Windows build qemu-w64-setup-20261218.exe from https://qemu.weilnetz.de/w64/ (SHA-256 43314f79211c787b33cbee2647fd7dadeb95d805643c34613279663177a1e64a; Authenticode signer Universitaet Mannheim, certificate expired)",
+    "emulator_command": "qemu-system-x86_64 -m 1024 -smp 1 -machine pc -vga std -display none -cdrom TempleOS.ISO -boot d -drive file=fat32.img,format=raw,if=ide,index=0 -monitor tcp:127.0.0.1:55557,server=on,wait=off -rtc base=utc",
+    "disk": "fat32.img: a 64 MiB raw disk with one FAT32 partition (MBR type 0x0C) whose root directory holds a byte-identical copy of hello.hc under the 8.3 name HELLO.HC"
+  },
+  "procedure": "TempleOS booted from the ISO. Keys were typed through the QEMU monitor (sendkey): n at the install prompt (live CD), n at the tour prompt, then Mount; with drive letter C, all partitions, p to probe, 1 for the ATA hard drive on the primary IDE channel and Enter to leave. Dir(\"C:/\"); listed HELLO.HC (0x60 = 96 bytes), and ExeFile(\"C:/HELLO.HC\"); compiled and ran it. The screen was saved with the monitor's screendump command.",
+  "cases": [
+    {
+      "extension": ".hc",
+      "folder": ".",
+      "files": [
+        "hello.hc"
+      ],
+      "sha256": {
+        "hello.hc": "490c3c2a25c75ea8441f71ae74beffcbdc20253a4aba7623fd69081dc5497ea6"
+      },
+      "command": "ExeFile(\"C:/HELLO.HC\");",
+      "screen_lines": [
+        "T:/Home>Dir(\"C:/\");",
+        "Directory of C:/",
+        "DATE_ TIME_ SIZE",
+        "12/18 12:00 0060 HELLO.HC",
+        "0.004249s ans=0x00000001=1",
+        "T:/Home>ExeFile(\"C:/HELLO.HC\");",
+        "Hello, World!",
+        "0.004642s ans=0x000000A0=160",
+        "T:/Home>"
+      ],
+      "screenshot": "native_20261218_templeos_qemu.png",
+      "screenshot_sha256": "31c007398e79996598ce1e6bd3cea754956c69f99fb0e8d9e8dd9066ac1bc891",
+      "expected": "Print writes Hello, World! followed by a newline on the TempleOS command line",
+      "match": true
+    }
+  ],
+  "notes": "The lines with a time and ans= are printed by the TempleOS command line after each command; they are not program output. A first attempt with QEMU's virtual FAT driver (fat:32:rw:) mounted, but TempleOS could not read its directory (exception in ClusBlkRead), so a FAT32 disk image was used.",
+  "path_normalization": "No local paths are recorded."
+}

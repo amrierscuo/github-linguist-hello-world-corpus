@@ -1,0 +1,61 @@
+{
+  "schema_version": 1,
+  "ordinal": 14,
+  "language": "APL",
+  "timestamp_utc": "2026-12-18T17:54:11Z",
+  "platform": "Microsoft Windows 11 Home 10.0.26300 x64, standard user session; GNU APL was installed into a scratch folder for this run and uninstalled afterwards",
+  "scope": "Main sample hello.apl run unchanged by GNU APL. Only the main sample was part of this run; the .dyalog variant was not checked.",
+  "toolchain": "GNU APL 2.0 (SVN 3506M), native Windows build",
+  "toolchain_detail": {
+    "package": "GNU_APL_2_0_r3518_Setup.exe, which the GNU APL README.files on ftp.gnu.org lists as the native Windows installer (it includes the APL keyboard driver); the installer has no Authenticode signature",
+    "package_url": "https://ftp.gnu.org/gnu/apl/GNU_APL_2_0_r3518_Setup.exe",
+    "package_sha256": "7f4ccf0ba6261b26fd6f1734a0ccc84f6da47e3713040d212effec5b313fb1dd",
+    "install_command": "GNU_APL_2_0_r3518_Setup.exe /S /D=<scratch>\\apl",
+    "install_exit_code": 0,
+    "apl_exe": {
+      "name": "apl-2.0.exe",
+      "sha256": "1513dc2e9fd7755e18daf75639acc23e69958b082fc056f3b6879a19d3833811"
+    },
+    "version_output": [
+      "BUILDTAG:",
+      "---------",
+      "    Project:        GNU APL",
+      "    Version / SVN:  2.0 / SVN: 3506M",
+      "    Build Date:     2026-07-29 16:47:31 CEST",
+      "    Build OS:       Linux 5.15.0-177-generic x86_64",
+      "    config.status:  default ./configure options",
+      "    Archive SVN:    3497"
+    ]
+  },
+  "procedure": "apl-2.0.exe --script --OFF -f hello.apl, with stdin from NUL and APL_LIB_ROOT set to the GNU APL folder (without it GNU APL reports that it cannot locate APL_lib_root). --script stands for --silent --noCIN --noCONT --noColor, and --OFF ends the session after the last input file. A baseline run with an empty input file shows the line break that GNU APL prints when the session ends.",
+  "cases": [
+    {
+      "extension": ".apl",
+      "folder": ".",
+      "files": [
+        "hello.apl"
+      ],
+      "sha256": {
+        "hello.apl": "ac5377c47c3a15e492c6c82b887068bd02d58abfc40f5722ef43c7913024c355"
+      },
+      "command": "apl-2.0.exe --script --OFF -f hello.apl",
+      "exit_code": 0,
+      "stdout_text": "Hello, World!\r\n\r\n",
+      "stdout_hex": "48656c6c6f2c20576f726c64210d0a0d0a",
+      "stderr": "",
+      "baseline_empty_input": {
+        "exit_code": 0,
+        "stdout_hex": "0d0a",
+        "stderr": ""
+      },
+      "expected": "Exit 0; stderr empty; stdout Hello, World! and CRLF, followed by the CRLF that GNU APL prints when the session ends (the baseline run prints only that CRLF)",
+      "match": true
+    }
+  ],
+  "cleanup": {
+    "uninstall_command": "<scratch>\\apl\\Uninstall.exe /S",
+    "uninstall_exit_code": 0,
+    "work_folder_removed": true
+  },
+  "path_normalization": "The work folder is shown as <scratch>."
+}

@@ -1,10 +1,10 @@
 # #821 mIRC Script
 
-## Verification status
+## Verified on December 18, 2026 with mIRC 7.86
 
-Syntax and behavior: **pending**. mIRC, the official toolchain, has not run this sample. Since 2026-12-17 the corpus counts only a language's official or reference toolchain as verification. The Mirage 0.1.1 run recorded below used an independent, unofficial implementation, so it is kept as reference evidence and is not counted (reopened on 2026-12-18).
+mIRC 7.86, the evaluation copy from mirc.com, loaded the unchanged `hello.mrc` as a remote script on Windows 11 and ran its `hello` alias, which wrote Hello, World! to the Status window. mIRC ran in portable mode and did not connect to a server: a harness script listed in `mirc.ini` ran `/load -rs hello.mrc` and `/hello` at start-up, saved the Status window with `/savebuf -s` and closed mIRC. The evaluation dialog was closed with its OK button. mIRC was installed into a scratch folder for this run and uninstalled afterwards. [Evidence](verification/native_20261218_mirc.json).
 
-## Reference run on November 19, 2026 (unofficial, not counted)
+## Earlier run on November 19, 2026 (Mirage 0.1.1, unofficial, superseded)
 
 The upstream headless engine loaded the unchanged .mrc as a script, ran its hello alias, and returned the exact echo text to the batch harness.
 
@@ -48,6 +48,6 @@ Verification of the main sample and each variant is recorded separately.
 
 | Extension | File / status |
 | --- | --- |
-| `.mrc` | [hello.mrc](hello.mrc) created; verification pending (unofficial reference run only) |
+| `.mrc` | [hello.mrc](hello.mrc) Syntax and behavior verified |
 
 </details>

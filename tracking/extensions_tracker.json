@@ -468,24 +468,26 @@
       ],
       "creation_status": "existing",
       "artifact_created": true,
-      "syntax_verified": false,
-      "semantic_verified": false,
-      "verification_log": "examples/#014 APL/verification.log",
-      "verified_artifact_sha256": {},
+      "syntax_verified": true,
+      "semantic_verified": true,
+      "verification_log": "examples/#014 APL/verification/native_20261218_gnu_apl.json",
+      "verified_artifact_sha256": {
+        "examples/#014 APL/hello.apl": "ac5377c47c3a15e492c6c82b887068bd02d58abfc40f5722ef43c7913024c355"
+      },
       "based_on": null,
       "documentation": "examples/#014 APL/README.md",
       "supporting_files": [],
-      "validation_command": "python verify.py --jar .tools/APL.jar",
-      "expected_result": "Exit 0; stderr vuoto; stdout esattamente Hello, World! e un terminatore LF/CRLF (CRLF osservato su Windows) nel dialetto dzaima/APL.",
+      "validation_command": "apl-2.0.exe --script --OFF -f hello.apl (GNU APL 2.0, APL_LIB_ROOT set to the GNU APL folder)",
+      "expected_result": "Exit 0; stderr empty; stdout Hello, World! and CRLF, then the CRLF that GNU APL prints when the session ends (a run with an empty input file prints only that CRLF).",
       "sources": [
         "https://github.com/dzaima/APL",
         "https://github.com/dzaima/APL/blob/5eb0a4205e27afa6122096a25008474eec562dc0/build",
-        "https://github.com/dzaima/APL/blob/5eb0a4205e27afa6122096a25008474eec562dc0/src/APL/Main.java"
+        "https://github.com/dzaima/APL/blob/5eb0a4205e27afa6122096a25008474eec562dc0/src/APL/Main.java",
+        "https://www.gnu.org/software/apl/",
+        "https://ftp.gnu.org/gnu/apl/"
       ],
-      "blockers": [
-        "Dyalog APL or GNU APL not run. Only an unofficial dzaima/APL run is recorded; it is reference evidence, not verification."
-      ],
-      "notes": "Pending: only an unofficial dzaima/APL run is recorded; it is reference evidence, not verification."
+      "blockers": [],
+      "notes": "GNU APL 2.0 (SVN 3506M), native Windows build: the unchanged hello.apl exited 0 with an empty stderr and printed Hello, World!."
     },
     {
       "language_ordinal": 14,
@@ -16133,23 +16135,24 @@
       ],
       "creation_status": "existing",
       "artifact_created": true,
-      "syntax_verified": false,
-      "semantic_verified": false,
-      "verification_log": "examples/#296 HolyC/verification/native_20261119_wave756_main.json",
-      "verified_artifact_sha256": {},
+      "syntax_verified": true,
+      "semantic_verified": true,
+      "verification_log": "examples/#296 HolyC/verification/native_20261218_templeos_qemu.json",
+      "verified_artifact_sha256": {
+        "examples/#296 HolyC/hello.hc": "490c3c2a25c75ea8441f71ae74beffcbdc20253a4aba7623fd69081dc5497ea6"
+      },
       "based_on": null,
       "documentation": "examples/#296 HolyC/README.md",
       "supporting_files": [],
-      "validation_command": "Nel terminale TempleOS: #include \"hello.hc\"",
-      "expected_result": "Print emette Hello, World! seguito da newline.",
+      "validation_command": "TempleOS V5.03 command line: ExeFile(\"C:/HELLO.HC\"); with the sample on a mounted FAT32 drive",
+      "expected_result": "Print writes Hello, World! followed by a newline.",
       "sources": [
         "https://raw.githubusercontent.com/cia-foundation/TempleOS/archive/Doc/HolyC.DD",
-        "https://github.com/cia-foundation/TempleOS/tree/archive"
+        "https://github.com/cia-foundation/TempleOS/tree/archive",
+        "https://templeos.org/Downloads/"
       ],
-      "blockers": [
-        "TempleOS not run. Only an unofficial Aiwnios 0.9.0 run is recorded; it is reference evidence, not verification."
-      ],
-      "notes": "Pending: only an unofficial Aiwnios 0.9.0 run is recorded; it is reference evidence, not verification."
+      "blockers": [],
+      "notes": "TempleOS V5.03 (official ISO) in QEMU 11.2.0: ExeFile compiled and ran the unchanged hello.hc and printed Hello, World!."
     },
     {
       "language_ordinal": 298,
@@ -39300,8 +39303,8 @@
       "creation_status": "existing",
       "artifact_created": true,
       "syntax_verified": true,
-      "semantic_verified": false,
-      "verification_log": "examples/#699 TMDL/verification/native_20261218_tom_tmdl.json",
+      "semantic_verified": true,
+      "verification_log": "examples/#699 TMDL/verification/native_20261218_power_bi_desktop.json",
       "verified_artifact_sha256": {
         "examples/#699 TMDL/model.tmdl": "b1f6a9eaad09f040b4c96dffe5a3022d46f259d9d795ae61907fc40c0976cd52",
         "examples/#699 TMDL/tables/Greeting.tmdl": "b750d508632e88fb39103edf89025f6b090d5b16ce9b79f703d8bec1e1d042d1"
@@ -39309,15 +39312,14 @@
       "based_on": null,
       "documentation": "examples/#699 TMDL/README.md",
       "supporting_files": [],
-      "validation_command": "Behavior: evaluate the Hello measure in Power BI Desktop or Analysis Services and confirm the expected result. Syntax: TmdlSerializer.DeserializeModelFromFolder(<sample folder>) and Model.Validate() with the Tabular Object Model 19.84.1.",
-      "expected_result": "Hello, World! nel risultato conforme, secondo lÃ¢â‚¬â„¢ambito descritto.",
+      "validation_command": "Behavior: Power BI Desktop 2.161.851.0 opens a Power BI project holding the unchanged files; EVALUATE ROW(\"Hello\", Greeting[Hello]). Syntax: TmdlSerializer.DeserializeModelFromFolder(<sample folder>) and Model.Validate() with the Tabular Object Model 19.84.1.",
+      "expected_result": "The Hello measure evaluates to the text Hello, World!.",
       "sources": [
-        "https://learn.microsoft.com/en-us/analysis-services/tmdl/tmdl-overview?view=asallproducts-allversions"
+        "https://learn.microsoft.com/en-us/analysis-services/tmdl/tmdl-overview?view=asallproducts-allversions",
+        "https://learn.microsoft.com/en-us/power-bi/developer/projects/projects-overview"
       ],
-      "blockers": [
-        "Power BI Desktop or Analysis Services not run for behavior; only an unofficial sidemantic 0.13.1 with DuckDB run is recorded."
-      ],
-      "notes": "Syntax verified by Microsoft's Tabular Object Model 19.84.1. Behavior pending: only an unofficial sidemantic 0.13.1 with DuckDB run is recorded; it is reference evidence, not verification."
+      "blockers": [],
+      "notes": "Syntax verified by Microsoft's Tabular Object Model 19.84.1; behavior verified with Power BI Desktop 2.161.851.0, whose Analysis Services engine returned Hello, World! for the Hello measure."
     },
     {
       "language_ordinal": 700,
@@ -48554,22 +48556,23 @@
       ],
       "creation_status": "existing",
       "artifact_created": true,
-      "syntax_verified": false,
-      "semantic_verified": false,
-      "verification_log": "examples/#821 mIRC Script/verification/native_20261119_wave800_main.json",
-      "verified_artifact_sha256": {},
+      "syntax_verified": true,
+      "semantic_verified": true,
+      "verification_log": "examples/#821 mIRC Script/verification/native_20261218_mirc.json",
+      "verified_artifact_sha256": {
+        "examples/#821 mIRC Script/hello.mrc": "dc53d72f77e83eafd9e681fd30f5b03e427e2777819cde7c5768561445b70a03"
+      },
       "based_on": null,
       "documentation": "examples/#821 mIRC Script/README.md",
       "supporting_files": [],
-      "validation_command": "In mIRC caricare hello.mrc con /load -rs; invocare /hello.",
-      "expected_result": "Hello, World!",
+      "validation_command": "mIRC 7.86 in portable mode: /load -rs hello.mrc, then /hello; the Status window saved with /savebuf -s",
+      "expected_result": "The hello alias echoes Hello, World! to the active window, the Status window.",
       "sources": [
-        "https://www.mirc.com/help/html/aliases.html"
+        "https://www.mirc.com/help/html/aliases.html",
+        "https://www.mirc.com/help/html/index.html"
       ],
-      "blockers": [
-        "mIRC not run. Only an unofficial Mirage 0.1.1 run is recorded; it is reference evidence, not verification."
-      ],
-      "notes": "Pending: only an unofficial Mirage 0.1.1 run is recorded; it is reference evidence, not verification."
+      "blockers": [],
+      "notes": "mIRC 7.86 (evaluation copy, no server connection): /hello wrote Hello, World! to the Status window."
     },
     {
       "language_ordinal": 822,

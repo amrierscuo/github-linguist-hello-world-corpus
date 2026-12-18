@@ -1,10 +1,10 @@
 # #296 HolyC
 
-## Verification status
+## Verified on December 18, 2026 with TempleOS V5.03
 
-Syntax and behavior: **pending**. TempleOS, the official toolchain, has not run this sample. Since 2026-12-17 the corpus counts only a language's official or reference toolchain as verification. The Aiwnios 0.9.0 run recorded below used an independent, unofficial implementation, so it is kept as reference evidence and is not counted (reopened on 2026-12-18).
+TempleOS V5.03, booted as a live CD from the official ISO (its MD5 matches the one published on templeos.org) in QEMU 11.2.0 on Windows 11, compiled and ran the unchanged `hello.hc`. With the file on a FAT32 drive mounted as `C:`, `ExeFile("C:/HELLO.HC");` printed Hello, World! on the command line. The keys were typed through the QEMU monitor, and the screen was saved with its screendump command ([screenshot](verification/native_20261218_templeos_qemu.png)). [Evidence](verification/native_20261218_templeos_qemu.json).
 
-## Reference run on November 19, 2026 (unofficial, not counted)
+## Earlier run on November 19, 2026 (Aiwnios 0.9.0, unofficial, superseded)
 
 The compatible compiler evaluated the unmodified HolyC source in the console runtime and printed the greeting.
 
@@ -54,6 +54,6 @@ Verification of the main sample and each variant is recorded separately.
 
 | Extension | File / status |
 | --- | --- |
-| `.hc` | [hello.hc](hello.hc) created; verification pending (unofficial reference run only) |
+| `.hc` | [hello.hc](hello.hc) Syntax and behavior verified |
 
 </details>

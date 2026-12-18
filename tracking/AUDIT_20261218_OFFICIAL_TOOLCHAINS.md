@@ -2,7 +2,7 @@
 
 Since 2026-12-17 the corpus counts only a language's official or reference toolchain as verification. That rule had been applied only to Jai, Stata and Clarion. This audit read the recorded toolchain and evidence log of every verified main sample and applied the rule to all of them.
 
-Main samples after the audit: **776 / 836** with verified syntax (was 831) and **773 / 836** with verified behavior (was 830). After the [second pass](#second-pass-later-on-2026-12-18): **784 / 836** and **773 / 836**.
+Main samples after the audit: **776 / 836** with verified syntax (was 831) and **773 / 836** with verified behavior (was 830). After the [second pass](#second-pass-later-on-2026-12-18): **787 / 836** and **777 / 836**.
 
 ## How to tell what ran a sample
 
@@ -18,7 +18,7 @@ The only recorded run used an independent, unofficial implementation. It stays i
 | #002 [2-Dimensional Array](../examples/%23002%202-Dimensional%20Array/README.md) | The Infinity Engine of the original BioWare games | GemRB 0.9.2, an open-source engine reimplementation |
 | #004 [ABAP](../examples/%23004%20ABAP/README.md) | The SAP ABAP Platform | The abaplint runtime 2.14.33 |
 | #005 [ABAP CDS](../examples/%23005%20ABAP%20CDS/README.md) | The SAP ABAP Platform | The abaplint transpiler 2.14.34 with SQLite |
-| #014 [APL](../examples/%23014%20APL/README.md) | Dyalog APL or GNU APL | dzaima/APL |
+| #014 [APL](../examples/%23014%20APL/README.md) (verified on 2026-12-18; see the [second pass](#second-pass-later-on-2026-12-18)) | Dyalog APL or GNU APL | dzaima/APL |
 | #028 [Altium Designer](../examples/%23028%20Altium%20Designer/README.md) | Altium Designer | altiumts |
 | #034 [Apex](../examples/%23034%20Apex/README.md) | A Salesforce org (Execute Anonymous) | The epex interpreter |
 | #079 [Brightscript](../examples/%23079%20Brightscript/README.md) | A Roku device | The brs 0.45.0 community interpreter |
@@ -28,7 +28,7 @@ The only recorded run used an independent, unofficial implementation. It stays i
 | #234 [Game Maker Language](../examples/%23234%20Game%20Maker%20Language/README.md) | GameMaker | The OpenGMK grammar with a small evaluator |
 | #237 [Genero 4gl](../examples/%23237%20Genero%204gl/README.md) | Four Js Genero | Aubit4GL |
 | #238 [Genero per](../examples/%23238%20Genero%20per/README.md) | Four Js Genero | Aubit4GL fcompile |
-| #296 [HolyC](../examples/%23296%20HolyC/README.md) | TempleOS | Aiwnios 0.9.0 |
+| #296 [HolyC](../examples/%23296%20HolyC/README.md) (verified on 2026-12-18; see the [second pass](#second-pass-later-on-2026-12-18)) | TempleOS | Aiwnios 0.9.0 |
 | #301 [IDL](../examples/%23301%20IDL/README.md) | NV5 IDL | GDL 1.0.4 (GNU Data Language) |
 | #321 [JASS](../examples/%23321%20JASS/README.md) | Warcraft III | WurstScript 2.1.0 with an emulated debug callback |
 | #361 [Kit](../examples/%23361%20Kit/README.md) | CodeKit | grunt-codekit 1.2.1 |
@@ -54,7 +54,7 @@ The only recorded run used an independent, unofficial implementation. It stays i
 | #637 [SQLPL](../examples/%23637%20SQLPL/README.md) | IBM Db2 | HSQLDB 2.7.4 |
 | #655 [ShaderLab](../examples/%23655%20ShaderLab/README.md) | Unity | ShaderLabParser 0.1.0 with glslang |
 | #696 [TI Program](../examples/%23696%20TI%20Program/README.md) | TI's calculators or official TI software | ti842py |
-| #699 [TMDL](../examples/%23699%20TMDL/README.md) | Power BI Desktop or Analysis Services | sidemantic 0.13.1 with DuckDB |
+| #699 [TMDL](../examples/%23699%20TMDL/README.md) (verified on 2026-12-18; see the [second pass](#second-pass-later-on-2026-12-18)) | Power BI Desktop or Analysis Services | sidemantic 0.13.1 with DuckDB |
 | #702 [TSQL](../examples/%23702%20TSQL/README.md) | Microsoft SQL Server | AlaSQL 4.23.1 |
 | #707 [Talon](../examples/%23707%20Talon/README.md) | Talon Voice | A community tree-sitter grammar with a probe |
 | #734 [Unity3D Asset](../examples/%23734%20Unity3D%20Asset/README.md) | The Unity Editor | UnityParser 1.0.0 |
@@ -65,7 +65,7 @@ The only recorded run used an independent, unofficial implementation. It stays i
 | #775 [Wolfram Language](../examples/%23775%20Wolfram%20Language/README.md) | Wolfram Engine or Mathematica | Mathics3 10.0.1 |
 | #777 [World of Warcraft Addon Data](../examples/%23777%20World%20of%20Warcraft%20Addon%20Data/README.md) | The World of Warcraft client | WoW Addon Sandbox 0.1.0 with Wasmoon |
 | #787 [XPages](../examples/%23787%20XPages/README.md) | HCL Domino | Mojarra JSF 2.2.20 with an XPages tag mapping |
-| #821 [mIRC Script](../examples/%23821%20mIRC%20Script/README.md) | mIRC | Mirage 0.1.1 |
+| #821 [mIRC Script](../examples/%23821%20mIRC%20Script/README.md) (verified on 2026-12-18; see the [second pass](#second-pass-later-on-2026-12-18)) | mIRC | Mirage 0.1.1 |
 | #822 [mcfunction](../examples/%23822%20mcfunction/README.md) | Minecraft: Java Edition | MCFunction Interpreter 0.1.0 |
 | #824 [mupad](../examples/%23824%20mupad/README.md) | MuPAD (MATLAB Symbolic Math Toolbox) | Giac 1.9.0 in MuPAD mode |
 | #829 [q](../examples/%23829%20q/README.md) | KX kdb+ | PeachQ |
@@ -88,17 +88,19 @@ The only recorded run used an independent, unofficial implementation. It stays i
 
 A second pass ran the official tools that can be obtained for free on Windows, and applied the rule to the entries the first pass had left as doubtful. Each run below used the unchanged main sample; its evidence log records the tool version, the commands, the output and the SHA-256 of the checked files. Variants were not part of these runs.
 
-Main samples after the second pass: **784 / 836** with verified syntax and **773 / 836** with verified behavior.
+Main samples after the second pass: **787 / 836** with verified syntax and **777 / 836** with verified behavior.
 
-### Verified with the official toolchain (19)
+### Verified with the official toolchain (22)
 
 | Entry | Official toolchain run | Result | Superseded run |
 | --- | --- | --- | --- |
+| #014 [APL](../examples/%23014%20APL/README.md) | GNU APL 2.0 (SVN 3506M), native Windows build | Printed Hello, World! | dzaima/APL |
 | #037 [Arc](../examples/%23037%20Arc/README.md) | Arc 3.2 (arclanguage.org) on Racket 9.3 | Printed Hello, World! | Anarki on Racket 8.18 |
 | #121 [Classic ASP](../examples/%23121%20Classic%20ASP/README.md) | Microsoft IIS 10.0 Express 10.0.2002 with Classic ASP | GET /hello.asp: HTTP 200, text/plain, Hello, World! | Windows Script Host cscript.exe with a Response fixture |
 | #131 [ColdFusion](../examples/%23131%20ColdFusion/README.md) | Adobe ColdFusion 2025.0.15 (developer profile) | HTTP 200, text/plain, Hello, World! | Lucee Express 6.2.9.4 |
 | #132 [ColdFusion CFC](../examples/%23132%20ColdFusion%20CFC/README.md) | Adobe ColdFusion 2025.0.15 (developer profile) | hello() and hello("Reader") checked; HTTP 200, Hello, World! | Lucee Express 6.2.9.4 |
 | #135 [Component Pascal](../examples/%23135%20Component%20Pascal/README.md) | BlackBox Component Builder 1.7.2 | Compiled; Hello.Say wrote Hello, World! to the Log | Gardens Point Component Pascal JVM v1.4.07 |
+| #296 [HolyC](../examples/%23296%20HolyC/README.md) | TempleOS V5.03 (official ISO) in QEMU 11.2.0 | ExeFile printed Hello, World! | Aiwnios 0.9.0 |
 | #314 [Inno Setup](../examples/%23314%20Inno%20Setup/README.md) | Inno Setup 6.7.4 (ISCC and the compiled setup) | Setup showed the Hello, World! message box when the wizard initialized | the Binary Refinery IFPS decoder |
 | #371 [LTspice Symbol](../examples/%23371%20LTspice%20Symbol/README.md) | LTspice 26.2.1 | Netlisted in a schematic; symbol drawn with the visible value Hello, World! | spicelib 1.6.4 |
 | #385 [Limbo](../examples/%23385%20Limbo/README.md) | Vita Nuova's Inferno Fourth Edition (20091218), hosted emu for Windows | limbo hello.b, then hello.dis printed Hello, World! | Infernode Limbo compiler and Dis VM |
@@ -108,10 +110,11 @@ Main samples after the second pass: **784 / 836** with verified syntax and **773
 | #549 [Power Query](../examples/%23549%20Power%20Query/README.md) | Power Query in Microsoft 365 Excel 16.0.20625.20232 | Query returned Hello, World! | pqtools 0.8.0 |
 | #652 [Scheme](../examples/%23652%20Scheme/README.md) | Chez Scheme 10.4.1 | Printed Hello, World! | Racket 8.18 racket/base subset |
 | #676 [SourcePawn](../examples/%23676%20SourcePawn/README.md) | SourceMod 1.12.0.7265 with Metamod:Source 1.12 on a Half-Life 2: Deathmatch dedicated server | Plugin printed Hello, World! on the server console | pysmx compatible VM |
-| #699 [TMDL](../examples/%23699%20TMDL/README.md) | Microsoft's Tabular Object Model 19.84.1 (syntax only) | Model loaded; Validate() reported no errors. Behavior still needs Power BI Desktop or Analysis Services | sidemantic 0.13.1 with DuckDB (kept as reference) |
+| #699 [TMDL](../examples/%23699%20TMDL/README.md) | Power BI Desktop 2.161.851.0 (Analysis Services engine 17.0.103.16); syntax with Microsoft's Tabular Object Model 19.84.1 | EVALUATE ROW("Hello", Greeting[Hello]) returned Hello, World!; Validate() reported no errors | sidemantic 0.13.1 with DuckDB |
 | #702 [TSQL](../examples/%23702%20TSQL/README.md) | Microsoft SQL Server 2022 LocalDB 16.0.1000.6 | One row, greeting = Hello, World! | AlaSQL 4.23.1 |
 | #741 [VBA](../examples/%23741%20VBA/README.md) | Microsoft Excel for Microsoft 365 16.0.20625.20232, VBA 7.1 editor | HelloWorld printed Hello, World! in the Immediate window | VBScript (cscript.exe) with a Debug fixture |
 | #773 [Windows Registry Entries](../examples/%23773%20Windows%20Registry%20Entries/README.md) | Windows reg.exe 10.0.26100.8457 | reg query returned REG_SZ Hello, World! | reged from chntpw |
+| #821 [mIRC Script](../examples/%23821%20mIRC%20Script/README.md) | mIRC 7.86 (evaluation copy, portable mode) | /hello wrote Hello, World! to the Status window | Mirage 0.1.1 |
 | #822 [mcfunction](../examples/%23822%20mcfunction/README.md) | Minecraft: Java Edition 26.4.1 dedicated server | Storage corpus:hello held "Hello, World!" | MCFunction Interpreter 0.1.0 |
 
 ### Reopened: syntax and behavior pending (3)

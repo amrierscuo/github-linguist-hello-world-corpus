@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "ordinal": 821,
+  "language": "mIRC Script",
+  "timestamp_utc": "2026-12-18T17:53:54Z",
+  "platform": "Microsoft Windows 11 Home 10.0.26300 x64, standard user session; mIRC was installed into a scratch folder for this run and uninstalled afterwards",
+  "scope": "Main sample hello.mrc loaded unchanged by mIRC as a remote script, then its hello alias was run. mIRC did not connect to any server.",
+  "toolchain": "mIRC 7.86 (mIRC Co. Ltd.), evaluation copy",
+  "toolchain_detail": {
+    "package": "mirc786.exe, Authenticode Valid, signer mIRC Co. Ltd.",
+    "package_url": "https://www.mirc.com/downloads/mirc/52/mirc786.exe",
+    "package_sha256": "66f5ea8f6fb5612967a488675db58eaf8e5b8be8102b880df48e02b1da929537",
+    "install_command": "mirc786.exe /S /D=<scratch>\\mirc",
+    "install_exit_code": 0,
+    "mirc_exe": {
+      "file_version": "7.86.0.0",
+      "sha256": "8351b04c68d6bb41bd0fce367b7b5c8db149be49ccbf9fc18bd47970565a3f5d"
+    }
+  },
+  "procedure": "mirc.exe -portable -noconnect (portable mode keeps the settings in the program folder and does not use the registry). mirc.ini lists the harness wrap.mrc under [rfiles]. On START it waits 3 seconds, loads the unchanged hello.mrc with /load -rs, runs /hello, saves the Status window buffer with /savebuf -s and closes mIRC with /exit -n. The evaluation copy first opens its About mIRC dialog; its OK button was pressed with a BM_CLICK window message.",
+  "harness": {
+    "mirc_ini_written_before_start": "[about]\nportable=yes\n[update]\ncheck=0\n[rfiles]\nn0=users.ini\nn1=vars.ini\nn2=wrap.mrc\n",
+    "wrap_mrc": "; Test harness for the corpus sample: loads the unchanged hello.mrc, runs its alias, saves the status window and exits.\non *:START:{\n  .timer 1 3 corpus_run\n}\nalias corpus_run {\n  .load -rs $qt($mircdir $+ hello.mrc)\n  hello\n  savebuf -s $qt($mircdir $+ status_buffer.txt)\n  exit -n\n}\n"
+  },
+  "cases": [
+    {
+      "extension": ".mrc",
+      "folder": ".",
+      "files": [
+        "hello.mrc"
+      ],
+      "sha256": {
+        "hello.mrc": "dc53d72f77e83eafd9e681fd30f5b03e427e2777819cde7c5768561445b70a03"
+      },
+      "command": "/load -rs hello.mrc, then /hello",
+      "status_window_buffer_text": "Hello, World!\r\n",
+      "status_window_buffer_hex": "48656c6c6f2c20576f726c64210d0a",
+      "mirc_closed_by_harness": true,
+      "expected": "echo -a writes Hello, World! to the active window, the Status window",
+      "match": true
+    }
+  ],
+  "cleanup": {
+    "uninstall_command": "<scratch>\\mirc\\uninstall.exe /S",
+    "uninstall_exit_code": 0,
+    "work_folder_removed": true
+  },
+  "path_normalization": "The work folder is shown as <scratch>."
+}

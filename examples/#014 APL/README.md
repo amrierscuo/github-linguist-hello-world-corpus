@@ -3,11 +3,11 @@
 `hello.apl`, encoded UTF - 8, assigns the string to the `⎕` output quad
 `Hello, World!`. The result is a line on the terminal.
 
-## Verification status
+## Verified on December 18, 2026 with GNU APL 2.0
 
-Syntax and behavior: **pending**. Dyalog APL or GNU APL, the official toolchain, has not run this sample. Since 2026-12-17 the corpus counts only a language's official or reference toolchain as verification. The dzaima/APL run recorded below used an independent, unofficial implementation, so it is kept as reference evidence and is not counted (reopened on 2026-12-18).
+GNU APL 2.0 (SVN 3506M), the native Windows build from ftp.gnu.org, ran the unchanged `hello.apl` on Windows 11. `apl-2.0.exe --script --OFF -f hello.apl`, with stdin from NUL and `APL_LIB_ROOT` set to the GNU APL folder, exited 0 with an empty stderr and printed `Hello, World!` followed by CRLF. GNU APL prints one more CRLF when the session ends; a run with an empty input file prints only that CRLF. GNU APL was installed into a scratch folder for this run and uninstalled afterwards. [Evidence](verification/native_20261218_gnu_apl.json).
 
-## Toolchain and commands
+## Earlier run with dzaima/APL (unofficial, superseded)
 
 The reference run uses the APL interpreter **dzaima/APL**, implemented in Java,
 to commit `5eb0a4205e27afa6122096a25008474eec562dc0`. It is a dialect APL;
@@ -30,7 +30,7 @@ python verify.py --jar .tools/APL.jar
 The build can issue a Java notice on the deprecation of `finalize()`;
 the build carried out with OpenJDK 21 has succeeded.
 
-## Verification performed
+## Result of the earlier dzaima/APL run
 
 syntax and behavior checked on Windows (unofficial reference run, not counted) through the compiled interpreter
 The control has observed code 0, stderr vacuum and stdout
@@ -41,6 +41,7 @@ The interpreter's code and JAR are excluded from the corpus.
 
 ## Primary sources
 
+- [GNU APL](https://www.gnu.org/software/apl/)
 - [dzaima/APL: repository dell'autore](https://github.com/dzaima/APL)
 - [dzaima/APL: build al commit verificato](https://github.com/dzaima/APL/blob/5eb0a4205e27afa6122096a25008474eec562dc0/build)
 - [dzaima/APL: invocazione -f e lettura UTF-8](https://github.com/dzaima/APL/blob/5eb0a4205e27afa6122096a25008474eec562dc0/src/APL/Main.java)
@@ -51,5 +52,5 @@ Verification of the main sample and each variant is recorded separately.
 
 | Extension | File / status |
 | --- | --- |
-| `.apl` | [hello.apl](hello.apl) created; verification pending (unofficial reference run only) |
+| `.apl` | [hello.apl](hello.apl) Syntax and behavior verified |
 | `.dyalog` | [hello.dyalog](variants/ext-dyalog-2e6479616c6f67/hello.dyalog) created; verification pending |

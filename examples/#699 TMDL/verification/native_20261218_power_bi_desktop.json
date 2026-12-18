@@ -1,0 +1,112 @@
+{
+  "schema_version": 1,
+  "ordinal": 699,
+  "language": "TMDL",
+  "timestamp_utc": "2026-12-18T18:09:10Z",
+  "platform": "Microsoft Windows 11 Home 10.0.26300 x64, standard user session; Power BI Desktop was installed machine-wide for this run",
+  "scope": "Behavior of the main sample (model.tmdl and tables/Greeting.tmdl): Power BI Desktop loaded the unchanged files as the semantic model of a Power BI project, and its Analysis Services engine evaluated the Hello measure. Syntax was verified earlier the same day with the Tabular Object Model (native_20261218_tom_tmdl.json).",
+  "toolchain": "Microsoft Power BI Desktop 2.161.851.0 with its Analysis Services engine (msmdsrv 17.0.103.16)",
+  "toolchain_detail": {
+    "package": "PBIDesktopSetup_x64.exe (WiX Burn bundle), Authenticode Valid, signer CN=Microsoft Corporation",
+    "package_url": "https://download.microsoft.com/download/8/8/0/880bca75-79dd-466a-927d-1abf1f5454b0/PBIDesktopSetup_x64.exe",
+    "package_sha256": "fdbf92ecb4834a43a1359cea5b7da91ab6ebe677d21f002d4ab5627c01938e8a",
+    "install_command": "PBIDesktopSetup_x64.exe -quiet -norestart ACCEPT_EULA=1",
+    "install_exit_code": 0,
+    "pbidesktop_exe": {
+      "product_version": "2.161.851.0 (26.12)+a953e383b77bfa581432e44c878bbea7c77959e9",
+      "sha256": "aad5d8f9c80b9feebe95e16b44bfc42bd738cf13053ea55377f4bd112c0864ae",
+      "signature": "Valid, CN=Microsoft Corporation"
+    },
+    "msmdsrv_exe": {
+      "file_version": "2025.0170.0103.16 ((releases/2026/11.5).261111-0240)",
+      "product_version": "17.0.103.16",
+      "sha256": "1693b2ee897b04f3ed7c5a2bf158556f9bbaaa4004b2254d349aedd42e535a04",
+      "signature": "Valid, CN=Microsoft Corporation"
+    },
+    "query_client": {
+      "package": "Microsoft.AnalysisServices.AdomdClient 19.84.1 (NuGet), lib/net45",
+      "package_url": "https://api.nuget.org/v3-flatcontainer/microsoft.analysisservices.adomdclient/19.84.1/microsoft.analysisservices.adomdclient.19.84.1.nupkg",
+      "package_sha256": "f3ca9e4822b62be3e26cbd81d76ed2c7d304af199be2ac9881b4a94a2a71902b",
+      "dll_sha256": "92b4eda6672d82a2cac8ecc05a570e84195797bcaed362288e3a36d41aafa3cb",
+      "dll_signature": "Valid, CN=Microsoft Corporation"
+    }
+  },
+  "project_wrapper": {
+    "Corpus.pbip": {
+      "version": "1.0",
+      "artifacts": [
+        {
+          "report": {
+            "path": "Corpus.Report"
+          }
+        }
+      ],
+      "settings": {
+        "enableAutoRecovery": false
+      }
+    },
+    "Corpus.SemanticModel/definition.pbism": {
+      "version": "4.0",
+      "settings": {}
+    },
+    "Corpus.SemanticModel/definition/model.tmdl": "byte-identical copy of model.tmdl",
+    "Corpus.SemanticModel/definition/tables/Greeting.tmdl": "byte-identical copy of tables/Greeting.tmdl",
+    "Corpus.Report/definition.pbir": {
+      "version": "4.0",
+      "datasetReference": {
+        "byPath": {
+          "path": "../Corpus.SemanticModel"
+        }
+      }
+    },
+    "Corpus.Report/report.json": "a blank report with one empty page (legacy report.json format)"
+  },
+  "procedure": "PBIDesktop.exe Corpus.pbip opened the project; Power BI Desktop started its local Analysis Services engine and loaded the TMDL definition folder. ADOMD.NET connected to the engine on localhost, read the TMSCHEMA views and ran the DAX query. Power BI Desktop was then closed normally; the two TMDL files in the project had the same SHA-256 after opening.",
+  "engine_state": {
+    "server_version": "17.0.103.16",
+    "database_compatibility_level": 1700,
+    "model": [
+      {
+        "Name": "CorpusGreeting",
+        "Culture": "en-US"
+      }
+    ],
+    "tables": [
+      "Greeting"
+    ],
+    "partitions": [],
+    "measures": [
+      {
+        "Name": "Hello",
+        "Expression": "\"Hello, World!\"",
+        "FormatString": "@",
+        "State": 1,
+        "ErrorMessage": null
+      }
+    ]
+  },
+  "cases": [
+    {
+      "extension": ".tmdl",
+      "folder": ".",
+      "files": [
+        "model.tmdl",
+        "tables/Greeting.tmdl"
+      ],
+      "sha256": {
+        "model.tmdl": "b1f6a9eaad09f040b4c96dffe5a3022d46f259d9d795ae61907fc40c0976cd52",
+        "tables/Greeting.tmdl": "b750d508632e88fb39103edf89025f6b090d5b16ce9b79f703d8bec1e1d042d1"
+      },
+      "files_unchanged_after_open": true,
+      "query": "EVALUATE ROW(\"Hello\", Greeting[Hello])",
+      "result_column": "[Hello]",
+      "result_value": "Hello, World!",
+      "result_type": "System.String",
+      "result_utf8_hex": "48656c6c6f2c20576f726c6421",
+      "expected": "The Hello measure evaluates to the text Hello, World!",
+      "match": true
+    }
+  ],
+  "notes": "The Greeting table has only the measure and no partition; Power BI Desktop loaded it, and the engine reports the measure in state 1 (ready) without an error message. Power BI Desktop names the local database with a generated GUID, which is not recorded.",
+  "path_normalization": "The project folder and the engine's local port are not recorded."
+}

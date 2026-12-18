@@ -745,41 +745,41 @@
       "example": {
         "semantic_goal": "Stampare Hello, World! seguito da un ritorno a capo usando quad output APL.",
         "validation_mode": "interpret_and_stdout_compare",
-        "toolchain": "Dyalog APL or GNU APL (official toolchain, not yet run); dzaima/APL was run as an unofficial reference only",
+        "toolchain": "GNU APL 2.0 (SVN 3506M), native Windows build, on Windows 11",
         "files": [
           "examples/#014 APL/hello.apl",
           "examples/#014 APL/README.md",
           "examples/#014 APL/verification.log",
           "examples/#014 APL/verify.py",
           "examples/#014 APL/variants/ext-dyalog-2e6479616c6f67/hello.dyalog",
-          "examples/#014 APL/variants/ext-dyalog-2e6479616c6f67/README.md"
+          "examples/#014 APL/variants/ext-dyalog-2e6479616c6f67/README.md",
+          "examples/#014 APL/verification/native_20261218_gnu_apl.json"
         ],
         "build_command": null,
-        "run_or_check_command": "Check the unchanged sample with Dyalog APL or GNU APL and confirm the expected result.",
-        "expected_result": "Exit 0; stderr vuoto; stdout esattamente Hello, World! e un terminatore LF/CRLF (CRLF osservato su Windows) nel dialetto dzaima/APL.",
+        "run_or_check_command": "apl-2.0.exe --script --OFF -f hello.apl, with stdin from NUL and APL_LIB_ROOT set to the GNU APL folder",
+        "expected_result": "Exit 0; stderr empty; stdout Hello, World! and CRLF, then the CRLF that GNU APL prints when the session ends (a run with an empty input file prints only that CRLF).",
         "sources": [
           "https://github.com/dzaima/APL",
           "https://github.com/dzaima/APL/blob/5eb0a4205e27afa6122096a25008474eec562dc0/build",
-          "https://github.com/dzaima/APL/blob/5eb0a4205e27afa6122096a25008474eec562dc0/src/APL/Main.java"
+          "https://github.com/dzaima/APL/blob/5eb0a4205e27afa6122096a25008474eec562dc0/src/APL/Main.java",
+          "https://www.gnu.org/software/apl/",
+          "https://ftp.gnu.org/gnu/apl/"
         ]
       },
       "tracking": {
         "implementation_status": "created",
         "existence_verified": true,
         "artifact_created": true,
-        "syntax_verified": false,
-        "semantic_verified": false,
-        "verification_status": "blocked",
-        "verification_platform": "Windows x64",
-        "verification_timestamp_utc": "2026-10-08T09:33:59+00:00",
-        "verification_log": "examples/#014 APL/verification.log",
-        "blockers": [
-          "Dyalog APL or GNU APL not run. The recorded dzaima/APL run used an independent, unofficial implementation and is kept as reference evidence only."
-        ],
-        "notes": "Reopened as pending on 2026-12-18 by the toolchain audit. Corpus policy counts only a language's official or reference toolchain as verification. The dzaima/APL run stays in the evidence log as reference but is not counted. Dyalog APL or GNU APL remains untested.",
+        "syntax_verified": true,
+        "semantic_verified": true,
+        "verification_status": "verified",
+        "verification_platform": "Microsoft Windows 11 Home 10.0.26300 x64 (native)",
+        "verification_timestamp_utc": "2026-12-18T17:54:11Z",
+        "verification_log": "examples/#014 APL/verification/native_20261218_gnu_apl.json",
+        "blockers": [],
+        "notes": "Verified on 2026-12-18 with GNU APL 2.0 (SVN 3506M), the native Windows build from ftp.gnu.org: apl-2.0.exe --script --OFF -f hello.apl ran the unchanged file, exited 0 with an empty stderr and printed Hello, World!. The earlier dzaima/APL run of 2026-10-08 stays as reference.",
         "verified_artifact_sha256": {
-          "examples/#014 APL/hello.apl": "ac5377c47c3a15e492c6c82b887068bd02d58abfc40f5722ef43c7913024c355",
-          "examples/#014 APL/verify.py": "c7da083760fa1e50de825772f2c7925ba3cd3843301166425be2c0cac59ce36e"
+          "examples/#014 APL/hello.apl": "ac5377c47c3a15e492c6c82b887068bd02d58abfc40f5722ef43c7913024c355"
         }
       }
     },
@@ -17200,34 +17200,35 @@
       "example": {
         "semantic_goal": "Caricare codice HolyC in TempleOS e stampare Hello, World! con Print.",
         "validation_mode": "native_templeos_holyc_jit_execution",
-        "toolchain": "TempleOS (official toolchain, not yet run); Aiwnios 0.9.0 was run as an unofficial reference only",
+        "toolchain": "TempleOS V5.03 (official ISO, live CD) in QEMU 11.2.0 on Windows 11",
         "files": [
           "examples/#296 HolyC/README.md",
           "examples/#296 HolyC/hello.hc",
-          "examples/#296 HolyC/verification/native_20261119_wave756_main.json"
+          "examples/#296 HolyC/verification/native_20261119_wave756_main.json",
+          "examples/#296 HolyC/verification/native_20261218_templeos_qemu.json",
+          "examples/#296 HolyC/verification/native_20261218_templeos_qemu.png"
         ],
         "build_command": null,
-        "run_or_check_command": "Check the unchanged sample with TempleOS and confirm the expected result.",
-        "expected_result": "Print emette Hello, World! seguito da newline.",
+        "run_or_check_command": "On the TempleOS command line, with the sample on a FAT32 drive mounted as C: ExeFile(\"C:/HELLO.HC\");",
+        "expected_result": "Print writes Hello, World! followed by a newline.",
         "sources": [
           "https://raw.githubusercontent.com/cia-foundation/TempleOS/archive/Doc/HolyC.DD",
-          "https://github.com/cia-foundation/TempleOS/tree/archive"
+          "https://github.com/cia-foundation/TempleOS/tree/archive",
+          "https://templeos.org/Downloads/"
         ]
       },
       "tracking": {
         "implementation_status": "created",
         "existence_verified": true,
         "artifact_created": true,
-        "syntax_verified": false,
-        "semantic_verified": false,
-        "verification_status": "blocked",
-        "verification_platform": "Linux-6.6.87.2-microsoft-standard-WSL2-x86_64-with-glibc2.39",
-        "verification_timestamp_utc": "2026-11-18T23:08:22.475833+00:00",
-        "verification_log": "examples/#296 HolyC/verification/native_20261119_wave756_main.json",
-        "blockers": [
-          "TempleOS not run. The recorded Aiwnios 0.9.0 run used an independent, unofficial implementation and is kept as reference evidence only."
-        ],
-        "notes": "Reopened as pending on 2026-12-18 by the toolchain audit. Corpus policy counts only a language's official or reference toolchain as verification. The Aiwnios 0.9.0 run stays in the evidence log as reference but is not counted. TempleOS remains untested.",
+        "syntax_verified": true,
+        "semantic_verified": true,
+        "verification_status": "verified",
+        "verification_platform": "TempleOS V5.03 in QEMU 11.2.0 (TCG) on Microsoft Windows 11 Home 10.0.26300 x64",
+        "verification_timestamp_utc": "2026-12-18T18:05:32Z",
+        "verification_log": "examples/#296 HolyC/verification/native_20261218_templeos_qemu.json",
+        "blockers": [],
+        "notes": "Verified on 2026-12-18 with TempleOS V5.03 from the official ISO (its MD5 matches templeos.org), booted as a live CD in QEMU 11.2.0: ExeFile compiled and ran the unchanged hello.hc from a FAT32 drive and printed Hello, World!. The earlier Aiwnios 0.9.0 run of 2026-11-19 stays as reference.",
         "verified_artifact_sha256": {
           "examples/#296 HolyC/hello.hc": "490c3c2a25c75ea8441f71ae74beffcbdc20253a4aba7623fd69081dc5497ea6"
         }
@@ -41070,24 +41071,26 @@
       "example": {
         "semantic_goal": "Descrivere un modello tabulare TMDL con una misura DAX originale che restituisce il saluto.",
         "validation_mode": "genuine_native_tool_or_pending",
-        "toolchain": "Syntax: Microsoft Analysis Services Tabular Object Model 19.84.1 (official). Behavior: Power BI Desktop or Analysis Services (official, not yet run); sidemantic 0.13.1 with DuckDB was run as an unofficial reference only",
+        "toolchain": "Behavior: Microsoft Power BI Desktop 2.161.851.0 with its Analysis Services engine 17.0.103.16. Syntax: Microsoft Analysis Services Tabular Object Model 19.84.1",
         "files": [
           "examples/#699 TMDL/model.tmdl",
           "examples/#699 TMDL/README.md",
           "examples/#699 TMDL/tables/Greeting.tmdl",
           "examples/#699 TMDL/verification/native.json",
           "examples/#699 TMDL/verification/native_20261119_wave800_main.json",
-          "examples/#699 TMDL/verification/native_20261218_tom_tmdl.json"
+          "examples/#699 TMDL/verification/native_20261218_tom_tmdl.json",
+          "examples/#699 TMDL/verification/native_20261218_power_bi_desktop.json"
         ],
         "build_command": null,
-        "run_or_check_command": "Behavior: evaluate the Hello measure in Power BI Desktop or Analysis Services and confirm the expected result. Syntax: TmdlSerializer.DeserializeModelFromFolder(<sample folder>) and Model.Validate() with the Tabular Object Model 19.84.1.",
-        "expected_result": "Hello, World! nel risultato conforme, secondo l’ambito descritto.",
+        "run_or_check_command": "Behavior: open a Power BI project whose semantic model definition folder holds the unchanged model.tmdl and tables/Greeting.tmdl in Power BI Desktop, then run EVALUATE ROW(\"Hello\", Greeting[Hello]) against its engine. Syntax: TmdlSerializer.DeserializeModelFromFolder(<sample folder>) and Model.Validate() with the Tabular Object Model 19.84.1.",
+        "expected_result": "The Hello measure evaluates to the text Hello, World!.",
         "primary_artifacts": [
           "examples/#699 TMDL/model.tmdl",
           "examples/#699 TMDL/tables/Greeting.tmdl"
         ],
         "sources": [
-          "https://learn.microsoft.com/en-us/analysis-services/tmdl/tmdl-overview?view=asallproducts-allversions"
+          "https://learn.microsoft.com/en-us/analysis-services/tmdl/tmdl-overview?view=asallproducts-allversions",
+          "https://learn.microsoft.com/en-us/power-bi/developer/projects/projects-overview"
         ]
       },
       "tracking": {
@@ -41095,15 +41098,13 @@
         "existence_verified": true,
         "artifact_created": true,
         "syntax_verified": true,
-        "semantic_verified": false,
-        "verification_status": "syntax_only",
+        "semantic_verified": true,
+        "verification_status": "verified",
         "verification_platform": "Microsoft Windows 11 Home 10.0.26300 x64 (native)",
-        "verification_timestamp_utc": "2026-12-18T13:09:28Z",
-        "verification_log": "examples/#699 TMDL/verification/native_20261218_tom_tmdl.json",
-        "blockers": [
-          "Power BI Desktop or Analysis Services not run for behavior. The recorded sidemantic 0.13.1 with DuckDB run used an independent, unofficial implementation and is kept as reference evidence only."
-        ],
-        "notes": "Syntax verified on 2026-12-18 with Microsoft's Tabular Object Model 19.84.1: DeserializeModelFromFolder loaded the unchanged model.tmdl and tables/Greeting.tmdl and Model.Validate() reported no errors. Behavior stays pending until Power BI Desktop or Analysis Services evaluates the measure. The sidemantic 0.13.1 with DuckDB run stays in the evidence log as reference but is not counted.",
+        "verification_timestamp_utc": "2026-12-18T18:09:10Z",
+        "verification_log": "examples/#699 TMDL/verification/native_20261218_power_bi_desktop.json",
+        "blockers": [],
+        "notes": "Syntax verified on 2026-12-18 with Microsoft's Tabular Object Model 19.84.1 (native_20261218_tom_tmdl.json). Behavior verified the same day with Power BI Desktop 2.161.851.0: it opened the unchanged files as the semantic model of a Power BI project, and EVALUATE ROW(\"Hello\", Greeting[Hello]) against its Analysis Services engine 17.0.103.16 returned Hello, World!. The sidemantic 0.13.1 with DuckDB run stays as reference.",
         "verified_artifact_sha256": {
           "examples/#699 TMDL/model.tmdl": "b1f6a9eaad09f040b4c96dffe5a3022d46f259d9d795ae61907fc40c0976cd52",
           "examples/#699 TMDL/tables/Greeting.tmdl": "b750d508632e88fb39103edf89025f6b090d5b16ce9b79f703d8bec1e1d042d1"
@@ -48573,33 +48574,33 @@
       "example": {
         "semantic_goal": "Caricare un alias mIRC che scrive il saluto nella finestra locale.",
         "validation_mode": "native_tool_or_format_consumer",
-        "toolchain": "mIRC (official toolchain, not yet run); Mirage 0.1.1 was run as an unofficial reference only",
+        "toolchain": "mIRC 7.86 (mIRC Co. Ltd.), evaluation copy in portable mode, on Windows 11",
         "files": [
           "examples/#821 mIRC Script/README.md",
           "examples/#821 mIRC Script/hello.mrc",
-          "examples/#821 mIRC Script/verification/native_20261119_wave800_main.json"
+          "examples/#821 mIRC Script/verification/native_20261119_wave800_main.json",
+          "examples/#821 mIRC Script/verification/native_20261218_mirc.json"
         ],
         "build_command": null,
-        "run_or_check_command": "Check the unchanged sample with mIRC and confirm the expected result.",
-        "expected_result": "Hello, World!",
+        "run_or_check_command": "mirc.exe -portable -noconnect with a start-up harness that runs /load -rs hello.mrc and /hello, then saves the Status window with /savebuf -s",
+        "expected_result": "The hello alias echoes Hello, World! to the active window, the Status window.",
         "sources": [
-          "https://www.mirc.com/help/html/aliases.html"
+          "https://www.mirc.com/help/html/aliases.html",
+          "https://www.mirc.com/help/html/index.html"
         ]
       },
       "tracking": {
         "implementation_status": "created",
         "existence_verified": true,
         "artifact_created": true,
-        "syntax_verified": false,
-        "semantic_verified": false,
-        "verification_status": "blocked",
-        "verification_platform": "Linux-6.6.87.2-microsoft-standard-WSL2-x86_64-with-glibc2.39",
-        "verification_timestamp_utc": "2026-11-19T17:58:34.234794+00:00",
-        "verification_log": "examples/#821 mIRC Script/verification/native_20261119_wave800_main.json",
-        "blockers": [
-          "mIRC not run. The recorded Mirage 0.1.1 run used an independent, unofficial implementation and is kept as reference evidence only."
-        ],
-        "notes": "Reopened as pending on 2026-12-18 by the toolchain audit. Corpus policy counts only a language's official or reference toolchain as verification. The Mirage 0.1.1 run stays in the evidence log as reference but is not counted. mIRC remains untested.",
+        "syntax_verified": true,
+        "semantic_verified": true,
+        "verification_status": "verified",
+        "verification_platform": "Microsoft Windows 11 Home 10.0.26300 x64 (native)",
+        "verification_timestamp_utc": "2026-12-18T17:53:54Z",
+        "verification_log": "examples/#821 mIRC Script/verification/native_20261218_mirc.json",
+        "blockers": [],
+        "notes": "Verified on 2026-12-18 with mIRC 7.86 (evaluation copy, portable mode, no server connection): the unchanged hello.mrc was loaded with /load -rs, and /hello wrote Hello, World! to the Status window, saved with /savebuf -s. The earlier Mirage 0.1.1 run of 2026-11-19 stays as reference.",
         "verified_artifact_sha256": {
           "examples/#821 mIRC Script/hello.mrc": "dc53d72f77e83eafd9e681fd30f5b03e427e2777819cde7c5768561445b70a03"
         }

@@ -17,7 +17,7 @@ This table reports the main sample's status. Variant states are tracked separate
 | #011 | [AMPL](../examples/%23011%20AMPL/README.md) | Yes | Yes | Yes | 2/2 | Evidence recorded |
 | #012 | [ANTLR](../examples/%23012%20ANTLR/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
 | #013 | [API Blueprint](../examples/%23013%20API%20Blueprint/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
-| #014 | [APL](../examples/%23014%20APL/README.md) | Yes | Pending | Pending | 2/2 | Dyalog APL or GNU APL not run; unofficial dzaima/APL run kept as reference only. |
+| #014 | [APL](../examples/%23014%20APL/README.md) | Yes | Yes | Yes | 2/2 | Evidence recorded |
 | #015 | [ASL](../examples/%23015%20ASL/README.md) | Yes | Yes | Yes | 2/2 | Evidence recorded |
 | #016 | [ASN.1](../examples/%23016%20ASN.1/README.md) | Yes | Yes | Yes | 2/2 | Evidence recorded |
 | #017 | [ASP.NET](../examples/%23017%20ASP.NET/README.md) | Yes | Yes | Yes | 6/6 | Evidence recorded |
@@ -299,7 +299,7 @@ This table reports the main sample's status. Variant states are tracked separate
 | #293 | [Haskell](../examples/%23293%20Haskell/README.md) | Yes | Yes | Yes | 3/3 | Evidence recorded |
 | #294 | [Haxe](../examples/%23294%20Haxe/README.md) | Yes | Yes | Yes | 2/2 | Evidence recorded |
 | #295 | [HiveQL](../examples/%23295%20HiveQL/README.md) | Yes | Yes | Yes | 2/2 | Evidence recorded |
-| #296 | [HolyC](../examples/%23296%20HolyC/README.md) | Yes | Pending | Pending | 1/1 | TempleOS not run; unofficial Aiwnios 0.9.0 run kept as reference only. |
+| #296 | [HolyC](../examples/%23296%20HolyC/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
 | #297 | [Hosts File](../examples/%23297%20Hosts%20File/README.md) | Yes | Yes | Yes | Nomi speciali / altra modalità | Evidence recorded |
 | #298 | [Hurl](../examples/%23298%20Hurl/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
 | #299 | [Hy](../examples/%23299%20Hy/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
@@ -702,7 +702,7 @@ This table reports the main sample's status. Variant states are tracked separate
 | #696 | [TI Program](../examples/%23696%20TI%20Program/README.md) | Yes | Pending | Pending | 2/2 | TI's calculators or official TI software not run; unofficial ti842py run kept as reference only. |
 | #697 | [TL-Verilog](../examples/%23697%20TL-Verilog/README.md) | Yes | Yes | Pending | 1/1 | Behavior needs Redwood EDA SandPiper; syntax verified by the TL-X.org SVGen compiler fork 8b0a745130a3; unofficial Icarus Verilog on adapted SVGen output check kept as reference only. |
 | #698 | [TLA](../examples/%23698%20TLA/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
-| #699 | [TMDL](../examples/%23699%20TMDL/README.md) | Yes | Yes | Pending | 1/1 | Behavior needs Power BI Desktop or Analysis Services; syntax verified by Microsoft's Tabular Object Model 19.84.1; unofficial sidemantic 0.13.1 with DuckDB run kept as reference only. |
+| #699 | [TMDL](../examples/%23699%20TMDL/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
 | #700 | [TOML](../examples/%23700%20TOML/README.md) | Yes | Yes | Yes | 2/2 | Evidence recorded |
 | #701 | [TSPLIB data](../examples/%23701%20TSPLIB%20data/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
 | #702 | [TSQL](../examples/%23702%20TSQL/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
@@ -824,7 +824,7 @@ This table reports the main sample's status. Variant states are tracked separate
 | #818 | [iCalendar](../examples/%23818%20iCalendar/README.md) | Yes | Yes | Yes | 2/2 | Evidence recorded |
 | #819 | [jq](../examples/%23819%20jq/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
 | #820 | [kvlang](../examples/%23820%20kvlang/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
-| #821 | [mIRC Script](../examples/%23821%20mIRC%20Script/README.md) | Yes | Pending | Pending | 1/1 | mIRC not run; unofficial Mirage 0.1.1 run kept as reference only. |
+| #821 | [mIRC Script](../examples/%23821%20mIRC%20Script/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
 | #822 | [mcfunction](../examples/%23822%20mcfunction/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
 | #823 | [mdsvex](../examples/%23823%20mdsvex/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
 | #824 | [mupad](../examples/%23824%20mupad/README.md) | Yes | Pending | Pending | 1/1 | MuPAD (MATLAB Symbolic Math Toolbox) not run; unofficial Giac 1.9.0 in MuPAD mode run kept as reference only. |
