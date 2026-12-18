@@ -6821,7 +6821,7 @@
       "example": {
         "semantic_goal": "Show Hello, World! in a Clarion message window and terminate after it closes.",
         "validation_mode": "compile_and_observe_dialog",
-        "toolchain": "SoftVelocity Clarion for Windows (native compiler and runtime); Clarion2Java 1.5 was run as an unofficial reference only",
+        "toolchain": "SoftVelocity Clarion for Windows (official toolchain, not yet run); Clarion2Java 1.5 was run as an unofficial reference only",
         "files": [
           "examples/#119 Clarion/hello.clw"
         ],
@@ -10285,7 +10285,7 @@
       "example": {
         "semantic_goal": "Definire una classe EQ Greeting con metodo statico value che restituisce Hello, World!.",
         "validation_mode": "jkop_eq_compile_and_host_method_call",
-        "toolchain": "EQ del progetto Jkop; toolchain/spec versione non reperita",
+        "toolchain": "The Jkop project's EQ compiler, eqc from the Eqela EDK (official toolchain, not yet run)",
         "files": [
           "examples/#179 EQ/Greeting.eq",
           "examples/#179 EQ/README.md"
@@ -14665,7 +14665,7 @@
       "example": {
         "semantic_goal": "Caricare PWI_Glyph 2 in Pointwise e scrivere Hello, World! nella finestra messaggi.",
         "validation_mode": "pointwise_native_glyph_package_and_puts",
-        "toolchain": "Cadence Fidelity Pointwise con PWI_Glyph 2; versione/licenza runtime da registrare",
+        "toolchain": "Cadence Fidelity Pointwise with PWI_Glyph 2 (official toolchain, not yet run)",
         "files": [
           "examples/#253 Glyph/README.md",
           "examples/#253 Glyph/hello.glf"
@@ -19362,7 +19362,7 @@
       "example": {
         "semantic_goal": "Stampare Hello, World! da main Jai usando il modulo Basic.",
         "validation_mode": "compile_and_run",
-        "toolchain": "Official Jai compiler and Basic module from Thekla's authorized (closed beta) distribution; Jacket 0.46.1 was run as an unofficial reference only",
+        "toolchain": "Thekla's official Jai compiler and Basic module, a closed beta (official toolchain, not yet run); Jacket 0.46.1 was run as an unofficial reference only",
         "files": [
           "examples/#330 Jai/hello.jai"
         ],
@@ -27165,7 +27165,7 @@
       "example": {
         "semantic_goal": "Eseguire il codice startup NetLinx che scrive Hello, World! sul canale diagnostico0.",
         "validation_mode": "native_compile_or_interpret",
-        "toolchain": "AMX NetLinx Studio 3.5.960, compiler nlrc.exe 2.5.2.300; a NetLinx controller for behavior",
+        "toolchain": "Syntax: AMX NetLinx Studio 3.5.960 with the nlrc.exe 2.5.2.300 compiler (official). Behavior: an AMX NetLinx controller (official, not yet run)",
         "files": [
           "examples/#465 NetLinx/README.md",
           "examples/#465 NetLinx/hello.axs",
@@ -40147,7 +40147,7 @@
       "example": {
         "semantic_goal": "Eseguire un do-file Stata con macro locale e display.",
         "validation_mode": "genuine_native_tool_or_pending",
-        "toolchain": "StataCorp Stata (licensed official runtime); OpenStat 0.1.0 was run as an unofficial reference only",
+        "toolchain": "StataCorp Stata, a licensed runtime (official toolchain, not yet run); OpenStat 0.1.0 was run as an unofficial reference only",
         "files": [
           "examples/#683 Stata/hello.do",
           "examples/#683 Stata/README.md",

@@ -4,7 +4,7 @@ Define a EQ Greeting class with static value method that returns Hello, World!.
 
 ## Toolchain
 
-EQ del progetto Jkop. The native compiler is `eqc`, shipped in the Eqela EDK (`www.eqela.com/download/`, now 404; the archived download page only kept a login redirect). No distributable copy of `eqc` has been found.
+EQ from the Jkop project. The native compiler is `eqc`, shipped in the Eqela EDK (`www.eqela.com/download/`, now 404; the archived download page only kept a login redirect). No distributable copy of `eqc` has been found.
 
 ## Commands and procedure
 

@@ -1,15 +1,25 @@
-"""Audit the frozen corpus baseline and refresh counts/checksums (stdlib only)."""
+"""Audit the frozen corpus baseline and refresh counts, the README status and checksums (stdlib only)."""
 from __future__ import annotations
 
 import argparse
 import csv
 import hashlib
 import json
+import re
 from pathlib import Path, PurePosixPath
+from urllib.parse import quote
 
 ROOT = Path(__file__).resolve().parents[1]
 COUNT = 836
 REFERENCE_HASH = "183243e30496ba53f5f8743b0e39c9f0e0bccc5a32639f7b541cc2285db0e043"
+README = ROOT / "README.md"
+PENDING_START = "<!-- pending-samples:start -->"
+PENDING_END = "<!-- pending-samples:end -->"
+# The tracker states the toolchain in one of two forms; the README shows the part still to run.
+NEEDED = (
+    re.compile(r"^Syntax: .+? \(official\)\. Behavior: (?P<needed>.+?) \(official, not yet run\)(?:; .+)?$"),
+    re.compile(r"^(?P<needed>.+?) \(official toolchain, not yet run\)(?:; .+)?$"),
+)
 
 
 def digest(path: Path) -> str:
@@ -150,6 +160,62 @@ def progress(tracker: dict) -> dict:
     }
 
 
+def cell(text: str) -> str:
+    return text.replace("|", "\\|").replace("*", "\\*")
+
+
+def needed_toolchain(entry: dict) -> str:
+    text = entry["example"]["toolchain"]
+    for pattern in NEEDED:
+        match = pattern.match(text)
+        if match:
+            text = match.group("needed")
+            break
+    # Cells start with a capital letter; names such as mIRC keep their own case.
+    if text.split(" ", 1)[0] in ("a", "an", "the"):
+        text = text[0].upper() + text[1:]
+    return text
+
+
+def pending_section(tracker: dict) -> str:
+    counts = progress(tracker)
+    pending = [entry for entry in tracker["entries"] if not entry["tracking"]["semantic_verified"]]
+    lines = [
+        f"### Main samples still pending ({len(pending)})",
+        "",
+        f"Syntax verified: **{counts['syntax_verified']} / {COUNT}**. "
+        f"Behavior verified: **{counts['semantic_verified']} / {COUNT}**. "
+        "Each row is a main sample that still needs a check with its official or reference toolchain. "
+        "`python tools/corpus.py refresh` rebuilds this table from the tracker, "
+        "so a sample leaves it once both checks are recorded.",
+        "",
+        "| Entry | Syntax | Behavior | Official toolchain needed |",
+        "| --- | --- | --- | --- |",
+    ]
+    for entry in pending:
+        syntax = "Verified" if entry["tracking"]["syntax_verified"] else "Pending"
+        link = quote(entry["folder"]) + "/README.md"
+        lines.append(f"| #{entry['ordinal']:03d} [{cell(entry['name'])}]({link}) | {syntax} | Pending "
+                     f"| {cell(needed_toolchain(entry))} |")
+    return "\n".join(lines)
+
+
+def readme_with_status(tracker: dict) -> tuple[str, str]:
+    current = README.read_bytes().decode("utf-8")
+    require(current.count(PENDING_START) == current.count(PENDING_END) == 1
+            and current.index(PENDING_START) < current.index(PENDING_END),
+            "README pending-samples markers are missing or out of order")
+    head, rest = current.split(PENDING_START)
+    tail = rest.split(PENDING_END)[1]
+    updated = f"{head}{PENDING_START}\n{pending_section(tracker)}\n{PENDING_END}{tail}"
+    counts = progress(tracker)
+    for label, key in (("syntax", "syntax_verified"), ("behavior", "semantic_verified")):
+        updated, found = re.subn(rf"(\| Main samples with verified {label} \| )\d+( / {COUNT} \|)",
+                                 rf"\g<1>{counts[key]}\g<2>", updated)
+        require(found == 1, f"README coverage row missing: verified {label}")
+    return current, updated
+
+
 def tracked_files() -> list[Path]:
     # Dependency installations/build products are not part of the deliverable.
     excluded = {".git", "__pycache__", "node_modules", ".venv", "build", "dist", ".tools", ".jac", ".jitted_scripts"}
@@ -166,6 +232,9 @@ def tracked_files() -> list[Path]:
 
 
 def refresh(tracker: dict) -> None:
+    current, updated = readme_with_status(tracker)
+    if updated != current:
+        README.write_bytes(updated.encode("utf-8"))
     (ROOT / "tracking/progress.json").write_text(
         json.dumps(progress(tracker), ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     manifest = "".join(f"{digest(path)}  {path.relative_to(ROOT).as_posix()}\n"
@@ -196,8 +265,10 @@ def main() -> None:
     expected = progress(tracker)
     recorded = json.loads((ROOT / "tracking/progress.json").read_text(encoding="utf-8"))
     require(recorded == expected, "Progress counters are stale; run refresh")
+    current, updated = readme_with_status(tracker)
+    require(current == updated, "README pending samples or verification counts are stale; run refresh")
     check_manifest()
-    print(f"OK: {COUNT} canonical entries; immutable references, artifact files, evidence, counters and checksums")
+    print(f"OK: {COUNT} canonical entries; immutable references, artifact files, evidence, counters, README status and checksums")
     print(json.dumps(expected, ensure_ascii=False, indent=2))
     print("Integrity checks do not compile or run language examples; consult each verification log.")
 

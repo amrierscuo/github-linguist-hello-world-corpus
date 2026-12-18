@@ -89,7 +89,7 @@ python tools/corpus.py audit
 python tools/extension_coverage.py audit
 ```
 
-The audits verify references, declared files, flags, hashes, counters and manifest integrity. They do not rerun hundreds of toolchains and are not a replacement for an edited sample's native check.
+The audits verify references, declared files, flags, hashes, counters, the README pending-samples table and manifest integrity. They do not rerun hundreds of toolchains and are not a replacement for an edited sample's native check.
 
 ## GitHub recognition and byte statistics
 

@@ -38,6 +38,8 @@ python tools/corpus.py audit
 python tools/extension_coverage.py audit
 ```
 
+`corpus.py refresh` also rebuilds the pending-samples table and the two verification counts in `README.md`; `corpus.py audit` fails while they are stale.
+
 If extension coverage changes, follow `tools/extension_coverage.py --help` and the guide's refresh order. Do not alter counters to hide failed checks.
 
 ## Keep the repository's scope clear

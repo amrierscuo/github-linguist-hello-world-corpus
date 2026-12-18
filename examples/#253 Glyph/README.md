@@ -4,7 +4,7 @@ Upload PWI_Glyph 2 in Pointwise and write Hello, World! in the Messages window.
 
 ## Toolchain
 
-Cadence Fidelity Pointwise con PWI_Glyph 2; versione/licenza runtime da registrare
+Cadence Fidelity Pointwise with PWI_Glyph 2; the runtime version and license will be recorded when it is run.
 
 ## Commands and procedure
 
