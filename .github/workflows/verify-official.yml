@@ -355,15 +355,13 @@ jobs:
           end
           kern = fullfile(matlabroot, 'bin', 'glnxa64', 'mupkern');
           lib = fullfile(matlabroot, 'toolbox', 'symbolic', 'mupad', 'lib');
-          wrap = fullfile(matlabroot, 'toolbox', 'symbolic', 'mupad', 'share', 'bin', 'mupkern');
           if exist(kern, 'file')
-              system(sprintf('file -b "%s" "%s"', kern, wrap));
-              system(sprintf('if file -b "%s" | grep -qi text; then sed -n 1,60p "%s" | cut -c1-160; fi', wrap, wrap));
-              system(sprintf('timeout 30 "%s" -h < /dev/null 2>&1 | head -60', kern));
-              system(sprintf('printf ''print("probe");\\n'' | timeout 60 "%s" -l "%s" > "%s/kern_probe.txt" 2>&1; echo "exit=$?"; cat "%s/kern_probe.txt" | head -40', kern, lib, outdir, outdir));
-              system(sprintf('printf ''read("hello.mu"):\\n'' | timeout 60 "%s" -l "%s" > "%s/kern_hello.txt" 2>&1; echo "exit=$?"; cat "%s/kern_hello.txt" | head -40; od -An -tx1 "%s/kern_hello.txt" | head -20', kern, lib, outdir, outdir, outdir));
+              % MuPAD's kernel in terminal mode, started from this licensed MATLAB session.
+              system(sprintf(['printf ''read("hello.mu"):\\nquit\\n'' | timeout 120 "%s" -l "%s" > "%s/mupad_terminal.txt" 2>&1; ' ...
+                  'echo "exit=$?" | tee "%s/mupad_exit.txt"; echo "=== MuPAD terminal session"; cat "%s/mupad_terminal.txt"; ' ...
+                  'echo "=== hex"; od -An -tx1 "%s/mupad_terminal.txt"'], kern, lib, outdir, outdir, outdir, outdir));
           else
-              fprintf('=== no mupkern in this release\n');
+              fprintf('=== no MuPAD kernel (mupkern) in this release\n');
           end
           EOF
           sha256sum "examples/#407 MATLAB/hello.m" "examples/#824 mupad/hello.mu" | tee "$RUNNER_TEMP/out/sha256.txt"
