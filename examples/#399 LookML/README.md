@@ -1,6 +1,10 @@
 # #399 LookML
 
-## Verified on November 19, 2026
+## Verification status
+
+Syntax and behavior: **pending**. Looker, the official toolchain, has not run this sample. Since 2026-12-17 the corpus counts only a language's official or reference toolchain as verification. The lkml 1.3.7 with SQLite run recorded below used an independent, unofficial implementation, so it is kept as reference evidence and is not counted (reopened on 2026-12-18).
+
+## Reference run on November 19, 2026 (unofficial, not counted)
 
 The compatible lkml parser loaded the original view. The test selected its declared greeting dimension by substituting the derived table alias for the documented TABLE reference and executing the resulting projected query in SQLite. The negative control confirms missing columns are rejected.
 
@@ -17,7 +21,7 @@ Describe a derived LookML table that returns greeting as a string size.
 
 ## Toolchain
 
-Community lkml 1.3.7 genuine LookML parser; SQLite 3.51.0; Python 3.13.9
+Community lkml 1.3.7 LookML parser (unofficial); SQLite 3.51.0; Python 3.13.9
 
 ## Commands and procedure
 
@@ -29,7 +33,7 @@ Parser accepts view/derived_table/dimension; SQL returns greeting; Looker must v
 
 ## Status
 
-syntax verified; behavioral verification pending.
+syntax checked only with lkml (unofficial, not counted); behavioral verification pending.
 
 lkml è un parser community esistente, non un validatore implementato qui. SQLite esegue il SQL estratto dal vero AST e trova il saluto. La sostituzione ${TABLE}, connessione e semantica Looker restano pending.
 
@@ -50,7 +54,7 @@ Verification of the main sample and each variant is recorded separately.
 
 | Extension | File / status |
 | --- | --- |
-| `.lkml` | [hello.view.lkml](hello.view.lkml) Syntax and behavior verified |
+| `.lkml` | [hello.view.lkml](hello.view.lkml) created; verification pending (unofficial reference run only) |
 | `.lookml` | [hello.lookml](variants/lookml-1f224142/hello.lookml) created; verification pending |
 
 </details>

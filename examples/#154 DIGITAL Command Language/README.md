@@ -1,6 +1,10 @@
 # #154 DIGITAL Command Language
 
-## Verified on November 22, 2026
+## Verification status
+
+Syntax and behavior: **pending**. OpenVMS, the official toolchain, has not run this sample. Since 2026-12-17 the corpus counts only a language's official or reference toolchain as verification. The the OpenVMX V0.7-15 clone run recorded below used an independent, unofficial implementation, so it is kept as reference evidence and is not counted (reopened on 2026-12-18).
+
+## Reference run on November 22, 2026 (unofficial, not counted)
 
 The OpenVMX DCL interpreter, built from the pinned upstream source, executed the original command procedure through standard input. The assignment concatenated the two strings, WRITE SYS$OUTPUT printed exactly `Hello, World!`, and the process returned the DCL success status 1 specified by EXIT 1.
 
@@ -50,6 +54,6 @@ Verification of the main sample and each variant is recorded separately.
 
 | Extension | File / status |
 | --- | --- |
-| `.com` | [hello.com](hello.com) Syntax and behavior verified |
+| `.com` | [hello.com](hello.com) created; verification pending (unofficial reference run only) |
 
 </details>

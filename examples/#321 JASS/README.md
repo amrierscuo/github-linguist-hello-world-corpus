@@ -1,6 +1,10 @@
 # #321 JASS
 
-## Verified on November 18, 2026
+## Verification status
+
+Syntax and behavior: **pending**. Warcraft III, the official toolchain, has not run this sample. Since 2026-12-17 the corpus counts only a language's official or reference toolchain as verification. The WurstScript 2.1.0 with an emulated debug callback run recorded below used an independent, unofficial implementation, so it is kept as reference evidence and is not counted (reopened on 2026-12-18).
+
+## Reference run on November 18, 2026 (unofficial, not counted)
 
 The Wurst JASS parser accepted the exact original source. A fixture passed the parsed call into the compatible execution AST and emulated the game debug callback. Invoking the original entry point produced the greeting.
 
@@ -40,6 +44,6 @@ Verification of the main sample and each variant is recorded separately.
 
 | Extension | File / status |
 | --- | --- |
-| `.j` | [hello.j](hello.j) Syntax and behavior verified |
+| `.j` | [hello.j](hello.j) created; verification pending (unofficial reference run only) |
 
 </details>

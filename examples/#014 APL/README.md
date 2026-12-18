@@ -3,9 +3,13 @@
 `hello.apl`, encoded UTF - 8, assigns the string to the `⎕` output quad
 `Hello, World!`. The result is a line on the terminal.
 
+## Verification status
+
+Syntax and behavior: **pending**. Dyalog APL or GNU APL, the official toolchain, has not run this sample. Since 2026-12-17 the corpus counts only a language's official or reference toolchain as verification. The dzaima/APL run recorded below used an independent, unofficial implementation, so it is kept as reference evidence and is not counted (reopened on 2026-12-18).
+
 ## Toolchain and commands
 
-The verification uses the authentic APL interpreter **dzaima/APL**, implemented in Java,
+The reference run uses the APL interpreter **dzaima/APL**, implemented in Java,
 to commit `5eb0a4205e27afa6122096a25008474eec562dc0`. It is a dialect APL;
 the result does not imply complete compatibility with other interpreters.
 They serve Git, JDK and Python for the Verifier.
@@ -28,7 +32,7 @@ the build carried out with OpenJDK 21 has succeeded.
 
 ## Verification performed
 
-syntax and behavior verified on Windows through the compiled interpreter
+syntax and behavior checked on Windows (unofficial reference run, not counted) through the compiled interpreter
 The control has observed code 0, stderr vacuum and stdout
 exactly `b'Hello, World!\r\n'` on Windows. The checker accepts only one
 terminatore LF oppure CRLF. `verify.py` avvia Java e
@@ -47,5 +51,5 @@ Verification of the main sample and each variant is recorded separately.
 
 | Extension | File / status |
 | --- | --- |
-| `.apl` | [hello.apl](hello.apl) verified |
+| `.apl` | [hello.apl](hello.apl) created; verification pending (unofficial reference run only) |
 | `.dyalog` | [hello.dyalog](variants/ext-dyalog-2e6479616c6f67/hello.dyalog) created; verification pending |

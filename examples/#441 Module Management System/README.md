@@ -1,6 +1,10 @@
 # #441 Module Management System
 
-## Verified on November 22, 2026
+## Verification status
+
+Syntax and behavior: **pending**. MMS on OpenVMS, the official toolchain, has not run this sample. Since 2026-12-17 the corpus counts only a language's official or reference toolchain as verification. The OpenVMX with MadGoat MMK run recorded below used an independent, unofficial implementation, so it is kept as reference evidence and is not counted (reopened on 2026-12-18).
+
+## Reference run on November 22, 2026 (unofficial, not counted)
 
 The offline OpenVMX guest read back the original description. MMK selected HELLO and ran its DCL recipe, which printed the exact line `Hello, World!`. MMK returned VMS condition 1 (SS$_NORMAL). The OpenVMX DCL launcher displayed an abort label and exposed its own failure value %X0000002C in $STATUS.
 
@@ -57,7 +61,7 @@ Verification of the main sample and each variant is recorded separately.
 
 | Extension | File / status |
 | --- | --- |
-| `.mms` | [descrip.mms](descrip.mms) Syntax and behavior verified |
+| `.mms` | [descrip.mms](descrip.mms) created; verification pending (unofficial reference run only) |
 | `.mmk` | [hello.mmk](variants/mmk-3528f1de/hello.mmk) created; verification pending |
 
 </details>

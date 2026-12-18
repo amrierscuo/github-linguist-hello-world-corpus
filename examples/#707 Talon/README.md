@@ -1,6 +1,10 @@
 # #707 Talon
 
-## Verified on November 19, 2026
+## Verification status
+
+Syntax and behavior: **pending**. Talon Voice, the official toolchain, has not run this sample. Since 2026-12-17 the corpus counts only a language's official or reference toolchain as verification. The a community tree-sitter grammar with a probe run recorded below used an independent, unofficial implementation, so it is kept as reference evidence and is not counted (reopened on 2026-12-18).
+
+## Reference run on November 19, 2026 (unofficial, not counted)
 
 The compatible grammar resolved the exact spoken phrase binding to the insert action and decoded its string argument. The test exercises the file’s command mapping headlessly.
 
@@ -49,6 +53,6 @@ Verification of the main sample and each variant is recorded separately.
 
 | Extension | File / status |
 | --- | --- |
-| `.talon` | [hello.talon](hello.talon) Syntax and behavior verified |
+| `.talon` | [hello.talon](hello.talon) created; verification pending (unofficial reference run only) |
 
 </details>

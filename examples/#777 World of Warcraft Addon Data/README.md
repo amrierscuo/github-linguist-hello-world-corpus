@@ -1,6 +1,10 @@
 # #777 World of Warcraft Addon Data
 
-## Verified on November 18, 2026
+## Verification status
+
+Syntax and behavior: **pending**. The World of Warcraft client, the official toolchain, has not run this sample. Since 2026-12-17 the corpus counts only a language's official or reference toolchain as verification. The WoW Addon Sandbox 0.1.0 with Wasmoon run recorded below used an independent, unofficial implementation, so it is kept as reference evidence and is not counted (reopened on 2026-12-18).
+
+## Reference run on November 18, 2026 (unofficial, not counted)
 
 The compatible addon loader opened the exact original TOC, selected its referenced Lua file and executed it. Its chat hook received the exact greeting.
 
@@ -58,6 +62,6 @@ Verification of the main sample and each variant is recorded separately.
 
 | Extension | File / status |
 | --- | --- |
-| `.toc` | [Greeting.toc](Greeting.toc) Syntax and behavior verified |
+| `.toc` | [Greeting.toc](Greeting.toc) created; verification pending (unofficial reference run only) |
 
 </details>

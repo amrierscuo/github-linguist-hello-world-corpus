@@ -1,6 +1,10 @@
 # #824 mupad
 
-## Verified on November 19, 2026
+## Verification status
+
+Syntax and behavior: **pending**. MuPAD (MATLAB Symbolic Math Toolbox), the official toolchain, has not run this sample. Since 2026-12-17 the corpus counts only a language's official or reference toolchain as verification. The Giac 1.9.0 in MuPAD mode run recorded below used an independent, unofficial implementation, so it is kept as reference evidence and is not counted (reopened on 2026-12-18).
+
+## Reference run on November 19, 2026 (unofficial, not counted)
 
 The compatible Giac runtime executed the unchanged MuPAD program bytes after selecting its MuPAD compatibility mode, and the print call emitted the exact greeting.
 
@@ -44,6 +48,6 @@ Verification of the main sample and each variant is recorded separately.
 
 | Extension | File / status |
 | --- | --- |
-| `.mu` | [hello.mu](hello.mu) Syntax and behavior verified |
+| `.mu` | [hello.mu](hello.mu) created; verification pending (unofficial reference run only) |
 
 </details>

@@ -1,6 +1,10 @@
 # #756 Visual Basic 6.0
 
-## Verified on November 18, 2026
+## Verification status
+
+Syntax and behavior: **pending**. Microsoft Visual Basic 6.0, the official toolchain, has not run this sample. Since 2026-12-17 the corpus counts only a language's official or reference toolchain as verification. The VB6 Studio Web 0.6.0 run recorded below used an independent, unofficial implementation, so it is kept as reference evidence and is not counted (reopened on 2026-12-18).
+
+## Reference run on November 18, 2026 (unofficial, not counted)
 
 The published compatible tool read the original VBP and BAS, compiled the project and invoked its declared Sub Main. The virtual machine passed the exact greeting to the headless MsgBox callback.
 
@@ -39,7 +43,7 @@ Verification of the main sample and each variant is recorded separately.
 
 | Extension | File / status |
 | --- | --- |
-| `.bas` | [hello.bas](hello.bas) Syntax and behavior verified |
+| `.bas` | [hello.bas](hello.bas) created; verification pending (unofficial reference run only) |
 | `.cls` | [hello.cls](variants/cls-699ea095/hello.cls) created; verification pending |
 | `.ctl` | [hello.ctl](variants/ctl-04279ee3/hello.ctl) created; verification pending |
 | `.Dsr` | [Wizard.Dsr](variants/dsr-56141c9c/Wizard.Dsr) third-party Apache OpenOffice designer (Apache-2.0); verification pending |

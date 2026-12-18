@@ -4,11 +4,11 @@ This table reports the main sample's status. Variant states are tracked separate
 
 | Number | Entry | Created | Syntax | Semantics | Extensions with files | Remaining requirement |
 | ---: | --- | --- | --- | --- | --- | --- |
-| #001 | [1C Enterprise](../examples/%23001%201C%20Enterprise/README.md) | Yes | Yes | Yes | 2/2 | Evidence recorded |
-| #002 | [2-Dimensional Array](../examples/%23002%202-Dimensional%20Array/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
+| #001 | [1C Enterprise](../examples/%23001%201C%20Enterprise/README.md) | Yes | Pending | Pending | 2/2 | The 1C:Enterprise 8 platform not run; unofficial OneScript 2.2.0 run kept as reference only. |
+| #002 | [2-Dimensional Array](../examples/%23002%202-Dimensional%20Array/README.md) | Yes | Pending | Pending | 1/1 | The Infinity Engine of the original BioWare games not run; unofficial GemRB 0.9.2, an open-source engine reimplementation run kept as reference only. |
 | #003 | [4D](../examples/%23003%204D/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
-| #004 | [ABAP](../examples/%23004%20ABAP/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
-| #005 | [ABAP CDS](../examples/%23005%20ABAP%20CDS/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
+| #004 | [ABAP](../examples/%23004%20ABAP/README.md) | Yes | Pending | Pending | 1/1 | The SAP ABAP Platform not run; unofficial the abaplint runtime 2.14.33 run kept as reference only. |
+| #005 | [ABAP CDS](../examples/%23005%20ABAP%20CDS/README.md) | Yes | Pending | Pending | 1/1 | The SAP ABAP Platform not run; unofficial the abaplint transpiler 2.14.34 with SQLite run kept as reference only. |
 | #006 | [ABNF](../examples/%23006%20ABNF/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
 | #007 | [AGS Script](../examples/%23007%20AGS%20Script/README.md) | Yes | Yes | Yes | 2/2 | Evidence recorded |
 | #008 | [AIDL](../examples/%23008%20AIDL/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
@@ -17,7 +17,7 @@ This table reports the main sample's status. Variant states are tracked separate
 | #011 | [AMPL](../examples/%23011%20AMPL/README.md) | Yes | Yes | Yes | 2/2 | Evidence recorded |
 | #012 | [ANTLR](../examples/%23012%20ANTLR/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
 | #013 | [API Blueprint](../examples/%23013%20API%20Blueprint/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
-| #014 | [APL](../examples/%23014%20APL/README.md) | Yes | Yes | Yes | 2/2 | Evidence recorded |
+| #014 | [APL](../examples/%23014%20APL/README.md) | Yes | Pending | Pending | 2/2 | Dyalog APL or GNU APL not run; unofficial dzaima/APL run kept as reference only. |
 | #015 | [ASL](../examples/%23015%20ASL/README.md) | Yes | Yes | Yes | 2/2 | Evidence recorded |
 | #016 | [ASN.1](../examples/%23016%20ASN.1/README.md) | Yes | Yes | Yes | 2/2 | Evidence recorded |
 | #017 | [ASP.NET](../examples/%23017%20ASP.NET/README.md) | Yes | Yes | Yes | 6/6 | Evidence recorded |
@@ -31,13 +31,13 @@ This table reports the main sample's status. Variant states are tracked separate
 | #025 | [Aleo](../examples/%23025%20Aleo/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
 | #026 | [Alloy](../examples/%23026%20Alloy/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
 | #027 | [Alpine Abuild](../examples/%23027%20Alpine%20Abuild/README.md) | Yes | Yes | Yes | Nomi speciali / altra modalità | Evidence recorded |
-| #028 | [Altium Designer](../examples/%23028%20Altium%20Designer/README.md) | Yes | Yes | Yes | 4/4 | Evidence recorded |
+| #028 | [Altium Designer](../examples/%23028%20Altium%20Designer/README.md) | Yes | Pending | Pending | 4/4 | Altium Designer not run; unofficial altiumts run kept as reference only. |
 | #029 | [AngelScript](../examples/%23029%20AngelScript/README.md) | Yes | Yes | Yes | 2/2 | Evidence recorded |
 | #030 | [Answer Set Programming](../examples/%23030%20Answer%20Set%20Programming/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
 | #031 | [Ant Build System](../examples/%23031%20Ant%20Build%20System/README.md) | Yes | Yes | Yes | Nomi speciali / altra modalità | Evidence recorded |
 | #032 | [Antlers](../examples/%23032%20Antlers/README.md) | Yes | Yes | Yes | 3/3 | Evidence recorded |
 | #033 | [ApacheConf](../examples/%23033%20ApacheConf/README.md) | Yes | Yes | Yes | 2/2 | Evidence recorded |
-| #034 | [Apex](../examples/%23034%20Apex/README.md) | Yes | Yes | Yes | 3/3 | Evidence recorded |
+| #034 | [Apex](../examples/%23034%20Apex/README.md) | Yes | Pending | Pending | 3/3 | A Salesforce org (Execute Anonymous) not run; unofficial the epex interpreter run kept as reference only. |
 | #035 | [Apollo Guidance Computer](../examples/%23035%20Apollo%20Guidance%20Computer/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
 | #036 | [AppleScript](../examples/%23036%20AppleScript/README.md) | Yes | Yes | Yes | 2/2 | Evidence recorded |
 | #037 | [Arc](../examples/%23037%20Arc/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
@@ -82,7 +82,7 @@ This table reports the main sample's status. Variant states are tracked separate
 | #076 | [Boogie](../examples/%23076%20Boogie/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
 | #077 | [Brainfuck](../examples/%23077%20Brainfuck/README.md) | Yes | Yes | Yes | 2/2 | Evidence recorded |
 | #078 | [BrighterScript](../examples/%23078%20BrighterScript/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
-| #079 | [Brightscript](../examples/%23079%20Brightscript/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
+| #079 | [Brightscript](../examples/%23079%20Brightscript/README.md) | Yes | Pending | Pending | 1/1 | A Roku device not run; unofficial the brs 0.45.0 community interpreter run kept as reference only. |
 | #080 | [Browserslist](../examples/%23080%20Browserslist/README.md) | Yes | Yes | Yes | Nomi speciali / altra modalità | Evidence recorded |
 | #081 | [Bru](../examples/%23081%20Bru/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
 | #082 | [BuildStream](../examples/%23082%20BuildStream/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
@@ -134,8 +134,8 @@ This table reports the main sample's status. Variant states are tracked separate
 | #128 | [CoNLL-U](../examples/%23128%20CoNLL-U/README.md) | Yes | Yes | Yes | 2/2 | Evidence recorded |
 | #129 | [CodeQL](../examples/%23129%20CodeQL/README.md) | Yes | Yes | Yes | 2/2 | Evidence recorded |
 | #130 | [CoffeeScript](../examples/%23130%20CoffeeScript/README.md) | Yes | Yes | Yes | 6/6 | Evidence recorded |
-| #131 | [ColdFusion](../examples/%23131%20ColdFusion/README.md) | Yes | Yes | Yes | 2/2 | Evidence recorded |
-| #132 | [ColdFusion CFC](../examples/%23132%20ColdFusion%20CFC/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
+| #131 | [ColdFusion](../examples/%23131%20ColdFusion/README.md) | Yes | Pending | Pending | 2/2 | Adobe ColdFusion not run; unofficial Lucee Express 6.2.9.4 run kept as reference only. |
+| #132 | [ColdFusion CFC](../examples/%23132%20ColdFusion%20CFC/README.md) | Yes | Pending | Pending | 1/1 | Adobe ColdFusion not run; unofficial Lucee Express 6.2.9.4 run kept as reference only. |
 | #133 | [Common Lisp](../examples/%23133%20Common%20Lisp/README.md) | Yes | Yes | Yes | 8/8 | Evidence recorded |
 | #134 | [Common Workflow Language](../examples/%23134%20Common%20Workflow%20Language/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
 | #135 | [Component Pascal](../examples/%23135%20Component%20Pascal/README.md) | Yes | Yes | Yes | 2/2 | Evidence recorded |
@@ -157,7 +157,7 @@ This table reports the main sample's status. Variant states are tracked separate
 | #151 | [D](../examples/%23151%20D/README.md) | Yes | Yes | Yes | 2/2 | Evidence recorded |
 | #152 | [D-ObjDump](../examples/%23152%20D-ObjDump/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
 | #153 | [D2](../examples/%23153%20D2/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
-| #154 | [DIGITAL Command Language](../examples/%23154%20DIGITAL%20Command%20Language/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
+| #154 | [DIGITAL Command Language](../examples/%23154%20DIGITAL%20Command%20Language/README.md) | Yes | Pending | Pending | 1/1 | OpenVMS not run; unofficial the OpenVMX V0.7-15 clone run kept as reference only. |
 | #155 | [DM](../examples/%23155%20DM/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
 | #156 | [DNS Zone](../examples/%23156%20DNS%20Zone/README.md) | Yes | Yes | Yes | 2/2 | Evidence recorded |
 | #157 | [DTrace](../examples/%23157%20DTrace/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
@@ -183,7 +183,7 @@ This table reports the main sample's status. Variant states are tracked separate
 | #177 | [ECLiPSe](../examples/%23177%20ECLiPSe/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
 | #178 | [EJS](../examples/%23178%20EJS/README.md) | Yes | Yes | Yes | 4/4 | Evidence recorded |
 | #179 | [EQ](../examples/%23179%20EQ/README.md) | Yes | Pending | Pending | 1/1 | The Jkop project's EQ compiler and runtime could not be located; syntax and method invocation were not checked. |
-| #180 | [Eagle](../examples/%23180%20Eagle/README.md) | Yes | Yes | Yes | 2/2 | Evidence recorded |
+| #180 | [Eagle](../examples/%23180%20Eagle/README.md) | Yes | Yes | Pending | 2/2 | Behavior needs Autodesk EAGLE; syntax verified by the vendor EAGLE 7.7.0 DTD; unofficial eagle-viewer 1.0.0 run kept as reference only. |
 | #181 | [Earthly](../examples/%23181%20Earthly/README.md) | Yes | Yes | Yes | Nomi speciali / altra modalità | Evidence recorded |
 | #182 | [Easybuild](../examples/%23182%20Easybuild/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
 | #183 | [Ecere Projects](../examples/%23183%20Ecere%20Projects/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
@@ -237,11 +237,11 @@ This table reports the main sample's status. Variant states are tracked separate
 | #231 | [GLSL](../examples/%23231%20GLSL/README.md) | Yes | Yes | Yes | 23/23 | Evidence recorded |
 | #232 | [GN](../examples/%23232%20GN/README.md) | Yes | Yes | Yes | 2/2 | Evidence recorded |
 | #233 | [GSC](../examples/%23233%20GSC/README.md) | Yes | Yes | Yes | 3/3 | Evidence recorded |
-| #234 | [Game Maker Language](../examples/%23234%20Game%20Maker%20Language/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
+| #234 | [Game Maker Language](../examples/%23234%20Game%20Maker%20Language/README.md) | Yes | Pending | Pending | 1/1 | GameMaker not run; unofficial the OpenGMK grammar with a small evaluator run kept as reference only. |
 | #235 | [Gemfile.lock](../examples/%23235%20Gemfile.lock/README.md) | Yes | Yes | Yes | Nomi speciali / altra modalità | Evidence recorded |
 | #236 | [Gemini](../examples/%23236%20Gemini/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
-| #237 | [Genero 4gl](../examples/%23237%20Genero%204gl/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
-| #238 | [Genero per](../examples/%23238%20Genero%20per/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
+| #237 | [Genero 4gl](../examples/%23237%20Genero%204gl/README.md) | Yes | Pending | Pending | 1/1 | Four Js Genero not run; unofficial Aubit4GL run kept as reference only. |
+| #238 | [Genero per](../examples/%23238%20Genero%20per/README.md) | Yes | Pending | Pending | 1/1 | Four Js Genero not run; unofficial Aubit4GL fcompile run kept as reference only. |
 | #239 | [Genie](../examples/%23239%20Genie/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
 | #240 | [Genshi](../examples/%23240%20Genshi/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
 | #241 | [Gentoo Ebuild](../examples/%23241%20Gentoo%20Ebuild/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
@@ -299,12 +299,12 @@ This table reports the main sample's status. Variant states are tracked separate
 | #293 | [Haskell](../examples/%23293%20Haskell/README.md) | Yes | Yes | Yes | 3/3 | Evidence recorded |
 | #294 | [Haxe](../examples/%23294%20Haxe/README.md) | Yes | Yes | Yes | 2/2 | Evidence recorded |
 | #295 | [HiveQL](../examples/%23295%20HiveQL/README.md) | Yes | Yes | Yes | 2/2 | Evidence recorded |
-| #296 | [HolyC](../examples/%23296%20HolyC/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
+| #296 | [HolyC](../examples/%23296%20HolyC/README.md) | Yes | Pending | Pending | 1/1 | TempleOS not run; unofficial Aiwnios 0.9.0 run kept as reference only. |
 | #297 | [Hosts File](../examples/%23297%20Hosts%20File/README.md) | Yes | Yes | Yes | Nomi speciali / altra modalità | Evidence recorded |
 | #298 | [Hurl](../examples/%23298%20Hurl/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
 | #299 | [Hy](../examples/%23299%20Hy/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
 | #300 | [HyPhy](../examples/%23300%20HyPhy/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
-| #301 | [IDL](../examples/%23301%20IDL/README.md) | Yes | Yes | Yes | 2/2 | Evidence recorded |
+| #301 | [IDL](../examples/%23301%20IDL/README.md) | Yes | Pending | Pending | 2/2 | NV5 IDL not run; unofficial GDL 1.0.4 (GNU Data Language) run kept as reference only. |
 | #302 | [IGOR Pro](../examples/%23302%20IGOR%20Pro/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
 | #303 | [IL Assembly](../examples/%23303%20IL%20Assembly/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
 | #304 | [INI](../examples/%23304%20INI/README.md) | Yes | Yes | Yes | 17/17 | Evidence recorded |
@@ -324,7 +324,7 @@ This table reports the main sample's status. Variant states are tracked separate
 | #318 | [Isabelle ROOT](../examples/%23318%20Isabelle%20ROOT/README.md) | Yes | Yes | Yes | Nomi speciali / altra modalità | Evidence recorded |
 | #319 | [J](../examples/%23319%20J/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
 | #320 | [JAR Manifest](../examples/%23320%20JAR%20Manifest/README.md) | Yes | Yes | Yes | Nomi speciali / altra modalità | Evidence recorded |
-| #321 | [JASS](../examples/%23321%20JASS/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
+| #321 | [JASS](../examples/%23321%20JASS/README.md) | Yes | Pending | Pending | 1/1 | Warcraft III not run; unofficial WurstScript 2.1.0 with an emulated debug callback run kept as reference only. |
 | #322 | [JCL](../examples/%23322%20JCL/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
 | #323 | [JFlex](../examples/%23323%20JFlex/README.md) | Yes | Yes | Yes | 2/2 | Evidence recorded |
 | #324 | [JSON](../examples/%23324%20JSON/README.md) | Yes | Yes | Yes | 22/22 | Evidence recorded |
@@ -364,17 +364,17 @@ This table reports the main sample's status. Variant states are tracked separate
 | #358 | [KiCad Legacy Layout](../examples/%23358%20KiCad%20Legacy%20Layout/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
 | #359 | [KiCad Schematic](../examples/%23359%20KiCad%20Schematic/README.md) | Yes | Yes | Yes | 3/3 | Evidence recorded |
 | #360 | [Kickstart](../examples/%23360%20Kickstart/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
-| #361 | [Kit](../examples/%23361%20Kit/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
+| #361 | [Kit](../examples/%23361%20Kit/README.md) | Yes | Pending | Pending | 1/1 | CodeKit not run; unofficial grunt-codekit 1.2.1 run kept as reference only. |
 | #362 | [KoLmafia ASH](../examples/%23362%20KoLmafia%20ASH/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
 | #363 | [Koka](../examples/%23363%20Koka/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
 | #364 | [Kotlin](../examples/%23364%20Kotlin/README.md) | Yes | Yes | Yes | 3/3 | Evidence recorded |
-| #365 | [Kusto](../examples/%23365%20Kusto/README.md) | Yes | Yes | Yes | 2/2 | Evidence recorded |
+| #365 | [Kusto](../examples/%23365%20Kusto/README.md) | Yes | Yes | Pending | 2/2 | Behavior needs Azure Data Explorer or the Kusto emulator; syntax verified by Microsoft's Kusto.Language parser 12.4.1; unofficial chDB 3.7.1 (ClickHouse KQL compatibility) run kept as reference only. |
 | #366 | [LFE](../examples/%23366%20LFE/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
 | #367 | [LLVM](../examples/%23367%20LLVM/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
 | #368 | [LLVM TableGen](../examples/%23368%20LLVM%20TableGen/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
 | #369 | [LOLCODE](../examples/%23369%20LOLCODE/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
-| #370 | [LSL](../examples/%23370%20LSL/README.md) | Yes | Yes | Yes | 2/2 | Evidence recorded |
-| #371 | [LTspice Symbol](../examples/%23371%20LTspice%20Symbol/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
+| #370 | [LSL](../examples/%23370%20LSL/README.md) | Yes | Pending | Pending | 2/2 | Second Life not run; unofficial Lummao 0.5.2 run kept as reference only. |
+| #371 | [LTspice Symbol](../examples/%23371%20LTspice%20Symbol/README.md) | Yes | Pending | Pending | 1/1 | LTspice not run; unofficial spicelib 1.6.4 run kept as reference only. |
 | #372 | [LabVIEW](../examples/%23372%20LabVIEW/README.md) | Yes | Yes | Yes | 3/3 | Evidence recorded |
 | #373 | [Lambdapi](../examples/%23373%20Lambdapi/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
 | #374 | [Langium](../examples/%23374%20Langium/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
@@ -392,7 +392,7 @@ This table reports the main sample's status. Variant states are tracked separate
 | #386 | [Linear Programming](../examples/%23386%20Linear%20Programming/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
 | #387 | [Linker Script](../examples/%23387%20Linker%20Script/README.md) | Yes | Yes | Yes | 3/3 | Evidence recorded |
 | #388 | [Linux Kernel Module](../examples/%23388%20Linux%20Kernel%20Module/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
-| #389 | [Liquid](../examples/%23389%20Liquid/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
+| #389 | [Liquid](../examples/%23389%20Liquid/README.md) | Yes | Pending | Pending | 1/1 | Shopify's Liquid reference implementation (Ruby gem) not run; unofficial LiquidJS 10.30.0 run kept as reference only. |
 | #390 | [Liquidsoap](../examples/%23390%20Liquidsoap/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
 | #391 | [Literate Agda](../examples/%23391%20Literate%20Agda/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
 | #392 | [Literate CoffeeScript](../examples/%23392%20Literate%20CoffeeScript/README.md) | Yes | Yes | Yes | 2/2 | Evidence recorded |
@@ -402,7 +402,7 @@ This table reports the main sample's status. Variant states are tracked separate
 | #396 | [Lobster](../examples/%23396%20Lobster/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
 | #397 | [Logos](../examples/%23397%20Logos/README.md) | Yes | Yes | Yes | 3/3 | Evidence recorded |
 | #398 | [Logtalk](../examples/%23398%20Logtalk/README.md) | Yes | Yes | Yes | 2/2 | Evidence recorded |
-| #399 | [LookML](../examples/%23399%20LookML/README.md) | Yes | Yes | Yes | 2/2 | Evidence recorded |
+| #399 | [LookML](../examples/%23399%20LookML/README.md) | Yes | Pending | Pending | 2/2 | Looker not run; unofficial lkml 1.3.7 with SQLite run kept as reference only. |
 | #400 | [LoomScript](../examples/%23400%20LoomScript/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
 | #401 | [Lua](../examples/%23401%20Lua/README.md) | Yes | Yes | Yes | 8/8 | Evidence recorded |
 | #402 | [Luau](../examples/%23402%20Luau/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
@@ -410,7 +410,7 @@ This table reports the main sample's status. Variant states are tracked separate
 | #404 | [M3U](../examples/%23404%20M3U/README.md) | Yes | Yes | Yes | 2/2 | Evidence recorded |
 | #405 | [M4](../examples/%23405%20M4/README.md) | Yes | Yes | Yes | 2/2 | Evidence recorded |
 | #406 | [M4Sugar](../examples/%23406%20M4Sugar/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
-| #407 | [MATLAB](../examples/%23407%20MATLAB/README.md) | Yes | Yes | Yes | 2/2 | Evidence recorded |
+| #407 | [MATLAB](../examples/%23407%20MATLAB/README.md) | Yes | Pending | Pending | 2/2 | MATLAB not run; unofficial GNU Octave 8.4.0 run kept as reference only. |
 | #408 | [MAXScript](../examples/%23408%20MAXScript/README.md) | Yes | Yes | Yes | 2/2 | Evidence recorded |
 | #409 | [MDX](../examples/%23409%20MDX/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
 | #410 | [MLIR](../examples/%23410%20MLIR/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
@@ -426,17 +426,17 @@ This table reports the main sample's status. Variant states are tracked separate
 | #420 | [Mask](../examples/%23420%20Mask/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
 | #421 | [Mathematical Programming System](../examples/%23421%20Mathematical%20Programming%20System/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
 | #422 | [Maven POM](../examples/%23422%20Maven%20POM/README.md) | Yes | Yes | Yes | Nomi speciali / altra modalità | Evidence recorded |
-| #423 | [Max](../examples/%23423%20Max/README.md) | Yes | Yes | Yes | 5/5 | Evidence recorded |
+| #423 | [Max](../examples/%23423%20Max/README.md) | Yes | Pending | Pending | 5/5 | Cycling '74 Max not run; unofficial Pure Data with a Max message-graph adapter run kept as reference only. |
 | #424 | [MeTTa](../examples/%23424%20MeTTa/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
 | #425 | [Mercury](../examples/%23425%20Mercury/README.md) | Yes | Yes | Yes | 2/2 | Evidence recorded |
 | #426 | [Mermaid](../examples/%23426%20Mermaid/README.md) | Yes | Yes | Yes | 2/2 | Evidence recorded |
 | #427 | [Meson](../examples/%23427%20Meson/README.md) | Yes | Yes | Yes | Nomi speciali / altra modalità | Evidence recorded |
 | #428 | [Metal](../examples/%23428%20Metal/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
-| #429 | [Microsoft Developer Studio Project](../examples/%23429%20Microsoft%20Developer%20Studio%20Project/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
+| #429 | [Microsoft Developer Studio Project](../examples/%23429%20Microsoft%20Developer%20Studio%20Project/README.md) | Yes | Pending | Pending | 1/1 | Microsoft Visual C++ 6.0 (Developer Studio) not run; unofficial a custom VC6 project reader with GCC run kept as reference only. |
 | #430 | [Microsoft Visual Studio Solution](../examples/%23430%20Microsoft%20Visual%20Studio%20Solution/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
 | #431 | [MiniD](../examples/%23431%20MiniD/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
 | #432 | [MiniScript](../examples/%23432%20MiniScript/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
-| #433 | [MiniYAML](../examples/%23433%20MiniYAML/README.md) | Yes | Yes | Yes | 2/2 | Evidence recorded |
+| #433 | [MiniYAML](../examples/%23433%20MiniYAML/README.md) | Yes | Pending | Pending | 2/2 | OpenRA's own MiniYaml loader not run; unofficial cnc-formats 0.1.0-alpha.5 run kept as reference only. |
 | #434 | [MiniZinc](../examples/%23434%20MiniZinc/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
 | #435 | [MiniZinc Data](../examples/%23435%20MiniZinc%20Data/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
 | #436 | [Mint](../examples/%23436%20Mint/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
@@ -444,7 +444,7 @@ This table reports the main sample's status. Variant states are tracked separate
 | #438 | [Modelica](../examples/%23438%20Modelica/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
 | #439 | [Modula-2](../examples/%23439%20Modula-2/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
 | #440 | [Modula-3](../examples/%23440%20Modula-3/README.md) | Yes | Yes | Yes | 4/4 | Evidence recorded |
-| #441 | [Module Management System](../examples/%23441%20Module%20Management%20System/README.md) | Yes | Yes | Yes | 2/2 | Evidence recorded |
+| #441 | [Module Management System](../examples/%23441%20Module%20Management%20System/README.md) | Yes | Pending | Pending | 2/2 | MMS on OpenVMS not run; unofficial OpenVMX with MadGoat MMK run kept as reference only. |
 | #442 | [Mojo](../examples/%23442%20Mojo/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
 | #443 | [Monkey](../examples/%23443%20Monkey/README.md) | Yes | Yes | Yes | 2/2 | Evidence recorded |
 | #444 | [Monkey C](../examples/%23444%20Monkey%20C/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
@@ -506,7 +506,7 @@ This table reports the main sample's status. Variant states are tracked separate
 | #500 | [OpenAPI Specification v2](../examples/%23500%20OpenAPI%20Specification%20v2/README.md) | Yes | Yes | Yes | Nomi speciali / altra modalità | Evidence recorded |
 | #501 | [OpenAPI Specification v3](../examples/%23501%20OpenAPI%20Specification%20v3/README.md) | Yes | Yes | Yes | Nomi speciali / altra modalità | Evidence recorded |
 | #502 | [OpenCL](../examples/%23502%20OpenCL/README.md) | Yes | Yes | Yes | 2/2 | Evidence recorded |
-| #503 | [OpenEdge ABL](../examples/%23503%20OpenEdge%20ABL/README.md) | Yes | Yes | Yes | 3/3 | Evidence recorded |
+| #503 | [OpenEdge ABL](../examples/%23503%20OpenEdge%20ABL/README.md) | Yes | Pending | Pending | 3/3 | Progress OpenEdge not run; unofficial the Golden Code FWD 4.0.0 converter run kept as reference only. |
 | #504 | [OpenQASM](../examples/%23504%20OpenQASM/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
 | #505 | [OpenRC runscript](../examples/%23505%20OpenRC%20runscript/README.md) | Yes | Yes | Yes | Nomi speciali / altra modalità | Evidence recorded |
 | #506 | [OpenSCAD](../examples/%23506%20OpenSCAD/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
@@ -528,7 +528,7 @@ This table reports the main sample's status. Variant states are tracked separate
 | #522 | [POV-Ray SDL](../examples/%23522%20POV-Ray%20SDL/README.md) | Yes | Yes | Yes | 2/2 | Evidence recorded |
 | #523 | [Pact](../examples/%23523%20Pact/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
 | #524 | [Pan](../examples/%23524%20Pan/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
-| #525 | [Papyrus](../examples/%23525%20Papyrus/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
+| #525 | [Papyrus](../examples/%23525%20Papyrus/README.md) | Yes | Pending | Pending | 1/1 | The Papyrus compiler of Bethesda's Creation Kit not run; unofficial Caprica 0.3.0 run kept as reference only. |
 | #526 | [Parrot](../examples/%23526%20Parrot/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
 | #527 | [Parrot Assembly](../examples/%23527%20Parrot%20Assembly/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
 | #528 | [Parrot Internal Representation](../examples/%23528%20Parrot%20Internal%20Representation/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
@@ -552,12 +552,12 @@ This table reports the main sample's status. Variant states are tracked separate
 | #546 | [Portugol](../examples/%23546%20Portugol/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
 | #547 | [PostCSS](../examples/%23547%20PostCSS/README.md) | Yes | Yes | Yes | 2/2 | Evidence recorded |
 | #548 | [PostScript](../examples/%23548%20PostScript/README.md) | Yes | Yes | Yes | 4/4 | Evidence recorded |
-| #549 | [Power Query](../examples/%23549%20Power%20Query/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
+| #549 | [Power Query](../examples/%23549%20Power%20Query/README.md) | Yes | Pending | Pending | 1/1 | Microsoft Power Query (Excel or Power BI Desktop) not run; unofficial pqtools 0.8.0 run kept as reference only. |
 | #550 | [PowerBuilder](../examples/%23550%20PowerBuilder/README.md) | Yes | Yes | Yes | 4/4 | Evidence recorded |
 | #551 | [PowerShell](../examples/%23551%20PowerShell/README.md) | Yes | Yes | Yes | 3/3 | Evidence recorded |
 | #552 | [Praat](../examples/%23552%20Praat/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
 | #553 | [Prisma](../examples/%23553%20Prisma/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
-| #554 | [Pro*C](../examples/%23554%20Pro%E2%88%97C/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
+| #554 | [Pro*C](../examples/%23554%20Pro%E2%88%97C/README.md) | Yes | Pending | Pending | 1/1 | The Oracle Pro*C/C++ precompiler not run; unofficial PostgreSQL ECPG run kept as reference only. |
 | #555 | [Processing](../examples/%23555%20Processing/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
 | #556 | [Procfile](../examples/%23556%20Procfile/README.md) | Yes | Yes | Yes | Nomi speciali / altra modalità | Evidence recorded |
 | #557 | [Proguard](../examples/%23557%20Proguard/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
@@ -582,8 +582,8 @@ This table reports the main sample's status. Variant states are tracked separate
 | #576 | [Qt Script](../examples/%23576%20Qt%20Script/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
 | #577 | [Quake](../examples/%23577%20Quake/README.md) | Yes | Yes | Yes | Nomi speciali / altra modalità | Evidence recorded |
 | #578 | [QuakeC](../examples/%23578%20QuakeC/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
-| #579 | [Quartus Simulation IP](../examples/%23579%20Quartus%20Simulation%20IP/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
-| #580 | [QuickBASIC](../examples/%23580%20QuickBASIC/README.md) | Yes | Yes | Yes | 2/2 | Evidence recorded |
+| #579 | [Quartus Simulation IP](../examples/%23579%20Quartus%20Simulation%20IP/README.md) | Yes | Pending | Pending | 1/1 | Intel Quartus Prime not run; unofficial Icarus Verilog 12.0 with a Tcl fixture run kept as reference only. |
+| #580 | [QuickBASIC](../examples/%23580%20QuickBASIC/README.md) | Yes | Pending | Pending | 2/2 | Microsoft QuickBASIC not run; unofficial FreeBASIC 1.10.1 in QB mode run kept as reference only. |
 | #581 | [Quint](../examples/%23581%20Quint/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
 | #582 | [R](../examples/%23582%20R/README.md) | Yes | Yes | Yes | 4/4 | Evidence recorded |
 | #583 | [RAML](../examples/%23583%20RAML/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
@@ -596,7 +596,7 @@ This table reports the main sample's status. Variant states are tracked separate
 | #590 | [RON](../examples/%23590%20RON/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
 | #591 | [ROS Interface](../examples/%23591%20ROS%20Interface/README.md) | Yes | Yes | Yes | 3/3 | Evidence recorded |
 | #592 | [RPC](../examples/%23592%20RPC/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
-| #593 | [RPGLE](../examples/%23593%20RPGLE/README.md) | Yes | Yes | Yes | 2/2 | Evidence recorded |
+| #593 | [RPGLE](../examples/%23593%20RPGLE/README.md) | Yes | Pending | Pending | 2/2 | The IBM i ILE RPG compiler not run; unofficial JaRIKo 1.5.0 run kept as reference only. |
 | #594 | [RPM Spec](../examples/%23594%20RPM%20Spec/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
 | #595 | [RUNOFF](../examples/%23595%20RUNOFF/README.md) | Yes | Yes | Yes | 2/2 | Evidence recorded |
 | #596 | [Racket](../examples/%23596%20Racket/README.md) | Yes | Yes | Yes | 4/4 | Evidence recorded |
@@ -617,7 +617,7 @@ This table reports the main sample's status. Variant states are tracked separate
 | #611 | [Regular Expression](../examples/%23611%20Regular%20Expression/README.md) | Yes | Yes | Yes | 2/2 | Evidence recorded |
 | #612 | [Ren'Py](../examples/%23612%20Ren%27Py/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
 | #613 | [RenderScript](../examples/%23613%20RenderScript/README.md) | Yes | Yes | Yes | 2/2 | Evidence recorded |
-| #614 | [Rez](../examples/%23614%20Rez/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
+| #614 | [Rez](../examples/%23614%20Rez/README.md) | Yes | Pending | Pending | 1/1 | Apple Rez (Xcode or MPW) not run; unofficial Retro68 Rez run kept as reference only. |
 | #615 | [Rhai](../examples/%23615%20Rhai/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
 | #616 | [Rich Text Format](../examples/%23616%20Rich%20Text%20Format/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
 | #617 | [Ring](../examples/%23617%20Ring/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
@@ -632,15 +632,15 @@ This table reports the main sample's status. Variant states are tracked separate
 | #626 | [RouterOS Script](../examples/%23626%20RouterOS%20Script/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
 | #627 | [Ruby](../examples/%23627%20Ruby/README.md) | Yes | Yes | Yes | 22/22 | Evidence recorded |
 | #628 | [Rust](../examples/%23628%20Rust/README.md) | Yes | Yes | Yes | 2/2 | Evidence recorded |
-| #629 | [SAS](../examples/%23629%20SAS/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
+| #629 | [SAS](../examples/%23629%20SAS/README.md) | Yes | Pending | Pending | 1/1 | SAS not run; unofficial StatLang 0.2.0 run kept as reference only. |
 | #630 | [SCSS](../examples/%23630%20SCSS/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
 | #631 | [SELinux Policy](../examples/%23631%20SELinux%20Policy/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
 | #632 | [SIP](../examples/%23632%20SIP/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
 | #633 | [SMT](../examples/%23633%20SMT/README.md) | Yes | Yes | Yes | 3/3 | Evidence recorded |
 | #634 | [SPARQL](../examples/%23634%20SPARQL/README.md) | Yes | Yes | Yes | 2/2 | Evidence recorded |
-| #635 | [SQF](../examples/%23635%20SQF/README.md) | Yes | Yes | Yes | 2/2 | Evidence recorded |
+| #635 | [SQF](../examples/%23635%20SQF/README.md) | Yes | Pending | Pending | 2/2 | Arma 3 not run; unofficial SQF-VM 2.0.0 run kept as reference only. |
 | #636 | [SQL](../examples/%23636%20SQL/README.md) | Yes | Yes | Yes | 8/8 | Evidence recorded |
-| #637 | [SQLPL](../examples/%23637%20SQLPL/README.md) | Yes | Yes | Yes | 2/2 | Evidence recorded |
+| #637 | [SQLPL](../examples/%23637%20SQLPL/README.md) | Yes | Pending | Pending | 2/2 | IBM Db2 not run; unofficial HSQLDB 2.7.4 run kept as reference only. |
 | #638 | [SRecode Template](../examples/%23638%20SRecode%20Template/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
 | #639 | [SSH Config](../examples/%23639%20SSH%20Config/README.md) | Yes | Yes | Yes | Nomi speciali / altra modalità | Evidence recorded |
 | #640 | [STAR](../examples/%23640%20STAR/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
@@ -658,7 +658,7 @@ This table reports the main sample's status. Variant states are tracked separate
 | #652 | [Scheme](../examples/%23652%20Scheme/README.md) | Yes | Yes | Yes | 6/6 | Evidence recorded |
 | #653 | [Scilab](../examples/%23653%20Scilab/README.md) | Yes | Yes | Yes | 3/3 | Evidence recorded |
 | #654 | [Self](../examples/%23654%20Self/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
-| #655 | [ShaderLab](../examples/%23655%20ShaderLab/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
+| #655 | [ShaderLab](../examples/%23655%20ShaderLab/README.md) | Yes | Pending | Pending | 1/1 | Unity not run; unofficial ShaderLabParser 0.1.0 with glslang run kept as reference only. |
 | #656 | [Shell](../examples/%23656%20Shell/README.md) | Yes | Yes | Yes | 16/16 | Evidence recorded |
 | #657 | [ShellCheck Config](../examples/%23657%20ShellCheck%20Config/README.md) | Yes | Yes | Yes | Nomi speciali / altra modalità | Evidence recorded |
 | #658 | [ShellSession](../examples/%23658%20ShellSession/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
@@ -699,18 +699,18 @@ This table reports the main sample's status. Variant states are tracked separate
 | #693 | [Sweave](../examples/%23693%20Sweave/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
 | #694 | [Swift](../examples/%23694%20Swift/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
 | #695 | [SystemVerilog](../examples/%23695%20SystemVerilog/README.md) | Yes | Yes | Yes | 3/3 | Evidence recorded |
-| #696 | [TI Program](../examples/%23696%20TI%20Program/README.md) | Yes | Yes | Yes | 2/2 | Evidence recorded |
+| #696 | [TI Program](../examples/%23696%20TI%20Program/README.md) | Yes | Pending | Pending | 2/2 | TI's calculators or official TI software not run; unofficial ti842py run kept as reference only. |
 | #697 | [TL-Verilog](../examples/%23697%20TL-Verilog/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
 | #698 | [TLA](../examples/%23698%20TLA/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
-| #699 | [TMDL](../examples/%23699%20TMDL/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
+| #699 | [TMDL](../examples/%23699%20TMDL/README.md) | Yes | Pending | Pending | 1/1 | Power BI Desktop or Analysis Services not run; unofficial sidemantic 0.13.1 with DuckDB run kept as reference only. |
 | #700 | [TOML](../examples/%23700%20TOML/README.md) | Yes | Yes | Yes | 2/2 | Evidence recorded |
 | #701 | [TSPLIB data](../examples/%23701%20TSPLIB%20data/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
-| #702 | [TSQL](../examples/%23702%20TSQL/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
+| #702 | [TSQL](../examples/%23702%20TSQL/README.md) | Yes | Pending | Pending | 1/1 | Microsoft SQL Server not run; unofficial AlaSQL 4.23.1 run kept as reference only. |
 | #703 | [TSV](../examples/%23703%20TSV/README.md) | Yes | Yes | Yes | 2/2 | Evidence recorded |
 | #704 | [TSX](../examples/%23704%20TSX/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
 | #705 | [TXL](../examples/%23705%20TXL/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
 | #706 | [Tact](../examples/%23706%20Tact/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
-| #707 | [Talon](../examples/%23707%20Talon/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
+| #707 | [Talon](../examples/%23707%20Talon/README.md) | Yes | Pending | Pending | 1/1 | Talon Voice not run; unofficial a community tree-sitter grammar with a probe run kept as reference only. |
 | #708 | [Tape](../examples/%23708%20Tape/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
 | #709 | [Tcl](../examples/%23709%20Tcl/README.md) | Yes | Yes | Yes | 6/6 | Evidence recorded |
 | #710 | [Tcsh](../examples/%23710%20Tcsh/README.md) | Yes | Yes | Yes | 2/2 | Evidence recorded |
@@ -737,14 +737,14 @@ This table reports the main sample's status. Variant states are tracked separate
 | #731 | [TypeSpec](../examples/%23731%20TypeSpec/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
 | #732 | [Typst](../examples/%23732%20Typst/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
 | #733 | [Unified Parallel C](../examples/%23733%20Unified%20Parallel%20C/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
-| #734 | [Unity3D Asset](../examples/%23734%20Unity3D%20Asset/README.md) | Yes | Yes | Yes | 7/7 | Evidence recorded |
+| #734 | [Unity3D Asset](../examples/%23734%20Unity3D%20Asset/README.md) | Yes | Pending | Pending | 7/7 | The Unity Editor not run; unofficial UnityParser 1.0.0 run kept as reference only. |
 | #735 | [Unix Assembly](../examples/%23735%20Unix%20Assembly/README.md) | Yes | Yes | Yes | 2/2 | Evidence recorded |
 | #736 | [Uno](../examples/%23736%20Uno/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
 | #737 | [UnrealScript](../examples/%23737%20UnrealScript/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
 | #738 | [Untyped Plutus Core](../examples/%23738%20Untyped%20Plutus%20Core/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
 | #739 | [UrWeb](../examples/%23739%20UrWeb/README.md) | Yes | Yes | Yes | 2/2 | Evidence recorded |
 | #740 | [V](../examples/%23740%20V/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
-| #741 | [VBA](../examples/%23741%20VBA/README.md) | Yes | Yes | Yes | 4/4 | Evidence recorded |
+| #741 | [VBA](../examples/%23741%20VBA/README.md) | Yes | Pending | Pending | 4/4 | Microsoft Office VBA not run; unofficial VBScript (cscript.exe) with a Debug fixture run kept as reference only. |
 | #742 | [VBScript](../examples/%23742%20VBScript/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
 | #743 | [VCL](../examples/%23743%20VCL/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
 | #744 | [VHDL](../examples/%23744%20VHDL/README.md) | Yes | Yes | Yes | 8/8 | Evidence recorded |
@@ -759,7 +759,7 @@ This table reports the main sample's status. Variant states are tracked separate
 | #753 | [Vim Snippet](../examples/%23753%20Vim%20Snippet/README.md) | Yes | Yes | Yes | 3/3 | Evidence recorded |
 | #754 | [Vim script](../examples/%23754%20Vim%20script/README.md) | Yes | Yes | Yes | 4/4 | Evidence recorded |
 | #755 | [Visual Basic .NET](../examples/%23755%20Visual%20Basic%20.NET/README.md) | Yes | Yes | Yes | 2/2 | Evidence recorded |
-| #756 | [Visual Basic 6.0](../examples/%23756%20Visual%20Basic%206.0/README.md) | Yes | Yes | Yes | 4/5 | Evidence recorded |
+| #756 | [Visual Basic 6.0](../examples/%23756%20Visual%20Basic%206.0/README.md) | Yes | Pending | Pending | 4/5 | Microsoft Visual Basic 6.0 not run; unofficial VB6 Studio Web 0.6.0 run kept as reference only. |
 | #757 | [Volt](../examples/%23757%20Volt/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
 | #758 | [Vue](../examples/%23758%20Vue/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
 | #759 | [Vyper](../examples/%23759%20Vyper/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
@@ -776,11 +776,11 @@ This table reports the main sample's status. Variant states are tracked separate
 | #770 | [Whiley](../examples/%23770%20Whiley/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
 | #771 | [Wikitext](../examples/%23771%20Wikitext/README.md) | Yes | Yes | Yes | 3/3 | Evidence recorded |
 | #772 | [Win32 Message File](../examples/%23772%20Win32%20Message%20File/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
-| #773 | [Windows Registry Entries](../examples/%23773%20Windows%20Registry%20Entries/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
-| #774 | [Witcher Script](../examples/%23774%20Witcher%20Script/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
-| #775 | [Wolfram Language](../examples/%23775%20Wolfram%20Language/README.md) | Yes | Yes | Yes | 9/10 | Evidence recorded |
+| #773 | [Windows Registry Entries](../examples/%23773%20Windows%20Registry%20Entries/README.md) | Yes | Pending | Pending | 1/1 | Windows Registry Editor or reg.exe not run; unofficial reged from chntpw run kept as reference only. |
+| #774 | [Witcher Script](../examples/%23774%20Witcher%20Script/README.md) | Yes | Pending | Pending | 1/1 | The Witcher 3 script compiler (game or REDkit) not run; unofficial a tree-sitter WitcherScript grammar with a probe run kept as reference only. |
+| #775 | [Wolfram Language](../examples/%23775%20Wolfram%20Language/README.md) | Yes | Pending | Pending | 9/10 | Wolfram Engine or Mathematica not run; unofficial Mathics3 10.0.1 run kept as reference only. |
 | #776 | [Wollok](../examples/%23776%20Wollok/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
-| #777 | [World of Warcraft Addon Data](../examples/%23777%20World%20of%20Warcraft%20Addon%20Data/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
+| #777 | [World of Warcraft Addon Data](../examples/%23777%20World%20of%20Warcraft%20Addon%20Data/README.md) | Yes | Pending | Pending | 1/1 | The World of Warcraft client not run; unofficial WoW Addon Sandbox 0.1.0 with Wasmoon run kept as reference only. |
 | #778 | [Wren](../examples/%23778%20Wren/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
 | #779 | [X BitMap](../examples/%23779%20X%20BitMap/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
 | #780 | [X Font Directory Index](../examples/%23780%20X%20Font%20Directory%20Index/README.md) | Yes | Yes | Yes | Nomi speciali / altra modalità | Evidence recorded |
@@ -790,7 +790,7 @@ This table reports the main sample's status. Variant states are tracked separate
 | #784 | [XCompose](../examples/%23784%20XCompose/README.md) | Yes | Yes | Yes | Nomi speciali / altra modalità | Evidence recorded |
 | #785 | [XML](../examples/%23785%20XML/README.md) | Yes | Yes | Yes | 112/112 | Evidence recorded |
 | #786 | [XML Property List](../examples/%23786%20XML%20Property%20List/README.md) | Yes | Yes | Yes | 7/7 | Evidence recorded |
-| #787 | [XPages](../examples/%23787%20XPages/README.md) | Yes | Yes | Yes | 2/2 | Evidence recorded |
+| #787 | [XPages](../examples/%23787%20XPages/README.md) | Yes | Pending | Pending | 2/2 | HCL Domino not run; unofficial Mojarra JSF 2.2.20 with an XPages tag mapping run kept as reference only. |
 | #788 | [XProc](../examples/%23788%20XProc/README.md) | Yes | Yes | Yes | 2/2 | Evidence recorded |
 | #789 | [XQuery](../examples/%23789%20XQuery/README.md) | Yes | Yes | Yes | 5/5 | Evidence recorded |
 | #790 | [XS](../examples/%23790%20XS/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
@@ -824,15 +824,15 @@ This table reports the main sample's status. Variant states are tracked separate
 | #818 | [iCalendar](../examples/%23818%20iCalendar/README.md) | Yes | Yes | Yes | 2/2 | Evidence recorded |
 | #819 | [jq](../examples/%23819%20jq/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
 | #820 | [kvlang](../examples/%23820%20kvlang/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
-| #821 | [mIRC Script](../examples/%23821%20mIRC%20Script/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
-| #822 | [mcfunction](../examples/%23822%20mcfunction/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
+| #821 | [mIRC Script](../examples/%23821%20mIRC%20Script/README.md) | Yes | Pending | Pending | 1/1 | mIRC not run; unofficial Mirage 0.1.1 run kept as reference only. |
+| #822 | [mcfunction](../examples/%23822%20mcfunction/README.md) | Yes | Pending | Pending | 1/1 | Minecraft: Java Edition not run; unofficial MCFunction Interpreter 0.1.0 run kept as reference only. |
 | #823 | [mdsvex](../examples/%23823%20mdsvex/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
-| #824 | [mupad](../examples/%23824%20mupad/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
+| #824 | [mupad](../examples/%23824%20mupad/README.md) | Yes | Pending | Pending | 1/1 | MuPAD (MATLAB Symbolic Math Toolbox) not run; unofficial Giac 1.9.0 in MuPAD mode run kept as reference only. |
 | #825 | [nanorc](../examples/%23825%20nanorc/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
 | #826 | [nesC](../examples/%23826%20nesC/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
 | #827 | [ooc](../examples/%23827%20ooc/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
 | #828 | [pkg-config](../examples/%23828%20pkg-config/README.md) | Yes | Yes | Yes | 2/2 | Evidence recorded |
-| #829 | [q](../examples/%23829%20q/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
+| #829 | [q](../examples/%23829%20q/README.md) | Yes | Pending | Pending | 1/1 | KX kdb+ not run; unofficial PeachQ run kept as reference only. |
 | #830 | [reStructuredText](../examples/%23830%20reStructuredText/README.md) | Yes | Yes | Yes | 4/4 | Evidence recorded |
 | #831 | [sed](../examples/%23831%20sed/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
 | #832 | [templ](../examples/%23832%20templ/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |

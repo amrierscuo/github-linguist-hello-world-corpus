@@ -1,10 +1,14 @@
 # #132 ColdFusion CFC
 
-## Verified on November 18, 2026
+## Verification status
 
-The official Lucee Express runtime loaded the unchanged CFC from its original harness and both original assertions passed. The real HTTP response contained the exact greeting.
+Syntax and behavior: **pending**. Adobe ColdFusion, the official toolchain, has not run this sample. Since 2026-12-17 the corpus counts only a language's official or reference toolchain as verification. The Lucee Express 6.2.9.4 run recorded below used an independent, unofficial implementation, so it is kept as reference evidence and is not counted (reopened on 2026-12-18).
 
-Run `Run the official Lucee Express server on a private loopback port; fetch /check.cfm`.
+## Reference run on November 18, 2026 (unofficial, not counted)
+
+The Lucee Express runtime (an independent CFML engine, not Adobe ColdFusion) loaded the unchanged CFC from its original harness and both original assertions passed. The real HTTP response contained the exact greeting.
+
+Run the Lucee Express server on a private loopback port, then fetch `/check.cfm`.
 
 [Commands, toolchain, output and SHA-256](verification/native_20261118_main.json).
 
@@ -61,6 +65,6 @@ Verification of the main sample and each variant is recorded separately.
 
 | Extension | File / status |
 | --- | --- |
-| `.cfc` | [Greeting.cfc](Greeting.cfc) Syntax and behavior verified |
+| `.cfc` | [Greeting.cfc](Greeting.cfc) created; verification pending (unofficial reference run only) |
 
 </details>

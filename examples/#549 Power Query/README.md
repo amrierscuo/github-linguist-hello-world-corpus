@@ -1,6 +1,10 @@
 # #549 Power Query
 
-## Verified on November 19, 2026
+## Verification status
+
+Syntax and behavior: **pending**. Microsoft Power Query (Excel or Power BI Desktop), the official toolchain, has not run this sample. Since 2026-12-17 the corpus counts only a language's official or reference toolchain as verification. The pqtools 0.8.0 run recorded below used an independent, unofficial implementation, so it is kept as reference evidence and is not counted (reopened on 2026-12-18).
+
+## Reference run on November 19, 2026 (unofficial, not counted)
 
 The compatible M interpreter evaluated the original let bindings and text concatenation, returning the exact greeting as the query result.
 
@@ -50,6 +54,6 @@ Verification of the main sample and each variant is recorded separately.
 
 | Extension | File / status |
 | --- | --- |
-| `.pq` | [hello.pq](hello.pq) Syntax and behavior verified |
+| `.pq` | [hello.pq](hello.pq) created; verification pending (unofficial reference run only) |
 
 </details>

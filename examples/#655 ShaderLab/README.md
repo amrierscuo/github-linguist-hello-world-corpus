@@ -1,6 +1,10 @@
 # #655 ShaderLab
 
-## Verified on November 19, 2026
+## Verification status
+
+Syntax and behavior: **pending**. Unity, the official toolchain, has not run this sample. Since 2026-12-17 the corpus counts only a language's official or reference toolchain as verification. The ShaderLabParser 0.1.0 with glslang run recorded below used an independent, unofficial implementation, so it is kept as reference evidence and is not counted (reopened on 2026-12-18).
+
+## Reference run on November 19, 2026 (unofficial, not counted)
 
 The headless parser resolved the exact greeting as the display label of the typed _Color material property and verified its default RGBA values. The pass uses an HLSL fragment program whose emitted SPIR-V loads the matching property and writes it to the output.
 
@@ -44,6 +48,6 @@ Verification of the main sample and each variant is recorded separately.
 
 | Extension | File / status |
 | --- | --- |
-| `.shader` | [hello.shader](hello.shader) Syntax and behavior verified |
+| `.shader` | [hello.shader](hello.shader) created; verification pending (unofficial reference run only) |
 
 </details>

@@ -1,6 +1,10 @@
 # #234 Game Maker Language
 
-## Verified on November 19, 2026
+## Verification status
+
+Syntax and behavior: **pending**. GameMaker, the official toolchain, has not run this sample. Since 2026-12-17 the corpus counts only a language's official or reference toolchain as verification. The the OpenGMK grammar with a small evaluator run recorded below used an independent, unofficial implementation, so it is kept as reference evidence and is not counted (reopened on 2026-12-18).
+
+## Reference run on November 19, 2026 (unofficial, not counted)
 
 The compatible parser read the declaration and assignment as separate statements. The evaluator resolved the actual parsed variable and concatenation and captured the exact greeting from the parsed show_debug_message call.
 
@@ -51,6 +55,6 @@ Verification of the main sample and each variant is recorded separately.
 
 | Extension | File / status |
 | --- | --- |
-| `.gml` | [hello.gml](hello.gml) Syntax and behavior verified |
+| `.gml` | [hello.gml](hello.gml) created; verification pending (unofficial reference run only) |
 
 </details>

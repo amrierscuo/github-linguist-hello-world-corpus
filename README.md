@@ -17,14 +17,14 @@ The reference contains 563 programming, 71 markup, 184 data, and 18 prose entrie
 | Recorded coverage | Count |
 | --- | ---: |
 | Canonical entries with an artifact or draft | 836 / 836 |
-| Main samples with verified syntax | 831 / 836 |
-| Main samples with verified behavior | 830 / 836 |
+| Main samples with verified syntax | 776 / 836 |
+| Main samples with verified behavior | 773 / 836 |
 | Language and extension pairs with a file | 1749 / 1749 |
 | Dex names reported in GitHub language statistics ([observation](tracking/GITHUB_CURRENT.md), 2026-12-13) | 578 / 578 |
 
-Five main entries still need syntax verification, and six need semantic verification. An entry can appear in both tables when both stages remain incomplete.
+60 main entries still need syntax verification and 63 need behavior verification. The tables below list the six with open help requests; an entry can appear in both. The other 57 were reopened on 2026-12-18 because their only recorded run used an unofficial implementation: the [toolchain audit](tracking/AUDIT_20261218_OFFICIAL_TOOLCHAINS.md) lists each one with the official toolchain it needs.
 
-### Syntax verification pending (5)
+### Syntax verification pending, help requested (5)
 
 | Entry | Check needed | Blocker |
 | --- | --- | --- |
@@ -34,7 +34,7 @@ Five main entries still need syntax verification, and six need semantic verifica
 | #330 [Jai](examples/%23330%20Jai/README.md) | Compile `hello.jai` with Thekla's official Jai compiler. | The official compiler is a closed beta. Only an unofficial Jacket 0.46.1 run is recorded, kept as reference evidence. |
 | #683 [Stata](examples/%23683%20Stata/README.md) | Run `hello.do` in StataCorp Stata. | Stata is proprietary and no license is available. Only an unofficial OpenStat 0.1.0 run is recorded, kept as reference evidence. |
 
-### Semantic verification pending (6)
+### Semantic verification pending, help requested (6)
 
 | Entry | Behavior to confirm | Blocker |
 | --- | --- | --- |
@@ -60,7 +60,7 @@ Checked on 2026-12-17. Each route uses the official or reference toolchain; none
 
 Every one of the 1749 language and extension pairs now has a file. Three of them are genuine third-party files used because the original tool cannot be obtained: VB6 `.Dsr`, and REALbasic `.rbres` and `.rbuistate`. Wolfram `.nbp` is a minimal, unsigned Hello World notebook, because a signed Player notebook can no longer be produced. Each variant folder documents the source and license.
 
-Policy change on **2026-12-17**: only a language's official or reference toolchain counts as verification. Jai, Stata and Clarion syntax were reopened as pending because their only recorded runs used independent, unofficial implementations (Jacket 0.46.1, OpenStat 0.1.0 and Clarion2Java 1.5). Those runs stay in the evidence logs as reference. Latest verification batch: **2026-12-15**. NetLinx behavior still needs a controller. The corpus now has 831 main examples with verified syntax and 830 with verified behavior. See the [Jai reference run](tracking/VERIFICATION_20261215_JAI.md), the [Stata reference run](tracking/VERIFICATION_20261215_STATA_OPENSTAT.md), the [Clarion reference run](tracking/VERIFICATION_20261215_CLARION.md), the [NetLinx check](tracking/VERIFICATION_20261213_NETLINX.md), and the [546-example checkpoint](tracking/VERIFICATION_20261105_TARGET546.md).
+Policy change on **2026-12-17**: only a language's official or reference toolchain counts as verification. Jai, Stata and Clarion syntax were reopened as pending because their only recorded runs used independent, unofficial implementations (Jacket 0.46.1, OpenStat 0.1.0 and Clarion2Java 1.5). Those runs stay in the evidence logs as reference. On 2026-12-18 an [audit of every recorded toolchain](tracking/AUDIT_20261218_OFFICIAL_TOOLCHAINS.md) applied the same rule to 57 more entries: 55 are pending again, and Kusto and Eagle keep syntax checked with Microsoft's Kusto parser and the vendor EAGLE DTD but need behavior from the official tools. PLSQL now points to its Oracle AI Database 26ai Free run. Latest verification batch: **2026-12-15**. NetLinx behavior still needs a controller. The corpus now has 776 main examples with verified syntax and 773 with verified behavior. See the [Jai reference run](tracking/VERIFICATION_20261215_JAI.md), the [Stata reference run](tracking/VERIFICATION_20261215_STATA_OPENSTAT.md), the [Clarion reference run](tracking/VERIFICATION_20261215_CLARION.md), the [NetLinx check](tracking/VERIFICATION_20261213_NETLINX.md), and the [546-example checkpoint](tracking/VERIFICATION_20261105_TARGET546.md).
 
 The [Verse example](examples/%23750%20Verse/README.md), previously closed by documentary evidence, now has a direct UEFN and Fortnite run. The [progress tracker](tracking/progress.json) records the resolved total.
 

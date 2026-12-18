@@ -25,7 +25,7 @@
       "example": {
         "semantic_goal": "Stampare esattamente Hello, World! sulla console OneScript, dialetto BSL compatibile con 1C.",
         "validation_mode": "interpret",
-        "toolchain": "OneScript 2.2.0 portable Windows x64; compatible BSL dialect",
+        "toolchain": "The 1C:Enterprise 8 platform (official toolchain, not yet run); OneScript 2.2.0 was run as an unofficial reference only",
         "files": [
           "examples/#001 1C Enterprise/hello.os",
           "examples/#001 1C Enterprise/README.md",
@@ -33,7 +33,7 @@
           "examples/#001 1C Enterprise/variants/ext-bsl-2e62736c/README.md"
         ],
         "build_command": null,
-        "run_or_check_command": "oscript -check hello.os; oscript hello.os",
+        "run_or_check_command": "Check the unchanged sample with the 1C:Enterprise 8 platform and confirm the expected result.",
         "expected_result": "Syntax check: exit 0, No errors.; run: exit 0, exactly Hello, World! followed by newline",
         "sources": [
           "https://www.oscript.io/",
@@ -45,14 +45,16 @@
         "implementation_status": "created",
         "existence_verified": true,
         "artifact_created": true,
-        "syntax_verified": true,
-        "semantic_verified": true,
-        "verification_status": "verified",
+        "syntax_verified": false,
+        "semantic_verified": false,
+        "verification_status": "blocked",
         "verification_platform": "Windows x64",
         "verification_timestamp_utc": "2026-10-08T09:31:16.374149+00:00",
         "verification_log": "examples/#001 1C Enterprise/verification/onescript.json",
-        "blockers": [],
-        "notes": "Executed in OneScript 2.2.0, not the proprietary 1C:Enterprise platform. Scope explicitly recorded in README and log.",
+        "blockers": [
+          "The 1C:Enterprise 8 platform not run. The recorded OneScript 2.2.0 run used an independent, unofficial implementation and is kept as reference evidence only."
+        ],
+        "notes": "Reopened as pending on 2026-12-18 by the toolchain audit. Corpus policy counts only a language's official or reference toolchain as verification. The OneScript 2.2.0 run stays in the evidence log as reference but is not counted. The 1C:Enterprise 8 platform remains untested.",
         "verified_artifact_sha256": {
           "examples/#001 1C Enterprise/hello.os": "f3053f60f7efff41871593a995c39b6eff624af2df2a1858c071b90aff39dc5e"
         }
@@ -78,14 +80,14 @@
       "example": {
         "semantic_goal": "Memorizzare Hello, e World! in due celle di una tabella 2DA V1.0; lettura e concatenazione producono Hello, World!.",
         "validation_mode": "parse_table",
-        "toolchain": "GemRB 0.9.2 native 2DAImporter",
+        "toolchain": "The Infinity Engine of the original BioWare games (official toolchain, not yet run); GemRB 0.9.2, an open-source engine reimplementation was run as an unofficial reference only",
         "files": [
           "examples/#002 2-Dimensional Array/hello.2da",
           "examples/#002 2-Dimensional Array/README.md",
           "examples/#002 2-Dimensional Array/verification/native_20261118_wave736_main.json"
         ],
         "build_command": null,
-        "run_or_check_command": "g++ check.cpp <2DAImporter.cpp> <libgemrb_core.so> -o check; ./check",
+        "run_or_check_command": "Check the unchanged sample with the Infinity Engine of the original BioWare games and confirm the expected result.",
         "expected_result": "2DA imports successfully: one row, two columns; GREETING=Hello, and TARGET=World!; combined greeting assertion passes",
         "sources": [
           "https://gibberlings3.github.io/iesdp/file_formats/ie_formats/2da.htm",
@@ -98,14 +100,16 @@
         "implementation_status": "created",
         "existence_verified": true,
         "artifact_created": true,
-        "syntax_verified": true,
-        "semantic_verified": true,
-        "verification_status": "verified",
+        "syntax_verified": false,
+        "semantic_verified": false,
+        "verification_status": "blocked",
         "verification_platform": "Linux-6.6.87.2-microsoft-standard-WSL2-x86_64-with-glibc2.39",
         "verification_timestamp_utc": "2026-11-18T20:11:37.884685+00:00",
         "verification_log": "examples/#002 2-Dimensional Array/verification/native_20261118_wave736_main.json",
-        "blockers": [],
-        "notes": "The official Infinity Engine importer loaded the exact V1.0 file. The actual table exposed the two intended columns, and the values combined to the full greeting.",
+        "blockers": [
+          "The Infinity Engine of the original BioWare games not run. The recorded GemRB 0.9.2, an open-source engine reimplementation run used an independent, unofficial implementation and is kept as reference evidence only."
+        ],
+        "notes": "Reopened as pending on 2026-12-18 by the toolchain audit. Corpus policy counts only a language's official or reference toolchain as verification. The GemRB 0.9.2, an open-source engine reimplementation run stays in the evidence log as reference but is not counted. The Infinity Engine of the original BioWare games remains untested.",
         "verified_artifact_sha256": {
           "examples/#002 2-Dimensional Array/hello.2da": "3e324d7019799d42f71815693d83c40414dbfd4e8fa5c86500fd01ae6a241a75"
         }
@@ -184,15 +188,15 @@
       "example": {
         "semantic_goal": "Produrre una riga Hello, World! nella lista di output di un report ABAP classico.",
         "validation_mode": "static_analyze_then_run",
-        "toolchain": "abaplint runtime 2.14.33",
+        "toolchain": "The SAP ABAP Platform (official toolchain, not yet run); the abaplint runtime 2.14.33 was run as an unofficial reference only",
         "files": [
           "examples/#004 ABAP/zhello_world.prog.abap",
           "examples/#004 ABAP/abaplint.json",
           "examples/#004 ABAP/README.md",
           "examples/#004 ABAP/verification/native_20261118_main.json"
         ],
-        "build_command": "SAP ABAP Editor: syntax check and Activate report ZHELLO_WORLD",
-        "run_or_check_command": "abap_transpile abap_transpile.json; node execute.mjs",
+        "build_command": null,
+        "run_or_check_command": "Check the unchanged sample with the SAP ABAP Platform and confirm the expected result.",
         "expected_result": "Static check exit 0 with [] issues; after SAP activation and execution, the list contains Hello, World!",
         "sources": [
           "https://help.sap.com/docs/SAP_NETWEAVER_701/6da3d9466c4b1014a5a2e370bd8c5dc8/4a49ea1bea8b1c46e10000000a42189c.html",
@@ -204,14 +208,16 @@
         "implementation_status": "created",
         "existence_verified": true,
         "artifact_created": true,
-        "syntax_verified": true,
-        "semantic_verified": true,
-        "verification_status": "verified",
+        "syntax_verified": false,
+        "semantic_verified": false,
+        "verification_status": "blocked",
         "verification_platform": "Linux-6.6.87.2-microsoft-standard-WSL2-x86_64-with-glibc2.39",
         "verification_timestamp_utc": "2026-11-18T17:16:35.834135+00:00",
         "verification_log": "examples/#004 ABAP/verification/native_20261118_main.json",
-        "blockers": [],
-        "notes": "The compatible ABAP runtime executed the code generated from the exact original report and returned its WRITE output.",
+        "blockers": [
+          "The SAP ABAP Platform not run. The recorded the abaplint runtime 2.14.33 run used an independent, unofficial implementation and is kept as reference evidence only."
+        ],
+        "notes": "Reopened as pending on 2026-12-18 by the toolchain audit. Corpus policy counts only a language's official or reference toolchain as verification. The the abaplint runtime 2.14.33 run stays in the evidence log as reference but is not counted. The SAP ABAP Platform remains untested.",
         "verified_artifact_sha256": {
           "examples/#004 ABAP/zhello_world.prog.abap": "6756f9863485fa7bfcce375a89fc4371742cf42aca08dcf5128a804cc3f27554"
         }
@@ -237,15 +243,15 @@
       "example": {
         "semantic_goal": "Definire una CDS view entity che espone Hello, World! come Greeting per ciascun cliente della tabella SAP T000.",
         "validation_mode": "parse_then_activate_query",
-        "toolchain": "abaplint/transpiler 2.14.34 with abaplint/core 2.120.105 plus local string projection support and Node SQLite",
+        "toolchain": "The SAP ABAP Platform (official toolchain, not yet run); the abaplint transpiler 2.14.34 with SQLite was run as an unofficial reference only",
         "files": [
           "examples/#005 ABAP CDS/zi_hello_world.ddls.asddls",
           "examples/#005 ABAP CDS/abaplint.json",
           "examples/#005 ABAP CDS/README.md",
           "examples/#005 ABAP CDS/verification/native_20261119_wave800_main.json"
         ],
-        "build_command": "ADT: Activate (Ctrl+F3) Data Definition ZI_HELLO_WORLD in SAP ABAP Platform",
-        "run_or_check_command": "node literal-projection.cjs && node execute-cds.cjs zi_hello_world.ddls.asddls",
+        "build_command": null,
+        "run_or_check_command": "Check the unchanged sample with the SAP ABAP Platform and confirm the expected result.",
         "expected_result": "DDL parsing exit 0 with [] issues; SAP data preview contains Client and Greeting, every Greeting value equal to Hello, World!",
         "sources": [
           "https://help.sap.com/doc/abapdocu_latest_index_htm/latest/en-US/abencds_v2_views.htm",
@@ -257,14 +263,16 @@
         "implementation_status": "created",
         "existence_verified": true,
         "artifact_created": true,
-        "syntax_verified": true,
-        "semantic_verified": true,
-        "verification_status": "verified",
+        "syntax_verified": false,
+        "semantic_verified": false,
+        "verification_status": "blocked",
         "verification_platform": "Linux-6.6.87.2-microsoft-standard-WSL2-x86_64-with-glibc2.39",
         "verification_timestamp_utc": "2026-11-19T12:16:05.611897+00:00",
         "verification_log": "examples/#005 ABAP CDS/verification/native_20261119_wave800_main.json",
-        "blockers": [],
-        "notes": "The abaplint parser and relational transpiler translated the original CDS to SQLite. A small adapter routes projected string literals through the transpiler’s existing SQL literal emitter. Querying the generated view after creating and populating its declared client table produced the expected client and greeting.",
+        "blockers": [
+          "The SAP ABAP Platform not run. The recorded the abaplint transpiler 2.14.34 with SQLite run used an independent, unofficial implementation and is kept as reference evidence only."
+        ],
+        "notes": "Reopened as pending on 2026-12-18 by the toolchain audit. Corpus policy counts only a language's official or reference toolchain as verification. The the abaplint transpiler 2.14.34 with SQLite run stays in the evidence log as reference but is not counted. The SAP ABAP Platform remains untested.",
         "verified_artifact_sha256": {
           "examples/#005 ABAP CDS/zi_hello_world.ddls.asddls": "f5b00f836607d70badcaf1a90590839aedacc9bd88725c082696fd4a8134fe37"
         }
@@ -737,7 +745,7 @@
       "example": {
         "semantic_goal": "Stampare Hello, World! seguito da un ritorno a capo usando quad output APL.",
         "validation_mode": "interpret_and_stdout_compare",
-        "toolchain": "dzaima/APL source commit 5eb0a4205e27afa6122096a25008474eec562dc0; OpenJDK 21.0.12; Python stdout checker",
+        "toolchain": "Dyalog APL or GNU APL (official toolchain, not yet run); dzaima/APL was run as an unofficial reference only",
         "files": [
           "examples/#014 APL/hello.apl",
           "examples/#014 APL/README.md",
@@ -746,8 +754,8 @@
           "examples/#014 APL/variants/ext-dyalog-2e6479616c6f67/hello.dyalog",
           "examples/#014 APL/variants/ext-dyalog-2e6479616c6f67/README.md"
         ],
-        "build_command": "Compilare upstream dzaima/APL con javac e jar, secondo README.md.",
-        "run_or_check_command": "python verify.py --jar .tools/APL.jar",
+        "build_command": null,
+        "run_or_check_command": "Check the unchanged sample with Dyalog APL or GNU APL and confirm the expected result.",
         "expected_result": "Exit 0; stderr vuoto; stdout esattamente Hello, World! e un terminatore LF/CRLF (CRLF osservato su Windows) nel dialetto dzaima/APL.",
         "sources": [
           "https://github.com/dzaima/APL",
@@ -759,14 +767,16 @@
         "implementation_status": "created",
         "existence_verified": true,
         "artifact_created": true,
-        "syntax_verified": true,
-        "semantic_verified": true,
-        "verification_status": "verified",
+        "syntax_verified": false,
+        "semantic_verified": false,
+        "verification_status": "blocked",
         "verification_platform": "Windows x64",
         "verification_timestamp_utc": "2026-10-08T09:33:59+00:00",
         "verification_log": "examples/#014 APL/verification.log",
-        "blockers": [],
-        "notes": "Toolchain autentica eseguita: dettagli e provenienza nel log; semantica verificata soltanto entro il goal dichiarato.",
+        "blockers": [
+          "Dyalog APL or GNU APL not run. The recorded dzaima/APL run used an independent, unofficial implementation and is kept as reference evidence only."
+        ],
+        "notes": "Reopened as pending on 2026-12-18 by the toolchain audit. Corpus policy counts only a language's official or reference toolchain as verification. The dzaima/APL run stays in the evidence log as reference but is not counted. Dyalog APL or GNU APL remains untested.",
         "verified_artifact_sha256": {
           "examples/#014 APL/hello.apl": "ac5377c47c3a15e492c6c82b887068bd02d58abfc40f5722ef43c7913024c355",
           "examples/#014 APL/verify.py": "c7da083760fa1e50de825772f2c7925ba3cd3843301166425be2c0cac59ce36e"
@@ -1573,7 +1583,7 @@
       "example": {
         "semantic_goal": "Preparare documenti ASCII Altium con testo del saluto e progetto/OutJob collegati.",
         "validation_mode": "ascii_altium_model_parse_pending_native_reopen",
-        "toolchain": "altiumts 0.0.95 compatible PCB and schematic renderer",
+        "toolchain": "Altium Designer (official toolchain, not yet run); altiumts was run as an unofficial reference only",
         "files": [
           "examples/#028 Altium Designer/Hello.OutJob",
           "examples/#028 Altium Designer/Hello.PcbDoc",
@@ -1585,7 +1595,7 @@
           "examples/#028 Altium Designer/verification/native_20261118_wave736_main.json"
         ],
         "build_command": null,
-        "run_or_check_command": "node draw.mjs with the pinned npm altiumts release",
+        "run_or_check_command": "Check the unchanged sample with Altium Designer and confirm the expected result.",
         "expected_result": "Parser accetta i documenti e conserva il saluto; Altium mostra il testo nel PCB e nello schematico.",
         "sources": [
           "https://github.com/tscircuit/altiumts",
@@ -1596,14 +1606,16 @@
         "implementation_status": "created",
         "existence_verified": true,
         "artifact_created": true,
-        "syntax_verified": true,
-        "semantic_verified": true,
-        "verification_status": "verified",
+        "syntax_verified": false,
+        "semantic_verified": false,
+        "verification_status": "blocked",
         "verification_platform": "Linux-6.6.87.2-microsoft-standard-WSL2-x86_64-with-glibc2.39",
         "verification_timestamp_utc": "2026-11-18T21:28:51.080835+00:00",
         "verification_log": "examples/#028 Altium Designer/verification/native_20261118_wave736_main.json",
-        "blockers": [],
-        "notes": "The published compatible renderer opened the unchanged original PCB and schematic and drew their greeting. Both generated SVG documents contain the exact label.",
+        "blockers": [
+          "Altium Designer not run. The recorded altiumts run used an independent, unofficial implementation and is kept as reference evidence only."
+        ],
+        "notes": "Reopened as pending on 2026-12-18 by the toolchain audit. Corpus policy counts only a language's official or reference toolchain as verification. The altiumts run stays in the evidence log as reference but is not counted. Altium Designer remains untested.",
         "verified_artifact_sha256": {
           "examples/#028 Altium Designer/Hello.OutJob": "073a71e06894c0e60568c912f3c1326eb7c897ec1323ee93d047340d2600adf8",
           "examples/#028 Altium Designer/Hello.PcbDoc": "89e140edbd8af9d6d2fcf2ab478b32002172a2a3eff037b4bfc30758da3a2aaf",
@@ -1920,7 +1932,7 @@
       "example": {
         "semantic_goal": "Costruire Hello, World!, controllarla con System.assertEquals e registrarla con System.debug in un blocco Apex anonimo.",
         "validation_mode": "parse_anonymous_apex_then_org_execution",
-        "toolchain": "epex Apex compatible interpreter",
+        "toolchain": "A Salesforce org (Execute Anonymous) (official toolchain, not yet run); the epex interpreter was run as an unofficial reference only",
         "files": [
           "examples/#034 Apex/hello.apex",
           "examples/#034 Apex/check.cjs",
@@ -1934,7 +1946,7 @@
           "examples/#034 Apex/verification/native_20261118_wave736_main.json"
         ],
         "build_command": null,
-        "run_or_check_command": "epex run hello.apex",
+        "run_or_check_command": "Check the unchanged sample with a Salesforce org (Execute Anonymous) and confirm the expected result.",
         "expected_result": "Controllo locale: zero errori lexer/parser, exit 0. Su Salesforce: assertEquals passa e log USER_DEBUG contiene Hello, World!.",
         "sources": [
           "https://github.com/apex-dev-tools/apex-parser",
@@ -1945,14 +1957,16 @@
         "implementation_status": "created",
         "existence_verified": true,
         "artifact_created": true,
-        "syntax_verified": true,
-        "semantic_verified": true,
-        "verification_status": "verified",
+        "syntax_verified": false,
+        "semantic_verified": false,
+        "verification_status": "blocked",
         "verification_platform": "Linux-6.6.87.2-microsoft-standard-WSL2-x86_64-with-glibc2.39",
         "verification_timestamp_utc": "2026-11-18T20:54:02.480333+00:00",
         "verification_log": "examples/#034 Apex/verification/native_20261118_wave736_main.json",
-        "blockers": [],
-        "notes": "The compatible interpreter ran the exact anonymous Apex statements directly as anonymous Apex. System.assertEquals passed and the runtime executed the original System.debug call with the exact greeting.",
+        "blockers": [
+          "A Salesforce org (Execute Anonymous) not run. The recorded the epex interpreter run used an independent, unofficial implementation and is kept as reference evidence only."
+        ],
+        "notes": "Reopened as pending on 2026-12-18 by the toolchain audit. Corpus policy counts only a language's official or reference toolchain as verification. The the epex interpreter run stays in the evidence log as reference but is not counted. A Salesforce org (Execute Anonymous) remains untested.",
         "verified_artifact_sha256": {
           "examples/#034 Apex/hello.apex": "0b001cd82c6fc2307a9b5f480e488017e270e610b084ddd19109ecb27debb15d",
           "examples/#034 Apex/check.cjs": "2ac6efbb6779c049733104629f5e13e520cdab874718436260c66b217434a2bf",
@@ -4404,13 +4418,13 @@
       "example": {
         "semantic_goal": "Eseguire sub main e stampare Hello, World! nel linguaggio BrightScript.",
         "validation_mode": "native_interpreter_run",
-        "toolchain": "brs 0.45.0, interprete BrightScript originale della community; Node.js 22.20.0",
+        "toolchain": "A Roku device (official toolchain, not yet run); the brs 0.45.0 community interpreter was run as an unofficial reference only",
         "files": [
           "examples/#079 Brightscript/README.md",
           "examples/#079 Brightscript/hello.brs"
         ],
         "build_command": null,
-        "run_or_check_command": "brs hello.brs",
+        "run_or_check_command": "Check the unchanged sample with a Roku device and confirm the expected result.",
         "expected_result": "stdout esatto Hello, World! seguito da newline; exit 0.",
         "sources": [
           "https://github.com/sjbarag/brs",
@@ -4421,14 +4435,16 @@
         "implementation_status": "created",
         "existence_verified": true,
         "artifact_created": true,
-        "syntax_verified": true,
-        "semantic_verified": true,
-        "verification_status": "verified",
+        "syntax_verified": false,
+        "semantic_verified": false,
+        "verification_status": "blocked",
         "verification_platform": "Windows x64",
         "verification_timestamp_utc": "2026-10-08T11:32:57.472660+00:00",
         "verification_log": "examples/#079 Brightscript/verification/toolchain.json",
-        "blockers": [],
-        "notes": "La voce canonica Linguist è Brightscript. Il codice usa il linguaggio Roku BrightScript; la prova effettiva avviene tramite brs in Node, senza hardware o API di un dispositivo Roku.",
+        "blockers": [
+          "A Roku device not run. The recorded the brs 0.45.0 community interpreter run used an independent, unofficial implementation and is kept as reference evidence only."
+        ],
+        "notes": "Reopened as pending on 2026-12-18 by the toolchain audit. Corpus policy counts only a language's official or reference toolchain as verification. The the brs 0.45.0 community interpreter run stays in the evidence log as reference but is not counted. A Roku device remains untested.",
         "verified_artifact_sha256": {
           "examples/#079 Brightscript/hello.brs": "3e6b2cad760cfb32176e4f8e46e0a53708e682c6e3b59547c65d50ece06b512c"
         }
@@ -7541,7 +7557,7 @@
       "example": {
         "semantic_goal": "Servire un template ColdFusion .cfm che concatena le parti del saluto dentro cfoutput.",
         "validation_mode": "native_cfml_http_template",
-        "toolchain": "Lucee Express 6.2.9.4",
+        "toolchain": "Adobe ColdFusion (official toolchain, not yet run); Lucee Express 6.2.9.4 was run as an unofficial reference only",
         "files": [
           "examples/#131 ColdFusion/hello.cfm",
           "examples/#131 ColdFusion/README.md",
@@ -7551,7 +7567,7 @@
           "examples/#131 ColdFusion/verification/native_20261118_main.json"
         ],
         "build_command": null,
-        "run_or_check_command": "Run the official Lucee Express server on a private loopback port; fetch /hello.cfm",
+        "run_or_check_command": "Check the unchanged sample with Adobe ColdFusion and confirm the expected result.",
         "expected_result": "HTTP 200; risposta text/plain contenente Hello, World!, senza debug output.",
         "sources": [
           "https://docs.lucee.org/reference/tags/output.html",
@@ -7563,14 +7579,16 @@
         "implementation_status": "created",
         "existence_verified": true,
         "artifact_created": true,
-        "syntax_verified": true,
-        "semantic_verified": true,
-        "verification_status": "verified",
+        "syntax_verified": false,
+        "semantic_verified": false,
+        "verification_status": "blocked",
         "verification_platform": "Linux-6.6.87.2-microsoft-standard-WSL2-x86_64-with-glibc2.39",
         "verification_timestamp_utc": "2026-11-18T17:19:10.430261+00:00",
         "verification_log": "examples/#131 ColdFusion/verification/native_20261118_main.json",
-        "blockers": [],
-        "notes": "The official Lucee Express HTTP server evaluated the unchanged template and returned the exact greeting as a plain-text response.",
+        "blockers": [
+          "Adobe ColdFusion not run. The recorded Lucee Express 6.2.9.4 run used an independent, unofficial implementation and is kept as reference evidence only."
+        ],
+        "notes": "Reopened as pending on 2026-12-18 by the toolchain audit. Corpus policy counts only a language's official or reference toolchain as verification. The Lucee Express 6.2.9.4 run stays in the evidence log as reference but is not counted. Adobe ColdFusion remains untested.",
         "verified_artifact_sha256": {
           "examples/#131 ColdFusion/hello.cfm": "6f98ea9131bf6973615588aee654979c91e7fac3151e0d3fb64dbda924763fa4"
         }
@@ -7598,7 +7616,7 @@
       "example": {
         "semantic_goal": "Definire il componente CFML Greeting e chiamare hello() dal template di controllo, verificando anche un destinatario diverso.",
         "validation_mode": "native_cfc_invoke_http",
-        "toolchain": "Lucee Express 6.2.9.4",
+        "toolchain": "Adobe ColdFusion (official toolchain, not yet run); Lucee Express 6.2.9.4 was run as an unofficial reference only",
         "files": [
           "examples/#132 ColdFusion CFC/check.cfm",
           "examples/#132 ColdFusion CFC/Greeting.cfc",
@@ -7607,7 +7625,7 @@
           "examples/#132 ColdFusion CFC/verification/native_20261118_main.json"
         ],
         "build_command": null,
-        "run_or_check_command": "Run the official Lucee Express server on a private loopback port; fetch /check.cfm",
+        "run_or_check_command": "Check the unchanged sample with Adobe ColdFusion and confirm the expected result.",
         "expected_result": "Componente caricato; hello() restituisce Hello, World!; hello(\"Reader\") restituisce Hello, Reader!; risposta HTTP con il saluto.",
         "sources": [
           "https://docs.lucee.org/reference/tags/component.html",
@@ -7619,14 +7637,16 @@
         "implementation_status": "created",
         "existence_verified": true,
         "artifact_created": true,
-        "syntax_verified": true,
-        "semantic_verified": true,
-        "verification_status": "verified",
+        "syntax_verified": false,
+        "semantic_verified": false,
+        "verification_status": "blocked",
         "verification_platform": "Linux-6.6.87.2-microsoft-standard-WSL2-x86_64-with-glibc2.39",
         "verification_timestamp_utc": "2026-11-18T17:19:10.429993+00:00",
         "verification_log": "examples/#132 ColdFusion CFC/verification/native_20261118_main.json",
-        "blockers": [],
-        "notes": "The official Lucee Express runtime loaded the unchanged CFC from its original harness and both original assertions passed. The real HTTP response contained the exact greeting.",
+        "blockers": [
+          "Adobe ColdFusion not run. The recorded Lucee Express 6.2.9.4 run used an independent, unofficial implementation and is kept as reference evidence only."
+        ],
+        "notes": "Reopened as pending on 2026-12-18 by the toolchain audit. Corpus policy counts only a language's official or reference toolchain as verification. The Lucee Express 6.2.9.4 run stays in the evidence log as reference but is not counted. Adobe ColdFusion remains untested.",
         "verified_artifact_sha256": {
           "examples/#132 ColdFusion CFC/check.cfm": "9f63ac9dfdde739683797275b6e55b20f0dd41ccc5cc800696547e83d793e443",
           "examples/#132 ColdFusion CFC/Greeting.cfc": "57ad810f215e86995ae7917ff5d9d075f1ba8ca345db450684687d3fd858342e"
@@ -8846,14 +8866,14 @@
       "example": {
         "semantic_goal": "Eseguire una procedura OpenVMS DCL che concatena e scrive Hello, World!.",
         "validation_mode": "native_openvms_command_procedure",
-        "toolchain": "OpenVMX V0.7-15, native DCL binary (Linux x86-64)",
+        "toolchain": "OpenVMS (official toolchain, not yet run); the OpenVMX V0.7-15 clone was run as an unofficial reference only",
         "files": [
           "examples/#154 DIGITAL Command Language/README.md",
           "examples/#154 DIGITAL Command Language/hello.com",
           "examples/#154 DIGITAL Command Language/verification/native_20261122_wave800_main.json"
         ],
         "build_command": null,
-        "run_or_check_command": "DCL.EXE < hello.com",
+        "run_or_check_command": "Check the unchanged sample with OpenVMS and confirm the expected result.",
         "expected_result": "SYS$OUTPUT contiene Hello, World! e newline; EXIT 1 è lo status di successo OpenVMS.",
         "sources": [
           "https://docs.vmssoftware.com/vsi-openvms-dcl-dictionary-a-m/",
@@ -8864,14 +8884,16 @@
         "implementation_status": "created",
         "existence_verified": true,
         "artifact_created": true,
-        "syntax_verified": true,
-        "semantic_verified": true,
-        "verification_status": "verified",
+        "syntax_verified": false,
+        "semantic_verified": false,
+        "verification_status": "blocked",
         "verification_platform": "Linux-6.6.87.2-microsoft-standard-WSL2-x86_64-with-glibc2.39",
         "verification_timestamp_utc": "2026-11-22T17:16:50.126471+00:00",
         "verification_log": "examples/#154 DIGITAL Command Language/verification/native_20261122_wave800_main.json",
-        "blockers": [],
-        "notes": "The OpenVMX DCL interpreter, built from the pinned upstream source, executed the original command procedure through standard input. The assignment concatenated the two strings, WRITE SYS$OUTPUT printed exactly `Hello, World!`, and the process returned the DCL success status 1 specified by EXIT 1.",
+        "blockers": [
+          "OpenVMS not run. The recorded the OpenVMX V0.7-15 clone run used an independent, unofficial implementation and is kept as reference evidence only."
+        ],
+        "notes": "Reopened as pending on 2026-12-18 by the toolchain audit. Corpus policy counts only a language's official or reference toolchain as verification. The the OpenVMX V0.7-15 clone run stays in the evidence log as reference but is not counted. OpenVMS remains untested.",
         "verified_artifact_sha256": {
           "examples/#154 DIGITAL Command Language/hello.com": "bda24ec6acbf86603985fd87a9f573d6aec81e151af20997828dbd3d951093e6"
         }
@@ -10305,7 +10327,7 @@
       "example": {
         "semantic_goal": "Aprire uno schematico EAGLE originale minimo con testo Hello, World! sul layer Info 97.",
         "validation_mode": "vendor_eagle_dtd_then_native_cad_open",
-        "toolchain": "eagle-viewer 1.0.0 standalone EAGLE CAD parser and vector renderer",
+        "toolchain": "Syntax: the vendor EAGLE 7.7.0 DTD (official). Behavior: Autodesk EAGLE (official, not yet run); eagle-viewer 1.0.0 was run as an unofficial reference only",
         "files": [
           "examples/#180 Eagle/README.md",
           "examples/#180 Eagle/hello.sch",
@@ -10317,7 +10339,7 @@
           "examples/#180 Eagle/verification/native_20261119_wave756_main.json"
         ],
         "build_command": null,
-        "run_or_check_command": "eagle-viewer --sch hello.sch --json-only --no-open > design.json && python3 export_schematic.py <viewer source>",
+        "run_or_check_command": "Behavior: check the unchanged sample with Autodesk EAGLE and confirm the expected result. Syntax: see the recorded the vendor EAGLE 7.7.0 DTD check.",
         "expected_result": "DTD valida lo schematico; nella CAD il testo appare sul layer Info.",
         "sources": [
           "https://help.autodesk.com/cloudhelp/ENU/Fusion-ECAD/files/ECD-ULP-OBJECT-TYPES.htm",
@@ -10330,13 +10352,15 @@
         "existence_verified": true,
         "artifact_created": true,
         "syntax_verified": true,
-        "semantic_verified": true,
-        "verification_status": "verified",
-        "verification_platform": "Linux-6.6.87.2-microsoft-standard-WSL2-x86_64-with-glibc2.39",
-        "verification_timestamp_utc": "2026-11-18T23:18:26.000981+00:00",
-        "verification_log": "examples/#180 Eagle/verification/native_20261119_wave756_main.json",
-        "blockers": [],
-        "notes": "The compatible Eagle viewer parsed the untouched schematic and its native vector renderer exported the Info-layer text geometry as SVG. The rendered SVG text contains the exact greeting.",
+        "semantic_verified": false,
+        "verification_status": "syntax_only",
+        "verification_platform": "Windows x64",
+        "verification_timestamp_utc": "2026-10-08T12:01:47.817528+00:00",
+        "verification_log": "examples/#180 Eagle/verification/result.json",
+        "blockers": [
+          "Autodesk EAGLE not run for behavior. The recorded eagle-viewer 1.0.0 run used an independent, unofficial implementation and is kept as reference evidence only."
+        ],
+        "notes": "Behavior reopened as pending on 2026-12-18 by the toolchain audit. Corpus policy counts only a language's official or reference toolchain as verification. Syntax stays verified by the vendor EAGLE 7.7.0 DTD. The eagle-viewer 1.0.0 behavior run stays in the evidence log as reference but is not counted.",
         "verified_artifact_sha256": {
           "examples/#180 Eagle/hello.sch": "254292f02f3d9ed10e45ae37b82b23ee0c795fda7bf0cc7c6ef77c4f7c0ac333"
         }
@@ -13510,7 +13534,7 @@
       "example": {
         "semantic_goal": "Eseguire codice GML in un evento Create e mostrare Hello, World! nel log di GameMaker.",
         "validation_mode": "native_gamemaker_event_execution",
-        "toolchain": "OpenGMK native GML grammar and recorded small AST evaluator",
+        "toolchain": "GameMaker (official toolchain, not yet run); the OpenGMK grammar with a small evaluator was run as an unofficial reference only",
         "files": [
           "examples/#234 Game Maker Language/README.md",
           "examples/#234 Game Maker Language/hello.gml",
@@ -13518,7 +13542,7 @@
           "examples/#234 Game Maker Language/verification/native_20261119_wave800_main.json"
         ],
         "build_command": null,
-        "run_or_check_command": "cargo run --quiet (compiled OpenGMK grammar and recorded evaluator)",
+        "run_or_check_command": "Check the unchanged sample with GameMaker and confirm the expected result.",
         "expected_result": "Il debug log mostra Hello, World! una volta.",
         "sources": [
           "https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Debugging/show_debug_message.htm"
@@ -13528,14 +13552,16 @@
         "implementation_status": "created",
         "existence_verified": true,
         "artifact_created": true,
-        "syntax_verified": true,
-        "semantic_verified": true,
-        "verification_status": "verified",
+        "syntax_verified": false,
+        "semantic_verified": false,
+        "verification_status": "blocked",
         "verification_platform": "Linux-6.6.87.2-microsoft-standard-WSL2-x86_64-with-glibc2.39",
         "verification_timestamp_utc": "2026-11-19T14:02:01.376045+00:00",
         "verification_log": "examples/#234 Game Maker Language/verification/native_20261119_wave800_main.json",
-        "blockers": [],
-        "notes": "The compatible parser read the declaration and assignment as separate statements. The evaluator resolved the actual parsed variable and concatenation and captured the exact greeting from the parsed show_debug_message call.",
+        "blockers": [
+          "GameMaker not run. The recorded the OpenGMK grammar with a small evaluator run used an independent, unofficial implementation and is kept as reference evidence only."
+        ],
+        "notes": "Reopened as pending on 2026-12-18 by the toolchain audit. Corpus policy counts only a language's official or reference toolchain as verification. The the OpenGMK grammar with a small evaluator run stays in the evidence log as reference but is not counted. GameMaker remains untested.",
         "verified_artifact_sha256": {
           "examples/#234 Game Maker Language/hello.gml": "b3cef3b1f2c0354763ce58dba6dcdc25494566cb9507c65ab62975de9082f270"
         }
@@ -13671,14 +13697,14 @@
       "example": {
         "semantic_goal": "Eseguire il blocco MAIN Genero 4GL e visualizzare Hello, World!.",
         "validation_mode": "native_genero_4gl_compile_run",
-        "toolchain": "Aubit4GL Informix 4GL-compatible OCI toolchain",
+        "toolchain": "Four Js Genero (official toolchain, not yet run); Aubit4GL was run as an unofficial reference only",
         "files": [
           "examples/#237 Genero 4gl/README.md",
           "examples/#237 Genero 4gl/hello.4gl",
           "examples/#237 Genero 4gl/verification/native_20261118_wave736_main.json"
         ],
-        "build_command": "fglcomp hello.4gl",
-        "run_or_check_command": "4glpc hello.4gl -o hello; ./hello",
+        "build_command": null,
+        "run_or_check_command": "Check the unchanged sample with Four Js Genero and confirm the expected result.",
         "expected_result": "DISPLAY produce Hello, World! nel terminale.",
         "sources": [
           "https://4js.com/online_documentation/fjs-fgl-manual-html/fgl-topics/c_fgl_programs_019.html",
@@ -13689,14 +13715,16 @@
         "implementation_status": "created",
         "existence_verified": true,
         "artifact_created": true,
-        "syntax_verified": true,
-        "semantic_verified": true,
-        "verification_status": "verified",
+        "syntax_verified": false,
+        "semantic_verified": false,
+        "verification_status": "blocked",
         "verification_platform": "Linux-6.6.87.2-microsoft-standard-WSL2-x86_64-with-glibc2.39",
         "verification_timestamp_utc": "2026-11-18T20:21:05.623046+00:00",
         "verification_log": "examples/#237 Genero 4gl/verification/native_20261118_wave736_main.json",
-        "blockers": [],
-        "notes": "The genuine compatible 4GL compiler compiled the untouched original. The generated console program printed the exact greeting.",
+        "blockers": [
+          "Four Js Genero not run. The recorded Aubit4GL run used an independent, unofficial implementation and is kept as reference evidence only."
+        ],
+        "notes": "Reopened as pending on 2026-12-18 by the toolchain audit. Corpus policy counts only a language's official or reference toolchain as verification. The Aubit4GL run stays in the evidence log as reference but is not counted. Four Js Genero remains untested.",
         "verified_artifact_sha256": {
           "examples/#237 Genero 4gl/hello.4gl": "88ad75cb81963c3544ded420c4b2caedbc64c1714683d2b6d4099c8142640d75"
         }
@@ -13722,15 +13750,15 @@
       "example": {
         "semantic_goal": "Expose the exact greeting as visible text on the generated form, alongside the greeting_label field.",
         "validation_mode": "native_form_compilation",
-        "toolchain": "Aubit4GL native fcompile from the pinned Linux image for compatible form specifications",
+        "toolchain": "Four Js Genero (official toolchain, not yet run); Aubit4GL fcompile was run as an unofficial reference only",
         "files": [
           "examples/#238 Genero per/README.md",
           "examples/#238 Genero per/hello.per",
           "examples/#238 Genero per/verification/native_20261119_wave800_prior_attempt.json",
           "examples/#238 Genero per/verification/native_20261119_wave800_main.json"
         ],
-        "build_command": "fglform hello.per",
-        "run_or_check_command": "A4GL_PACKER=XML fcompile hello.per",
+        "build_command": null,
+        "run_or_check_command": "Check the unchanged sample with Four Js Genero and confirm the expected result.",
         "expected_result": "The compatible Aubit form compiler emits screen coordinates that read Hello, World! on a single line.",
         "sources": [
           "https://4js.com/techdocs/fjs-fgl-manual/fgl-topics/c_fgl_FormSpecFiles_LABEL.html",
@@ -13741,14 +13769,16 @@
         "implementation_status": "created",
         "existence_verified": true,
         "artifact_created": true,
-        "syntax_verified": true,
-        "semantic_verified": true,
-        "verification_status": "verified",
+        "syntax_verified": false,
+        "semantic_verified": false,
+        "verification_status": "blocked",
         "verification_platform": "Linux-6.6.87.2-microsoft-standard-WSL2-x86_64-with-glibc2.39",
         "verification_timestamp_utc": "2026-11-19T19:40:31.285545+00:00",
         "verification_log": "examples/#238 Genero per/verification/native_20261119_wave800_main.json",
-        "blockers": [],
-        "notes": "The compatible form compiler accepted the recorded legacy SCREEN specification. The static label positions in its compiled XML reconstruct the exact greeting, with no graphical front end.",
+        "blockers": [
+          "Four Js Genero not run. The recorded Aubit4GL fcompile run used an independent, unofficial implementation and is kept as reference evidence only."
+        ],
+        "notes": "Reopened as pending on 2026-12-18 by the toolchain audit. Corpus policy counts only a language's official or reference toolchain as verification. The Aubit4GL fcompile run stays in the evidence log as reference but is not counted. Four Js Genero remains untested.",
         "verified_artifact_sha256": {
           "examples/#238 Genero per/hello.per": "0544d711b137130ad08b95879ce6b0ca477f472251c605e568ef1933d4caed89"
         }
@@ -17160,14 +17190,14 @@
       "example": {
         "semantic_goal": "Caricare codice HolyC in TempleOS e stampare Hello, World! con Print.",
         "validation_mode": "native_templeos_holyc_jit_execution",
-        "toolchain": "Aiwnios 0.9.0 native HolyC compiler and console runtime",
+        "toolchain": "TempleOS (official toolchain, not yet run); Aiwnios 0.9.0 was run as an unofficial reference only",
         "files": [
           "examples/#296 HolyC/README.md",
           "examples/#296 HolyC/hello.hc",
           "examples/#296 HolyC/verification/native_20261119_wave756_main.json"
         ],
         "build_command": null,
-        "run_or_check_command": "aiwnios -b && aiwnios -c T:/HelloCorpus.HC (copy hello.hc to HelloCorpus.HC on the boot drive)",
+        "run_or_check_command": "Check the unchanged sample with TempleOS and confirm the expected result.",
         "expected_result": "Print emette Hello, World! seguito da newline.",
         "sources": [
           "https://raw.githubusercontent.com/cia-foundation/TempleOS/archive/Doc/HolyC.DD",
@@ -17178,14 +17208,16 @@
         "implementation_status": "created",
         "existence_verified": true,
         "artifact_created": true,
-        "syntax_verified": true,
-        "semantic_verified": true,
-        "verification_status": "verified",
+        "syntax_verified": false,
+        "semantic_verified": false,
+        "verification_status": "blocked",
         "verification_platform": "Linux-6.6.87.2-microsoft-standard-WSL2-x86_64-with-glibc2.39",
         "verification_timestamp_utc": "2026-11-18T23:08:22.475833+00:00",
         "verification_log": "examples/#296 HolyC/verification/native_20261119_wave756_main.json",
-        "blockers": [],
-        "notes": "The compatible compiler evaluated the unmodified HolyC source in the console runtime and printed the greeting.",
+        "blockers": [
+          "TempleOS not run. The recorded Aiwnios 0.9.0 run used an independent, unofficial implementation and is kept as reference evidence only."
+        ],
+        "notes": "Reopened as pending on 2026-12-18 by the toolchain audit. Corpus policy counts only a language's official or reference toolchain as verification. The Aiwnios 0.9.0 run stays in the evidence log as reference but is not counted. TempleOS remains untested.",
         "verified_artifact_sha256": {
           "examples/#296 HolyC/hello.hc": "490c3c2a25c75ea8441f71ae74beffcbdc20253a4aba7623fd69081dc5497ea6"
         }
@@ -17427,7 +17459,7 @@
       "example": {
         "semantic_goal": "Stampare Hello, World! con PRINT in una procedura IDL.",
         "validation_mode": "nv5_idl_compile_and_runtime",
-        "toolchain": "GDL - GNU Data Language, Version 1.0.4",
+        "toolchain": "NV5 IDL (official toolchain, not yet run); GDL 1.0.4 (GNU Data Language) was run as an unofficial reference only",
         "files": [
           "examples/#301 IDL/README.md",
           "examples/#301 IDL/hello.pro",
@@ -17436,7 +17468,7 @@
           "examples/#301 IDL/verification/native_20261118_main.json"
         ],
         "build_command": null,
-        "run_or_check_command": "gdl -quiet check.gdl (.compile hello.pro, hello, exit)",
+        "run_or_check_command": "Check the unchanged sample with NV5 IDL and confirm the expected result.",
         "expected_result": "Console IDL: Hello, World! più newline.",
         "sources": [
           "https://www.nv5geospatialsoftware.com/docs/PRINT.html",
@@ -17447,14 +17479,16 @@
         "implementation_status": "created",
         "existence_verified": true,
         "artifact_created": true,
-        "syntax_verified": true,
-        "semantic_verified": true,
-        "verification_status": "verified",
+        "syntax_verified": false,
+        "semantic_verified": false,
+        "verification_status": "blocked",
         "verification_platform": "Linux-6.6.87.2-microsoft-standard-WSL2-x86_64-with-glibc2.39",
         "verification_timestamp_utc": "2026-11-18T17:01:01.032460+00:00",
         "verification_log": "examples/#301 IDL/verification/native_20261118_main.json",
-        "blockers": [],
-        "notes": "GNU Data Language compiled the original IDL syntax and invoked the original hello procedure, which emitted the exact greeting.",
+        "blockers": [
+          "NV5 IDL not run. The recorded GDL 1.0.4 (GNU Data Language) run used an independent, unofficial implementation and is kept as reference evidence only."
+        ],
+        "notes": "Reopened as pending on 2026-12-18 by the toolchain audit. Corpus policy counts only a language's official or reference toolchain as verification. The GDL 1.0.4 (GNU Data Language) run stays in the evidence log as reference but is not counted. NV5 IDL remains untested.",
         "verified_artifact_sha256": {
           "examples/#301 IDL/hello.pro": "a7da4b5c82f4291a8f14c4e35982bcfc98b4ab524a8ea87b3933a569711c773e"
         }
@@ -18606,13 +18640,13 @@
       "example": {
         "semantic_goal": "Mostrare Hello, World! ai giocatori di una mappa Warcraft III tramite BJDebugMsg.",
         "validation_mode": "compile_and_run",
-        "toolchain": "WurstScript v2.1.0 standalone compatible JASS parser and interpreter",
+        "toolchain": "Warcraft III (official toolchain, not yet run); WurstScript 2.1.0 with an emulated debug callback was run as an unofficial reference only",
         "files": [
           "examples/#321 JASS/hello.j",
           "examples/#321 JASS/verification/native_20261118_wave736_main.json"
         ],
         "build_command": null,
-        "run_or_check_command": "javac JassCheck.java; java -cp <WurstScript jar>:. JassCheck",
+        "run_or_check_command": "Check the unchanged sample with Warcraft III and confirm the expected result.",
         "expected_result": "script accettato; messaggio Hello, World! visibile nella mappa di prova.",
         "sources": [
           {
@@ -18629,14 +18663,16 @@
         "implementation_status": "created",
         "existence_verified": true,
         "artifact_created": true,
-        "syntax_verified": true,
-        "semantic_verified": true,
-        "verification_status": "verified",
+        "syntax_verified": false,
+        "semantic_verified": false,
+        "verification_status": "blocked",
         "verification_platform": "Linux-6.6.87.2-microsoft-standard-WSL2-x86_64-with-glibc2.39",
         "verification_timestamp_utc": "2026-11-18T21:25:30.597385+00:00",
         "verification_log": "examples/#321 JASS/verification/native_20261118_wave736_main.json",
-        "blockers": [],
-        "notes": "The Wurst JASS parser accepted the exact original source. A fixture passed the parsed call into the compatible execution AST and emulated the game debug callback. Invoking the original entry point produced the greeting.",
+        "blockers": [
+          "Warcraft III not run. The recorded WurstScript 2.1.0 with an emulated debug callback run used an independent, unofficial implementation and is kept as reference evidence only."
+        ],
+        "notes": "Reopened as pending on 2026-12-18 by the toolchain audit. Corpus policy counts only a language's official or reference toolchain as verification. The WurstScript 2.1.0 with an emulated debug callback run stays in the evidence log as reference but is not counted. Warcraft III remains untested.",
         "verified_artifact_sha256": {
           "examples/#321 JASS/hello.j": "27d38a337cf4f5e7cab1a12a9e33e8b2e85c8ceef20a937463c413d1618e2c9c"
         }
@@ -21207,14 +21243,14 @@
       "example": {
         "semantic_goal": "Renderizzare un template Kit con variabile audience e ottenere il paragrafo Hello, World!.",
         "validation_mode": "native_codekit_kit_template_render",
-        "toolchain": "grunt-codekit 1.2.1",
+        "toolchain": "CodeKit (official toolchain, not yet run); grunt-codekit 1.2.1 was run as an unofficial reference only",
         "files": [
           "examples/#361 Kit/README.md",
           "examples/#361 Kit/hello.kit",
           "examples/#361 Kit/verification/native_20261118_wave736_main.json"
         ],
         "build_command": null,
-        "run_or_check_command": "grunt codekit",
+        "run_or_check_command": "Check the unchanged sample with CodeKit and confirm the expected result.",
         "expected_result": "HTML contiene <p>Hello, World!</p>.",
         "sources": [
           "https://codekitapp.com/help/kit/index.html",
@@ -21225,14 +21261,16 @@
         "implementation_status": "created",
         "existence_verified": true,
         "artifact_created": true,
-        "syntax_verified": true,
-        "semantic_verified": true,
-        "verification_status": "verified",
+        "syntax_verified": false,
+        "semantic_verified": false,
+        "verification_status": "blocked",
         "verification_platform": "Linux-6.6.87.2-microsoft-standard-WSL2-x86_64-with-glibc2.39",
         "verification_timestamp_utc": "2026-11-18T19:12:16.837450+00:00",
         "verification_log": "examples/#361 Kit/verification/native_20261118_wave736_main.json",
-        "blockers": [],
-        "notes": "The compatible Kit renderer executed the original declaration and interpolation. The resulting paragraph contained the exact greeting.",
+        "blockers": [
+          "CodeKit not run. The recorded grunt-codekit 1.2.1 run used an independent, unofficial implementation and is kept as reference evidence only."
+        ],
+        "notes": "Reopened as pending on 2026-12-18 by the toolchain audit. Corpus policy counts only a language's official or reference toolchain as verification. The grunt-codekit 1.2.1 run stays in the evidence log as reference but is not counted. CodeKit remains untested.",
         "verified_artifact_sha256": {
           "examples/#361 Kit/hello.kit": "e3c3912f455d46dd6c061ce88ce813c3dad90d038ea9b6393f390818ee039004"
         }
@@ -21418,7 +21456,7 @@
       "example": {
         "semantic_goal": "Analizzare Kusto e restituire, con il motore query, la colonna greeting contenente Hello, World!.",
         "validation_mode": "native_microsoft_kusto_parse_analyze_engine_pending",
-        "toolchain": "chDB 3.7.1 / ClickHouse KQL compatibility",
+        "toolchain": "Syntax: Microsoft's Kusto.Language parser 12.4.1 (official). Behavior: Azure Data Explorer or the Kusto emulator (official, not yet run); chDB 3.7.1 (ClickHouse KQL compatibility) was run as an unofficial reference only",
         "files": [
           "examples/#365 Kusto/README.md",
           "examples/#365 Kusto/hello.kql",
@@ -21429,7 +21467,7 @@
           "examples/#365 Kusto/verification/native_20261118_wave736_main.json"
         ],
         "build_command": null,
-        "run_or_check_command": "python check.py with chDB dialect=kusto",
+        "run_or_check_command": "Behavior: check the unchanged sample with Azure Data Explorer or the Kusto emulator and confirm the expected result. Syntax: see the recorded Microsoft's Kusto.Language parser 12.4.1 check.",
         "expected_result": "Parser e analizzatore producono zero diagnostiche; engine atteso: una riga greeting=Hello, World!.",
         "sources": [
           "https://learn.microsoft.com/en-us/kusto/query/print-operator",
@@ -21442,16 +21480,17 @@
         "existence_verified": true,
         "artifact_created": true,
         "syntax_verified": true,
-        "semantic_verified": true,
-        "verification_status": "verified",
-        "verification_platform": "Linux-6.6.87.2-microsoft-standard-WSL2-x86_64-with-glibc2.39",
-        "verification_timestamp_utc": "2026-11-18T20:55:35.064691+00:00",
-        "verification_log": "examples/#365 Kusto/verification/native_20261118_wave736_main.json",
-        "blockers": [],
-        "notes": "ClickHouse’s KQL-compatible runtime evaluated the exact original query and returned the greeting under its declared column.",
+        "semantic_verified": false,
+        "verification_status": "syntax_only",
+        "verification_platform": "Windows x64",
+        "verification_timestamp_utc": "2026-10-08T13:06:45.211270+00:00",
+        "verification_log": "examples/#365 Kusto/verification/toolchain.json",
+        "blockers": [
+          "Azure Data Explorer or the Kusto emulator not run for behavior. The recorded chDB 3.7.1 (ClickHouse KQL compatibility) run used an independent, unofficial implementation and is kept as reference evidence only."
+        ],
+        "notes": "Behavior reopened as pending on 2026-12-18 by the toolchain audit. Corpus policy counts only a language's official or reference toolchain as verification. Syntax stays verified by Microsoft's Kusto.Language parser 12.4.1. The chDB 3.7.1 (ClickHouse KQL compatibility) behavior run stays in the evidence log as reference but is not counted.",
         "verified_artifact_sha256": {
-          "examples/#365 Kusto/hello.kql": "70a3f13183759f7b0b96a2d2ef87da52e07baa0cfadc89a08880c41a92a66b01",
-          "examples/#365 Kusto/verify.ps1": "14ff3eab94b23e6d63810927253c6dfba447cc803b95a635b33d167b08abdeae"
+          "examples/#365 Kusto/hello.kql": "70a3f13183759f7b0b96a2d2ef87da52e07baa0cfadc89a08880c41a92a66b01"
         }
       }
     },
@@ -21680,7 +21719,7 @@
       "example": {
         "semantic_goal": "Al ricevimento di state_entry, comunicare Hello, World! al proprietario tramite LSL.",
         "validation_mode": "native_linden_lsl_event_execution",
-        "toolchain": "Lummao 0.5.2",
+        "toolchain": "Second Life (official toolchain, not yet run); Lummao 0.5.2 was run as an unofficial reference only",
         "files": [
           "examples/#370 LSL/README.md",
           "examples/#370 LSL/hello.lsl",
@@ -21689,7 +21728,7 @@
           "examples/#370 LSL/verification/native_20261118_main.json"
         ],
         "build_command": null,
-        "run_or_check_command": "Compile hello.lsl with Lummao, execute its state machine and capture llOwnerSay locally",
+        "run_or_check_command": "Check the unchanged sample with Second Life and confirm the expected result.",
         "expected_result": "Chat del proprietario contiene Hello, World!.",
         "sources": [
           "https://wiki.secondlife.com/wiki/LSL_Portal",
@@ -21700,14 +21739,16 @@
         "implementation_status": "created",
         "existence_verified": true,
         "artifact_created": true,
-        "syntax_verified": true,
-        "semantic_verified": true,
-        "verification_status": "verified",
+        "syntax_verified": false,
+        "semantic_verified": false,
+        "verification_status": "blocked",
         "verification_platform": "Linux-6.6.87.2-microsoft-standard-WSL2-x86_64-with-glibc2.39",
         "verification_timestamp_utc": "2026-11-18T16:16:18.782312+00:00",
         "verification_log": "examples/#370 LSL/verification/native_20261118_main.json",
-        "blockers": [],
-        "notes": "The Lummao LSL compiler and runtime processed the original state_entry event. A local llOwnerSay capture received precisely one greeting.",
+        "blockers": [
+          "Second Life not run. The recorded Lummao 0.5.2 run used an independent, unofficial implementation and is kept as reference evidence only."
+        ],
+        "notes": "Reopened as pending on 2026-12-18 by the toolchain audit. Corpus policy counts only a language's official or reference toolchain as verification. The Lummao 0.5.2 run stays in the evidence log as reference but is not counted. Second Life remains untested.",
         "verified_artifact_sha256": {
           "examples/#370 LSL/hello.lsl": "28efa102dea0f125f0722c1d15b4b5ade5f749c167ec974684d96ba2193160e3"
         }
@@ -21733,14 +21774,14 @@
       "example": {
         "semantic_goal": "Aprire un simbolo LTspice originale e visualizzare il valore Hello, World!.",
         "validation_mode": "native_ltspice_symbol_load_display",
-        "toolchain": "spicelib 1.6.4",
+        "toolchain": "LTspice (official toolchain, not yet run); spicelib 1.6.4 was run as an unofficial reference only",
         "files": [
           "examples/#371 LTspice Symbol/README.md",
           "examples/#371 LTspice Symbol/hello.asy",
           "examples/#371 LTspice Symbol/verification/native_20261118_main.json"
         ],
         "build_command": null,
-        "run_or_check_command": "python check.py (spicelib AsyReader)",
+        "run_or_check_command": "Check the unchanged sample with LTspice and confirm the expected result.",
         "expected_result": "Rettangolo, due pin e attributo Value visibile: Hello, World!.",
         "sources": [
           "https://ez.analog.com/other-products/a/documents/DO22731/symbol-file-ad8611-asy-for-ltspice",
@@ -21751,14 +21792,16 @@
         "implementation_status": "created",
         "existence_verified": true,
         "artifact_created": true,
-        "syntax_verified": true,
-        "semantic_verified": true,
-        "verification_status": "verified",
+        "syntax_verified": false,
+        "semantic_verified": false,
+        "verification_status": "blocked",
         "verification_platform": "Linux-6.6.87.2-microsoft-standard-WSL2-x86_64-with-glibc2.39",
         "verification_timestamp_utc": "2026-11-18T16:44:23.796811+00:00",
         "verification_log": "examples/#371 LTspice Symbol/verification/native_20261118_main.json",
-        "blockers": [],
-        "notes": "The compatible LTspice symbol reader loaded the original asset and verified the two pins and the exact Value attribute.",
+        "blockers": [
+          "LTspice not run. The recorded spicelib 1.6.4 run used an independent, unofficial implementation and is kept as reference evidence only."
+        ],
+        "notes": "Reopened as pending on 2026-12-18 by the toolchain audit. Corpus policy counts only a language's official or reference toolchain as verification. The spicelib 1.6.4 run stays in the evidence log as reference but is not counted. LTspice remains untested.",
         "verified_artifact_sha256": {
           "examples/#371 LTspice Symbol/hello.asy": "52d9e19383577a9c70bae0ec4c3b905ffcca6950288fcf47e5ffc64db59e7911"
         }
@@ -22727,7 +22770,7 @@
       "example": {
         "semantic_goal": "Interpretare un template Liquid con default, interpolazione e HTML escaping.",
         "validation_mode": "genuine_liquidjs_parse_render",
-        "toolchain": "liquidjs 10.30.0; Node 22.20.0",
+        "toolchain": "Shopify's Liquid reference implementation (Ruby gem) (official toolchain, not yet run); LiquidJS 10.30.0 was run as an unofficial reference only",
         "files": [
           "examples/#389 Liquid/README.md",
           "examples/#389 Liquid/hello.liquid",
@@ -22736,7 +22779,7 @@
           "examples/#389 Liquid/verify.cjs"
         ],
         "build_command": null,
-        "run_or_check_command": "npm install; node verify.cjs",
+        "run_or_check_command": "Check the unchanged sample with Shopify's Liquid reference implementation (Ruby gem) and confirm the expected result.",
         "expected_result": "World e nome assente danno Hello, World!; <World> viene escapato.",
         "sources": [
           "https://shopify.github.io/liquid/",
@@ -22748,14 +22791,16 @@
         "implementation_status": "created",
         "existence_verified": true,
         "artifact_created": true,
-        "syntax_verified": true,
-        "semantic_verified": true,
-        "verification_status": "verified",
+        "syntax_verified": false,
+        "semantic_verified": false,
+        "verification_status": "blocked",
         "verification_platform": "Windows x64",
         "verification_timestamp_utc": "2026-10-08T12:49:20.783420+00:00",
         "verification_log": "examples/#389 Liquid/verification/result.json",
-        "blockers": [],
-        "notes": "LiquidJS è un’implementazione community autentica di Liquid; il checker chiama engine.parse/render e prova default/escape. La prova non è un’esecuzione su un negozio Shopify.",
+        "blockers": [
+          "Shopify's Liquid reference implementation (Ruby gem) not run. The recorded LiquidJS 10.30.0 run used an independent, unofficial implementation and is kept as reference evidence only."
+        ],
+        "notes": "Reopened as pending on 2026-12-18 by the toolchain audit. Corpus policy counts only a language's official or reference toolchain as verification. The LiquidJS 10.30.0 run stays in the evidence log as reference but is not counted. Shopify's Liquid reference implementation (Ruby gem) remains untested.",
         "verified_artifact_sha256": {
           "examples/#389 Liquid/hello.liquid": "b58bc8ce93c3b6735329ce25e00313948ecebe2afa248f96d55b219cbfca83c0",
           "examples/#389 Liquid/package.json": "f7b827b31776b2f504491e1ce3447b4eabc88c4bf0e2b8c910b77cbe020f4063",
@@ -23277,7 +23322,7 @@
       "example": {
         "semantic_goal": "Descrivere una derived table LookML che restituisce il saluto come dimensione stringa.",
         "validation_mode": "genuine_lkml_parse_sqlite_fixture_then_looker_validate",
-        "toolchain": "lkml 1.3.7; SQLite 3.45.1 with documented LookML SQL projection mapping",
+        "toolchain": "Looker (official toolchain, not yet run); lkml 1.3.7 with SQLite was run as an unofficial reference only",
         "files": [
           "examples/#399 LookML/README.md",
           "examples/#399 LookML/hello.view.lkml",
@@ -23291,7 +23336,7 @@
           "examples/#399 LookML/verification/native_20261119_wave756_main.json"
         ],
         "build_command": null,
-        "run_or_check_command": "python evaluate_view.py hello.view.lkml",
+        "run_or_check_command": "Check the unchanged sample with Looker and confirm the expected result.",
         "expected_result": "Parser accetta view/derived_table/dimension; SQL restituisce il saluto; Looker deve validare e interrogare la dimensione.",
         "sources": [
           "https://docs.cloud.google.com/looker/docs/reference/param-view-derived-table",
@@ -23302,14 +23347,16 @@
         "implementation_status": "created",
         "existence_verified": true,
         "artifact_created": true,
-        "syntax_verified": true,
-        "semantic_verified": true,
-        "verification_status": "verified",
+        "syntax_verified": false,
+        "semantic_verified": false,
+        "verification_status": "blocked",
         "verification_platform": "Linux-6.6.87.2-microsoft-standard-WSL2-x86_64-with-glibc2.39",
         "verification_timestamp_utc": "2026-11-18T23:13:58.783174+00:00",
         "verification_log": "examples/#399 LookML/verification/native_20261119_wave756_main.json",
-        "blockers": [],
-        "notes": "The compatible lkml parser loaded the original view. The test selected its declared greeting dimension by substituting the derived table alias for the documented TABLE reference and executing the resulting projected query in SQLite. The negative control confirms missing columns are rejected.",
+        "blockers": [
+          "Looker not run. The recorded lkml 1.3.7 with SQLite run used an independent, unofficial implementation and is kept as reference evidence only."
+        ],
+        "notes": "Reopened as pending on 2026-12-18 by the toolchain audit. Corpus policy counts only a language's official or reference toolchain as verification. The lkml 1.3.7 with SQLite run stays in the evidence log as reference but is not counted. Looker remains untested.",
         "verified_artifact_sha256": {
           "examples/#399 LookML/hello.view.lkml": "59870c7955ce0f2e9462e464fc8a32eeeadca43bd96782da82e1b38ce43d262e"
         }
@@ -23754,7 +23801,7 @@
       "example": {
         "semantic_goal": "Eseguire uno script MATLAB che stampa Hello, World!.",
         "validation_mode": "compile_and_run",
-        "toolchain": "GNU Octave, version 8.4.0",
+        "toolchain": "MATLAB (official toolchain, not yet run); GNU Octave 8.4.0 was run as an unofficial reference only",
         "files": [
           "examples/#407 MATLAB/hello.m",
           "examples/#407 MATLAB/variants/matlab-67b3d23b/hello.matlab",
@@ -23762,7 +23809,7 @@
           "examples/#407 MATLAB/verification/native_20261118_main.json"
         ],
         "build_command": null,
-        "run_or_check_command": "octave-cli --no-init-file --no-site-file --no-history --quiet hello.m",
+        "run_or_check_command": "Check the unchanged sample with MATLAB and confirm the expected result.",
         "expected_result": "stdout Hello, World! e LF.",
         "sources": [
           {
@@ -23779,14 +23826,16 @@
         "implementation_status": "created",
         "existence_verified": true,
         "artifact_created": true,
-        "syntax_verified": true,
-        "semantic_verified": true,
-        "verification_status": "verified",
+        "syntax_verified": false,
+        "semantic_verified": false,
+        "verification_status": "blocked",
         "verification_platform": "Linux-6.6.87.2-microsoft-standard-WSL2-x86_64-with-glibc2.39",
         "verification_timestamp_utc": "2026-11-18T16:29:44.606825+00:00",
         "verification_log": "examples/#407 MATLAB/verification/native_20261118_main.json",
-        "blockers": [],
-        "notes": "GNU Octave executed the original MATLAB-compatible disp script and printed the exact greeting.",
+        "blockers": [
+          "MATLAB not run. The recorded GNU Octave 8.4.0 run used an independent, unofficial implementation and is kept as reference evidence only."
+        ],
+        "notes": "Reopened as pending on 2026-12-18 by the toolchain audit. Corpus policy counts only a language's official or reference toolchain as verification. The GNU Octave 8.4.0 run stays in the evidence log as reference but is not counted. MATLAB remains untested.",
         "verified_artifact_sha256": {
           "examples/#407 MATLAB/hello.m": "a7c821fc75515533494fb9259e141f9a8206c7aeb15bccdc251747f60d440b60"
         }
@@ -24745,7 +24794,7 @@
       "example": {
         "semantic_goal": "Aprire un patch Max e inviare il saluto al print object cliccando il message box.",
         "validation_mode": "load_patch_and_assert_console",
-        "toolchain": "Native Pure Data console with a recorded Max message-graph adapter",
+        "toolchain": "Cycling '74 Max (official toolchain, not yet run); Pure Data with a Max message-graph adapter was run as an unofficial reference only",
         "files": [
           "examples/#423 Max/hello.maxpat",
           "examples/#423 Max/variants/maxhelp-2204353b/hello.maxhelp",
@@ -24760,7 +24809,7 @@
           "examples/#423 Max/verification/native_20261119_wave800_main.json"
         ],
         "build_command": null,
-        "run_or_check_command": "pd -nogui -noaudio -stderr -batch -open max-to-pd.pd after translating the original Max message and print nodes",
+        "run_or_check_command": "Check the unchanged sample with Cycling '74 Max and confirm the expected result.",
         "expected_result": "patch accettato; console contiene greeting: Hello, World!.",
         "sources": [
           {
@@ -24777,14 +24826,16 @@
         "implementation_status": "created",
         "existence_verified": true,
         "artifact_created": true,
-        "syntax_verified": true,
-        "semantic_verified": true,
-        "verification_status": "verified",
+        "syntax_verified": false,
+        "semantic_verified": false,
+        "verification_status": "blocked",
         "verification_platform": "Linux-6.6.87.2-microsoft-standard-WSL2-x86_64-with-glibc2.39",
         "verification_timestamp_utc": "2026-11-19T13:48:47.167226+00:00",
         "verification_log": "examples/#423 Max/verification/native_20261119_wave800_main.json",
-        "blockers": [],
-        "notes": "The compatible patch-graph probe resolved the original port connection. An injected click-equivalent trigger activated the message in the native Pure Data host, which emitted the exact greeting at the print sink.",
+        "blockers": [
+          "Cycling '74 Max not run. The recorded Pure Data with a Max message-graph adapter run used an independent, unofficial implementation and is kept as reference evidence only."
+        ],
+        "notes": "Reopened as pending on 2026-12-18 by the toolchain audit. Corpus policy counts only a language's official or reference toolchain as verification. The Pure Data with a Max message-graph adapter run stays in the evidence log as reference but is not counted. Cycling '74 Max remains untested.",
         "verified_artifact_sha256": {
           "examples/#423 Max/hello.maxpat": "8c7df2db3b27682ef64b79499d597318a08fb53d10fafc5c5120304c9995c920"
         }
@@ -25088,14 +25139,14 @@
       "example": {
         "semantic_goal": "Descrivere un progetto console Microsoft Developer Studio 6 con un sorgente C di saluto.",
         "validation_mode": "compile_and_run",
-        "toolchain": "Native GCC and the recorded VC6 Debug project subset reader",
+        "toolchain": "Microsoft Visual C++ 6.0 (Developer Studio) (official toolchain, not yet run); a custom VC6 project reader with GCC was run as an unofficial reference only",
         "files": [
           "examples/#429 Microsoft Developer Studio Project/hello.dsp",
           "examples/#429 Microsoft Developer Studio Project/hello.c",
           "examples/#429 Microsoft Developer Studio Project/verification/native_20261119_wave800_main.json"
         ],
         "build_command": null,
-        "run_or_check_command": "Select CFG and SOURCE from hello.dsp, compile with its mapped debug defines and run the generated console target",
+        "run_or_check_command": "Check the unchanged sample with Microsoft Visual C++ 6.0 (Developer Studio) and confirm the expected result.",
         "expected_result": "progetto caricato/compilato; programma console stampa Hello, World! e newline.",
         "sources": [
           {
@@ -25108,14 +25159,16 @@
         "implementation_status": "created",
         "existence_verified": true,
         "artifact_created": true,
-        "syntax_verified": true,
-        "semantic_verified": true,
-        "verification_status": "verified",
+        "syntax_verified": false,
+        "semantic_verified": false,
+        "verification_status": "blocked",
         "verification_platform": "Linux-6.6.87.2-microsoft-standard-WSL2-x86_64-with-glibc2.39",
         "verification_timestamp_utc": "2026-11-19T13:42:13.182454+00:00",
         "verification_log": "examples/#429 Microsoft Developer Studio Project/verification/native_20261119_wave800_main.json",
-        "blockers": [],
-        "notes": "A compatible reader resolved the original VC6 project configuration, selected its declared source and applied its preprocessor definitions. The generated C console program printed the exact greeting.",
+        "blockers": [
+          "Microsoft Visual C++ 6.0 (Developer Studio) not run. The recorded a custom VC6 project reader with GCC run used an independent, unofficial implementation and is kept as reference evidence only."
+        ],
+        "notes": "Reopened as pending on 2026-12-18 by the toolchain audit. Corpus policy counts only a language's official or reference toolchain as verification. The a custom VC6 project reader with GCC run stays in the evidence log as reference but is not counted. Microsoft Visual C++ 6.0 (Developer Studio) remains untested.",
         "verified_artifact_sha256": {
           "examples/#429 Microsoft Developer Studio Project/hello.dsp": "38bb7f4ee5cfe384a153bba647580a7880502ac1776dbc1d49296e90f02fc07a",
           "examples/#429 Microsoft Developer Studio Project/hello.c": "ed022c4313ef7444150bc047da163dd09eb5ae942093b1e6c97e1cf32dfbad7a"
@@ -25308,7 +25361,7 @@
       "example": {
         "semantic_goal": "Leggere un albero MiniYaml OpenRA con nodo Greeting e proprietà Text.",
         "validation_mode": "openra_miniyaml_parse_and_assert_value",
-        "toolchain": "cnc-formats 0.1.0-alpha.5 OpenRA MiniYAML-compatible reader",
+        "toolchain": "OpenRA's own MiniYaml loader (official toolchain, not yet run); cnc-formats 0.1.0-alpha.5 was run as an unofficial reference only",
         "files": [
           "examples/#433 MiniYAML/hello.yaml",
           "examples/#433 MiniYAML/variants/yml-ea91093d/hello.yml",
@@ -25316,7 +25369,7 @@
           "examples/#433 MiniYAML/verification/native_20261118_wave736_main.json"
         ],
         "build_command": null,
-        "run_or_check_command": "cargo run --quiet with the recorded reader fixture",
+        "run_or_check_command": "Check the unchanged sample with OpenRA's own MiniYaml loader and confirm the expected result.",
         "expected_result": "un nodo Greeting, figlio Text uguale a Hello, World!.",
         "sources": [
           {
@@ -25333,14 +25386,16 @@
         "implementation_status": "created",
         "existence_verified": true,
         "artifact_created": true,
-        "syntax_verified": true,
-        "semantic_verified": true,
-        "verification_status": "verified",
+        "syntax_verified": false,
+        "semantic_verified": false,
+        "verification_status": "blocked",
         "verification_platform": "Linux-6.6.87.2-microsoft-standard-WSL2-x86_64-with-glibc2.39",
         "verification_timestamp_utc": "2026-11-18T20:01:27.517632+00:00",
         "verification_log": "examples/#433 MiniYAML/verification/native_20261118_wave736_main.json",
-        "blockers": [],
-        "notes": "The dedicated OpenRA-style MiniYAML reader materialized the exact original file as a two-level tree. Its Greeting/Text value matched the full greeting.",
+        "blockers": [
+          "OpenRA's own MiniYaml loader not run. The recorded cnc-formats 0.1.0-alpha.5 run used an independent, unofficial implementation and is kept as reference evidence only."
+        ],
+        "notes": "Reopened as pending on 2026-12-18 by the toolchain audit. Corpus policy counts only a language's official or reference toolchain as verification. The cnc-formats 0.1.0-alpha.5 run stays in the evidence log as reference but is not counted. OpenRA's own MiniYaml loader remains untested.",
         "verified_artifact_sha256": {
           "examples/#433 MiniYAML/hello.yaml": "a02b7e15969b17e696b80411283911ddc48042f60463ac8024881b8df9d586aa"
         }
@@ -25777,7 +25832,7 @@
       "example": {
         "semantic_goal": "Invocare WRITE SYS$OUTPUT da un target del Module Management System OpenVMS.",
         "validation_mode": "native_openvms_mms_target",
-        "toolchain": "OpenVMX x86-64 from commit dc365b3286cbc607007ddc9bd482c0d6ef98b15c with MadGoat MMK in headless QEMU",
+        "toolchain": "MMS on OpenVMS (official toolchain, not yet run); OpenVMX with MadGoat MMK was run as an unofficial reference only",
         "files": [
           "examples/#441 Module Management System/descrip.mms",
           "examples/#441 Module Management System/README.md",
@@ -25787,7 +25842,7 @@
           "examples/#441 Module Management System/verification/native_20261122_wave800_main.json"
         ],
         "build_command": null,
-        "run_or_check_command": "MMK /DESCRIPTION=SYS$SYSROOT:[SYSMGR]DESCRIP.MMS /RULES_FILE=SYS$SYSROOT:[SYSMGR]CORPUS_RULES.MMS /VERIFY=ALL /LOG HELLO",
+        "run_or_check_command": "Check the unchanged sample with MMS on OpenVMS and confirm the expected result.",
         "expected_result": "Hello, World!",
         "sources": [
           "https://docs.vmssoftware.com/docs/vsi-decset-for-openvms-guide-to-the-module-management-system.pdf"
@@ -25797,14 +25852,16 @@
         "implementation_status": "created",
         "existence_verified": true,
         "artifact_created": true,
-        "syntax_verified": true,
-        "semantic_verified": true,
-        "verification_status": "verified",
+        "syntax_verified": false,
+        "semantic_verified": false,
+        "verification_status": "blocked",
         "verification_platform": "Linux-6.6.87.2-microsoft-standard-WSL2-x86_64-with-glibc2.39",
         "verification_timestamp_utc": "2026-11-22T20:47:15.726379+00:00",
         "verification_log": "examples/#441 Module Management System/verification/native_20261122_wave800_main.json",
-        "blockers": [],
-        "notes": "The offline OpenVMX guest read back the original description. MMK selected HELLO and ran its DCL recipe, which printed the exact line `Hello, World!`. MMK returned VMS condition 1 (SS$_NORMAL). The OpenVMX DCL launcher displayed an abort label and exposed its own failure value %X0000002C in $STATUS.",
+        "blockers": [
+          "MMS on OpenVMS not run. The recorded OpenVMX with MadGoat MMK run used an independent, unofficial implementation and is kept as reference evidence only."
+        ],
+        "notes": "Reopened as pending on 2026-12-18 by the toolchain audit. Corpus policy counts only a language's official or reference toolchain as verification. The OpenVMX with MadGoat MMK run stays in the evidence log as reference but is not counted. MMS on OpenVMS remains untested.",
         "verified_artifact_sha256": {
           "examples/#441 Module Management System/descrip.mms": "4451655170d79a5b7d4705ca6f969d0e27892409526cdfe2835bd5157bf43f98"
         }
@@ -29239,7 +29296,7 @@
       "example": {
         "semantic_goal": "Verify that the unchanged ABL program binds the greeting to an informational message with an OK button.",
         "validation_mode": "compiler_output",
-        "toolchain": "Golden Code FWD 4.0.0 r15439 ABL converter with OpenJDK javac and javap",
+        "toolchain": "Progress OpenEdge (official toolchain, not yet run); the Golden Code FWD 4.0.0 converter was run as an unofficial reference only",
         "files": [
           "examples/#503 OpenEdge ABL/hello.p",
           "examples/#503 OpenEdge ABL/variants/cls-699ea095/CorpusGreeting.cls",
@@ -29250,7 +29307,7 @@
           "examples/#503 OpenEdge ABL/verification/native_20261119_wave800_main.json"
         ],
         "build_command": null,
-        "run_or_check_command": "ant ant-compile && ant convert.list, then compile Hello.java and inspect corpus.greeting.Hello with javap -c -p",
+        "run_or_check_command": "Check the unchanged sample with Progress OpenEdge and confirm the expected result.",
         "expected_result": "The FWD conversion and Java compilation produce a messageBox call with Hello, World!, ALERT_INFO and BTN_OK.",
         "sources": [
           {
@@ -29263,14 +29320,16 @@
         "implementation_status": "created",
         "existence_verified": true,
         "artifact_created": true,
-        "syntax_verified": true,
-        "semantic_verified": true,
-        "verification_status": "verified",
+        "syntax_verified": false,
+        "semantic_verified": false,
+        "verification_status": "blocked",
         "verification_platform": "Linux-6.6.87.2-microsoft-standard-WSL2-x86_64-with-glibc2.39",
         "verification_timestamp_utc": "2026-11-19T19:40:29.515137+00:00",
         "verification_log": "examples/#503 OpenEdge ABL/verification/native_20261119_wave800_main.json",
-        "blockers": [],
-        "notes": "FWD converted the unchanged ABL program. The generated source and compiled JVM instructions bind the exact greeting to the informational message operation with its OK button. The check inspects compiled behavior and opens no dialog.",
+        "blockers": [
+          "Progress OpenEdge not run. The recorded the Golden Code FWD 4.0.0 converter run used an independent, unofficial implementation and is kept as reference evidence only."
+        ],
+        "notes": "Reopened as pending on 2026-12-18 by the toolchain audit. Corpus policy counts only a language's official or reference toolchain as verification. The the Golden Code FWD 4.0.0 converter run stays in the evidence log as reference but is not counted. Progress OpenEdge remains untested.",
         "verified_artifact_sha256": {
           "examples/#503 OpenEdge ABL/hello.p": "901b755eec17ef02efe6b19935c80ae6f9f56026237aeb179c53fb3f6ea1093d"
         }
@@ -30253,7 +30312,7 @@
       "example": {
         "semantic_goal": "Eseguire un blocco Oracle PL/SQL e leggere il buffer DBMS_OUTPUT.",
         "validation_mode": "oracle_plsql_and_output_buffer",
-        "toolchain": "MariaDB 11.8 ORACLE SQL mode with test DBMS_OUTPUT package",
+        "toolchain": "Oracle AI Database 26ai Free 23.26.4 with SQL*Plus",
         "files": [
           "examples/#520 PLSQL/hello.sql",
           "examples/#520 PLSQL/variants/pls-3dffc841/hello.pls",
@@ -30297,7 +30356,7 @@
           "examples/#520 PLSQL/verification/native_20261213_oracle_free_plsql.json"
         ],
         "build_command": null,
-        "run_or_check_command": "mariadb < sql-check.sql in the isolated Oracle-mode test database",
+        "run_or_check_command": "SET SERVEROUTPUT ON in SQL*Plus, then @hello.sql in an empty schema",
         "expected_result": "DBMS_OUTPUT contiene Hello, World!.",
         "sources": [
           {
@@ -30313,11 +30372,11 @@
         "syntax_verified": true,
         "semantic_verified": true,
         "verification_status": "verified",
-        "verification_platform": "Linux-6.6.87.2-microsoft-standard-WSL2-x86_64-with-glibc2.39",
-        "verification_timestamp_utc": "2026-11-18T21:14:38.072734+00:00",
-        "verification_log": "examples/#520 PLSQL/verification/native_20261118_wave736_main.json",
+        "verification_platform": "Linux-6.6.87.2-microsoft-standard-WSL2-x86_64 (Ubuntu 24.04 under WSL2 on Windows 11 Home)",
+        "verification_timestamp_utc": "2026-12-13T00:20:00Z",
+        "verification_log": "examples/#520 PLSQL/verification/native_20261213_oracle_free_plsql.json",
         "blockers": [],
-        "notes": "The published Oracle-compatible engine executed the unchanged anonymous PL/SQL block. A fixture package captured the argument that the original block passed to DBMS_OUTPUT.PUT_LINE.",
+        "notes": "Verified on 2026-12-13 with Oracle AI Database 26ai Free 23.26.4: the unchanged hello.sql ran in an empty schema, printed Hello, World! and left no compilation errors. The earlier MariaDB ORACLE-mode run of 2026-11-18 stays as reference.",
         "verified_artifact_sha256": {
           "examples/#520 PLSQL/hello.sql": "4dc4612c1a6e0c621ba83ff89b51622f4afe1cadfaab672d811fbb0e4586170b"
         }
@@ -30567,7 +30626,7 @@
       "example": {
         "semantic_goal": "Emettere il saluto nel log Papyrus quando una quest originale riceve OnInit.",
         "validation_mode": "genuine_native_tool_or_pending",
-        "toolchain": "Caprica native Papyrus CLI v0.3.0 and Champollion PEX decompiler",
+        "toolchain": "The Papyrus compiler of Bethesda's Creation Kit (official toolchain, not yet run); Caprica 0.3.0 was run as an unofficial reference only",
         "files": [
           "examples/#525 Papyrus/CorpusGreeting.psc",
           "examples/#525 Papyrus/README.md",
@@ -30575,7 +30634,7 @@
           "examples/#525 Papyrus/verification/native_20261119_wave800_main.json"
         ],
         "build_command": null,
-        "run_or_check_command": "Compile CorpusGreeting.psc with Caprica and the recorded host declarations, then inspect the resulting PEX with Champollion",
+        "run_or_check_command": "Check the unchanged sample with the Papyrus compiler of Bethesda's Creation Kit and confirm the expected result.",
         "expected_result": "Il risultato conforme contiene Hello, World!, secondo l’ambito descritto.",
         "primary_artifacts": [
           "examples/#525 Papyrus/CorpusGreeting.psc"
@@ -30588,14 +30647,16 @@
         "implementation_status": "created",
         "existence_verified": true,
         "artifact_created": true,
-        "syntax_verified": true,
-        "semantic_verified": true,
-        "verification_status": "verified",
+        "syntax_verified": false,
+        "semantic_verified": false,
+        "verification_status": "blocked",
         "verification_platform": "Windows-11-10.0.26300-SP0",
         "verification_timestamp_utc": "2026-11-19T13:29:47.395029+00:00",
         "verification_log": "examples/#525 Papyrus/verification/native_20261119_wave800_main.json",
-        "blockers": [],
-        "notes": "The compatible native compiler compiled the unchanged event. Decompilation of the actual PEX verified that OnInit passes the exact greeting to the native Debug.Trace call.",
+        "blockers": [
+          "The Papyrus compiler of Bethesda's Creation Kit not run. The recorded Caprica 0.3.0 run used an independent, unofficial implementation and is kept as reference evidence only."
+        ],
+        "notes": "Reopened as pending on 2026-12-18 by the toolchain audit. Corpus policy counts only a language's official or reference toolchain as verification. The Caprica 0.3.0 run stays in the evidence log as reference but is not counted. The Papyrus compiler of Bethesda's Creation Kit remains untested.",
         "verified_artifact_sha256": {
           "examples/#525 Papyrus/CorpusGreeting.psc": "51b67909fee4edc05c14d85de8c8944073c62dbadb3474c32e16103056a4ee12"
         }
@@ -31984,14 +32045,14 @@
       "example": {
         "semantic_goal": "Valutare un’espressione PowerQuery M e ottenere Hello, World!.",
         "validation_mode": "native_powerquery_m_evaluation",
-        "toolchain": "pqtools 0.8.0 Power Query M interpreter",
+        "toolchain": "Microsoft Power Query (Excel or Power BI Desktop) (official toolchain, not yet run); pqtools 0.8.0 was run as an unofficial reference only",
         "files": [
           "examples/#549 Power Query/README.md",
           "examples/#549 Power Query/hello.pq",
           "examples/#549 Power Query/verification/native_20261119_wave756_main.json"
         ],
         "build_command": null,
-        "run_or_check_command": "pq eval hello.pq",
+        "run_or_check_command": "Check the unchanged sample with Microsoft Power Query (Excel or Power BI Desktop) and confirm the expected result.",
         "expected_result": "Risultato stringa Hello, World!.",
         "sources": [
           "https://learn.microsoft.com/en-us/powerquery-m/m-spec-introduction",
@@ -32002,14 +32063,16 @@
         "implementation_status": "created",
         "existence_verified": true,
         "artifact_created": true,
-        "syntax_verified": true,
-        "semantic_verified": true,
-        "verification_status": "verified",
+        "syntax_verified": false,
+        "semantic_verified": false,
+        "verification_status": "blocked",
         "verification_platform": "Linux-6.6.87.2-microsoft-standard-WSL2-x86_64-with-glibc2.39",
         "verification_timestamp_utc": "2026-11-18T23:01:39.612374+00:00",
         "verification_log": "examples/#549 Power Query/verification/native_20261119_wave756_main.json",
-        "blockers": [],
-        "notes": "The compatible M interpreter evaluated the original let bindings and text concatenation, returning the exact greeting as the query result.",
+        "blockers": [
+          "Microsoft Power Query (Excel or Power BI Desktop) not run. The recorded pqtools 0.8.0 run used an independent, unofficial implementation and is kept as reference evidence only."
+        ],
+        "notes": "Reopened as pending on 2026-12-18 by the toolchain audit. Corpus policy counts only a language's official or reference toolchain as verification. The pqtools 0.8.0 run stays in the evidence log as reference but is not counted. Microsoft Power Query (Excel or Power BI Desktop) remains untested.",
         "verified_artifact_sha256": {
           "examples/#549 Power Query/hello.pq": "541b3610166192a017e5688b65fed418c9c8b7748db8151d1809f8ea1f6b292d"
         }
@@ -32261,14 +32324,14 @@
       "example": {
         "semantic_goal": "Precompilare Pro*C e stampare la variabile host greeting=Hello, World!.",
         "validation_mode": "native_compile_or_interpret",
-        "toolchain": "PostgreSQL ECPG Oracle compatibility mode",
+        "toolchain": "The Oracle Pro*C/C++ precompiler (official toolchain, not yet run); PostgreSQL ECPG was run as an unofficial reference only",
         "files": [
           "examples/#554 Pro∗C/README.md",
           "examples/#554 Pro∗C/hello.pc",
           "examples/#554 Pro∗C/verification/native_20261118_wave736_main.json"
         ],
-        "build_command": "proc iname=hello.pc; cc hello.c -o hello",
-        "run_or_check_command": "ecpg -C ORACLE -o hello.c hello.pc; cc -I<ecpg include> hello.c -lecpg -o hello; ./hello",
+        "build_command": null,
+        "run_or_check_command": "Check the unchanged sample with the Oracle Pro*C/C++ precompiler and confirm the expected result.",
         "expected_result": "Hello, World! seguito da newline; exit0.",
         "sources": [
           "https://docs.oracle.com/en/database/oracle/oracle-database/19/lnpcc/c-c-programmers-guide.pdf"
@@ -32278,14 +32341,16 @@
         "implementation_status": "created",
         "existence_verified": true,
         "artifact_created": true,
-        "syntax_verified": true,
-        "semantic_verified": true,
-        "verification_status": "verified",
+        "syntax_verified": false,
+        "semantic_verified": false,
+        "verification_status": "blocked",
         "verification_platform": "Linux-6.6.87.2-microsoft-standard-WSL2-x86_64-with-glibc2.39",
         "verification_timestamp_utc": "2026-11-18T21:06:03.082619+00:00",
         "verification_log": "examples/#554 Pro∗C/verification/native_20261118_wave736_main.json",
-        "blockers": [],
-        "notes": "The compatible embedded-SQL precompiler translated the unmodified source and preserved its declared C host variable. Running the generated executable printed the exact greeting.",
+        "blockers": [
+          "The Oracle Pro*C/C++ precompiler not run. The recorded PostgreSQL ECPG run used an independent, unofficial implementation and is kept as reference evidence only."
+        ],
+        "notes": "Reopened as pending on 2026-12-18 by the toolchain audit. Corpus policy counts only a language's official or reference toolchain as verification. The PostgreSQL ECPG run stays in the evidence log as reference but is not counted. The Oracle Pro*C/C++ precompiler remains untested.",
         "verified_artifact_sha256": {
           "examples/#554 Pro∗C/hello.pc": "91d874ab714e9d776fa0355487bb9291a8baea005be0bb4b2c30944d081b2af6"
         }
@@ -33700,7 +33765,7 @@
       "example": {
         "semantic_goal": "Referenziare un testbench di simulazione in un file SIP Quartus.",
         "validation_mode": "native_tool_or_format_consumer",
-        "toolchain": "Icarus Verilog version 12.0 (stable) () / Tcl SIP assignment harness",
+        "toolchain": "Intel Quartus Prime (official toolchain, not yet run); Icarus Verilog 12.0 with a Tcl fixture was run as an unofficial reference only",
         "files": [
           "examples/#579 Quartus Simulation IP/README.md",
           "examples/#579 Quartus Simulation IP/hello.sip",
@@ -33708,7 +33773,7 @@
           "examples/#579 Quartus Simulation IP/verification/native_20261118_wave736_main.json"
         ],
         "build_command": null,
-        "run_or_check_command": "tclsh load_sip.tcl; iverilog -o hello.vvp <SIP-assigned input>; vvp hello.vvp",
+        "run_or_check_command": "Check the unchanged sample with Intel Quartus Prime and confirm the expected result.",
         "expected_result": "Hello, World!",
         "sources": [
           "https://www.intel.com/content/www/us/en/docs/programmable/683609/23-1/simulation-files.html",
@@ -33719,14 +33784,16 @@
         "implementation_status": "created",
         "existence_verified": true,
         "artifact_created": true,
-        "syntax_verified": true,
-        "semantic_verified": true,
-        "verification_status": "verified",
+        "syntax_verified": false,
+        "semantic_verified": false,
+        "verification_status": "blocked",
         "verification_platform": "Linux-6.6.87.2-microsoft-standard-WSL2-x86_64-with-glibc2.39",
         "verification_timestamp_utc": "2026-11-18T20:01:28.655562+00:00",
         "verification_log": "examples/#579 Quartus Simulation IP/verification/native_20261118_wave736_main.json",
-        "blockers": [],
-        "notes": "Tcl evaluated the unchanged SIP with a fixture for Quartus assignment collection. The resolved unchanged simulation source ran in Icarus Verilog and printed the greeting.",
+        "blockers": [
+          "Intel Quartus Prime not run. The recorded Icarus Verilog 12.0 with a Tcl fixture run used an independent, unofficial implementation and is kept as reference evidence only."
+        ],
+        "notes": "Reopened as pending on 2026-12-18 by the toolchain audit. Corpus policy counts only a language's official or reference toolchain as verification. The Icarus Verilog 12.0 with a Tcl fixture run stays in the evidence log as reference but is not counted. Intel Quartus Prime remains untested.",
         "verified_artifact_sha256": {
           "examples/#579 Quartus Simulation IP/hello.sip": "e1fa770a71a9f0264a111575fa10e6634613811421a4f3136dc289cfcde5be7f",
           "examples/#579 Quartus Simulation IP/hello_tb.v": "187e7bc57926bf4fd6b0b4d45e246c0b02ef386b838949afb7ee69dd8c6b8955"
@@ -33760,7 +33827,7 @@
       "example": {
         "semantic_goal": "Compilare ed eseguire QuickBASIC console.",
         "validation_mode": "native_tool_or_format_consumer",
-        "toolchain": "FreeBASIC Compiler - Version 1.10.1 (2023-12-24), built for linux-x86_64 (64bit) / QB dialect",
+        "toolchain": "Microsoft QuickBASIC (official toolchain, not yet run); FreeBASIC 1.10.1 in QB mode was run as an unofficial reference only",
         "files": [
           "examples/#580 QuickBASIC/README.md",
           "examples/#580 QuickBASIC/hello.bas",
@@ -33770,7 +33837,7 @@
           "examples/#580 QuickBASIC/verification/native_20261118_main.json"
         ],
         "build_command": null,
-        "run_or_check_command": "fbc -lang qb hello.bas -x hello; ./hello",
+        "run_or_check_command": "Check the unchanged sample with Microsoft QuickBASIC and confirm the expected result.",
         "expected_result": "Hello, World!",
         "sources": [
           "https://archive.org/details/ms-quickbasic-4.5"
@@ -33780,14 +33847,16 @@
         "implementation_status": "created",
         "existence_verified": true,
         "artifact_created": true,
-        "syntax_verified": true,
-        "semantic_verified": true,
-        "verification_status": "verified",
+        "syntax_verified": false,
+        "semantic_verified": false,
+        "verification_status": "blocked",
         "verification_platform": "Linux-6.6.87.2-microsoft-standard-WSL2-x86_64-with-glibc2.39",
         "verification_timestamp_utc": "2026-11-18T16:52:41.494263+00:00",
         "verification_log": "examples/#580 QuickBASIC/verification/native_20261118_main.json",
-        "blockers": [],
-        "notes": "FreeBASIC compiled the original in QuickBASIC compatibility mode. The resulting native executable printed the exact greeting.",
+        "blockers": [
+          "Microsoft QuickBASIC not run. The recorded FreeBASIC 1.10.1 in QB mode run used an independent, unofficial implementation and is kept as reference evidence only."
+        ],
+        "notes": "Reopened as pending on 2026-12-18 by the toolchain audit. Corpus policy counts only a language's official or reference toolchain as verification. The FreeBASIC 1.10.1 in QB mode run stays in the evidence log as reference but is not counted. Microsoft QuickBASIC remains untested.",
         "verified_artifact_sha256": {
           "examples/#580 QuickBASIC/hello.bas": "d3c87d5573d2813187ed9d1de3fb1e20e001f4dc79c845c0f7c24af26789dae7"
         }
@@ -34542,7 +34611,7 @@
       "example": {
         "semantic_goal": "Compilare RPGLE free-format e visualizzare il saluto con DSPLY.",
         "validation_mode": "ibmi_compile_and_display",
-        "toolchain": "JaRIKo RPGLE interpreter 1.5.0",
+        "toolchain": "The IBM i ILE RPG compiler (official toolchain, not yet run); JaRIKo 1.5.0 was run as an unofficial reference only",
         "files": [
           "examples/#593 RPGLE/hello.rpgle",
           "examples/#593 RPGLE/variants/sqlrpgle-34018e4d/hello.sqlrpgle",
@@ -34551,7 +34620,7 @@
           "examples/#593 RPGLE/verification/native_20261119_wave800_main.json"
         ],
         "build_command": null,
-        "run_or_check_command": "java -cp <JaRIKo dependencies> RunRpg.java <source directory>",
+        "run_or_check_command": "Check the unchanged sample with the IBM i ILE RPG compiler and confirm the expected result.",
         "expected_result": "messaggio DSPLY Hello, World!.",
         "sources": [
           {
@@ -34564,14 +34633,16 @@
         "implementation_status": "created",
         "existence_verified": true,
         "artifact_created": true,
-        "syntax_verified": true,
-        "semantic_verified": true,
-        "verification_status": "verified",
+        "syntax_verified": false,
+        "semantic_verified": false,
+        "verification_status": "blocked",
         "verification_platform": "Linux-6.6.87.2-microsoft-standard-WSL2-x86_64-with-glibc2.39",
         "verification_timestamp_utc": "2026-11-19T17:39:20.854576+00:00",
         "verification_log": "examples/#593 RPGLE/verification/native_20261119_wave800_main.json",
-        "blockers": [],
-        "notes": "The compatible RPGLE interpreter loaded the complete source. Its DSPLY sink emitted the exact greeting.",
+        "blockers": [
+          "The IBM i ILE RPG compiler not run. The recorded JaRIKo 1.5.0 run used an independent, unofficial implementation and is kept as reference evidence only."
+        ],
+        "notes": "Reopened as pending on 2026-12-18 by the toolchain audit. Corpus policy counts only a language's official or reference toolchain as verification. The JaRIKo 1.5.0 run stays in the evidence log as reference but is not counted. The IBM i ILE RPG compiler remains untested.",
         "verified_artifact_sha256": {
           "examples/#593 RPGLE/hello.rpgle": "918276726ec8fb90efb489368cc41a53df4b44e354a0608cb8d606c635d56ef1"
         }
@@ -35797,7 +35868,7 @@
       "example": {
         "semantic_goal": "Compilare una risorsa Mac Rez TEXT originale con il saluto nel payload.",
         "validation_mode": "genuine_native_tool_or_pending",
-        "toolchain": "Retro68 native Rez v2019.8.2",
+        "toolchain": "Apple Rez (Xcode or MPW) (official toolchain, not yet run); Retro68 Rez was run as an unofficial reference only",
         "files": [
           "examples/#614 Rez/hello.r",
           "examples/#614 Rez/README.md",
@@ -35805,7 +35876,7 @@
           "examples/#614 Rez/verification/native_20261118_wave736_main.json"
         ],
         "build_command": null,
-        "run_or_check_command": "Rez -I. hello.r -o hello.rsrc.bin with the recorded TEXT resource definition",
+        "run_or_check_command": "Check the unchanged sample with Apple Rez (Xcode or MPW) and confirm the expected result.",
         "expected_result": "Hello, World! nell’output o nel dato conforme, secondo l’ambito descritto.",
         "primary_artifacts": [
           "examples/#614 Rez/hello.r"
@@ -35818,14 +35889,16 @@
         "implementation_status": "created",
         "existence_verified": true,
         "artifact_created": true,
-        "syntax_verified": true,
-        "semantic_verified": true,
-        "verification_status": "verified",
+        "syntax_verified": false,
+        "semantic_verified": false,
+        "verification_status": "blocked",
         "verification_platform": "Linux-6.6.87.2-microsoft-standard-WSL2-x86_64-with-glibc2.39",
         "verification_timestamp_utc": "2026-11-18T21:22:56.829124+00:00",
         "verification_log": "examples/#614 Rez/verification/native_20261118_wave736_main.json",
-        "blockers": [],
-        "notes": "The published compatible Rez compiler processed the unchanged original source and its resource file contains the named resource type and exact greeting bytes.",
+        "blockers": [
+          "Apple Rez (Xcode or MPW) not run. The recorded Retro68 Rez run used an independent, unofficial implementation and is kept as reference evidence only."
+        ],
+        "notes": "Reopened as pending on 2026-12-18 by the toolchain audit. Corpus policy counts only a language's official or reference toolchain as verification. The Retro68 Rez run stays in the evidence log as reference but is not counted. Apple Rez (Xcode or MPW) remains untested.",
         "verified_artifact_sha256": {
           "examples/#614 Rez/hello.r": "3fd1a6c3803927c2bf1659b38e4b7680f538394fd8fca0f86a01b5613c636314"
         }
@@ -36918,7 +36991,7 @@
       "example": {
         "semantic_goal": "Eseguire un DATA step SAS e scrivere Hello, World! nel log.",
         "validation_mode": "native_sas_data_step",
-        "toolchain": "StatLang 0.2.0, open-source interpreter of the exercised SAS subset",
+        "toolchain": "SAS (official toolchain, not yet run); StatLang 0.2.0 was run as an unofficial reference only",
         "files": [
           "examples/#629 SAS/README.md",
           "examples/#629 SAS/hello.sas",
@@ -36926,7 +36999,7 @@
           "examples/#629 SAS/verification/native_20261119_wave800_main.json"
         ],
         "build_command": null,
-        "run_or_check_command": "python run_sas.py hello.sas",
+        "run_or_check_command": "Check the unchanged sample with SAS and confirm the expected result.",
         "expected_result": "Hello, World! nel log SAS.",
         "sources": [
           "https://support.sas.com/documentation/cdl/en/basess/58133/HTML/default/a002108635.htm"
@@ -36936,14 +37009,16 @@
         "implementation_status": "created",
         "existence_verified": true,
         "artifact_created": true,
-        "syntax_verified": true,
-        "semantic_verified": true,
-        "verification_status": "verified",
+        "syntax_verified": false,
+        "semantic_verified": false,
+        "verification_status": "blocked",
         "verification_platform": "Linux-6.6.87.2-microsoft-standard-WSL2-x86_64-with-glibc2.39",
         "verification_timestamp_utc": "2026-11-19T17:50:24.526248+00:00",
         "verification_log": "examples/#629 SAS/verification/native_20261119_wave800_main.json",
-        "blockers": [],
-        "notes": "Upstream StatLang expanded a SAS macro variable and its %PUT statement emitted the exact greeting. This proof covers the SAS macro subset used by the finalized code.",
+        "blockers": [
+          "SAS not run. The recorded StatLang 0.2.0 run used an independent, unofficial implementation and is kept as reference evidence only."
+        ],
+        "notes": "Reopened as pending on 2026-12-18 by the toolchain audit. Corpus policy counts only a language's official or reference toolchain as verification. The StatLang 0.2.0 run stays in the evidence log as reference but is not counted. SAS remains untested.",
         "verified_artifact_sha256": {
           "examples/#629 SAS/hello.sas": "51f28039e198f1db68c2fa25842601e39d99479a9ad0909ef4c610d0b71a108e"
         }
@@ -37257,7 +37332,7 @@
       "example": {
         "semantic_goal": "Eseguire SQF e scrivere Hello, World! nel log.",
         "validation_mode": "native_sqf_run",
-        "toolchain": "${SCRATCH}/tools/sqf-v2026.04.03-ed9f5f5/dist/sqfvm_linux_x64_gcc/sqfvm  version: 2.0.0 - Apr  3 2026 14:30:16 (ed9f5f58a991ed00ff59858e68e01ffcaab89e04)",
+        "toolchain": "Arma 3 (official toolchain, not yet run); SQF-VM 2.0.0 was run as an unofficial reference only",
         "files": [
           "examples/#635 SQF/README.md",
           "examples/#635 SQF/hello.sqf",
@@ -37267,7 +37342,7 @@
           "examples/#635 SQF/verification/native_20261118_main.json"
         ],
         "build_command": null,
-        "run_or_check_command": "sqfvm -a --input-sqf hello.sqf",
+        "run_or_check_command": "Check the unchanged sample with Arma 3 and confirm the expected result.",
         "expected_result": "Hello, World! nel log SQF.",
         "sources": [
           "https://community.bohemia.net/wiki/diag_log"
@@ -37277,14 +37352,16 @@
         "implementation_status": "created",
         "existence_verified": true,
         "artifact_created": true,
-        "syntax_verified": true,
-        "semantic_verified": true,
-        "verification_status": "verified",
+        "syntax_verified": false,
+        "semantic_verified": false,
+        "verification_status": "blocked",
         "verification_platform": "Linux-6.6.87.2-microsoft-standard-WSL2-x86_64-with-glibc2.39",
         "verification_timestamp_utc": "2026-11-18T16:11:01.318259+00:00",
         "verification_log": "examples/#635 SQF/verification/native_20261118_main.json",
-        "blockers": [],
-        "notes": "The standalone SQF-VM interpreted the original format/diag_log program and recorded the greeting in its diagnostic output.",
+        "blockers": [
+          "Arma 3 not run. The recorded SQF-VM 2.0.0 run used an independent, unofficial implementation and is kept as reference evidence only."
+        ],
+        "notes": "Reopened as pending on 2026-12-18 by the toolchain audit. Corpus policy counts only a language's official or reference toolchain as verification. The SQF-VM 2.0.0 run stays in the evidence log as reference but is not counted. Arma 3 remains untested.",
         "verified_artifact_sha256": {
           "examples/#635 SQF/hello.sqf": "e43d7de4c661c6aacc3d4a7663846923b44634c87bf35174a6ad1db86574bf43"
         }
@@ -37391,7 +37468,7 @@
       "example": {
         "semantic_goal": "Creare una procedura SQL PL che restituisce Hello, World! in un parametro OUT.",
         "validation_mode": "native_db2_procedure",
-        "toolchain": "HSQLDB 2.7.4 compatible SQL/PSM engine",
+        "toolchain": "IBM Db2 (official toolchain, not yet run); HSQLDB 2.7.4 was run as an unofficial reference only",
         "files": [
           "examples/#637 SQLPL/README.md",
           "examples/#637 SQLPL/hello.db2",
@@ -37400,7 +37477,7 @@
           "examples/#637 SQLPL/verification/native_20261118_wave736_main.json"
         ],
         "build_command": null,
-        "run_or_check_command": "java -cp <HSQLDB 2.7.4 jar> Check.java",
+        "run_or_check_command": "Check the unchanged sample with IBM Db2 and confirm the expected result.",
         "expected_result": "Il parametro OUT greeting vale Hello, World! dopo CALL corpus_greeting(?).",
         "sources": [
           "https://www.ibm.com/docs/en/db2-for-zos/12.0.0?topic=procedures-sql-procedure-body"
@@ -37410,14 +37487,16 @@
         "implementation_status": "created",
         "existence_verified": true,
         "artifact_created": true,
-        "syntax_verified": true,
-        "semantic_verified": true,
-        "verification_status": "verified",
+        "syntax_verified": false,
+        "semantic_verified": false,
+        "verification_status": "blocked",
         "verification_platform": "Linux-6.6.87.2-microsoft-standard-WSL2-x86_64-with-glibc2.39",
         "verification_timestamp_utc": "2026-11-18T21:05:06.935891+00:00",
         "verification_log": "examples/#637 SQLPL/verification/native_20261118_wave736_main.json",
-        "blockers": [],
-        "notes": "The compatible SQL/PSM engine created the procedure and invoked it through JDBC. The registered OUT parameter returned the exact greeting.",
+        "blockers": [
+          "IBM Db2 not run. The recorded HSQLDB 2.7.4 run used an independent, unofficial implementation and is kept as reference evidence only."
+        ],
+        "notes": "Reopened as pending on 2026-12-18 by the toolchain audit. Corpus policy counts only a language's official or reference toolchain as verification. The HSQLDB 2.7.4 run stays in the evidence log as reference but is not counted. IBM Db2 remains untested.",
         "verified_artifact_sha256": {
           "examples/#637 SQLPL/hello.db2": "c55e4740aa4e5219fe0e088e5b65551464ee9bc543a93270c6319643462b9dd8"
         }
@@ -38381,14 +38460,14 @@
       "example": {
         "semantic_goal": "Caricare uno shader ShaderLab con proprieta del saluto nel material inspector.",
         "validation_mode": "native_tool_or_format_consumer",
-        "toolchain": "DerpyNewbie ShaderLabParser 0.1.0 and glslang SPIR-V tools",
+        "toolchain": "Unity (official toolchain, not yet run); ShaderLabParser 0.1.0 with glslang was run as an unofficial reference only",
         "files": [
           "examples/#655 ShaderLab/README.md",
           "examples/#655 ShaderLab/hello.shader",
           "examples/#655 ShaderLab/verification/native_20261119_wave800_main.json"
         ],
         "build_command": null,
-        "run_or_check_command": "inspect_shader hello.shader; glslangValidator -D -V -S frag -e frag bound.frag.hlsl; spirv-val bound.spv",
+        "run_or_check_command": "Check the unchanged sample with Unity and confirm the expected result.",
         "expected_result": "Hello, World!",
         "sources": [
           "https://docs.unity3d.com/Manual/SL-Properties.html"
@@ -38398,14 +38477,16 @@
         "implementation_status": "created",
         "existence_verified": true,
         "artifact_created": true,
-        "syntax_verified": true,
-        "semantic_verified": true,
-        "verification_status": "verified",
+        "syntax_verified": false,
+        "semantic_verified": false,
+        "verification_status": "blocked",
         "verification_platform": "Linux-6.6.87.2-microsoft-standard-WSL2-x86_64-with-glibc2.39",
         "verification_timestamp_utc": "2026-11-19T18:27:02.821154+00:00",
         "verification_log": "examples/#655 ShaderLab/verification/native_20261119_wave800_main.json",
-        "blockers": [],
-        "notes": "The headless parser resolved the exact greeting as the display label of the typed _Color material property and verified its default RGBA values. The pass uses an HLSL fragment program whose emitted SPIR-V loads the matching property and writes it to the output.",
+        "blockers": [
+          "Unity not run. The recorded ShaderLabParser 0.1.0 with glslang run used an independent, unofficial implementation and is kept as reference evidence only."
+        ],
+        "notes": "Reopened as pending on 2026-12-18 by the toolchain audit. Corpus policy counts only a language's official or reference toolchain as verification. The ShaderLabParser 0.1.0 with glslang run stays in the evidence log as reference but is not counted. Unity remains untested.",
         "verified_artifact_sha256": {
           "examples/#655 ShaderLab/hello.shader": "45a8a330756bff6f4ebbe50d2af11f758c1cb4bbf117240b92800e3b0506eaaa"
         }
@@ -40791,7 +40872,7 @@
       "example": {
         "semantic_goal": "Mostrare il saluto con Disp in un programma TI-BASIC esportato come testo.",
         "validation_mode": "genuine_native_tool_or_pending",
-        "toolchain": "ti842py TI-BASIC compatible transpiler",
+        "toolchain": "TI's calculators or official TI software (official toolchain, not yet run); ti842py was run as an unofficial reference only",
         "files": [
           "examples/#696 TI Program/hello.8xp.txt",
           "examples/#696 TI Program/README.md",
@@ -40804,7 +40885,7 @@
           "examples/#696 TI Program/verification/native_20261118_wave736_main.json"
         ],
         "build_command": null,
-        "run_or_check_command": "ti842py hello.txt from the inert .8xp.txt listing",
+        "run_or_check_command": "Check the unchanged sample with TI's calculators or official TI software and confirm the expected result.",
         "expected_result": "Hello, World! nel risultato conforme, secondo lÃ¢â‚¬â„¢ambito descritto.",
         "primary_artifacts": [
           "examples/#696 TI Program/hello.8xp.txt"
@@ -40817,14 +40898,16 @@
         "implementation_status": "created",
         "existence_verified": true,
         "artifact_created": true,
-        "syntax_verified": true,
-        "semantic_verified": true,
-        "verification_status": "verified",
+        "syntax_verified": false,
+        "semantic_verified": false,
+        "verification_status": "blocked",
         "verification_platform": "Linux-6.6.87.2-microsoft-standard-WSL2-x86_64-with-glibc2.39",
         "verification_timestamp_utc": "2026-11-18T20:11:36.994000+00:00",
         "verification_log": "examples/#696 TI Program/verification/native_20261118_wave736_main.json",
-        "blockers": [],
-        "notes": "The published TI-BASIC transpiler executed the original listing body and its Disp command produced the exact greeting.",
+        "blockers": [
+          "TI's calculators or official TI software not run. The recorded ti842py run used an independent, unofficial implementation and is kept as reference evidence only."
+        ],
+        "notes": "Reopened as pending on 2026-12-18 by the toolchain audit. Corpus policy counts only a language's official or reference toolchain as verification. The ti842py run stays in the evidence log as reference but is not counted. TI's calculators or official TI software remains untested.",
         "verified_artifact_sha256": {
           "examples/#696 TI Program/hello.8xp.txt": "089d30f526f98733ae6aaddaac77d099c7746da1e927b4491eb28cb4c75fad17"
         }
@@ -40963,7 +41046,7 @@
       "example": {
         "semantic_goal": "Descrivere un modello tabulare TMDL con una misura DAX originale che restituisce il saluto.",
         "validation_mode": "genuine_native_tool_or_pending",
-        "toolchain": "sidemantic 0.13.1; duckdb 2.0.0 with native Rust DAX parser",
+        "toolchain": "Power BI Desktop or Analysis Services (official toolchain, not yet run); sidemantic 0.13.1 with DuckDB was run as an unofficial reference only",
         "files": [
           "examples/#699 TMDL/model.tmdl",
           "examples/#699 TMDL/README.md",
@@ -40972,7 +41055,7 @@
           "examples/#699 TMDL/verification/native_20261119_wave800_main.json"
         ],
         "build_command": null,
-        "run_or_check_command": "python evaluate_measure.py",
+        "run_or_check_command": "Check the unchanged sample with Power BI Desktop or Analysis Services and confirm the expected result.",
         "expected_result": "Hello, World! nel risultato conforme, secondo lÃ¢â‚¬â„¢ambito descritto.",
         "primary_artifacts": [
           "examples/#699 TMDL/model.tmdl",
@@ -40986,14 +41069,16 @@
         "implementation_status": "created",
         "existence_verified": true,
         "artifact_created": true,
-        "syntax_verified": true,
-        "semantic_verified": true,
-        "verification_status": "verified",
+        "syntax_verified": false,
+        "semantic_verified": false,
+        "verification_status": "blocked",
         "verification_platform": "Linux-6.6.87.2-microsoft-standard-WSL2-x86_64-with-glibc2.39",
         "verification_timestamp_utc": "2026-11-19T12:40:07.594640+00:00",
         "verification_log": "examples/#699 TMDL/verification/native_20261119_wave800_main.json",
-        "blockers": [],
-        "notes": "Sidemantic loaded the unchanged TMDL project and its measure. The native DAX parser produced a typed constant string for the measure. The test selected that value as a string through a parameterized DuckDB query.",
+        "blockers": [
+          "Power BI Desktop or Analysis Services not run. The recorded sidemantic 0.13.1 with DuckDB run used an independent, unofficial implementation and is kept as reference evidence only."
+        ],
+        "notes": "Reopened as pending on 2026-12-18 by the toolchain audit. Corpus policy counts only a language's official or reference toolchain as verification. The sidemantic 0.13.1 with DuckDB run stays in the evidence log as reference but is not counted. Power BI Desktop or Analysis Services remains untested.",
         "verified_artifact_sha256": {
           "examples/#699 TMDL/model.tmdl": "b1f6a9eaad09f040b4c96dffe5a3022d46f259d9d795ae61907fc40c0976cd52",
           "examples/#699 TMDL/tables/Greeting.tmdl": "b750d508632e88fb39103edf89025f6b090d5b16ce9b79f703d8bec1e1d042d1"
@@ -41144,14 +41229,14 @@
       "example": {
         "semantic_goal": "Eseguire TSQL e restituire Hello, World! da SELECT.",
         "validation_mode": "native_tsql_query",
-        "toolchain": "AlaSQL 4.23.1 T-SQL-compatible embedded engine",
+        "toolchain": "Microsoft SQL Server (official toolchain, not yet run); AlaSQL 4.23.1 was run as an unofficial reference only",
         "files": [
           "examples/#702 TSQL/README.md",
           "examples/#702 TSQL/hello.sql",
           "examples/#702 TSQL/verification/native_20261118_wave736_main.json"
         ],
         "build_command": null,
-        "run_or_check_command": "node run.cjs",
+        "run_or_check_command": "Check the unchanged sample with Microsoft SQL Server and confirm the expected result.",
         "expected_result": "Una riga, greeting = Hello, World!.",
         "sources": [
           "https://learn.microsoft.com/en-us/sql/t-sql/language-elements/string-operators-transact-sql?view=sql-server-2017"
@@ -41161,14 +41246,16 @@
         "implementation_status": "created",
         "existence_verified": true,
         "artifact_created": true,
-        "syntax_verified": true,
-        "semantic_verified": true,
-        "verification_status": "verified",
+        "syntax_verified": false,
+        "semantic_verified": false,
+        "verification_status": "blocked",
         "verification_platform": "Linux-6.6.87.2-microsoft-standard-WSL2-x86_64-with-glibc2.39",
         "verification_timestamp_utc": "2026-11-18T19:57:28.580453+00:00",
         "verification_log": "examples/#702 TSQL/verification/native_20261118_wave736_main.json",
-        "blockers": [],
-        "notes": "The standalone compatible SQL engine ran the original T-SQL declaration and expression against an empty local context and returned one exact greeting.",
+        "blockers": [
+          "Microsoft SQL Server not run. The recorded AlaSQL 4.23.1 run used an independent, unofficial implementation and is kept as reference evidence only."
+        ],
+        "notes": "Reopened as pending on 2026-12-18 by the toolchain audit. Corpus policy counts only a language's official or reference toolchain as verification. The AlaSQL 4.23.1 run stays in the evidence log as reference but is not counted. Microsoft SQL Server remains untested.",
         "verified_artifact_sha256": {
           "examples/#702 TSQL/hello.sql": "9da30f574affddf28ab079771eae8212c4cf9c99862ddf0fcdc40d72d0ded7b4"
         }
@@ -41411,14 +41498,14 @@
       "example": {
         "semantic_goal": "Inserire Hello, World! quando Talon riconosce il comando hello world.",
         "validation_mode": "native_talon_action",
-        "toolchain": "Talon community native Tree-sitter grammar with a voice-binding semantic probe",
+        "toolchain": "Talon Voice (official toolchain, not yet run); a community tree-sitter grammar with a probe was run as an unofficial reference only",
         "files": [
           "examples/#707 Talon/README.md",
           "examples/#707 Talon/hello.talon",
           "examples/#707 Talon/verification/native_20261119_wave800_main.json"
         ],
         "build_command": null,
-        "run_or_check_command": "python evaluate.py",
+        "run_or_check_command": "Check the unchanged sample with Talon Voice and confirm the expected result.",
         "expected_result": "Testo inserito Hello, World!.",
         "sources": [
           "https://talonvoice.com/docs/"
@@ -41428,14 +41515,16 @@
         "implementation_status": "created",
         "existence_verified": true,
         "artifact_created": true,
-        "syntax_verified": true,
-        "semantic_verified": true,
-        "verification_status": "verified",
+        "syntax_verified": false,
+        "semantic_verified": false,
+        "verification_status": "blocked",
         "verification_platform": "Linux-6.6.87.2-microsoft-standard-WSL2-x86_64-with-glibc2.39",
         "verification_timestamp_utc": "2026-11-19T13:55:26.140157+00:00",
         "verification_log": "examples/#707 Talon/verification/native_20261119_wave800_main.json",
-        "blockers": [],
-        "notes": "The compatible grammar resolved the exact spoken phrase binding to the insert action and decoded its string argument. The test exercises the file’s command mapping headlessly.",
+        "blockers": [
+          "Talon Voice not run. The recorded a community tree-sitter grammar with a probe run used an independent, unofficial implementation and is kept as reference evidence only."
+        ],
+        "notes": "Reopened as pending on 2026-12-18 by the toolchain audit. Corpus policy counts only a language's official or reference toolchain as verification. The a community tree-sitter grammar with a probe run stays in the evidence log as reference but is not counted. Talon Voice remains untested.",
         "verified_artifact_sha256": {
           "examples/#707 Talon/hello.talon": "ae24d25a5cda3a0ec068a5c8f5003ce5272c68ecea718835f48a7e27e80956b1"
         }
@@ -42954,7 +43043,7 @@
       "example": {
         "semantic_goal": "Caricare una scena Unity originale con GameObject del saluto.",
         "validation_mode": "native_tool_or_format_consumer",
-        "toolchain": "UnityParser 1.0.0 compatible Unity YAML document reader",
+        "toolchain": "The Unity Editor (official toolchain, not yet run); UnityParser 1.0.0 was run as an unofficial reference only",
         "files": [
           "examples/#734 Unity3D Asset/README.md",
           "examples/#734 Unity3D Asset/hello.unity",
@@ -42981,7 +43070,7 @@
           "examples/#734 Unity3D Asset/verification/native_20261118_wave736_main.json"
         ],
         "build_command": null,
-        "run_or_check_command": "python check.py",
+        "run_or_check_command": "Check the unchanged sample with the Unity Editor and confirm the expected result.",
         "expected_result": "Hello, World!",
         "sources": [
           "https://docs.unity3d.com/Manual/FormatDescription.html"
@@ -42991,14 +43080,16 @@
         "implementation_status": "created",
         "existence_verified": true,
         "artifact_created": true,
-        "syntax_verified": true,
-        "semantic_verified": true,
-        "verification_status": "verified",
+        "syntax_verified": false,
+        "semantic_verified": false,
+        "verification_status": "blocked",
         "verification_platform": "Linux-6.6.87.2-microsoft-standard-WSL2-x86_64-with-glibc2.39",
         "verification_timestamp_utc": "2026-11-18T19:36:53.159267+00:00",
         "verification_log": "examples/#734 Unity3D Asset/verification/native_20261118_wave736_main.json",
-        "blockers": [],
-        "notes": "The Unity-specific reader resolved both serialized Unity object types and their reciprocal local file IDs, then read back the exact GameObject name from the original asset.",
+        "blockers": [
+          "The Unity Editor not run. The recorded UnityParser 1.0.0 run used an independent, unofficial implementation and is kept as reference evidence only."
+        ],
+        "notes": "Reopened as pending on 2026-12-18 by the toolchain audit. Corpus policy counts only a language's official or reference toolchain as verification. The UnityParser 1.0.0 run stays in the evidence log as reference but is not counted. The Unity Editor remains untested.",
         "verified_artifact_sha256": {
           "examples/#734 Unity3D Asset/hello.unity": "4f57920d6e50f323b6acad063bf4979a384959b4e90e74d0103dd6ae5a87c4b5"
         }
@@ -43349,7 +43440,7 @@
       "example": {
         "semantic_goal": "Eseguire una macro VBA e scrivere il saluto nella Immediate Window.",
         "validation_mode": "vba_macro_and_immediate_window",
-        "toolchain": "Microsoft Windows Script Host VBScript via cscript.exe",
+        "toolchain": "Microsoft Office VBA (official toolchain, not yet run); VBScript (cscript.exe) with a Debug fixture was run as an unofficial reference only",
         "files": [
           "examples/#741 VBA/hello.bas",
           "examples/#741 VBA/variants/cls-699ea095/hello.cls",
@@ -43363,7 +43454,7 @@
           "examples/#741 VBA/verification/native_20261212_excel_frm_cls.json"
         ],
         "build_command": null,
-        "run_or_check_command": "cscript.exe //B //Nologo program.vbs",
+        "run_or_check_command": "Check the unchanged sample with Microsoft Office VBA and confirm the expected result.",
         "expected_result": "Hello, World! nella finestra immediata.",
         "sources": [
           {
@@ -43376,14 +43467,16 @@
         "implementation_status": "created",
         "existence_verified": true,
         "artifact_created": true,
-        "syntax_verified": true,
-        "semantic_verified": true,
-        "verification_status": "verified",
+        "syntax_verified": false,
+        "semantic_verified": false,
+        "verification_status": "blocked",
         "verification_platform": "Windows x64",
         "verification_timestamp_utc": "2026-11-18T20:40:18.947446+00:00",
         "verification_log": "examples/#741 VBA/verification/native_20261118_wave736_main.json",
-        "blockers": [],
-        "notes": "The Microsoft VBScript interpreter executed the unchanged VBA routine in the shared language subset. A console fixture for the VBA Debug object received the exact Debug.Print argument.",
+        "blockers": [
+          "Microsoft Office VBA not run. The recorded VBScript (cscript.exe) with a Debug fixture run used an independent, unofficial implementation and is kept as reference evidence only."
+        ],
+        "notes": "Reopened as pending on 2026-12-18 by the toolchain audit. Corpus policy counts only a language's official or reference toolchain as verification. The VBScript (cscript.exe) with a Debug fixture run stays in the evidence log as reference but is not counted. Microsoft Office VBA remains untested.",
         "verified_artifact_sha256": {
           "examples/#741 VBA/hello.bas": "2d8b60a6dac247917e0fe3a497e901430668af0fdfaeca8421dd7a429d0ba9d3"
         }
@@ -44271,7 +44364,7 @@
       "example": {
         "semantic_goal": "Compilare un progetto Visual Basic 6 e mostrare il saluto con MsgBox.",
         "validation_mode": "vb6_project_compile_and_dialog",
-        "toolchain": "VB6 Studio Web 0.6.0 compatible compiler and JS virtual machine",
+        "toolchain": "Microsoft Visual Basic 6.0 (official toolchain, not yet run); VB6 Studio Web 0.6.0 was run as an unofficial reference only",
         "files": [
           "examples/#756 Visual Basic 6.0/hello.bas",
           "examples/#756 Visual Basic 6.0/hello.vbp",
@@ -44290,7 +44383,7 @@
           "examples/#756 Visual Basic 6.0/verification/native_20261118_wave736_main.json"
         ],
         "build_command": null,
-        "run_or_check_command": "node verify-vb6.mjs <VB6 Studio Web checkout file URL>",
+        "run_or_check_command": "Check the unchanged sample with Microsoft Visual Basic 6.0 and confirm the expected result.",
         "expected_result": "progetto compilato; finestra MsgBox Hello, World!.",
         "sources": [
           {
@@ -44303,14 +44396,16 @@
         "implementation_status": "created",
         "existence_verified": true,
         "artifact_created": true,
-        "syntax_verified": true,
-        "semantic_verified": true,
-        "verification_status": "verified",
+        "syntax_verified": false,
+        "semantic_verified": false,
+        "verification_status": "blocked",
         "verification_platform": "Linux-6.6.87.2-microsoft-standard-WSL2-x86_64-with-glibc2.39",
         "verification_timestamp_utc": "2026-11-18T20:55:34.177368+00:00",
         "verification_log": "examples/#756 Visual Basic 6.0/verification/native_20261118_wave736_main.json",
-        "blockers": [],
-        "notes": "The published compatible tool read the original VBP and BAS, compiled the project and invoked its declared Sub Main. The virtual machine passed the exact greeting to the headless MsgBox callback.",
+        "blockers": [
+          "Microsoft Visual Basic 6.0 not run. The recorded VB6 Studio Web 0.6.0 run used an independent, unofficial implementation and is kept as reference evidence only."
+        ],
+        "notes": "Reopened as pending on 2026-12-18 by the toolchain audit. Corpus policy counts only a language's official or reference toolchain as verification. The VB6 Studio Web 0.6.0 run stays in the evidence log as reference but is not counted. Microsoft Visual Basic 6.0 remains untested.",
         "verified_artifact_sha256": {
           "examples/#756 Visual Basic 6.0/hello.bas": "53015c053cd136264fc139ea98886ebb3a353bf339cf18fa5b73c81432633c7f",
           "examples/#756 Visual Basic 6.0/hello.vbp": "bede8288dd5e858f9d829fa687d4278a6ea92aaf3f116949cf7ef594c3e16106"
@@ -45291,7 +45386,7 @@
       "example": {
         "semantic_goal": "File di importazione Windows Registry originale, con valore Message = `Hello, World!` sotto HKCU\\Software\\CorpusGreeting.",
         "validation_mode": "native_registry_import_in_disposable_environment_pending",
-        "toolchain": "reged version 0.1 140201, (c) Petter N Hagen",
+        "toolchain": "Windows Registry Editor or reg.exe (official toolchain, not yet run); reged from chntpw was run as an unofficial reference only",
         "files": [
           "examples/#773 Windows Registry Entries/hello.reg",
           "examples/#773 Windows Registry Entries/README.md",
@@ -45299,7 +45394,7 @@
           "examples/#773 Windows Registry Entries/verification/native_20261118_wave736_main.json"
         ],
         "build_command": null,
-        "run_or_check_command": "reged -C -I registry.hive HKEY_CURRENT_USER hello.reg; reged -x registry.hive HKEY_CURRENT_USER \\Software\\CorpusGreeting returned.reg",
+        "run_or_check_command": "Check the unchanged sample with Windows Registry Editor or reg.exe and confirm the expected result.",
         "expected_result": "Importazione riuscita e valore Message uguale a Hello, World! nell’ambiente usa e getta.",
         "primary_artifacts": [
           "examples/#773 Windows Registry Entries/hello.reg"
@@ -45313,14 +45408,16 @@
         "implementation_status": "created",
         "existence_verified": true,
         "artifact_created": true,
-        "syntax_verified": true,
-        "semantic_verified": true,
-        "verification_status": "verified",
+        "syntax_verified": false,
+        "semantic_verified": false,
+        "verification_status": "blocked",
         "verification_platform": "Linux-6.6.87.2-microsoft-standard-WSL2-x86_64-with-glibc2.39",
         "verification_timestamp_utc": "2026-11-18T19:10:22.551723+00:00",
         "verification_log": "examples/#773 Windows Registry Entries/verification/native_20261118_wave736_main.json",
-        "blockers": [],
-        "notes": "The Windows-compatible reged consumer imported the unchanged file into a disposable binary hive, then exported its persisted key with the exact string value. The host registry was outside the fixture.",
+        "blockers": [
+          "Windows Registry Editor or reg.exe not run. The recorded reged from chntpw run used an independent, unofficial implementation and is kept as reference evidence only."
+        ],
+        "notes": "Reopened as pending on 2026-12-18 by the toolchain audit. Corpus policy counts only a language's official or reference toolchain as verification. The reged from chntpw run stays in the evidence log as reference but is not counted. Windows Registry Editor or reg.exe remains untested.",
         "verified_artifact_sha256": {
           "examples/#773 Windows Registry Entries/hello.reg": "0fba7ab574c108af3a2f969a429a4162e50b0261fb2decc60c155ff7acd2bc5a"
         }
@@ -45346,7 +45443,7 @@
       "example": {
         "semantic_goal": "Funzione globale WitcherScript originale CorpusGreeting() che restituisce `Hello, World!` come string.",
         "validation_mode": "witcherscript_native_compile_and_function_result_pending",
-        "toolchain": "WIDE pinned native tree-sitter WitcherScript grammar and typed constant-return check",
+        "toolchain": "The Witcher 3 script compiler (game or REDkit) (official toolchain, not yet run); a tree-sitter WitcherScript grammar with a probe was run as an unofficial reference only",
         "files": [
           "examples/#774 Witcher Script/hello.ws",
           "examples/#774 Witcher Script/README.md",
@@ -45354,7 +45451,7 @@
           "examples/#774 Witcher Script/verification/native_20261119_wave800_main.json"
         ],
         "build_command": null,
-        "run_or_check_command": "cargo run --quiet (recorded exact upstream parser dependency)",
+        "run_or_check_command": "Check the unchanged sample with The Witcher 3 script compiler (game or REDkit) and confirm the expected result.",
         "expected_result": "Compilazione riuscita e CorpusGreeting() uguale a Hello, World!.",
         "primary_artifacts": [
           "examples/#774 Witcher Script/hello.ws"
@@ -45368,14 +45465,16 @@
         "implementation_status": "created",
         "existence_verified": true,
         "artifact_created": true,
-        "syntax_verified": true,
-        "semantic_verified": true,
-        "verification_status": "verified",
+        "syntax_verified": false,
+        "semantic_verified": false,
+        "verification_status": "blocked",
         "verification_platform": "Linux-6.6.87.2-microsoft-standard-WSL2-x86_64-with-glibc2.39",
         "verification_timestamp_utc": "2026-11-19T13:32:30.089642+00:00",
         "verification_log": "examples/#774 Witcher Script/verification/native_20261119_wave800_main.json",
-        "blockers": [],
-        "notes": "The compatible native AST parser recognized the unchanged, parameterless callable. The semantic probe resolved the single reachable return and evaluated its string literal against the declared type, yielding the exact greeting.",
+        "blockers": [
+          "The Witcher 3 script compiler (game or REDkit) not run. The recorded a tree-sitter WitcherScript grammar with a probe run used an independent, unofficial implementation and is kept as reference evidence only."
+        ],
+        "notes": "Reopened as pending on 2026-12-18 by the toolchain audit. Corpus policy counts only a language's official or reference toolchain as verification. The a tree-sitter WitcherScript grammar with a probe run stays in the evidence log as reference but is not counted. The Witcher 3 script compiler (game or REDkit) remains untested.",
         "verified_artifact_sha256": {
           "examples/#774 Witcher Script/hello.ws": "0239a5afc875901724b403c428d0fd83883b2206ba8f1d82c5e1d838ddd03594"
         }
@@ -45425,7 +45524,7 @@
       "example": {
         "semantic_goal": "Espressioni Wolfram Language originali che assegnano il destinatario, compongono la stringa con StringJoin e la stampano con Print.",
         "validation_mode": "compatible_wolfram_language_engine_execution",
-        "toolchain": "Mathics3 (compatible Wolfram Language evaluator) — Mathics3 10.0.1; Running on win32 CPython 3.13.9 | packaged by Anaconda, Inc. | (main, Oct 21 2025, 19:09:58) [MSC v.1929 64 bit (AMD64)]; using SymPy 1.14.0, mpmath 1.3.0, numpy 2.3.5, cython Not installed, scipy 1.16.3, skimage 0.25.2",
+        "toolchain": "Wolfram Engine or Mathematica (official toolchain, not yet run); Mathics3 10.0.1 was run as an unofficial reference only",
         "files": [
           "examples/#775 Wolfram Language/hello.wl",
           "examples/#775 Wolfram Language/README.md",
@@ -45453,7 +45552,7 @@
           "examples/#775 Wolfram Language/variants/wlt-5420c4e1/README.md"
         ],
         "build_command": null,
-        "run_or_check_command": "python verify.py",
+        "run_or_check_command": "Check the unchanged sample with Wolfram Engine or Mathematica and confirm the expected result.",
         "expected_result": "Hello, World! dall’output Print e PASS.",
         "primary_artifacts": [
           "examples/#775 Wolfram Language/hello.wl"
@@ -45468,14 +45567,16 @@
         "implementation_status": "created",
         "existence_verified": true,
         "artifact_created": true,
-        "syntax_verified": true,
-        "semantic_verified": true,
-        "verification_status": "verified",
+        "syntax_verified": false,
+        "semantic_verified": false,
+        "verification_status": "blocked",
         "verification_platform": "Windows x64, Ubuntu 24.04 WSL2 for Linux tools",
         "verification_timestamp_utc": "2026-10-08T13:56:46.629655+00:00",
         "verification_log": "examples/#775 Wolfram Language/verification/native.json",
-        "blockers": [],
-        "notes": "Il sorgente .wl è interpretato realmente da Mathics3, motore open source compatibile con questo sottoinsieme Wolfram Language. Il driver controlla l’output Print della sessione. Non viene dichiarata una verifica con Wolfram Kernel proprietario.",
+        "blockers": [
+          "Wolfram Engine or Mathematica not run. The recorded Mathics3 10.0.1 run used an independent, unofficial implementation and is kept as reference evidence only."
+        ],
+        "notes": "Reopened as pending on 2026-12-18 by the toolchain audit. Corpus policy counts only a language's official or reference toolchain as verification. The Mathics3 10.0.1 run stays in the evidence log as reference but is not counted. Wolfram Engine or Mathematica remains untested.",
         "verified_artifact_sha256": {
           "examples/#775 Wolfram Language/hello.wl": "da6af2d870fb3a75e871f74c566f9c8892f05ac507aff4b3681d33896b34e3b6",
           "examples/#775 Wolfram Language/verify.py": "424a5616f92c0aed00630b82dbbf0743c7f39e6453d82358871afe706f43e88d"
@@ -45562,7 +45663,7 @@
       "example": {
         "semantic_goal": "Addon World of Warcraft originale: TOC Greeting.toc dichiara titolo e versione e carica Greeting.lua, che stampa `Hello, World!`.",
         "validation_mode": "native_wow_addon_loader_and_lua_bootstrap_pending",
-        "toolchain": "WoW Addon Sandbox 0.1.0 with Wasmoon Lua runtime",
+        "toolchain": "The World of Warcraft client (official toolchain, not yet run); WoW Addon Sandbox 0.1.0 with Wasmoon was run as an unofficial reference only",
         "files": [
           "examples/#777 World of Warcraft Addon Data/Greeting.lua",
           "examples/#777 World of Warcraft Addon Data/Greeting.toc",
@@ -45571,7 +45672,7 @@
           "examples/#777 World of Warcraft Addon Data/verification/native_20261118_wave736_main.json"
         ],
         "build_command": null,
-        "run_or_check_command": "npm ci --ignore-scripts; node build.cjs; node check.cjs",
+        "run_or_check_command": "Check the unchanged sample with the World of Warcraft client and confirm the expected result.",
         "expected_result": "Loader accetta Greeting.toc, carica Greeting.lua e compare Hello, World! nella chat.",
         "primary_artifacts": [
           "examples/#777 World of Warcraft Addon Data/Greeting.lua",
@@ -45586,14 +45687,16 @@
         "implementation_status": "created",
         "existence_verified": true,
         "artifact_created": true,
-        "syntax_verified": true,
-        "semantic_verified": true,
-        "verification_status": "verified",
+        "syntax_verified": false,
+        "semantic_verified": false,
+        "verification_status": "blocked",
         "verification_platform": "Linux-6.6.87.2-microsoft-standard-WSL2-x86_64-with-glibc2.39",
         "verification_timestamp_utc": "2026-11-18T21:08:54.992899+00:00",
         "verification_log": "examples/#777 World of Warcraft Addon Data/verification/native_20261118_wave736_main.json",
-        "blockers": [],
-        "notes": "The compatible addon loader opened the exact original TOC, selected its referenced Lua file and executed it. Its chat hook received the exact greeting.",
+        "blockers": [
+          "The World of Warcraft client not run. The recorded WoW Addon Sandbox 0.1.0 with Wasmoon run used an independent, unofficial implementation and is kept as reference evidence only."
+        ],
+        "notes": "Reopened as pending on 2026-12-18 by the toolchain audit. Corpus policy counts only a language's official or reference toolchain as verification. The WoW Addon Sandbox 0.1.0 with Wasmoon run stays in the evidence log as reference but is not counted. The World of Warcraft client remains untested.",
         "verified_artifact_sha256": {
           "examples/#777 World of Warcraft Addon Data/Greeting.lua": "07219cd9561b41ce1f39209958076c471b17855679c968b42767b0122423c782",
           "examples/#777 World of Warcraft Addon Data/Greeting.toc": "63348e1d1e7573793789677be5f67e8c00256b4eca405b7855af37c43cfa938e"
@@ -46501,7 +46604,7 @@
       "example": {
         "semantic_goal": "Caricare un controllo custom XPages configurato per mostrare Hello, World!.",
         "validation_mode": "native_xpages_component",
-        "toolchain": "Mojarra JSF 2.2.20 and the recorded XPages view/text compatibility tag library",
+        "toolchain": "HCL Domino (official toolchain, not yet run); Mojarra JSF 2.2.20 with an XPages tag mapping was run as an unofficial reference only",
         "files": [
           "examples/#787 XPages/Greeting.xsp",
           "examples/#787 XPages/Greeting.xsp-config",
@@ -46512,7 +46615,7 @@
           "examples/#787 XPages/verification/native_20261213_dxl_dtd_xsp_metadata.json"
         ],
         "build_command": null,
-        "run_or_check_command": "java -cp <JSF and Tomcat dependencies> XPagesTest.java",
+        "run_or_check_command": "Check the unchanged sample with HCL Domino and confirm the expected result.",
         "expected_result": "Controllo Greeting renderizzato con Hello, World!.",
         "sources": [
           "https://help.hcl-software.com/dom_designer/10.0.1/basic/H_CUSTOM_CONTROLS_IN_ECLIPSE.html"
@@ -46522,14 +46625,16 @@
         "implementation_status": "created",
         "existence_verified": true,
         "artifact_created": true,
-        "syntax_verified": true,
-        "semantic_verified": true,
-        "verification_status": "verified",
+        "syntax_verified": false,
+        "semantic_verified": false,
+        "verification_status": "blocked",
         "verification_platform": "Linux-6.6.87.2-microsoft-standard-WSL2-x86_64-with-glibc2.39",
         "verification_timestamp_utc": "2026-11-19T13:29:18.561512+00:00",
         "verification_log": "examples/#787 XPages/verification/native_20261119_wave800_main.json",
-        "blockers": [],
-        "notes": "The harness resolved the original custom control from its XPages configuration. The real JSF Facelets renderer loaded the unchanged view and returned the greeting in the component’s HTML using the recorded XPages tag mapping.",
+        "blockers": [
+          "HCL Domino not run. The recorded Mojarra JSF 2.2.20 with an XPages tag mapping run used an independent, unofficial implementation and is kept as reference evidence only."
+        ],
+        "notes": "Reopened as pending on 2026-12-18 by the toolchain audit. Corpus policy counts only a language's official or reference toolchain as verification. The Mojarra JSF 2.2.20 with an XPages tag mapping run stays in the evidence log as reference but is not counted. HCL Domino remains untested.",
         "verified_artifact_sha256": {
           "examples/#787 XPages/Greeting.xsp": "325ae62884e289170bf2983bd7a6b2f02fcfc14b872886efe14d91776e5ee3ab",
           "examples/#787 XPages/Greeting.xsp-config": "71940e0cb569ed0c679caedb12f17eb115c89a07ec10c0274bfc5700993c8d9d"
@@ -48445,14 +48550,14 @@
       "example": {
         "semantic_goal": "Caricare un alias mIRC che scrive il saluto nella finestra locale.",
         "validation_mode": "native_tool_or_format_consumer",
-        "toolchain": "Mirage mIRC-compatible mSL engine 0.1.1, upstream Git snapshot 393139586299",
+        "toolchain": "mIRC (official toolchain, not yet run); Mirage 0.1.1 was run as an unofficial reference only",
         "files": [
           "examples/#821 mIRC Script/README.md",
           "examples/#821 mIRC Script/hello.mrc",
           "examples/#821 mIRC Script/verification/native_20261119_wave800_main.json"
         ],
         "build_command": null,
-        "run_or_check_command": "cargo build --offline --release --bin run_greeting; run_greeting hello.mrc",
+        "run_or_check_command": "Check the unchanged sample with mIRC and confirm the expected result.",
         "expected_result": "Hello, World!",
         "sources": [
           "https://www.mirc.com/help/html/aliases.html"
@@ -48462,14 +48567,16 @@
         "implementation_status": "created",
         "existence_verified": true,
         "artifact_created": true,
-        "syntax_verified": true,
-        "semantic_verified": true,
-        "verification_status": "verified",
+        "syntax_verified": false,
+        "semantic_verified": false,
+        "verification_status": "blocked",
         "verification_platform": "Linux-6.6.87.2-microsoft-standard-WSL2-x86_64-with-glibc2.39",
         "verification_timestamp_utc": "2026-11-19T17:58:34.234794+00:00",
         "verification_log": "examples/#821 mIRC Script/verification/native_20261119_wave800_main.json",
-        "blockers": [],
-        "notes": "The upstream headless engine loaded the unchanged .mrc as a script, ran its hello alias, and returned the exact echo text to the batch harness.",
+        "blockers": [
+          "mIRC not run. The recorded Mirage 0.1.1 run used an independent, unofficial implementation and is kept as reference evidence only."
+        ],
+        "notes": "Reopened as pending on 2026-12-18 by the toolchain audit. Corpus policy counts only a language's official or reference toolchain as verification. The Mirage 0.1.1 run stays in the evidence log as reference but is not counted. mIRC remains untested.",
         "verified_artifact_sha256": {
           "examples/#821 mIRC Script/hello.mrc": "dc53d72f77e83eafd9e681fd30f5b03e427e2777819cde7c5768561445b70a03"
         }
@@ -48495,14 +48602,14 @@
       "example": {
         "semantic_goal": "Scrivere il saluto nello storage di un datapack Minecraft Java.",
         "validation_mode": "native_tool_or_format_consumer",
-        "toolchain": "MCFunction Interpreter 0.1.0 with Lark 1.3.1",
+        "toolchain": "Minecraft: Java Edition (official toolchain, not yet run); MCFunction Interpreter 0.1.0 was run as an unofficial reference only",
         "files": [
           "examples/#822 mcfunction/README.md",
           "examples/#822 mcfunction/hello.mcfunction",
           "examples/#822 mcfunction/verification/native_20261119_wave756_main.json"
         ],
         "build_command": null,
-        "run_or_check_command": "mcfun (REPL: load pack, run corpus:hello, storage, stats)",
+        "run_or_check_command": "Check the unchanged sample with Minecraft: Java Edition and confirm the expected result.",
         "expected_result": "Hello, World!",
         "sources": [
           "https://minecraft.wiki/w/Commands/data",
@@ -48513,14 +48620,16 @@
         "implementation_status": "created",
         "existence_verified": true,
         "artifact_created": true,
-        "syntax_verified": true,
-        "semantic_verified": true,
-        "verification_status": "verified",
+        "syntax_verified": false,
+        "semantic_verified": false,
+        "verification_status": "blocked",
         "verification_platform": "Linux-6.6.87.2-microsoft-standard-WSL2-x86_64-with-glibc2.39",
         "verification_timestamp_utc": "2026-11-18T23:05:04.226800+00:00",
         "verification_log": "examples/#822 mcfunction/verification/native_20261119_wave756_main.json",
-        "blockers": [],
-        "notes": "The compatible interpreter loaded the exact function as a datapack entry, executed data modify storage, and read the greeting back under the declared corpus:hello storage key.",
+        "blockers": [
+          "Minecraft: Java Edition not run. The recorded MCFunction Interpreter 0.1.0 run used an independent, unofficial implementation and is kept as reference evidence only."
+        ],
+        "notes": "Reopened as pending on 2026-12-18 by the toolchain audit. Corpus policy counts only a language's official or reference toolchain as verification. The MCFunction Interpreter 0.1.0 run stays in the evidence log as reference but is not counted. Minecraft: Java Edition remains untested.",
         "verified_artifact_sha256": {
           "examples/#822 mcfunction/hello.mcfunction": "38121383b987bed553f6fa34e7516e40621ce2adc3dfa637c75bff7da6dd29d3"
         }
@@ -48602,14 +48711,14 @@
       "example": {
         "semantic_goal": "Valutare un programma MuPAD legacy.",
         "validation_mode": "native_tool_or_format_consumer",
-        "toolchain": "Giac 1.9.0 console MuPAD compatibility mode",
+        "toolchain": "MuPAD (MATLAB Symbolic Math Toolbox) (official toolchain, not yet run); Giac 1.9.0 in MuPAD mode was run as an unofficial reference only",
         "files": [
           "examples/#824 mupad/README.md",
           "examples/#824 mupad/hello.mu",
           "examples/#824 mupad/verification/native_20261119_wave756_main.json"
         ],
         "build_command": null,
-        "run_or_check_command": "{ printf \"xcas_mode(2);\\n\"; cat hello.mu; } | icas",
+        "run_or_check_command": "Check the unchanged sample with MuPAD (MATLAB Symbolic Math Toolbox) and confirm the expected result.",
         "expected_result": "MuPAD print mostra il valore stringa Hello, World!, eventualmente delimitato da virgolette.",
         "sources": [
           "https://www.mathworks.com/help/symbolic/mupad.html"
@@ -48619,14 +48728,16 @@
         "implementation_status": "created",
         "existence_verified": true,
         "artifact_created": true,
-        "syntax_verified": true,
-        "semantic_verified": true,
-        "verification_status": "verified",
+        "syntax_verified": false,
+        "semantic_verified": false,
+        "verification_status": "blocked",
         "verification_platform": "Linux-6.6.87.2-microsoft-standard-WSL2-x86_64-with-glibc2.39",
         "verification_timestamp_utc": "2026-11-18T23:18:25.890230+00:00",
         "verification_log": "examples/#824 mupad/verification/native_20261119_wave756_main.json",
-        "blockers": [],
-        "notes": "The compatible Giac runtime executed the unchanged MuPAD program bytes after selecting its MuPAD compatibility mode, and the print call emitted the exact greeting.",
+        "blockers": [
+          "MuPAD (MATLAB Symbolic Math Toolbox) not run. The recorded Giac 1.9.0 in MuPAD mode run used an independent, unofficial implementation and is kept as reference evidence only."
+        ],
+        "notes": "Reopened as pending on 2026-12-18 by the toolchain audit. Corpus policy counts only a language's official or reference toolchain as verification. The Giac 1.9.0 in MuPAD mode run stays in the evidence log as reference but is not counted. MuPAD (MATLAB Symbolic Math Toolbox) remains untested.",
         "verified_artifact_sha256": {
           "examples/#824 mupad/hello.mu": "dfed36a1f32f9d18ddbe5ae1bdc2c507879953c18ff35f02f684656e67ddc7b3"
         }
@@ -48869,14 +48980,14 @@
       "example": {
         "semantic_goal": "Eseguire un file q che scrive il saluto.",
         "validation_mode": "native_tool_or_format_consumer",
-        "toolchain": "PeachQ native q-compatible runtime",
+        "toolchain": "KX kdb+ (official toolchain, not yet run); PeachQ was run as an unofficial reference only",
         "files": [
           "examples/#829 q/README.md",
           "examples/#829 q/hello.q",
           "examples/#829 q/verification/native_20261118_wave736_main.json"
         ],
         "build_command": null,
-        "run_or_check_command": "q hello.q (then close STDIN)",
+        "run_or_check_command": "Check the unchanged sample with KX kdb+ and confirm the expected result.",
         "expected_result": "Hello, World!",
         "sources": [
           "https://code.kx.com/q/ref/file-text/"
@@ -48886,14 +48997,16 @@
         "implementation_status": "created",
         "existence_verified": true,
         "artifact_created": true,
-        "syntax_verified": true,
-        "semantic_verified": true,
-        "verification_status": "verified",
+        "syntax_verified": false,
+        "semantic_verified": false,
+        "verification_status": "blocked",
         "verification_platform": "Linux-6.6.87.2-microsoft-standard-WSL2-x86_64-with-glibc2.39",
         "verification_timestamp_utc": "2026-11-18T20:51:52.563960+00:00",
         "verification_log": "examples/#829 q/verification/native_20261118_wave736_main.json",
-        "blockers": [],
-        "notes": "The published PeachQ implementation executed the unchanged q script. Its console printed the exact greeting.",
+        "blockers": [
+          "KX kdb+ not run. The recorded PeachQ run used an independent, unofficial implementation and is kept as reference evidence only."
+        ],
+        "notes": "Reopened as pending on 2026-12-18 by the toolchain audit. Corpus policy counts only a language's official or reference toolchain as verification. The PeachQ run stays in the evidence log as reference but is not counted. KX kdb+ remains untested.",
         "verified_artifact_sha256": {
           "examples/#829 q/hello.q": "e98e3f9f20fa2f8947e2e416c28ae17158dc997e5ab56d92232176a95f69105e"
         }

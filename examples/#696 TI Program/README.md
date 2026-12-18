@@ -1,6 +1,10 @@
 # #696 TI Program
 
-## Verified on November 18, 2026
+## Verification status
+
+Syntax and behavior: **pending**. TI's calculators or official TI software, the official toolchain, has not run this sample. Since 2026-12-17 the corpus counts only a language's official or reference toolchain as verification. The ti842py run recorded below used an independent, unofficial implementation, so it is kept as reference evidence and is not counted (reopened on 2026-12-18).
+
+## Reference run on November 18, 2026 (unofficial, not counted)
 
 The published TI-BASIC transpiler executed the original listing body and its Disp command produced the exact greeting.
 
@@ -57,7 +61,7 @@ Verification of the main sample and each variant is recorded separately.
 
 | Extension | File / status |
 | --- | --- |
-| `.8xp` | [hello.8xp](variants/8xp-e496e607/hello.8xp) syntax verified |
-| `.8xp.txt` | [hello.8xp.txt](hello.8xp.txt) Syntax and behavior verified |
+| `.8xp` | [hello.8xp](variants/8xp-e496e607/hello.8xp) created; verification pending (unofficial reference run only) |
+| `.8xp.txt` | [hello.8xp.txt](hello.8xp.txt) created; verification pending (unofficial reference run only) |
 
 </details>

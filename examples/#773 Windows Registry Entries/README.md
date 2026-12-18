@@ -1,6 +1,10 @@
 # #773 Windows Registry Entries
 
-## Verified on November 18, 2026
+## Verification status
+
+Syntax and behavior: **pending**. Windows Registry Editor or reg.exe, the official toolchain, has not run this sample. Since 2026-12-17 the corpus counts only a language's official or reference toolchain as verification. The reged from chntpw run recorded below used an independent, unofficial implementation, so it is kept as reference evidence and is not counted (reopened on 2026-12-18).
+
+## Reference run on November 18, 2026 (unofficial, not counted)
 
 The Windows-compatible reged consumer imported the unchanged file into a disposable binary hive, then exported its persisted key with the exact string value. The host registry was outside the fixture.
 
@@ -58,6 +62,6 @@ Verification of the main sample and each variant is recorded separately.
 
 | Extension | File / status |
 | --- | --- |
-| `.reg` | [hello.reg](hello.reg) Syntax and behavior verified |
+| `.reg` | [hello.reg](hello.reg) created; verification pending (unofficial reference run only) |
 
 </details>

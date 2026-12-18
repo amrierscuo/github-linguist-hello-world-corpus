@@ -1,6 +1,10 @@
 # #180 Eagle
 
-## Verified on November 19, 2026
+## Verification status
+
+Syntax: **verified** with the vendor EAGLE 7.7.0 DTD ([evidence](verification/result.json)). Behavior: **pending**: Autodesk EAGLE, the official toolchain, has not run this sample. Since 2026-12-17 the corpus counts only a language's official or reference toolchain as verification. The eagle-viewer 1.0.0 run recorded below used an independent, unofficial implementation, so it is kept as reference evidence and is not counted (reopened on 2026-12-18).
+
+## Reference run on November 19, 2026 (unofficial, not counted)
 
 The compatible Eagle viewer parsed the untouched schematic and its native vector renderer exported the Info-layer text geometry as SVG. The rendered SVG text contains the exact greeting.
 
@@ -51,7 +55,7 @@ Verification of the main sample and each variant is recorded separately.
 
 | Extension | File / status |
 | --- | --- |
-| `.sch` | [hello.sch](hello.sch) Syntax and behavior verified |
+| `.sch` | [hello.sch](hello.sch) syntax verified; behavior pending (unofficial reference run only) |
 | `.brd` | [hello.brd](variants/ext-brd-2e627264/hello.brd) created; verification pending |
 
 </details>

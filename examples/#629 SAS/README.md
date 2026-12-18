@@ -1,6 +1,10 @@
 # #629 SAS
 
-## Verified on November 19, 2026
+## Verification status
+
+Syntax and behavior: **pending**. SAS, the official toolchain, has not run this sample. Since 2026-12-17 the corpus counts only a language's official or reference toolchain as verification. The StatLang 0.2.0 run recorded below used an independent, unofficial implementation, so it is kept as reference evidence and is not counted (reopened on 2026-12-18).
+
+## Reference run on November 19, 2026 (unofficial, not counted)
 
 Upstream StatLang expanded a SAS macro variable and its %PUT statement emitted the exact greeting. This proof covers the SAS macro subset used by the finalized code.
 
@@ -51,6 +55,6 @@ Verification of the main sample and each variant is recorded separately.
 
 | Extension | File / status |
 | --- | --- |
-| `.sas` | [hello.sas](hello.sas) Syntax and behavior verified |
+| `.sas` | [hello.sas](hello.sas) created; verification pending (unofficial reference run only) |
 
 </details>

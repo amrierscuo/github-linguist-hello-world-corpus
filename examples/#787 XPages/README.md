@@ -1,6 +1,10 @@
 # #787 XPages
 
-## Verified on November 19, 2026
+## Verification status
+
+Syntax and behavior: **pending**. HCL Domino, the official toolchain, has not run this sample. Since 2026-12-17 the corpus counts only a language's official or reference toolchain as verification. The Mojarra JSF 2.2.20 with an XPages tag mapping run recorded below used an independent, unofficial implementation, so it is kept as reference evidence and is not counted (reopened on 2026-12-18).
+
+## Reference run on November 19, 2026 (unofficial, not counted)
 
 The harness resolved the original custom control from its XPages configuration. The real JSF Facelets renderer loaded the unchanged view and returned the greeting in the component’s HTML using the recorded XPages tag mapping.
 
@@ -49,7 +53,7 @@ Verification of the main sample and each variant is recorded separately.
 
 | Extension | File / status |
 | --- | --- |
-| `.xsp-config` | [Greeting.xsp-config](Greeting.xsp-config) Syntax and behavior verified |
+| `.xsp-config` | [Greeting.xsp-config](Greeting.xsp-config) created; verification pending (unofficial reference run only) |
 | `.xsp.metadata` | [Greeting.xsp.metadata](variants/xsp-metadata-e08462cd/Greeting.xsp.metadata) Syntax verified against the DXL DTD; no behavior to run |
 
 </details>

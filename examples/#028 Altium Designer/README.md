@@ -1,6 +1,10 @@
 # #028 Altium Designer
 
-## Verified on November 18, 2026
+## Verification status
+
+Syntax and behavior: **pending**. Altium Designer, the official toolchain, has not run this sample. Since 2026-12-17 the corpus counts only a language's official or reference toolchain as verification. The altiumts run recorded below used an independent, unofficial implementation, so it is kept as reference evidence and is not counted (reopened on 2026-12-18).
+
+## Reference run on November 18, 2026 (unofficial, not counted)
 
 The published compatible renderer opened the unchanged original PCB and schematic and drew their greeting. Both generated SVG documents contain the exact label.
 
@@ -26,7 +30,7 @@ The fields and structure follow the open source `altiumts` parser and serializer
 
 With Node.js 20 or later and altiumts 0.0.89, run `node verify.mjs` to parse the models and run the assertions. For native verification, open or import the project in Altium Designer, check the text and documents, then save and reopen it. Run the OutJob only in a temporary copy.
 
-Status: the four files were created. Syntax was verified with altiumts 0.0.89. The exact round trip and the assertions for the greeting and references passed. Native Altium semantics remain unverified. [Log](verification/altiumts.json). The open source parser checks and native verification are separate.
+Status: the four files were created. Syntax was checked with altiumts 0.0.89 (unofficial, not counted). The exact round trip and the assertions for the greeting and references passed. Native Altium semantics remain unverified. [Log](verification/altiumts.json). The open source parser checks and native verification are separate.
 
 Sources: https://github.com/tscircuit/altiumts ; https://github.com/tscircuit/altiumts/blob/main/tests/project-outjob.test.ts ; https://www.altium.com/documentation/altium-designer/tutorial/creating-project-schematic-document
 
@@ -36,9 +40,9 @@ Checks for the main example and its variants are recorded separately.
 
 | Extension | File / status |
 | --- | --- |
-| `.OutJob` | [Hello.OutJob](Hello.OutJob) Syntax and behavior verified |
-| `.PcbDoc` | [Hello.PcbDoc](Hello.PcbDoc) Syntax and behavior verified |
-| `.PrjPCB` | [Hello.PrjPCB](Hello.PrjPCB) Syntax and behavior verified |
-| `.SchDoc` | [Hello.SchDoc](Hello.SchDoc) Syntax and behavior verified |
+| `.OutJob` | [Hello.OutJob](Hello.OutJob) created; verification pending (unofficial reference run only) |
+| `.PcbDoc` | [Hello.PcbDoc](Hello.PcbDoc) created; verification pending (unofficial reference run only) |
+| `.PrjPCB` | [Hello.PrjPCB](Hello.PrjPCB) created; verification pending (unofficial reference run only) |
+| `.SchDoc` | [Hello.SchDoc](Hello.SchDoc) created; verification pending (unofficial reference run only) |
 
 </details>

@@ -1,6 +1,10 @@
 # #637 SQLPL
 
-## Verified on November 18, 2026
+## Verification status
+
+Syntax and behavior: **pending**. IBM Db2, the official toolchain, has not run this sample. Since 2026-12-17 the corpus counts only a language's official or reference toolchain as verification. The HSQLDB 2.7.4 run recorded below used an independent, unofficial implementation, so it is kept as reference evidence and is not counted (reopened on 2026-12-18).
+
+## Reference run on November 18, 2026 (unofficial, not counted)
 
 The compatible SQL/PSM engine created the procedure and invoked it through JDBC. The registered OUT parameter returned the exact greeting.
 
@@ -50,6 +54,6 @@ Verification of the main sample and each variant is recorded separately.
 | Extension | File / status |
 | --- | --- |
 | `.sql` | [hello.sql](variants/sql-614f3a43/hello.sql) created; verification pending |
-| `.db2` | [hello.db2](hello.db2) Syntax and behavior verified |
+| `.db2` | [hello.db2](hello.db2) created; verification pending (unofficial reference run only) |
 
 </details>

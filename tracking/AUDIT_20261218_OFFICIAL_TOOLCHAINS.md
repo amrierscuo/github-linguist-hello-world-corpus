@@ -1,0 +1,85 @@
+# Toolchain audit, 2026-12-18
+
+Since 2026-12-17 the corpus counts only a language's official or reference toolchain as verification. That rule had been applied only to Jai, Stata and Clarion. This audit read the recorded toolchain and evidence log of every verified main sample and applied the rule to all of them.
+
+Main samples after the audit: **776 / 836** with verified syntax (was 831) and **773 / 836** with verified behavior (was 830).
+
+## How to tell what ran a sample
+
+Each entry's `toolchain` field in [languages_tracker.json](languages_tracker.json) and its linked evidence log name the tool, version, commands, exit codes, output and the SHA-256 of the files that were checked. The corpus records these logs itself; no CI reruns the toolchains. Anyone can rerun a sample whose official toolchain is free with the recorded commands, and the SHA-256 values show whether a file changed since its check.
+
+## Reopened: syntax and behavior pending (55)
+
+The only recorded run used an independent, unofficial implementation. It stays in the evidence log as reference and is not counted.
+
+| Entry | Official toolchain needed | Unofficial reference run |
+| --- | --- | --- |
+| #001 [1C Enterprise](../examples/%23001%201C%20Enterprise/README.md) | The 1C:Enterprise 8 platform | OneScript 2.2.0 |
+| #002 [2-Dimensional Array](../examples/%23002%202-Dimensional%20Array/README.md) | The Infinity Engine of the original BioWare games | GemRB 0.9.2, an open-source engine reimplementation |
+| #004 [ABAP](../examples/%23004%20ABAP/README.md) | The SAP ABAP Platform | The abaplint runtime 2.14.33 |
+| #005 [ABAP CDS](../examples/%23005%20ABAP%20CDS/README.md) | The SAP ABAP Platform | The abaplint transpiler 2.14.34 with SQLite |
+| #014 [APL](../examples/%23014%20APL/README.md) | Dyalog APL or GNU APL | dzaima/APL |
+| #028 [Altium Designer](../examples/%23028%20Altium%20Designer/README.md) | Altium Designer | altiumts |
+| #034 [Apex](../examples/%23034%20Apex/README.md) | A Salesforce org (Execute Anonymous) | The epex interpreter |
+| #079 [Brightscript](../examples/%23079%20Brightscript/README.md) | A Roku device | The brs 0.45.0 community interpreter |
+| #131 [ColdFusion](../examples/%23131%20ColdFusion/README.md) | Adobe ColdFusion | Lucee Express 6.2.9.4 |
+| #132 [ColdFusion CFC](../examples/%23132%20ColdFusion%20CFC/README.md) | Adobe ColdFusion | Lucee Express 6.2.9.4 |
+| #154 [DIGITAL Command Language](../examples/%23154%20DIGITAL%20Command%20Language/README.md) | OpenVMS | The OpenVMX V0.7-15 clone |
+| #234 [Game Maker Language](../examples/%23234%20Game%20Maker%20Language/README.md) | GameMaker | The OpenGMK grammar with a small evaluator |
+| #237 [Genero 4gl](../examples/%23237%20Genero%204gl/README.md) | Four Js Genero | Aubit4GL |
+| #238 [Genero per](../examples/%23238%20Genero%20per/README.md) | Four Js Genero | Aubit4GL fcompile |
+| #296 [HolyC](../examples/%23296%20HolyC/README.md) | TempleOS | Aiwnios 0.9.0 |
+| #301 [IDL](../examples/%23301%20IDL/README.md) | NV5 IDL | GDL 1.0.4 (GNU Data Language) |
+| #321 [JASS](../examples/%23321%20JASS/README.md) | Warcraft III | WurstScript 2.1.0 with an emulated debug callback |
+| #361 [Kit](../examples/%23361%20Kit/README.md) | CodeKit | grunt-codekit 1.2.1 |
+| #370 [LSL](../examples/%23370%20LSL/README.md) | Second Life | Lummao 0.5.2 |
+| #371 [LTspice Symbol](../examples/%23371%20LTspice%20Symbol/README.md) | LTspice | spicelib 1.6.4 |
+| #389 [Liquid](../examples/%23389%20Liquid/README.md) | Shopify's Liquid reference implementation (Ruby gem) | LiquidJS 10.30.0 |
+| #399 [LookML](../examples/%23399%20LookML/README.md) | Looker | lkml 1.3.7 with SQLite |
+| #407 [MATLAB](../examples/%23407%20MATLAB/README.md) | MATLAB | GNU Octave 8.4.0 |
+| #423 [Max](../examples/%23423%20Max/README.md) | Cycling '74 Max | Pure Data with a Max message-graph adapter |
+| #429 [Microsoft Developer Studio Project](../examples/%23429%20Microsoft%20Developer%20Studio%20Project/README.md) | Microsoft Visual C++ 6.0 (Developer Studio) | A custom VC6 project reader with GCC |
+| #433 [MiniYAML](../examples/%23433%20MiniYAML/README.md) | OpenRA's own MiniYaml loader | cnc-formats 0.1.0-alpha.5 |
+| #441 [Module Management System](../examples/%23441%20Module%20Management%20System/README.md) | MMS on OpenVMS | OpenVMX with MadGoat MMK |
+| #503 [OpenEdge ABL](../examples/%23503%20OpenEdge%20ABL/README.md) | Progress OpenEdge | The Golden Code FWD 4.0.0 converter |
+| #525 [Papyrus](../examples/%23525%20Papyrus/README.md) | The Papyrus compiler of Bethesda's Creation Kit | Caprica 0.3.0 |
+| #549 [Power Query](../examples/%23549%20Power%20Query/README.md) | Microsoft Power Query (Excel or Power BI Desktop) | pqtools 0.8.0 |
+| #554 [Pro*C](../examples/%23554%20Pro%E2%88%97C/README.md) | The Oracle Pro*C/C++ precompiler | PostgreSQL ECPG |
+| #579 [Quartus Simulation IP](../examples/%23579%20Quartus%20Simulation%20IP/README.md) | Intel Quartus Prime | Icarus Verilog 12.0 with a Tcl fixture |
+| #580 [QuickBASIC](../examples/%23580%20QuickBASIC/README.md) | Microsoft QuickBASIC | FreeBASIC 1.10.1 in QB mode |
+| #593 [RPGLE](../examples/%23593%20RPGLE/README.md) | The IBM i ILE RPG compiler | JaRIKo 1.5.0 |
+| #614 [Rez](../examples/%23614%20Rez/README.md) | Apple Rez (Xcode or MPW) | Retro68 Rez |
+| #629 [SAS](../examples/%23629%20SAS/README.md) | SAS | StatLang 0.2.0 |
+| #635 [SQF](../examples/%23635%20SQF/README.md) | Arma 3 | SQF-VM 2.0.0 |
+| #637 [SQLPL](../examples/%23637%20SQLPL/README.md) | IBM Db2 | HSQLDB 2.7.4 |
+| #655 [ShaderLab](../examples/%23655%20ShaderLab/README.md) | Unity | ShaderLabParser 0.1.0 with glslang |
+| #696 [TI Program](../examples/%23696%20TI%20Program/README.md) | TI's calculators or official TI software | ti842py |
+| #699 [TMDL](../examples/%23699%20TMDL/README.md) | Power BI Desktop or Analysis Services | sidemantic 0.13.1 with DuckDB |
+| #702 [TSQL](../examples/%23702%20TSQL/README.md) | Microsoft SQL Server | AlaSQL 4.23.1 |
+| #707 [Talon](../examples/%23707%20Talon/README.md) | Talon Voice | A community tree-sitter grammar with a probe |
+| #734 [Unity3D Asset](../examples/%23734%20Unity3D%20Asset/README.md) | The Unity Editor | UnityParser 1.0.0 |
+| #741 [VBA](../examples/%23741%20VBA/README.md) | Microsoft Office VBA | VBScript (cscript.exe) with a Debug fixture |
+| #756 [Visual Basic 6.0](../examples/%23756%20Visual%20Basic%206.0/README.md) | Microsoft Visual Basic 6.0 | VB6 Studio Web 0.6.0 |
+| #773 [Windows Registry Entries](../examples/%23773%20Windows%20Registry%20Entries/README.md) | Windows Registry Editor or reg.exe | reged from chntpw |
+| #774 [Witcher Script](../examples/%23774%20Witcher%20Script/README.md) | The Witcher 3 script compiler (game or REDkit) | A tree-sitter WitcherScript grammar with a probe |
+| #775 [Wolfram Language](../examples/%23775%20Wolfram%20Language/README.md) | Wolfram Engine or Mathematica | Mathics3 10.0.1 |
+| #777 [World of Warcraft Addon Data](../examples/%23777%20World%20of%20Warcraft%20Addon%20Data/README.md) | The World of Warcraft client | WoW Addon Sandbox 0.1.0 with Wasmoon |
+| #787 [XPages](../examples/%23787%20XPages/README.md) | HCL Domino | Mojarra JSF 2.2.20 with an XPages tag mapping |
+| #821 [mIRC Script](../examples/%23821%20mIRC%20Script/README.md) | mIRC | Mirage 0.1.1 |
+| #822 [mcfunction](../examples/%23822%20mcfunction/README.md) | Minecraft: Java Edition | MCFunction Interpreter 0.1.0 |
+| #824 [mupad](../examples/%23824%20mupad/README.md) | MuPAD (MATLAB Symbolic Math Toolbox) | Giac 1.9.0 in MuPAD mode |
+| #829 [q](../examples/%23829%20q/README.md) | KX kdb+ | PeachQ |
+
+## Reopened: behavior pending, syntax kept (2)
+
+| Entry | Syntax verified with | Behavior needs | Unofficial reference run |
+| --- | --- | --- | --- |
+| #180 [Eagle](../examples/%23180%20Eagle/README.md) | The vendor EAGLE 7.7.0 DTD | Autodesk EAGLE | eagle-viewer 1.0.0 |
+| #365 [Kusto](../examples/%23365%20Kusto/README.md) | Microsoft's Kusto.Language parser 12.4.1 | Azure Data Explorer or the Kusto emulator | chDB 3.7.1 (ClickHouse KQL compatibility) |
+
+## Other corrections
+
+- #520 [PLSQL](../examples/%23520%20PLSQL/README.md): the tracker still pointed to a MariaDB ORACLE-mode run. It now points to the Oracle AI Database 26ai Free 23.26.4 run of 2026-12-13, which ran the unchanged `hello.sql`.
+- #431 [MiniD](../examples/%23431%20MiniD/README.md) stays verified: Croc is the renamed continuation of MiniD by its original author.
+- #741 [VBA](../examples/%23741%20VBA/README.md): the `.frm` and `.cls` variants stay verified by Microsoft Excel (VBA 7.1). The main `hello.bas` is pending.
+- #787 [XPages](../examples/%23787%20XPages/README.md): the `.xsp.metadata` variant stays syntax-verified against HCL's official Domino DTD. The main sample is pending.

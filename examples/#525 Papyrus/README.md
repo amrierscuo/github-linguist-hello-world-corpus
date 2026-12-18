@@ -1,6 +1,10 @@
 # #525 Papyrus
 
-## Verified on November 19, 2026
+## Verification status
+
+Syntax and behavior: **pending**. The Papyrus compiler of Bethesda's Creation Kit, the official toolchain, has not run this sample. Since 2026-12-17 the corpus counts only a language's official or reference toolchain as verification. The Caprica 0.3.0 run recorded below used an independent, unofficial implementation, so it is kept as reference evidence and is not counted (reopened on 2026-12-18).
+
+## Reference run on November 19, 2026 (unofficial, not counted)
 
 The compatible native compiler compiled the unchanged event. Decompilation of the actual PEX verified that OnInit passes the exact greeting to the native Debug.Trace call.
 
@@ -57,6 +61,6 @@ Verification of the main sample and each variant is recorded separately.
 
 | Extension | File / status |
 | --- | --- |
-| `.psc` | [CorpusGreeting.psc](CorpusGreeting.psc) Syntax and behavior verified |
+| `.psc` | [CorpusGreeting.psc](CorpusGreeting.psc) created; verification pending (unofficial reference run only) |
 
 </details>

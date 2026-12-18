@@ -40,12 +40,10 @@
       ],
       "creation_status": "existing",
       "artifact_created": true,
-      "syntax_verified": true,
-      "semantic_verified": true,
+      "syntax_verified": false,
+      "semantic_verified": false,
       "verification_log": "examples/#001 1C Enterprise/verification/onescript.json",
-      "verified_artifact_sha256": {
-        "examples/#001 1C Enterprise/hello.os": "f3053f60f7efff41871593a995c39b6eff624af2df2a1858c071b90aff39dc5e"
-      },
+      "verified_artifact_sha256": {},
       "based_on": null,
       "documentation": "examples/#001 1C Enterprise/README.md",
       "supporting_files": [],
@@ -56,8 +54,10 @@
         "https://www.oscript.io/learn/tutorial-info",
         "https://github.com/EvilBeaver/OneScript/releases/tag/v2.2.0"
       ],
-      "blockers": [],
-      "notes": "Executed in OneScript 2.2.0, not the proprietary 1C:Enterprise platform. Scope explicitly recorded in README and log."
+      "blockers": [
+        "The 1C:Enterprise 8 platform not run. Only an unofficial OneScript 2.2.0 run is recorded; it is reference evidence, not verification."
+      ],
+      "notes": "Pending: only an unofficial OneScript 2.2.0 run is recorded; it is reference evidence, not verification."
     },
     {
       "language_ordinal": 2,
@@ -68,12 +68,10 @@
       ],
       "creation_status": "existing",
       "artifact_created": true,
-      "syntax_verified": true,
-      "semantic_verified": true,
+      "syntax_verified": false,
+      "semantic_verified": false,
       "verification_log": "examples/#002 2-Dimensional Array/verification/native_20261118_wave736_main.json",
-      "verified_artifact_sha256": {
-        "examples/#002 2-Dimensional Array/hello.2da": "3e324d7019799d42f71815693d83c40414dbfd4e8fa5c86500fd01ae6a241a75"
-      },
+      "verified_artifact_sha256": {},
       "based_on": null,
       "documentation": "examples/#002 2-Dimensional Array/README.md",
       "supporting_files": [],
@@ -85,8 +83,10 @@
         "https://gemrb.org/GUIScript/functions/LoadTable.html",
         "https://gemrb.org/GUIScript/functions/Table_GetValue.html"
       ],
-      "blockers": [],
-      "notes": "The official Infinity Engine importer loaded the exact V1.0 file. The actual table exposed the two intended columns, and the values combined to the full greeting."
+      "blockers": [
+        "The Infinity Engine of the original BioWare games not run. Only an unofficial GemRB 0.9.2, an open-source engine reimplementation run is recorded; it is reference evidence, not verification."
+      ],
+      "notes": "Pending: only an unofficial GemRB 0.9.2, an open-source engine reimplementation run is recorded; it is reference evidence, not verification."
     },
     {
       "language_ordinal": 3,
@@ -125,12 +125,10 @@
       ],
       "creation_status": "existing",
       "artifact_created": true,
-      "syntax_verified": true,
-      "semantic_verified": true,
+      "syntax_verified": false,
+      "semantic_verified": false,
       "verification_log": "examples/#004 ABAP/verification/native_20261118_main.json",
-      "verified_artifact_sha256": {
-        "examples/#004 ABAP/zhello_world.prog.abap": "6756f9863485fa7bfcce375a89fc4371742cf42aca08dcf5128a804cc3f27554"
-      },
+      "verified_artifact_sha256": {},
       "based_on": null,
       "documentation": "examples/#004 ABAP/README.md",
       "supporting_files": [],
@@ -141,8 +139,10 @@
         "https://help.sap.com/saphelp_scm700_ehp02/helpdata/en/fc/eb2d5a358411d1829f0000e829fbfe/content.htm?no_cache=true",
         "https://github.com/abaplint/abaplint"
       ],
-      "blockers": [],
-      "notes": "The compatible ABAP runtime executed the code generated from the exact original report and returned its WRITE output."
+      "blockers": [
+        "The SAP ABAP Platform not run. Only an unofficial the abaplint runtime 2.14.33 run is recorded; it is reference evidence, not verification."
+      ],
+      "notes": "Pending: only an unofficial the abaplint runtime 2.14.33 run is recorded; it is reference evidence, not verification."
     },
     {
       "language_ordinal": 5,
@@ -153,12 +153,10 @@
       ],
       "creation_status": "existing",
       "artifact_created": true,
-      "syntax_verified": true,
-      "semantic_verified": true,
+      "syntax_verified": false,
+      "semantic_verified": false,
       "verification_log": "examples/#005 ABAP CDS/verification/native_20261119_wave800_main.json",
-      "verified_artifact_sha256": {
-        "examples/#005 ABAP CDS/zi_hello_world.ddls.asddls": "f5b00f836607d70badcaf1a90590839aedacc9bd88725c082696fd4a8134fe37"
-      },
+      "verified_artifact_sha256": {},
       "based_on": null,
       "documentation": "examples/#005 ABAP CDS/README.md",
       "supporting_files": [],
@@ -169,8 +167,10 @@
         "https://help.sap.com/docs/ABAP_PLATFORM/f2e545608079437ab165c105649b89db/4ed24bd56e391014adc9fffe4e204223.html?version=1709.008",
         "https://rules.abaplint.org/"
       ],
-      "blockers": [],
-      "notes": "The abaplint parser and relational transpiler translated the original CDS to SQLite. A small adapter routes projected string literals through the transpiler’s existing SQL literal emitter. Querying the generated view after creating and populating its declared client table produced the expected client and greeting."
+      "blockers": [
+        "The SAP ABAP Platform not run. Only an unofficial the abaplint transpiler 2.14.34 with SQLite run is recorded; it is reference evidence, not verification."
+      ],
+      "notes": "Pending: only an unofficial the abaplint transpiler 2.14.34 with SQLite run is recorded; it is reference evidence, not verification."
     },
     {
       "language_ordinal": 6,
@@ -468,12 +468,10 @@
       ],
       "creation_status": "existing",
       "artifact_created": true,
-      "syntax_verified": true,
-      "semantic_verified": true,
+      "syntax_verified": false,
+      "semantic_verified": false,
       "verification_log": "examples/#014 APL/verification.log",
-      "verified_artifact_sha256": {
-        "examples/#014 APL/hello.apl": "ac5377c47c3a15e492c6c82b887068bd02d58abfc40f5722ef43c7913024c355"
-      },
+      "verified_artifact_sha256": {},
       "based_on": null,
       "documentation": "examples/#014 APL/README.md",
       "supporting_files": [],
@@ -484,8 +482,10 @@
         "https://github.com/dzaima/APL/blob/5eb0a4205e27afa6122096a25008474eec562dc0/build",
         "https://github.com/dzaima/APL/blob/5eb0a4205e27afa6122096a25008474eec562dc0/src/APL/Main.java"
       ],
-      "blockers": [],
-      "notes": "Toolchain autentica eseguita: dettagli e provenienza nel log; semantica verificata soltanto entro il goal dichiarato."
+      "blockers": [
+        "Dyalog APL or GNU APL not run. Only an unofficial dzaima/APL run is recorded; it is reference evidence, not verification."
+      ],
+      "notes": "Pending: only an unofficial dzaima/APL run is recorded; it is reference evidence, not verification."
     },
     {
       "language_ordinal": 14,
@@ -1207,12 +1207,10 @@
       ],
       "creation_status": "ascii_project",
       "artifact_created": true,
-      "syntax_verified": true,
+      "syntax_verified": false,
       "semantic_verified": false,
       "verification_log": "examples/#028 Altium Designer/verification/altiumts.json",
-      "verified_artifact_sha256": {
-        "examples/#028 Altium Designer/Hello.OutJob": "073a71e06894c0e60568c912f3c1326eb7c897ec1323ee93d047340d2600adf8"
-      },
+      "verified_artifact_sha256": {},
       "based_on": null,
       "documentation": "examples/#028 Altium Designer/README.md",
       "supporting_files": [],
@@ -1223,9 +1221,9 @@
         "https://www.altium.com/documentation/altium-designer/tutorial/creating-project-schematic-document"
       ],
       "blockers": [
-        "Riapertura/importazione dei campioni ASCII con Altium Designer e output Gerber non eseguiti."
+        "Altium Designer not run. Only an unofficial altiumts run is recorded; it is reference evidence, not verification."
       ],
-      "notes": "Artefatti ASCII originali secondo strutture del parser/serializer altiumts; nessuna UI Altium o fabbricazione eseguita."
+      "notes": "Pending: only an unofficial altiumts run is recorded; it is reference evidence, not verification."
     },
     {
       "language_ordinal": 28,
@@ -1236,39 +1234,10 @@
       ],
       "creation_status": "ascii_project",
       "artifact_created": true,
-      "syntax_verified": true,
-      "semantic_verified": true,
-      "verification_log": "examples/#028 Altium Designer/verification/native_20261118_wave736_main.json",
-      "verified_artifact_sha256": {
-        "examples/#028 Altium Designer/Hello.PcbDoc": "89e140edbd8af9d6d2fcf2ab478b32002172a2a3eff037b4bfc30758da3a2aaf"
-      },
-      "based_on": null,
-      "documentation": "examples/#028 Altium Designer/README.md",
-      "supporting_files": [],
-      "validation_command": "node verify.mjs; per la prova nativa aprire/importare Hello.PrjPCB con Altium Designer e controllare il saluto.",
-      "expected_result": "Parser accetta i documenti e conserva il saluto; Altium mostra il testo nel PCB e nello schematico.",
-      "sources": [
-        "https://github.com/tscircuit/altiumts",
-        "https://www.altium.com/documentation/altium-designer/tutorial/creating-project-schematic-document"
-      ],
-      "blockers": [],
-      "notes": "The published compatible renderer opened the unchanged original PCB and schematic and drew their greeting. Both generated SVG documents contain the exact label."
-    },
-    {
-      "language_ordinal": 28,
-      "language_name": "Altium Designer",
-      "extension": ".PrjPCB",
-      "files": [
-        "examples/#028 Altium Designer/Hello.PrjPCB"
-      ],
-      "creation_status": "ascii_project",
-      "artifact_created": true,
-      "syntax_verified": true,
+      "syntax_verified": false,
       "semantic_verified": false,
-      "verification_log": "examples/#028 Altium Designer/verification/altiumts.json",
-      "verified_artifact_sha256": {
-        "examples/#028 Altium Designer/Hello.PrjPCB": "985e3c0a679fcac78d2fb13f77e6ede7a53e4eb08e20fa069ef4f0fe0eff0eff"
-      },
+      "verification_log": "examples/#028 Altium Designer/verification/native_20261118_wave736_main.json",
+      "verified_artifact_sha256": {},
       "based_on": null,
       "documentation": "examples/#028 Altium Designer/README.md",
       "supporting_files": [],
@@ -1279,9 +1248,36 @@
         "https://www.altium.com/documentation/altium-designer/tutorial/creating-project-schematic-document"
       ],
       "blockers": [
-        "Riapertura/importazione dei campioni ASCII con Altium Designer e output Gerber non eseguiti."
+        "Altium Designer not run. Only an unofficial altiumts run is recorded; it is reference evidence, not verification."
       ],
-      "notes": "Artefatti ASCII originali secondo strutture del parser/serializer altiumts; nessuna UI Altium o fabbricazione eseguita."
+      "notes": "Pending: only an unofficial altiumts run is recorded; it is reference evidence, not verification."
+    },
+    {
+      "language_ordinal": 28,
+      "language_name": "Altium Designer",
+      "extension": ".PrjPCB",
+      "files": [
+        "examples/#028 Altium Designer/Hello.PrjPCB"
+      ],
+      "creation_status": "ascii_project",
+      "artifact_created": true,
+      "syntax_verified": false,
+      "semantic_verified": false,
+      "verification_log": "examples/#028 Altium Designer/verification/altiumts.json",
+      "verified_artifact_sha256": {},
+      "based_on": null,
+      "documentation": "examples/#028 Altium Designer/README.md",
+      "supporting_files": [],
+      "validation_command": "node verify.mjs; per la prova nativa aprire/importare Hello.PrjPCB con Altium Designer e controllare il saluto.",
+      "expected_result": "Parser accetta i documenti e conserva il saluto; Altium mostra il testo nel PCB e nello schematico.",
+      "sources": [
+        "https://github.com/tscircuit/altiumts",
+        "https://www.altium.com/documentation/altium-designer/tutorial/creating-project-schematic-document"
+      ],
+      "blockers": [
+        "Altium Designer not run. Only an unofficial altiumts run is recorded; it is reference evidence, not verification."
+      ],
+      "notes": "Pending: only an unofficial altiumts run is recorded; it is reference evidence, not verification."
     },
     {
       "language_ordinal": 28,
@@ -1292,12 +1288,10 @@
       ],
       "creation_status": "ascii_project",
       "artifact_created": true,
-      "syntax_verified": true,
-      "semantic_verified": true,
+      "syntax_verified": false,
+      "semantic_verified": false,
       "verification_log": "examples/#028 Altium Designer/verification/native_20261118_wave736_main.json",
-      "verified_artifact_sha256": {
-        "examples/#028 Altium Designer/Hello.SchDoc": "fa2ebf0455214ea1a9fdc73fe296f39a89368516fe81dcef3a6e2e6191de5dad"
-      },
+      "verified_artifact_sha256": {},
       "based_on": null,
       "documentation": "examples/#028 Altium Designer/README.md",
       "supporting_files": [],
@@ -1307,8 +1301,10 @@
         "https://github.com/tscircuit/altiumts",
         "https://www.altium.com/documentation/altium-designer/tutorial/creating-project-schematic-document"
       ],
-      "blockers": [],
-      "notes": "The published compatible renderer opened the unchanged original PCB and schematic and drew their greeting. Both generated SVG documents contain the exact label."
+      "blockers": [
+        "Altium Designer not run. Only an unofficial altiumts run is recorded; it is reference evidence, not verification."
+      ],
+      "notes": "Pending: only an unofficial altiumts run is recorded; it is reference evidence, not verification."
     },
     {
       "language_ordinal": 29,
@@ -1577,12 +1573,10 @@
       ],
       "creation_status": "existing",
       "artifact_created": true,
-      "syntax_verified": true,
-      "semantic_verified": true,
+      "syntax_verified": false,
+      "semantic_verified": false,
       "verification_log": "examples/#034 Apex/verification/native_20261118_wave736_main.json",
-      "verified_artifact_sha256": {
-        "examples/#034 Apex/hello.apex": "0b001cd82c6fc2307a9b5f480e488017e270e610b084ddd19109ecb27debb15d"
-      },
+      "verified_artifact_sha256": {},
       "based_on": null,
       "documentation": "examples/#034 Apex/README.md",
       "supporting_files": [],
@@ -1592,8 +1586,10 @@
         "https://github.com/apex-dev-tools/apex-parser",
         "https://developer.salesforce.com/docs/platform/sfdx-dev/guide/sfdx-dev-develop-apex-run-anon.html"
       ],
-      "blockers": [],
-      "notes": "The compatible interpreter ran the exact anonymous Apex statements directly as anonymous Apex. System.assertEquals passed and the runtime executed the original System.debug call with the exact greeting."
+      "blockers": [
+        "A Salesforce org (Execute Anonymous) not run. Only an unofficial the epex interpreter run is recorded; it is reference evidence, not verification."
+      ],
+      "notes": "Pending: only an unofficial the epex interpreter run is recorded; it is reference evidence, not verification."
     },
     {
       "language_ordinal": 34,
@@ -3550,12 +3546,10 @@
       ],
       "creation_status": "existing",
       "artifact_created": true,
-      "syntax_verified": true,
-      "semantic_verified": true,
+      "syntax_verified": false,
+      "semantic_verified": false,
       "verification_log": "examples/#079 Brightscript/verification/toolchain.json",
-      "verified_artifact_sha256": {
-        "examples/#079 Brightscript/hello.brs": "3e6b2cad760cfb32176e4f8e46e0a53708e682c6e3b59547c65d50ece06b512c"
-      },
+      "verified_artifact_sha256": {},
       "based_on": null,
       "documentation": "examples/#079 Brightscript/README.md",
       "supporting_files": [],
@@ -3565,8 +3559,10 @@
         "https://github.com/sjbarag/brs",
         "https://developer.roku.com/docs/references/brightscript/language/expressions-variables-types.md"
       ],
-      "blockers": [],
-      "notes": "La voce canonica Linguist è Brightscript. Il codice usa il linguaggio Roku BrightScript; la prova effettiva avviene tramite brs in Node, senza hardware o API di un dispositivo Roku."
+      "blockers": [
+        "A Roku device not run. Only an unofficial the brs 0.45.0 community interpreter run is recorded; it is reference evidence, not verification."
+      ],
+      "notes": "Pending: only an unofficial the brs 0.45.0 community interpreter run is recorded; it is reference evidence, not verification."
     },
     {
       "language_ordinal": 81,
@@ -6815,12 +6811,10 @@
       ],
       "creation_status": "existing",
       "artifact_created": true,
-      "syntax_verified": true,
-      "semantic_verified": true,
+      "syntax_verified": false,
+      "semantic_verified": false,
       "verification_log": "examples/#131 ColdFusion/verification/native_20261118_main.json",
-      "verified_artifact_sha256": {
-        "examples/#131 ColdFusion/hello.cfm": "6f98ea9131bf6973615588aee654979c91e7fac3151e0d3fb64dbda924763fa4"
-      },
+      "verified_artifact_sha256": {},
       "based_on": null,
       "documentation": "examples/#131 ColdFusion/README.md",
       "supporting_files": [],
@@ -6831,8 +6825,10 @@
         "https://docs.lucee.org/reference/tags/content.html",
         "https://docs.lucee.org/reference/tags/setting.html"
       ],
-      "blockers": [],
-      "notes": "The official Lucee Express HTTP server evaluated the unchanged template and returned the exact greeting as a plain-text response."
+      "blockers": [
+        "Adobe ColdFusion not run. Only an unofficial Lucee Express 6.2.9.4 run is recorded; it is reference evidence, not verification."
+      ],
+      "notes": "Pending: only an unofficial Lucee Express 6.2.9.4 run is recorded; it is reference evidence, not verification."
     },
     {
       "language_ordinal": 131,
@@ -6872,12 +6868,10 @@
       ],
       "creation_status": "existing",
       "artifact_created": true,
-      "syntax_verified": true,
-      "semantic_verified": true,
+      "syntax_verified": false,
+      "semantic_verified": false,
       "verification_log": "examples/#132 ColdFusion CFC/verification/native_20261118_main.json",
-      "verified_artifact_sha256": {
-        "examples/#132 ColdFusion CFC/Greeting.cfc": "57ad810f215e86995ae7917ff5d9d075f1ba8ca345db450684687d3fd858342e"
-      },
+      "verified_artifact_sha256": {},
       "based_on": null,
       "documentation": "examples/#132 ColdFusion CFC/README.md",
       "supporting_files": [],
@@ -6888,8 +6882,10 @@
         "https://docs.lucee.org/reference/tags/function.html",
         "https://docs.lucee.org/guides/cookbooks/component.html"
       ],
-      "blockers": [],
-      "notes": "The official Lucee Express runtime loaded the unchanged CFC from its original harness and both original assertions passed. The real HTTP response contained the exact greeting."
+      "blockers": [
+        "Adobe ColdFusion not run. Only an unofficial Lucee Express 6.2.9.4 run is recorded; it is reference evidence, not verification."
+      ],
+      "notes": "Pending: only an unofficial Lucee Express 6.2.9.4 run is recorded; it is reference evidence, not verification."
     },
     {
       "language_ordinal": 133,
@@ -8016,12 +8012,10 @@
       ],
       "creation_status": "existing",
       "artifact_created": true,
-      "syntax_verified": true,
-      "semantic_verified": true,
+      "syntax_verified": false,
+      "semantic_verified": false,
       "verification_log": "examples/#154 DIGITAL Command Language/verification/native_20261122_wave800_main.json",
-      "verified_artifact_sha256": {
-        "examples/#154 DIGITAL Command Language/hello.com": "bda24ec6acbf86603985fd87a9f573d6aec81e151af20997828dbd3d951093e6"
-      },
+      "verified_artifact_sha256": {},
       "based_on": null,
       "documentation": "examples/#154 DIGITAL Command Language/README.md",
       "supporting_files": [],
@@ -8031,8 +8025,10 @@
         "https://docs.vmssoftware.com/vsi-openvms-dcl-dictionary-a-m/",
         "https://docs.vmssoftware.com/vsi-openvms-dcl-dictionary-n-z/"
       ],
-      "blockers": [],
-      "notes": "The OpenVMX DCL interpreter, built from the pinned upstream source, executed the original command procedure through standard input. The assignment concatenated the two strings, WRITE SYS$OUTPUT printed exactly `Hello, World!`, and the process returned the DCL success status 1 specified by EXIT 1."
+      "blockers": [
+        "OpenVMS not run. Only an unofficial the OpenVMX V0.7-15 clone run is recorded; it is reference evidence, not verification."
+      ],
+      "notes": "Pending: only an unofficial the OpenVMX V0.7-15 clone run is recorded; it is reference evidence, not verification."
     },
     {
       "language_ordinal": 155,
@@ -9053,8 +9049,8 @@
       "creation_status": "existing",
       "artifact_created": true,
       "syntax_verified": true,
-      "semantic_verified": true,
-      "verification_log": "examples/#180 Eagle/verification/native_20261119_wave756_main.json",
+      "semantic_verified": false,
+      "verification_log": "examples/#180 Eagle/verification/result.json",
       "verified_artifact_sha256": {
         "examples/#180 Eagle/hello.sch": "254292f02f3d9ed10e45ae37b82b23ee0c795fda7bf0cc7c6ef77c4f7c0ac333"
       },
@@ -9068,8 +9064,10 @@
         "https://github.com/github-linguist/linguist/blob/main/samples/Eagle/Eagle.sch",
         "https://github.com/drtrigon/eagle/blob/master/doc/eagle.dtd"
       ],
-      "blockers": [],
-      "notes": "The compatible Eagle viewer parsed the untouched schematic and its native vector renderer exported the Info-layer text geometry as SVG. The rendered SVG text contains the exact greeting."
+      "blockers": [
+        "Autodesk EAGLE not run for behavior; only an unofficial eagle-viewer 1.0.0 run is recorded."
+      ],
+      "notes": "Syntax verified by the vendor EAGLE 7.7.0 DTD. Behavior pending: only an unofficial eagle-viewer 1.0.0 run is recorded; it is reference evidence, not verification."
     },
     {
       "language_ordinal": 180,
@@ -12662,12 +12660,10 @@
       ],
       "creation_status": "existing",
       "artifact_created": true,
-      "syntax_verified": true,
-      "semantic_verified": true,
+      "syntax_verified": false,
+      "semantic_verified": false,
       "verification_log": "examples/#234 Game Maker Language/verification/native_20261119_wave800_main.json",
-      "verified_artifact_sha256": {
-        "examples/#234 Game Maker Language/hello.gml": "b3cef3b1f2c0354763ce58dba6dcdc25494566cb9507c65ab62975de9082f270"
-      },
+      "verified_artifact_sha256": {},
       "based_on": null,
       "documentation": "examples/#234 Game Maker Language/README.md",
       "supporting_files": [],
@@ -12676,8 +12672,10 @@
       "sources": [
         "https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Debugging/show_debug_message.htm"
       ],
-      "blockers": [],
-      "notes": "The compatible parser read the declaration and assignment as separate statements. The evaluator resolved the actual parsed variable and concatenation and captured the exact greeting from the parsed show_debug_message call."
+      "blockers": [
+        "GameMaker not run. Only an unofficial the OpenGMK grammar with a small evaluator run is recorded; it is reference evidence, not verification."
+      ],
+      "notes": "Pending: only an unofficial the OpenGMK grammar with a small evaluator run is recorded; it is reference evidence, not verification."
     },
     {
       "language_ordinal": 236,
@@ -12716,12 +12714,10 @@
       ],
       "creation_status": "existing",
       "artifact_created": true,
-      "syntax_verified": true,
-      "semantic_verified": true,
+      "syntax_verified": false,
+      "semantic_verified": false,
       "verification_log": "examples/#237 Genero 4gl/verification/native_20261118_wave736_main.json",
-      "verified_artifact_sha256": {
-        "examples/#237 Genero 4gl/hello.4gl": "88ad75cb81963c3544ded420c4b2caedbc64c1714683d2b6d4099c8142640d75"
-      },
+      "verified_artifact_sha256": {},
       "based_on": null,
       "documentation": "examples/#237 Genero 4gl/README.md",
       "supporting_files": [],
@@ -12731,8 +12727,10 @@
         "https://4js.com/online_documentation/fjs-fgl-manual-html/fgl-topics/c_fgl_programs_019.html",
         "https://4js.com/online_documentation/fjs-fgl-manual-html/fgl-topics/c_fgl_operators_003.html"
       ],
-      "blockers": [],
-      "notes": "The genuine compatible 4GL compiler compiled the untouched original. The generated console program printed the exact greeting."
+      "blockers": [
+        "Four Js Genero not run. Only an unofficial Aubit4GL run is recorded; it is reference evidence, not verification."
+      ],
+      "notes": "Pending: only an unofficial Aubit4GL run is recorded; it is reference evidence, not verification."
     },
     {
       "language_ordinal": 238,
@@ -12743,12 +12741,10 @@
       ],
       "creation_status": "existing",
       "artifact_created": true,
-      "syntax_verified": true,
-      "semantic_verified": true,
+      "syntax_verified": false,
+      "semantic_verified": false,
       "verification_log": "examples/#238 Genero per/verification/native_20261119_wave800_main.json",
-      "verified_artifact_sha256": {
-        "examples/#238 Genero per/hello.per": "0544d711b137130ad08b95879ce6b0ca477f472251c605e568ef1933d4caed89"
-      },
+      "verified_artifact_sha256": {},
       "based_on": null,
       "documentation": "examples/#238 Genero per/README.md",
       "supporting_files": [],
@@ -12758,8 +12754,10 @@
         "https://4js.com/techdocs/fjs-fgl-manual/fgl-topics/c_fgl_FormSpecFiles_LABEL.html",
         "https://4js.com/online_documentation/fjs-fgl-manual-html/fgl-topics/c_fgl_FormSpecFiles_GRID.html"
       ],
-      "blockers": [],
-      "notes": "The compatible form compiler accepted the recorded legacy SCREEN specification. The static label positions in its compiled XML reconstruct the exact greeting, with no graphical front end."
+      "blockers": [
+        "Four Js Genero not run. Only an unofficial Aubit4GL fcompile run is recorded; it is reference evidence, not verification."
+      ],
+      "notes": "Pending: only an unofficial Aubit4GL fcompile run is recorded; it is reference evidence, not verification."
     },
     {
       "language_ordinal": 239,
@@ -16131,12 +16129,10 @@
       ],
       "creation_status": "existing",
       "artifact_created": true,
-      "syntax_verified": true,
-      "semantic_verified": true,
+      "syntax_verified": false,
+      "semantic_verified": false,
       "verification_log": "examples/#296 HolyC/verification/native_20261119_wave756_main.json",
-      "verified_artifact_sha256": {
-        "examples/#296 HolyC/hello.hc": "490c3c2a25c75ea8441f71ae74beffcbdc20253a4aba7623fd69081dc5497ea6"
-      },
+      "verified_artifact_sha256": {},
       "based_on": null,
       "documentation": "examples/#296 HolyC/README.md",
       "supporting_files": [],
@@ -16146,8 +16142,10 @@
         "https://raw.githubusercontent.com/cia-foundation/TempleOS/archive/Doc/HolyC.DD",
         "https://github.com/cia-foundation/TempleOS/tree/archive"
       ],
-      "blockers": [],
-      "notes": "The compatible compiler evaluated the unmodified HolyC source in the console runtime and printed the greeting."
+      "blockers": [
+        "TempleOS not run. Only an unofficial Aiwnios 0.9.0 run is recorded; it is reference evidence, not verification."
+      ],
+      "notes": "Pending: only an unofficial Aiwnios 0.9.0 run is recorded; it is reference evidence, not verification."
     },
     {
       "language_ordinal": 298,
@@ -16241,12 +16239,10 @@
       ],
       "creation_status": "existing",
       "artifact_created": true,
-      "syntax_verified": true,
-      "semantic_verified": true,
+      "syntax_verified": false,
+      "semantic_verified": false,
       "verification_log": "examples/#301 IDL/verification/native_20261118_main.json",
-      "verified_artifact_sha256": {
-        "examples/#301 IDL/hello.pro": "a7da4b5c82f4291a8f14c4e35982bcfc98b4ab524a8ea87b3933a569711c773e"
-      },
+      "verified_artifact_sha256": {},
       "based_on": null,
       "documentation": "examples/#301 IDL/README.md",
       "supporting_files": [],
@@ -16256,8 +16252,10 @@
         "https://www.nv5geospatialsoftware.com/docs/PRINT.html",
         "https://www.nv5geospatialsoftware.com/docs/Defining_Procedures.html"
       ],
-      "blockers": [],
-      "notes": "GNU Data Language compiled the original IDL syntax and invoked the original hello procedure, which emitted the exact greeting."
+      "blockers": [
+        "NV5 IDL not run. Only an unofficial GDL 1.0.4 (GNU Data Language) run is recorded; it is reference evidence, not verification."
+      ],
+      "notes": "Pending: only an unofficial GDL 1.0.4 (GNU Data Language) run is recorded; it is reference evidence, not verification."
     },
     {
       "language_ordinal": 301,
@@ -17308,12 +17306,10 @@
       ],
       "creation_status": "existing",
       "artifact_created": true,
-      "syntax_verified": true,
-      "semantic_verified": true,
+      "syntax_verified": false,
+      "semantic_verified": false,
       "verification_log": "examples/#321 JASS/verification/native_20261118_wave736_main.json",
-      "verified_artifact_sha256": {
-        "examples/#321 JASS/hello.j": "27d38a337cf4f5e7cab1a12a9e33e8b2e85c8ceef20a937463c413d1618e2c9c"
-      },
+      "verified_artifact_sha256": {},
       "based_on": null,
       "documentation": "examples/#321 JASS/README.md",
       "supporting_files": [],
@@ -17329,8 +17325,10 @@
           "url": "https://github.com/github-linguist/linguist/tree/main/samples/JASS"
         }
       ],
-      "blockers": [],
-      "notes": "The Wurst JASS parser accepted the exact original source. A fixture passed the parsed call into the compatible execution AST and emulated the game debug callback. Invoking the original entry point produced the greeting."
+      "blockers": [
+        "Warcraft III not run. Only an unofficial WurstScript 2.1.0 with an emulated debug callback run is recorded; it is reference evidence, not verification."
+      ],
+      "notes": "Pending: only an unofficial WurstScript 2.1.0 with an emulated debug callback run is recorded; it is reference evidence, not verification."
     },
     {
       "language_ordinal": 322,
@@ -20684,12 +20682,10 @@
       ],
       "creation_status": "existing",
       "artifact_created": true,
-      "syntax_verified": true,
-      "semantic_verified": true,
+      "syntax_verified": false,
+      "semantic_verified": false,
       "verification_log": "examples/#361 Kit/verification/native_20261118_wave736_main.json",
-      "verified_artifact_sha256": {
-        "examples/#361 Kit/hello.kit": "e3c3912f455d46dd6c061ce88ce813c3dad90d038ea9b6393f390818ee039004"
-      },
+      "verified_artifact_sha256": {},
       "based_on": null,
       "documentation": "examples/#361 Kit/README.md",
       "supporting_files": [],
@@ -20699,8 +20695,10 @@
         "https://codekitapp.com/help/kit/index.html",
         "https://github.com/bdkjones/Kit"
       ],
-      "blockers": [],
-      "notes": "The compatible Kit renderer executed the original declaration and interpolation. The resulting paragraph contained the exact greeting."
+      "blockers": [
+        "CodeKit not run. Only an unofficial grunt-codekit 1.2.1 run is recorded; it is reference evidence, not verification."
+      ],
+      "notes": "Pending: only an unofficial grunt-codekit 1.2.1 run is recorded; it is reference evidence, not verification."
     },
     {
       "language_ordinal": 362,
@@ -20878,8 +20876,8 @@
       "creation_status": "existing",
       "artifact_created": true,
       "syntax_verified": true,
-      "semantic_verified": true,
-      "verification_log": "examples/#365 Kusto/verification/native_20261118_wave736_main.json",
+      "semantic_verified": false,
+      "verification_log": "examples/#365 Kusto/verification/toolchain.json",
       "verified_artifact_sha256": {
         "examples/#365 Kusto/hello.kql": "70a3f13183759f7b0b96a2d2ef87da52e07baa0cfadc89a08880c41a92a66b01"
       },
@@ -20893,8 +20891,10 @@
         "https://learn.microsoft.com/en-us/kusto/query/strcat-function",
         "https://github.com/microsoft/Kusto-Query-Language"
       ],
-      "blockers": [],
-      "notes": "ClickHouse’s KQL-compatible runtime evaluated the exact original query and returned the greeting under its declared column."
+      "blockers": [
+        "Azure Data Explorer or the Kusto emulator not run for behavior; only an unofficial chDB 3.7.1 (ClickHouse KQL compatibility) run is recorded."
+      ],
+      "notes": "Syntax verified by Microsoft's Kusto.Language parser 12.4.1. Behavior pending: only an unofficial chDB 3.7.1 (ClickHouse KQL compatibility) run is recorded; it is reference evidence, not verification."
     },
     {
       "language_ordinal": 366,
@@ -21013,12 +21013,10 @@
       ],
       "creation_status": "existing",
       "artifact_created": true,
-      "syntax_verified": true,
-      "semantic_verified": true,
+      "syntax_verified": false,
+      "semantic_verified": false,
       "verification_log": "examples/#370 LSL/verification/native_20261118_main.json",
-      "verified_artifact_sha256": {
-        "examples/#370 LSL/hello.lsl": "28efa102dea0f125f0722c1d15b4b5ade5f749c167ec974684d96ba2193160e3"
-      },
+      "verified_artifact_sha256": {},
       "based_on": null,
       "documentation": "examples/#370 LSL/README.md",
       "supporting_files": [],
@@ -21028,8 +21026,10 @@
         "https://wiki.secondlife.com/wiki/LSL_Portal",
         "https://wiki.secondlife.com/wiki/LlOwnerSay"
       ],
-      "blockers": [],
-      "notes": "The Lummao LSL compiler and runtime processed the original state_entry event. A local llOwnerSay capture received precisely one greeting."
+      "blockers": [
+        "Second Life not run. Only an unofficial Lummao 0.5.2 run is recorded; it is reference evidence, not verification."
+      ],
+      "notes": "Pending: only an unofficial Lummao 0.5.2 run is recorded; it is reference evidence, not verification."
     },
     {
       "language_ordinal": 370,
@@ -21067,12 +21067,10 @@
       ],
       "creation_status": "existing",
       "artifact_created": true,
-      "syntax_verified": true,
-      "semantic_verified": true,
+      "syntax_verified": false,
+      "semantic_verified": false,
       "verification_log": "examples/#371 LTspice Symbol/verification/native_20261118_main.json",
-      "verified_artifact_sha256": {
-        "examples/#371 LTspice Symbol/hello.asy": "52d9e19383577a9c70bae0ec4c3b905ffcca6950288fcf47e5ffc64db59e7911"
-      },
+      "verified_artifact_sha256": {},
       "based_on": null,
       "documentation": "examples/#371 LTspice Symbol/README.md",
       "supporting_files": [],
@@ -21082,8 +21080,10 @@
         "https://ez.analog.com/other-products/a/documents/DO22731/symbol-file-ad8611-asy-for-ltspice",
         "https://www.analog.com/en/resources/technical-articles/ltspice-how-to-import-third-party-models.html"
       ],
-      "blockers": [],
-      "notes": "The compatible LTspice symbol reader loaded the original asset and verified the two pins and the exact Value attribute."
+      "blockers": [
+        "LTspice not run. Only an unofficial spicelib 1.6.4 run is recorded; it is reference evidence, not verification."
+      ],
+      "notes": "Pending: only an unofficial spicelib 1.6.4 run is recorded; it is reference evidence, not verification."
     },
     {
       "language_ordinal": 372,
@@ -21877,12 +21877,10 @@
       ],
       "creation_status": "existing",
       "artifact_created": true,
-      "syntax_verified": true,
-      "semantic_verified": true,
+      "syntax_verified": false,
+      "semantic_verified": false,
       "verification_log": "examples/#389 Liquid/verification/result.json",
-      "verified_artifact_sha256": {
-        "examples/#389 Liquid/hello.liquid": "b58bc8ce93c3b6735329ce25e00313948ecebe2afa248f96d55b219cbfca83c0"
-      },
+      "verified_artifact_sha256": {},
       "based_on": null,
       "documentation": "examples/#389 Liquid/README.md",
       "supporting_files": [],
@@ -21893,8 +21891,10 @@
         "https://liquidjs.com/tutorials/intro-to-liquid.html",
         "https://github.com/harttle/liquidjs"
       ],
-      "blockers": [],
-      "notes": "LiquidJS è un’implementazione community autentica di Liquid; il checker chiama engine.parse/render e prova default/escape. La prova non è un’esecuzione su un negozio Shopify."
+      "blockers": [
+        "Shopify's Liquid reference implementation (Ruby gem) not run. Only an unofficial LiquidJS 10.30.0 run is recorded; it is reference evidence, not verification."
+      ],
+      "notes": "Pending: only an unofficial LiquidJS 10.30.0 run is recorded; it is reference evidence, not verification."
     },
     {
       "language_ordinal": 390,
@@ -22293,12 +22293,10 @@
       ],
       "creation_status": "existing",
       "artifact_created": true,
-      "syntax_verified": true,
-      "semantic_verified": true,
+      "syntax_verified": false,
+      "semantic_verified": false,
       "verification_log": "examples/#399 LookML/verification/native_20261119_wave756_main.json",
-      "verified_artifact_sha256": {
-        "examples/#399 LookML/hello.view.lkml": "59870c7955ce0f2e9462e464fc8a32eeeadca43bd96782da82e1b38ce43d262e"
-      },
+      "verified_artifact_sha256": {},
       "based_on": null,
       "documentation": "examples/#399 LookML/README.md",
       "supporting_files": [],
@@ -22308,8 +22306,10 @@
         "https://docs.cloud.google.com/looker/docs/reference/param-view-derived-table",
         "https://github.com/joshtemple/lkml"
       ],
-      "blockers": [],
-      "notes": "The compatible lkml parser loaded the original view. The test selected its declared greeting dimension by substituting the derived table alias for the documented TABLE reference and executing the resulting projected query in SQLite. The negative control confirms missing columns are rejected."
+      "blockers": [
+        "Looker not run. Only an unofficial lkml 1.3.7 with SQLite run is recorded; it is reference evidence, not verification."
+      ],
+      "notes": "Pending: only an unofficial lkml 1.3.7 with SQLite run is recorded; it is reference evidence, not verification."
     },
     {
       "language_ordinal": 399,
@@ -22858,12 +22858,10 @@
       ],
       "creation_status": "existing",
       "artifact_created": true,
-      "syntax_verified": true,
-      "semantic_verified": true,
+      "syntax_verified": false,
+      "semantic_verified": false,
       "verification_log": "examples/#407 MATLAB/verification/native_20261118_main.json",
-      "verified_artifact_sha256": {
-        "examples/#407 MATLAB/hello.m": "a7c821fc75515533494fb9259e141f9a8206c7aeb15bccdc251747f60d440b60"
-      },
+      "verified_artifact_sha256": {},
       "based_on": null,
       "documentation": "examples/#407 MATLAB/README.md",
       "supporting_files": [],
@@ -22879,8 +22877,10 @@
           "url": "https://docs.octave.org/latest/"
         }
       ],
-      "blockers": [],
-      "notes": "GNU Octave executed the original MATLAB-compatible disp script and printed the exact greeting."
+      "blockers": [
+        "MATLAB not run. Only an unofficial GNU Octave 8.4.0 run is recorded; it is reference evidence, not verification."
+      ],
+      "notes": "Pending: only an unofficial GNU Octave 8.4.0 run is recorded; it is reference evidence, not verification."
     },
     {
       "language_ordinal": 408,
@@ -24218,12 +24218,10 @@
       ],
       "creation_status": "existing",
       "artifact_created": true,
-      "syntax_verified": true,
-      "semantic_verified": true,
+      "syntax_verified": false,
+      "semantic_verified": false,
       "verification_log": "examples/#429 Microsoft Developer Studio Project/verification/native_20261119_wave800_main.json",
-      "verified_artifact_sha256": {
-        "examples/#429 Microsoft Developer Studio Project/hello.dsp": "38bb7f4ee5cfe384a153bba647580a7880502ac1776dbc1d49296e90f02fc07a"
-      },
+      "verified_artifact_sha256": {},
       "based_on": null,
       "documentation": "examples/#429 Microsoft Developer Studio Project/README.md",
       "supporting_files": [],
@@ -24235,8 +24233,10 @@
           "url": "https://learn.microsoft.com/en-us/cpp/porting/overview-of-potential-upgrade-issues-visual-cpp"
         }
       ],
-      "blockers": [],
-      "notes": "A compatible reader resolved the original VC6 project configuration, selected its declared source and applied its preprocessor definitions. The generated C console program printed the exact greeting."
+      "blockers": [
+        "Microsoft Visual C++ 6.0 (Developer Studio) not run. Only an unofficial a custom VC6 project reader with GCC run is recorded; it is reference evidence, not verification."
+      ],
+      "notes": "Pending: only an unofficial a custom VC6 project reader with GCC run is recorded; it is reference evidence, not verification."
     },
     {
       "language_ordinal": 430,
@@ -24335,12 +24335,10 @@
       ],
       "creation_status": "existing",
       "artifact_created": true,
-      "syntax_verified": true,
-      "semantic_verified": true,
+      "syntax_verified": false,
+      "semantic_verified": false,
       "verification_log": "examples/#433 MiniYAML/verification/native_20261118_wave736_main.json",
-      "verified_artifact_sha256": {
-        "examples/#433 MiniYAML/hello.yaml": "a02b7e15969b17e696b80411283911ddc48042f60463ac8024881b8df9d586aa"
-      },
+      "verified_artifact_sha256": {},
       "based_on": null,
       "documentation": "examples/#433 MiniYAML/README.md",
       "supporting_files": [],
@@ -24356,8 +24354,10 @@
           "url": "https://github.com/OpenRA/OpenRA/blob/bleed/OpenRA.Game/MiniYaml.cs"
         }
       ],
-      "blockers": [],
-      "notes": "The dedicated OpenRA-style MiniYAML reader materialized the exact original file as a two-level tree. Its Greeting/Text value matched the full greeting."
+      "blockers": [
+        "OpenRA's own MiniYaml loader not run. Only an unofficial cnc-formats 0.1.0-alpha.5 run is recorded; it is reference evidence, not verification."
+      ],
+      "notes": "Pending: only an unofficial cnc-formats 0.1.0-alpha.5 run is recorded; it is reference evidence, not verification."
     },
     {
       "language_ordinal": 433,
@@ -24761,12 +24761,10 @@
       ],
       "creation_status": "existing",
       "artifact_created": true,
-      "syntax_verified": true,
-      "semantic_verified": true,
+      "syntax_verified": false,
+      "semantic_verified": false,
       "verification_log": "examples/#441 Module Management System/verification/native_20261122_wave800_main.json",
-      "verified_artifact_sha256": {
-        "examples/#441 Module Management System/descrip.mms": "4451655170d79a5b7d4705ca6f969d0e27892409526cdfe2835bd5157bf43f98"
-      },
+      "verified_artifact_sha256": {},
       "based_on": null,
       "documentation": "examples/#441 Module Management System/README.md",
       "supporting_files": [],
@@ -24775,8 +24773,10 @@
       "sources": [
         "https://docs.vmssoftware.com/docs/vsi-decset-for-openvms-guide-to-the-module-management-system.pdf"
       ],
-      "blockers": [],
-      "notes": "The offline OpenVMX guest read back the original description. MMK selected HELLO and ran its DCL recipe, which printed the exact line `Hello, World!`. MMK returned VMS condition 1 (SS$_NORMAL). The OpenVMX DCL launcher displayed an abort label and exposed its own failure value %X0000002C in $STATUS."
+      "blockers": [
+        "MMS on OpenVMS not run. Only an unofficial OpenVMX with MadGoat MMK run is recorded; it is reference evidence, not verification."
+      ],
+      "notes": "Pending: only an unofficial OpenVMX with MadGoat MMK run is recorded; it is reference evidence, not verification."
     },
     {
       "language_ordinal": 441,
@@ -28795,12 +28795,10 @@
       ],
       "creation_status": "existing",
       "artifact_created": true,
-      "syntax_verified": true,
-      "semantic_verified": true,
+      "syntax_verified": false,
+      "semantic_verified": false,
       "verification_log": "examples/#525 Papyrus/verification/native_20261119_wave800_main.json",
-      "verified_artifact_sha256": {
-        "examples/#525 Papyrus/CorpusGreeting.psc": "51b67909fee4edc05c14d85de8c8944073c62dbadb3474c32e16103056a4ee12"
-      },
+      "verified_artifact_sha256": {},
       "based_on": null,
       "documentation": "examples/#525 Papyrus/README.md",
       "supporting_files": [],
@@ -28809,8 +28807,10 @@
       "sources": [
         "https://ck.uesp.net/wiki/Trace_-_Debug"
       ],
-      "blockers": [],
-      "notes": "The compatible native compiler compiled the unchanged event. Decompilation of the actual PEX verified that OnInit passes the exact greeting to the native Debug.Trace call."
+      "blockers": [
+        "The Papyrus compiler of Bethesda's Creation Kit not run. Only an unofficial Caprica 0.3.0 run is recorded; it is reference evidence, not verification."
+      ],
+      "notes": "Pending: only an unofficial Caprica 0.3.0 run is recorded; it is reference evidence, not verification."
     },
     {
       "language_ordinal": 526,
@@ -30121,12 +30121,10 @@
       ],
       "creation_status": "existing",
       "artifact_created": true,
-      "syntax_verified": true,
-      "semantic_verified": true,
+      "syntax_verified": false,
+      "semantic_verified": false,
       "verification_log": "examples/#549 Power Query/verification/native_20261119_wave756_main.json",
-      "verified_artifact_sha256": {
-        "examples/#549 Power Query/hello.pq": "541b3610166192a017e5688b65fed418c9c8b7748db8151d1809f8ea1f6b292d"
-      },
+      "verified_artifact_sha256": {},
       "based_on": null,
       "documentation": "examples/#549 Power Query/README.md",
       "supporting_files": [],
@@ -30136,8 +30134,10 @@
         "https://learn.microsoft.com/en-us/powerquery-m/m-spec-introduction",
         "https://learn.microsoft.com/en-us/powerquery-m/m-spec-consolidated-grammar"
       ],
-      "blockers": [],
-      "notes": "The compatible M interpreter evaluated the original let bindings and text concatenation, returning the exact greeting as the query result."
+      "blockers": [
+        "Microsoft Power Query (Excel or Power BI Desktop) not run. Only an unofficial pqtools 0.8.0 run is recorded; it is reference evidence, not verification."
+      ],
+      "notes": "Pending: only an unofficial pqtools 0.8.0 run is recorded; it is reference evidence, not verification."
     },
     {
       "language_ordinal": 550,
@@ -30395,12 +30395,10 @@
       ],
       "creation_status": "existing",
       "artifact_created": true,
-      "syntax_verified": true,
-      "semantic_verified": true,
+      "syntax_verified": false,
+      "semantic_verified": false,
       "verification_log": "examples/#554 Pro∗C/verification/native_20261118_wave736_main.json",
-      "verified_artifact_sha256": {
-        "examples/#554 Pro∗C/hello.pc": "91d874ab714e9d776fa0355487bb9291a8baea005be0bb4b2c30944d081b2af6"
-      },
+      "verified_artifact_sha256": {},
       "based_on": null,
       "documentation": "examples/#554 Pro∗C/README.md",
       "supporting_files": [],
@@ -30409,8 +30407,10 @@
       "sources": [
         "https://docs.oracle.com/en/database/oracle/oracle-database/19/lnpcc/c-c-programmers-guide.pdf"
       ],
-      "blockers": [],
-      "notes": "The compatible embedded-SQL precompiler translated the unmodified source and preserved its declared C host variable. Running the generated executable printed the exact greeting."
+      "blockers": [
+        "The Oracle Pro*C/C++ precompiler not run. Only an unofficial PostgreSQL ECPG run is recorded; it is reference evidence, not verification."
+      ],
+      "notes": "Pending: only an unofficial PostgreSQL ECPG run is recorded; it is reference evidence, not verification."
     },
     {
       "language_ordinal": 555,
@@ -31756,12 +31756,10 @@
       ],
       "creation_status": "existing",
       "artifact_created": true,
-      "syntax_verified": true,
-      "semantic_verified": true,
+      "syntax_verified": false,
+      "semantic_verified": false,
       "verification_log": "examples/#579 Quartus Simulation IP/verification/native_20261118_wave736_main.json",
-      "verified_artifact_sha256": {
-        "examples/#579 Quartus Simulation IP/hello.sip": "e1fa770a71a9f0264a111575fa10e6634613811421a4f3136dc289cfcde5be7f"
-      },
+      "verified_artifact_sha256": {},
       "based_on": null,
       "documentation": "examples/#579 Quartus Simulation IP/README.md",
       "supporting_files": [],
@@ -31771,8 +31769,10 @@
         "https://www.intel.com/content/www/us/en/docs/programmable/683609/23-1/simulation-files.html",
         "https://github.com/github-linguist/linguist/tree/main/samples/Quartus%20Simulation%20IP"
       ],
-      "blockers": [],
-      "notes": "Tcl evaluated the unchanged SIP with a fixture for Quartus assignment collection. The resolved unchanged simulation source ran in Icarus Verilog and printed the greeting."
+      "blockers": [
+        "Intel Quartus Prime not run. Only an unofficial Icarus Verilog 12.0 with a Tcl fixture run is recorded; it is reference evidence, not verification."
+      ],
+      "notes": "Pending: only an unofficial Icarus Verilog 12.0 with a Tcl fixture run is recorded; it is reference evidence, not verification."
     },
     {
       "language_ordinal": 580,
@@ -32563,12 +32563,10 @@
       ],
       "creation_status": "existing",
       "artifact_created": true,
-      "syntax_verified": true,
-      "semantic_verified": true,
+      "syntax_verified": false,
+      "semantic_verified": false,
       "verification_log": "examples/#593 RPGLE/verification/native_20261119_wave800_main.json",
-      "verified_artifact_sha256": {
-        "examples/#593 RPGLE/hello.rpgle": "918276726ec8fb90efb489368cc41a53df4b44e354a0608cb8d606c635d56ef1"
-      },
+      "verified_artifact_sha256": {},
       "based_on": null,
       "documentation": "examples/#593 RPGLE/README.md",
       "supporting_files": [],
@@ -32580,8 +32578,10 @@
           "url": "https://www.ibm.com/docs/en/i/7.5.0?topic=specifications-fully-free-form-statements"
         }
       ],
-      "blockers": [],
-      "notes": "The compatible RPGLE interpreter loaded the complete source. Its DSPLY sink emitted the exact greeting."
+      "blockers": [
+        "The IBM i ILE RPG compiler not run. Only an unofficial JaRIKo 1.5.0 run is recorded; it is reference evidence, not verification."
+      ],
+      "notes": "Pending: only an unofficial JaRIKo 1.5.0 run is recorded; it is reference evidence, not verification."
     },
     {
       "language_ordinal": 593,
@@ -33760,12 +33760,10 @@
       ],
       "creation_status": "existing",
       "artifact_created": true,
-      "syntax_verified": true,
-      "semantic_verified": true,
+      "syntax_verified": false,
+      "semantic_verified": false,
       "verification_log": "examples/#614 Rez/verification/native_20261118_wave736_main.json",
-      "verified_artifact_sha256": {
-        "examples/#614 Rez/hello.r": "3fd1a6c3803927c2bf1659b38e4b7680f538394fd8fca0f86a01b5613c636314"
-      },
+      "verified_artifact_sha256": {},
       "based_on": null,
       "documentation": "examples/#614 Rez/README.md",
       "supporting_files": [],
@@ -33774,8 +33772,10 @@
       "sources": [
         "https://developer.apple.com/library/archive/documentation/DeveloperTools/Conceptual/Cpp/Resources/Resources.html"
       ],
-      "blockers": [],
-      "notes": "The published compatible Rez compiler processed the unchanged original source and its resource file contains the named resource type and exact greeting bytes."
+      "blockers": [
+        "Apple Rez (Xcode or MPW) not run. Only an unofficial Retro68 Rez run is recorded; it is reference evidence, not verification."
+      ],
+      "notes": "Pending: only an unofficial Retro68 Rez run is recorded; it is reference evidence, not verification."
     },
     {
       "language_ordinal": 615,
@@ -35974,12 +35974,10 @@
       ],
       "creation_status": "existing",
       "artifact_created": true,
-      "syntax_verified": true,
-      "semantic_verified": true,
+      "syntax_verified": false,
+      "semantic_verified": false,
       "verification_log": "examples/#629 SAS/verification/native_20261119_wave800_main.json",
-      "verified_artifact_sha256": {
-        "examples/#629 SAS/hello.sas": "51f28039e198f1db68c2fa25842601e39d99479a9ad0909ef4c610d0b71a108e"
-      },
+      "verified_artifact_sha256": {},
       "based_on": null,
       "documentation": "examples/#629 SAS/README.md",
       "supporting_files": [],
@@ -35988,8 +35986,10 @@
       "sources": [
         "https://support.sas.com/documentation/cdl/en/basess/58133/HTML/default/a002108635.htm"
       ],
-      "blockers": [],
-      "notes": "Upstream StatLang expanded a SAS macro variable and its %PUT statement emitted the exact greeting. This proof covers the SAS macro subset used by the finalized code."
+      "blockers": [
+        "SAS not run. Only an unofficial StatLang 0.2.0 run is recorded; it is reference evidence, not verification."
+      ],
+      "notes": "Pending: only an unofficial StatLang 0.2.0 run is recorded; it is reference evidence, not verification."
     },
     {
       "language_ordinal": 630,
@@ -36512,12 +36512,10 @@
       ],
       "creation_status": "existing",
       "artifact_created": true,
-      "syntax_verified": true,
-      "semantic_verified": true,
+      "syntax_verified": false,
+      "semantic_verified": false,
       "verification_log": "examples/#637 SQLPL/verification/native_20261118_wave736_main.json",
-      "verified_artifact_sha256": {
-        "examples/#637 SQLPL/hello.db2": "c55e4740aa4e5219fe0e088e5b65551464ee9bc543a93270c6319643462b9dd8"
-      },
+      "verified_artifact_sha256": {},
       "based_on": null,
       "documentation": "examples/#637 SQLPL/README.md",
       "supporting_files": [],
@@ -36526,8 +36524,10 @@
       "sources": [
         "https://www.ibm.com/docs/en/db2-for-zos/12.0.0?topic=procedures-sql-procedure-body"
       ],
-      "blockers": [],
-      "notes": "The compatible SQL/PSM engine created the procedure and invoked it through JDBC. The registered OUT parameter returned the exact greeting."
+      "blockers": [
+        "IBM Db2 not run. Only an unofficial HSQLDB 2.7.4 run is recorded; it is reference evidence, not verification."
+      ],
+      "notes": "Pending: only an unofficial HSQLDB 2.7.4 run is recorded; it is reference evidence, not verification."
     },
     {
       "language_ordinal": 638,
@@ -37306,12 +37306,10 @@
       ],
       "creation_status": "existing",
       "artifact_created": true,
-      "syntax_verified": true,
-      "semantic_verified": true,
+      "syntax_verified": false,
+      "semantic_verified": false,
       "verification_log": "examples/#655 ShaderLab/verification/native_20261119_wave800_main.json",
-      "verified_artifact_sha256": {
-        "examples/#655 ShaderLab/hello.shader": "45a8a330756bff6f4ebbe50d2af11f758c1cb4bbf117240b92800e3b0506eaaa"
-      },
+      "verified_artifact_sha256": {},
       "based_on": null,
       "documentation": "examples/#655 ShaderLab/README.md",
       "supporting_files": [],
@@ -37320,8 +37318,10 @@
       "sources": [
         "https://docs.unity3d.com/Manual/SL-Properties.html"
       ],
-      "blockers": [],
-      "notes": "The headless parser resolved the exact greeting as the display label of the typed _Color material property and verified its default RGBA values. The pass uses an HLSL fragment program whose emitted SPIR-V loads the matching property and writes it to the output."
+      "blockers": [
+        "Unity not run. Only an unofficial ShaderLabParser 0.1.0 with glslang run is recorded; it is reference evidence, not verification."
+      ],
+      "notes": "Pending: only an unofficial ShaderLabParser 0.1.0 with glslang run is recorded; it is reference evidence, not verification."
     },
     {
       "language_ordinal": 656,
@@ -39179,14 +39179,10 @@
       ],
       "creation_status": "native",
       "artifact_created": true,
-      "syntax_verified": true,
+      "syntax_verified": false,
       "semantic_verified": false,
       "verification_log": "examples/#696 TI Program/variants/8xp-e496e607/verification/result.json",
-      "verified_artifact_sha256": {
-        "examples/#696 TI Program/variants/8xp-e496e607/hello.8xp": "ef991ecf6280faab3bcdb3f467b953dca62b63a6ddd1d1493e8adc1500ed9350",
-        "examples/#696 TI Program/variants/8xp-e496e607/generate.py": "a04bdfcff89502692e8aabf059a33d61b8d0417b123eddbf0adf60c547c57f6f",
-        "examples/#696 TI Program/variants/8xp-e496e607/greeting.txt": "3373f213ee99b550057c5437e60689e9bb94cbe7adc9e4c4616d8f2314ffc1f4"
-      },
+      "verified_artifact_sha256": {},
       "based_on": null,
       "documentation": "examples/#696 TI Program/variants/8xp-e496e607/README.md",
       "supporting_files": [
@@ -39199,9 +39195,9 @@
         "https://github.com/TI-Toolkit/tivars_lib_py"
       ],
       "blockers": [
-        "Esecuzione del programma su calcolatrice/emulatore TI-84 Plus ancora pendente."
+        "TI's calculators or official TI software not run. Only an unofficial tivars 1.1.1 run is recorded; it is reference evidence, not verification."
       ],
-      "notes": "Programma TI-84 Plus tokenizzato e contenitore/checksum prodotti realmente dalla libreria originale tivars; sorgente Disp originale e generatore inclusi. Nessuna esecuzione su calcolatrice/emulatore dichiarata."
+      "notes": "Pending: only an unofficial tivars 1.1.1 run is recorded; it is reference evidence, not verification."
     },
     {
       "language_ordinal": 696,
@@ -39212,12 +39208,10 @@
       ],
       "creation_status": "existing",
       "artifact_created": true,
-      "syntax_verified": true,
-      "semantic_verified": true,
+      "syntax_verified": false,
+      "semantic_verified": false,
       "verification_log": "examples/#696 TI Program/verification/native_20261118_wave736_main.json",
-      "verified_artifact_sha256": {
-        "examples/#696 TI Program/hello.8xp.txt": "089d30f526f98733ae6aaddaac77d099c7746da1e927b4491eb28cb4c75fad17"
-      },
+      "verified_artifact_sha256": {},
       "based_on": null,
       "documentation": "examples/#696 TI Program/README.md",
       "supporting_files": [],
@@ -39226,8 +39220,10 @@
       "sources": [
         "https://education.ti.com/en/guidebook/details/en/BF077B5A987B41878D5FA83B6EADFBE5/84pceb"
       ],
-      "blockers": [],
-      "notes": "The published TI-BASIC transpiler executed the original listing body and its Disp command produced the exact greeting."
+      "blockers": [
+        "TI's calculators or official TI software not run. Only an unofficial ti842py run is recorded; it is reference evidence, not verification."
+      ],
+      "notes": "Pending: only an unofficial ti842py run is recorded; it is reference evidence, not verification."
     },
     {
       "language_ordinal": 697,
@@ -39291,13 +39287,10 @@
       ],
       "creation_status": "existing",
       "artifact_created": true,
-      "syntax_verified": true,
-      "semantic_verified": true,
+      "syntax_verified": false,
+      "semantic_verified": false,
       "verification_log": "examples/#699 TMDL/verification/native_20261119_wave800_main.json",
-      "verified_artifact_sha256": {
-        "examples/#699 TMDL/model.tmdl": "b1f6a9eaad09f040b4c96dffe5a3022d46f259d9d795ae61907fc40c0976cd52",
-        "examples/#699 TMDL/tables/Greeting.tmdl": "b750d508632e88fb39103edf89025f6b090d5b16ce9b79f703d8bec1e1d042d1"
-      },
+      "verified_artifact_sha256": {},
       "based_on": null,
       "documentation": "examples/#699 TMDL/README.md",
       "supporting_files": [],
@@ -39306,8 +39299,10 @@
       "sources": [
         "https://learn.microsoft.com/en-us/analysis-services/tmdl/tmdl-overview?view=asallproducts-allversions"
       ],
-      "blockers": [],
-      "notes": "Sidemantic loaded the unchanged TMDL project and its measure. The native DAX parser produced a typed constant string for the measure. The test selected that value as a string through a parameterized DuckDB query."
+      "blockers": [
+        "Power BI Desktop or Analysis Services not run. Only an unofficial sidemantic 0.13.1 with DuckDB run is recorded; it is reference evidence, not verification."
+      ],
+      "notes": "Pending: only an unofficial sidemantic 0.13.1 with DuckDB run is recorded; it is reference evidence, not verification."
     },
     {
       "language_ordinal": 700,
@@ -39398,12 +39393,10 @@
       ],
       "creation_status": "existing",
       "artifact_created": true,
-      "syntax_verified": true,
-      "semantic_verified": true,
+      "syntax_verified": false,
+      "semantic_verified": false,
       "verification_log": "examples/#702 TSQL/verification/native_20261118_wave736_main.json",
-      "verified_artifact_sha256": {
-        "examples/#702 TSQL/hello.sql": "9da30f574affddf28ab079771eae8212c4cf9c99862ddf0fcdc40d72d0ded7b4"
-      },
+      "verified_artifact_sha256": {},
       "based_on": null,
       "documentation": "examples/#702 TSQL/README.md",
       "supporting_files": [],
@@ -39412,8 +39405,10 @@
       "sources": [
         "https://learn.microsoft.com/en-us/sql/t-sql/language-elements/string-operators-transact-sql?view=sql-server-2017"
       ],
-      "blockers": [],
-      "notes": "The standalone compatible SQL engine ran the original T-SQL declaration and expression against an empty local context and returned one exact greeting."
+      "blockers": [
+        "Microsoft SQL Server not run. Only an unofficial AlaSQL 4.23.1 run is recorded; it is reference evidence, not verification."
+      ],
+      "notes": "Pending: only an unofficial AlaSQL 4.23.1 run is recorded; it is reference evidence, not verification."
     },
     {
       "language_ordinal": 703,
@@ -39556,12 +39551,10 @@
       ],
       "creation_status": "existing",
       "artifact_created": true,
-      "syntax_verified": true,
-      "semantic_verified": true,
+      "syntax_verified": false,
+      "semantic_verified": false,
       "verification_log": "examples/#707 Talon/verification/native_20261119_wave800_main.json",
-      "verified_artifact_sha256": {
-        "examples/#707 Talon/hello.talon": "ae24d25a5cda3a0ec068a5c8f5003ce5272c68ecea718835f48a7e27e80956b1"
-      },
+      "verified_artifact_sha256": {},
       "based_on": null,
       "documentation": "examples/#707 Talon/README.md",
       "supporting_files": [],
@@ -39570,8 +39563,10 @@
       "sources": [
         "https://talonvoice.com/docs/"
       ],
-      "blockers": [],
-      "notes": "The compatible grammar resolved the exact spoken phrase binding to the insert action and decoded its string argument. The test exercises the file’s command mapping headlessly."
+      "blockers": [
+        "Talon Voice not run. Only an unofficial a community tree-sitter grammar with a probe run is recorded; it is reference evidence, not verification."
+      ],
+      "notes": "Pending: only an unofficial a community tree-sitter grammar with a probe run is recorded; it is reference evidence, not verification."
     },
     {
       "language_ordinal": 708,
@@ -41160,12 +41155,10 @@
       ],
       "creation_status": "existing",
       "artifact_created": true,
-      "syntax_verified": true,
-      "semantic_verified": true,
+      "syntax_verified": false,
+      "semantic_verified": false,
       "verification_log": "examples/#734 Unity3D Asset/verification/native_20261118_wave736_main.json",
-      "verified_artifact_sha256": {
-        "examples/#734 Unity3D Asset/hello.unity": "4f57920d6e50f323b6acad063bf4979a384959b4e90e74d0103dd6ae5a87c4b5"
-      },
+      "verified_artifact_sha256": {},
       "based_on": null,
       "documentation": "examples/#734 Unity3D Asset/README.md",
       "supporting_files": [],
@@ -41174,8 +41167,10 @@
       "sources": [
         "https://docs.unity3d.com/Manual/FormatDescription.html"
       ],
-      "blockers": [],
-      "notes": "The Unity-specific reader resolved both serialized Unity object types and their reciprocal local file IDs, then read back the exact GameObject name from the original asset."
+      "blockers": [
+        "The Unity Editor not run. Only an unofficial UnityParser 1.0.0 run is recorded; it is reference evidence, not verification."
+      ],
+      "notes": "Pending: only an unofficial UnityParser 1.0.0 run is recorded; it is reference evidence, not verification."
     },
     {
       "language_ordinal": 735,
@@ -41400,12 +41395,10 @@
       ],
       "creation_status": "existing",
       "artifact_created": true,
-      "syntax_verified": true,
-      "semantic_verified": true,
+      "syntax_verified": false,
+      "semantic_verified": false,
       "verification_log": "examples/#741 VBA/verification/native_20261118_wave736_main.json",
-      "verified_artifact_sha256": {
-        "examples/#741 VBA/hello.bas": "2d8b60a6dac247917e0fe3a497e901430668af0fdfaeca8421dd7a429d0ba9d3"
-      },
+      "verified_artifact_sha256": {},
       "based_on": null,
       "documentation": "examples/#741 VBA/README.md",
       "supporting_files": [],
@@ -41417,8 +41410,10 @@
           "url": "https://learn.microsoft.com/en-us/office/vba/language/reference/user-interface-help/print-method"
         }
       ],
-      "blockers": [],
-      "notes": "The Microsoft VBScript interpreter executed the unchanged VBA routine in the shared language subset. A console fixture for the VBA Debug object received the exact Debug.Print argument."
+      "blockers": [
+        "Microsoft Office VBA not run. Only an unofficial VBScript (cscript.exe) with a Debug fixture run is recorded; it is reference evidence, not verification."
+      ],
+      "notes": "Pending: only an unofficial VBScript (cscript.exe) with a Debug fixture run is recorded; it is reference evidence, not verification."
     },
     {
       "language_ordinal": 741,
@@ -42376,12 +42371,10 @@
       ],
       "creation_status": "existing",
       "artifact_created": true,
-      "syntax_verified": true,
-      "semantic_verified": true,
+      "syntax_verified": false,
+      "semantic_verified": false,
       "verification_log": "examples/#756 Visual Basic 6.0/verification/native_20261118_wave736_main.json",
-      "verified_artifact_sha256": {
-        "examples/#756 Visual Basic 6.0/hello.bas": "53015c053cd136264fc139ea98886ebb3a353bf339cf18fa5b73c81432633c7f"
-      },
+      "verified_artifact_sha256": {},
       "based_on": null,
       "documentation": "examples/#756 Visual Basic 6.0/README.md",
       "supporting_files": [],
@@ -42393,8 +42386,10 @@
           "url": "https://learn.microsoft.com/en-us/previous-versions/visualstudio/visual-basic-6/visual-basic-6-support-policy"
         }
       ],
-      "blockers": [],
-      "notes": "The published compatible tool read the original VBP and BAS, compiled the project and invoked its declared Sub Main. The virtual machine passed the exact greeting to the headless MsgBox callback."
+      "blockers": [
+        "Microsoft Visual Basic 6.0 not run. Only an unofficial VB6 Studio Web 0.6.0 run is recorded; it is reference evidence, not verification."
+      ],
+      "notes": "Pending: only an unofficial VB6 Studio Web 0.6.0 run is recorded; it is reference evidence, not verification."
     },
     {
       "language_ordinal": 756,
@@ -43045,12 +43040,10 @@
       ],
       "creation_status": "existing",
       "artifact_created": true,
-      "syntax_verified": true,
-      "semantic_verified": true,
+      "syntax_verified": false,
+      "semantic_verified": false,
       "verification_log": "examples/#773 Windows Registry Entries/verification/native_20261118_wave736_main.json",
-      "verified_artifact_sha256": {
-        "examples/#773 Windows Registry Entries/hello.reg": "0fba7ab574c108af3a2f969a429a4162e50b0261fb2decc60c155ff7acd2bc5a"
-      },
+      "verified_artifact_sha256": {},
       "based_on": null,
       "documentation": "examples/#773 Windows Registry Entries/README.md",
       "supporting_files": [],
@@ -43060,8 +43053,10 @@
         "https://support.microsoft.com/en-us/topic/how-to-add-modify-or-delete-registry-subkeys-and-values-by-using-a-reg-file-9c7f37cf-a5e9-e1cd-c4fa-2a26218a1a23",
         "https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/reg-import"
       ],
-      "blockers": [],
-      "notes": "The Windows-compatible reged consumer imported the unchanged file into a disposable binary hive, then exported its persisted key with the exact string value. The host registry was outside the fixture."
+      "blockers": [
+        "Windows Registry Editor or reg.exe not run. Only an unofficial reged from chntpw run is recorded; it is reference evidence, not verification."
+      ],
+      "notes": "Pending: only an unofficial reged from chntpw run is recorded; it is reference evidence, not verification."
     },
     {
       "language_ordinal": 774,
@@ -43072,12 +43067,10 @@
       ],
       "creation_status": "existing",
       "artifact_created": true,
-      "syntax_verified": true,
-      "semantic_verified": true,
+      "syntax_verified": false,
+      "semantic_verified": false,
       "verification_log": "examples/#774 Witcher Script/verification/native_20261119_wave800_main.json",
-      "verified_artifact_sha256": {
-        "examples/#774 Witcher Script/hello.ws": "0239a5afc875901724b403c428d0fd83883b2206ba8f1d82c5e1d838ddd03594"
-      },
+      "verified_artifact_sha256": {},
       "based_on": null,
       "documentation": "examples/#774 Witcher Script/README.md",
       "supporting_files": [],
@@ -43087,8 +43080,10 @@
         "https://cdprojektred.atlassian.net/wiki/spaces/W3REDkit/pages/36306960/WitcherScript",
         "https://cdprojektred.atlassian.net/wiki/spaces/W3REDkit/pages/36307090/WS+Language+Guide"
       ],
-      "blockers": [],
-      "notes": "The compatible native AST parser recognized the unchanged, parameterless callable. The semantic probe resolved the single reachable return and evaluated its string literal against the declared type, yielding the exact greeting."
+      "blockers": [
+        "The Witcher 3 script compiler (game or REDkit) not run. Only an unofficial a tree-sitter WitcherScript grammar with a probe run is recorded; it is reference evidence, not verification."
+      ],
+      "notes": "Pending: only an unofficial a tree-sitter WitcherScript grammar with a probe run is recorded; it is reference evidence, not verification."
     },
     {
       "language_ordinal": 775,
@@ -43291,12 +43286,10 @@
       ],
       "creation_status": "existing",
       "artifact_created": true,
-      "syntax_verified": true,
-      "semantic_verified": true,
+      "syntax_verified": false,
+      "semantic_verified": false,
       "verification_log": "examples/#775 Wolfram Language/verification/native.json",
-      "verified_artifact_sha256": {
-        "examples/#775 Wolfram Language/hello.wl": "da6af2d870fb3a75e871f74c566f9c8892f05ac507aff4b3681d33896b34e3b6"
-      },
+      "verified_artifact_sha256": {},
       "based_on": null,
       "documentation": "examples/#775 Wolfram Language/README.md",
       "supporting_files": [],
@@ -43307,8 +43300,10 @@
         "https://reference.wolfram.com/language/ref/StringJoin.html",
         "https://mathics.org/"
       ],
-      "blockers": [],
-      "notes": "Il sorgente .wl è interpretato realmente da Mathics3, motore open source compatibile con questo sottoinsieme Wolfram Language. Il driver controlla l’output Print della sessione. Non viene dichiarata una verifica con Wolfram Kernel proprietario."
+      "blockers": [
+        "Wolfram Engine or Mathematica not run. Only an unofficial Mathics3 10.0.1 run is recorded; it is reference evidence, not verification."
+      ],
+      "notes": "Pending: only an unofficial Mathics3 10.0.1 run is recorded; it is reference evidence, not verification."
     },
     {
       "language_ordinal": 775,
@@ -43402,12 +43397,10 @@
       ],
       "creation_status": "existing",
       "artifact_created": true,
-      "syntax_verified": true,
-      "semantic_verified": true,
+      "syntax_verified": false,
+      "semantic_verified": false,
       "verification_log": "examples/#777 World of Warcraft Addon Data/verification/native_20261118_wave736_main.json",
-      "verified_artifact_sha256": {
-        "examples/#777 World of Warcraft Addon Data/Greeting.toc": "63348e1d1e7573793789677be5f67e8c00256b4eca405b7855af37c43cfa938e"
-      },
+      "verified_artifact_sha256": {},
       "based_on": null,
       "documentation": "examples/#777 World of Warcraft Addon Data/README.md",
       "supporting_files": [],
@@ -43417,8 +43410,10 @@
         "https://github.com/Gethe/wow-ui-source",
         "https://raw.githubusercontent.com/Gethe/wow-ui-source/live/Interface/AddOns/Blizzard_APIDocumentation/Blizzard_APIDocumentation.toc"
       ],
-      "blockers": [],
-      "notes": "The compatible addon loader opened the exact original TOC, selected its referenced Lua file and executed it. Its chat hook received the exact greeting."
+      "blockers": [
+        "The World of Warcraft client not run. Only an unofficial WoW Addon Sandbox 0.1.0 with Wasmoon run is recorded; it is reference evidence, not verification."
+      ],
+      "notes": "Pending: only an unofficial WoW Addon Sandbox 0.1.0 with Wasmoon run is recorded; it is reference evidence, not verification."
     },
     {
       "language_ordinal": 778,
@@ -46812,12 +46807,10 @@
       ],
       "creation_status": "existing",
       "artifact_created": true,
-      "syntax_verified": true,
-      "semantic_verified": true,
+      "syntax_verified": false,
+      "semantic_verified": false,
       "verification_log": "examples/#787 XPages/verification/native_20261119_wave800_main.json",
-      "verified_artifact_sha256": {
-        "examples/#787 XPages/Greeting.xsp-config": "71940e0cb569ed0c679caedb12f17eb115c89a07ec10c0274bfc5700993c8d9d"
-      },
+      "verified_artifact_sha256": {},
       "based_on": null,
       "documentation": "examples/#787 XPages/README.md",
       "supporting_files": [],
@@ -46826,8 +46819,10 @@
       "sources": [
         "https://help.hcl-software.com/dom_designer/10.0.1/basic/H_CUSTOM_CONTROLS_IN_ECLIPSE.html"
       ],
-      "blockers": [],
-      "notes": "The harness resolved the original custom control from its XPages configuration. The real JSF Facelets renderer loaded the unchanged view and returned the greeting in the component’s HTML using the recorded XPages tag mapping."
+      "blockers": [
+        "HCL Domino not run. Only an unofficial Mojarra JSF 2.2.20 with an XPages tag mapping run is recorded; it is reference evidence, not verification."
+      ],
+      "notes": "Pending: only an unofficial Mojarra JSF 2.2.20 with an XPages tag mapping run is recorded; it is reference evidence, not verification."
     },
     {
       "language_ordinal": 787,
@@ -48544,12 +48539,10 @@
       ],
       "creation_status": "existing",
       "artifact_created": true,
-      "syntax_verified": true,
-      "semantic_verified": true,
+      "syntax_verified": false,
+      "semantic_verified": false,
       "verification_log": "examples/#821 mIRC Script/verification/native_20261119_wave800_main.json",
-      "verified_artifact_sha256": {
-        "examples/#821 mIRC Script/hello.mrc": "dc53d72f77e83eafd9e681fd30f5b03e427e2777819cde7c5768561445b70a03"
-      },
+      "verified_artifact_sha256": {},
       "based_on": null,
       "documentation": "examples/#821 mIRC Script/README.md",
       "supporting_files": [],
@@ -48558,8 +48551,10 @@
       "sources": [
         "https://www.mirc.com/help/html/aliases.html"
       ],
-      "blockers": [],
-      "notes": "The upstream headless engine loaded the unchanged .mrc as a script, ran its hello alias, and returned the exact echo text to the batch harness."
+      "blockers": [
+        "mIRC not run. Only an unofficial Mirage 0.1.1 run is recorded; it is reference evidence, not verification."
+      ],
+      "notes": "Pending: only an unofficial Mirage 0.1.1 run is recorded; it is reference evidence, not verification."
     },
     {
       "language_ordinal": 822,
@@ -48570,12 +48565,10 @@
       ],
       "creation_status": "existing",
       "artifact_created": true,
-      "syntax_verified": true,
-      "semantic_verified": true,
+      "syntax_verified": false,
+      "semantic_verified": false,
       "verification_log": "examples/#822 mcfunction/verification/native_20261119_wave756_main.json",
-      "verified_artifact_sha256": {
-        "examples/#822 mcfunction/hello.mcfunction": "38121383b987bed553f6fa34e7516e40621ce2adc3dfa637c75bff7da6dd29d3"
-      },
+      "verified_artifact_sha256": {},
       "based_on": null,
       "documentation": "examples/#822 mcfunction/README.md",
       "supporting_files": [],
@@ -48585,8 +48578,10 @@
         "https://minecraft.wiki/w/Commands/data",
         "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21"
       ],
-      "blockers": [],
-      "notes": "The compatible interpreter loaded the exact function as a datapack entry, executed data modify storage, and read the greeting back under the declared corpus:hello storage key."
+      "blockers": [
+        "Minecraft: Java Edition not run. Only an unofficial MCFunction Interpreter 0.1.0 run is recorded; it is reference evidence, not verification."
+      ],
+      "notes": "Pending: only an unofficial MCFunction Interpreter 0.1.0 run is recorded; it is reference evidence, not verification."
     },
     {
       "language_ordinal": 823,
@@ -48625,12 +48620,10 @@
       ],
       "creation_status": "existing",
       "artifact_created": true,
-      "syntax_verified": true,
-      "semantic_verified": true,
+      "syntax_verified": false,
+      "semantic_verified": false,
       "verification_log": "examples/#824 mupad/verification/native_20261119_wave756_main.json",
-      "verified_artifact_sha256": {
-        "examples/#824 mupad/hello.mu": "dfed36a1f32f9d18ddbe5ae1bdc2c507879953c18ff35f02f684656e67ddc7b3"
-      },
+      "verified_artifact_sha256": {},
       "based_on": null,
       "documentation": "examples/#824 mupad/README.md",
       "supporting_files": [],
@@ -48639,8 +48632,10 @@
       "sources": [
         "https://www.mathworks.com/help/symbolic/mupad.html"
       ],
-      "blockers": [],
-      "notes": "The compatible Giac runtime executed the unchanged MuPAD program bytes after selecting its MuPAD compatibility mode, and the print call emitted the exact greeting."
+      "blockers": [
+        "MuPAD (MATLAB Symbolic Math Toolbox) not run. Only an unofficial Giac 1.9.0 in MuPAD mode run is recorded; it is reference evidence, not verification."
+      ],
+      "notes": "Pending: only an unofficial Giac 1.9.0 in MuPAD mode run is recorded; it is reference evidence, not verification."
     },
     {
       "language_ordinal": 825,
@@ -48784,12 +48779,10 @@
       ],
       "creation_status": "existing",
       "artifact_created": true,
-      "syntax_verified": true,
-      "semantic_verified": true,
+      "syntax_verified": false,
+      "semantic_verified": false,
       "verification_log": "examples/#829 q/verification/native_20261118_wave736_main.json",
-      "verified_artifact_sha256": {
-        "examples/#829 q/hello.q": "e98e3f9f20fa2f8947e2e416c28ae17158dc997e5ab56d92232176a95f69105e"
-      },
+      "verified_artifact_sha256": {},
       "based_on": null,
       "documentation": "examples/#829 q/README.md",
       "supporting_files": [],
@@ -48798,8 +48791,10 @@
       "sources": [
         "https://code.kx.com/q/ref/file-text/"
       ],
-      "blockers": [],
-      "notes": "The published PeachQ implementation executed the unchanged q script. Its console printed the exact greeting."
+      "blockers": [
+        "KX kdb+ not run. Only an unofficial PeachQ run is recorded; it is reference evidence, not verification."
+      ],
+      "notes": "Pending: only an unofficial PeachQ run is recorded; it is reference evidence, not verification."
     },
     {
       "language_ordinal": 830,

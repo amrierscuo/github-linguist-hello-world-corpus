@@ -1,6 +1,10 @@
 # #301 IDL
 
-## Verified on November 18, 2026
+## Verification status
+
+Syntax and behavior: **pending**. NV5 IDL, the official toolchain, has not run this sample. Since 2026-12-17 the corpus counts only a language's official or reference toolchain as verification. The GDL 1.0.4 (GNU Data Language) run recorded below used an independent, unofficial implementation, so it is kept as reference evidence and is not counted (reopened on 2026-12-18).
+
+## Reference run on November 18, 2026 (unofficial, not counted)
 
 GNU Data Language compiled the original IDL syntax and invoked the original hello procedure, which emitted the exact greeting.
 
@@ -46,7 +50,7 @@ Verification of the main sample and each variant is recorded separately.
 
 | Extension | File / status |
 | --- | --- |
-| `.pro` | [hello.pro](hello.pro) Syntax and behavior verified |
+| `.pro` | [hello.pro](hello.pro) created; verification pending (unofficial reference run only) |
 | `.dlm` | [hello.dlm](variants/dlm-86f10b11/hello.dlm) created; verification pending |
 
 </details>

@@ -1,6 +1,10 @@
 # #774 Witcher Script
 
-## Verified on November 19, 2026
+## Verification status
+
+Syntax and behavior: **pending**. The Witcher 3 script compiler (game or REDkit), the official toolchain, has not run this sample. Since 2026-12-17 the corpus counts only a language's official or reference toolchain as verification. The a tree-sitter WitcherScript grammar with a probe run recorded below used an independent, unofficial implementation, so it is kept as reference evidence and is not counted (reopened on 2026-12-18).
+
+## Reference run on November 19, 2026 (unofficial, not counted)
 
 The compatible native AST parser recognized the unchanged, parameterless callable. The semantic probe resolved the single reachable return and evaluated its string literal against the declared type, yielding the exact greeting.
 
@@ -58,6 +62,6 @@ Verification of the main sample and each variant is recorded separately.
 
 | Extension | File / status |
 | --- | --- |
-| `.ws` | [hello.ws](hello.ws) Syntax and behavior verified |
+| `.ws` | [hello.ws](hello.ws) created; verification pending (unofficial reference run only) |
 
 </details>

@@ -1,10 +1,14 @@
 # #131 ColdFusion
 
-## Verified on November 18, 2026
+## Verification status
 
-The official Lucee Express HTTP server evaluated the unchanged template and returned the exact greeting as a plain-text response.
+Syntax and behavior: **pending**. Adobe ColdFusion, the official toolchain, has not run this sample. Since 2026-12-17 the corpus counts only a language's official or reference toolchain as verification. The Lucee Express 6.2.9.4 run recorded below used an independent, unofficial implementation, so it is kept as reference evidence and is not counted (reopened on 2026-12-18).
 
-Run `Run the official Lucee Express server on a private loopback port; fetch /hello.cfm`.
+## Reference run on November 18, 2026 (unofficial, not counted)
+
+The Lucee Express HTTP server (an independent CFML engine, not Adobe ColdFusion) evaluated the unchanged template and returned the exact greeting as a plain-text response.
+
+Run the Lucee Express server on a private loopback port, then fetch `/hello.cfm`.
 
 [Commands, toolchain, output and SHA-256](verification/native_20261118_main.json).
 
@@ -61,7 +65,7 @@ Verification of the main sample and each variant is recorded separately.
 
 | Extension | File / status |
 | --- | --- |
-| `.cfm` | [hello.cfm](hello.cfm) Syntax and behavior verified |
+| `.cfm` | [hello.cfm](hello.cfm) created; verification pending (unofficial reference run only) |
 | `.cfml` | [hello.cfml](variants/ext-cfml-2e63666d6c/hello.cfml) created; verification pending |
 
 </details>

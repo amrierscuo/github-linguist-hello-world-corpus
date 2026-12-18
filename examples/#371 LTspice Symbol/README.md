@@ -1,6 +1,10 @@
 # #371 LTspice Symbol
 
-## Verified on November 18, 2026
+## Verification status
+
+Syntax and behavior: **pending**. LTspice, the official toolchain, has not run this sample. Since 2026-12-17 the corpus counts only a language's official or reference toolchain as verification. The spicelib 1.6.4 run recorded below used an independent, unofficial implementation, so it is kept as reference evidence and is not counted (reopened on 2026-12-18).
+
+## Reference run on November 18, 2026 (unofficial, not counted)
 
 The compatible LTspice symbol reader loaded the original asset and verified the two pins and the exact Value attribute.
 
@@ -50,6 +54,6 @@ Verification of the main sample and each variant is recorded separately.
 
 | Extension | File / status |
 | --- | --- |
-| `.asy` | [hello.asy](hello.asy) Syntax and behavior verified |
+| `.asy` | [hello.asy](hello.asy) created; verification pending (unofficial reference run only) |
 
 </details>

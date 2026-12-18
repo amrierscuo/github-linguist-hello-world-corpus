@@ -1,6 +1,10 @@
 # #593 RPGLE
 
-## Verified on November 19, 2026
+## Verification status
+
+Syntax and behavior: **pending**. The IBM i ILE RPG compiler, the official toolchain, has not run this sample. Since 2026-12-17 the corpus counts only a language's official or reference toolchain as verification. The JaRIKo 1.5.0 run recorded below used an independent, unofficial implementation, so it is kept as reference evidence and is not counted (reopened on 2026-12-18).
+
+## Reference run on November 19, 2026 (unofficial, not counted)
 
 The compatible RPGLE interpreter loaded the complete source. Its DSPLY sink emitted the exact greeting.
 
@@ -42,7 +46,7 @@ Verification of the main sample and each variant is recorded separately.
 
 | Extension | File / status |
 | --- | --- |
-| `.rpgle` | [hello.rpgle](hello.rpgle) Syntax and behavior verified |
+| `.rpgle` | [hello.rpgle](hello.rpgle) created; verification pending (unofficial reference run only) |
 | `.sqlrpgle` | [hello.sqlrpgle](variants/sqlrpgle-34018e4d/hello.sqlrpgle) created; verification pending |
 
 </details>

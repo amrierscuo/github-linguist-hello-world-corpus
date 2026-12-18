@@ -1,6 +1,10 @@
 # #580 QuickBASIC
 
-## Verified on November 18, 2026
+## Verification status
+
+Syntax and behavior: **pending**. Microsoft QuickBASIC, the official toolchain, has not run this sample. Since 2026-12-17 the corpus counts only a language's official or reference toolchain as verification. The FreeBASIC 1.10.1 in QB mode run recorded below used an independent, unofficial implementation, so it is kept as reference evidence and is not counted (reopened on 2026-12-18).
+
+## Reference run on November 18, 2026 (unofficial, not counted)
 
 FreeBASIC compiled the original in QuickBASIC compatibility mode. The resulting native executable printed the exact greeting.
 

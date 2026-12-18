@@ -1,6 +1,10 @@
 # #034 Apex
 
-## Verified on November 18, 2026
+## Verification status
+
+Syntax and behavior: **pending**. A Salesforce org (Execute Anonymous), the official toolchain, has not run this sample. Since 2026-12-17 the corpus counts only a language's official or reference toolchain as verification. The the epex interpreter run recorded below used an independent, unofficial implementation, so it is kept as reference evidence and is not counted (reopened on 2026-12-18).
+
+## Reference run on November 18, 2026 (unofficial, not counted)
 
 The compatible interpreter ran the exact anonymous Apex statements directly as anonymous Apex. System.assertEquals passed and the runtime executed the original System.debug call with the exact greeting.
 
@@ -51,9 +55,9 @@ Local control: zero lexer/parser errors, exit 0. Su Salesforce: assertEquals pas
 
 ## State of the test
 
-syntax verified. behavioral verification pending.
+syntax checked only by a community parser (not counted); behavioral verification pending.
 
-syntax verified from the Community parser ANTLR; this control does not compile Salesforce or Apex asset.
+syntax checked by the community ANTLR parser (not counted); this control does not compile Salesforce or Apex asset.
 
 Actual Windows x64 test of 2026-10-08T11:01:56.068379+00:00: [log](verification/result.json).
 The log includes hash SHA-256 of the source, observed versions, commands, exit codes, stdout and stderr.
@@ -73,7 +77,7 @@ Verification of the main sample and each variant is recorded separately.
 | Extension | File / status |
 | --- | --- |
 | `.cls` | [CorpusGreeting.cls](variants/ext-cls-2e636c73/CorpusGreeting.cls) created; verification pending |
-| `.apex` | [hello.apex](hello.apex) Syntax and behavior verified |
+| `.apex` | [hello.apex](hello.apex) created; verification pending (unofficial reference run only) |
 | `.trigger` | [hello.trigger](variants/ext-trigger-2e74726967676572/hello.trigger) created; verification pending |
 
 </details>

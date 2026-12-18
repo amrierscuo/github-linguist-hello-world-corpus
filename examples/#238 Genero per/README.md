@@ -1,6 +1,10 @@
 # #238 Genero per
 
-## Verified on November 19, 2026
+## Verification status
+
+Syntax and behavior: **pending**. Four Js Genero, the official toolchain, has not run this sample. Since 2026-12-17 the corpus counts only a language's official or reference toolchain as verification. The Aubit4GL fcompile run recorded below used an independent, unofficial implementation, so it is kept as reference evidence and is not counted (reopened on 2026-12-18).
+
+## Reference run on November 19, 2026 (unofficial, not counted)
 
 The compatible form compiler accepted the recorded legacy SCREEN specification. The static label positions in its compiled XML reconstruct the exact greeting, with no graphical front end.
 
@@ -56,6 +60,6 @@ Verification of the main sample and each variant is recorded separately.
 
 | Extension | File / status |
 | --- | --- |
-| `.per` | [hello.per](hello.per) Syntax and behavior verified |
+| `.per` | [hello.per](hello.per) created; verification pending (unofficial reference run only) |
 
 </details>

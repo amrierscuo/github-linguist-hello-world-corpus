@@ -1,10 +1,10 @@
 # #520 PLSQL
 
-## Checked again on December 13, 2026
+## Verified on December 13, 2026 with Oracle AI Database 26ai Free
 
 Oracle AI Database 26ai Free 23.26.4 ran the unchanged `hello.sql` and all 15 variants in an empty schema; each printed exactly Hello, World! with no compilation errors. [Evidence](verification/native_20261213_oracle_free_plsql.json).
 
-## Verified on November 18, 2026
+## Earlier run on November 18, 2026 (MariaDB ORACLE mode, unofficial, superseded)
 
 The published Oracle-compatible engine executed the unchanged anonymous PL/SQL block. A fixture package captured the argument that the original block passed to DBMS_OUTPUT.PUT_LINE.
 

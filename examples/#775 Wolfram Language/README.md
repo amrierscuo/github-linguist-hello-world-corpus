@@ -4,6 +4,10 @@ Voce canonica `Wolfram Language`, tipo `programming`, language_id `224`.
 
 Original Wolfram Language Expressions that assign the recipient, make up the string with StringJoin and print it with Print.
 
+## Verification status
+
+Syntax and behavior: **pending**. Wolfram Engine or Mathematica, the official toolchain, has not run this sample. Since 2026-12-17 the corpus counts only a language's official or reference toolchain as verification. The Mathics3 10.0.1 run recorded below used an independent, unofficial implementation, so it is kept as reference evidence and is not counted (reopened on 2026-12-18).
+
 ## Toolchain and reproduction
 
 Mathics3 (compatible Wolfram Language evaluator) — Mathics3 10.0.1; Running on win32 CPython 3.13.9 | packaged by Anaconda, Inc. | (main, Oct 21 2025, 19:09:58) [MSC v.1929 64 bit (AMD64)]; using SymPy 1.14.0, mpmath 1.3.0, numpy 2.3.5, cython Not installed, scipy 1.16.3, skimage 0.25.2. Ambiente della prova: **Windows x64, Ubuntu 24.04 WSL2 for Linux tools**.
@@ -20,7 +24,7 @@ Expected result: Hello, World! from the output Print and PASS.
 
 ## Status and evidence
 
-Artifact **created**; syntax **verified**; behavior **verified**.
+Artifact **created**; syntax **pending**; behavior **pending** (only an unofficial Mathics3 reference run).
 
 Il sorgente .wl è interpretato realmente da Mathics3, motore open source compatibile con questo sottoinsieme Wolfram Language. Il driver controlla l’output Print della sessione. Non viene dichiarata una verifica con Wolfram Kernel proprietario.
 
@@ -53,6 +57,6 @@ Verification of the main sample and each variant is recorded separately.
 | `.mt` | [hello.mt](variants/mt-d80ef8fe/hello.mt) created; verification pending |
 | `.nb` | [hello.nb](variants/nb-af372417/hello.nb) created; verification pending |
 | `.nbp` | [hello.nbp](variants/nbp-033a34e8/hello.nbp) minimal Hello World notebook, unsigned (a signed Player notebook can no longer be produced); syntax and behavior pending |
-| `.wl` | [hello.wl](hello.wl) verified |
+| `.wl` | [hello.wl](hello.wl) created; verification pending (unofficial reference run only) |
 | `.wls` | [hello.wls](variants/wls-852bcca4/hello.wls) created; verification pending |
 | `.wlt` | [hello.wlt](variants/wlt-5420c4e1/hello.wlt) created; verification pending |

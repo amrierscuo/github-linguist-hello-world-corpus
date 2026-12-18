@@ -2,6 +2,10 @@
 
 Canonical entry from the corpus's `reference/languages.yml`. The reference and its order remain unchanged. The source was written for this example.
 
+## Verification status
+
+Syntax and behavior: **pending**. A Roku device, the official toolchain, has not run this sample. Since 2026-12-17 the corpus counts only a language's official or reference toolchain as verification. The the brs 0.45.0 community interpreter run recorded below used an independent, unofficial implementation, so it is kept as reference evidence and is not counted (reopened on 2026-12-18).
+
 ## Goal
 
 Perform sub main and print Hello, World! in BrightScript language.
@@ -22,7 +26,7 @@ brs hello.brs
 
 stdout esatto Hello, World! seguito da newline; exit 0.
 
-Artifact created: yes. syntax verified: yes. behavior verified: yes.
+Artifact created: yes. syntax verified: no. behavior verified: no (only an unofficial brs reference run).
 
 The `verification/toolchain.json` log records actual commands, versioni/provenienza of the toolchain, output codes, stdout/stderr and SHA-256 of the proven sources.
 
@@ -37,4 +41,4 @@ Verification of the main sample and each variant is recorded separately.
 
 | Extension | File / status |
 | --- | --- |
-| `.brs` | [hello.brs](hello.brs) verified |
+| `.brs` | [hello.brs](hello.brs) created; verification pending (unofficial reference run only) |

@@ -1,6 +1,10 @@
 # #407 MATLAB
 
-## Verified on November 18, 2026
+## Verification status
+
+Syntax and behavior: **pending**. MATLAB, the official toolchain, has not run this sample. Since 2026-12-17 the corpus counts only a language's official or reference toolchain as verification. The GNU Octave 8.4.0 run recorded below used an independent, unofficial implementation, so it is kept as reference evidence and is not counted (reopened on 2026-12-18).
+
+## Reference run on November 18, 2026 (unofficial, not counted)
 
 GNU Octave executed the original MATLAB-compatible disp script and printed the exact greeting.
 
@@ -41,6 +45,6 @@ Verification of the main sample and each variant is recorded separately.
 | Extension | File / status |
 | --- | --- |
 | `.matlab` | [hello.matlab](variants/matlab-67b3d23b/hello.matlab) created; verification pending |
-| `.m` | [hello.m](hello.m) Syntax and behavior verified |
+| `.m` | [hello.m](hello.m) created; verification pending (unofficial reference run only) |
 
 </details>

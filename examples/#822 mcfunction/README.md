@@ -1,6 +1,10 @@
 # #822 mcfunction
 
-## Verified on November 19, 2026
+## Verification status
+
+Syntax and behavior: **pending**. Minecraft: Java Edition, the official toolchain, has not run this sample. Since 2026-12-17 the corpus counts only a language's official or reference toolchain as verification. The MCFunction Interpreter 0.1.0 run recorded below used an independent, unofficial implementation, so it is kept as reference evidence and is not counted (reopened on 2026-12-18).
+
+## Reference run on November 19, 2026 (unofficial, not counted)
 
 The compatible interpreter loaded the exact function as a datapack entry, executed data modify storage, and read the greeting back under the declared corpus:hello storage key.
 
@@ -45,6 +49,6 @@ Verification of the main sample and each variant is recorded separately.
 
 | Extension | File / status |
 | --- | --- |
-| `.mcfunction` | [hello.mcfunction](hello.mcfunction) Syntax and behavior verified |
+| `.mcfunction` | [hello.mcfunction](hello.mcfunction) created; verification pending (unofficial reference run only) |
 
 </details>

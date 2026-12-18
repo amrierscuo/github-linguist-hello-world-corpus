@@ -1,6 +1,10 @@
 # #579 Quartus Simulation IP
 
-## Verified on November 18, 2026
+## Verification status
+
+Syntax and behavior: **pending**. Intel Quartus Prime, the official toolchain, has not run this sample. Since 2026-12-17 the corpus counts only a language's official or reference toolchain as verification. The Icarus Verilog 12.0 with a Tcl fixture run recorded below used an independent, unofficial implementation, so it is kept as reference evidence and is not counted (reopened on 2026-12-18).
+
+## Reference run on November 18, 2026 (unofficial, not counted)
 
 Tcl evaluated the unchanged SIP with a fixture for Quartus assignment collection. The resolved unchanged simulation source ran in Icarus Verilog and printed the greeting.
 
@@ -45,6 +49,6 @@ Verification of the main sample and each variant is recorded separately.
 
 | Extension | File / status |
 | --- | --- |
-| `.sip` | [hello.sip](hello.sip) Syntax and behavior verified |
+| `.sip` | [hello.sip](hello.sip) created; verification pending (unofficial reference run only) |
 
 </details>

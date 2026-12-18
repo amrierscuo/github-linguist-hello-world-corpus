@@ -1,6 +1,10 @@
 # #734 Unity3D Asset
 
-## Verified on November 18, 2026
+## Verification status
+
+Syntax and behavior: **pending**. The Unity Editor, the official toolchain, has not run this sample. Since 2026-12-17 the corpus counts only a language's official or reference toolchain as verification. The UnityParser 1.0.0 run recorded below used an independent, unofficial implementation, so it is kept as reference evidence and is not counted (reopened on 2026-12-18).
+
+## Reference run on November 18, 2026 (unofficial, not counted)
 
 The Unity-specific reader resolved both serialized Unity object types and their reciprocal local file IDs, then read back the exact GameObject name from the original asset.
 
@@ -50,6 +54,6 @@ Verification of the main sample and each variant is recorded separately.
 | `.mat` | [hello.mat](variants/mat-6b850197/hello.mat) created; verification pending |
 | `.meta` | [greeting.asset.meta](variants/meta-e10ebe20/greeting.asset.meta) created; verification pending |
 | `.prefab` | [hello.prefab](variants/prefab-3814199a/hello.prefab) created; verification pending |
-| `.unity` | [hello.unity](hello.unity) Syntax and behavior verified |
+| `.unity` | [hello.unity](hello.unity) created; verification pending (unofficial reference run only) |
 
 </details>

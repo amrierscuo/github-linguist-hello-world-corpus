@@ -1,8 +1,12 @@
 # #002 2-Dimensional Array
 
-## Verified on November 18, 2026
+## Verification status
 
-The official Infinity Engine importer loaded the exact V1.0 file. The actual table exposed the two intended columns, and the values combined to the full greeting.
+Syntax and behavior: **pending**. The Infinity Engine of the original BioWare games, the official toolchain, has not run this sample. Since 2026-12-17 the corpus counts only a language's official or reference toolchain as verification. The GemRB 0.9.2, an open-source engine reimplementation run recorded below used an independent, unofficial implementation, so it is kept as reference evidence and is not counted (reopened on 2026-12-18).
+
+## Reference run on November 18, 2026 (unofficial, not counted)
+
+GemRB's open-source Infinity Engine importer loaded the exact V1.0 file. The actual table exposed the two intended columns, and the values combined to the full greeting.
 
 Run `g++ check.cpp <2DAImporter.cpp> <libgemrb_core.so> -o check; ./check`.
 
@@ -58,6 +62,6 @@ Verification of the main sample and each variant is recorded separately.
 
 | Extension | File / status |
 | --- | --- |
-| `.2da` | [hello.2da](hello.2da) Syntax and behavior verified |
+| `.2da` | [hello.2da](hello.2da) created; verification pending (unofficial reference run only) |
 
 </details>

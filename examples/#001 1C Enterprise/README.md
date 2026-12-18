@@ -2,6 +2,10 @@
 
 `hello.os` prints `Hello, World!` to the console. The example uses OneScript, an independent implementation of 1C's BSL language. The `.os` extension is listed in the canonical entry; its name and Linguist metadata are unchanged.
 
+## Verification status
+
+Syntax and behavior: **pending**. The 1C:Enterprise 8 platform, the official toolchain, has not run this sample. Since 2026-12-17 the corpus counts only a language's official or reference toolchain as verification. The OneScript 2.2.0 run recorded below used an independent, unofficial implementation, so it is kept as reference evidence and is not counted (reopened on 2026-12-18).
+
 ## Toolchain and commands
 
 OneScript **2.2.0**, official Windows x64 portable archive. Extract runtime
@@ -17,7 +21,7 @@ You do not need a separate compilation. The first command must end with code
 
 ## Status and limitations
 
-Syntax **verified** and behavior **verified** with OneScript 2.2.0 on Windows
+Syntax and behavior were checked with OneScript 2.2.0 (unofficial reference run, not counted) on Windows
 x64. Effective recording, commands, output codes and source hash
 are in `verification/onescript.json`. The runtime used is isolated in the folder
 work outside the corpus and is not included in the examples.
@@ -38,4 +42,4 @@ Verification of the main sample and each variant is recorded separately.
 | Extension | File / status |
 | --- | --- |
 | `.bsl` | [hello.bsl](variants/ext-bsl-2e62736c/hello.bsl) created; verification pending |
-| `.os` | [hello.os](hello.os) verified |
+| `.os` | [hello.os](hello.os) created; verification pending (unofficial reference run only) |

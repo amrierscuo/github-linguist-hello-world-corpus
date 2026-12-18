@@ -1,6 +1,10 @@
 # #614 Rez
 
-## Verified on November 18, 2026
+## Verification status
+
+Syntax and behavior: **pending**. Apple Rez (Xcode or MPW), the official toolchain, has not run this sample. Since 2026-12-17 the corpus counts only a language's official or reference toolchain as verification. The Retro68 Rez run recorded below used an independent, unofficial implementation, so it is kept as reference evidence and is not counted (reopened on 2026-12-18).
+
+## Reference run on November 18, 2026 (unofficial, not counted)
 
 The published compatible Rez compiler processed the unchanged original source and its resource file contains the named resource type and exact greeting bytes.
 
@@ -57,6 +61,6 @@ Verification of the main sample and each variant is recorded separately.
 
 | Extension | File / status |
 | --- | --- |
-| `.r` | [hello.r](hello.r) Syntax and behavior verified |
+| `.r` | [hello.r](hello.r) created; verification pending (unofficial reference run only) |
 
 </details>

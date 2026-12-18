@@ -1,6 +1,10 @@
 # #004 ABAP
 
-## Verified on November 18, 2026
+## Verification status
+
+Syntax and behavior: **pending**. The SAP ABAP Platform, the official toolchain, has not run this sample. Since 2026-12-17 the corpus counts only a language's official or reference toolchain as verification. The the abaplint runtime 2.14.33 run recorded below used an independent, unofficial implementation, so it is kept as reference evidence and is not counted (reopened on 2026-12-18).
+
+## Reference run on November 18, 2026 (unofficial, not counted)
 
 The compatible ABAP runtime executed the code generated from the exact original report and returned its WRITE output.
 
@@ -56,6 +60,6 @@ Verification of the main sample and each variant is recorded separately.
 
 | Extension | File / status |
 | --- | --- |
-| `.abap` | [zhello_world.prog.abap](zhello_world.prog.abap) Syntax and behavior verified |
+| `.abap` | [zhello_world.prog.abap](zhello_world.prog.abap) created; verification pending (unofficial reference run only) |
 
 </details>

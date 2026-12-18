@@ -1,6 +1,10 @@
 # #741 VBA
 
-## Verified on November 18, 2026
+## Verification status
+
+Syntax and behavior: **pending**. Microsoft Office VBA, the official toolchain, has not run this sample. Since 2026-12-17 the corpus counts only a language's official or reference toolchain as verification. The VBScript (cscript.exe) with a Debug fixture run recorded below used an independent, unofficial implementation, so it is kept as reference evidence and is not counted (reopened on 2026-12-18).
+
+## Reference run on November 18, 2026 (unofficial, not counted)
 
 The Microsoft VBScript interpreter executed the unchanged VBA routine in the shared language subset. A console fixture for the VBA Debug object received the exact Debug.Print argument.
 
@@ -39,7 +43,7 @@ Verification of the main sample and each variant is recorded separately.
 
 | Extension | File / status |
 | --- | --- |
-| `.bas` | [hello.bas](hello.bas) Syntax and behavior verified |
+| `.bas` | [hello.bas](hello.bas) created; verification pending (unofficial reference run only) |
 | `.cls` | [hello.cls](variants/cls-699ea095/hello.cls) Syntax and behavior verified
 | `.frm` | [HelloForm.frm](variants/frm-f409e81b/HelloForm.frm) Syntax and behavior verified
 | `.vba` | [hello.vba](variants/vba-e8141d49/hello.vba) created; verification pending |
