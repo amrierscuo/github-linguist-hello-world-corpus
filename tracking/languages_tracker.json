@@ -6945,15 +6945,16 @@
       "example": {
         "semantic_goal": "Servire una pagina Classic ASP in VBScript e scrivere Hello, World! nel corpo della risposta HTTP text/plain.",
         "validation_mode": "native_iis_asp_request",
-        "toolchain": "Microsoft IIS with Classic ASP (official toolchain, not yet run); Windows Script Host cscript.exe with a Response fixture was run as an unofficial reference only",
+        "toolchain": "Microsoft IIS 10.0 Express 10.0.2002 with Classic ASP (asp.dll 10.0.20002.61132) on Windows 11",
         "files": [
           "examples/#121 Classic ASP/hello.asp",
           "examples/#121 Classic ASP/README.md",
           "examples/#121 Classic ASP/verification/native.json",
-          "examples/#121 Classic ASP/verification/native_20261118_wave736_main.json"
+          "examples/#121 Classic ASP/verification/native_20261118_wave736_main.json",
+          "examples/#121 Classic ASP/verification/native_20261218_iis_express_classic_asp.json"
         ],
         "build_command": null,
-        "run_or_check_command": "Check the unchanged sample with Microsoft IIS with Classic ASP and confirm the expected result.",
+        "run_or_check_command": "iisexpress.exe /config:<config> /site:CorpusASP with hello.asp in the site folder, then GET http://localhost:18080/hello.asp",
         "expected_result": "HTTP 200; corpo contenente esattamente il saluto Hello, World!, con eventuale newline di fine pagina.",
         "sources": [
           "https://learn.microsoft.com/en-us/previous-versions/iis/6.0-sdk/ms524741(v=vs.90)",
@@ -6965,16 +6966,14 @@
         "implementation_status": "created",
         "existence_verified": true,
         "artifact_created": true,
-        "syntax_verified": false,
-        "semantic_verified": false,
-        "verification_status": "blocked",
-        "verification_platform": "Windows x64",
-        "verification_timestamp_utc": "2026-11-18T20:40:18.947318+00:00",
-        "verification_log": "examples/#121 Classic ASP/verification/native_20261118_wave736_main.json",
-        "blockers": [
-          "Microsoft IIS with Classic ASP not run. The recorded Windows Script Host cscript.exe with a Response fixture run used an independent, unofficial implementation and is kept as reference evidence only."
-        ],
-        "notes": "Reopened as pending on 2026-12-18 by the second pass of the toolchain audit. Corpus policy counts only a language's official or reference toolchain as verification. The Windows Script Host cscript.exe with a Response fixture run stays in the evidence log as reference but is not counted. Microsoft IIS with Classic ASP remains untested.",
+        "syntax_verified": true,
+        "semantic_verified": true,
+        "verification_status": "verified",
+        "verification_platform": "Microsoft Windows 11 Home 10.0.26300 x64 (native)",
+        "verification_timestamp_utc": "2026-12-18T16:56:47Z",
+        "verification_log": "examples/#121 Classic ASP/verification/native_20261218_iis_express_classic_asp.json",
+        "blockers": [],
+        "notes": "Verified on 2026-12-18 with Microsoft IIS 10.0 Express 10.0.2002 with Classic ASP (asp.dll 10.0.20002.61132) on Windows 11: an IIS Express site served the unchanged hello.asp, and GET /hello.asp returned HTTP 200, text/plain, with the body Hello, World!. The earlier Windows Script Host cscript.exe with a Response fixture run of 2026-11-18 stays as reference.",
         "verified_artifact_sha256": {
           "examples/#121 Classic ASP/hello.asp": "dc4ec2177dbe4f87dc304c3c9f1c160c8f5b8ce1e41e80ee3ce7d92dbbdf1d5f"
         }

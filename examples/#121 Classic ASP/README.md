@@ -1,10 +1,10 @@
 # #121 Classic ASP
 
-## Verification status
+## Verified on December 18, 2026 with IIS Express and Classic ASP
 
-Syntax and behavior: **pending**. Microsoft IIS with Classic ASP, the official toolchain, has not run this sample. Since 2026-12-17 the corpus counts only a language's official or reference toolchain as verification. The Windows Script Host cscript.exe with a Response fixture run recorded below used an independent, unofficial implementation, so it is kept as reference evidence and is not counted (reopened on 2026-12-18).
+Microsoft IIS 10.0 Express 10.0.2002 with Classic ASP (asp.dll 10.0.20002.61132) served the unchanged `hello.asp` from a local IIS Express site bound to http://localhost:18080 on Windows 11. GET /hello.asp returned HTTP 200 with Content-Type `text/plain; Charset=utf-8` and the greeting Hello, World!. IIS Express was installed from Microsoft's signed MSI for this run and uninstalled afterwards. [Evidence](verification/native_20261218_iis_express_classic_asp.json).
 
-## Reference run on November 18, 2026 (unofficial, not counted)
+## Earlier run on November 18, 2026 (cscript.exe with a Response fixture, unofficial, superseded)
 
 The original embedded VBScript ran in the Microsoft script host using a standalone Classic ASP Response fixture. A private HTTP request returned status 200, the original content type and charset, and the exact greeting.
 
@@ -65,6 +65,6 @@ Verification of the main sample and each variant is recorded separately.
 
 | Extension | File / status |
 | --- | --- |
-| `.asp` | [hello.asp](hello.asp) created; verification pending (unofficial reference run only) |
+| `.asp` | [hello.asp](hello.asp) Syntax and behavior verified |
 
 </details>

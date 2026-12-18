@@ -6045,24 +6045,24 @@
       ],
       "creation_status": "existing",
       "artifact_created": true,
-      "syntax_verified": false,
-      "semantic_verified": false,
-      "verification_log": "examples/#121 Classic ASP/verification/native_20261118_wave736_main.json",
-      "verified_artifact_sha256": {},
+      "syntax_verified": true,
+      "semantic_verified": true,
+      "verification_log": "examples/#121 Classic ASP/verification/native_20261218_iis_express_classic_asp.json",
+      "verified_artifact_sha256": {
+        "examples/#121 Classic ASP/hello.asp": "dc4ec2177dbe4f87dc304c3c9f1c160c8f5b8ce1e41e80ee3ce7d92dbbdf1d5f"
+      },
       "based_on": null,
       "documentation": "examples/#121 Classic ASP/README.md",
       "supporting_files": [],
-      "validation_command": "IIS locale con ASP abilitato: pubblicare hello.asp nel sito di prova; curl http://localhost:<porta>/hello.asp",
+      "validation_command": "iisexpress.exe /config:<config> /site:CorpusASP with hello.asp in the site folder, then GET http://localhost:18080/hello.asp",
       "expected_result": "HTTP 200; corpo contenente esattamente il saluto Hello, World!, con eventuale newline di fine pagina.",
       "sources": [
         "https://learn.microsoft.com/en-us/previous-versions/iis/6.0-sdk/ms524741(v=vs.90)",
         "https://learn.microsoft.com/en-us/previous-versions/iis/6.0-sdk/ms525585(v=vs.90)",
         "https://learn.microsoft.com/en-us/iis/configuration/system.webserver/asp/"
       ],
-      "blockers": [
-        "Microsoft IIS with Classic ASP not run. Only an unofficial Windows Script Host cscript.exe with a Response fixture run is recorded; it is reference evidence, not verification."
-      ],
-      "notes": "Pending: only an unofficial Windows Script Host cscript.exe with a Response fixture run is recorded; it is reference evidence, not verification."
+      "blockers": [],
+      "notes": "Microsoft IIS 10.0 Express 10.0.2002 with Classic ASP (asp.dll 10.0.20002.61132) on Windows 11: GET /hello.asp of the unchanged file returned HTTP 200, text/plain, with the body Hello, World!."
     },
     {
       "language_ordinal": 122,

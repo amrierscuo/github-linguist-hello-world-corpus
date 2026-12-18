@@ -124,7 +124,7 @@ This table reports the main sample's status. Variant states are tracked separate
 | #118 | [Cirru](../examples/%23118%20Cirru/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
 | #119 | [Clarion](../examples/%23119%20Clarion/README.md) | Yes | Pending | Pending | 1/1 | SoftVelocity Clarion not run; unofficial Clarion2Java 1.5 run kept as reference only. |
 | #120 | [Clarity](../examples/%23120%20Clarity/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
-| #121 | [Classic ASP](../examples/%23121%20Classic%20ASP/README.md) | Yes | Pending | Pending | 1/1 | Microsoft IIS with Classic ASP not run; unofficial Windows Script Host cscript.exe with a Response fixture run kept as reference only. |
+| #121 | [Classic ASP](../examples/%23121%20Classic%20ASP/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
 | #122 | [Clean](../examples/%23122%20Clean/README.md) | Yes | Yes | Yes | 2/2 | Evidence recorded |
 | #123 | [Click](../examples/%23123%20Click/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
 | #124 | [Clojure](../examples/%23124%20Clojure/README.md) | Yes | Yes | Yes | 10/10 | Evidence recorded |

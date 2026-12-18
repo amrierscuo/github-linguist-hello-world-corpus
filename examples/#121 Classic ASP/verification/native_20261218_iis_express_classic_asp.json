@@ -1,0 +1,143 @@
+{
+  "schema_version": 1,
+  "ordinal": 121,
+  "language": "Classic ASP",
+  "timestamp_utc": "2026-12-18T16:56:47Z",
+  "platform": "Microsoft Windows 11 Home 10.0.26300 x64, elevated administrator session; IIS 10.0 Express was installed for this run only and uninstalled afterwards",
+  "scope": "Main sample hello.asp served unchanged by a local IIS Express site. Only the main sample was part of this run.",
+  "toolchain": "Microsoft IIS 10.0 Express 10.0.2002 with Classic ASP (asp.dll 10.0.20002.61132)",
+  "toolchain_detail": {
+    "package": "iisexpress_amd64_en-US.msi (Microsoft Download Center, id 48264), Authenticode Valid, signer CN=Microsoft Corporation",
+    "package_url": "https://download.microsoft.com/download/C/E/8/CE8D18F5-D4C0-45B5-B531-ADECD637A1AA/iisexpress_amd64_en-US.msi",
+    "package_sha256": "daf58b98c7b4a8b6973d0625f4c25e13a1d9f22c90f644bd27e74afc1d732435",
+    "product": "IIS 10.0 Express 10.0.2002 (Microsoft Corporation), ProductCode {18077569-A226-4837-BC46-1AC7D5F09BB3}",
+    "iisexpress_exe": {
+      "file_version": "10.0.20002.61132 (WinBuild.160101.0800)",
+      "product_version": "10.0.20002.61132",
+      "sha256": "2a4f45c548a92a77f427355439f0cc5b69728423256df82d5cd462192ea328c7",
+      "signature": "Valid",
+      "signer": "CN=Microsoft Corporation, O=Microsoft Corporation, L=Redmond, S=Washington, C=US"
+    },
+    "asp_dll": {
+      "file_version": "10.0.20002.61132 (WinBuild.160101.0800)",
+      "product_version": "10.0.20002.61132",
+      "sha256": "3329ce4f2c21eac1e16b51d742419d6c76ef3fe8995255d6daf06268f4a4502f",
+      "signature": "Valid",
+      "signer": "CN=Microsoft Corporation, O=Microsoft Corporation, L=Redmond, S=Washington, C=US"
+    },
+    "hwebcore_dll": {
+      "file_version": "10.0.20002.61132 (WinBuild.160101.0800)",
+      "product_version": "10.0.20002.61132",
+      "sha256": "3e28e49de9440bae55752225dc37bba8586fdf2214d930c3d051fca0feff7be0",
+      "signature": "Valid",
+      "signer": "CN=Microsoft Corporation, O=Microsoft Corporation, L=Redmond, S=Washington, C=US"
+    },
+    "vbscript_dll_version": "10.0.26100.8457",
+    "install_command": "msiexec /i iisexpress_amd64_en-US.msi /qn /norestart",
+    "install_exit_code": 0
+  },
+  "procedure": "IIS 10.0 Express installed from the signed MSI; an applicationhost.config built from its AppServer template with one site, CorpusASP (UnmanagedClassicAppPool, binding http://localhost:18080), serving a byte-identical copy of hello.asp; iisexpress.exe /config:<config> /site:CorpusASP /systray:false /trace:error started; GET /hello.asp sent with Invoke-WebRequest; iisexpress.exe stopped and IIS Express uninstalled with msiexec /x.",
+  "site_config": {
+    "site": "<site name=\"CorpusASP\" id=\"1\" serverAutoStart=\"true\"><application path=\"/\" applicationPool=\"UnmanagedClassicAppPool\"><virtualDirectory path=\"/\" physicalPath=\"<site folder>\" /></application><bindings><binding protocol=\"http\" bindingInformation=\":18080:localhost\" /></bindings></site>",
+    "asp_handler": "<add name=\"ASPClassic\" path=\"*.asp\" verb=\"GET,HEAD,POST\" modules=\"IsapiModule\" scriptProcessor=\"%IIS_BIN%\\asp.dll\" resourceType=\"File\" />",
+    "template_sha256": "e8919eea411f4ad8d61d408413a7709ffb56ea3ee77973e91b8e79ad219cb6bb"
+  },
+  "cases": [
+    {
+      "extension": ".asp",
+      "folder": ".",
+      "files": [
+        "hello.asp"
+      ],
+      "sha256": {
+        "hello.asp": "dc4ec2177dbe4f87dc304c3c9f1c160c8f5b8ce1e41e80ee3ce7d92dbbdf1d5f"
+      },
+      "served_file_sha256": "dc4ec2177dbe4f87dc304c3c9f1c160c8f5b8ce1e41e80ee3ce7d92dbbdf1d5f",
+      "request": "GET http://localhost:18080/hello.asp",
+      "status": 200,
+      "headers": {
+        "X-SourceFiles": "=?UTF-8?B?<base64 of <site folder>\\hello.asp, omitted>?=",
+        "Content-Length": "13",
+        "Cache-Control": "private",
+        "Content-Type": "text/plain; Charset=utf-8",
+        "Date": "Fri, 18 Dec 2026 16:56:40 GMT",
+        "Set-Cookie": "ASPSESSIONIDQQRQTDAS=<session id of the stopped test site>; path=/",
+        "Server": "Microsoft-IIS/10.0",
+        "X-Powered-By": "ASP.NET"
+      },
+      "body_text": "Hello, World!",
+      "body_hex": "48656c6c6f2c20576f726c6421",
+      "expected": "HTTP 200; body with exactly the greeting Hello, World!, with optional line breaks from the page source.",
+      "match": true
+    }
+  ],
+  "iisexpress_output": [
+    "Starting IIS Express ...",
+    "Initializing the W3 Server Started CTC = 2017375 ",
+    "W3 Server initializing WinSock.  CTC = 2017390 ",
+    "W3 Server WinSock initialized.  CTC = 2017390 ",
+    "W3 Server ThreadPool initialized (ipm has signalled).  CTC = 2017390 ",
+    "Start listenerChannel http:0",
+    "Successfully registered URL \"http://localhost:18080/\" for site \"CorpusASP\" application \"/\"",
+    "Registration completed for site \"CorpusASP\"",
+    "AppPool 'UnmanagedClassicAppPool' initialized",
+    "InitComplete event signalled",
+    "IIS Express is running.",
+    "Enter 'Q' to stop IIS Express",
+    "IncrementMessages called",
+    "Request started: \"GET\" http://localhost:18080/hello.asp",
+    "ASP Init -- PerfMon Data PreInit",
+    "ASP Init -- Denali Memory Init",
+    "ASP Init -- Glob Init",
+    "ASP Init -- Per-Class Cache Init",
+    "ASP Init -- Cached BSTRs Init",
+    "ASP Init -- Cache Std TypeInfos",
+    "ASP Init -- Typelib Cache Init",
+    "ASP Init -- Err Handler Init",
+    "ASP Init -- SessionID Generator Init",
+    "ASP Init -- RandGen Init",
+    "ASP Init -- Appln Mgr Init",
+    "ASP Init -- Change Notification Init",
+    "ASP Init -- 449 Mgr Init",
+    "ASP Init -- Template Cache Init",
+    "ASP Init -- Inc File Users Init",
+    "ASP Init -- File-Application Map Init",
+    "ASP Init -- Script Manager Init",
+    "ASP Init -- CTemplate Init Class",
+    "ASP Init -- Global Interface API Init",
+    "ASP Init -- MTA Callbacks Init",
+    "ASP Init -- Request Support Init",
+    "ASP Init -- Denali DLL Initialized",
+    "ISAPI_DLL::Load() Loaded extension C:\\Program Files\\IIS Express\\asp.dll,  description \"Microsoft Active Server Pages 2.0\"",
+    "FirstHitInit: Metadata loaded successfully",
+    "FirstHitInit: Debugging Initialized",
+    "FirstHitInit: Template Cache Initialized",
+    "FirstHitInit: MTS configured",
+    "FirstHitInit: CViperReqManager configured",
+    "FirstHitInit: Hang Detection configured",
+    "ASP First Hit Initialization complete",
+    "[CDirMonitor] Inserting directory (DME 7f168c40) <scratch>\\UAC2\\IISX_WORK\\SITE\\",
+    "Response sent: http://localhost:18080/hello.asp with HTTP status 200.0"
+  ],
+  "request_retries_before_success": 0,
+  "cleanup": {
+    "uninstall_command": "msiexec /x {18077569-A226-4837-BC46-1AC7D5F09BB3} /qn /norestart",
+    "uninstall_exit_code": 0,
+    "leftovers_removed_after_uninstall": [
+      "cert My E5DD549E4485B854BBB6BFC9436AD1322AE26EE8",
+      "C:\\Users\\<user>\\Documents\\IISExpress",
+      "C:\\Users\\<user>\\AppData\\Local\\Temp\\iisexpress"
+    ],
+    "footprint_after": {
+      "program_files": false,
+      "program_files_x86": false,
+      "hklm_key": false,
+      "hklm_wow_key": false,
+      "documents_iisexpress": false,
+      "temp_iisexpress": false,
+      "uninstall_entries": []
+    },
+    "work_folder_removed": true
+  },
+  "path_normalization": "The account name is shown as <user> and the work folder as <scratch> or <site folder>. The session cookie value of the stopped test site is replaced, and the X-SourceFiles header (the base64 of the local file path) is omitted."
+}
