@@ -308,10 +308,17 @@ jobs:
   matlab:
     if: inputs.only == 'all' || inputs.only == 'matlab'
     runs-on: ubuntu-24.04
+    strategy:
+      fail-fast: false
+      matrix:
+        # The latest release runs hello.m; older releases are there for hello.mu, because
+        # read(symengine, ...) is gone from recent releases.
+        release: [latest, R2023b, R2021a]
     steps:
       - uses: actions/checkout@v6
       - uses: matlab-actions/setup-matlab@v2
         with:
+          release: ${{ matrix.release }}
           products: Symbolic_Math_Toolbox
       - name: Write the check script
         run: |
@@ -327,12 +334,18 @@ jobs:
           fid = fopen(fullfile(outdir, 'matlab_stdout.txt'), 'w'); fwrite(fid, txt); fclose(fid);
           fprintf('=== hello.m output\n%s=== hex: %s\n', txt, sprintf('%02x', double(txt)));
           cd(fullfile(ws, 'examples', '#824 mupad'));
-          try
-              txt2 = evalc('read(symengine, ''hello.mu'')');
-              fid = fopen(fullfile(outdir, 'mupad_stdout.txt'), 'w'); fwrite(fid, txt2); fclose(fid);
-              fprintf('=== hello.mu through read(symengine)\n[%s]\n=== hex: %s\n', txt2, sprintf('%02x', double(txt2)));
-          catch err
-              fprintf('read(symengine) failed: %s\n', err.message);
+          mu = fullfile(pwd, 'hello.mu');
+          tries = {'read(symengine, ''hello.mu'')', ...
+                   sprintf('evalin(symengine, ''read("%s")'')', mu), ...
+                   sprintf('feval(symengine, ''read'', ''"%s"'')', mu)};
+          for k = 1:numel(tries)
+              try
+                  txt2 = evalc(tries{k});
+                  fid = fopen(fullfile(outdir, sprintf('mupad_%d.txt', k)), 'w'); fwrite(fid, txt2); fclose(fid);
+                  fprintf('=== %s\n[%s]\n=== hex: %s\n', tries{k}, txt2, sprintf('%02x', double(txt2)));
+              catch err
+                  fprintf('=== %s failed: %s\n', tries{k}, err.message);
+              end
           end
           EOF
           sha256sum "examples/#407 MATLAB/hello.m" "examples/#824 mupad/hello.mu" | tee "$RUNNER_TEMP/out/sha256.txt"
@@ -342,5 +355,5 @@ jobs:
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: matlab
+          name: matlab-${{ matrix.release }}
           path: ${{ runner.temp }}/out
