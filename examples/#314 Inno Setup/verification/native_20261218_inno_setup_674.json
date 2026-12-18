@@ -1,0 +1,76 @@
+{
+  "schema_version": 1,
+  "ordinal": 314,
+  "language": "Inno Setup",
+  "timestamp_utc": "2026-12-18T14:42:11Z",
+  "platform": "Microsoft Windows 11 Home 10.0.26300 x64, interactive desktop; the setup ran from an elevated session because hello.iss keeps the default PrivilegesRequired=admin",
+  "scope": "Main sample hello.iss compiled with ISCC and the produced setup run. The .isl variant and its driver.iss were not part of this run.",
+  "toolchain": "Inno Setup 6.7.4 (ISCC and the setup it builds)",
+  "toolchain_detail": {
+    "package_url": "https://github.com/jrsoftware/issrc/releases/download/is-6_7_4/innosetup-6.7.4.exe",
+    "package": "innosetup-6.7.4.exe (official release of jrsoftware/issrc), Authenticode signed by Pyrsys B.V.",
+    "package_sha256": "a549929319f9120716677c685535ca4671e4b937b5fdc87e2585f32d8eb30e8c",
+    "install": "per-user install in a scratch folder, removed after the run"
+  },
+  "procedure": "ISCC.exe compiled the unchanged hello.iss into hello-world-setup.exe; the setup was started without parameters; the message box shown by InitializeWizard was read through Win32 (class, title, controls, owner process) and captured; OK was pressed; the wizard that opened next was closed and Exit Setup confirmed.",
+  "cases": [
+    {
+      "extension": ".iss",
+      "folder": ".",
+      "files": [
+        "hello.iss"
+      ],
+      "sha256": {
+        "hello.iss": "a5904edbfd0a07f73631a3442496f606ac7e0b0cb08bb1a66541cb91de4ee853"
+      },
+      "output_lines": [
+        "Setup",
+        "OK",
+        "Hello, World!"
+      ],
+      "expected": "Compilation accepted; a message box from InitializeWizard with the text Hello, World!.",
+      "match": true
+    }
+  ],
+  "compile": {
+    "command": "ISCC.exe /O<kit>\\inno_out hello.iss",
+    "exit_code": 0,
+    "output": "Inno Setup 6 Command-Line Compiler\nCopyright (C) 1997-2026 Jordan Russell. All rights reserved.\nPortions Copyright (C) 2000-2026 Martijn Laan. All rights reserved.\nPortions Copyright (C) 2001-2004 Alex Yackimoff. All rights reserved.\nhttps://www.innosetup.com\n\nCompiler engine version: Inno Setup 6.7.4\nNon-commercial use only\n\nPreprocessing\n   Reading file: <inno>\\ISPPBuiltins.iss\nParsing [Setup] section, line 2\nParsing [Setup] section, line 3\nParsing [Setup] section, line 4\nParsing [Setup] section, line 5\nParsing [Setup] section, line 6\nParsing [Setup] section, line 7\nReading file (WizardImageFile)\nReading file (WizardSmallImageFile)\nPreparing Setup program executable\n   Verification successful\n   Updating icons (Setup.e32)\n   Updating version info (Setup.e32)\nDetermining language code pages\n   Reading file: <inno>\\Default.isl\n   Messages in script file\nReading default messages from Default.isl\nParsing [LangOptions], [Messages], and [CustomMessages] sections\n   Reading file: <inno>\\Default.isl\n   Messages in script file\nReading [Code] section\nCompiling [Code] section\nCreating setup files\n   Verification successful\n   Updating icons (Setup.exe)\n   Compressing Setup program executable\n   Updating version info (Setup.exe)\n   Updating manifest (Setup.exe)\n\n\nSuccessful compile (1.281 sec). Resulting Setup program filename is:\n<kit>\\inno_out\\hello-world-setup.exe"
+  },
+  "setup_sha256": "a66f53ca781f45a15b029b0880fe7506f43605b40c92e720843698993d885720",
+  "run": {
+    "command": "hello-world-setup.exe (no parameters)",
+    "dialog": {
+      "title": "Setup",
+      "window_class": "#32770",
+      "controls": [
+        {
+          "class": "Button",
+          "id": 2,
+          "text": "OK"
+        },
+        {
+          "class": "Static",
+          "id": 65535,
+          "text": "Hello, World!"
+        }
+      ],
+      "owner_process": "hello-world-setup.tmp",
+      "owner_file": "hello-world-setup.tmp",
+      "owner_version": "51.1054.0.0"
+    },
+    "clicked": "OK button (control id 2) on the message box",
+    "wizard_title": "Setup - Hello World version 1.0",
+    "wizard_closed_with_exit_prompt": true,
+    "exit_prompt": [
+      "&Yes",
+      "&No",
+      "Setup is not complete. If you exit now, the program will not be installed.\r\n\r\nYou may run Setup again at another time to complete the installation.\r\n\r\nExit Setup?"
+    ],
+    "setup_exit_code": 2,
+    "setup_exit_code_meaning": "Inno Setup exit code 2: the wizard was cancelled before installation started."
+  },
+  "screenshot": "native_20261218_inno_msgbox.png",
+  "cleanup": "The setup exited by itself and removed its own temporary folder; nothing was installed (CreateAppDir=no, Uninstallable=no). The per-user Inno Setup install and the scratch build were removed afterwards.",
+  "path_normalization": "Scratch paths are shown as <kit> and <inno>, the account name as <user>; nothing else was changed."
+}

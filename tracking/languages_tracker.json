@@ -18272,17 +18272,19 @@
       "example": {
         "semantic_goal": "Mostrare Hello, World! quando inizializza il wizard di un installer Inno Setup.",
         "validation_mode": "native_inno_iscc_compile_and_wizard_initialize",
-        "toolchain": "Syntax: Inno Setup 6.2.2 ISCC (official). Behavior: the compiled setup run on Windows (official, not yet run); the Binary Refinery IFPS decoder was run as an unofficial reference only",
+        "toolchain": "Inno Setup 6.7.4 (ISCC and the compiled setup) on Windows 11",
         "files": [
           "examples/#314 Inno Setup/README.md",
           "examples/#314 Inno Setup/hello.iss",
           "examples/#314 Inno Setup/variants/isl-41200207/hello.isl",
           "examples/#314 Inno Setup/variants/isl-41200207/driver.iss",
           "examples/#314 Inno Setup/variants/isl-41200207/README.md",
-          "examples/#314 Inno Setup/verification/native_20261119_wave800_main.json"
+          "examples/#314 Inno Setup/verification/native_20261119_wave800_main.json",
+          "examples/#314 Inno Setup/verification/native_20261218_inno_setup_674.json",
+          "examples/#314 Inno Setup/verification/native_20261218_inno_msgbox.png"
         ],
-        "build_command": null,
-        "run_or_check_command": "Behavior: check the unchanged sample with the compiled setup run on Windows and confirm the expected result. Syntax: see the recorded Inno Setup 6.2.2 ISCC check.",
+        "build_command": "ISCC /O<out> hello.iss",
+        "run_or_check_command": "Run hello-world-setup.exe, read the message box shown by InitializeWizard, press OK and exit the wizard",
         "expected_result": "Compilazione accettata; MsgBox di InitializeWizard contiene il saluto.",
         "sources": [
           "https://jrsoftware.org/ishelp/topic_setupsection.htm",
@@ -18295,15 +18297,13 @@
         "existence_verified": true,
         "artifact_created": true,
         "syntax_verified": true,
-        "semantic_verified": false,
-        "verification_status": "syntax_only",
-        "verification_platform": "Linux-6.6.87.2-microsoft-standard-WSL2-x86_64-with-glibc2.39",
-        "verification_timestamp_utc": "2026-11-19T14:04:10.197861+00:00",
-        "verification_log": "examples/#314 Inno Setup/verification/native_20261119_wave800_main.json",
-        "blockers": [
-          "the compiled setup run on Windows not run for behavior. The recorded the Binary Refinery IFPS decoder check is not the official runtime and is kept as reference evidence only."
-        ],
-        "notes": "Behavior reopened as pending on 2026-12-18 by the second pass of the toolchain audit. Corpus policy counts only a language's official or reference toolchain as verification. Syntax stays verified by Inno Setup 6.2.2 ISCC. The the Binary Refinery IFPS decoder behavior check stays in the evidence log as reference but is not counted.",
+        "semantic_verified": true,
+        "verification_status": "verified",
+        "verification_platform": "Microsoft Windows 11 Home 10.0.26300 x64 (native)",
+        "verification_timestamp_utc": "2026-12-18T14:42:11Z",
+        "verification_log": "examples/#314 Inno Setup/verification/native_20261218_inno_setup_674.json",
+        "blockers": [],
+        "notes": "Verified on 2026-12-18 with Inno Setup 6.7.4 on Windows 11: ISCC compiled the unchanged hello.iss, and the setup showed a message box with Hello, World! when the wizard initialized. The earlier Inno Setup 6.2.2 ISCC check with the Binary Refinery IFPS decoder of 2026-11-19 stays as reference.",
         "verified_artifact_sha256": {
           "examples/#314 Inno Setup/hello.iss": "a5904edbfd0a07f73631a3442496f606ac7e0b0cb08bb1a66541cb91de4ee853"
         }

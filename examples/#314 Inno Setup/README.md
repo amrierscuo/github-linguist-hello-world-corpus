@@ -1,10 +1,10 @@
 # #314 Inno Setup
 
-## Verification status
+## Verified on December 18, 2026 with Inno Setup 6.7.4
 
-Syntax: **verified** with Inno Setup 6.2.2 ISCC ([evidence](verification/native_20261119_wave800_main.json)). Behavior: **pending**: the compiled setup run on Windows, the official runtime, has not run this sample. Since 2026-12-17 the corpus counts only a language's official or reference toolchain as verification. The behavior check recorded below used the Binary Refinery IFPS decoder, which is not the official runtime, so it is kept as reference evidence and is not counted (reopened on 2026-12-18).
+Inno Setup 6.7.4 (ISCC) compiled the unchanged `hello.iss` on Windows 11. The setup it produced showed a message box with the text Hello, World! and an OK button as soon as the wizard initialized; after OK the wizard opened and was closed with Exit Setup. Nothing was installed. [Evidence](verification/native_20261218_inno_setup_674.json), [screenshot](verification/native_20261218_inno_msgbox.png).
 
-## Run on November 19, 2026 (syntax counted; behavior check unofficial, not counted)
+## Earlier run on November 19, 2026 (Inno Setup 6.2.2 ISCC with the Binary Refinery IFPS decoder, superseded)
 
 The official compiler accepted the exact source. The independent decoder read the genuine compiled InitializeWizard bytecode and resolved the greeting argument and MsgBox call.
 

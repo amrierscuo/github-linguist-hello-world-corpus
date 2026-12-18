@@ -2,7 +2,7 @@
 
 Since 2026-12-17 the corpus counts only a language's official or reference toolchain as verification. That rule had been applied only to Jai, Stata and Clarion. This audit read the recorded toolchain and evidence log of every verified main sample and applied the rule to all of them.
 
-Main samples after the audit: **776 / 836** with verified syntax (was 831) and **773 / 836** with verified behavior (was 830). After the [second pass](#second-pass-later-on-2026-12-18): **780 / 836** and **768 / 836**.
+Main samples after the audit: **776 / 836** with verified syntax (was 831) and **773 / 836** with verified behavior (was 830). After the [second pass](#second-pass-later-on-2026-12-18): **780 / 836** and **769 / 836**.
 
 ## How to tell what ran a sample
 
@@ -88,15 +88,16 @@ The only recorded run used an independent, unofficial implementation. It stays i
 
 A second pass ran the official tools that can be obtained for free on Windows, and applied the rule to the entries the first pass had left as doubtful. Each run below used the unchanged main sample; its evidence log records the tool version, the commands, the output and the SHA-256 of the checked files. Variants were not part of these runs.
 
-Main samples after the second pass: **780 / 836** with verified syntax and **768 / 836** with verified behavior.
+Main samples after the second pass: **780 / 836** with verified syntax and **769 / 836** with verified behavior.
 
-### Verified with the official toolchain (14)
+### Verified with the official toolchain (15)
 
 | Entry | Official toolchain run | Result | Superseded run |
 | --- | --- | --- | --- |
 | #037 [Arc](../examples/%23037%20Arc/README.md) | Arc 3.2 (arclanguage.org) on Racket 9.3 | Printed Hello, World! | Anarki on Racket 8.18 |
 | #131 [ColdFusion](../examples/%23131%20ColdFusion/README.md) | Adobe ColdFusion 2025.0.15 (developer profile) | HTTP 200, text/plain, Hello, World! | Lucee Express 6.2.9.4 |
 | #132 [ColdFusion CFC](../examples/%23132%20ColdFusion%20CFC/README.md) | Adobe ColdFusion 2025.0.15 (developer profile) | hello() and hello("Reader") checked; HTTP 200, Hello, World! | Lucee Express 6.2.9.4 |
+| #314 [Inno Setup](../examples/%23314%20Inno%20Setup/README.md) | Inno Setup 6.7.4 (ISCC and the compiled setup) | Setup showed the Hello, World! message box when the wizard initialized | the Binary Refinery IFPS decoder |
 | #371 [LTspice Symbol](../examples/%23371%20LTspice%20Symbol/README.md) | LTspice 26.2.1 | Netlisted in a schematic; symbol drawn with the visible value Hello, World! | spicelib 1.6.4 |
 | #389 [Liquid](../examples/%23389%20Liquid/README.md) | Shopify Liquid 5.14.1 (Ruby gem) on Ruby 4.0.10 | Three renders, strict parsing | LiquidJS 10.30.0 |
 | #433 [MiniYAML](../examples/%23433%20MiniYAML/README.md) | OpenRA release-20250330 (OpenRA's MiniYaml loader) | Node Greeting with Text: Hello, World! | cnc-formats 0.1.0-alpha.5 |
@@ -122,7 +123,7 @@ The recorded run used an independent, unofficial implementation. It stays in the
 | #385 [Limbo](../examples/%23385%20Limbo/README.md) | Inferno (Vita Nuova) limbo and emu | Infernode Limbo compiler and Dis VM |
 | #488 [Oberon](../examples/%23488%20Oberon/README.md) | An ETH Oberon system (Oberon-2 compiler) | Vishap Oberon Compiler (voc) |
 
-### Reopened: behavior pending, syntax kept (8)
+### Reopened: behavior pending, syntax kept (7)
 
 Syntax was checked with the language's own compiler or parser. The behavior check did not use the official runtime, so it is kept as reference only.
 
@@ -130,7 +131,6 @@ Syntax was checked with the language's own compiler or parser. The behavior chec
 | --- | --- | --- | --- |
 | #019 [ActionScript](../examples/%23019%20ActionScript/README.md) | Apache Flex 4.16.1 mxmlc | Adobe Flash Player or the HARMAN AIR runtime | Ruffle v0.7.1 |
 | #078 [BrighterScript](../examples/%23078%20BrighterScript/README.md) | BrighterScript 0.73.5 (bsc) | A Roku device | brs 0.45.0 |
-| #314 [Inno Setup](../examples/%23314%20Inno%20Setup/README.md) | Inno Setup 6.2.2 ISCC | The compiled setup run on Windows | the Binary Refinery IFPS decoder |
 | #461 [NWScript](../examples/%23461%20NWScript/README.md) | The official NWScript compiler bundled with nwn.py 0.0.23 | Neverwinter Nights: Enhanced Edition | the nwn.py compatible NWScript VM |
 | #560 [Propeller Spin](../examples/%23560%20Propeller%20Spin/README.md) | The original OpenSpin compiler | A Parallax Propeller (P8X32A) chip | spin2cpp 7.8.0 and GNU C |
 | #669 [Smali](../examples/%23669%20Smali/README.md) | Smali 2.5.2 | The Android Runtime (ART) | dex2jar 2.4 on a JVM |

@@ -67,6 +67,6 @@
       "output": "LocalDB instance \"CorpusHello\" deleted."
     }
   ],
-  "cleanup": "The CorpusHello instance was stopped and deleted and its folder removed.",
+  "cleanup": "The CorpusHello instance was stopped and deleted and its folder removed. LocalDB itself was uninstalled later the same day (msiexec /x SqlLocalDB.msi, exit code 0), and its program and data folders were removed.",
   "path_normalization": "Scratch paths are shown as <work> and the account name as <user>; nothing else was changed."
 }

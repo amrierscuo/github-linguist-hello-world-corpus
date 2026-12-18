@@ -17155,9 +17155,9 @@
         "https://jrsoftware.org/ishelp/topic_isxfunc_msgbox.htm"
       ],
       "blockers": [
-        "ISCC non presente; compilazione script e callback wizard non eseguiti."
+        "driver.iss of the .isl variant has not been checked with the official toolchain."
       ],
-      "notes": "La procedura Pascal è un callback originale di Inno Setup. Non sono inclusi file da installare; la prova GUI resta da fare in un ambiente dedicato. Non è stato lanciato alcun installer."
+      "notes": "The main file hello.iss is verified on its own (Inno Setup 6.7.4, 2026-12-18; see the language entry). This pair also holds driver.iss of the .isl variant, which has not been checked with the official toolchain, so the pair stays pending."
     },
     {
       "language_ordinal": 314,
@@ -25468,9 +25468,9 @@
         "https://nsis.sourceforge.io/Docs/"
       ],
       "blockers": [
-        "Installer script compiled; installer execution is intentionally not performed in this verification scope."
+        "driver.nsi of the .nsh variant has not been checked with the official toolchain."
       ],
-      "notes": "Compiler autentico produce un installer Windows, SHA nel log. Per l’ambito concordato non viene eseguito né installato; semantica pending."
+      "notes": "The main file hello.nsi is verified on its own (NSIS 3.11, 2026-12-18; see the language entry). This pair also holds driver.nsi of the .nsh variant, which has not been checked with the official toolchain, so the pair stays pending."
     },
     {
       "language_ordinal": 460,
@@ -38283,9 +38283,9 @@
         }
       ],
       "blockers": [
-        "Toolchain non ancora eseguita: sintassi e semantica restano pendenti."
+        "main.sp of the .inc variant has not been checked with the official toolchain."
       ],
-      "notes": "Il compiler prova il plugin; il callback richiede il server di gioco per la semantica."
+      "notes": "The main file hello.sp is verified on its own (SourceMod 1.12, 2026-12-18; see the language entry). This pair also holds main.sp of the .inc variant, which has not been checked with the official toolchain, so the pair stays pending."
     },
     {
       "language_ordinal": 676,

@@ -317,7 +317,7 @@ This table reports the main sample's status. Variant states are tracked separate
 | #311 | [Imba](../examples/%23311%20Imba/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
 | #312 | [Inform 7](../examples/%23312%20Inform%207/README.md) | Yes | Yes | Yes | 2/2 | Evidence recorded |
 | #313 | [Ink](../examples/%23313%20Ink/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
-| #314 | [Inno Setup](../examples/%23314%20Inno%20Setup/README.md) | Yes | Yes | Pending | 2/2 | Behavior needs the compiled setup run on Windows; syntax verified by Inno Setup 6.2.2 ISCC; unofficial the Binary Refinery IFPS decoder check kept as reference only. |
+| #314 | [Inno Setup](../examples/%23314%20Inno%20Setup/README.md) | Yes | Yes | Yes | 2/2 | Evidence recorded |
 | #315 | [Io](../examples/%23315%20Io/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
 | #316 | [Ioke](../examples/%23316%20Ioke/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
 | #317 | [Isabelle](../examples/%23317%20Isabelle/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
