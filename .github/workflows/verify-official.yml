@@ -334,18 +334,33 @@ jobs:
           fid = fopen(fullfile(outdir, 'matlab_stdout.txt'), 'w'); fwrite(fid, txt); fclose(fid);
           fprintf('=== hello.m output\n%s=== hex: %s\n', txt, sprintf('%02x', double(txt)));
           cd(fullfile(ws, 'examples', '#824 mupad'));
-          mu = fullfile(pwd, 'hello.mu');
-          tries = {'read(symengine, ''hello.mu'')', ...
-                   sprintf('evalin(symengine, ''read("%s")'')', mu), ...
-                   sprintf('feval(symengine, ''read'', ''"%s"'')', mu)};
-          for k = 1:numel(tries)
+          proto = fullfile(outdir, 'mupad_protocol.txt');
+          bad = fullfile(outdir, 'broken_copy.mu');
+          fid = fopen(bad, 'w'); fwrite(fid, 'print("Hello, World!"'); fclose(fid);
+          system(['find "' matlabroot '" -maxdepth 7 \( -iname "*mupkern*" -o -iname "mupad*" \) 2>/dev/null | head -40']);
+          steps = {
+              'evalin(symengine, ''print(Unquoted, "probe: print")'')'
+              'evalin(symengine, ''fprint(Unquoted, 0, "probe: fprint to 0")'')'
+              sprintf('evalin(symengine, ''protocol("%s")'')', proto)
+              'read(symengine, ''hello.mu'')'
+              'evalin(symengine, ''protocol()'')'
+              'evalin(symengine, ''for i from 1 to 1500 do print(Unquoted, "filler line to flush the output buffer") end_for'')'
+              sprintf('read(symengine, ''%s'')', bad)
+          };
+          for k = 1:numel(steps)
               try
-                  txt2 = evalc(tries{k});
-                  fid = fopen(fullfile(outdir, sprintf('mupad_%d.txt', k)), 'w'); fwrite(fid, txt2); fclose(fid);
-                  fprintf('=== %s\n[%s]\n=== hex: %s\n', tries{k}, txt2, sprintf('%02x', double(txt2)));
+                  t = evalc(steps{k});
+                  fprintf('=== %s\n[%s] (%d chars: %s)\n', steps{k}, t, numel(t), mat2str(double(t(1:min(end,60)))));
               catch err
-                  fprintf('=== %s failed: %s\n', tries{k}, err.message);
+                  fprintf('=== %s failed: %s\n', steps{k}, err.message);
               end
+          end
+          system('ps -eo pid,ppid,args | grep -i -E "mup|MATLAB" | grep -v grep | cut -c1-200');
+          if exist(proto, 'file')
+              p = fileread(proto);
+              fprintf('=== protocol file (%d chars)\n%s\n=== hex: %s\n', numel(p), p, sprintf('%02x', double(p)));
+          else
+              fprintf('=== no protocol file\n');
           end
           EOF
           sha256sum "examples/#407 MATLAB/hello.m" "examples/#824 mupad/hello.mu" | tee "$RUNNER_TEMP/out/sha256.txt"
