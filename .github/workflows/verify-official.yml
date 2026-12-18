@@ -1,0 +1,346 @@
+name: Verify with official toolchains
+
+# Runs unchanged main samples with their official toolchains on GitHub-hosted runners.
+# Manual trigger only. Each job prints the tool version, the sample's SHA-256 and the output
+# (also as hex), and uploads the output files as an artifact. Running a job accepts, for that
+# run, the license of the tool it downloads (named in the job's comment).
+
+on:
+  workflow_dispatch:
+    inputs:
+      only:
+        description: "One job (dockerfile, proc, tlverilog, smali, kusto, sqlpl, rez, matlab) or all"
+        required: false
+        default: all
+
+permissions:
+  contents: read
+
+jobs:
+  # #168 Dockerfile: Docker Engine on the runner (docker build, docker run).
+  dockerfile:
+    if: inputs.only == 'all' || inputs.only == 'dockerfile'
+    runs-on: ubuntu-24.04
+    env:
+      SAMPLE_DIR: "examples/#168 Dockerfile"
+    steps:
+      - uses: actions/checkout@v6
+      - name: docker build and docker run
+        run: |
+          set -euo pipefail
+          out="$RUNNER_TEMP/out"; mkdir -p "$out"
+          cd "$SAMPLE_DIR"
+          sha256sum Dockerfile | tee "$out/sha256.txt"
+          docker version | tee "$out/docker_version.txt"
+          docker build --no-cache --progress=plain -t corpus-hello -f Dockerfile . 2>&1 | tee "$out/build.txt"
+          docker image inspect alpine:3.22.2 --format '{{index .RepoDigests 0}}' | tee "$out/base_digest.txt"
+          docker run --rm corpus-hello > "$out/stdout.txt"
+          echo "exit=$?" | tee "$out/exit.txt"
+          echo "=== stdout"; cat "$out/stdout.txt"; echo "=== stdout hex"; od -An -tx1 "$out/stdout.txt"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: dockerfile
+          path: ${{ runner.temp }}/out
+
+  # #554 Pro*C: Oracle Instant Client 23.26.4 Basic, SDK and Precompiler (Oracle's Instant Client license).
+  proc:
+    if: inputs.only == 'all' || inputs.only == 'proc'
+    runs-on: ubuntu-24.04
+    env:
+      SAMPLE_DIR: "examples/#554 Pro∗C"
+      IC_URL: https://download.oracle.com/otn_software/linux/instantclient/2326400
+      IC_VER: 23.26.4.0.0
+    steps:
+      - uses: actions/checkout@v6
+      - name: Install Oracle Instant Client Basic, SDK and Precompiler
+        run: |
+          set -euo pipefail
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq libaio1t64 unzip
+          sudo ln -sf /usr/lib/x86_64-linux-gnu/libaio.so.1t64 /usr/lib/x86_64-linux-gnu/libaio.so.1
+          mkdir -p "$RUNNER_TEMP/oic" "$RUNNER_TEMP/out"
+          cd "$RUNNER_TEMP/oic"
+          for p in basic sdk precomp; do
+            f="instantclient-$p-linux.x64-$IC_VER.zip"
+            curl -fsSL -o "$f" "$IC_URL/$f"
+            sha256sum "$f" | tee -a "$RUNNER_TEMP/out/packages_sha256.txt"
+            unzip -q -o "$f"
+          done
+          ic=$(ls -d "$RUNNER_TEMP"/oic/instantclient_*/ | head -1); ic=${ic%/}
+          echo "IC=$ic" >> "$GITHUB_ENV"
+          find "$ic" -maxdepth 3 \( -name 'proc' -o -name 'pcscfg.cfg' -o -name 'sqlca.h' \) -print
+      - name: Precompile with proc, compile with gcc, run
+        run: |
+          set -euo pipefail
+          out="$RUNNER_TEMP/out"; mkdir -p "$RUNNER_TEMP/work"
+          cp "$SAMPLE_DIR/hello.pc" "$RUNNER_TEMP/work/"
+          cd "$RUNNER_TEMP/work"
+          sha256sum hello.pc | tee "$out/sha256.txt"
+          export LD_LIBRARY_PATH="$IC"
+          PROC=$(find "$IC" -type f -name proc | head -1)
+          echo "proc=$PROC"
+          "$PROC" 2>&1 | head -3 | tee "$out/proc_banner.txt" || true
+          inc=$(gcc -print-file-name=include)
+          if "$PROC" iname=hello.pc oname=hello.c "sys_include=(/usr/include,/usr/include/x86_64-linux-gnu,$inc)" > "$out/proc_full.txt" 2>&1; then
+            echo "parse=full" | tee "$out/proc_mode.txt"
+          else
+            cat "$out/proc_full.txt"
+            "$PROC" iname=hello.pc oname=hello.c parse=partial > "$out/proc_partial.txt" 2>&1
+            echo "parse=partial" | tee "$out/proc_mode.txt"
+          fi
+          cat "$out"/proc_full.txt "$out"/proc_partial.txt 2>/dev/null || true
+          sdkinc=$(dirname "$(find "$IC" -name sqlca.h | head -1)")
+          gcc --version | head -1 | tee "$out/gcc_version.txt"
+          gcc -I"$sdkinc" hello.c -L"$IC" -lclntsh -o hello 2>&1 | tee "$out/gcc.txt"
+          ./hello > "$out/stdout.txt"
+          echo "exit=$?" | tee "$out/exit.txt"
+          cp hello.c "$out/"
+          echo "=== stdout"; cat "$out/stdout.txt"; echo "=== stdout hex"; od -An -tx1 "$out/stdout.txt"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: proc
+          path: ${{ runner.temp }}/out
+
+  # #697 TL-Verilog: Redwood EDA SandPiper through SandPiper SaaS (sends hello.tlv to Redwood EDA's
+  # compile service, under its terms), then Verilator runs the generated SystemVerilog.
+  tlverilog:
+    if: inputs.only == 'all' || inputs.only == 'tlverilog'
+    runs-on: ubuntu-24.04
+    env:
+      SAMPLE_DIR: "examples/#697 TL-Verilog"
+    steps:
+      - uses: actions/checkout@v6
+      - name: Compile with SandPiper
+        run: |
+          set -euo pipefail
+          out="$RUNNER_TEMP/out"; mkdir -p "$out" "$RUNNER_TEMP/work"
+          cp "$SAMPLE_DIR/hello.tlv" "$RUNNER_TEMP/work/"
+          cd "$RUNNER_TEMP/work"
+          sha256sum hello.tlv | tee "$out/sha256.txt"
+          python3 -m venv "$RUNNER_TEMP/venv"
+          . "$RUNNER_TEMP/venv/bin/activate"
+          pip install --quiet sandpiper-saas
+          pip show sandpiper-saas | tee "$out/sandpiper_saas.txt"
+          sandpiper-saas --help || true
+          sandpiper-saas -i hello.tlv -o hello.sv 2>&1 | tee "$out/sandpiper.txt"
+          ls -la | tee "$out/files.txt"
+          for f in *.sv *.vh; do
+            if [ -f "$f" ]; then echo "=== $f"; cat "$f"; cp "$f" "$out/"; fi
+          done
+      - name: Simulate with Verilator
+        run: |
+          set -euo pipefail
+          out="$RUNNER_TEMP/out"; cd "$RUNNER_TEMP/work"
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq verilator
+          verilator --version | tee "$out/verilator_version.txt"
+          verilator --binary --top-module hello -Wno-fatal -Wno-lint -Wno-style hello.sv 2>&1 | tee "$out/verilator_build.txt"
+          ./obj_dir/Vhello > "$out/stdout.txt"
+          echo "exit=$?" | tee "$out/exit.txt"
+          echo "=== stdout"; cat "$out/stdout.txt"; echo "=== stdout hex"; od -An -tx1 "$out/stdout.txt"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: tlverilog
+          path: ${{ runner.temp }}/out
+
+  # #669 Smali: smali 2.5.2 assembles the DEX; the Android Runtime in the official Android
+  # emulator runs it (Android SDK license).
+  smali:
+    if: inputs.only == 'all' || inputs.only == 'smali'
+    runs-on: ubuntu-24.04
+    env:
+      SAMPLE_DIR: "examples/#669 Smali"
+    steps:
+      - uses: actions/checkout@v6
+      - name: Assemble with smali 2.5.2
+        run: |
+          set -euo pipefail
+          out="$RUNNER_TEMP/out"; mkdir -p "$out" "$RUNNER_TEMP/work"
+          cp "$SAMPLE_DIR/Hello.smali" "$RUNNER_TEMP/work/"
+          cd "$RUNNER_TEMP/work"
+          curl -fsSL -o smali-2.5.2.jar https://bitbucket.org/JesusFreke/smali/downloads/smali-2.5.2.jar
+          sha256sum smali-2.5.2.jar Hello.smali | tee "$out/sha256.txt"
+          java -version 2>&1 | tee "$out/java_version.txt"
+          java -jar smali-2.5.2.jar assemble Hello.smali -o hello.dex
+          sha256sum hello.dex | tee -a "$out/sha256.txt"
+          cp hello.dex "$out/"
+      - name: Enable KVM
+        run: |
+          echo 'KERNEL=="kvm", GROUP="kvm", MODE="0666", OPTIONS+="static_node=kvm"' | sudo tee /etc/udev/rules.d/99-kvm4all.rules
+          sudo udevadm control --reload-rules
+          sudo udevadm trigger --name-match=kvm
+      - name: Run on the Android Runtime
+        uses: reactivecircus/android-emulator-runner@v2
+        with:
+          api-level: 34
+          target: google_apis
+          arch: x86_64
+          disable-animations: true
+          emulator-options: -no-window -gpu swiftshader_indirect -noaudio -no-boot-anim -camera-back none -no-snapshot
+          script: |
+            adb push "$RUNNER_TEMP/work/hello.dex" /data/local/tmp/hello.dex
+            adb shell getprop ro.build.fingerprint | tee "$RUNNER_TEMP/out/device.txt"
+            adb shell getprop ro.build.version.sdk | tee -a "$RUNNER_TEMP/out/device.txt"
+            adb shell getprop persist.sys.dalvik.vm.lib.2 | tee -a "$RUNNER_TEMP/out/device.txt"
+            adb shell dalvikvm -cp /data/local/tmp/hello.dex Hello > "$RUNNER_TEMP/out/stdout.txt"
+            cat "$RUNNER_TEMP/out/stdout.txt"
+            od -An -tx1 "$RUNNER_TEMP/out/stdout.txt"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: smali
+          path: ${{ runner.temp }}/out
+
+  # #365 Kusto: the Azure Data Explorer Kusto emulator for Linux (Microsoft's emulator EULA).
+  kusto:
+    if: inputs.only == 'all' || inputs.only == 'kusto'
+    runs-on: ubuntu-24.04
+    env:
+      SAMPLE_DIR: "examples/#365 Kusto"
+      IMAGE: mcr.microsoft.com/azuredataexplorer/kustainer-linux:latest
+    steps:
+      - uses: actions/checkout@v6
+      - name: Start the Kusto emulator
+        run: |
+          set -euo pipefail
+          out="$RUNNER_TEMP/out"; mkdir -p "$out"
+          docker run -d --name kusto -e ACCEPT_EULA=Y -m 4G -p 8080:8080 "$IMAGE"
+          for i in $(seq 1 120); do
+            if curl -fsS -m 10 -X POST -H 'Content-Type: application/json' -d '{"csl":".show version"}' http://localhost:8080/v1/rest/mgmt -o "$out/version.json"; then
+              echo "ready after about $((i * 5)) s"; break
+            fi
+            sleep 5
+          done
+          cat "$out/version.json"; echo
+          docker image inspect "$IMAGE" --format '{{index .RepoDigests 0}}' | tee "$out/image_digest.txt"
+      - name: Run hello.kql
+        run: |
+          set -euo pipefail
+          out="$RUNNER_TEMP/out"
+          sha256sum "$SAMPLE_DIR/hello.kql" | tee "$out/sha256.txt"
+          python3 -c 'import json, sys; print(json.dumps({"db": "NetDefaultDB", "csl": open(sys.argv[1], encoding="utf-8").read()}))' "$SAMPLE_DIR/hello.kql" > "$out/request.json"
+          curl -fsS -X POST -H 'Content-Type: application/json' --data-binary @"$out/request.json" http://localhost:8080/v1/rest/query -o "$out/response.json"
+          python3 -c 'import json, sys; r = json.load(open(sys.argv[1])); t = r["Tables"][0]; print([c["ColumnName"] for c in t["Columns"]]); print(t["Rows"])' "$out/response.json"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: kusto
+          path: ${{ runner.temp }}/out
+
+  # #637 SQLPL: IBM Db2 Community Edition in IBM's container (Db2 Community Edition license).
+  sqlpl:
+    if: inputs.only == 'all' || inputs.only == 'sqlpl'
+    runs-on: ubuntu-24.04
+    env:
+      SAMPLE_DIR: "examples/#637 SQLPL"
+      IMAGE: icr.io/db2_community/db2:latest
+    steps:
+      - uses: actions/checkout@v6
+      - name: Start Db2
+        run: |
+          set -euo pipefail
+          pw=$(openssl rand -hex 12)
+          docker run -d --name db2 --privileged=true -p 50000:50000 \
+            -e LICENSE=accept -e DB2INSTANCE=db2inst1 -e DB2INST1_PASSWORD="$pw" -e DBNAME=CORPUS \
+            -e BLU=false -e ENABLE_ORACLE_COMPATIBILITY=false -e UPDATEAVAIL=NO -e TO_CREATE_SAMPLEDB=false \
+            -e REPODB=false -e IS_OSXFS=false -e PERSISTENT_HOME=false -e HADR_ENABLED=false "$IMAGE"
+          for i in $(seq 1 90); do
+            if docker logs db2 2>&1 | grep -q 'Setup has completed'; then echo "ready after about $((i * 10)) s"; break; fi
+            sleep 10
+          done
+          docker logs db2 2>&1 | tail -15
+      - name: Create the procedure from hello.db2 and call it
+        run: |
+          set -euo pipefail
+          out="$RUNNER_TEMP/out"; mkdir -p "$out"
+          sha256sum "$SAMPLE_DIR/hello.db2" | tee "$out/sha256.txt"
+          docker image inspect "$IMAGE" --format '{{index .RepoDigests 0}}' | tee "$out/image_digest.txt"
+          docker cp "$SAMPLE_DIR/hello.db2" db2:/tmp/hello.db2
+          docker exec db2 chmod 644 /tmp/hello.db2
+          docker exec db2 su - db2inst1 -c 'db2level' | tee "$out/db2level.txt"
+          docker exec db2 su - db2inst1 -c 'db2 connect to CORPUS && db2 -tvf /tmp/hello.db2 && db2 "CALL corpus_greeting(?)"' | tee "$out/clp.txt"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: sqlpl
+          path: ${{ runner.temp }}/out
+
+  # #614 Rez: Apple Rez and DeRez from Xcode on a macOS runner.
+  rez:
+    if: inputs.only == 'all' || inputs.only == 'rez'
+    runs-on: macos-latest
+    env:
+      SAMPLE_DIR: "examples/#614 Rez"
+    steps:
+      - uses: actions/checkout@v6
+      - name: Compile with Rez, decompile with DeRez
+        run: |
+          set -euo pipefail
+          out="$RUNNER_TEMP/out"; mkdir -p "$out" "$RUNNER_TEMP/work"
+          cp "$SAMPLE_DIR/hello.r" "$RUNNER_TEMP/work/"
+          cd "$RUNNER_TEMP/work"
+          shasum -a 256 hello.r | tee "$out/sha256.txt"
+          { sw_vers; xcodebuild -version; xcrun --find Rez; xcrun --find DeRez; } | tee "$out/versions.txt"
+          sdk=$(xcrun --show-sdk-path); echo "sdk=$sdk"
+          { find "$sdk" -name Types.r 2>/dev/null || true; } | tee "$out/types_r.txt"
+          if xcrun Rez -useDF -o hello.rsrc hello.r 2> "$out/rez_stderr.txt"; then
+            echo "Rez with its default include path" | tee "$out/rez_mode.txt"
+          else
+            cat "$out/rez_stderr.txt"
+            tdir=$(dirname "$(head -1 "$out/types_r.txt")")
+            xcrun Rez -useDF -i "$tdir" -o hello.rsrc hello.r
+            echo "Rez with -i $tdir" | tee "$out/rez_mode.txt"
+          fi
+          ls -l hello.rsrc
+          xxd hello.rsrc | tee "$out/rsrc_hex.txt"
+          xcrun DeRez -useDF hello.rsrc | tee "$out/derez.txt"
+          cp hello.rsrc "$out/"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: rez
+          path: ${{ runner.temp }}/out
+
+  # #407 MATLAB and #824 mupad: MATLAB with Symbolic Math Toolbox through MathWorks' setup-matlab
+  # action, which needs no license for public projects (MathWorks' terms).
+  matlab:
+    if: inputs.only == 'all' || inputs.only == 'matlab'
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v6
+      - uses: matlab-actions/setup-matlab@v2
+        with:
+          products: Symbolic_Math_Toolbox
+      - name: Write the check script
+        run: |
+          mkdir -p "$RUNNER_TEMP/out"
+          cat > "$RUNNER_TEMP/corpus_check.m" <<'EOF'
+          fprintf('MATLAB %s\n', version);
+          v = ver('symbolic');
+          if ~isempty(v), fprintf('%s %s %s\n', v(1).Name, v(1).Version, v(1).Release); end
+          ws = getenv('GITHUB_WORKSPACE');
+          outdir = fullfile(getenv('RUNNER_TEMP'), 'out');
+          cd(fullfile(ws, 'examples', '#407 MATLAB'));
+          txt = evalc('run(''hello.m'')');
+          fid = fopen(fullfile(outdir, 'matlab_stdout.txt'), 'w'); fwrite(fid, txt); fclose(fid);
+          fprintf('=== hello.m output\n%s=== hex: %s\n', txt, sprintf('%02x', double(txt)));
+          cd(fullfile(ws, 'examples', '#824 mupad'));
+          try
+              txt2 = evalc('read(symengine, ''hello.mu'')');
+              fid = fopen(fullfile(outdir, 'mupad_stdout.txt'), 'w'); fwrite(fid, txt2); fclose(fid);
+              fprintf('=== hello.mu through read(symengine)\n[%s]\n=== hex: %s\n', txt2, sprintf('%02x', double(txt2)));
+          catch err
+              fprintf('read(symengine) failed: %s\n', err.message);
+          end
+          EOF
+          sha256sum "examples/#407 MATLAB/hello.m" "examples/#824 mupad/hello.mu" | tee "$RUNNER_TEMP/out/sha256.txt"
+      - uses: matlab-actions/run-command@v2
+        with:
+          command: run(fullfile(getenv('RUNNER_TEMP'), 'corpus_check.m'))
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: matlab
+          path: ${{ runner.temp }}/out
