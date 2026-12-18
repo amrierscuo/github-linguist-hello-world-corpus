@@ -22,7 +22,7 @@ This table reports the main sample's status. Variant states are tracked separate
 | #016 | [ASN.1](../examples/%23016%20ASN.1/README.md) | Yes | Yes | Yes | 2/2 | Evidence recorded |
 | #017 | [ASP.NET](../examples/%23017%20ASP.NET/README.md) | Yes | Yes | Yes | 6/6 | Evidence recorded |
 | #018 | [ATS](../examples/%23018%20ATS/README.md) | Yes | Yes | Yes | 3/3 | Evidence recorded |
-| #019 | [ActionScript](../examples/%23019%20ActionScript/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
+| #019 | [ActionScript](../examples/%23019%20ActionScript/README.md) | Yes | Yes | Pending | 1/1 | Behavior needs Adobe Flash Player or the HARMAN AIR runtime; syntax verified by Apache Flex 4.16.1 mxmlc; unofficial Ruffle v0.7.1 check kept as reference only. |
 | #020 | [Ada](../examples/%23020%20Ada/README.md) | Yes | Yes | Yes | 3/3 | Evidence recorded |
 | #021 | [Adblock Filter List](../examples/%23021%20Adblock%20Filter%20List/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
 | #022 | [Adobe Font Metrics](../examples/%23022%20Adobe%20Font%20Metrics/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
@@ -81,7 +81,7 @@ This table reports the main sample's status. Variant states are tracked separate
 | #075 | [Boo](../examples/%23075%20Boo/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
 | #076 | [Boogie](../examples/%23076%20Boogie/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
 | #077 | [Brainfuck](../examples/%23077%20Brainfuck/README.md) | Yes | Yes | Yes | 2/2 | Evidence recorded |
-| #078 | [BrighterScript](../examples/%23078%20BrighterScript/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
+| #078 | [BrighterScript](../examples/%23078%20BrighterScript/README.md) | Yes | Yes | Pending | 1/1 | Behavior needs a Roku device; syntax verified by BrighterScript 0.73.5 (bsc); unofficial brs 0.45.0 check kept as reference only. |
 | #079 | [Brightscript](../examples/%23079%20Brightscript/README.md) | Yes | Pending | Pending | 1/1 | A Roku device not run; unofficial the brs 0.45.0 community interpreter run kept as reference only. |
 | #080 | [Browserslist](../examples/%23080%20Browserslist/README.md) | Yes | Yes | Yes | Nomi speciali / altra modalità | Evidence recorded |
 | #081 | [Bru](../examples/%23081%20Bru/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
@@ -124,7 +124,7 @@ This table reports the main sample's status. Variant states are tracked separate
 | #118 | [Cirru](../examples/%23118%20Cirru/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
 | #119 | [Clarion](../examples/%23119%20Clarion/README.md) | Yes | Pending | Pending | 1/1 | SoftVelocity Clarion not run; unofficial Clarion2Java 1.5 run kept as reference only. |
 | #120 | [Clarity](../examples/%23120%20Clarity/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
-| #121 | [Classic ASP](../examples/%23121%20Classic%20ASP/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
+| #121 | [Classic ASP](../examples/%23121%20Classic%20ASP/README.md) | Yes | Pending | Pending | 1/1 | Microsoft IIS with Classic ASP not run; unofficial Windows Script Host cscript.exe with a Response fixture run kept as reference only. |
 | #122 | [Clean](../examples/%23122%20Clean/README.md) | Yes | Yes | Yes | 2/2 | Evidence recorded |
 | #123 | [Click](../examples/%23123%20Click/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
 | #124 | [Clojure](../examples/%23124%20Clojure/README.md) | Yes | Yes | Yes | 10/10 | Evidence recorded |
@@ -134,11 +134,11 @@ This table reports the main sample's status. Variant states are tracked separate
 | #128 | [CoNLL-U](../examples/%23128%20CoNLL-U/README.md) | Yes | Yes | Yes | 2/2 | Evidence recorded |
 | #129 | [CodeQL](../examples/%23129%20CodeQL/README.md) | Yes | Yes | Yes | 2/2 | Evidence recorded |
 | #130 | [CoffeeScript](../examples/%23130%20CoffeeScript/README.md) | Yes | Yes | Yes | 6/6 | Evidence recorded |
-| #131 | [ColdFusion](../examples/%23131%20ColdFusion/README.md) | Yes | Pending | Pending | 2/2 | Adobe ColdFusion not run; unofficial Lucee Express 6.2.9.4 run kept as reference only. |
-| #132 | [ColdFusion CFC](../examples/%23132%20ColdFusion%20CFC/README.md) | Yes | Pending | Pending | 1/1 | Adobe ColdFusion not run; unofficial Lucee Express 6.2.9.4 run kept as reference only. |
+| #131 | [ColdFusion](../examples/%23131%20ColdFusion/README.md) | Yes | Yes | Yes | 2/2 | Evidence recorded |
+| #132 | [ColdFusion CFC](../examples/%23132%20ColdFusion%20CFC/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
 | #133 | [Common Lisp](../examples/%23133%20Common%20Lisp/README.md) | Yes | Yes | Yes | 8/8 | Evidence recorded |
 | #134 | [Common Workflow Language](../examples/%23134%20Common%20Workflow%20Language/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
-| #135 | [Component Pascal](../examples/%23135%20Component%20Pascal/README.md) | Yes | Yes | Yes | 2/2 | Evidence recorded |
+| #135 | [Component Pascal](../examples/%23135%20Component%20Pascal/README.md) | Yes | Pending | Pending | 2/2 | BlackBox Component Builder not run; unofficial Gardens Point Component Pascal JVM v1.4.07 run kept as reference only. |
 | #136 | [Cooklang](../examples/%23136%20Cooklang/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
 | #137 | [Cool](../examples/%23137%20Cool/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
 | #138 | [Cpp-ObjDump](../examples/%23138%20Cpp-ObjDump/README.md) | Yes | Yes | Yes | 5/5 | Evidence recorded |
@@ -171,7 +171,7 @@ This table reports the main sample's status. Variant states are tracked separate
 | #165 | [Dhall](../examples/%23165%20Dhall/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
 | #166 | [Diff](../examples/%23166%20Diff/README.md) | Yes | Yes | Yes | 2/2 | Evidence recorded |
 | #167 | [DirectX 3D File](../examples/%23167%20DirectX%203D%20File/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
-| #168 | [Dockerfile](../examples/%23168%20Dockerfile/README.md) | Yes | Yes | Yes | 2/2 | Evidence recorded |
+| #168 | [Dockerfile](../examples/%23168%20Dockerfile/README.md) | Yes | Pending | Pending | 2/2 | Docker (docker build) not run; unofficial Google Kaniko v1.23.2 run kept as reference only. |
 | #169 | [Dogescript](../examples/%23169%20Dogescript/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
 | #170 | [Dotenv](../examples/%23170%20Dotenv/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
 | #171 | [Dune](../examples/%23171%20Dune/README.md) | Yes | Yes | Yes | Nomi speciali / altra modalità | Evidence recorded |
@@ -236,7 +236,7 @@ This table reports the main sample's status. Variant states are tracked separate
 | #230 | [GEDCOM](../examples/%23230%20GEDCOM/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
 | #231 | [GLSL](../examples/%23231%20GLSL/README.md) | Yes | Yes | Yes | 23/23 | Evidence recorded |
 | #232 | [GN](../examples/%23232%20GN/README.md) | Yes | Yes | Yes | 2/2 | Evidence recorded |
-| #233 | [GSC](../examples/%23233%20GSC/README.md) | Yes | Yes | Yes | 3/3 | Evidence recorded |
+| #233 | [GSC](../examples/%23233%20GSC/README.md) | Yes | Pending | Pending | 3/3 | the Call of Duty engine's own GSC compiler and runtime not run; unofficial xensik GSC Tool 1.5.1.359 run kept as reference only. |
 | #234 | [Game Maker Language](../examples/%23234%20Game%20Maker%20Language/README.md) | Yes | Pending | Pending | 1/1 | GameMaker not run; unofficial the OpenGMK grammar with a small evaluator run kept as reference only. |
 | #235 | [Gemfile.lock](../examples/%23235%20Gemfile.lock/README.md) | Yes | Yes | Yes | Nomi speciali / altra modalità | Evidence recorded |
 | #236 | [Gemini](../examples/%23236%20Gemini/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
@@ -317,7 +317,7 @@ This table reports the main sample's status. Variant states are tracked separate
 | #311 | [Imba](../examples/%23311%20Imba/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
 | #312 | [Inform 7](../examples/%23312%20Inform%207/README.md) | Yes | Yes | Yes | 2/2 | Evidence recorded |
 | #313 | [Ink](../examples/%23313%20Ink/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
-| #314 | [Inno Setup](../examples/%23314%20Inno%20Setup/README.md) | Yes | Yes | Yes | 2/2 | Evidence recorded |
+| #314 | [Inno Setup](../examples/%23314%20Inno%20Setup/README.md) | Yes | Yes | Pending | 2/2 | Behavior needs the compiled setup run on Windows; syntax verified by Inno Setup 6.2.2 ISCC; unofficial the Binary Refinery IFPS decoder check kept as reference only. |
 | #315 | [Io](../examples/%23315%20Io/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
 | #316 | [Ioke](../examples/%23316%20Ioke/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
 | #317 | [Isabelle](../examples/%23317%20Isabelle/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
@@ -374,7 +374,7 @@ This table reports the main sample's status. Variant states are tracked separate
 | #368 | [LLVM TableGen](../examples/%23368%20LLVM%20TableGen/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
 | #369 | [LOLCODE](../examples/%23369%20LOLCODE/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
 | #370 | [LSL](../examples/%23370%20LSL/README.md) | Yes | Pending | Pending | 2/2 | Second Life not run; unofficial Lummao 0.5.2 run kept as reference only. |
-| #371 | [LTspice Symbol](../examples/%23371%20LTspice%20Symbol/README.md) | Yes | Pending | Pending | 1/1 | LTspice not run; unofficial spicelib 1.6.4 run kept as reference only. |
+| #371 | [LTspice Symbol](../examples/%23371%20LTspice%20Symbol/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
 | #372 | [LabVIEW](../examples/%23372%20LabVIEW/README.md) | Yes | Yes | Yes | 3/3 | Evidence recorded |
 | #373 | [Lambdapi](../examples/%23373%20Lambdapi/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
 | #374 | [Langium](../examples/%23374%20Langium/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
@@ -388,11 +388,11 @@ This table reports the main sample's status. Variant states are tracked separate
 | #382 | [Lex](../examples/%23382%20Lex/README.md) | Yes | Yes | Yes | 2/2 | Evidence recorded |
 | #383 | [LigoLANG](../examples/%23383%20LigoLANG/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
 | #384 | [LilyPond](../examples/%23384%20LilyPond/README.md) | Yes | Yes | Yes | 2/2 | Evidence recorded |
-| #385 | [Limbo](../examples/%23385%20Limbo/README.md) | Yes | Yes | Yes | 2/2 | Evidence recorded |
+| #385 | [Limbo](../examples/%23385%20Limbo/README.md) | Yes | Pending | Pending | 2/2 | Inferno (Vita Nuova) limbo and emu not run; unofficial Infernode Limbo compiler and Dis VM run kept as reference only. |
 | #386 | [Linear Programming](../examples/%23386%20Linear%20Programming/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
 | #387 | [Linker Script](../examples/%23387%20Linker%20Script/README.md) | Yes | Yes | Yes | 3/3 | Evidence recorded |
 | #388 | [Linux Kernel Module](../examples/%23388%20Linux%20Kernel%20Module/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
-| #389 | [Liquid](../examples/%23389%20Liquid/README.md) | Yes | Pending | Pending | 1/1 | Shopify's Liquid reference implementation (Ruby gem) not run; unofficial LiquidJS 10.30.0 run kept as reference only. |
+| #389 | [Liquid](../examples/%23389%20Liquid/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
 | #390 | [Liquidsoap](../examples/%23390%20Liquidsoap/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
 | #391 | [Literate Agda](../examples/%23391%20Literate%20Agda/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
 | #392 | [Literate CoffeeScript](../examples/%23392%20Literate%20CoffeeScript/README.md) | Yes | Yes | Yes | 2/2 | Evidence recorded |
@@ -436,7 +436,7 @@ This table reports the main sample's status. Variant states are tracked separate
 | #430 | [Microsoft Visual Studio Solution](../examples/%23430%20Microsoft%20Visual%20Studio%20Solution/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
 | #431 | [MiniD](../examples/%23431%20MiniD/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
 | #432 | [MiniScript](../examples/%23432%20MiniScript/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
-| #433 | [MiniYAML](../examples/%23433%20MiniYAML/README.md) | Yes | Pending | Pending | 2/2 | OpenRA's own MiniYaml loader not run; unofficial cnc-formats 0.1.0-alpha.5 run kept as reference only. |
+| #433 | [MiniYAML](../examples/%23433%20MiniYAML/README.md) | Yes | Yes | Yes | 2/2 | Evidence recorded |
 | #434 | [MiniZinc](../examples/%23434%20MiniZinc/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
 | #435 | [MiniZinc Data](../examples/%23435%20MiniZinc%20Data/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
 | #436 | [Mint](../examples/%23436%20Mint/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
@@ -464,7 +464,7 @@ This table reports the main sample's status. Variant states are tracked separate
 | #458 | [NMODL](../examples/%23458%20NMODL/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
 | #459 | [NPM Config](../examples/%23459%20NPM%20Config/README.md) | Yes | Yes | Yes | Nomi speciali / altra modalità | Evidence recorded |
 | #460 | [NSIS](../examples/%23460%20NSIS/README.md) | Yes | Yes | Yes | 2/2 | Evidence recorded |
-| #461 | [NWScript](../examples/%23461%20NWScript/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
+| #461 | [NWScript](../examples/%23461%20NWScript/README.md) | Yes | Yes | Pending | 1/1 | Behavior needs Neverwinter Nights: Enhanced Edition; syntax verified by the official NWScript compiler bundled with nwn.py 0.0.23; unofficial the nwn.py compatible NWScript VM check kept as reference only. |
 | #462 | [Nasal](../examples/%23462%20Nasal/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
 | #463 | [Nearley](../examples/%23463%20Nearley/README.md) | Yes | Yes | Yes | 2/2 | Evidence recorded |
 | #464 | [Nemerle](../examples/%23464%20Nemerle/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
@@ -491,7 +491,7 @@ This table reports the main sample's status. Variant states are tracked separate
 | #485 | [OCaml](../examples/%23485%20OCaml/README.md) | Yes | Yes | Yes | 7/7 | Evidence recorded |
 | #486 | [OMNeT++ MSG](../examples/%23486%20OMNeT%2B%2B%20MSG/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
 | #487 | [OMNeT++ NED](../examples/%23487%20OMNeT%2B%2B%20NED/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
-| #488 | [Oberon](../examples/%23488%20Oberon/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
+| #488 | [Oberon](../examples/%23488%20Oberon/README.md) | Yes | Pending | Pending | 1/1 | an ETH Oberon system (Oberon-2 compiler) not run; unofficial Vishap Oberon Compiler (voc) run kept as reference only. |
 | #489 | [ObjDump](../examples/%23489%20ObjDump/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
 | #490 | [Object Data Instance Notation](../examples/%23490%20Object%20Data%20Instance%20Notation/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
 | #491 | [ObjectScript](../examples/%23491%20ObjectScript/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
@@ -552,7 +552,7 @@ This table reports the main sample's status. Variant states are tracked separate
 | #546 | [Portugol](../examples/%23546%20Portugol/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
 | #547 | [PostCSS](../examples/%23547%20PostCSS/README.md) | Yes | Yes | Yes | 2/2 | Evidence recorded |
 | #548 | [PostScript](../examples/%23548%20PostScript/README.md) | Yes | Yes | Yes | 4/4 | Evidence recorded |
-| #549 | [Power Query](../examples/%23549%20Power%20Query/README.md) | Yes | Pending | Pending | 1/1 | Microsoft Power Query (Excel or Power BI Desktop) not run; unofficial pqtools 0.8.0 run kept as reference only. |
+| #549 | [Power Query](../examples/%23549%20Power%20Query/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
 | #550 | [PowerBuilder](../examples/%23550%20PowerBuilder/README.md) | Yes | Yes | Yes | 4/4 | Evidence recorded |
 | #551 | [PowerShell](../examples/%23551%20PowerShell/README.md) | Yes | Yes | Yes | 3/3 | Evidence recorded |
 | #552 | [Praat](../examples/%23552%20Praat/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
@@ -563,7 +563,7 @@ This table reports the main sample's status. Variant states are tracked separate
 | #557 | [Proguard](../examples/%23557%20Proguard/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
 | #558 | [Prolog](../examples/%23558%20Prolog/README.md) | Yes | Yes | Yes | 5/5 | Evidence recorded |
 | #559 | [Promela](../examples/%23559%20Promela/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
-| #560 | [Propeller Spin](../examples/%23560%20Propeller%20Spin/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
+| #560 | [Propeller Spin](../examples/%23560%20Propeller%20Spin/README.md) | Yes | Yes | Pending | 1/1 | Behavior needs a Parallax Propeller (P8X32A) chip; syntax verified by the original OpenSpin compiler; unofficial spin2cpp 7.8.0 and GNU C check kept as reference only. |
 | #561 | [Protocol Buffer](../examples/%23561%20Protocol%20Buffer/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
 | #562 | [Protocol Buffer Text Format](../examples/%23562%20Protocol%20Buffer%20Text%20Format/README.md) | Yes | Yes | Yes | 4/4 | Evidence recorded |
 | #563 | [Public Key](../examples/%23563%20Public%20Key/README.md) | Yes | Yes | Yes | 2/2 | Evidence recorded |
@@ -672,14 +672,14 @@ This table reports the main sample's status. Variant states are tracked separate
 | #666 | [Slim](../examples/%23666%20Slim/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
 | #667 | [Slint](../examples/%23667%20Slint/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
 | #668 | [SmPL](../examples/%23668%20SmPL/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
-| #669 | [Smali](../examples/%23669%20Smali/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
+| #669 | [Smali](../examples/%23669%20Smali/README.md) | Yes | Yes | Pending | 1/1 | Behavior needs the Android Runtime (ART); syntax verified by smali 2.5.2; unofficial dex2jar 2.4 on a JVM check kept as reference only. |
 | #670 | [Smalltalk](../examples/%23670%20Smalltalk/README.md) | Yes | Yes | Yes | 2/2 | Evidence recorded |
 | #671 | [Smarty](../examples/%23671%20Smarty/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
 | #672 | [Smithy](../examples/%23672%20Smithy/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
 | #673 | [Snakemake](../examples/%23673%20Snakemake/README.md) | Yes | Yes | Yes | 2/2 | Evidence recorded |
 | #674 | [Solidity](../examples/%23674%20Solidity/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
-| #675 | [Soong](../examples/%23675%20Soong/README.md) | Yes | Yes | Yes | Nomi speciali / altra modalità | Evidence recorded |
-| #676 | [SourcePawn](../examples/%23676%20SourcePawn/README.md) | Yes | Yes | Yes | 2/2 | Evidence recorded |
+| #675 | [Soong](../examples/%23675%20Soong/README.md) | Yes | Yes | Pending | Nomi speciali / altra modalità | Behavior needs Soong in an AOSP build; syntax verified by the AOSP Blueprint parser; unofficial a minimal genrule fixture with Ninja 1.11.1 check kept as reference only. |
+| #676 | [SourcePawn](../examples/%23676%20SourcePawn/README.md) | Yes | Yes | Pending | 2/2 | Behavior needs a SourceMod game server; syntax verified by AlliedModders spcomp 1.12.0.7260; unofficial the pysmx compatible VM check kept as reference only. |
 | #677 | [SpiceDB Schema](../examples/%23677%20SpiceDB%20Schema/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
 | #678 | [Spline Font Database](../examples/%23678%20Spline%20Font%20Database/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
 | #679 | [Squirrel](../examples/%23679%20Squirrel/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
@@ -700,12 +700,12 @@ This table reports the main sample's status. Variant states are tracked separate
 | #694 | [Swift](../examples/%23694%20Swift/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
 | #695 | [SystemVerilog](../examples/%23695%20SystemVerilog/README.md) | Yes | Yes | Yes | 3/3 | Evidence recorded |
 | #696 | [TI Program](../examples/%23696%20TI%20Program/README.md) | Yes | Pending | Pending | 2/2 | TI's calculators or official TI software not run; unofficial ti842py run kept as reference only. |
-| #697 | [TL-Verilog](../examples/%23697%20TL-Verilog/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
+| #697 | [TL-Verilog](../examples/%23697%20TL-Verilog/README.md) | Yes | Yes | Pending | 1/1 | Behavior needs Redwood EDA SandPiper; syntax verified by the TL-X.org SVGen compiler fork 8b0a745130a3; unofficial Icarus Verilog on adapted SVGen output check kept as reference only. |
 | #698 | [TLA](../examples/%23698%20TLA/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
-| #699 | [TMDL](../examples/%23699%20TMDL/README.md) | Yes | Pending | Pending | 1/1 | Power BI Desktop or Analysis Services not run; unofficial sidemantic 0.13.1 with DuckDB run kept as reference only. |
+| #699 | [TMDL](../examples/%23699%20TMDL/README.md) | Yes | Yes | Pending | 1/1 | Behavior needs Power BI Desktop or Analysis Services; syntax verified by Microsoft's Tabular Object Model 19.84.1; unofficial sidemantic 0.13.1 with DuckDB run kept as reference only. |
 | #700 | [TOML](../examples/%23700%20TOML/README.md) | Yes | Yes | Yes | 2/2 | Evidence recorded |
 | #701 | [TSPLIB data](../examples/%23701%20TSPLIB%20data/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
-| #702 | [TSQL](../examples/%23702%20TSQL/README.md) | Yes | Pending | Pending | 1/1 | Microsoft SQL Server not run; unofficial AlaSQL 4.23.1 run kept as reference only. |
+| #702 | [TSQL](../examples/%23702%20TSQL/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
 | #703 | [TSV](../examples/%23703%20TSV/README.md) | Yes | Yes | Yes | 2/2 | Evidence recorded |
 | #704 | [TSX](../examples/%23704%20TSX/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
 | #705 | [TXL](../examples/%23705%20TXL/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
@@ -776,7 +776,7 @@ This table reports the main sample's status. Variant states are tracked separate
 | #770 | [Whiley](../examples/%23770%20Whiley/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
 | #771 | [Wikitext](../examples/%23771%20Wikitext/README.md) | Yes | Yes | Yes | 3/3 | Evidence recorded |
 | #772 | [Win32 Message File](../examples/%23772%20Win32%20Message%20File/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
-| #773 | [Windows Registry Entries](../examples/%23773%20Windows%20Registry%20Entries/README.md) | Yes | Pending | Pending | 1/1 | Windows Registry Editor or reg.exe not run; unofficial reged from chntpw run kept as reference only. |
+| #773 | [Windows Registry Entries](../examples/%23773%20Windows%20Registry%20Entries/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
 | #774 | [Witcher Script](../examples/%23774%20Witcher%20Script/README.md) | Yes | Pending | Pending | 1/1 | The Witcher 3 script compiler (game or REDkit) not run; unofficial a tree-sitter WitcherScript grammar with a probe run kept as reference only. |
 | #775 | [Wolfram Language](../examples/%23775%20Wolfram%20Language/README.md) | Yes | Pending | Pending | 9/10 | Wolfram Engine or Mathematica not run; unofficial Mathics3 10.0.1 run kept as reference only. |
 | #776 | [Wollok](../examples/%23776%20Wollok/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
@@ -825,7 +825,7 @@ This table reports the main sample's status. Variant states are tracked separate
 | #819 | [jq](../examples/%23819%20jq/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
 | #820 | [kvlang](../examples/%23820%20kvlang/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
 | #821 | [mIRC Script](../examples/%23821%20mIRC%20Script/README.md) | Yes | Pending | Pending | 1/1 | mIRC not run; unofficial Mirage 0.1.1 run kept as reference only. |
-| #822 | [mcfunction](../examples/%23822%20mcfunction/README.md) | Yes | Pending | Pending | 1/1 | Minecraft: Java Edition not run; unofficial MCFunction Interpreter 0.1.0 run kept as reference only. |
+| #822 | [mcfunction](../examples/%23822%20mcfunction/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
 | #823 | [mdsvex](../examples/%23823%20mdsvex/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
 | #824 | [mupad](../examples/%23824%20mupad/README.md) | Yes | Pending | Pending | 1/1 | MuPAD (MATLAB Symbolic Math Toolbox) not run; unofficial Giac 1.9.0 in MuPAD mode run kept as reference only. |
 | #825 | [nanorc](../examples/%23825%20nanorc/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |

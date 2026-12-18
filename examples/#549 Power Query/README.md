@@ -1,10 +1,10 @@
 # #549 Power Query
 
-## Verification status
+## Verified on December 18, 2026 with Power Query in Excel
 
-Syntax and behavior: **pending**. Microsoft Power Query (Excel or Power BI Desktop), the official toolchain, has not run this sample. Since 2026-12-17 the corpus counts only a language's official or reference toolchain as verification. The pqtools 0.8.0 run recorded below used an independent, unofficial implementation, so it is kept as reference evidence and is not counted (reopened on 2026-12-18).
+Power Query in Microsoft 365 Excel 16.0.20625.20232 (mashup engine 2.160.1228.0) loaded the unchanged `hello.pq` as a workbook query. Refreshing it returned a one-row table whose value is Hello, World!. [Evidence](verification/native_20261218_excel_power_query.json).
 
-## Reference run on November 19, 2026 (unofficial, not counted)
+## Earlier run on November 19, 2026 (pqtools 0.8.0, unofficial, superseded)
 
 The compatible M interpreter evaluated the original let bindings and text concatenation, returning the exact greeting as the query result.
 
@@ -54,6 +54,6 @@ Verification of the main sample and each variant is recorded separately.
 
 | Extension | File / status |
 | --- | --- |
-| `.pq` | [hello.pq](hello.pq) created; verification pending (unofficial reference run only) |
+| `.pq` | [hello.pq](hello.pq) Syntax and behavior verified |
 
 </details>

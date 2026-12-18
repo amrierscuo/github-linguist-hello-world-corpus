@@ -1,6 +1,10 @@
 # #461 NWScript
 
-## Verified on November 19, 2026
+## Verification status
+
+Syntax: **verified** with the official NWScript compiler bundled with nwn.py 0.0.23 ([evidence](verification/native_20261119_wave756_main.json)). Behavior: **pending**: Neverwinter Nights: Enhanced Edition, the official runtime, has not run this sample. Since 2026-12-17 the corpus counts only a language's official or reference toolchain as verification. The behavior check recorded below used the nwn.py compatible NWScript VM, which is not the official runtime, so it is kept as reference evidence and is not counted (reopened on 2026-12-18).
+
+## Run on November 19, 2026 (syntax counted; behavior check unofficial, not counted)
 
 The bundled official compiler compiled the original NWScript. The compatible VM executed the resulting bytecode and dispatched the computed greeting to the registered PrintString host callback.
 
@@ -50,6 +54,6 @@ Verification of the main sample and each variant is recorded separately.
 
 | Extension | File / status |
 | --- | --- |
-| `.nss` | [hello.nss](hello.nss) Syntax and behavior verified |
+| `.nss` | [hello.nss](hello.nss) syntax verified; behavior pending (unofficial reference run only) |
 
 </details>

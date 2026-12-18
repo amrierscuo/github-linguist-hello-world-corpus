@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "ordinal": 652,
+  "language": "Scheme",
+  "timestamp_utc": "2026-12-18T13:02:00Z",
+  "platform": "Microsoft Windows 11 Home 10.0.26300 x64",
+  "scope": "Main sample hello.scm, syntax and behavior.",
+  "toolchain": "Chez Scheme Version 10.4.1 (Cisco Systems; R6RS)",
+  "toolchain_detail": {
+    "download_url": "https://github.com/cisco/ChezScheme/releases/download/v10.4.1/ChezScheme10.4.1.exe",
+    "download_sha256": "81c869b0f6a88dfeb37cc3c55198f816b7d08e5740900fef5e985f089476081d",
+    "install": "ChezScheme64.msi taken from the release bundle with 7-Zip and unpacked with msiexec /a; nothing was installed. scheme.exe 10.4.1 from bin\\a6nt."
+  },
+  "procedure": "scheme --script hello.scm",
+  "cases": [
+    {
+      "extension": ".scm",
+      "folder": ".",
+      "files": [
+        "hello.scm"
+      ],
+      "sha256": {
+        "hello.scm": "2a54560e9df7a03b83c14e96b7a1b3c481af8838439543f85d65cdd1a893b1c9"
+      },
+      "after": "",
+      "exit_code": 0,
+      "output_lines": [
+        "Hello, World!"
+      ],
+      "stdout_hex": "48656c6c6f2c20576f726c64210a",
+      "stderr": "",
+      "expected": "Hello, World! followed by a newline",
+      "match": true
+    }
+  ],
+  "cleanup": "The unpacked Chez Scheme folder was removed.",
+  "path_normalization": "Scratch paths are shown as <work> and the account name as <user>; nothing else was changed."
+}

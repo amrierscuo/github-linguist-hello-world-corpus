@@ -1,0 +1,72 @@
+{
+  "schema_version": 1,
+  "ordinal": 702,
+  "language": "TSQL",
+  "timestamp_utc": "2026-12-18T13:07:20Z",
+  "platform": "Microsoft Windows 11 Home 10.0.26300 x64, standard user session",
+  "scope": "Main sample hello.sql, syntax and behavior.",
+  "toolchain": "Microsoft SQL Server 2022 LocalDB 16.0.1000.6 (Express Edition (64-bit) engine)",
+  "toolchain_detail": {
+    "package_url": "https://download.microsoft.com/download/3/8/d/38de7036-2433-4207-8eae-06e247e17b25/SqlLocalDB.msi",
+    "package_sha256": "224d483992ef60368dac70cea174dcfaf43a3ca06ada331c67dc6119a26490f6",
+    "package_signature": "Authenticode valid, Microsoft Corporation",
+    "install": "msiexec /i SqlLocalDB.msi /qn /norestart IACCEPTSQLLOCALDBLICENSETERMS=YES in an elevated session, exit 0",
+    "sqllocaldb": "2022.0160.1000.06 ((SQL22_RTM).221008-0913)",
+    "localdb_versions": "Microsoft SQL Server 2022 (16.0.1000.6)",
+    "server": {
+      "product_version": "16.0.1000.6",
+      "edition": "Express Edition (64-bit)",
+      "engine_edition": 4
+    }
+  },
+  "procedure": "SqlLocalDB create CorpusHello -s; the unchanged hello.sql sent as one batch through System.Data.SqlClient (.NET Framework 4.8, Windows PowerShell 5.1) to (localdb)\\CorpusHello; result columns and rows read back; SqlLocalDB stop CorpusHello -k and delete CorpusHello.",
+  "cases": [
+    {
+      "extension": ".sql",
+      "folder": ".",
+      "files": [
+        "hello.sql"
+      ],
+      "sha256": {
+        "hello.sql": "9da30f574affddf28ab079771eae8212c4cf9c99862ddf0fcdc40d72d0ded7b4"
+      },
+      "after": "",
+      "exit_code": 0,
+      "output_lines": [
+        "greeting (nvarchar)",
+        "Hello, World!"
+      ],
+      "expected": "One row, greeting = Hello, World!",
+      "match": true
+    }
+  ],
+  "commands": [
+    {
+      "command": "SqlLocalDB stop CorpusHello -k",
+      "exit_code": 0,
+      "output": "LocalDB instance \"CorpusHello\" stopped."
+    },
+    {
+      "command": "SqlLocalDB delete CorpusHello",
+      "exit_code": 0,
+      "output": "LocalDB instance \"CorpusHello\" deleted."
+    },
+    {
+      "command": "SqlLocalDB create CorpusHello -s",
+      "exit_code": 0,
+      "output": "LocalDB instance \"CorpusHello\" created with version 16.0.1000.6.\r\n\r\nLocalDB instance \"CorpusHello\" started."
+    },
+    {
+      "command": "SqlLocalDB stop CorpusHello -k",
+      "exit_code": 0,
+      "output": "LocalDB instance \"CorpusHello\" stopped."
+    },
+    {
+      "command": "SqlLocalDB delete CorpusHello",
+      "exit_code": 0,
+      "output": "LocalDB instance \"CorpusHello\" deleted."
+    }
+  ],
+  "cleanup": "The CorpusHello instance was stopped and deleted and its folder removed.",
+  "path_normalization": "Scratch paths are shown as <work> and the account name as <user>; nothing else was changed."
+}

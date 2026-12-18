@@ -1,6 +1,10 @@
 # #019 ActionScript
 
-## Verified on November 18, 2026
+## Verification status
+
+Syntax: **verified** with Apache Flex 4.16.1 mxmlc ([evidence](verification/native_20261118_wave736_main.json)). Behavior: **pending**: Adobe Flash Player or the HARMAN AIR runtime, the official runtime, has not run this sample. Since 2026-12-17 the corpus counts only a language's official or reference toolchain as verification. The behavior check recorded below used Ruffle v0.7.1, which is not the official runtime, so it is kept as reference evidence and is not counted (reopened on 2026-12-18).
+
+## Run on November 18, 2026 (syntax counted; behavior check unofficial, not counted)
 
 Apache Flex compiled the original ActionScript 3 class. The compatible AVM rendered its original TextField in a private framebuffer at runtime and the captured stage displayed the exact Hello World text.
 
@@ -46,6 +50,6 @@ Verification of the main sample and each variant is recorded separately.
 
 | Extension | File / status |
 | --- | --- |
-| `.as` | [HelloWorld.as](HelloWorld.as) Syntax and behavior verified |
+| `.as` | [HelloWorld.as](HelloWorld.as) syntax verified; behavior pending (unofficial reference run only) |
 
 </details>

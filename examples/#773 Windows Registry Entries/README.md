@@ -1,10 +1,10 @@
 # #773 Windows Registry Entries
 
-## Verification status
+## Verified on December 18, 2026 with reg.exe
 
-Syntax and behavior: **pending**. Windows Registry Editor or reg.exe, the official toolchain, has not run this sample. Since 2026-12-17 the corpus counts only a language's official or reference toolchain as verification. The reged from chntpw run recorded below used an independent, unofficial implementation, so it is kept as reference evidence and is not counted (reopened on 2026-12-18).
+Windows reg.exe 10.0.26100.8457 imported the unchanged `hello.reg` into HKEY_CURRENT_USER; `reg query` returned `Message    REG_SZ    Hello, World!`, and the key was deleted afterwards. [Evidence](verification/native_20261218_reg_exe.json).
 
-## Reference run on November 18, 2026 (unofficial, not counted)
+## Earlier run on November 18, 2026 (reged from chntpw, unofficial, superseded)
 
 The Windows-compatible reged consumer imported the unchanged file into a disposable binary hive, then exported its persisted key with the exact string value. The host registry was outside the fixture.
 
@@ -62,6 +62,6 @@ Verification of the main sample and each variant is recorded separately.
 
 | Extension | File / status |
 | --- | --- |
-| `.reg` | [hello.reg](hello.reg) created; verification pending (unofficial reference run only) |
+| `.reg` | [hello.reg](hello.reg) Syntax and behavior verified |
 
 </details>

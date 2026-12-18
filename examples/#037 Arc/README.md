@@ -1,5 +1,16 @@
 # #037 Arc
 
+## Verified on December 18, 2026 with Arc 3.2
+
+The original Arc 3.2 (`arc3.2.tar` from arclanguage.org) on Racket 9.3 loaded the unchanged `hello.arc`. It printed exactly Hello, World! and a newline, both through a loader that repeats the start of `as.scm` and through the shipped REPL. [Evidence](verification/native_20261218_arc32.json).
+
+## Earlier run on October 8, 2026 (Anarki on Racket 8.18, unofficial, superseded)
+
+Anarki stable (commit 8421605f, a community fork of Arc 3.2) on Racket 8.18 loaded the file with `racket -f as.scm hello.arc`. [Evidence](verification/result.json).
+
+<details>
+<summary>Earlier instructions and evidence</summary>
+
 Stampare esattamente Hello, World! seguito da newline con prn in Arc.
 
 ## File
@@ -55,4 +66,6 @@ Verification of the main sample and each variant is recorded separately.
 
 | Extension | File / status |
 | --- | --- |
-| `.arc` | [hello.arc](hello.arc) verified |
+| `.arc` | [hello.arc](hello.arc) Syntax and behavior verified |
+
+</details>

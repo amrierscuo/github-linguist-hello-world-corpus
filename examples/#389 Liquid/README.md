@@ -1,10 +1,17 @@
 # #389 Liquid
 
+## Verified on December 18, 2026 with Shopify Liquid 5.14.1
+
+Shopify's Liquid 5.14.1 Ruby gem on Ruby 4.0.10 parsed the unchanged `hello.liquid` in strict mode. It rendered `Hello, World!` for `name` World and for no `name`, and `Hello, &lt;World&gt;!` for `<World>`. [Evidence](verification/native_20261218_liquid_ruby.json).
+
+## Earlier run on October 8, 2026 (LiquidJS 10.30.0, unofficial, superseded)
+
+LiquidJS 10.30.0 on Node 22.20.0 parsed and rendered the same three cases. [Evidence](verification/result.json).
+
+<details>
+<summary>Earlier instructions and evidence</summary>
+
 Interpret a Liquid template with default, interpolation and HTML escaping.
-
-## Verification status
-
-Syntax and behavior: **pending**. Shopify's Liquid reference implementation (Ruby gem), the official toolchain, has not run this sample. Since 2026-12-17 the corpus counts only a language's official or reference toolchain as verification. The LiquidJS 10.30.0 run recorded below used an independent, unofficial implementation, so it is kept as reference evidence and is not counted (reopened on 2026-12-18).
 
 ## Toolchain
 
@@ -39,4 +46,6 @@ Verification of the main sample and each variant is recorded separately.
 
 | Extension | File / status |
 | --- | --- |
-| `.liquid` | [hello.liquid](hello.liquid) created; verification pending (unofficial reference run only) |
+| `.liquid` | [hello.liquid](hello.liquid) Syntax and behavior verified |
+
+</details>

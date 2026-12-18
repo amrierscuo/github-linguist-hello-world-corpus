@@ -1,6 +1,10 @@
 # #460 NSIS
 
-## Verified on November 19, 2026
+## Verified on December 18, 2026 with NSIS 3.11
+
+makensis 3.11 compiled the unchanged `hello.nsi`. The installer it produced, run on Windows 11, showed a message box with the text Hello, World! and an OK button, and quit after OK. [Evidence](verification/native_20261218_nsis311.json), [screenshot](verification/native_20261218_nsis_msgbox.png).
+
+## Earlier run on November 19, 2026 (makensis 3.09 build with a 7-Zip decompile, superseded)
 
 The released compiler built the unchanged installer script. The independently decoded VM section has the message instruction with its exact string and MB_OK flag followed by Quit. Scope is generated installer behavior at the instruction level.
 

@@ -1,6 +1,10 @@
 # #314 Inno Setup
 
-## Verified on November 19, 2026
+## Verification status
+
+Syntax: **verified** with Inno Setup 6.2.2 ISCC ([evidence](verification/native_20261119_wave800_main.json)). Behavior: **pending**: the compiled setup run on Windows, the official runtime, has not run this sample. Since 2026-12-17 the corpus counts only a language's official or reference toolchain as verification. The behavior check recorded below used the Binary Refinery IFPS decoder, which is not the official runtime, so it is kept as reference evidence and is not counted (reopened on 2026-12-18).
+
+## Run on November 19, 2026 (syntax counted; behavior check unofficial, not counted)
 
 The official compiler accepted the exact source. The independent decoder read the genuine compiled InitializeWizard bytecode and resolved the greeting argument and MsgBox call.
 

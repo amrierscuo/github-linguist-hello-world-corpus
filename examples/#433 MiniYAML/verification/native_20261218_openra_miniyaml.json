@@ -1,0 +1,55 @@
+{
+  "schema_version": 1,
+  "ordinal": 433,
+  "language": "MiniYAML",
+  "timestamp_utc": "2026-12-18T13:09:48Z",
+  "platform": "Microsoft Windows 11 Home 10.0.26300 x64, PowerShell 7.7.1 (portable) on .NET 11.0.1",
+  "scope": "Main sample hello.yaml, syntax and behavior (the node tree that OpenRA builds).",
+  "toolchain": "OpenRA release-20250330 (OpenRA.Game.dll, OpenRA.MiniYaml.FromFile)",
+  "toolchain_detail": {
+    "package_url": "https://github.com/OpenRA/OpenRA/releases/download/release-20250330/OpenRA-release-20250330-x64-winportable.zip",
+    "package": "OpenRA-release-20250330-x64-winportable.zip (github.com/OpenRA/OpenRA releases)",
+    "package_sha256": "880d46098dbdafaabf26a1c2411f23d60abe0a5c78f5b9eaf23c1e45ce6cb6fc",
+    "openra_game_dll_sha256": "c6c671b18dab411e02a2c0bbf47ac4cae0838d5c08a17fb09c9febcefc0724b5",
+    "openra_game_assembly": "OpenRA.Game, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null",
+    "openra_game_informational_version": "release-20250330+b4f3d8ae02b6bd6f4a3a5441e6d0daf7c5073787",
+    "version_file": "release-20250330",
+    "host": "PowerShell 7.7.1 portable (https://github.com/PowerShell/PowerShell/releases/download/v7.7.1/PowerShell-7.7.1-win-x64.zip, sha256 8f4c3878c8da9a5a599c23294fd585ab3c4269a4ec140cf18b7904cdca132a48)"
+  },
+  "procedure": "Load OpenRA.Game.dll from the unpacked release and call OpenRA.MiniYaml.FromFile(String path, Boolean discardCommentsAndWhitespace, HashSet`1 stringPool) on hello.yaml with the default optional arguments; walk the returned nodes.",
+  "cases": [
+    {
+      "extension": ".yaml",
+      "folder": ".",
+      "files": [
+        "hello.yaml"
+      ],
+      "sha256": {
+        "hello.yaml": "a02b7e15969b17e696b80411283911ddc48042f60463ac8024881b8df9d586aa"
+      },
+      "after": "",
+      "exit_code": 0,
+      "output_lines": [
+        "Greeting",
+        "  Text: Hello, World!"
+      ],
+      "expected": "One node Greeting with a child Text equal to Hello, World!",
+      "match": true
+    }
+  ],
+  "parsed": [
+    {
+      "key": "Greeting",
+      "value": null,
+      "children": [
+        {
+          "key": "Text",
+          "value": "Hello, World!",
+          "children": []
+        }
+      ]
+    }
+  ],
+  "cleanup": "The unpacked OpenRA and PowerShell folders were removed.",
+  "path_normalization": "Scratch paths are shown as <work> and the account name as <user>; nothing else was changed."
+}

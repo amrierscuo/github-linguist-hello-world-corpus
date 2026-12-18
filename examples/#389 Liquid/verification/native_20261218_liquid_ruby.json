@@ -1,0 +1,73 @@
+{
+  "schema_version": 1,
+  "ordinal": 389,
+  "language": "Liquid",
+  "timestamp_utc": "2026-12-18T13:11:00Z",
+  "platform": "Microsoft Windows 11 Home 10.0.26300 x64",
+  "scope": "Main sample hello.liquid, syntax and behavior (the three renders of the earlier LiquidJS check).",
+  "toolchain": "Shopify Liquid 5.14.1 (liquid gem) on ruby 4.0.10 (2026-11-19 revision a704b7cd95) +PRISM [x64-mingw-ucrt]",
+  "toolchain_detail": {
+    "ruby_installer_url": "https://github.com/oneclick/rubyinstaller2/releases/download/RubyInstaller-4.0.10-1/rubyinstaller-4.0.10-1-x64.exe",
+    "ruby_installer_sha256": "c32cc62e2d2e28d386393c709c5c2903afbb6b8e9ac4cba94acceafa2b25bdf8",
+    "ruby_installer_signature": "Authenticode valid, Open Source Developer Lars Kanis",
+    "install": "RubyInstaller run per-user into a scratch folder (/VERYSILENT /CURRENTUSER); gem install liquid --no-document into a scratch GEM_HOME, using the bigdecimal 4.0.1 bundled with Ruby",
+    "liquid_gem": "liquid-5.14.1.gem from rubygems.org, sha256 b75119f149a67a667593587119cd6ec19926a198ef714bd49d859768d505d42c"
+  },
+  "procedure": "ruby liquid_check.rb hello.liquid (harness below): Liquid::Template.parse(source, error_mode: :strict), then render with {name: World}, {name: <World>} and no variables.",
+  "harness": {
+    "liquid_check.rb": "# Renders the unchanged hello.liquid with Shopify's Liquid gem (reference implementation).\nrequire 'json'\nrequire 'digest'\nrequire 'liquid'\npath = ARGV.fetch(0)\nsrc = File.binread(path).force_encoding('UTF-8')\ntemplate = Liquid::Template.parse(src, error_mode: :strict)\ncases = [\n  { 'assigns' => { 'name' => 'World' }, 'expected' => \"Hello, World!\\n\" },\n  { 'assigns' => { 'name' => '<World>' }, 'expected' => \"Hello, &lt;World&gt;!\\n\" },\n  { 'assigns' => {}, 'expected' => \"Hello, World!\\n\" },\n]\nresults = cases.map do |c|\n  out = template.render(c['assigns'])\n  { 'assigns' => c['assigns'], 'output' => out, 'output_hex' => out.unpack1('H*'), 'expected' => c['expected'],\n    'match' => out == c['expected'], 'errors' => template.errors.map(&:to_s) }\nend\nputs JSON.pretty_generate({\n  'ruby' => RUBY_DESCRIPTION, 'liquid_version' => Liquid::VERSION,\n  'liquid_gem_path' => Gem.loaded_specs['liquid'].full_gem_path.sub(Dir.pwd, '.'),\n  'parse' => 'Liquid::Template.parse(source, error_mode: :strict)',\n  'sample_sha256' => Digest::SHA256.hexdigest(File.binread(path)),\n  'cases' => results, 'match' => results.all? { |r| r['match'] }\n})\n"
+  },
+  "cases": [
+    {
+      "extension": ".liquid",
+      "folder": ".",
+      "files": [
+        "hello.liquid"
+      ],
+      "sha256": {
+        "hello.liquid": "b58bc8ce93c3b6735329ce25e00313948ecebe2afa248f96d55b219cbfca83c0"
+      },
+      "after": "",
+      "exit_code": 0,
+      "output_lines": [
+        "Hello, World!",
+        "Hello, &lt;World&gt;!",
+        "Hello, World!"
+      ],
+      "expected": "Hello, World! for name World and for no name; Hello, &lt;World&gt;! for name <World>",
+      "match": true
+    }
+  ],
+  "renders": [
+    {
+      "assigns": {
+        "name": "World"
+      },
+      "output": "Hello, World!\n",
+      "output_hex": "48656c6c6f2c20576f726c64210a",
+      "expected": "Hello, World!\n",
+      "match": true,
+      "errors": []
+    },
+    {
+      "assigns": {
+        "name": "<World>"
+      },
+      "output": "Hello, &lt;World&gt;!\n",
+      "output_hex": "48656c6c6f2c20266c743b576f726c642667743b210a",
+      "expected": "Hello, &lt;World&gt;!\n",
+      "match": true,
+      "errors": []
+    },
+    {
+      "assigns": {},
+      "output": "Hello, World!\n",
+      "output_hex": "48656c6c6f2c20576f726c64210a",
+      "expected": "Hello, World!\n",
+      "match": true,
+      "errors": []
+    }
+  ],
+  "cleanup": "Ruby was uninstalled with its uninstaller (exit 0, PATH entry removed); the gem folder was deleted.",
+  "path_normalization": "Scratch paths are shown as <work> and the account name as <user>; nothing else was changed."
+}

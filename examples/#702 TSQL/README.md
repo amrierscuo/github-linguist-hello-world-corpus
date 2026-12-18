@@ -1,10 +1,10 @@
 # #702 TSQL
 
-## Verification status
+## Verified on December 18, 2026 with Microsoft SQL Server 2022 LocalDB
 
-Syntax and behavior: **pending**. Microsoft SQL Server, the official toolchain, has not run this sample. Since 2026-12-17 the corpus counts only a language's official or reference toolchain as verification. The AlaSQL 4.23.1 run recorded below used an independent, unofficial implementation, so it is kept as reference evidence and is not counted (reopened on 2026-12-18).
+Microsoft SQL Server 2022 LocalDB 16.0.1000.6 (Express Edition engine) ran the unchanged `hello.sql` as one batch in a new instance and returned one row: column `greeting` (nvarchar) = Hello, World!. [Evidence](verification/native_20261218_sqlserver_localdb.json).
 
-## Reference run on November 18, 2026 (unofficial, not counted)
+## Earlier run on November 18, 2026 (AlaSQL 4.23.1, unofficial, superseded)
 
 The standalone compatible SQL engine ran the original T-SQL declaration and expression against an empty local context and returned one exact greeting.
 
@@ -53,6 +53,6 @@ Verification of the main sample and each variant is recorded separately.
 
 | Extension | File / status |
 | --- | --- |
-| `.sql` | [hello.sql](hello.sql) created; verification pending (unofficial reference run only) |
+| `.sql` | [hello.sql](hello.sql) Syntax and behavior verified |
 
 </details>

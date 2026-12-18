@@ -1,6 +1,10 @@
 # #385 Limbo
 
-## Verified on November 19, 2026
+## Verification status
+
+Syntax and behavior: **pending**. Inferno (Vita Nuova) limbo and emu, the official toolchain, has not run this sample. Since 2026-12-17 the corpus counts only a language's official or reference toolchain as verification. The Infernode Limbo compiler and Dis VM run recorded below used an independent, unofficial implementation, so it is kept as reference evidence and is not counted (reopened on 2026-12-18).
+
+## Reference run on November 19, 2026 (unofficial, not counted)
 
 The compatible native Limbo compiler compiled the original module and the real Dis emulator invoked its init function, emitting the exact greeting.
 

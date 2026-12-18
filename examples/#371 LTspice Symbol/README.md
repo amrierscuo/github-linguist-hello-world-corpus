@@ -1,10 +1,10 @@
 # #371 LTspice Symbol
 
-## Verification status
+## Verified on December 18, 2026 with LTspice 26.2.1
 
-Syntax and behavior: **pending**. LTspice, the official toolchain, has not run this sample. Since 2026-12-17 the corpus counts only a language's official or reference toolchain as verification. The spicelib 1.6.4 run recorded below used an independent, unofficial implementation, so it is kept as reference evidence and is not counted (reopened on 2026-12-18).
+LTspice 26.2.1 netlisted a schematic that places the unchanged `hello.asy` (`XX1 in out Hello, World! ;pnba A)B`) and opened the symbol itself, drawing its rectangle, pins A and B and the visible value Hello, World!. [Evidence](verification/native_20261218_ltspice.json), [screenshot](verification/native_20261218_ltspice_symbol.png).
 
-## Reference run on November 18, 2026 (unofficial, not counted)
+## Earlier run on November 18, 2026 (spicelib 1.6.4, unofficial, superseded)
 
 The compatible LTspice symbol reader loaded the original asset and verified the two pins and the exact Value attribute.
 
@@ -54,6 +54,6 @@ Verification of the main sample and each variant is recorded separately.
 
 | Extension | File / status |
 | --- | --- |
-| `.asy` | [hello.asy](hello.asy) created; verification pending (unofficial reference run only) |
+| `.asy` | [hello.asy](hello.asy) Syntax and behavior verified |
 
 </details>

@@ -2,7 +2,7 @@
 
 ## Verification status
 
-Syntax and behavior: **pending**. Power BI Desktop or Analysis Services, the official toolchain, has not run this sample. Since 2026-12-17 the corpus counts only a language's official or reference toolchain as verification. The sidemantic 0.13.1 with DuckDB run recorded below used an independent, unofficial implementation, so it is kept as reference evidence and is not counted (reopened on 2026-12-18).
+Syntax: **verified** on December 18, 2026 with Microsoft's Tabular Object Model 19.84.1: `TmdlSerializer.DeserializeModelFromFolder` loaded the unchanged `model.tmdl` and `tables/Greeting.tmdl`, and `Model.Validate()` reported no errors ([evidence](verification/native_20261218_tom_tmdl.json)). Behavior: **pending**: Power BI Desktop or Analysis Services, the official toolchain, has not evaluated the measure. Since 2026-12-17 the corpus counts only a language's official or reference toolchain as verification. The sidemantic 0.13.1 with DuckDB run recorded below used an independent, unofficial implementation, so it is kept as reference evidence and is not counted.
 
 ## Reference run on November 19, 2026 (unofficial, not counted)
 
@@ -61,6 +61,6 @@ Verification of the main sample and each variant is recorded separately.
 
 | Extension | File / status |
 | --- | --- |
-| `.tmdl` | [model.tmdl](model.tmdl), [Greeting.tmdl](tables/Greeting.tmdl) created; verification pending (unofficial reference run only) |
+| `.tmdl` | [model.tmdl](model.tmdl), [Greeting.tmdl](tables/Greeting.tmdl) syntax verified; behavior pending (unofficial reference run only) |
 
 </details>

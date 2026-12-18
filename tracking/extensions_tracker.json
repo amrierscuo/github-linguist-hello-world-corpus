@@ -922,7 +922,7 @@
       "creation_status": "existing",
       "artifact_created": true,
       "syntax_verified": true,
-      "semantic_verified": true,
+      "semantic_verified": false,
       "verification_log": "examples/#019 ActionScript/verification/native_20261118_wave736_main.json",
       "verified_artifact_sha256": {
         "examples/#019 ActionScript/HelloWorld.as": "5ee7486b64f63e5163cbaba9a2f7eb9518b5df89231d9904bbf41f2854490729"
@@ -936,8 +936,10 @@
         "https://flex.apache.org/doc/flex/using/flx_mxml_mx.html",
         "https://help.adobe.com/en_US/FlashPlatform/reference/actionscript/3/flash/text/TextField.html"
       ],
-      "blockers": [],
-      "notes": "Apache Flex compiled the original ActionScript 3 class. The compatible AVM rendered its original TextField in a private framebuffer at runtime and the captured stage displayed the exact Hello World text."
+      "blockers": [
+        "Adobe Flash Player or the HARMAN AIR runtime not run for behavior; only an unofficial Ruffle v0.7.1 check is recorded."
+      ],
+      "notes": "Syntax verified by Apache Flex 4.16.1 mxmlc. Behavior pending: only an unofficial Ruffle v0.7.1 check is recorded; it is reference evidence, not verification."
     },
     {
       "language_ordinal": 20,
@@ -1714,14 +1716,14 @@
       "artifact_created": true,
       "syntax_verified": true,
       "semantic_verified": true,
-      "verification_log": "examples/#037 Arc/verification/result.json",
+      "verification_log": "examples/#037 Arc/verification/native_20261218_arc32.json",
       "verified_artifact_sha256": {
         "examples/#037 Arc/hello.arc": "2444cd792d805a644246826e42c06553f0ce76602ad7bc098b7c2deb56228c1f"
       },
       "based_on": null,
       "documentation": "examples/#037 Arc/README.md",
       "supporting_files": [],
-      "validation_command": "racket -f <anarki>/as.scm hello.arc",
+      "validation_command": "racket -f as.scm in the arc3.2 folder, then (load \"hello.arc\") at the arc> prompt",
       "expected_result": "Exit 0; stdout esattamente Hello, World! seguito da newline; stderr vuoto.",
       "sources": [
         "https://arclanguage.github.io/",
@@ -1729,7 +1731,7 @@
         "https://github.com/arclanguage/anarki/blob/8421605f4a75a0f7fc9a0bed83a87affa1137fab/arc.arc"
       ],
       "blockers": [],
-      "notes": "Esecuzione reale con Anarki stable su Racket; carica e valuta la sorgente Arc, nessuna emulazione del linguaggio in Python."
+      "notes": "Arc 3.2 (arc3.2.tar from arclanguage.org) on Racket 9.3 [cs]: the original arc3.2 on Racket 9.3 loaded the unchanged hello.arc and printed exactly Hello, World! and a newline, through a loader that repeats the start of as.scm and through the shipped REPL."
     },
     {
       "language_ordinal": 38,
@@ -3519,7 +3521,7 @@
       "creation_status": "existing",
       "artifact_created": true,
       "syntax_verified": true,
-      "semantic_verified": true,
+      "semantic_verified": false,
       "verification_log": "examples/#078 BrighterScript/verification/toolchain.json",
       "verified_artifact_sha256": {
         "examples/#078 BrighterScript/source/main.bs": "d612e73e45a83c5ae1b2bc7b04032e62d0a7b046fdf030107eb6ebf8afba3efb"
@@ -3534,8 +3536,10 @@
         "https://github.com/rokucommunity/brighterscript/blob/master/docs/bsconfig.md",
         "https://github.com/sjbarag/brs"
       ],
-      "blockers": [],
-      "notes": "Corpus.greeting restituisce la stringa; main la stampa. bsconfig.json configura lo staging locale e disabilita la creazione di un pacchetto. La semantica è stata verificata con brs fuori da un dispositivo Roku."
+      "blockers": [
+        "a Roku device not run for behavior; only an unofficial brs 0.45.0 check is recorded."
+      ],
+      "notes": "Syntax verified by BrighterScript 0.73.5 (bsc). Behavior pending: only an unofficial brs 0.45.0 check is recorded; it is reference evidence, not verification."
     },
     {
       "language_ordinal": 79,
@@ -6041,12 +6045,10 @@
       ],
       "creation_status": "existing",
       "artifact_created": true,
-      "syntax_verified": true,
-      "semantic_verified": true,
+      "syntax_verified": false,
+      "semantic_verified": false,
       "verification_log": "examples/#121 Classic ASP/verification/native_20261118_wave736_main.json",
-      "verified_artifact_sha256": {
-        "examples/#121 Classic ASP/hello.asp": "dc4ec2177dbe4f87dc304c3c9f1c160c8f5b8ce1e41e80ee3ce7d92dbbdf1d5f"
-      },
+      "verified_artifact_sha256": {},
       "based_on": null,
       "documentation": "examples/#121 Classic ASP/README.md",
       "supporting_files": [],
@@ -6057,8 +6059,10 @@
         "https://learn.microsoft.com/en-us/previous-versions/iis/6.0-sdk/ms525585(v=vs.90)",
         "https://learn.microsoft.com/en-us/iis/configuration/system.webserver/asp/"
       ],
-      "blockers": [],
-      "notes": "The original embedded VBScript ran in the Microsoft script host using a standalone Classic ASP Response fixture. A private HTTP request returned status 200, the original content type and charset, and the exact greeting."
+      "blockers": [
+        "Microsoft IIS with Classic ASP not run. Only an unofficial Windows Script Host cscript.exe with a Response fixture run is recorded; it is reference evidence, not verification."
+      ],
+      "notes": "Pending: only an unofficial Windows Script Host cscript.exe with a Response fixture run is recorded; it is reference evidence, not verification."
     },
     {
       "language_ordinal": 122,
@@ -6811,24 +6815,24 @@
       ],
       "creation_status": "existing",
       "artifact_created": true,
-      "syntax_verified": false,
-      "semantic_verified": false,
-      "verification_log": "examples/#131 ColdFusion/verification/native_20261118_main.json",
-      "verified_artifact_sha256": {},
+      "syntax_verified": true,
+      "semantic_verified": true,
+      "verification_log": "examples/#131 ColdFusion/verification/native_20261218_adobe_coldfusion.json",
+      "verified_artifact_sha256": {
+        "examples/#131 ColdFusion/hello.cfm": "6f98ea9131bf6973615588aee654979c91e7fac3151e0d3fb64dbda924763fa4"
+      },
       "based_on": null,
       "documentation": "examples/#131 ColdFusion/README.md",
       "supporting_files": [],
-      "validation_command": "Server Lucee/Adobe ColdFusion locale: servire hello.cfm; curl http://localhost:<porta>/hello.cfm",
+      "validation_command": "box server start cfengine=adobe@2025 host=127.0.0.1, then GET /hello.cfm",
       "expected_result": "HTTP 200; risposta text/plain contenente Hello, World!, senza debug output.",
       "sources": [
         "https://docs.lucee.org/reference/tags/output.html",
         "https://docs.lucee.org/reference/tags/content.html",
         "https://docs.lucee.org/reference/tags/setting.html"
       ],
-      "blockers": [
-        "Adobe ColdFusion not run. Only an unofficial Lucee Express 6.2.9.4 run is recorded; it is reference evidence, not verification."
-      ],
-      "notes": "Pending: only an unofficial Lucee Express 6.2.9.4 run is recorded; it is reference evidence, not verification."
+      "blockers": [],
+      "notes": "Adobe ColdFusion 2025.0.15 (developer profile) via CommandBox 6.3.5: Adobe ColdFusion served the unchanged hello.cfm with HTTP 200, text/plain;charset=utf-8 and the body Hello, World! followed by one space."
     },
     {
       "language_ordinal": 131,
@@ -6868,24 +6872,24 @@
       ],
       "creation_status": "existing",
       "artifact_created": true,
-      "syntax_verified": false,
-      "semantic_verified": false,
-      "verification_log": "examples/#132 ColdFusion CFC/verification/native_20261118_main.json",
-      "verified_artifact_sha256": {},
+      "syntax_verified": true,
+      "semantic_verified": true,
+      "verification_log": "examples/#132 ColdFusion CFC/verification/native_20261218_adobe_coldfusion.json",
+      "verified_artifact_sha256": {
+        "examples/#132 ColdFusion CFC/Greeting.cfc": "57ad810f215e86995ae7917ff5d9d075f1ba8ca345db450684687d3fd858342e"
+      },
       "based_on": null,
       "documentation": "examples/#132 ColdFusion CFC/README.md",
       "supporting_files": [],
-      "validation_command": "Server Lucee/Adobe ColdFusion locale: servire check.cfm con Greeting.cfc nella stessa directory; curl http://localhost:<porta>/check.cfm",
+      "validation_command": "box server start cfengine=adobe@2025 host=127.0.0.1, then GET /check.cfm",
       "expected_result": "Componente caricato; hello() restituisce Hello, World!; hello(\"Reader\") restituisce Hello, Reader!; risposta HTTP con il saluto.",
       "sources": [
         "https://docs.lucee.org/reference/tags/component.html",
         "https://docs.lucee.org/reference/tags/function.html",
         "https://docs.lucee.org/guides/cookbooks/component.html"
       ],
-      "blockers": [
-        "Adobe ColdFusion not run. Only an unofficial Lucee Express 6.2.9.4 run is recorded; it is reference evidence, not verification."
-      ],
-      "notes": "Pending: only an unofficial Lucee Express 6.2.9.4 run is recorded; it is reference evidence, not verification."
+      "blockers": [],
+      "notes": "Adobe ColdFusion 2025.0.15 (developer profile) via CommandBox 6.3.5: Adobe ColdFusion served the unchanged check.cfm, which created Greeting.cfc, checked hello() = Hello, World! and hello(\"Reader\") = Hello, Reader!, and returned Hello, World! with HTTP 200."
     },
     {
       "language_ordinal": 133,
@@ -7162,12 +7166,10 @@
       ],
       "creation_status": "existing",
       "artifact_created": true,
-      "syntax_verified": true,
-      "semantic_verified": true,
+      "syntax_verified": false,
+      "semantic_verified": false,
       "verification_log": "examples/#135 Component Pascal/verification/native_20261118_wave736_main.json",
-      "verified_artifact_sha256": {
-        "examples/#135 Component Pascal/Hello.cp": "62422c43b8fbd5a25120b7629d67814ae414e89f1d2d327f2ae061d22a3e4fe7"
-      },
+      "verified_artifact_sha256": {},
       "based_on": null,
       "documentation": "examples/#135 Component Pascal/README.md",
       "supporting_files": [],
@@ -7178,8 +7180,10 @@
         "https://github.com/BlackBoxCenter/blackbox",
         "https://www.oberon.ch/pdf/CP-Lang.pdf"
       ],
-      "blockers": [],
-      "notes": "The compatible Component Pascal JVM compiler compiled the original module. Calling its exported Say procedure executed the original code, with a recorded headless StdLog adapter."
+      "blockers": [
+        "BlackBox Component Builder not run. Only an unofficial Gardens Point Component Pascal JVM v1.4.07 run is recorded; it is reference evidence, not verification."
+      ],
+      "notes": "Pending: only an unofficial Gardens Point Component Pascal JVM v1.4.07 run is recorded; it is reference evidence, not verification."
     },
     {
       "language_ordinal": 135,
@@ -12577,12 +12581,10 @@
       ],
       "creation_status": "existing",
       "artifact_created": true,
-      "syntax_verified": true,
-      "semantic_verified": true,
+      "syntax_verified": false,
+      "semantic_verified": false,
       "verification_log": "examples/#233 GSC/verification/native_20261119_wave800_main.json",
-      "verified_artifact_sha256": {
-        "examples/#233 GSC/hello.gsc": "5e9ac8a3cb1ea7b641fb0c97db83a8b3e931053546c93a702c7d1eed72aff3e2"
-      },
+      "verified_artifact_sha256": {},
       "based_on": null,
       "documentation": "examples/#233 GSC/README.md",
       "supporting_files": [],
@@ -12592,8 +12594,10 @@
         "https://github.com/xensik/gsc-tool",
         "https://github.com/xensik/gsc-tool/releases/tag/1.5.1"
       ],
-      "blockers": [],
-      "notes": "The community IW5 PC compiler compiled the unmodified source. Its disassembler exposed the emitted string computation and println call, whose operand reconstructs the exact greeting. Scope is the generated instruction sequence."
+      "blockers": [
+        "the Call of Duty engine's own GSC compiler and runtime not run. Only an unofficial xensik GSC Tool 1.5.1.359 run is recorded; it is reference evidence, not verification."
+      ],
+      "notes": "Pending: only an unofficial xensik GSC Tool 1.5.1.359 run is recorded; it is reference evidence, not verification."
     },
     {
       "language_ordinal": 233,
@@ -21067,23 +21071,23 @@
       ],
       "creation_status": "existing",
       "artifact_created": true,
-      "syntax_verified": false,
-      "semantic_verified": false,
-      "verification_log": "examples/#371 LTspice Symbol/verification/native_20261118_main.json",
-      "verified_artifact_sha256": {},
+      "syntax_verified": true,
+      "semantic_verified": true,
+      "verification_log": "examples/#371 LTspice Symbol/verification/native_20261218_ltspice.json",
+      "verified_artifact_sha256": {
+        "examples/#371 LTspice Symbol/hello.asy": "52d9e19383577a9c70bae0ec4c3b905ffcca6950288fcf47e5ffc64db59e7911"
+      },
       "based_on": null,
       "documentation": "examples/#371 LTspice Symbol/README.md",
       "supporting_files": [],
-      "validation_command": "Aprire hello.asy nell’editor simboli LTspice.",
+      "validation_command": "LTspice.exe -netlist fixture.asc (a schematic that places hello.asy), then open hello.asy in LTspice",
       "expected_result": "Rettangolo, due pin e attributo Value visibile: Hello, World!.",
       "sources": [
         "https://ez.analog.com/other-products/a/documents/DO22731/symbol-file-ad8611-asy-for-ltspice",
         "https://www.analog.com/en/resources/technical-articles/ltspice-how-to-import-third-party-models.html"
       ],
-      "blockers": [
-        "LTspice not run. Only an unofficial spicelib 1.6.4 run is recorded; it is reference evidence, not verification."
-      ],
-      "notes": "Pending: only an unofficial spicelib 1.6.4 run is recorded; it is reference evidence, not verification."
+      "blockers": [],
+      "notes": "LTspice 26.2.1 (Analog Devices): LTspice netlisted a schematic that places the unchanged hello.asy and drew the symbol with its rectangle, pins A and B and the visible value Hello, World!."
     },
     {
       "language_ordinal": 372,
@@ -21877,24 +21881,24 @@
       ],
       "creation_status": "existing",
       "artifact_created": true,
-      "syntax_verified": false,
-      "semantic_verified": false,
-      "verification_log": "examples/#389 Liquid/verification/result.json",
-      "verified_artifact_sha256": {},
+      "syntax_verified": true,
+      "semantic_verified": true,
+      "verification_log": "examples/#389 Liquid/verification/native_20261218_liquid_ruby.json",
+      "verified_artifact_sha256": {
+        "examples/#389 Liquid/hello.liquid": "b58bc8ce93c3b6735329ce25e00313948ecebe2afa248f96d55b219cbfca83c0"
+      },
       "based_on": null,
       "documentation": "examples/#389 Liquid/README.md",
       "supporting_files": [],
-      "validation_command": "npm install; node verify.cjs",
+      "validation_command": "ruby liquid_check.rb hello.liquid: Liquid::Template.parse in strict mode, then render with name World, name <World> and no variables",
       "expected_result": "World e nome assente danno Hello, World!; <World> viene escapato.",
       "sources": [
         "https://shopify.github.io/liquid/",
         "https://liquidjs.com/tutorials/intro-to-liquid.html",
         "https://github.com/harttle/liquidjs"
       ],
-      "blockers": [
-        "Shopify's Liquid reference implementation (Ruby gem) not run. Only an unofficial LiquidJS 10.30.0 run is recorded; it is reference evidence, not verification."
-      ],
-      "notes": "Pending: only an unofficial LiquidJS 10.30.0 run is recorded; it is reference evidence, not verification."
+      "blockers": [],
+      "notes": "Shopify Liquid 5.14.1 (Ruby gem) on Ruby 4.0.10: the Liquid 5.14.1 gem parsed the unchanged hello.liquid in strict mode and rendered Hello, World! for name World and for no name, and Hello, &lt;World&gt;! for <World>."
     },
     {
       "language_ordinal": 390,
@@ -24335,14 +24339,16 @@
       ],
       "creation_status": "existing",
       "artifact_created": true,
-      "syntax_verified": false,
-      "semantic_verified": false,
-      "verification_log": "examples/#433 MiniYAML/verification/native_20261118_wave736_main.json",
-      "verified_artifact_sha256": {},
+      "syntax_verified": true,
+      "semantic_verified": true,
+      "verification_log": "examples/#433 MiniYAML/verification/native_20261218_openra_miniyaml.json",
+      "verified_artifact_sha256": {
+        "examples/#433 MiniYAML/hello.yaml": "a02b7e15969b17e696b80411283911ddc48042f60463ac8024881b8df9d586aa"
+      },
       "based_on": null,
       "documentation": "examples/#433 MiniYAML/README.md",
       "supporting_files": [],
-      "validation_command": "Caricare hello.yaml con OpenRA.MiniYaml.FromFile e confrontare Greeting/Text.",
+      "validation_command": "OpenRA.MiniYaml.FromFile(\"hello.yaml\") from OpenRA.Game.dll (release-20250330), then read the returned nodes",
       "expected_result": "un nodo Greeting, figlio Text uguale a Hello, World!.",
       "sources": [
         {
@@ -24354,10 +24360,8 @@
           "url": "https://github.com/OpenRA/OpenRA/blob/bleed/OpenRA.Game/MiniYaml.cs"
         }
       ],
-      "blockers": [
-        "OpenRA's own MiniYaml loader not run. Only an unofficial cnc-formats 0.1.0-alpha.5 run is recorded; it is reference evidence, not verification."
-      ],
-      "notes": "Pending: only an unofficial cnc-formats 0.1.0-alpha.5 run is recorded; it is reference evidence, not verification."
+      "blockers": [],
+      "notes": "OpenRA release-20250330 MiniYaml loader (OpenRA.Game.dll): OpenRA.MiniYaml.FromFile parsed the unchanged hello.yaml into one node Greeting whose child Text holds Hello, World!."
     },
     {
       "language_ordinal": 433,
@@ -25508,7 +25512,7 @@
       "creation_status": "existing",
       "artifact_created": true,
       "syntax_verified": true,
-      "semantic_verified": true,
+      "semantic_verified": false,
       "verification_log": "examples/#461 NWScript/verification/native_20261119_wave756_main.json",
       "verified_artifact_sha256": {
         "examples/#461 NWScript/hello.nss": "086295e9f81e79fa0912cb84d648e5fd3471eedc49e75409ae5371b04814620f"
@@ -25522,8 +25526,10 @@
         "https://forums.beamdog.com/uploads/editor/w4/7kqf0pqj21mb.pdf",
         "https://nwn.beamdog.net/docs/"
       ],
-      "blockers": [],
-      "notes": "The bundled official compiler compiled the original NWScript. The compatible VM executed the resulting bytecode and dispatched the computed greeting to the registered PrintString host callback."
+      "blockers": [
+        "Neverwinter Nights: Enhanced Edition not run for behavior; only an unofficial the nwn.py compatible NWScript VM check is recorded."
+      ],
+      "notes": "Syntax verified by the official NWScript compiler bundled with nwn.py 0.0.23. Behavior pending: only an unofficial the nwn.py compatible NWScript VM check is recorded; it is reference evidence, not verification."
     },
     {
       "language_ordinal": 462,
@@ -26840,12 +26846,10 @@
       ],
       "creation_status": "existing",
       "artifact_created": true,
-      "syntax_verified": true,
-      "semantic_verified": true,
+      "syntax_verified": false,
+      "semantic_verified": false,
       "verification_log": "examples/#488 Oberon/verification/native_20261118_main.json",
-      "verified_artifact_sha256": {
-        "examples/#488 Oberon/Hello.ob2": "6be6c3a7730bf9fa521e006668aec53c97f6ab5a2ef4ea4e3004149e770619c6"
-      },
+      "verified_artifact_sha256": {},
       "based_on": null,
       "documentation": "examples/#488 Oberon/README.md",
       "supporting_files": [],
@@ -26854,8 +26858,10 @@
       "sources": [
         "https://www.inf.ethz.ch/personal/wirth/Oberon/Oberon07.Report.pdf"
       ],
-      "blockers": [],
-      "notes": "The native Oberon-2 translator compiled the original module and linked it with the genuine standard library. The executable printed the exact greeting."
+      "blockers": [
+        "an ETH Oberon system (Oberon-2 compiler) not run. Only an unofficial Vishap Oberon Compiler (voc) run is recorded; it is reference evidence, not verification."
+      ],
+      "notes": "Pending: only an unofficial Vishap Oberon Compiler (voc) run is recorded; it is reference evidence, not verification."
     },
     {
       "language_ordinal": 489,
@@ -30121,23 +30127,23 @@
       ],
       "creation_status": "existing",
       "artifact_created": true,
-      "syntax_verified": false,
-      "semantic_verified": false,
-      "verification_log": "examples/#549 Power Query/verification/native_20261119_wave756_main.json",
-      "verified_artifact_sha256": {},
+      "syntax_verified": true,
+      "semantic_verified": true,
+      "verification_log": "examples/#549 Power Query/verification/native_20261218_excel_power_query.json",
+      "verified_artifact_sha256": {
+        "examples/#549 Power Query/hello.pq": "541b3610166192a017e5688b65fed418c9c8b7748db8151d1809f8ea1f6b292d"
+      },
       "based_on": null,
       "documentation": "examples/#549 Power Query/README.md",
       "supporting_files": [],
-      "validation_command": "Caricare hello.pq in una query vuota PowerQuery e valutare.",
+      "validation_command": "Add hello.pq as a workbook query in Excel, load it to a worksheet table and refresh",
       "expected_result": "Risultato stringa Hello, World!.",
       "sources": [
         "https://learn.microsoft.com/en-us/powerquery-m/m-spec-introduction",
         "https://learn.microsoft.com/en-us/powerquery-m/m-spec-consolidated-grammar"
       ],
-      "blockers": [
-        "Microsoft Power Query (Excel or Power BI Desktop) not run. Only an unofficial pqtools 0.8.0 run is recorded; it is reference evidence, not verification."
-      ],
-      "notes": "Pending: only an unofficial pqtools 0.8.0 run is recorded; it is reference evidence, not verification."
+      "blockers": [],
+      "notes": "Power Query in Microsoft 365 Excel 16.0.20625.20232 (mashup engine 2.160.1228.0): Excel loaded the unchanged hello.pq as a workbook query, and refreshing it returned a one-row table whose value is Hello, World!."
     },
     {
       "language_ordinal": 550,
@@ -30639,7 +30645,7 @@
       "creation_status": "existing",
       "artifact_created": true,
       "syntax_verified": true,
-      "semantic_verified": true,
+      "semantic_verified": false,
       "verification_log": "examples/#560 Propeller Spin/verification/native_20261118_wave736_main.json",
       "verified_artifact_sha256": {
         "examples/#560 Propeller Spin/hello.spin": "512b56bd023e6d19eb2fee4aa5b31f19563f071e3fd87275fac9cb09c439b124"
@@ -30652,8 +30658,10 @@
       "sources": [
         "https://github.com/parallaxinc/OpenSpin"
       ],
-      "blockers": [],
-      "notes": "The official Spin translator compiled the unchanged source. Host execution of that emitted code dereferenced the returned address and read the exact thirteen-byte data block and NUL terminator."
+      "blockers": [
+        "a Parallax Propeller (P8X32A) chip not run for behavior; only an unofficial spin2cpp 7.8.0 and GNU C check is recorded."
+      ],
+      "notes": "Syntax verified by the original OpenSpin compiler. Behavior pending: only an unofficial spin2cpp 7.8.0 and GNU C check is recorded; it is reference evidence, not verification."
     },
     {
       "language_ordinal": 561,
@@ -37044,20 +37052,20 @@
       "artifact_created": true,
       "syntax_verified": true,
       "semantic_verified": true,
-      "verification_log": "examples/#652 Scheme/verification/result.json",
+      "verification_log": "examples/#652 Scheme/verification/native_20261218_chez_scheme.json",
       "verified_artifact_sha256": {
         "examples/#652 Scheme/hello.scm": "2a54560e9df7a03b83c14e96b7a1b3c481af8838439543f85d65cdd1a893b1c9"
       },
       "based_on": null,
       "documentation": "examples/#652 Scheme/README.md",
       "supporting_files": [],
-      "validation_command": "racket -I racket/base -f hello.scm",
+      "validation_command": "scheme --script hello.scm",
       "expected_result": "Hello, World!",
       "sources": [
         "https://docs.racket-lang.org/r5rs/"
       ],
       "blockers": [],
-      "notes": ""
+      "notes": "Chez Scheme 10.4.1: scheme --script hello.scm printed exactly Hello, World! and a newline, exit code 0."
     },
     {
       "language_ordinal": 652,
@@ -38030,7 +38038,7 @@
       "creation_status": "existing",
       "artifact_created": true,
       "syntax_verified": true,
-      "semantic_verified": true,
+      "semantic_verified": false,
       "verification_log": "examples/#669 Smali/verification/native_20261118_main.json",
       "verified_artifact_sha256": {
         "examples/#669 Smali/Hello.smali": "63dea45069051727869c30e5ef637fb1636507dc8f9305e580f433e27d9879b3"
@@ -38046,8 +38054,10 @@
           "url": "https://github.com/google/smali"
         }
       ],
-      "blockers": [],
-      "notes": "Smali compiled the unchanged input into DEX. dex2jar translated that DEX into executable JVM bytecode, and executing its main produced the greeting."
+      "blockers": [
+        "the Android Runtime (ART) not run for behavior; only an unofficial dex2jar 2.4 on a JVM check is recorded."
+      ],
+      "notes": "Syntax verified by smali 2.5.2. Behavior pending: only an unofficial dex2jar 2.4 on a JVM check is recorded; it is reference evidence, not verification."
     },
     {
       "language_ordinal": 670,
@@ -39235,7 +39245,7 @@
       "creation_status": "existing",
       "artifact_created": true,
       "syntax_verified": true,
-      "semantic_verified": true,
+      "semantic_verified": false,
       "verification_log": "examples/#697 TL-Verilog/verification/native_20261119_wave800_main.json",
       "verified_artifact_sha256": {
         "examples/#697 TL-Verilog/hello.tlv": "3db4db31c5753c70e763f41c4a8b109f44ad21e04818dd2c218b45c4882c120a"
@@ -39248,8 +39258,10 @@
       "sources": [
         "https://github.com/TL-X-org/tlv-comp"
       ],
-      "blockers": [],
-      "notes": "The upstream compiler lowered the 1a greeting design. The verification adapted its legacy net declaration for Icarus Verilog, which simulated the generated design and emitted the exact greeting."
+      "blockers": [
+        "Redwood EDA SandPiper not run for behavior; only an unofficial Icarus Verilog on adapted SVGen output check is recorded."
+      ],
+      "notes": "Syntax verified by the TL-X.org SVGen compiler fork 8b0a745130a3. Behavior pending: only an unofficial Icarus Verilog on adapted SVGen output check is recorded; it is reference evidence, not verification."
     },
     {
       "language_ordinal": 698,
@@ -39287,22 +39299,25 @@
       ],
       "creation_status": "existing",
       "artifact_created": true,
-      "syntax_verified": false,
+      "syntax_verified": true,
       "semantic_verified": false,
-      "verification_log": "examples/#699 TMDL/verification/native_20261119_wave800_main.json",
-      "verified_artifact_sha256": {},
+      "verification_log": "examples/#699 TMDL/verification/native_20261218_tom_tmdl.json",
+      "verified_artifact_sha256": {
+        "examples/#699 TMDL/model.tmdl": "b1f6a9eaad09f040b4c96dffe5a3022d46f259d9d795ae61907fc40c0976cd52",
+        "examples/#699 TMDL/tables/Greeting.tmdl": "b750d508632e88fb39103edf89025f6b090d5b16ce9b79f703d8bec1e1d042d1"
+      },
       "based_on": null,
       "documentation": "examples/#699 TMDL/README.md",
       "supporting_files": [],
-      "validation_command": "TmdlSerializer.DeserializeModelFromFolder(directory); in un motore tabulare compatibile valutare la misura Greeting[Hello].",
+      "validation_command": "Behavior: evaluate the Hello measure in Power BI Desktop or Analysis Services and confirm the expected result. Syntax: TmdlSerializer.DeserializeModelFromFolder(<sample folder>) and Model.Validate() with the Tabular Object Model 19.84.1.",
       "expected_result": "Hello, World! nel risultato conforme, secondo lÃ¢â‚¬â„¢ambito descritto.",
       "sources": [
         "https://learn.microsoft.com/en-us/analysis-services/tmdl/tmdl-overview?view=asallproducts-allversions"
       ],
       "blockers": [
-        "Power BI Desktop or Analysis Services not run. Only an unofficial sidemantic 0.13.1 with DuckDB run is recorded; it is reference evidence, not verification."
+        "Power BI Desktop or Analysis Services not run for behavior; only an unofficial sidemantic 0.13.1 with DuckDB run is recorded."
       ],
-      "notes": "Pending: only an unofficial sidemantic 0.13.1 with DuckDB run is recorded; it is reference evidence, not verification."
+      "notes": "Syntax verified by Microsoft's Tabular Object Model 19.84.1. Behavior pending: only an unofficial sidemantic 0.13.1 with DuckDB run is recorded; it is reference evidence, not verification."
     },
     {
       "language_ordinal": 700,
@@ -39393,22 +39408,22 @@
       ],
       "creation_status": "existing",
       "artifact_created": true,
-      "syntax_verified": false,
-      "semantic_verified": false,
-      "verification_log": "examples/#702 TSQL/verification/native_20261118_wave736_main.json",
-      "verified_artifact_sha256": {},
+      "syntax_verified": true,
+      "semantic_verified": true,
+      "verification_log": "examples/#702 TSQL/verification/native_20261218_sqlserver_localdb.json",
+      "verified_artifact_sha256": {
+        "examples/#702 TSQL/hello.sql": "9da30f574affddf28ab079771eae8212c4cf9c99862ddf0fcdc40d72d0ded7b4"
+      },
       "based_on": null,
       "documentation": "examples/#702 TSQL/README.md",
       "supporting_files": [],
-      "validation_command": "sqlcmd -i hello.sql",
+      "validation_command": "SqlLocalDB create CorpusHello -s; send hello.sql as one batch to (localdb)\\CorpusHello and read the result set; SqlLocalDB stop CorpusHello -k; SqlLocalDB delete CorpusHello",
       "expected_result": "Una riga, greeting = Hello, World!.",
       "sources": [
         "https://learn.microsoft.com/en-us/sql/t-sql/language-elements/string-operators-transact-sql?view=sql-server-2017"
       ],
-      "blockers": [
-        "Microsoft SQL Server not run. Only an unofficial AlaSQL 4.23.1 run is recorded; it is reference evidence, not verification."
-      ],
-      "notes": "Pending: only an unofficial AlaSQL 4.23.1 run is recorded; it is reference evidence, not verification."
+      "blockers": [],
+      "notes": "Microsoft SQL Server 2022 LocalDB 16.0.1000.6 (Express Edition engine) with System.Data.SqlClient: the unchanged hello.sql ran as one batch in a new instance and returned one row, greeting = Hello, World!."
     },
     {
       "language_ordinal": 703,
@@ -43040,23 +43055,23 @@
       ],
       "creation_status": "existing",
       "artifact_created": true,
-      "syntax_verified": false,
-      "semantic_verified": false,
-      "verification_log": "examples/#773 Windows Registry Entries/verification/native_20261118_wave736_main.json",
-      "verified_artifact_sha256": {},
+      "syntax_verified": true,
+      "semantic_verified": true,
+      "verification_log": "examples/#773 Windows Registry Entries/verification/native_20261218_reg_exe.json",
+      "verified_artifact_sha256": {
+        "examples/#773 Windows Registry Entries/hello.reg": "0fba7ab574c108af3a2f969a429a4162e50b0261fb2decc60c155ff7acd2bc5a"
+      },
       "based_on": null,
       "documentation": "examples/#773 Windows Registry Entries/README.md",
       "supporting_files": [],
-      "validation_command": "Solo in una VM Windows usa e getta: reg import hello.reg; reg query HKCU\\Software\\CorpusGreeting /v Message",
+      "validation_command": "reg import hello.reg; reg query HKCU\\Software\\CorpusGreeting /v Message; reg delete HKCU\\Software\\CorpusGreeting /f",
       "expected_result": "Importazione riuscita e valore Message uguale a Hello, World! nell’ambiente usa e getta.",
       "sources": [
         "https://support.microsoft.com/en-us/topic/how-to-add-modify-or-delete-registry-subkeys-and-values-by-using-a-reg-file-9c7f37cf-a5e9-e1cd-c4fa-2a26218a1a23",
         "https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/reg-import"
       ],
-      "blockers": [
-        "Windows Registry Editor or reg.exe not run. Only an unofficial reged from chntpw run is recorded; it is reference evidence, not verification."
-      ],
-      "notes": "Pending: only an unofficial reged from chntpw run is recorded; it is reference evidence, not verification."
+      "blockers": [],
+      "notes": "Windows reg.exe 10.0.26100.8457 (Windows 11 Home 10.0.26300): reg import of the unchanged hello.reg created HKCU\\Software\\CorpusGreeting, reg query returned Message REG_SZ Hello, World!, and the key was deleted afterwards."
     },
     {
       "language_ordinal": 774,
@@ -48565,23 +48580,23 @@
       ],
       "creation_status": "existing",
       "artifact_created": true,
-      "syntax_verified": false,
-      "semantic_verified": false,
-      "verification_log": "examples/#822 mcfunction/verification/native_20261119_wave756_main.json",
-      "verified_artifact_sha256": {},
+      "syntax_verified": true,
+      "semantic_verified": true,
+      "verification_log": "examples/#822 mcfunction/verification/native_20261218_minecraft_server.json",
+      "verified_artifact_sha256": {
+        "examples/#822 mcfunction/hello.mcfunction": "38121383b987bed553f6fa34e7516e40621ce2adc3dfa637c75bff7da6dd29d3"
+      },
       "based_on": null,
       "documentation": "examples/#822 mcfunction/README.md",
       "supporting_files": [],
-      "validation_command": "Inserire hello.mcfunction in un datapack compatibile; eseguire /function corpus:hello e /data get storage corpus:hello greeting.",
+      "validation_command": "Put hello.mcfunction in a data pack as corpus:hello; on the server console run function corpus:hello, then data get storage corpus:hello greeting",
       "expected_result": "Hello, World!",
       "sources": [
         "https://minecraft.wiki/w/Commands/data",
         "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21"
       ],
-      "blockers": [
-        "Minecraft: Java Edition not run. Only an unofficial MCFunction Interpreter 0.1.0 run is recorded; it is reference evidence, not verification."
-      ],
-      "notes": "Pending: only an unofficial MCFunction Interpreter 0.1.0 run is recorded; it is reference evidence, not verification."
+      "blockers": [],
+      "notes": "Minecraft: Java Edition 26.4.1 dedicated server on Microsoft OpenJDK 25: the server loaded the unchanged hello.mcfunction in a data pack, function corpus:hello ran, and data get storage corpus:hello greeting returned \"Hello, World!\"."
     },
     {
       "language_ordinal": 823,

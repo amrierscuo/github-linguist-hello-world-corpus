@@ -1,0 +1,69 @@
+{
+  "schema_version": 1,
+  "ordinal": 460,
+  "language": "NSIS",
+  "timestamp_utc": "2026-12-18T13:08:05Z",
+  "platform": "Microsoft Windows 11 Home 10.0.26300 x64, interactive desktop, standard user",
+  "scope": "Main sample hello.nsi: compiled with makensis and the produced installer run. The .nsh variant and its driver.nsi were not part of this run.",
+  "toolchain": "NSIS 3.11 (makensis v3.11 and the x86-unicode installer it builds)",
+  "toolchain_detail": {
+    "package_url": "https://sourceforge.net/projects/nsis/files/NSIS%203/3.11/nsis-3.11.zip/download",
+    "package": "nsis-3.11.zip (SourceForge, official NSIS release)",
+    "package_sha256": "c7d27f780ddb6cffb4730138cd1591e841f4b7edb155856901cdf5f214394fa1",
+    "makensis_sha256": "f497e92deb9f179f7b8f7553fcb3bd04f511bb2949e5e4a2aee80a10f7b20431"
+  },
+  "procedure": "makensis /V3 hello.nsi in a scratch copy of the sample (byte-identical); HelloInstaller.exe started without parameters; the message box owned by the installer process read through Win32 (class, title, control texts), captured to native_20261218_nsis_msgbox.png and closed with its OK button; the installer then quit by itself. NSIS reports exit code 2 for an installer that the script ends with Quit.",
+  "cases": [
+    {
+      "extension": ".nsi",
+      "folder": ".",
+      "files": [
+        "hello.nsi"
+      ],
+      "sha256": {
+        "hello.nsi": "53a05cc922d9656f5295e11711ff6daaf9b052f41fa51c956d05a83047fd7888"
+      },
+      "after": "",
+      "exit_code": 2,
+      "output_lines": [
+        "Corpus Greeting Setup",
+        "OK",
+        "Hello, World!"
+      ],
+      "expected": "A message box that says Hello, World! with an OK button; the installer ends after OK",
+      "match": true
+    }
+  ],
+  "compile": {
+    "command": "makensis /V3 hello.nsi",
+    "exit_code": 0,
+    "output": "MakeNSIS v3.11 - Copyright 1999-2025 Contributors\r\nSee the file COPYING for license details.\r\nCredits can be found in the Users Manual.\r\n\r\nProcessing config: <work>\\tools\\nsis\\nsis-3.11\\nsisconf.nsh\r\nProcessing script file: \"hello.nsi\" (ACP)\r\n\r\nProcessed 1 file, writing output (x86-unicode):\r\n\r\nOutput: \"<work>\\HelloInstaller.exe\"\r\nInstall: 1 page (64 bytes), 1 section (2072 bytes), 3 instructions (84 bytes), 24 strings (600 bytes), 1 language table (194 bytes).\r\n\r\nUsing zlib compression.\r\n\r\nEXE header size:               38400 / 39936 bytes\r\nInstall code:                    497 / 3406 bytes\r\nInstall data:                      0 / 0 bytes\r\nCRC (0xD596CDDE):                  4 / 4 bytes\r\n\r\nTotal size:                    38901 / 43346 bytes (89.7%)"
+  },
+  "installer_sha256": "c59104c83954c287c42f93f9cf33bccfdf4d5059bc2e540a06f2ab636f2feeb2",
+  "dialog": {
+    "title": "Corpus Greeting Setup",
+    "window_class": "#32770",
+    "owner_pid_is_installer": true,
+    "controls": [
+      {
+        "class": "Button",
+        "id": 2,
+        "text": "OK"
+      },
+      {
+        "class": "Static",
+        "id": 65535,
+        "text": "Hello, World!"
+      }
+    ]
+  },
+  "other_installer_windows": [
+    {
+      "class": "#32770",
+      "title": "Corpus Greeting Setup: Installing"
+    }
+  ],
+  "screenshot": "native_20261218_nsis_msgbox.png",
+  "cleanup": "The installer exited by itself; the scratch build folder was removed.",
+  "path_normalization": "Scratch paths are shown as <work> and the account name as <user>; nothing else was changed."
+}

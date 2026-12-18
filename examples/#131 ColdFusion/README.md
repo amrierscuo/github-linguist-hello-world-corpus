@@ -1,10 +1,10 @@
 # #131 ColdFusion
 
-## Verification status
+## Verified on December 18, 2026 with Adobe ColdFusion 2025
 
-Syntax and behavior: **pending**. Adobe ColdFusion, the official toolchain, has not run this sample. Since 2026-12-17 the corpus counts only a language's official or reference toolchain as verification. The Lucee Express 6.2.9.4 run recorded below used an independent, unofficial implementation, so it is kept as reference evidence and is not counted (reopened on 2026-12-18).
+Adobe ColdFusion 2025.0.15 (developer profile, started with CommandBox 6.3.5) served the unchanged `hello.cfm` on 127.0.0.1: HTTP 200, `text/plain;charset=utf-8`, body Hello, World! followed by one space. [Evidence](verification/native_20261218_adobe_coldfusion.json).
 
-## Reference run on November 18, 2026 (unofficial, not counted)
+## Earlier run on November 18, 2026 (Lucee Express 6.2.9.4, unofficial, superseded)
 
 The Lucee Express HTTP server (an independent CFML engine, not Adobe ColdFusion) evaluated the unchanged template and returned the exact greeting as a plain-text response.
 
@@ -65,7 +65,7 @@ Verification of the main sample and each variant is recorded separately.
 
 | Extension | File / status |
 | --- | --- |
-| `.cfm` | [hello.cfm](hello.cfm) created; verification pending (unofficial reference run only) |
+| `.cfm` | [hello.cfm](hello.cfm) Syntax and behavior verified |
 | `.cfml` | [hello.cfml](variants/ext-cfml-2e63666d6c/hello.cfml) created; verification pending |
 
 </details>

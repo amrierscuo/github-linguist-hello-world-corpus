@@ -1,0 +1,72 @@
+{
+  "schema_version": 1,
+  "ordinal": 549,
+  "language": "Power Query",
+  "timestamp_utc": "2026-12-18T13:13:45Z",
+  "platform": "Microsoft Windows 11 Home 10.0.26300 x64, Microsoft 365 Excel (Click-to-Run) driven through COM from Windows PowerShell 5.1, hidden instance",
+  "scope": "Main sample hello.pq, syntax and behavior.",
+  "toolchain": "Microsoft Power Query in Microsoft 365 Excel 16.0.20625.20232 (mashup engine 2.160.1228.0)",
+  "toolchain_detail": {
+    "excel": {
+      "version": "16.0",
+      "build": 20625,
+      "exe_file_version": "16.0.20625.20232"
+    },
+    "power_query_files": {
+      "Microsoft.MashupEngine.dll": "2.160.1228.0",
+      "Microsoft.Mashup.Client.Excel.dll": "2.160.1228.0",
+      "Microsoft.Mashup.Container.NetFX45.exe": "2.160.1228.0"
+    }
+  },
+  "procedure": "Workbook.Queries.Add(\"Hello\", <hello.pq text>), then a worksheet table bound to Provider=Microsoft.Mashup.OleDb.1, Location=Hello, refreshed synchronously. Excel stored the query text unchanged except for the final newline of the file.",
+  "cases": [
+    {
+      "extension": ".pq",
+      "folder": ".",
+      "files": [
+        "hello.pq"
+      ],
+      "sha256": {
+        "hello.pq": "541b3610166192a017e5688b65fed418c9c8b7748db8151d1809f8ea1f6b292d"
+      },
+      "after": "",
+      "exit_code": 0,
+      "output_lines": [
+        "Hello",
+        "Hello, World!"
+      ],
+      "expected": "The query returns the text Hello, World!",
+      "match": true
+    }
+  ],
+  "query": {
+    "name": "Hello",
+    "formula_equals_sample": false,
+    "formula_equals_sample_after_line_ending_normalization": false,
+    "formula_crlf_count": 0,
+    "sample_lf_count": 5,
+    "formula_length": 85,
+    "sample_length": 86,
+    "formula_equals_sample_without_final_newline": true,
+    "stored_formula": "let\n    Audience = \"World\",\n    Greeting = \"Hello, \" & Audience & \"!\"\nin\n    Greeting"
+  },
+  "load": {
+    "method": "Workbook.Queries.Add(\"Hello\", <hello.pq text>), then a worksheet table bound to Provider=Microsoft.Mashup.OleDb.1, Location=Hello, refreshed synchronously",
+    "refresh_returned": true,
+    "columns": [
+      "Hello"
+    ],
+    "data_rows": 1,
+    "cells": [
+      [
+        "Hello"
+      ],
+      [
+        "Hello, World!"
+      ]
+    ]
+  },
+  "value_hex": "48656c6c6f2c20576f726c6421",
+  "cleanup": "The hidden Excel instance closed the unsaved workbook and quit by itself.",
+  "path_normalization": "Scratch paths are shown as <work> and the account name as <user>; nothing else was changed."
+}

@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "ordinal": 37,
+  "language": "Arc",
+  "timestamp_utc": "2026-12-18T13:22:30Z",
+  "platform": "Microsoft Windows 11 Home 10.0.26300 x64",
+  "scope": "Main sample hello.arc, syntax and behavior.",
+  "toolchain": "Arc 3.2 (arc3.2.tar from arclanguage.org) on Racket v9.3 [cs]",
+  "toolchain_detail": {
+    "arc_url": "http://arclanguage.org/arc3.2.tar",
+    "arc_sha256": "5bda6cd1e080ce7e6998665a60e9086d6e21275315c12bc4182c1ab5dfa63dda",
+    "racket_url": "https://racket.infogroep.be/9.3/racket-9.3-x86_64-win32-cs.exe (official mirror of download.racket-lang.org; the first 76,279,808 bytes matched a partial download from mirror.racket-lang.org)",
+    "racket_sha256": "5bea9560f8bc6c9d31d55b52a2f83fb5947e57cf625e1865e6091a428c13fe60",
+    "racket_signature": "Authenticode valid, E=adm@racket-lang.org",
+    "install": "Racket unpacked from the installer with 7-Zip; arc3.2.tar unpacked unchanged; nothing installed"
+  },
+  "procedure": "In a copy of the arc3.2 folder: racket -f corpus-run.scm with ARC_SAMPLE set to hello.arc. corpus-run.scm repeats the first lines of the shipped as.scm (load ac.scm, brackets.scm, arc.arc and libs.arc) without starting the REPL, then aloads the sample. Second check: the shipped REPL, racket -f as.scm, fed (load \"hello.arc\") and (quit) on stdin.",
+  "harness": {
+    "corpus-run.scm": "; Corpus harness: the first lines of arc3.2/as.scm without the final (tl),\n; then load the sample named by the ARC_SAMPLE environment variable.\n(require mzscheme)\n(require \"ac.scm\")\n(require \"brackets.scm\")\n(use-bracket-readtable)\n(aload \"arc.arc\")\n(aload \"libs.arc\")\n(aload (getenv \"ARC_SAMPLE\"))\n"
+  },
+  "cases": [
+    {
+      "extension": ".arc",
+      "folder": ".",
+      "files": [
+        "hello.arc"
+      ],
+      "sha256": {
+        "hello.arc": "2444cd792d805a644246826e42c06553f0ce76602ad7bc098b7c2deb56228c1f"
+      },
+      "after": "",
+      "exit_code": 0,
+      "output_lines": [
+        "Hello, World!"
+      ],
+      "stdout_hex": "48656c6c6f2c20576f726c64210a",
+      "stderr": "",
+      "expected": "Exit 0; stdout exactly Hello, World! and a newline; empty stderr",
+      "match": true
+    }
+  ],
+  "repl_check": {
+    "command": "racket -f as.scm < stdin",
+    "exit_code": 0,
+    "stdout": "Use (quit) to quit, (tl) to return here after an interrupt.\narc> Hello, World!\nnil\narc> "
+  },
+  "cleanup": "The unpacked Racket and Arc folders were removed.",
+  "path_normalization": "Scratch paths are shown as <work> and the account name as <user>; nothing else was changed."
+}

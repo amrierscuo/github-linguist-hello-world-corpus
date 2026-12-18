@@ -1,10 +1,10 @@
 # #433 MiniYAML
 
-## Verification status
+## Verified on December 18, 2026 with OpenRA release-20250330
 
-Syntax and behavior: **pending**. OpenRA's own MiniYaml loader, the official toolchain, has not run this sample. Since 2026-12-17 the corpus counts only a language's official or reference toolchain as verification. The cnc-formats 0.1.0-alpha.5 run recorded below used an independent, unofficial implementation, so it is kept as reference evidence and is not counted (reopened on 2026-12-18).
+OpenRA's own loader, `OpenRA.MiniYaml.FromFile` in OpenRA.Game.dll from the release-20250330 portable build, parsed the unchanged `hello.yaml` into one node `Greeting` whose child `Text` holds Hello, World!. [Evidence](verification/native_20261218_openra_miniyaml.json).
 
-## Reference run on November 18, 2026 (unofficial, not counted)
+## Earlier run on November 18, 2026 (cnc-formats 0.1.0-alpha.5, unofficial, superseded)
 
 The dedicated OpenRA-style MiniYAML reader materialized the exact original file as a two-level tree. Its Greeting/Text value matched the full greeting.
 
@@ -44,7 +44,7 @@ Verification of the main sample and each variant is recorded separately.
 
 | Extension | File / status |
 | --- | --- |
-| `.yaml` | [hello.yaml](hello.yaml) created; verification pending (unofficial reference run only) |
+| `.yaml` | [hello.yaml](hello.yaml) Syntax and behavior verified |
 | `.yml` | [hello.yml](variants/yml-ea91093d/hello.yml) created; verification pending |
 
 </details>

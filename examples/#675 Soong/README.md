@@ -1,6 +1,10 @@
 # #675 Soong
 
-## Verified on November 19, 2026
+## Verification status
+
+Syntax: **verified** with the AOSP Blueprint parser ([evidence](verification/native_20261119_wave756_main.json)). Behavior: **pending**: Soong in an AOSP build, the official runtime, has not run this sample. Since 2026-12-17 the corpus counts only a language's official or reference toolchain as verification. The behavior check recorded below used a minimal genrule fixture with Ninja 1.11.1, which is not the official runtime, so it is kept as reference evidence and is not counted (reopened on 2026-12-18).
+
+## Run on November 19, 2026 (syntax counted; behavior check unofficial, not counted)
 
 The upstream Blueprint engine loaded the original Android.bp, instantiated its module, and emitted a real Ninja build. The test host provides the subset of genrule that binds the declared out and cmd properties. Ninja ran the command and created the greeting file.
 

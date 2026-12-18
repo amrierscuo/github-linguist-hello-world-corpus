@@ -1,6 +1,10 @@
 # #676 SourcePawn
 
-## Verified on November 18, 2026
+## Verification status
+
+Syntax: **verified** with AlliedModders spcomp 1.12.0.7260 ([evidence](verification/native_20261118_wave736_main.json)). Behavior: **pending**: a SourceMod game server, the official runtime, has not run this sample. Since 2026-12-17 the corpus counts only a language's official or reference toolchain as verification. The behavior check recorded below used the pysmx compatible VM, which is not the official runtime, so it is kept as reference evidence and is not counted (reopened on 2026-12-18).
+
+## Run on November 18, 2026 (syntax counted; behavior check unofficial, not counted)
 
 The released compiler compiled the original plugin. The published compatible VM executed the actual SMX OnPluginStart entry point and emitted the exact greeting.
 

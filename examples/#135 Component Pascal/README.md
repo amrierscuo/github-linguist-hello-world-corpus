@@ -1,6 +1,10 @@
 # #135 Component Pascal
 
-## Verified on November 18, 2026
+## Verification status
+
+Syntax and behavior: **pending**. BlackBox Component Builder, the official toolchain, has not run this sample. Since 2026-12-17 the corpus counts only a language's official or reference toolchain as verification. The Gardens Point Component Pascal JVM v1.4.07 run recorded below used an independent, unofficial implementation, so it is kept as reference evidence and is not counted (reopened on 2026-12-18).
+
+## Reference run on November 18, 2026 (unofficial, not counted)
 
 The compatible Component Pascal JVM compiler compiled the original module. Calling its exported Say procedure executed the original code, with a recorded headless StdLog adapter.
 
@@ -61,7 +65,7 @@ Verification of the main sample and each variant is recorded separately.
 
 | Extension | File / status |
 | --- | --- |
-| `.cp` | [Hello.cp](Hello.cp) Syntax and behavior verified |
+| `.cp` | [Hello.cp](Hello.cp) created; verification pending (unofficial reference run only) |
 | `.cps` | [hello.cps](variants/ext-cps-2e637073/hello.cps) created; verification pending |
 
 </details>

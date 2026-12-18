@@ -2,7 +2,7 @@
 
 Since 2026-12-17 the corpus counts only a language's official or reference toolchain as verification. That rule had been applied only to Jai, Stata and Clarion. This audit read the recorded toolchain and evidence log of every verified main sample and applied the rule to all of them.
 
-Main samples after the audit: **776 / 836** with verified syntax (was 831) and **773 / 836** with verified behavior (was 830).
+Main samples after the audit: **776 / 836** with verified syntax (was 831) and **773 / 836** with verified behavior (was 830). After the [second pass](#second-pass-later-on-2026-12-18): **780 / 836** and **767 / 836**.
 
 ## How to tell what ran a sample
 
@@ -83,3 +83,56 @@ The only recorded run used an independent, unofficial implementation. It stays i
 - #431 [MiniD](../examples/%23431%20MiniD/README.md) stays verified: Croc is the renamed continuation of MiniD by its original author.
 - #741 [VBA](../examples/%23741%20VBA/README.md): the `.frm` and `.cls` variants stay verified by Microsoft Excel (VBA 7.1). The main `hello.bas` is pending.
 - #787 [XPages](../examples/%23787%20XPages/README.md): the `.xsp.metadata` variant stays syntax-verified against HCL's official Domino DTD. The main sample is pending.
+
+## Second pass, later on 2026-12-18
+
+A second pass ran the official tools that can be obtained for free on Windows, and applied the rule to the entries the first pass had left as doubtful. Each run below used the unchanged main sample; its evidence log records the tool version, the commands, the output and the SHA-256 of the checked files. Variants were not part of these runs.
+
+Main samples after the second pass: **780 / 836** with verified syntax and **767 / 836** with verified behavior.
+
+### Verified with the official toolchain (13)
+
+| Entry | Official toolchain run | Result | Superseded run |
+| --- | --- | --- | --- |
+| #037 [Arc](../examples/%23037%20Arc/README.md) | Arc 3.2 (arclanguage.org) on Racket 9.3 | Printed Hello, World! | Anarki on Racket 8.18 |
+| #131 [ColdFusion](../examples/%23131%20ColdFusion/README.md) | Adobe ColdFusion 2025.0.15 (developer profile) | HTTP 200, text/plain, Hello, World! | Lucee Express 6.2.9.4 |
+| #132 [ColdFusion CFC](../examples/%23132%20ColdFusion%20CFC/README.md) | Adobe ColdFusion 2025.0.15 (developer profile) | hello() and hello("Reader") checked; HTTP 200, Hello, World! | Lucee Express 6.2.9.4 |
+| #371 [LTspice Symbol](../examples/%23371%20LTspice%20Symbol/README.md) | LTspice 26.2.1 | Netlisted in a schematic; symbol drawn with the visible value Hello, World! | spicelib 1.6.4 |
+| #389 [Liquid](../examples/%23389%20Liquid/README.md) | Shopify Liquid 5.14.1 (Ruby gem) on Ruby 4.0.10 | Three renders, strict parsing | LiquidJS 10.30.0 |
+| #433 [MiniYAML](../examples/%23433%20MiniYAML/README.md) | OpenRA release-20250330 (OpenRA's MiniYaml loader) | Node Greeting with Text: Hello, World! | cnc-formats 0.1.0-alpha.5 |
+| #460 [NSIS](../examples/%23460%20NSIS/README.md) | NSIS 3.11 | Installer showed the Hello, World! message box | makensis 3.09 build with a 7-Zip decompile |
+| #549 [Power Query](../examples/%23549%20Power%20Query/README.md) | Power Query in Microsoft 365 Excel 16.0.20625.20232 | Query returned Hello, World! | pqtools 0.8.0 |
+| #652 [Scheme](../examples/%23652%20Scheme/README.md) | Chez Scheme 10.4.1 | Printed Hello, World! | Racket 8.18 racket/base subset |
+| #699 [TMDL](../examples/%23699%20TMDL/README.md) | Microsoft's Tabular Object Model 19.84.1 (syntax only) | Model loaded; Validate() reported no errors. Behavior still needs Power BI Desktop or Analysis Services | sidemantic 0.13.1 with DuckDB (kept as reference) |
+| #702 [TSQL](../examples/%23702%20TSQL/README.md) | Microsoft SQL Server 2022 LocalDB 16.0.1000.6 | One row, greeting = Hello, World! | AlaSQL 4.23.1 |
+| #773 [Windows Registry Entries](../examples/%23773%20Windows%20Registry%20Entries/README.md) | Windows reg.exe 10.0.26100.8457 | reg query returned REG_SZ Hello, World! | reged from chntpw |
+| #822 [mcfunction](../examples/%23822%20mcfunction/README.md) | Minecraft: Java Edition 26.4.1 dedicated server | Storage corpus:hello held "Hello, World!" | MCFunction Interpreter 0.1.0 |
+
+### Reopened: syntax and behavior pending (6)
+
+The recorded run used an independent, unofficial implementation. It stays in the evidence log as reference and is not counted.
+
+| Entry | Official toolchain needed | Unofficial reference run |
+| --- | --- | --- |
+| #121 [Classic ASP](../examples/%23121%20Classic%20ASP/README.md) | Microsoft IIS with Classic ASP | Windows Script Host cscript.exe with a Response fixture |
+| #135 [Component Pascal](../examples/%23135%20Component%20Pascal/README.md) | BlackBox Component Builder | Gardens Point Component Pascal JVM v1.4.07 |
+| #168 [Dockerfile](../examples/%23168%20Dockerfile/README.md) | Docker (docker build) | Google Kaniko v1.23.2 |
+| #233 [GSC](../examples/%23233%20GSC/README.md) | The Call of Duty engine's own GSC compiler and runtime | xensik GSC Tool 1.5.1.359 |
+| #385 [Limbo](../examples/%23385%20Limbo/README.md) | Inferno (Vita Nuova) limbo and emu | Infernode Limbo compiler and Dis VM |
+| #488 [Oberon](../examples/%23488%20Oberon/README.md) | An ETH Oberon system (Oberon-2 compiler) | Vishap Oberon Compiler (voc) |
+
+### Reopened: behavior pending, syntax kept (9)
+
+Syntax was checked with the language's own compiler or parser. The behavior check did not use the official runtime, so it is kept as reference only.
+
+| Entry | Syntax verified with | Behavior needs | Unofficial reference run |
+| --- | --- | --- | --- |
+| #019 [ActionScript](../examples/%23019%20ActionScript/README.md) | Apache Flex 4.16.1 mxmlc | Adobe Flash Player or the HARMAN AIR runtime | Ruffle v0.7.1 |
+| #078 [BrighterScript](../examples/%23078%20BrighterScript/README.md) | BrighterScript 0.73.5 (bsc) | A Roku device | brs 0.45.0 |
+| #314 [Inno Setup](../examples/%23314%20Inno%20Setup/README.md) | Inno Setup 6.2.2 ISCC | The compiled setup run on Windows | the Binary Refinery IFPS decoder |
+| #461 [NWScript](../examples/%23461%20NWScript/README.md) | The official NWScript compiler bundled with nwn.py 0.0.23 | Neverwinter Nights: Enhanced Edition | the nwn.py compatible NWScript VM |
+| #560 [Propeller Spin](../examples/%23560%20Propeller%20Spin/README.md) | The original OpenSpin compiler | A Parallax Propeller (P8X32A) chip | spin2cpp 7.8.0 and GNU C |
+| #669 [Smali](../examples/%23669%20Smali/README.md) | Smali 2.5.2 | The Android Runtime (ART) | dex2jar 2.4 on a JVM |
+| #675 [Soong](../examples/%23675%20Soong/README.md) | The AOSP Blueprint parser | Soong in an AOSP build | a minimal genrule fixture with Ninja 1.11.1 |
+| #676 [SourcePawn](../examples/%23676%20SourcePawn/README.md) | AlliedModders spcomp 1.12.0.7260 | A SourceMod game server | the pysmx compatible VM |
+| #697 [TL-Verilog](../examples/%23697%20TL-Verilog/README.md) | The TL-X.org SVGen compiler fork 8b0a745130a3 | Redwood EDA SandPiper | Icarus Verilog on adapted SVGen output |

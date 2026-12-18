@@ -2,6 +2,10 @@
 
 Canonical entry from the corpus's `reference/languages.yml`. The reference and its order remain unchanged. The source was written for this example.
 
+## Verification status
+
+Syntax: **verified** with BrighterScript 0.73.5 (bsc) ([evidence](verification/toolchain.json)). Behavior: **pending**: a Roku device, the official runtime, has not run this sample. Since 2026-12-17 the corpus counts only a language's official or reference toolchain as verification. The behavior check recorded below used brs 0.45.0, which is not the official runtime, so it is kept as reference evidence and is not counted (reopened on 2026-12-18).
+
 ## Goal
 
 Validate and transpire a BrighterScript namespace, then run the generated BrightScript.
@@ -42,4 +46,4 @@ Verification of the main sample and each variant is recorded separately.
 
 | Extension | File / status |
 | --- | --- |
-| `.bs` | [main.bs](source/main.bs) verified |
+| `.bs` | [main.bs](source/main.bs) syntax verified; behavior pending (unofficial reference run only) |

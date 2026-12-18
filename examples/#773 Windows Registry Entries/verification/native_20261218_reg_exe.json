@@ -1,0 +1,62 @@
+{
+  "schema_version": 1,
+  "ordinal": 773,
+  "language": "Windows Registry Entries",
+  "timestamp_utc": "2026-12-18T13:08:32Z",
+  "platform": "Microsoft Windows 11 Home 10.0.26300 x64, standard user, real HKEY_CURRENT_USER",
+  "scope": "Main sample hello.reg, syntax and behavior.",
+  "toolchain": "Windows reg.exe 10.0.26100.8457 (Windows 11 Home 10.0.26300)",
+  "toolchain_detail": {
+    "reg_exe_file_version": "10.0.26100.8457 (WinBuild.160101.0800)"
+  },
+  "procedure": "reg import hello.reg; reg query HKCU\\Software\\CorpusGreeting /v Message; the value and its type read back through the registry API; reg delete HKCU\\Software\\CorpusGreeting /f. The key did not exist before the run and was gone afterwards.",
+  "cases": [
+    {
+      "extension": ".reg",
+      "folder": ".",
+      "files": [
+        "hello.reg"
+      ],
+      "sha256": {
+        "hello.reg": "0fba7ab574c108af3a2f969a429a4162e50b0261fb2decc60c155ff7acd2bc5a"
+      },
+      "after": "",
+      "exit_code": 0,
+      "output_lines": [
+        "HKEY_CURRENT_USER\\Software\\CorpusGreeting",
+        "Message    REG_SZ    Hello, World!"
+      ],
+      "expected": "Message = Hello, World! (REG_SZ)",
+      "match": true
+    }
+  ],
+  "value_read_back": {
+    "value": "Hello, World!",
+    "kind": "String",
+    "utf8_hex": "48656c6c6f2c20576f726c6421"
+  },
+  "commands": [
+    {
+      "command": "reg import hello.reg",
+      "exit_code": 0,
+      "stdout": "",
+      "stderr": "The operation completed successfully."
+    },
+    {
+      "command": "reg query HKCU\\Software\\CorpusGreeting /v Message",
+      "exit_code": 0,
+      "stdout": "HKEY_CURRENT_USER\\Software\\CorpusGreeting\r\n    Message    REG_SZ    Hello, World!",
+      "stderr": ""
+    },
+    {
+      "command": "reg delete HKCU\\Software\\CorpusGreeting /f",
+      "exit_code": 0,
+      "stdout": "The operation completed successfully.",
+      "stderr": ""
+    }
+  ],
+  "key_existed_before": false,
+  "key_exists_after_cleanup": false,
+  "cleanup": "HKCU\\Software\\CorpusGreeting deleted.",
+  "path_normalization": "Scratch paths are shown as <work> and the account name as <user>; nothing else was changed."
+}

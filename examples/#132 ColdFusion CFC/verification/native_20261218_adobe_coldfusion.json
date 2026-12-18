@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "ordinal": 132,
+  "language": "ColdFusion CFC",
+  "timestamp_utc": "2026-12-18T13:23:52Z",
+  "platform": "Microsoft Windows 11 Home 10.0.26300 x64",
+  "scope": "Main sample Greeting.cfc with its check page check.cfm, syntax and behavior.",
+  "toolchain": "Adobe ColdFusion 2025.0.15 (build 332116, developer profile) on Eclipse Temurin 21.0.13.1, served by CommandBox 6.3.5",
+  "toolchain_detail": {
+    "commandbox_url": "https://downloads.ortussolutions.com/ortussolutions/commandbox/6.3.5/commandbox-jre-win64-6.3.5.zip",
+    "commandbox_sha256": "98679ecd9f0ecc7b101bcc372079e7323d7919f3d0f18bfd73a9bf6c85b23cde",
+    "commandbox_signature": "box.exe Authenticode valid, Ortus Solutions",
+    "engine": "forgebox adobe@2025 resolved to 2025.0.15+332116 (adobe.zip, 251,529,157 bytes, sha256 626f0d46a8af8891c6d8ec88458854609b4f5f407d400785f37140cc1412afe5)",
+    "java": "CommandBox javaVersion=openjdk21_jre (Eclipse Adoptium 21.0.13.1+2)",
+    "license": "Adobe ColdFusion developer edition (no serial number), local use only"
+  },
+  "procedure": "box server start name=corpuscf cfengine=adobe@2025 host=127.0.0.1 port=18501 openbrowser=false saveSettings=false trayEnable=false javaVersion=openjdk21_jre, web root = a scratch folder with byte-identical copies of the samples; HTTP GET with Windows PowerShell 5.1; box server stop and server forget. check.cfm creates the component, compares hello() with Hello, World! and hello(\"Reader\") with Hello, Reader!, throws on any difference, and writes the first result.",
+  "cases": [
+    {
+      "extension": ".cfc",
+      "folder": ".",
+      "files": [
+        "Greeting.cfc",
+        "check.cfm"
+      ],
+      "sha256": {
+        "Greeting.cfc": "57ad810f215e86995ae7917ff5d9d075f1ba8ca345db450684687d3fd858342e",
+        "check.cfm": "9f63ac9dfdde739683797275b6e55b20f0dd41ccc5cc800696547e83d793e443"
+      },
+      "after": "",
+      "exit_code": 0,
+      "output_lines": [
+        "HTTP 200",
+        "Content-Type: text/plain;charset=utf-8",
+        "Hello, World! "
+      ],
+      "expected": "Component loads; hello() returns Hello, World!; hello(\"Reader\") returns Hello, Reader!; HTTP response with the greeting",
+      "match": true
+    }
+  ],
+  "response": {
+    "status": 200,
+    "content_type": "text/plain;charset=utf-8",
+    "body": "Hello, World! ",
+    "body_hex": "48656c6c6f2c20576f726c642120"
+  },
+  "cleanup": "Server stopped and forgotten; the CommandBox home (engine, JRE) and the web root were removed.",
+  "path_normalization": "Scratch paths are shown as <work> and the account name as <user>; nothing else was changed."
+}

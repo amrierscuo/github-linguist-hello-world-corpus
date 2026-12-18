@@ -1,0 +1,66 @@
+{
+  "schema_version": 1,
+  "ordinal": 699,
+  "language": "TMDL",
+  "timestamp_utc": "2026-12-18T13:09:28Z",
+  "platform": "Microsoft Windows 11 Home 10.0.26300 x64, Windows PowerShell 5.1.26100.10248 on .NET Framework 4.0.30319.42000",
+  "scope": "Syntax of the main sample (model.tmdl and tables/Greeting.tmdl). Behavior, evaluating the DAX measure, needs Power BI Desktop or Analysis Services and was not run.",
+  "toolchain": "Microsoft Analysis Services Tabular Object Model 19.84.1 (TmdlSerializer)",
+  "toolchain_detail": {
+    "package_url": "https://api.nuget.org/v3-flatcontainer/microsoft.analysisservices.retail.amd64/19.84.1/microsoft.analysisservices.retail.amd64.19.84.1.nupkg",
+    "package": "Microsoft.AnalysisServices.retail.amd64 19.84.1 (NuGet, Microsoft Tabular Object Model)",
+    "package_sha256": "2da37f7898c62140287ea1b25f24d74967fb4a12cfc818ff1113952b669ee425",
+    "package_signature": "NuGet author/repository signature file .signature.p7s present",
+    "tabular_dll_version": "16.0.142.20",
+    "tabular_dll_sha256": "e5d5e814a3f385bd3ffcdde385c7700958d4771303f99120da49e22c37bf1d5f",
+    "tabular_dll_authenticode": "CN=Microsoft Corporation"
+  },
+  "procedure": "Windows PowerShell 5.1: Add-Type Microsoft.AnalysisServices.Core, .Tabular.Json and .Tabular from lib/net45; TmdlSerializer.DeserializeModelFromFolder on the unchanged sample folder; Model.Validate(); the Greeting table serialized back with TmdlSerializer.SerializeObject.",
+  "cases": [
+    {
+      "extension": ".tmdl",
+      "folder": ".",
+      "files": [
+        "model.tmdl",
+        "tables/Greeting.tmdl"
+      ],
+      "sha256": {
+        "model.tmdl": "b1f6a9eaad09f040b4c96dffe5a3022d46f259d9d795ae61907fc40c0976cd52",
+        "tables/Greeting.tmdl": "b750d508632e88fb39103edf89025f6b090d5b16ce9b79f703d8bec1e1d042d1"
+      },
+      "after": "",
+      "exit_code": 0,
+      "output_lines": [
+        "model CorpusGreeting (culture en-US)",
+        "table Greeting",
+        "measure Hello = \"Hello, World!\" (formatString @)",
+        "Validate: 0 errors"
+      ],
+      "expected": "The model, the Greeting table and the Hello measure load without errors",
+      "match": true
+    }
+  ],
+  "model": {
+    "name": "CorpusGreeting",
+    "culture": "en-US",
+    "tables": [
+      {
+        "name": "Greeting",
+        "measures": [
+          {
+            "name": "Hello",
+            "expression": "\"Hello, World!\"",
+            "format_string": "@"
+          }
+        ]
+      }
+    ]
+  },
+  "validate": {
+    "errors": [],
+    "contains_errors": false
+  },
+  "reserialized_tmdl": "table Greeting\r\n\r\n\tmeasure Hello = \"Hello, World!\"\r\n\t\tformatString: @\r\n\r\n",
+  "cleanup": "The unpacked NuGet package was removed.",
+  "path_normalization": "Scratch paths are shown as <work> and the account name as <user>; nothing else was changed."
+}

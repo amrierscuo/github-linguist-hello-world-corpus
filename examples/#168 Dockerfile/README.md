@@ -1,6 +1,10 @@
 # #168 Dockerfile
 
-## Verified on November 18, 2026
+## Verification status
+
+Syntax and behavior: **pending**. Docker (docker build), the official toolchain, has not run this sample. Since 2026-12-17 the corpus counts only a language's official or reference toolchain as verification. The Google Kaniko v1.23.2 run recorded below used an independent, unofficial implementation, so it is kept as reference evidence and is not counted (reopened on 2026-12-18).
+
+## Reference run on November 18, 2026 (unofficial, not counted)
 
 Kaniko built the original Dockerfile to a local OCI-compatible image. The actual image’s declared command ran in its unpacked root filesystem and printed the exact greeting.
 

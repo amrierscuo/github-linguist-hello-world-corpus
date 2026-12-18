@@ -1,6 +1,10 @@
 # #560 Propeller Spin
 
-## Verified on November 18, 2026
+## Verification status
+
+Syntax: **verified** with the original OpenSpin compiler ([evidence](verification/toolchain.json)). Behavior: **pending**: a Parallax Propeller (P8X32A) chip, the official runtime, has not run this sample. Since 2026-12-17 the corpus counts only a language's official or reference toolchain as verification. The behavior check recorded below used spin2cpp 7.8.0 and GNU C, which is not the official runtime, so it is kept as reference evidence and is not counted (reopened on 2026-12-18).
+
+## Reference run on November 18, 2026 (unofficial, not counted)
 
 The official Spin translator compiled the unchanged source. Host execution of that emitted code dereferenced the returned address and read the exact thirteen-byte data block and NUL terminator.
 
@@ -55,6 +59,6 @@ Verification of the main sample and each variant is recorded separately.
 
 | Extension | File / status |
 | --- | --- |
-| `.spin` | [hello.spin](hello.spin) Syntax and behavior verified |
+| `.spin` | [hello.spin](hello.spin) syntax verified; behavior pending (unofficial reference run only) |
 
 </details>

@@ -1,6 +1,10 @@
 # #488 Oberon
 
-## Verified on November 18, 2026
+## Verification status
+
+Syntax and behavior: **pending**. an ETH Oberon system (Oberon-2 compiler), the official toolchain, has not run this sample. Since 2026-12-17 the corpus counts only a language's official or reference toolchain as verification. The Vishap Oberon Compiler (voc) run recorded below used an independent, unofficial implementation, so it is kept as reference evidence and is not counted (reopened on 2026-12-18).
+
+## Reference run on November 18, 2026 (unofficial, not counted)
 
 The native Oberon-2 translator compiled the original module and linked it with the genuine standard library. The executable printed the exact greeting.
 
@@ -44,6 +48,6 @@ Verification of the main sample and each variant is recorded separately.
 
 | Extension | File / status |
 | --- | --- |
-| `.ob2` | [Hello.ob2](Hello.ob2) Syntax and behavior verified |
+| `.ob2` | [Hello.ob2](Hello.ob2) created; verification pending (unofficial reference run only) |
 
 </details>

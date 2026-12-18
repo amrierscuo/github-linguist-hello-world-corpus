@@ -1,6 +1,10 @@
 # #233 GSC
 
-## Verified on November 19, 2026
+## Verification status
+
+Syntax and behavior: **pending**. the Call of Duty engine's own GSC compiler and runtime, the official toolchain, has not run this sample. Since 2026-12-17 the corpus counts only a language's official or reference toolchain as verification. The xensik GSC Tool 1.5.1.359 run recorded below used an independent, unofficial implementation, so it is kept as reference evidence and is not counted (reopened on 2026-12-18).
+
+## Reference run on November 19, 2026 (unofficial, not counted)
 
 The community IW5 PC compiler compiled the unmodified source. Its disassembler exposed the emitted string computation and println call, whose operand reconstructs the exact greeting. Scope is the generated instruction sequence.
 
@@ -56,7 +60,7 @@ Verification of the main sample and each variant is recorded separately.
 
 | Extension | File / status |
 | --- | --- |
-| `.gsc` | [hello.gsc](hello.gsc) Syntax and behavior verified |
+| `.gsc` | [hello.gsc](hello.gsc) created; verification pending (unofficial reference run only) |
 | `.csc` | [hello.csc](variants/ext-csc-2e637363/hello.csc) created; verification pending |
 | `.gsh` | [hello.gsh](variants/ext-gsh-2e677368/hello.gsh) created; verification pending |
 
