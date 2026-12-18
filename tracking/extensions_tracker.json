@@ -38460,7 +38460,7 @@
       "documentation": "examples/#681 Standard ML/variants/ml-88c80c27/README.md",
       "supporting_files": [],
       "validation_command": "poly --script hello.ml",
-      "expected_result": "Hello, World! nel risultato conforme, secondo lÃ¢â‚¬â„¢ambito descritto.",
+      "expected_result": "Hello, World! nel risultato conforme, secondo l’ambito descritto.",
       "sources": [
         "https://www.polyml.org/documentation/"
       ],
@@ -38541,7 +38541,7 @@
       "documentation": "examples/#681 Standard ML/README.md",
       "supporting_files": [],
       "validation_command": "poly --script hello.sml",
-      "expected_result": "Hello, World! nel risultato conforme, secondo lÃ¢â‚¬â„¢ambito descritto.",
+      "expected_result": "Hello, World! nel risultato conforme, secondo l’ambito descritto.",
       "sources": [
         "https://www.polyml.org/documentation/"
       ],
@@ -38593,7 +38593,7 @@
       "documentation": "examples/#682 Starlark/README.md",
       "supporting_files": [],
       "validation_command": "go run verify.go hello.star",
-      "expected_result": "Hello, World! nel risultato conforme, secondo lÃ¢â‚¬â„¢ambito descritto.",
+      "expected_result": "Hello, World! nel risultato conforme, secondo l’ambito descritto.",
       "sources": [
         "https://github.com/google/starlark-go"
       ],
@@ -38806,7 +38806,7 @@
       "documentation": "examples/#684 StringTemplate/README.md",
       "supporting_files": [],
       "validation_command": "java -cp /path/to/ST4-4.3.4.jar;/path/to/antlr-runtime-3.5.3.jar Verify.java",
-      "expected_result": "Hello, World! nel risultato conforme, secondo lÃ¢â‚¬â„¢ambito descritto.",
+      "expected_result": "Hello, World! nel risultato conforme, secondo l’ambito descritto.",
       "sources": [
         "https://www.stringtemplate.org/"
       ],
@@ -38832,7 +38832,7 @@
       "documentation": "examples/#685 Stylus/README.md",
       "supporting_files": [],
       "validation_command": "npm install --prefix .tools stylus@0.64.0; node verify.cjs .tools build",
-      "expected_result": "Hello, World! nel risultato conforme, secondo lÃ¢â‚¬â„¢ambito descritto.",
+      "expected_result": "Hello, World! nel risultato conforme, secondo l’ambito descritto.",
       "sources": [
         "https://stylus-lang.com/docs/"
       ],
@@ -38858,7 +38858,7 @@
       "documentation": "examples/#686 SubRip Text/README.md",
       "supporting_files": [],
       "validation_command": "python verify.py",
-      "expected_result": "Hello, World! nel risultato conforme, secondo lÃ¢â‚¬â„¢ambito descritto.",
+      "expected_result": "Hello, World! nel risultato conforme, secondo l’ambito descritto.",
       "sources": [
         "https://github.com/byroot/pysrt"
       ],
@@ -38884,7 +38884,7 @@
       "documentation": "examples/#687 SugarSS/README.md",
       "supporting_files": [],
       "validation_command": "npm install --prefix .tools sugarss postcss; node verify.cjs .tools build",
-      "expected_result": "Hello, World! nel risultato conforme, secondo lÃ¢â‚¬â„¢ambito descritto.",
+      "expected_result": "Hello, World! nel risultato conforme, secondo l’ambito descritto.",
       "sources": [
         "https://github.com/postcss/sugarss"
       ],
@@ -38964,7 +38964,7 @@
       "documentation": "examples/#689 SurrealQL/README.md",
       "supporting_files": [],
       "validation_command": "surreal sql --endpoint memory --namespace corpus --database greeting < hello.surql",
-      "expected_result": "Hello, World! nel risultato conforme, secondo lÃ¢â‚¬â„¢ambito descritto.",
+      "expected_result": "Hello, World! nel risultato conforme, secondo l’ambito descritto.",
       "sources": [
         "https://surrealdb.com/docs/surrealql/statements/return"
       ],
@@ -38990,7 +38990,7 @@
       "documentation": "examples/#690 Survex data/README.md",
       "supporting_files": [],
       "validation_command": "cavern -o build/hello.3d hello.svx; dump3d build/hello.3d",
-      "expected_result": "Hello, World! nel risultato conforme, secondo lÃ¢â‚¬â„¢ambito descritto.",
+      "expected_result": "Hello, World! nel risultato conforme, secondo l’ambito descritto.",
       "sources": [
         "https://survex.com/docs/manual/cavern.htm"
       ],
@@ -39016,7 +39016,7 @@
       "documentation": "examples/#691 Svelte/README.md",
       "supporting_files": [],
       "validation_command": "npm install --prefix .tools svelte; node verify.cjs .tools build",
-      "expected_result": "Hello, World! nel risultato conforme, secondo lÃ¢â‚¬â„¢ambito descritto.",
+      "expected_result": "Hello, World! nel risultato conforme, secondo l’ambito descritto.",
       "sources": [
         "https://svelte.dev/docs/svelte/svelte-server"
       ],
@@ -39042,7 +39042,7 @@
       "documentation": "examples/#692 Sway/README.md",
       "supporting_files": [],
       "validation_command": "forc build; forc run --dry-run",
-      "expected_result": "Hello, World! nel risultato conforme, secondo lÃ¢â‚¬â„¢ambito descritto.",
+      "expected_result": "Hello, World! nel risultato conforme, secondo l’ambito descritto.",
       "sources": [
         "https://fuellabs.github.io/sway/v0.31.0/basics/variables.html"
       ],
@@ -39068,7 +39068,7 @@
       "documentation": "examples/#693 Sweave/README.md",
       "supporting_files": [],
       "validation_command": "R --vanilla --slave -e 'utils::Sweave(\"hello.rnw\",output=\"build/hello.tex\")'",
-      "expected_result": "Hello, World! nel risultato conforme, secondo lÃ¢â‚¬â„¢ambito descritto.",
+      "expected_result": "Hello, World! nel risultato conforme, secondo l’ambito descritto.",
       "sources": [
         "https://stat.ethz.ch/R-manual/R-devel/library/utils/html/Sweave.html"
       ],
@@ -39094,7 +39094,7 @@
       "documentation": "examples/#694 Swift/README.md",
       "supporting_files": [],
       "validation_command": "swift hello.swift",
-      "expected_result": "Hello, World! nel risultato conforme, secondo lÃ¢â‚¬â„¢ambito descritto.",
+      "expected_result": "Hello, World! nel risultato conforme, secondo l’ambito descritto.",
       "sources": [
         "https://docs.swift.org/swift-book/documentation/the-swift-programming-language/guidedtour/"
       ],
@@ -39120,7 +39120,7 @@
       "documentation": "examples/#695 SystemVerilog/README.md",
       "supporting_files": [],
       "validation_command": "iverilog -g2012 -o build/hello.vvp hello.sv; vvp build/hello.vvp",
-      "expected_result": "Hello, World! nel risultato conforme, secondo lÃ¢â‚¬â„¢ambito descritto.",
+      "expected_result": "Hello, World! nel risultato conforme, secondo l’ambito descritto.",
       "sources": [
         "https://steveicarus.github.io/iverilog/usage/command_line_flags.html"
       ],
@@ -39229,7 +39229,7 @@
       "documentation": "examples/#696 TI Program/README.md",
       "supporting_files": [],
       "validation_command": "Importare hello.8xp.txt con uno strumento TI compatibile, tokenizzare nel formato .8xp e avviare HELLO su TI-83/84 o emulatore autentico.",
-      "expected_result": "Hello, World! nel risultato conforme, secondo lÃ¢â‚¬â„¢ambito descritto.",
+      "expected_result": "Hello, World! nel risultato conforme, secondo l’ambito descritto.",
       "sources": [
         "https://education.ti.com/en/guidebook/details/en/BF077B5A987B41878D5FA83B6EADFBE5/84pceb"
       ],
@@ -39257,7 +39257,7 @@
       "documentation": "examples/#697 TL-Verilog/README.md",
       "supporting_files": [],
       "validation_command": "sandpiper-saas -i hello.tlv -o build/hello.sv; iverilog -g2012 -o build/hello.vvp build/hello.sv; vvp build/hello.vvp",
-      "expected_result": "Hello, World! nel risultato conforme, secondo lÃ¢â‚¬â„¢ambito descritto.",
+      "expected_result": "Hello, World! nel risultato conforme, secondo l’ambito descritto.",
       "sources": [
         "https://github.com/TL-X-org/tlv-comp"
       ],
@@ -39285,7 +39285,7 @@
       "documentation": "examples/#698 TLA/README.md",
       "supporting_files": [],
       "validation_command": "java -cp /path/to/tla2tools.jar tla2sany.SANY Hello.tla; java -cp /path/to/tla2tools.jar tlc2.TLC -cleanup -metadir build/states -config Hello.cfg Hello.tla",
-      "expected_result": "Hello, World! nel risultato conforme, secondo lÃ¢â‚¬â„¢ambito descritto.",
+      "expected_result": "Hello, World! nel risultato conforme, secondo l’ambito descritto.",
       "sources": [
         "https://lamport.azurewebsites.net/tla/tools.html"
       ],
@@ -39340,7 +39340,7 @@
       "documentation": "examples/#700 TOML/README.md",
       "supporting_files": [],
       "validation_command": "python verify.py",
-      "expected_result": "Hello, World! nel risultato conforme, secondo lÃ¢â‚¬â„¢ambito descritto.",
+      "expected_result": "Hello, World! nel risultato conforme, secondo l’ambito descritto.",
       "sources": [
         "https://toml.io/en/v1.0.0"
       ],
@@ -39368,7 +39368,7 @@
         "examples/#700 TOML/verification/native_20261104_followup_drivers/2e746f6d6c2e6578616d706c65/verify.py"
       ],
       "validation_command": "Python tomllib: parse hello.toml.example, assert greeting == \"Hello, World!\"",
-      "expected_result": "Hello, World! nel risultato conforme, secondo lÃ¢â‚¬â„¢ambito descritto.",
+      "expected_result": "Hello, World! nel risultato conforme, secondo l’ambito descritto.",
       "sources": [
         "https://toml.io/en/v1.0.0"
       ],

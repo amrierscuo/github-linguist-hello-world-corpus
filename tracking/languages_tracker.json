@@ -40021,7 +40021,7 @@
         ],
         "build_command": null,
         "run_or_check_command": "poly --script hello.sml",
-        "expected_result": "Hello, World! nel risultato conforme, secondo lÃ¢â‚¬â„¢ambito descritto.",
+        "expected_result": "Hello, World! nel risultato conforme, secondo l’ambito descritto.",
         "primary_artifacts": [
           "examples/#681 Standard ML/hello.sml"
         ],
@@ -40092,7 +40092,7 @@
         ],
         "build_command": null,
         "run_or_check_command": "go run verify.go hello.star",
-        "expected_result": "Hello, World! nel risultato conforme, secondo lÃ¢â‚¬â„¢ambito descritto.",
+        "expected_result": "Hello, World! nel risultato conforme, secondo l’ambito descritto.",
         "primary_artifacts": [
           "examples/#682 Starlark/go.mod",
           "examples/#682 Starlark/go.sum",
@@ -40285,7 +40285,7 @@
         ],
         "build_command": null,
         "run_or_check_command": "npm install --prefix .tools stylus@0.64.0; node verify.cjs .tools build",
-        "expected_result": "Hello, World! nel risultato conforme, secondo lÃ¢â‚¬â„¢ambito descritto.",
+        "expected_result": "Hello, World! nel risultato conforme, secondo l’ambito descritto.",
         "primary_artifacts": [
           "examples/#685 Stylus/hello.styl"
         ],
@@ -40340,7 +40340,7 @@
         ],
         "build_command": null,
         "run_or_check_command": "python verify.py",
-        "expected_result": "Hello, World! nel risultato conforme, secondo lÃ¢â‚¬â„¢ambito descritto.",
+        "expected_result": "Hello, World! nel risultato conforme, secondo l’ambito descritto.",
         "primary_artifacts": [
           "examples/#686 SubRip Text/hello.srt"
         ],
@@ -40395,7 +40395,7 @@
         ],
         "build_command": null,
         "run_or_check_command": "npm install --prefix .tools sugarss postcss; node verify.cjs .tools build",
-        "expected_result": "Hello, World! nel risultato conforme, secondo lÃ¢â‚¬â„¢ambito descritto.",
+        "expected_result": "Hello, World! nel risultato conforme, secondo l’ambito descritto.",
         "primary_artifacts": [
           "examples/#687 SugarSS/hello.sss"
         ],
@@ -40515,7 +40515,7 @@
         ],
         "build_command": null,
         "run_or_check_command": "surreal sql --endpoint memory --namespace corpus --database greeting --json < hello.surql",
-        "expected_result": "Hello, World! nel risultato conforme, secondo lÃ¢â‚¬â„¢ambito descritto.",
+        "expected_result": "Hello, World! nel risultato conforme, secondo l’ambito descritto.",
         "primary_artifacts": [
           "examples/#689 SurrealQL/hello.surql"
         ],
@@ -40568,7 +40568,7 @@
         ],
         "build_command": null,
         "run_or_check_command": "cavern -o build/hello.3d hello.svx; dump3d build/hello.3d",
-        "expected_result": "Hello, World! nel risultato conforme, secondo lÃ¢â‚¬â„¢ambito descritto.",
+        "expected_result": "Hello, World! nel risultato conforme, secondo l’ambito descritto.",
         "primary_artifacts": [
           "examples/#690 Survex data/hello.svx"
         ],
@@ -40622,7 +40622,7 @@
         ],
         "build_command": null,
         "run_or_check_command": "npm install --prefix .tools svelte; node verify.cjs .tools build",
-        "expected_result": "Hello, World! nel risultato conforme, secondo lÃ¢â‚¬â„¢ambito descritto.",
+        "expected_result": "Hello, World! nel risultato conforme, secondo l’ambito descritto.",
         "primary_artifacts": [
           "examples/#691 Svelte/Greeting.svelte"
         ],
@@ -40679,7 +40679,7 @@
         ],
         "build_command": null,
         "run_or_check_command": "forc build; forc test original_entry_returns_greeting --test-threads 1 in the recorded isolated project",
-        "expected_result": "Hello, World! nel risultato conforme, secondo lÃ¢â‚¬â„¢ambito descritto.",
+        "expected_result": "Hello, World! nel risultato conforme, secondo l’ambito descritto.",
         "primary_artifacts": [
           "examples/#692 Sway/Forc.toml",
           "examples/#692 Sway/src/main.sw"
@@ -40734,7 +40734,7 @@
         ],
         "build_command": null,
         "run_or_check_command": "R --vanilla --slave -e 'utils::Sweave(\"hello.rnw\",output=\"build/hello.tex\")'",
-        "expected_result": "Hello, World! nel risultato conforme, secondo lÃ¢â‚¬â„¢ambito descritto.",
+        "expected_result": "Hello, World! nel risultato conforme, secondo l’ambito descritto.",
         "primary_artifacts": [
           "examples/#693 Sweave/hello.rnw"
         ],
@@ -40788,7 +40788,7 @@
         ],
         "build_command": null,
         "run_or_check_command": "swift hello.swift",
-        "expected_result": "Hello, World! nel risultato conforme, secondo lÃ¢â‚¬â„¢ambito descritto.",
+        "expected_result": "Hello, World! nel risultato conforme, secondo l’ambito descritto.",
         "primary_artifacts": [
           "examples/#694 Swift/hello.swift"
         ],
@@ -40849,7 +40849,7 @@
         ],
         "build_command": null,
         "run_or_check_command": "iverilog -g2012 -o build/hello.vvp hello.sv; vvp build/hello.vvp",
-        "expected_result": "Hello, World! nel risultato conforme, secondo lÃ¢â‚¬â„¢ambito descritto.",
+        "expected_result": "Hello, World! nel risultato conforme, secondo l’ambito descritto.",
         "primary_artifacts": [
           "examples/#695 SystemVerilog/hello.sv"
         ],
@@ -40909,7 +40909,7 @@
         ],
         "build_command": null,
         "run_or_check_command": "Check the unchanged sample with TI's calculators or official TI software and confirm the expected result.",
-        "expected_result": "Hello, World! nel risultato conforme, secondo lÃ¢â‚¬â„¢ambito descritto.",
+        "expected_result": "Hello, World! nel risultato conforme, secondo l’ambito descritto.",
         "primary_artifacts": [
           "examples/#696 TI Program/hello.8xp.txt"
         ],
@@ -40966,7 +40966,7 @@
         ],
         "build_command": null,
         "run_or_check_command": "Behavior: check the unchanged sample with Redwood EDA SandPiper and confirm the expected result. Syntax: see the recorded the TL-X.org SVGen compiler fork 8b0a745130a3 check.",
-        "expected_result": "Hello, World! nel risultato conforme, secondo lÃ¢â‚¬â„¢ambito descritto.",
+        "expected_result": "Hello, World! nel risultato conforme, secondo l’ambito descritto.",
         "primary_artifacts": [
           "examples/#697 TL-Verilog/hello.tlv"
         ],
@@ -41022,7 +41022,7 @@
         ],
         "build_command": null,
         "run_or_check_command": "java -cp /path/to/tla2tools.jar tla2sany.SANY Hello.tla; java -cp /path/to/tla2tools.jar tlc2.TLC -cleanup -metadir build/states -config Hello.cfg Hello.tla",
-        "expected_result": "Hello, World! nel risultato conforme, secondo lÃ¢â‚¬â„¢ambito descritto.",
+        "expected_result": "Hello, World! nel risultato conforme, secondo l’ambito descritto.",
         "primary_artifacts": [
           "examples/#698 TLA/Hello.cfg",
           "examples/#698 TLA/Hello.tla"
@@ -41155,7 +41155,7 @@
         ],
         "build_command": null,
         "run_or_check_command": "python verify.py",
-        "expected_result": "Hello, World! nel risultato conforme, secondo lÃ¢â‚¬â„¢ambito descritto.",
+        "expected_result": "Hello, World! nel risultato conforme, secondo l’ambito descritto.",
         "primary_artifacts": [
           "examples/#700 TOML/hello.toml"
         ],
