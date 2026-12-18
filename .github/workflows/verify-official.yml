@@ -292,9 +292,9 @@ jobs:
           echo "=== Types.r and related Rez headers anywhere in Xcode, the SDKs and the system"
           { find /Applications/Xcode*.app /Library/Developer /System/Library/Frameworks /usr/include /usr/local/include \
               \( -name 'Types.r' -o -name 'MacTypes.r' -o -name 'CoreServices.r' -o -name 'CarbonCore.r' -o -name 'Carbon.r' \) 2>/dev/null \
-              | grep -v '/Versions/' | sort -u | head -60 || true; } | tee "$out/r_files.txt"
+              | grep '/Versions/A/' | sort -u | head -80 || true; } | tee "$out/r_files.txt"
           echo "=== Rez headers in this SDK that define the TEXT type"
-          { grep -rlE --include='*.r' "type +'TEXT'" "$sdk/System/Library/Frameworks" 2>/dev/null | grep -v '/Versions/' | sort -u | head -20 || true; } | tee "$out/text_type.txt"
+          { grep -rlE --include='*.r' "type +'TEXT'" "$sdk/System/Library/Frameworks" 2>/dev/null | grep '/Versions/A/' | sort -u | head -20 || true; } | tee "$out/text_type.txt"
           { grep -E '/Types\.r$' "$out/r_files.txt" || true; } | tee "$out/types_r.txt"
           while read -r f; do [ -n "$f" ] && { echo "=== $f"; head -40 "$f"; }; done < "$out/types_r.txt"
           ok=""
