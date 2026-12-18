@@ -288,33 +288,21 @@ jobs:
           shasum -a 256 hello.r | tee "$out/sha256.txt"
           { sw_vers; xcodebuild -version; xcrun --find Rez; xcrun --find DeRez; } | tee "$out/versions.txt"
           sdk=$(xcrun --show-sdk-path); echo "sdk=$sdk"
-          ls -d /Applications/Xcode*.app /Library/Developer/CommandLineTools/SDKs/* 2>/dev/null | tee "$out/xcodes.txt" || true
-          echo "=== Types.r and related Rez headers anywhere in Xcode, the SDKs and the system"
-          { find /Applications/Xcode*.app /Library/Developer /System/Library/Frameworks /usr/include /usr/local/include \
-              \( -name 'Types.r' -o -name 'MacTypes.r' -o -name 'CoreServices.r' -o -name 'CarbonCore.r' -o -name 'Carbon.r' \) 2>/dev/null \
-              | grep '/Versions/A/' | sort -u | head -80 || true; } | tee "$out/r_files.txt"
-          echo "=== Rez headers in this SDK that define the TEXT type"
-          { grep -rlE --include='*.r' "type +'TEXT'" "$sdk/System/Library/Frameworks" 2>/dev/null | grep '/Versions/A/' | sort -u | head -20 || true; } | tee "$out/text_type.txt"
-          { grep -E '/Types\.r$' "$out/r_files.txt" || true; } | tee "$out/types_r.txt"
-          while read -r f; do [ -n "$f" ] && { echo "=== $f"; head -40 "$f"; }; done < "$out/types_r.txt"
+          echo "=== Rez type definitions for 'TEXT' in this SDK"
+          { grep -rnE --include='*.r' "type[[:space:]]+'TEXT'" "$sdk/System/Library/Frameworks" 2>/dev/null | grep '/Versions/A/' | sed "s#$sdk#<sdk>#" | head -20 || true; } | tee "$out/text_type.txt"
+          echo "=== unchanged hello.r with Xcode's Rez"
           ok=""
-          try() {
-            echo "=== xcrun Rez $*" | tee -a "$out/rez_attempts.txt"
-            if xcrun Rez "$@" -useDF -o hello.rsrc hello.r >> "$out/rez_attempts.txt" 2>&1; then
-              echo "Rez $*" | tee "$out/rez_mode.txt"; ok=1; return 0
-            fi
-            return 1
-          }
-          try || try -isysroot "$sdk" || true
+          if xcrun Rez -isysroot "$sdk" -useDF -o hello.rsrc hello.r > "$out/rez_unchanged.txt" 2>&1; then ok=1; fi
+          cat "$out/rez_unchanged.txt"
           if [ -z "$ok" ]; then
-            while read -r f; do
-              [ -n "$f" ] || continue
-              try -i "$(dirname "$f")" && break || true
-              try -isysroot "$sdk" -i "$(dirname "$f")" && break || true
-            done < "$out/types_r.txt"
+            echo "=== probe, not counted: a Types.r that only includes Apple's Carbon.r, like the removed FlatCarbon header"
+            mkdir -p "$RUNNER_TEMP/flat"; printf '#include <Carbon/Carbon.r>\n' > "$RUNNER_TEMP/flat/Types.r"
+            if xcrun Rez -i "$RUNNER_TEMP/flat" -isysroot "$sdk" -useDF -o probe.rsrc hello.r > "$out/rez_probe.txt" 2>&1; then
+              echo "probe compiled"; xxd probe.rsrc | tail -5; xcrun DeRez -useDF probe.rsrc | tee "$out/derez_probe.txt"
+            fi
+            cat "$out/rez_probe.txt"
+            echo "Rez did not compile the unchanged hello.r"; exit 3
           fi
-          cat "$out/rez_attempts.txt"
-          [ -n "$ok" ] || { echo "Rez did not compile hello.r"; exit 3; }
           ls -l hello.rsrc
           xxd hello.rsrc | tee "$out/rsrc_hex.txt"
           xcrun DeRez -useDF hello.rsrc | tee "$out/derez.txt"
