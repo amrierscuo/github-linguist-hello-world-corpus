@@ -2,7 +2,7 @@
 
 Since 2026-12-17 the corpus counts only a language's official or reference toolchain as verification. That rule had been applied only to Jai, Stata and Clarion. This audit read the recorded toolchain and evidence log of every verified main sample and applied the rule to all of them.
 
-Main samples after the audit: **776 / 836** with verified syntax (was 831) and **773 / 836** with verified behavior (was 830). After the [second pass](#second-pass-later-on-2026-12-18): **788 / 836** and **778 / 836**. After the [third pass](#third-pass-github-actions-later-on-2026-12-18): **793 / 836** and **786 / 836**. After the [fourth pass](#fourth-pass-free-online-services-2026-12-19): **794 / 836** and **787 / 836**.
+Main samples after the audit: **776 / 836** with verified syntax (was 831) and **773 / 836** with verified behavior (was 830). After the [second pass](#second-pass-later-on-2026-12-18): **788 / 836** and **778 / 836**. After the [third pass](#third-pass-github-actions-later-on-2026-12-18): **793 / 836** and **786 / 836**. After the [fourth pass](#fourth-pass-free-online-services-2026-12-19): **795 / 836** and **788 / 836**.
 
 ## How to tell what ran a sample
 
@@ -49,7 +49,7 @@ The only recorded run used an independent, unofficial implementation. It stays i
 | #580 [QuickBASIC](../examples/%23580%20QuickBASIC/README.md) | Microsoft QuickBASIC | FreeBASIC 1.10.1 in QB mode |
 | #593 [RPGLE](../examples/%23593%20RPGLE/README.md) | The IBM i ILE RPG compiler | JaRIKo 1.5.0 |
 | #614 [Rez](../examples/%23614%20Rez/README.md) | Apple Rez (Xcode or MPW) | Retro68 Rez |
-| #629 [SAS](../examples/%23629%20SAS/README.md) | SAS | StatLang 0.2.0 |
+| #629 [SAS](../examples/%23629%20SAS/README.md) (verified on 2026-12-19; see the [fourth pass](#fourth-pass-free-online-services-2026-12-19)) | SAS | StatLang 0.2.0 |
 | #635 [SQF](../examples/%23635%20SQF/README.md) | Arma 3 | SQF-VM 2.0.0 |
 | #637 [SQLPL](../examples/%23637%20SQLPL/README.md) (verified on 2026-12-18; see the [third pass](#third-pass-github-actions-later-on-2026-12-18)) | IBM Db2 | HSQLDB 2.7.4 |
 | #655 [ShaderLab](../examples/%23655%20ShaderLab/README.md) | Unity | ShaderLabParser 0.1.0 with glslang |
@@ -171,8 +171,9 @@ Main samples after the third pass: **793 / 836** with verified syntax and **786 
 
 This pass runs main samples in official services that vendors offer free of charge to registered users. Account details are left out of the evidence logs.
 
-Main samples after the fourth pass: **794 / 836** with verified syntax and **787 / 836** with verified behavior.
+Main samples after the fourth pass: **795 / 836** with verified syntax and **788 / 836** with verified behavior.
 
 | Entry | Official toolchain run | Result | Superseded run |
 | --- | --- | --- | --- |
+| #629 [SAS](../examples/%23629%20SAS/README.md) | SAS 9.4 M9 in SAS OnDemand for Academics | Wrote Hello, World! in the log | StatLang 0.2.0 |
 | #775 [Wolfram Language](../examples/%23775%20Wolfram%20Language/README.md) | Wolfram Language 15.0.1 in Wolfram Cloud 1.77.1 | Printed Hello, World! | Mathics3 10.0.1 |

@@ -37006,36 +37006,37 @@
         "ace_mode": "text"
       },
       "example": {
-        "semantic_goal": "Eseguire un DATA step SAS e scrivere Hello, World! nel log.",
-        "validation_mode": "native_sas_data_step",
-        "toolchain": "SAS (official toolchain, not yet run); StatLang 0.2.0 was run as an unofficial reference only",
+        "semantic_goal": "Store the greeting in a SAS macro variable and write it to the SAS log with %put.",
+        "validation_mode": "native_sas_studio_log",
+        "toolchain": "SAS 9.4 M9 (9.04.01M9P060525) in SAS OnDemand for Academics (official)",
         "files": [
           "examples/#629 SAS/README.md",
           "examples/#629 SAS/hello.sas",
           "examples/#629 SAS/verification/native_20261119_wave800_prior_attempt.json",
-          "examples/#629 SAS/verification/native_20261119_wave800_main.json"
+          "examples/#629 SAS/verification/native_20261119_wave800_main.json",
+          "examples/#629 SAS/verification/native_20261219_sas_ondemand.json",
+          "examples/#629 SAS/verification/native_20261219_sas_studio_log.png"
         ],
         "build_command": null,
-        "run_or_check_command": "Check the unchanged sample with SAS and confirm the expected result.",
-        "expected_result": "Hello, World! nel log SAS.",
+        "run_or_check_command": "Run the source of hello.sas in SAS Studio (or run sas hello.sas) and read the log.",
+        "expected_result": "Hello, World! in the SAS log.",
         "sources": [
-          "https://support.sas.com/documentation/cdl/en/basess/58133/HTML/default/a002108635.htm"
+          "https://support.sas.com/documentation/cdl/en/basess/58133/HTML/default/a002108635.htm",
+          "https://welcome.oda.sas.com/"
         ]
       },
       "tracking": {
         "implementation_status": "created",
         "existence_verified": true,
         "artifact_created": true,
-        "syntax_verified": false,
-        "semantic_verified": false,
-        "verification_status": "blocked",
-        "verification_platform": "Linux-6.6.87.2-microsoft-standard-WSL2-x86_64-with-glibc2.39",
-        "verification_timestamp_utc": "2026-11-19T17:50:24.526248+00:00",
-        "verification_log": "examples/#629 SAS/verification/native_20261119_wave800_main.json",
-        "blockers": [
-          "SAS not run. The recorded StatLang 0.2.0 run used an independent, unofficial implementation and is kept as reference evidence only."
-        ],
-        "notes": "Reopened as pending on 2026-12-18 by the toolchain audit. Corpus policy counts only a language's official or reference toolchain as verification. The StatLang 0.2.0 run stays in the evidence log as reference but is not counted. SAS remains untested.",
+        "syntax_verified": true,
+        "semantic_verified": true,
+        "verification_status": "verified",
+        "verification_platform": "SAS OnDemand for Academics (SAS Studio), SAS server on Linux",
+        "verification_timestamp_utc": "2026-12-19T10:02:23Z",
+        "verification_log": "examples/#629 SAS/verification/native_20261219_sas_ondemand.json",
+        "blockers": [],
+        "notes": "Verified on 2026-12-19 with the official SAS 9.4 M9 in SAS OnDemand for Academics: hello.sas wrote Hello, World! in the log. The earlier StatLang 0.2.0 run stays as reference.",
         "verified_artifact_sha256": {
           "examples/#629 SAS/hello.sas": "51f28039e198f1db68c2fa25842601e39d99479a9ad0909ef4c610d0b71a108e"
         }
@@ -45578,7 +45579,8 @@
           "examples/#775 Wolfram Language/variants/wls-852bcca4/README.md",
           "examples/#775 Wolfram Language/variants/wlt-5420c4e1/hello.wlt",
           "examples/#775 Wolfram Language/variants/wlt-5420c4e1/README.md",
-          "examples/#775 Wolfram Language/verification/native_20261219_wolfram_cloud.json"
+          "examples/#775 Wolfram Language/verification/native_20261219_wolfram_cloud.json",
+          "examples/#775 Wolfram Language/verification/native_20261219_wolfram_cloud.png"
         ],
         "build_command": null,
         "run_or_check_command": "Evaluate the source of hello.wl in a Wolfram Cloud notebook (or run wolframscript -file hello.wl).",

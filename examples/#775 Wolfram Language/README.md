@@ -6,7 +6,7 @@ Original Wolfram Language Expressions that assign the recipient, make up the str
 
 ## Verified on December 19, 2026 with Wolfram Language 15.0.1 (Wolfram Cloud)
 
-The official Wolfram Language kernel in Wolfram Cloud (version 15.0.1 for Linux x86 (64-bit) (July 2, 2026)) ran the unchanged `hello.wl` and printed `Hello, World!`. The kernel computed the same SHA-256 as the file in this folder, and `SyntaxQ` returned `True` for its text. The variants were not part of this run. [Evidence](verification/native_20261219_wolfram_cloud.json).
+The official Wolfram Language kernel in Wolfram Cloud (version 15.0.1 for Linux x86 (64-bit) (July 2, 2026)) ran the unchanged `hello.wl` and printed `Hello, World!`. The kernel computed the same SHA-256 as the file in this folder, and `SyntaxQ` returned `True` for its text. The variants were not part of this run. [Evidence](verification/native_20261219_wolfram_cloud.json) and [screenshot](verification/native_20261219_wolfram_cloud.png).
 
 The Mathics3 10.0.1 run described below used an independent, unofficial implementation and is superseded.
 

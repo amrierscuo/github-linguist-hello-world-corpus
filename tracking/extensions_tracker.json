@@ -35986,22 +35986,23 @@
       ],
       "creation_status": "existing",
       "artifact_created": true,
-      "syntax_verified": false,
-      "semantic_verified": false,
-      "verification_log": "examples/#629 SAS/verification/native_20261119_wave800_main.json",
-      "verified_artifact_sha256": {},
+      "syntax_verified": true,
+      "semantic_verified": true,
+      "verification_log": "examples/#629 SAS/verification/native_20261219_sas_ondemand.json",
+      "verified_artifact_sha256": {
+        "examples/#629 SAS/hello.sas": "51f28039e198f1db68c2fa25842601e39d99479a9ad0909ef4c610d0b71a108e"
+      },
       "based_on": null,
       "documentation": "examples/#629 SAS/README.md",
       "supporting_files": [],
-      "validation_command": "sas hello.sas",
-      "expected_result": "Hello, World! nel log SAS.",
+      "validation_command": "Run the source of hello.sas in SAS Studio (or run sas hello.sas) and read the log.",
+      "expected_result": "Hello, World! in the SAS log.",
       "sources": [
-        "https://support.sas.com/documentation/cdl/en/basess/58133/HTML/default/a002108635.htm"
+        "https://support.sas.com/documentation/cdl/en/basess/58133/HTML/default/a002108635.htm",
+        "https://welcome.oda.sas.com/"
       ],
-      "blockers": [
-        "SAS not run. Only an unofficial StatLang 0.2.0 run is recorded; it is reference evidence, not verification."
-      ],
-      "notes": "Pending: only an unofficial StatLang 0.2.0 run is recorded; it is reference evidence, not verification."
+      "blockers": [],
+      "notes": "Verified on 2026-12-19 with the official SAS 9.4 M9 in SAS OnDemand for Academics: hello.sas wrote Hello, World! in the log. The earlier StatLang 0.2.0 run stays as reference."
     },
     {
       "language_ordinal": 630,

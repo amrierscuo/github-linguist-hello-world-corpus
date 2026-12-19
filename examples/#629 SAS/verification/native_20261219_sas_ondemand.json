@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "ordinal": 629,
+  "language": "SAS",
+  "timestamp_utc": "2026-12-19T10:02:23Z",
+  "platform": "SAS OnDemand for Academics (SAS Studio), SAS server on Linux",
+  "scope": "Main sample hello.sas run by the official SAS System in SAS Studio.",
+  "toolchain": "SAS 9.4 M9 (9.04.01M9P060525) in SAS OnDemand for Academics (official)",
+  "toolchain_detail": {
+    "SYSVLONG": "9.04.01M9P060525",
+    "SYSSCPL": "Linux"
+  },
+  "procedure": "The account holder pasted the two lines of hello.sas into a SAS Studio program, followed by one extra line that prints the SAS version, and ran it. The log was then read from the SAS Studio page. The timestamp is when the log was collected, shortly after the run. Account, server and session details are omitted.",
+  "cases": [
+    {
+      "extension": ".sas",
+      "folder": ".",
+      "files": [
+        "hello.sas"
+      ],
+      "sha256": {
+        "hello.sas": "51f28039e198f1db68c2fa25842601e39d99479a9ad0909ef4c610d0b71a108e"
+      },
+      "commands": [
+        "run the source of hello.sas in SAS Studio",
+        "%put &=sysvlong &=sysscpl;"
+      ],
+      "log": [
+        "1          OPTIONS NONOTES NOSTIMER NOSOURCE NOSYNTAXCHECK;",
+        "68",
+        "69         %let greeting=Hello, World!;",
+        "70         %put &greeting;",
+        "Hello, World!",
+        "71         %put &=sysvlong &=sysscpl;",
+        "SYSVLONG=9.04.01M9P060525 SYSSCPL=Linux",
+        "72",
+        "73         OPTIONS NONOTES NOSTIMER NOSOURCE NOSYNTAXCHECK;",
+        "83"
+      ],
+      "expected": "Hello, World! in the SAS log.",
+      "result": "verified"
+    }
+  ],
+  "screenshot": {
+    "file": "native_20261219_sas_studio_log.png",
+    "sha256": "9109d8d359b3d54bdf4f7ec8b254fd666c5d5f5577f796de691db9fecdc050f2",
+    "note": "Cropped to the log area."
+  },
+  "syntax_verified": true,
+  "semantic_verified": true,
+  "notes": "The log echoes both source lines of hello.sas and shows no error or warning. SAS Studio itself adds the OPTIONS lines. The SHA-256 is that of the repository file; SAS did not compute it. SAS Studio reports no process exit code."
+}

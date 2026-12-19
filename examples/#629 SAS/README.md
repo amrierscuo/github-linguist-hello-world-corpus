@@ -1,10 +1,10 @@
 # #629 SAS
 
-## Verification status
+## Verified on December 19, 2026 with SAS 9.4 M9 (SAS OnDemand for Academics)
 
-Syntax and behavior: **pending**. SAS, the official toolchain, has not run this sample. Since 2026-12-17 the corpus counts only a language's official or reference toolchain as verification. The StatLang 0.2.0 run recorded below used an independent, unofficial implementation, so it is kept as reference evidence and is not counted (reopened on 2026-12-18).
+The official SAS System (9.04.01M9P060525, Linux) ran the two lines of `hello.sas` in SAS Studio, and the log shows `Hello, World!` with no error or warning. One extra line after the sample printed the SAS version. [Evidence](verification/native_20261219_sas_ondemand.json) and [screenshot of the log](verification/native_20261219_sas_studio_log.png).
 
-## Reference run on November 19, 2026 (unofficial, not counted)
+## Earlier run on November 19, 2026 (StatLang 0.2.0, unofficial, superseded)
 
 Upstream StatLang expanded a SAS macro variable and its %PUT statement emitted the exact greeting. This proof covers the SAS macro subset used by the finalized code.
 
@@ -21,13 +21,13 @@ Canonical entry and order from reference/languages.yml. The source and fixtures 
 
 ## Goal
 
-Run a DATA step SAS and write Hello, World! in the log.
+Store the greeting in a SAS macro variable and write Hello, World! in the log.
 
-DATA _NULL_ avoids creating dataset; the string has declared length13 and PUT writes the calculated value.
+`%let` stores the greeting and `%put` writes its value to the SAS log.
 
 ## Toolchain and reproduction
 
-SAS Base, versione da registrare
+SAS 9.4 M9 (SAS Studio in SAS OnDemand for Academics). With a local SAS installation:
 
 Commands from the example folder; use tools installed in PATH and a temporary copy for build/output. The test dependencies are isolated in work.
 
@@ -39,11 +39,7 @@ sas hello.sas
 
 Hello, World! in the SAS log.
 
-Artifact created: yes. syntax verified: no. behavior verified: no.
-
-Documented source; no original parser/compiler/runtime performed for this item.
-
-Commitments: SAS runtime/licenza unavailable; hanging execution logs and parser.
+Artifact created: yes. syntax verified: yes. behavior verified: yes.
 
 ## Primary sources
 
@@ -55,6 +51,6 @@ Verification of the main sample and each variant is recorded separately.
 
 | Extension | File / status |
 | --- | --- |
-| `.sas` | [hello.sas](hello.sas) created; verification pending (unofficial reference run only) |
+| `.sas` | [hello.sas](hello.sas) Syntax and behavior verified |
 
 </details>

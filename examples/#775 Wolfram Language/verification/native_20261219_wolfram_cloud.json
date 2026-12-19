@@ -39,6 +39,11 @@
       "result": "verified"
     }
   ],
+  "screenshot": {
+    "file": "native_20261219_wolfram_cloud.png",
+    "sha256": "08dbdbd3eb4e5c6427fe458efa54946b9c00ec16bc8302f9e2c69817dd692b36",
+    "note": "Cropped to the notebook area."
+  },
   "syntax_verified": true,
   "semantic_verified": true,
   "notes": "Wolfram Cloud reports no process exit code. The variants were not part of this run."

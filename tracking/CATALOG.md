@@ -632,7 +632,7 @@ This table reports the main sample's status. Variant states are tracked separate
 | #626 | [RouterOS Script](../examples/%23626%20RouterOS%20Script/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
 | #627 | [Ruby](../examples/%23627%20Ruby/README.md) | Yes | Yes | Yes | 22/22 | Evidence recorded |
 | #628 | [Rust](../examples/%23628%20Rust/README.md) | Yes | Yes | Yes | 2/2 | Evidence recorded |
-| #629 | [SAS](../examples/%23629%20SAS/README.md) | Yes | Pending | Pending | 1/1 | SAS not run; unofficial StatLang 0.2.0 run kept as reference only. |
+| #629 | [SAS](../examples/%23629%20SAS/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
 | #630 | [SCSS](../examples/%23630%20SCSS/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
 | #631 | [SELinux Policy](../examples/%23631%20SELinux%20Policy/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
 | #632 | [SIP](../examples/%23632%20SIP/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |

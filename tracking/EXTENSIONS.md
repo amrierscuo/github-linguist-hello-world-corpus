@@ -1271,7 +1271,7 @@ Copied aliases do not automatically inherit the original file's checks. Drafts a
 | #627 | [Ruby](../examples/%23627%20Ruby/README.md) | `.watchr` | [hello.watchr](../examples/%23627%20Ruby/variants/watchr-53df3419/hello.watchr) | Pending | Pending | adapted; The original parser, compiler or host has not yet checked this variant. |
 | #628 | [Rust](../examples/%23628%20Rust/README.md) | `.rs` | [hello.rs](../examples/%23628%20Rust/hello.rs) | Yes | Yes | existing; Evidence recorded |
 | #628 | [Rust](../examples/%23628%20Rust/README.md) | `.rs.in` | [hello.rs.in](../examples/%23628%20Rust/variants/rs-in-0e742ece/hello.rs.in) | Pending | Pending | alias; The original parser, compiler or host has not yet checked this variant. |
-| #629 | [SAS](../examples/%23629%20SAS/README.md) | `.sas` | [hello.sas](../examples/%23629%20SAS/hello.sas) | Pending | Pending | existing; SAS not run; unofficial StatLang 0.2.0 run kept as reference only. |
+| #629 | [SAS](../examples/%23629%20SAS/README.md) | `.sas` | [hello.sas](../examples/%23629%20SAS/hello.sas) | Yes | Yes | existing; Evidence recorded |
 | #630 | [SCSS](../examples/%23630%20SCSS/README.md) | `.scss` | [hello.scss](../examples/%23630%20SCSS/hello.scss) | Yes | Yes | existing; Evidence recorded |
 | #631 | [SELinux Policy](../examples/%23631%20SELinux%20Policy/README.md) | `.te` | [hello.te](../examples/%23631%20SELinux%20Policy/hello.te) | Yes | Yes | existing; Evidence recorded |
 | #632 | [SIP](../examples/%23632%20SIP/README.md) | `.sip` | [hello.sip](../examples/%23632%20SIP/hello.sip) | Yes | Yes | existing; Evidence recorded |
