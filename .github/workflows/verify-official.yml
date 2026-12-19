@@ -9,7 +9,7 @@ on:
   workflow_dispatch:
     inputs:
       only:
-        description: "One job (dockerfile, proc, tlverilog, smali, kusto, sqlpl, rez, matlab) or all"
+        description: "One job (dockerfile, proc, tlverilog, smali, kusto, sqlpl, rez, matlab, oberon, max, codekit) or all"
         required: false
         default: all
 
@@ -378,4 +378,152 @@ jobs:
         if: always()
         with:
           name: matlab-${{ matrix.release }}
+          path: ${{ runner.temp }}/out
+
+  # #488 Oberon: ETH PlugIn Oberon 2.5 for Windows (ETH Oberon license, BSD style).
+  oberon:
+    if: inputs.only == 'all' || inputs.only == 'oberon'
+    runs-on: windows-2022
+    env:
+      SAMPLE_DIR: "examples/#488 Oberon"
+    steps:
+      - uses: actions/checkout@v6
+      - name: Compile and load Hello.ob2 in ETH Oberon
+        shell: powershell
+        run: |
+          $out="$env:RUNNER_TEMP\out"; $o="C:\ETHOberon"; mkdir $out,$o | Out-Null
+          curl.exe -fsSL -o "$env:RUNNER_TEMP\w.zip" https://ftp.gwdg.de/pub/languages/oberon/ftp.inf.ethz.ch/System3/Win95NT/PlugIn/WinOberon.zip
+          (Get-FileHash "$env:RUNNER_TEMP\w.zip").Hash
+          Expand-Archive "$env:RUNNER_TEMP\w.zip" $o -Force
+          Add-Type -AssemblyName System.Windows.Forms, System.Drawing
+          function Save-Shot($n) { $b=[Windows.Forms.SystemInformation]::VirtualScreen; $i=New-Object Drawing.Bitmap $b.Width,$b.Height; $g=[Drawing.Graphics]::FromImage($i); $g.CopyFromScreen($b.X,$b.Y,0,0,$i.Size); $i.Save("$out\$n.png"); $g.Dispose(); $i.Dispose() }
+          $h="$o\ETHOberon"
+          Copy-Item "$env:SAMPLE_DIR\Hello.ob2" "$h\Work"
+          (Get-FileHash "$h\Work\Hello.ob2").Hash.ToLower()
+          Remove-Item "$h\Obj\Hello.Obj"   # the package ships its own Hello.Obj; only a fresh compile may create it
+          cmd /c "reg import `"$h\oberon.reg`" 2>&1"
+          (Get-Item "$h\Oberon.EXE").VersionInfo | Format-List FileDescription,FileVersion,ProductVersion
+          $cr=[string][char]13
+          $mod='MODULE SaveLog; IMPORT Files, Texts, Oberon; PROCEDURE Do*; VAR f: Files.File; r: Files.Rider; R: Texts.Reader; ch: CHAR; BEGIN f := Files.New("Log.txt"); Files.Set(r, f, 0); Texts.OpenReader(R, Oberon.Log, 0); Texts.Read(R, ch); WHILE ~R.eot DO Files.Write(r, ch); Texts.Read(R, ch) END; Files.Register(f) END Do; END SaveLog.'
+          [IO.File]::WriteAllText("$h\Work\SaveLog.Mod",$mod+$cr)
+          # ETH Oberon runs these commands at startup. ShowCommands loads module Hello, which runs its body.
+          $cfg='Oberon.OpenDisplay maximized','System.OpenLog','Compiler.Compile Hello.ob2\s ~','System.ShowCommands Hello','Compiler.Compile SaveLog.Mod\s ~','SaveLog.Do',''
+          [IO.File]::WriteAllText("$h\System\Configuration.Text",($cfg -join $cr))
+          (New-Object -ComObject Shell.Application).MinimizeAll()
+          $p=Start-Process "$h\Oberon.EXE" -WorkingDirectory "$h\Work" -PassThru
+          foreach ($n in 1..30) { Start-Sleep 1; $log=Get-ChildItem $h -Recurse -Filter Log.txt | Select-Object -First 1; if ($log) { break } }
+          Start-Sleep 2; Save-Shot oberon
+          Get-ChildItem $h -Recurse | Where-Object { $_.Name -match '^(Hello|SaveLog|Log)\.' } | Select-Object Length,FullName | Format-Table -AutoSize | Out-String -Width 160
+          if ($log) { Copy-Item $log.FullName $out; "=== Oberon log"; [IO.File]::ReadAllText($log.FullName).Replace("`r","`n"); "=== hex"; ([IO.File]::ReadAllBytes($log.FullName) | ForEach-Object { $_.ToString('x2') }) -join ' ' }
+          "process alive: $(-not $p.HasExited) title: $((Get-Process -Id $p.Id -ErrorAction SilentlyContinue).MainWindowTitle)"
+          Stop-Process $p -ErrorAction SilentlyContinue
+          if (-not $log) { exit 3 }
+          exit 0
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: oberon
+          path: ${{ runner.temp }}/out
+
+  # #423 Max: Cycling '74 Max 9.2.2, 30-day demo (Cycling '74 license agreement).
+  max:
+    if: inputs.only == 'all' || inputs.only == 'max'
+    runs-on: windows-2022
+    env:
+      SAMPLE_DIR: "examples/#423 Max"
+    steps:
+      - uses: actions/checkout@v6
+      - name: Open hello.maxpat in Max and click the message
+        shell: powershell
+        run: |
+          $out="$env:RUNNER_TEMP\out"; $w="$env:RUNNER_TEMP\work"; mkdir $out,$w | Out-Null
+          curl.exe -fsSL -o "$w\max.zip" https://downloads.cdn.cycling74.com/max9/Max922_261208.zip
+          (Get-FileHash "$w\max.zip").Hash
+          Expand-Archive "$w\max.zip" "$w\max" -Force
+          $inst=(Get-ChildItem "$w\max" -Recurse -Filter *.exe | Select-Object -First 1).FullName
+          (Get-Item $inst).VersionInfo | Format-List FileDescription,ProductName,FileVersion,Comments
+          (Get-AuthenticodeSignature $inst).SignerCertificate.Subject
+          Add-Type -AssemblyName System.Windows.Forms, System.Drawing
+          function Save-Shot($n) { $b=[Windows.Forms.SystemInformation]::VirtualScreen; $i=New-Object Drawing.Bitmap $b.Width,$b.Height; $g=[Drawing.Graphics]::FromImage($i); $g.CopyFromScreen($b.X,$b.Y,0,0,$i.Size); $i.Save("$out\$n.png"); $g.Dispose(); $i.Dispose() }
+          Copy-Item "$env:SAMPLE_DIR\hello.maxpat" $w
+          (New-Object -ComObject Shell.Application).MinimizeAll()
+          $p=Start-Process $inst -ArgumentList '/VERYSILENT','/SUPPRESSMSGBOXES','/NORESTART' -PassThru
+          if ($p.WaitForExit(420000)) { "installer exit $($p.ExitCode)" } else { "installer still running"; Save-Shot installer }
+          $exe=Get-ChildItem "C:\Program Files\Cycling '74" -Recurse -Filter Max.exe -ErrorAction SilentlyContinue | Select-Object -First 1
+          $exe.FullName; $exe.VersionInfo.FileVersion
+          (Get-FileHash "$w\hello.maxpat").Hash.ToLower()
+          Add-Type -Namespace W -Name U -MemberDefinition @'
+          [DllImport("user32.dll")] public static extern bool GetWindowRect(IntPtr h, out RECT r);
+          [DllImport("user32.dll")] public static extern bool SetForegroundWindow(IntPtr h);
+          [DllImport("user32.dll")] public static extern bool PostMessage(IntPtr h, uint m, IntPtr w, IntPtr l);
+          [DllImport("user32.dll")] public static extern bool MoveWindow(IntPtr h, int x, int y, int w, int t, bool r);
+          [DllImport("user32.dll")] public static extern bool SetCursorPos(int x, int y);
+          [DllImport("user32.dll")] public static extern void mouse_event(uint f, uint x, uint y, uint d, UIntPtr e);
+          [DllImport("user32.dll", CharSet=CharSet.Unicode)] public static extern int GetWindowText(IntPtr h, System.Text.StringBuilder s, int n);
+          [DllImport("user32.dll")] public static extern bool IsWindowVisible(IntPtr h);
+          public delegate bool P(IntPtr h, IntPtr l);
+          [DllImport("user32.dll")] public static extern bool EnumWindows(P p, IntPtr l);
+          public struct RECT { public int L, T, R, B; }
+          public static System.Collections.Generic.Dictionary<string,IntPtr> All() { var d = new System.Collections.Generic.Dictionary<string,IntPtr>(); EnumWindows((h,l) => { if (IsWindowVisible(h)) { var s = new System.Text.StringBuilder(300); GetWindowText(h,s,300); if (s.Length>0) d[s.ToString()] = h; } return true; }, IntPtr.Zero); return d; }
+          '@
+          function Find-Win($like, $sec) { foreach ($n in 1..($sec*2)) { $d=[W.U]::All(); $k=$d.Keys | Where-Object { $_ -like $like } | Select-Object -First 1; if ($k) { return $d[$k] }; Start-Sleep -Milliseconds 500 }; return [IntPtr]::Zero }
+          $mp=Start-Process $exe.FullName -ArgumentList "`"$w\hello.maxpat`"" -PassThru
+          $hello=Find-Win 'hello*' 120; $welcome=Find-Win 'Welcome to Max*' 20
+          if ($welcome -ne [IntPtr]::Zero) { [void][W.U]::PostMessage($welcome,0x10,[IntPtr]::Zero,[IntPtr]::Zero) }
+          $con=Find-Win 'Max Console*' 20
+          "windows: $(([W.U]::All().Keys | Where-Object { $_ -match 'hello|Max' }) -join ' | ')"
+          [void][W.U]::MoveWindow($con,500,10,515,600,$true); [void][W.U]::MoveWindow($hello,10,10,470,330,$true)
+          [void][W.U]::SetForegroundWindow($hello); Start-Sleep 2; Save-Shot before
+          $r=New-Object W.U+RECT; [void][W.U]::GetWindowRect($hello,[ref]$r); "hello window: $($r.L),$($r.T),$($r.R),$($r.B)"
+          $x=$r.L+34+100; $y=$r.T+84+51; "click: $x,$y"
+          [void][W.U]::SetCursorPos($x,$y); Start-Sleep -Milliseconds 300
+          [W.U]::mouse_event(2,0,0,0,[UIntPtr]::Zero); Start-Sleep -Milliseconds 120; [W.U]::mouse_event(4,0,0,0,[UIntPtr]::Zero)
+          Start-Sleep 2; Save-Shot after
+          Stop-Process $mp -ErrorAction SilentlyContinue
+          exit 0
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: max
+          path: ${{ runner.temp }}/out
+
+  # #361 Kit: CodeKit for macOS, 10-day trial (CodeKit license).
+  codekit:
+    if: inputs.only == 'all' || inputs.only == 'codekit'
+    runs-on: macos-15
+    env:
+      SAMPLE_DIR: "examples/#361 Kit"
+    steps:
+      - uses: actions/checkout@v6
+      - name: Compile hello.kit with CodeKit
+        run: |
+          out="$RUNNER_TEMP/out"; w="$RUNNER_TEMP/work"; mkdir -p "$out" "$w/site"
+          curl -fsSL -o "$w/codekit.zip" https://codekitapp.com/binaries/codekit.zip
+          shasum -a 256 "$w/codekit.zip"
+          ditto -xk "$w/codekit.zip" "$w/app"
+          app=$(find "$w/app" -maxdepth 2 -name '*.app' | head -1); echo "$app"
+          cp -R "$app" /Applications/; app="/Applications/$(basename "$app")"
+          codesign -dvv "$app" 2>&1 | grep -E 'Identifier|Authority|Timestamp'
+          plutil -p "$app/Contents/Info.plist" | grep -E '"CFBundle(Identifier|ShortVersionString|Version)"'
+          cp "$SAMPLE_DIR/hello.kit" "$w/site/"
+          shasum -a 256 "$w/site/hello.kit"
+          set +e
+          cli="$app/Contents/MacOS/codekit-cli"
+          lim() { perl -e 'alarm shift; exec @ARGV' "$@"; }
+          open -a "$app"; sleep 8
+          osascript -e 'tell application "System Events" to tell process "UserNotificationCenter" to click button "Don’t Allow" of window 1' 2>&1 | head -c 400; echo
+          echo "--- status"; lim 40 "$cli" status
+          echo "--- add"; lim 60 "$cli" add "$w/site"
+          echo "--- process"; lim 60 "$cli" process "$w/site/hello.kit"; echo "exit=$?"
+          echo "--- wait"; lim 60 "$cli" wait
+          echo "--- log"; lim 40 "$cli" log
+          screencapture -x "$out/codekit.png"
+          find "$w/site" -type f | sed "s#$w/##"
+          cp "$w/site/config.codekit3" "$out/" 2>/dev/null
+          find "$w/site" -name '*.html' | while read -r f; do cp "$f" "$out/"; echo "=== $(basename "$f")"; cat "$f"; echo "=== hex"; xxd "$f"; done
+          exit 0
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: codekit
           path: ${{ runner.temp }}/out
