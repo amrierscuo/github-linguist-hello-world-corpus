@@ -778,7 +778,7 @@ This table reports the main sample's status. Variant states are tracked separate
 | #772 | [Win32 Message File](../examples/%23772%20Win32%20Message%20File/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
 | #773 | [Windows Registry Entries](../examples/%23773%20Windows%20Registry%20Entries/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
 | #774 | [Witcher Script](../examples/%23774%20Witcher%20Script/README.md) | Yes | Pending | Pending | 1/1 | The Witcher 3 script compiler (game or REDkit) not run; unofficial a tree-sitter WitcherScript grammar with a probe run kept as reference only. |
-| #775 | [Wolfram Language](../examples/%23775%20Wolfram%20Language/README.md) | Yes | Pending | Pending | 9/10 | Wolfram Engine or Mathematica not run; unofficial Mathics3 10.0.1 run kept as reference only. |
+| #775 | [Wolfram Language](../examples/%23775%20Wolfram%20Language/README.md) | Yes | Yes | Yes | 9/10 | Evidence recorded |
 | #776 | [Wollok](../examples/%23776%20Wollok/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
 | #777 | [World of Warcraft Addon Data](../examples/%23777%20World%20of%20Warcraft%20Addon%20Data/README.md) | Yes | Pending | Pending | 1/1 | The World of Warcraft client not run; unofficial WoW Addon Sandbox 0.1.0 with Wasmoon run kept as reference only. |
 | #778 | [Wren](../examples/%23778%20Wren/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |

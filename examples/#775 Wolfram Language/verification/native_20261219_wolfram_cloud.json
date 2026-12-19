@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "ordinal": 775,
+  "language": "Wolfram Language",
+  "timestamp_utc": "2026-12-19T09:24:02Z",
+  "platform": "Wolfram Cloud (wolframcloud.com), Basic plan, kernel on Linux x86 (64-bit)",
+  "scope": "Main sample hello.wl run unchanged by the official Wolfram Language kernel in Wolfram Cloud.",
+  "toolchain": "Wolfram Language 15.0.1 kernel in Wolfram Cloud 1.77.1 (official)",
+  "toolchain_detail": {
+    "$Version": "15.0.1 for Linux x86 (64-bit) (July 2, 2026)",
+    "$CloudVersion": "1.77.1 (August 27, 2026)"
+  },
+  "procedure": "In a new cloud notebook, the two lines of hello.wl were entered in one input cell and evaluated. A second cell decoded the exact bytes of hello.wl from Base64, printed their SHA-256 and length, evaluated them with ToExpression, and printed SyntaxQ and the versions. The output was read from the notebook in a browser and transcribed here. The notebook address and account are omitted.",
+  "cases": [
+    {
+      "extension": ".wl",
+      "folder": ".",
+      "files": [
+        "hello.wl"
+      ],
+      "sha256": {
+        "hello.wl": "da6af2d870fb3a75e871f74c566f9c8892f05ac507aff4b3681d33896b34e3b6"
+      },
+      "commands": [
+        "evaluate the source of hello.wl in an input cell",
+        "b = BaseDecode[\"<base64 of hello.wl>\"]; Print[Hash[b, \"SHA256\", \"HexString\"]]; Print[Length[b]]; ToExpression[ByteArrayToString[b]]; Print[SyntaxQ[ByteArrayToString[b]]]; Print[$Version]; Print[$CloudVersion]; Print[DateString[TimeZoneConvert[Now, 0], \"ISODateTime\"]]"
+      ],
+      "first_cell_output": "Hello, World!",
+      "second_cell_output": [
+        "da6af2d870fb3a75e871f74c566f9c8892f05ac507aff4b3681d33896b34e3b6",
+        "57",
+        "Hello, World!",
+        "True",
+        "15.0.1 for Linux x86 (64-bit) (July 2, 2026)",
+        "1.77.1 (August 27, 2026)",
+        "2026-12-19T09:24:02"
+      ],
+      "expected": "Print writes Hello, World!.",
+      "result": "verified"
+    }
+  ],
+  "syntax_verified": true,
+  "semantic_verified": true,
+  "notes": "Wolfram Cloud reports no process exit code. The variants were not part of this run."
+}

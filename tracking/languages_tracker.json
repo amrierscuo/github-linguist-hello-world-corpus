@@ -45550,9 +45550,9 @@
         "ace_mode": "text"
       },
       "example": {
-        "semantic_goal": "Espressioni Wolfram Language originali che assegnano il destinatario, compongono la stringa con StringJoin e la stampano con Print.",
-        "validation_mode": "compatible_wolfram_language_engine_execution",
-        "toolchain": "Wolfram Engine or Mathematica (official toolchain, not yet run); Mathics3 10.0.1 was run as an unofficial reference only",
+        "semantic_goal": "Assign the recipient, build the greeting with StringJoin and print it with Print.",
+        "validation_mode": "native_wolfram_cloud_kernel",
+        "toolchain": "Wolfram Language 15.0.1 kernel in Wolfram Cloud 1.77.1 (official)",
         "files": [
           "examples/#775 Wolfram Language/hello.wl",
           "examples/#775 Wolfram Language/README.md",
@@ -45577,37 +45577,35 @@
           "examples/#775 Wolfram Language/variants/wls-852bcca4/hello.wls",
           "examples/#775 Wolfram Language/variants/wls-852bcca4/README.md",
           "examples/#775 Wolfram Language/variants/wlt-5420c4e1/hello.wlt",
-          "examples/#775 Wolfram Language/variants/wlt-5420c4e1/README.md"
+          "examples/#775 Wolfram Language/variants/wlt-5420c4e1/README.md",
+          "examples/#775 Wolfram Language/verification/native_20261219_wolfram_cloud.json"
         ],
         "build_command": null,
-        "run_or_check_command": "Check the unchanged sample with Wolfram Engine or Mathematica and confirm the expected result.",
-        "expected_result": "Hello, World! dall’output Print e PASS.",
+        "run_or_check_command": "Evaluate the source of hello.wl in a Wolfram Cloud notebook (or run wolframscript -file hello.wl).",
+        "expected_result": "Print writes Hello, World!.",
         "primary_artifacts": [
           "examples/#775 Wolfram Language/hello.wl"
         ],
         "sources": [
           "https://reference.wolfram.com/language/ref/Print.html",
           "https://reference.wolfram.com/language/ref/StringJoin.html",
-          "https://mathics.org/"
+          "https://www.wolframcloud.com/"
         ]
       },
       "tracking": {
         "implementation_status": "created",
         "existence_verified": true,
         "artifact_created": true,
-        "syntax_verified": false,
-        "semantic_verified": false,
-        "verification_status": "blocked",
-        "verification_platform": "Windows x64, Ubuntu 24.04 WSL2 for Linux tools",
-        "verification_timestamp_utc": "2026-10-08T13:56:46.629655+00:00",
-        "verification_log": "examples/#775 Wolfram Language/verification/native.json",
-        "blockers": [
-          "Wolfram Engine or Mathematica not run. The recorded Mathics3 10.0.1 run used an independent, unofficial implementation and is kept as reference evidence only."
-        ],
-        "notes": "Reopened as pending on 2026-12-18 by the toolchain audit. Corpus policy counts only a language's official or reference toolchain as verification. The Mathics3 10.0.1 run stays in the evidence log as reference but is not counted. Wolfram Engine or Mathematica remains untested.",
+        "syntax_verified": true,
+        "semantic_verified": true,
+        "verification_status": "verified",
+        "verification_platform": "Wolfram Cloud (wolframcloud.com), Basic plan, kernel on Linux x86 (64-bit)",
+        "verification_timestamp_utc": "2026-12-19T09:24:02Z",
+        "verification_log": "examples/#775 Wolfram Language/verification/native_20261219_wolfram_cloud.json",
+        "blockers": [],
+        "notes": "Verified on 2026-12-19 with the official Wolfram Language 15.0.1 kernel in Wolfram Cloud: the unchanged hello.wl printed Hello, World!. The earlier Mathics3 10.0.1 run stays as reference.",
         "verified_artifact_sha256": {
-          "examples/#775 Wolfram Language/hello.wl": "da6af2d870fb3a75e871f74c566f9c8892f05ac507aff4b3681d33896b34e3b6",
-          "examples/#775 Wolfram Language/verify.py": "424a5616f92c0aed00630b82dbbf0743c7f39e6453d82358871afe706f43e88d"
+          "examples/#775 Wolfram Language/hello.wl": "da6af2d870fb3a75e871f74c566f9c8892f05ac507aff4b3681d33896b34e3b6"
         }
       }
     },

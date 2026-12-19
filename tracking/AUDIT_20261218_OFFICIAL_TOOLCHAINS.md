@@ -2,7 +2,7 @@
 
 Since 2026-12-17 the corpus counts only a language's official or reference toolchain as verification. That rule had been applied only to Jai, Stata and Clarion. This audit read the recorded toolchain and evidence log of every verified main sample and applied the rule to all of them.
 
-Main samples after the audit: **776 / 836** with verified syntax (was 831) and **773 / 836** with verified behavior (was 830). After the [second pass](#second-pass-later-on-2026-12-18): **788 / 836** and **778 / 836**. After the [third pass](#third-pass-github-actions-later-on-2026-12-18): **793 / 836** and **786 / 836**. After the [third pass](#third-pass-github-actions-later-on-2026-12-18): **793 / 836** and **786 / 836**.
+Main samples after the audit: **776 / 836** with verified syntax (was 831) and **773 / 836** with verified behavior (was 830). After the [second pass](#second-pass-later-on-2026-12-18): **788 / 836** and **778 / 836**. After the [third pass](#third-pass-github-actions-later-on-2026-12-18): **793 / 836** and **786 / 836**. After the [fourth pass](#fourth-pass-free-online-services-2026-12-19): **794 / 836** and **787 / 836**.
 
 ## How to tell what ran a sample
 
@@ -62,7 +62,7 @@ The only recorded run used an independent, unofficial implementation. It stays i
 | #756 [Visual Basic 6.0](../examples/%23756%20Visual%20Basic%206.0/README.md) | Microsoft Visual Basic 6.0 | VB6 Studio Web 0.6.0 |
 | #773 [Windows Registry Entries](../examples/%23773%20Windows%20Registry%20Entries/README.md) | Windows Registry Editor or reg.exe | reged from chntpw |
 | #774 [Witcher Script](../examples/%23774%20Witcher%20Script/README.md) | The Witcher 3 script compiler (game or REDkit) | A tree-sitter WitcherScript grammar with a probe |
-| #775 [Wolfram Language](../examples/%23775%20Wolfram%20Language/README.md) | Wolfram Engine or Mathematica | Mathics3 10.0.1 |
+| #775 [Wolfram Language](../examples/%23775%20Wolfram%20Language/README.md) (verified on 2026-12-19; see the [fourth pass](#fourth-pass-free-online-services-2026-12-19)) | Wolfram Engine or Mathematica | Mathics3 10.0.1 |
 | #777 [World of Warcraft Addon Data](../examples/%23777%20World%20of%20Warcraft%20Addon%20Data/README.md) | The World of Warcraft client | WoW Addon Sandbox 0.1.0 with Wasmoon |
 | #787 [XPages](../examples/%23787%20XPages/README.md) | HCL Domino | Mojarra JSF 2.2.20 with an XPages tag mapping |
 | #821 [mIRC Script](../examples/%23821%20mIRC%20Script/README.md) (verified on 2026-12-18; see the [second pass](#second-pass-later-on-2026-12-18)) | mIRC | Mirage 0.1.1 |
@@ -166,3 +166,13 @@ Main samples after the third pass: **793 / 836** with verified syntax and **786 
 | Entry | Official toolchain run | Result |
 | --- | --- | --- |
 | #614 [Rez](../examples/%23614%20Rez/README.md) | Apple Rez from Xcode 16.4 on macOS 15.8.3 | Stopped at `#include "Types.r"`: current Xcode ships no Types.r and no `'TEXT'` declaration, so the check needs MPW's Types.r. See the [attempt log](../examples/%23614%20Rez/verification/native_20261218_rez_xcode_attempt.json). |
+
+## Fourth pass: free online services, 2026-12-19
+
+This pass runs main samples in official services that vendors offer free of charge to registered users. Account details are left out of the evidence logs.
+
+Main samples after the fourth pass: **794 / 836** with verified syntax and **787 / 836** with verified behavior.
+
+| Entry | Official toolchain run | Result | Superseded run |
+| --- | --- | --- | --- |
+| #775 [Wolfram Language](../examples/%23775%20Wolfram%20Language/README.md) | Wolfram Language 15.0.1 in Wolfram Cloud 1.77.1 | Printed Hello, World! | Mathics3 10.0.1 |

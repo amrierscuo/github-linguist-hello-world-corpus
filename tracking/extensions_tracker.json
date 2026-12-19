@@ -43307,24 +43307,24 @@
       ],
       "creation_status": "existing",
       "artifact_created": true,
-      "syntax_verified": false,
-      "semantic_verified": false,
-      "verification_log": "examples/#775 Wolfram Language/verification/native.json",
-      "verified_artifact_sha256": {},
+      "syntax_verified": true,
+      "semantic_verified": true,
+      "verification_log": "examples/#775 Wolfram Language/verification/native_20261219_wolfram_cloud.json",
+      "verified_artifact_sha256": {
+        "examples/#775 Wolfram Language/hello.wl": "da6af2d870fb3a75e871f74c566f9c8892f05ac507aff4b3681d33896b34e3b6"
+      },
       "based_on": null,
       "documentation": "examples/#775 Wolfram Language/README.md",
       "supporting_files": [],
-      "validation_command": "python verify.py",
-      "expected_result": "Hello, World! dall’output Print e PASS.",
+      "validation_command": "Evaluate the source of hello.wl in a Wolfram Cloud notebook (or run wolframscript -file hello.wl).",
+      "expected_result": "Print writes Hello, World!.",
       "sources": [
         "https://reference.wolfram.com/language/ref/Print.html",
         "https://reference.wolfram.com/language/ref/StringJoin.html",
-        "https://mathics.org/"
+        "https://www.wolframcloud.com/"
       ],
-      "blockers": [
-        "Wolfram Engine or Mathematica not run. Only an unofficial Mathics3 10.0.1 run is recorded; it is reference evidence, not verification."
-      ],
-      "notes": "Pending: only an unofficial Mathics3 10.0.1 run is recorded; it is reference evidence, not verification."
+      "blockers": [],
+      "notes": "Verified on 2026-12-19 with the official Wolfram Language 15.0.1 kernel in Wolfram Cloud: the unchanged hello.wl printed Hello, World!. The earlier Mathics3 10.0.1 run stays as reference."
     },
     {
       "language_ordinal": 775,
