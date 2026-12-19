@@ -1,0 +1,57 @@
+{
+  "schema_version": 1,
+  "ordinal": 361,
+  "language": "Kit",
+  "timestamp_utc": "2026-12-19T10:33:10Z",
+  "platform": "GitHub-hosted runner macos-15",
+  "scope": "Main sample hello.kit run unchanged by the official toolchain.",
+  "toolchain": "CodeKit 3.38 (build 36870) for macOS (official, 10-day trial)",
+  "toolchain_detail": {
+    "download": "https://codekitapp.com/binaries/codekit.zip",
+    "download_sha256": "793644f7aa2e5029727ea702e823fbef8b93fdf96e17885fce8de54350948ad5",
+    "version": "3.38 (36870)",
+    "signature": "Developer ID Application: Incident 57, Inc. (49EYHPJ4Q3)"
+  },
+  "workflow": {
+    "file": ".github/workflows/verify-official.yml",
+    "job": "codekit",
+    "run_url": "https://github.com/amrierscuo/github-linguist-hello-world-corpus/actions/runs/50476698089",
+    "commit": "095f064524bd93100ad21f4a95b39cc47f5d92d6"
+  },
+  "procedure": "The workflow installed CodeKit on the runner, declined its local network prompt, added a folder that held only hello.kit as a project with codekit-cli, and compiled the file.",
+  "cases": [
+    {
+      "extension": ".kit",
+      "folder": ".",
+      "files": [
+        "hello.kit"
+      ],
+      "sha256": {
+        "hello.kit": "e3c3912f455d46dd6c061ce88ce813c3dad90d038ea9b6393f390818ee039004"
+      },
+      "commands": [
+        "codekit-cli add site",
+        "codekit-cli process site/hello.kit",
+        "codekit-cli log"
+      ],
+      "process_exit_code": 0,
+      "errorCount": 0,
+      "warningCount": 0,
+      "compiledFileCount": 1,
+      "codekit_log": "Compiled successfully. Minified successfully.",
+      "output_file": "build/hello.html",
+      "output_utf8": "<p>Hello, World!</p> ",
+      "output_utf8_hex": "3c703e48656c6c6f2c20576f726c64213c2f703e20",
+      "expected": "The compiled HTML is <p>Hello, World!</p>.",
+      "result": "verified"
+    }
+  ],
+  "screenshot": {
+    "file": "native_20261219_codekit.png",
+    "sha256": "ed1449a35e23aad8bfefb1c1d29aa384d9ab160e5bda962bf1ff86bce18efd36",
+    "note": "Cropped to the application."
+  },
+  "syntax_verified": true,
+  "semantic_verified": true,
+  "notes": "CodeKit's default settings also minify the HTML; the output ends with one space and no newline."
+}

@@ -1,10 +1,10 @@
 # #488 Oberon
 
-## Verification status
+## Verified on December 19, 2026 with ETH Oberon 2.5
 
-Syntax and behavior: **pending**. an ETH Oberon system (Oberon-2 compiler), the official toolchain, has not run this sample. Since 2026-12-17 the corpus counts only a language's official or reference toolchain as verification. The Vishap Oberon Compiler (voc) run recorded below used an independent, unofficial implementation, so it is kept as reference evidence and is not counted (reopened on 2026-12-18).
+The official ETH PlugIn Oberon 2.5 compiled the unchanged `Hello.ob2`. Loading the module wrote `Hello, World!` to the Oberon log. [Evidence](verification/native_20261219_eth_oberon.json), [screenshot](verification/native_20261219_eth_oberon.png) and [public run](https://github.com/amrierscuo/github-linguist-hello-world-corpus/actions/runs/50476698589).
 
-## Reference run on November 18, 2026 (unofficial, not counted)
+## Earlier run on November 18, 2026 (Vishap Oberon Compiler, unofficial, superseded)
 
 The native Oberon-2 translator compiled the original module and linked it with the genuine standard library. The executable printed the exact greeting.
 
@@ -19,11 +19,11 @@ Perform a Oberon- 2 module that uses Out.
 
 ## Toolchain
 
-Compilatore Oberon-2 e modulo standard Out
+ETH PlugIn Oberon 2.5 for Windows, with its standard module Out
 
 ## Procedure
 
-Fill in Hello.ob2 and invoke the Hello form with the Oberon- 2 runtime chosen; register the actual command.
+Run `Compiler.Compile Hello.ob2\s ~`, then load the module with `System.ShowCommands Hello` and read the Oberon log.
 
 ## Expected result
 
@@ -31,12 +31,9 @@ Hello, World!
 
 ## Status
 
-Syntax and behavioral verification pending.
+Syntax and behavior verified.
 
 The file uses the MODULE/IMPORT/BEGIN subset common in Oberon- 2; Out is a real dependence of the chosen runtime.
-
-Remaining requirements:
-- Oberon- 2 compiler and Out library not available; comando/versione must be recorded in the future test.
 
 ## Primary sources
 
@@ -48,6 +45,6 @@ Verification of the main sample and each variant is recorded separately.
 
 | Extension | File / status |
 | --- | --- |
-| `.ob2` | [Hello.ob2](Hello.ob2) created; verification pending (unofficial reference run only) |
+| `.ob2` | [Hello.ob2](Hello.ob2) Syntax and behavior verified |
 
 </details>

@@ -1,10 +1,10 @@
 # #361 Kit
 
-## Verification status
+## Verified on December 19, 2026 with CodeKit 3.38
 
-Syntax and behavior: **pending**. CodeKit, the official toolchain, has not run this sample. Since 2026-12-17 the corpus counts only a language's official or reference toolchain as verification. The grunt-codekit 1.2.1 run recorded below used an independent, unofficial implementation, so it is kept as reference evidence and is not counted (reopened on 2026-12-18).
+The official CodeKit 3.38 compiled the unchanged `hello.kit` with 0 errors and 0 warnings and wrote `<p>Hello, World!</p>`. [Evidence](verification/native_20261219_codekit.json), [screenshot](verification/native_20261219_codekit.png) and [public run](https://github.com/amrierscuo/github-linguist-hello-world-corpus/actions/runs/50476698089).
 
-## Reference run on November 18, 2026 (unofficial, not counted)
+## Earlier run on November 18, 2026 (grunt-codekit 1.2.1, unofficial, superseded)
 
 The compatible Kit renderer executed the original declaration and interpolation. The resulting paragraph contained the exact greeting.
 
@@ -25,23 +25,19 @@ The directives are special comments Kit: assigning $audience and replacing the v
 
 ## Toolchain and reproduction
 
-CodeKit con compiler Kit originale; versione da registrare
+CodeKit 3.38 for macOS
 
 Commands in the example folder with the tools available in PATH. Use a temporary copy for build and output; test dependencies are isolated in work.
 
 ```text
-Compilare hello.kit con CodeKit/Kit.
+codekit-cli process hello.kit
 ```
 
 ## Expected result and status
 
 HTML contains <p> Hello, World! </p>.
 
-Artifact created: yes. syntax verified: no. behavior verified: no.
-
-Documented source; no native parser/compilatore/runtime performed for this item.
-
-Commitments: Original Compiler Kit written for Cocoa/macOS unavailable; maker not executed.
+Artifact created: yes. syntax verified: yes. behavior verified: yes.
 
 ## Primary sources
 
@@ -54,6 +50,6 @@ Verification of the main sample and each variant is recorded separately.
 
 | Extension | File / status |
 | --- | --- |
-| `.kit` | [hello.kit](hello.kit) created; verification pending (unofficial reference run only) |
+| `.kit` | [hello.kit](hello.kit) Syntax and behavior verified |
 
 </details>

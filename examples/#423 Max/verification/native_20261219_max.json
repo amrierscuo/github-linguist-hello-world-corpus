@@ -1,0 +1,57 @@
+{
+  "schema_version": 1,
+  "ordinal": 423,
+  "language": "Max",
+  "timestamp_utc": "2026-12-19T10:34:34Z",
+  "platform": "GitHub-hosted runner windows-2022 (Windows Server 2022 Datacenter, build 20348)",
+  "scope": "Main sample hello.maxpat run unchanged by the official toolchain.",
+  "toolchain": "Cycling '74 Max 9.2.2 for Windows (official, 30-day demo)",
+  "toolchain_detail": {
+    "download": "https://downloads.cdn.cycling74.com/max9/Max922_261208.zip",
+    "download_sha256": "af45da4003093f8d41246a3cc1bacf4050511e6eb3703f295e2734d8153a0893",
+    "version": "9.2.2.63d81bdd4a1",
+    "installer_signature": "Cycling '74"
+  },
+  "workflow": {
+    "file": ".github/workflows/verify-official.yml",
+    "job": "max",
+    "run_url": "https://github.com/amrierscuo/github-linguist-hello-world-corpus/actions/runs/50476698455",
+    "commit": "095f064524bd93100ad21f4a95b39cc47f5d92d6"
+  },
+  "procedure": "The workflow installed Max on the runner, opened hello.maxpat and sent one mouse click to its message box. Screenshots were taken before and after the click; the console line appears only after it. The console text was read from the screenshot.",
+  "cases": [
+    {
+      "extension": ".maxpat",
+      "folder": ".",
+      "files": [
+        "hello.maxpat"
+      ],
+      "sha256": {
+        "hello.maxpat": "8c7df2db3b27682ef64b79499d597318a08fb53d10fafc5c5120304c9995c920"
+      },
+      "commands": [
+        "Max.exe hello.maxpat",
+        "click the message box"
+      ],
+      "console_before_click": [
+        "adportaudio: PortAudio error Insufficient memory",
+        "ad_mme: No MME input or output devices found."
+      ],
+      "console_after_click": [
+        "adportaudio: PortAudio error Insufficient memory",
+        "ad_mme: No MME input or output devices found.",
+        "greeting: Hello, World!"
+      ],
+      "expected": "The patch opens and, after a click on the message box, the Max Console shows the greeting source with Hello, World!.",
+      "result": "verified"
+    }
+  ],
+  "screenshot": {
+    "file": "native_20261219_max.png",
+    "sha256": "ebd8183111e044b38ae3f45a225e72389015629599c129505baca290d4a7aca5",
+    "note": "Cropped to the application."
+  },
+  "syntax_verified": true,
+  "semantic_verified": true,
+  "notes": "The two audio messages come from the runner, which has no sound device; the patch uses no audio. Only the main hello.maxpat was run; the variants, including the second hello.maxpat, were not."
+}

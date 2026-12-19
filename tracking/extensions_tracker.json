@@ -20689,23 +20689,23 @@
       ],
       "creation_status": "existing",
       "artifact_created": true,
-      "syntax_verified": false,
-      "semantic_verified": false,
-      "verification_log": "examples/#361 Kit/verification/native_20261118_wave736_main.json",
-      "verified_artifact_sha256": {},
+      "syntax_verified": true,
+      "semantic_verified": true,
+      "verification_log": "examples/#361 Kit/verification/native_20261219_codekit.json",
+      "verified_artifact_sha256": {
+        "examples/#361 Kit/hello.kit": "e3c3912f455d46dd6c061ce88ce813c3dad90d038ea9b6393f390818ee039004"
+      },
       "based_on": null,
       "documentation": "examples/#361 Kit/README.md",
       "supporting_files": [],
-      "validation_command": "Compilare hello.kit con CodeKit/Kit.",
-      "expected_result": "HTML contiene <p>Hello, World!</p>.",
+      "validation_command": "Add the folder to CodeKit and run codekit-cli process hello.kit, then read build/hello.html.",
+      "expected_result": "The compiled HTML is <p>Hello, World!</p>.",
       "sources": [
-        "https://codekitapp.com/help/kit/index.html",
-        "https://github.com/bdkjones/Kit"
+        "https://codekitapp.com/help/kit/",
+        "https://codekitapp.com/help/read-only/"
       ],
-      "blockers": [
-        "CodeKit not run. Only an unofficial grunt-codekit 1.2.1 run is recorded; it is reference evidence, not verification."
-      ],
-      "notes": "Pending: only an unofficial grunt-codekit 1.2.1 run is recorded; it is reference evidence, not verification."
+      "blockers": [],
+      "notes": "Verified on 2026-12-19 with the official CodeKit 3.38 on a GitHub-hosted runner. CodeKit's default settings also minify the HTML; the output ends with one space and no newline. The earlier grunt-codekit 1.2.1 run stays as reference."
     },
     {
       "language_ordinal": 362,
@@ -23899,8 +23899,8 @@
       "based_on": null,
       "documentation": "examples/#423 Max/README.md",
       "supporting_files": [],
-      "validation_command": "Aprire hello.maxpat; cliccare il message box e leggere la Max Console.",
-      "expected_result": "patch accettato; console contiene greeting: Hello, World!.",
+      "validation_command": "Open hello.maxpat in Max, click the message box and read the Max Console.",
+      "expected_result": "The patch opens and, after a click on the message box, the Max Console shows the greeting source with Hello, World!.",
       "sources": [
         {
           "title": "Cycling ’74 message",
@@ -23912,9 +23912,9 @@
         }
       ],
       "blockers": [
-        "Runtime Max non disponibile."
+        "The main hello.maxpat is verified with Max 9.2.2; the variant's hello.maxpat has not been run, so this pair stays pending."
       ],
-      "notes": "Non produce audio: è un patch di messaggi con una connessione. Un generico parser JSON non valida il namespace o l’esecuzione Max."
+      "notes": "The main hello.maxpat is verified with Max 9.2.2; the variant's hello.maxpat has not been run, so this pair stays pending."
     },
     {
       "language_ordinal": 423,
@@ -26849,22 +26849,23 @@
       ],
       "creation_status": "existing",
       "artifact_created": true,
-      "syntax_verified": false,
-      "semantic_verified": false,
-      "verification_log": "examples/#488 Oberon/verification/native_20261118_main.json",
-      "verified_artifact_sha256": {},
+      "syntax_verified": true,
+      "semantic_verified": true,
+      "verification_log": "examples/#488 Oberon/verification/native_20261219_eth_oberon.json",
+      "verified_artifact_sha256": {
+        "examples/#488 Oberon/Hello.ob2": "6be6c3a7730bf9fa521e006668aec53c97f6ab5a2ef4ea4e3004149e770619c6"
+      },
       "based_on": null,
       "documentation": "examples/#488 Oberon/README.md",
       "supporting_files": [],
-      "validation_command": "Compilare Hello.ob2 e invocare il modulo Hello con il runtime Oberon-2 scelto; registrare il comando effettivo.",
-      "expected_result": "Hello, World!",
+      "validation_command": "In ETH Oberon run Compiler.Compile Hello.ob2\\s ~ and then System.ShowCommands Hello, and read the log.",
+      "expected_result": "Module Hello compiles and writes Hello, World! to the Oberon log.",
       "sources": [
+        "https://ftp.gwdg.de/pub/languages/oberon/ftp.inf.ethz.ch/System3/",
         "https://www.inf.ethz.ch/personal/wirth/Oberon/Oberon07.Report.pdf"
       ],
-      "blockers": [
-        "an ETH Oberon system (Oberon-2 compiler) not run. Only an unofficial Vishap Oberon Compiler (voc) run is recorded; it is reference evidence, not verification."
-      ],
-      "notes": "Pending: only an unofficial Vishap Oberon Compiler (voc) run is recorded; it is reference evidence, not verification."
+      "blockers": [],
+      "notes": "Verified on 2026-12-19 with the official ETH Oberon 2.5 on a GitHub-hosted runner. The runner's user and machine name are masked in the log. ETH Oberon reports Windows Server 2022 as Windows Vista 6.2.9200. The earlier Vishap Oberon Compiler (voc) run stays as reference."
     },
     {
       "language_ordinal": 489,

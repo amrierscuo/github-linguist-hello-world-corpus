@@ -21253,36 +21253,36 @@
         "ace_mode": "html"
       },
       "example": {
-        "semantic_goal": "Renderizzare un template Kit con variabile audience e ottenere il paragrafo Hello, World!.",
-        "validation_mode": "native_codekit_kit_template_render",
-        "toolchain": "CodeKit (official toolchain, not yet run); grunt-codekit 1.2.1 was run as an unofficial reference only",
+        "semantic_goal": "Render a Kit template with a variable for the audience and get the Hello, World! paragraph.",
+        "validation_mode": "native_codekit_compile",
+        "toolchain": "CodeKit 3.38 (build 36870) for macOS (official, 10-day trial)",
         "files": [
           "examples/#361 Kit/README.md",
           "examples/#361 Kit/hello.kit",
-          "examples/#361 Kit/verification/native_20261118_wave736_main.json"
+          "examples/#361 Kit/verification/native_20261118_wave736_main.json",
+          "examples/#361 Kit/verification/native_20261219_codekit.json",
+          "examples/#361 Kit/verification/native_20261219_codekit.png"
         ],
         "build_command": null,
-        "run_or_check_command": "Check the unchanged sample with CodeKit and confirm the expected result.",
-        "expected_result": "HTML contiene <p>Hello, World!</p>.",
+        "run_or_check_command": "Add the folder to CodeKit and run codekit-cli process hello.kit, then read build/hello.html.",
+        "expected_result": "The compiled HTML is <p>Hello, World!</p>.",
         "sources": [
-          "https://codekitapp.com/help/kit/index.html",
-          "https://github.com/bdkjones/Kit"
+          "https://codekitapp.com/help/kit/",
+          "https://codekitapp.com/help/read-only/"
         ]
       },
       "tracking": {
         "implementation_status": "created",
         "existence_verified": true,
         "artifact_created": true,
-        "syntax_verified": false,
-        "semantic_verified": false,
-        "verification_status": "blocked",
-        "verification_platform": "Linux-6.6.87.2-microsoft-standard-WSL2-x86_64-with-glibc2.39",
-        "verification_timestamp_utc": "2026-11-18T19:12:16.837450+00:00",
-        "verification_log": "examples/#361 Kit/verification/native_20261118_wave736_main.json",
-        "blockers": [
-          "CodeKit not run. The recorded grunt-codekit 1.2.1 run used an independent, unofficial implementation and is kept as reference evidence only."
-        ],
-        "notes": "Reopened as pending on 2026-12-18 by the toolchain audit. Corpus policy counts only a language's official or reference toolchain as verification. The grunt-codekit 1.2.1 run stays in the evidence log as reference but is not counted. CodeKit remains untested.",
+        "syntax_verified": true,
+        "semantic_verified": true,
+        "verification_status": "verified",
+        "verification_platform": "GitHub-hosted runner macos-15",
+        "verification_timestamp_utc": "2026-12-19T10:33:10Z",
+        "verification_log": "examples/#361 Kit/verification/native_20261219_codekit.json",
+        "blockers": [],
+        "notes": "Verified on 2026-12-19 with the official CodeKit 3.38 on a GitHub-hosted runner. CodeKit's default settings also minify the HTML; the output ends with one space and no newline. The earlier grunt-codekit 1.2.1 run stays as reference.",
         "verified_artifact_sha256": {
           "examples/#361 Kit/hello.kit": "e3c3912f455d46dd6c061ce88ce813c3dad90d038ea9b6393f390818ee039004"
         }
@@ -24802,9 +24802,9 @@
         "ace_mode": "json"
       },
       "example": {
-        "semantic_goal": "Aprire un patch Max e inviare il saluto al print object cliccando il message box.",
-        "validation_mode": "load_patch_and_assert_console",
-        "toolchain": "Cycling '74 Max (official toolchain, not yet run); Pure Data with a Max message-graph adapter was run as an unofficial reference only",
+        "semantic_goal": "Open a Max patch and send the greeting to a print object by clicking its message box.",
+        "validation_mode": "native_max_console",
+        "toolchain": "Cycling '74 Max 9.2.2 for Windows (official, 30-day demo)",
         "files": [
           "examples/#423 Max/hello.maxpat",
           "examples/#423 Max/variants/maxhelp-2204353b/hello.maxhelp",
@@ -24816,11 +24816,13 @@
           "examples/#423 Max/variants/mxt-8fccfadd/README.md",
           "examples/#423 Max/variants/pat-b636baf1/hello.pat",
           "examples/#423 Max/variants/pat-b636baf1/README.md",
-          "examples/#423 Max/verification/native_20261119_wave800_main.json"
+          "examples/#423 Max/verification/native_20261119_wave800_main.json",
+          "examples/#423 Max/verification/native_20261219_max.json",
+          "examples/#423 Max/verification/native_20261219_max.png"
         ],
         "build_command": null,
-        "run_or_check_command": "Check the unchanged sample with Cycling '74 Max and confirm the expected result.",
-        "expected_result": "patch accettato; console contiene greeting: Hello, World!.",
+        "run_or_check_command": "Open hello.maxpat in Max, click the message box and read the Max Console.",
+        "expected_result": "The patch opens and, after a click on the message box, the Max Console shows the greeting source with Hello, World!.",
         "sources": [
           {
             "title": "Cycling ’74 message",
@@ -24829,6 +24831,10 @@
           {
             "title": "Cycling ’74 print",
             "url": "https://docs.cycling74.com/reference/print/"
+          },
+          {
+            "title": "Max downloads and demo terms",
+            "url": "https://cycling74.com/downloads"
           }
         ]
       },
@@ -24836,16 +24842,14 @@
         "implementation_status": "created",
         "existence_verified": true,
         "artifact_created": true,
-        "syntax_verified": false,
-        "semantic_verified": false,
-        "verification_status": "blocked",
-        "verification_platform": "Linux-6.6.87.2-microsoft-standard-WSL2-x86_64-with-glibc2.39",
-        "verification_timestamp_utc": "2026-11-19T13:48:47.167226+00:00",
-        "verification_log": "examples/#423 Max/verification/native_20261119_wave800_main.json",
-        "blockers": [
-          "Cycling '74 Max not run. The recorded Pure Data with a Max message-graph adapter run used an independent, unofficial implementation and is kept as reference evidence only."
-        ],
-        "notes": "Reopened as pending on 2026-12-18 by the toolchain audit. Corpus policy counts only a language's official or reference toolchain as verification. The Pure Data with a Max message-graph adapter run stays in the evidence log as reference but is not counted. Cycling '74 Max remains untested.",
+        "syntax_verified": true,
+        "semantic_verified": true,
+        "verification_status": "verified",
+        "verification_platform": "GitHub-hosted runner windows-2022 (Windows Server 2022 Datacenter, build 20348)",
+        "verification_timestamp_utc": "2026-12-19T10:34:34Z",
+        "verification_log": "examples/#423 Max/verification/native_20261219_max.json",
+        "blockers": [],
+        "notes": "Verified on 2026-12-19 with the official Max 9.2.2 on a GitHub-hosted runner. The two audio messages come from the runner, which has no sound device; the patch uses no audio. Only the main hello.maxpat was run; the variants, including the second hello.maxpat, were not. The earlier Pure Data with a Max message-graph adapter run stays as reference.",
         "verified_artifact_sha256": {
           "examples/#423 Max/hello.maxpat": "8c7df2db3b27682ef64b79499d597318a08fb53d10fafc5c5120304c9995c920"
         }
@@ -28475,18 +28479,21 @@
         "ace_mode": "text"
       },
       "example": {
-        "semantic_goal": "Eseguire un modulo Oberon-2 che usa Out.",
-        "validation_mode": "native_tool_or_format_consumer",
-        "toolchain": "an ETH Oberon system (Oberon-2 compiler) (official toolchain, not yet run); Vishap Oberon Compiler (voc) was run as an unofficial reference only",
+        "semantic_goal": "Run an Oberon-2 module that writes the greeting with Out.",
+        "validation_mode": "native_eth_oberon_compile_and_load",
+        "toolchain": "ETH PlugIn Oberon 2.5 for Windows (18.12.2010) (official)",
         "files": [
           "examples/#488 Oberon/Hello.ob2",
           "examples/#488 Oberon/README.md",
-          "examples/#488 Oberon/verification/native_20261118_main.json"
+          "examples/#488 Oberon/verification/native_20261118_main.json",
+          "examples/#488 Oberon/verification/native_20261219_eth_oberon.json",
+          "examples/#488 Oberon/verification/native_20261219_eth_oberon.png"
         ],
         "build_command": null,
-        "run_or_check_command": "Check the unchanged sample with an ETH Oberon system (Oberon-2 compiler) and confirm the expected result.",
-        "expected_result": "Hello, World!",
+        "run_or_check_command": "In ETH Oberon run Compiler.Compile Hello.ob2\\s ~ and then System.ShowCommands Hello, and read the log.",
+        "expected_result": "Module Hello compiles and writes Hello, World! to the Oberon log.",
         "sources": [
+          "https://ftp.gwdg.de/pub/languages/oberon/ftp.inf.ethz.ch/System3/",
           "https://www.inf.ethz.ch/personal/wirth/Oberon/Oberon07.Report.pdf"
         ]
       },
@@ -28494,16 +28501,14 @@
         "implementation_status": "created",
         "existence_verified": true,
         "artifact_created": true,
-        "syntax_verified": false,
-        "semantic_verified": false,
-        "verification_status": "blocked",
-        "verification_platform": "Linux-6.6.87.2-microsoft-standard-WSL2-x86_64-with-glibc2.39",
-        "verification_timestamp_utc": "2026-11-18T17:38:18.095124+00:00",
-        "verification_log": "examples/#488 Oberon/verification/native_20261118_main.json",
-        "blockers": [
-          "an ETH Oberon system (Oberon-2 compiler) not run. The recorded Vishap Oberon Compiler (voc) run used an independent, unofficial implementation and is kept as reference evidence only."
-        ],
-        "notes": "Reopened as pending on 2026-12-18 by the second pass of the toolchain audit. Corpus policy counts only a language's official or reference toolchain as verification. The Vishap Oberon Compiler (voc) run stays in the evidence log as reference but is not counted. an ETH Oberon system (Oberon-2 compiler) remains untested.",
+        "syntax_verified": true,
+        "semantic_verified": true,
+        "verification_status": "verified",
+        "verification_platform": "GitHub-hosted runner windows-2022 (Windows Server 2022 Datacenter, build 20348)",
+        "verification_timestamp_utc": "2026-12-19T10:33:11Z",
+        "verification_log": "examples/#488 Oberon/verification/native_20261219_eth_oberon.json",
+        "blockers": [],
+        "notes": "Verified on 2026-12-19 with the official ETH Oberon 2.5 on a GitHub-hosted runner. The runner's user and machine name are masked in the log. ETH Oberon reports Windows Server 2022 as Windows Vista 6.2.9200. The earlier Vishap Oberon Compiler (voc) run stays as reference.",
         "verified_artifact_sha256": {
           "examples/#488 Oberon/Hello.ob2": "6be6c3a7730bf9fa521e006668aec53c97f6ab5a2ef4ea4e3004149e770619c6"
         }

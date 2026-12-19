@@ -364,7 +364,7 @@ This table reports the main sample's status. Variant states are tracked separate
 | #358 | [KiCad Legacy Layout](../examples/%23358%20KiCad%20Legacy%20Layout/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
 | #359 | [KiCad Schematic](../examples/%23359%20KiCad%20Schematic/README.md) | Yes | Yes | Yes | 3/3 | Evidence recorded |
 | #360 | [Kickstart](../examples/%23360%20Kickstart/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
-| #361 | [Kit](../examples/%23361%20Kit/README.md) | Yes | Pending | Pending | 1/1 | CodeKit not run; unofficial grunt-codekit 1.2.1 run kept as reference only. |
+| #361 | [Kit](../examples/%23361%20Kit/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
 | #362 | [KoLmafia ASH](../examples/%23362%20KoLmafia%20ASH/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
 | #363 | [Koka](../examples/%23363%20Koka/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
 | #364 | [Kotlin](../examples/%23364%20Kotlin/README.md) | Yes | Yes | Yes | 3/3 | Evidence recorded |
@@ -426,7 +426,7 @@ This table reports the main sample's status. Variant states are tracked separate
 | #420 | [Mask](../examples/%23420%20Mask/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
 | #421 | [Mathematical Programming System](../examples/%23421%20Mathematical%20Programming%20System/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
 | #422 | [Maven POM](../examples/%23422%20Maven%20POM/README.md) | Yes | Yes | Yes | Nomi speciali / altra modalità | Evidence recorded |
-| #423 | [Max](../examples/%23423%20Max/README.md) | Yes | Pending | Pending | 5/5 | Cycling '74 Max not run; unofficial Pure Data with a Max message-graph adapter run kept as reference only. |
+| #423 | [Max](../examples/%23423%20Max/README.md) | Yes | Yes | Yes | 5/5 | Evidence recorded |
 | #424 | [MeTTa](../examples/%23424%20MeTTa/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
 | #425 | [Mercury](../examples/%23425%20Mercury/README.md) | Yes | Yes | Yes | 2/2 | Evidence recorded |
 | #426 | [Mermaid](../examples/%23426%20Mermaid/README.md) | Yes | Yes | Yes | 2/2 | Evidence recorded |
@@ -491,7 +491,7 @@ This table reports the main sample's status. Variant states are tracked separate
 | #485 | [OCaml](../examples/%23485%20OCaml/README.md) | Yes | Yes | Yes | 7/7 | Evidence recorded |
 | #486 | [OMNeT++ MSG](../examples/%23486%20OMNeT%2B%2B%20MSG/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
 | #487 | [OMNeT++ NED](../examples/%23487%20OMNeT%2B%2B%20NED/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
-| #488 | [Oberon](../examples/%23488%20Oberon/README.md) | Yes | Pending | Pending | 1/1 | an ETH Oberon system (Oberon-2 compiler) not run; unofficial Vishap Oberon Compiler (voc) run kept as reference only. |
+| #488 | [Oberon](../examples/%23488%20Oberon/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
 | #489 | [ObjDump](../examples/%23489%20ObjDump/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
 | #490 | [Object Data Instance Notation](../examples/%23490%20Object%20Data%20Instance%20Notation/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
 | #491 | [ObjectScript](../examples/%23491%20ObjectScript/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |

@@ -2,7 +2,7 @@
 
 Since 2026-12-17 the corpus counts only a language's official or reference toolchain as verification. That rule had been applied only to Jai, Stata and Clarion. This audit read the recorded toolchain and evidence log of every verified main sample and applied the rule to all of them.
 
-Main samples after the audit: **776 / 836** with verified syntax (was 831) and **773 / 836** with verified behavior (was 830). After the [second pass](#second-pass-later-on-2026-12-18): **788 / 836** and **778 / 836**. After the [third pass](#third-pass-github-actions-later-on-2026-12-18): **793 / 836** and **786 / 836**. After the [fourth pass](#fourth-pass-free-online-services-2026-12-19): **795 / 836** and **788 / 836**.
+Main samples after the audit: **776 / 836** with verified syntax (was 831) and **773 / 836** with verified behavior (was 830). After the [second pass](#second-pass-later-on-2026-12-18): **788 / 836** and **778 / 836**. After the [third pass](#third-pass-github-actions-later-on-2026-12-18): **793 / 836** and **786 / 836**. After the [fourth pass](#fourth-pass-free-online-services-2026-12-19): **798 / 836** and **791 / 836**.
 
 ## How to tell what ran a sample
 
@@ -31,13 +31,13 @@ The only recorded run used an independent, unofficial implementation. It stays i
 | #296 [HolyC](../examples/%23296%20HolyC/README.md) (verified on 2026-12-18; see the [second pass](#second-pass-later-on-2026-12-18)) | TempleOS | Aiwnios 0.9.0 |
 | #301 [IDL](../examples/%23301%20IDL/README.md) | NV5 IDL | GDL 1.0.4 (GNU Data Language) |
 | #321 [JASS](../examples/%23321%20JASS/README.md) | Warcraft III | WurstScript 2.1.0 with an emulated debug callback |
-| #361 [Kit](../examples/%23361%20Kit/README.md) | CodeKit | grunt-codekit 1.2.1 |
+| #361 [Kit](../examples/%23361%20Kit/README.md) (verified on 2026-12-19; see the [fourth pass](#fourth-pass-free-online-services-2026-12-19)) | CodeKit | grunt-codekit 1.2.1 |
 | #370 [LSL](../examples/%23370%20LSL/README.md) | Second Life | Lummao 0.5.2 |
 | #371 [LTspice Symbol](../examples/%23371%20LTspice%20Symbol/README.md) | LTspice | spicelib 1.6.4 |
 | #389 [Liquid](../examples/%23389%20Liquid/README.md) | Shopify's Liquid reference implementation (Ruby gem) | LiquidJS 10.30.0 |
 | #399 [LookML](../examples/%23399%20LookML/README.md) | Looker | lkml 1.3.7 with SQLite |
 | #407 [MATLAB](../examples/%23407%20MATLAB/README.md) (verified on 2026-12-18; see the [third pass](#third-pass-github-actions-later-on-2026-12-18)) | MATLAB | GNU Octave 8.4.0 |
-| #423 [Max](../examples/%23423%20Max/README.md) | Cycling '74 Max | Pure Data with a Max message-graph adapter |
+| #423 [Max](../examples/%23423%20Max/README.md) (verified on 2026-12-19; see the [fourth pass](#fourth-pass-free-online-services-2026-12-19)) | Cycling '74 Max | Pure Data with a Max message-graph adapter |
 | #429 [Microsoft Developer Studio Project](../examples/%23429%20Microsoft%20Developer%20Studio%20Project/README.md) | Microsoft Visual C++ 6.0 (Developer Studio) | A custom VC6 project reader with GCC |
 | #433 [MiniYAML](../examples/%23433%20MiniYAML/README.md) | OpenRA's own MiniYaml loader | cnc-formats 0.1.0-alpha.5 |
 | #441 [Module Management System](../examples/%23441%20Module%20Management%20System/README.md) | MMS on OpenVMS | OpenVMX with MadGoat MMK |
@@ -126,7 +126,7 @@ The recorded run used an independent, unofficial implementation. It stays in the
 | --- | --- | --- |
 | #168 [Dockerfile](../examples/%23168%20Dockerfile/README.md) (verified on 2026-12-18; see the [third pass](#third-pass-github-actions-later-on-2026-12-18)) | Docker (docker build) | Google Kaniko v1.23.2 |
 | #233 [GSC](../examples/%23233%20GSC/README.md) | The Call of Duty engine's own GSC compiler and runtime | xensik GSC Tool 1.5.1.359 |
-| #488 [Oberon](../examples/%23488%20Oberon/README.md) | An ETH Oberon system (Oberon-2 compiler) | Vishap Oberon Compiler (voc) |
+| #488 [Oberon](../examples/%23488%20Oberon/README.md) (verified on 2026-12-19; see the [fourth pass](#fourth-pass-free-online-services-2026-12-19)) | An ETH Oberon system (Oberon-2 compiler) | Vishap Oberon Compiler (voc) |
 
 ### Reopened: behavior pending, syntax kept (7)
 
@@ -171,9 +171,19 @@ Main samples after the third pass: **793 / 836** with verified syntax and **786 
 
 This pass runs main samples in official services that vendors offer free of charge to registered users. Account details are left out of the evidence logs.
 
-Main samples after the fourth pass: **795 / 836** with verified syntax and **788 / 836** with verified behavior.
+Main samples after the fourth pass: **798 / 836** with verified syntax and **791 / 836** with verified behavior.
 
 | Entry | Official toolchain run | Result | Superseded run |
 | --- | --- | --- | --- |
 | #629 [SAS](../examples/%23629%20SAS/README.md) | SAS 9.4 M9 in SAS OnDemand for Academics | Wrote Hello, World! in the log | StatLang 0.2.0 |
 | #775 [Wolfram Language](../examples/%23775%20Wolfram%20Language/README.md) | Wolfram Language 15.0.1 in Wolfram Cloud 1.77.1 | Printed Hello, World! | Mathics3 10.0.1 |
+
+### Desktop tools on GitHub-hosted runners (3)
+
+Three more samples ran in desktop applications that need no account, with the manual workflow [verify-official.yml](../.github/workflows/verify-official.yml). Max and CodeKit ran as time-limited trials, under their vendors' terms.
+
+| Entry | Official toolchain run | Result | Superseded run |
+| --- | --- | --- | --- |
+| #361 [Kit](../examples/%23361%20Kit/README.md) | CodeKit 3.38 | Compiled to `<p>Hello, World!</p>` | grunt-codekit 1.2.1 |
+| #423 [Max](../examples/%23423%20Max/README.md) | Cycling '74 Max 9.2.2 for Windows | Printed Hello, World! in the Max Console | Pure Data with a Max message-graph adapter |
+| #488 [Oberon](../examples/%23488%20Oberon/README.md) | ETH PlugIn Oberon 2.5 for Windows | Compiled; wrote Hello, World! to the Oberon log | Vishap Oberon Compiler (voc) |

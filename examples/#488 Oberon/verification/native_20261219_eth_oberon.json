@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "ordinal": 488,
+  "language": "Oberon",
+  "timestamp_utc": "2026-12-19T10:33:11Z",
+  "platform": "GitHub-hosted runner windows-2022 (Windows Server 2022 Datacenter, build 20348)",
+  "scope": "Main sample Hello.ob2 run unchanged by the official toolchain.",
+  "toolchain": "ETH PlugIn Oberon 2.5 for Windows (18.12.2010) (official)",
+  "toolchain_detail": {
+    "download": "https://ftp.gwdg.de/pub/languages/oberon/ftp.inf.ethz.ch/System3/Win95NT/PlugIn/WinOberon.zip",
+    "download_sha256": "7c5d28788c4c04508b0ae3bb7c1be6efa00f6e5c0c44924e26e7be4578e16b5e",
+    "version": "Win32 2.5 (18.12.2010)",
+    "source": "GWDG mirror of the ETH Zurich FTP archive"
+  },
+  "workflow": {
+    "file": ".github/workflows/verify-official.yml",
+    "job": "oberon",
+    "run_url": "https://github.com/amrierscuo/github-linguist-hello-world-corpus/actions/runs/50476698589",
+    "commit": "095f064524bd93100ad21f4a95b39cc47f5d92d6"
+  },
+  "procedure": "The workflow unpacked ETH Oberon, deleted the Hello.Obj that ships with it, imported oberon.reg and let Oberon run the commands below at startup. ShowCommands loads module Hello, which runs its body. A small helper module, SaveLog, then saved the Oberon log.",
+  "cases": [
+    {
+      "extension": ".ob2",
+      "folder": ".",
+      "files": [
+        "Hello.ob2"
+      ],
+      "sha256": {
+        "Hello.ob2": "6be6c3a7730bf9fa521e006668aec53c97f6ab5a2ef4ea4e3004149e770619c6"
+      },
+      "commands": [
+        "Compiler.Compile Hello.ob2\\s ~",
+        "System.ShowCommands Hello"
+      ],
+      "oberon_log": [
+        "ETH PlugIn Oberon for WindowsTM / Win32 2.5 (18.12.2010)",
+        "\t on Windows Vista Version 6.2.9200  <runner>",
+        "",
+        "Oberon Portable Compiler / nw, rc, nm, tk, prk",
+        "Oberon Parser (Active & X Extensions) / prk",
+        "Hello.ob2 compiling Hello new symbol file   26",
+        "Hello, World!",
+        "SaveLog.Mod compiling SaveLog new symbol file   195"
+      ],
+      "object_file": "Hello.Obj, 172 bytes",
+      "expected": "Module Hello compiles and writes Hello, World! to the Oberon log.",
+      "result": "verified"
+    }
+  ],
+  "screenshot": {
+    "file": "native_20261219_eth_oberon.png",
+    "sha256": "5f57d0243184671a68373d8b8b58d0bf03f86497dabc5139ec04785cc3ed7d41",
+    "note": "Cropped to the application."
+  },
+  "syntax_verified": true,
+  "semantic_verified": true,
+  "notes": "The runner's user and machine name are masked in the log. ETH Oberon reports Windows Server 2022 as Windows Vista 6.2.9200."
+}
