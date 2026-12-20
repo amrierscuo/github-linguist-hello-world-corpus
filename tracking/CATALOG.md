@@ -617,7 +617,7 @@ This table reports the main sample's status. Variant states are tracked separate
 | #611 | [Regular Expression](../examples/%23611%20Regular%20Expression/README.md) | Yes | Yes | Yes | 2/2 | Evidence recorded |
 | #612 | [Ren'Py](../examples/%23612%20Ren%27Py/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
 | #613 | [RenderScript](../examples/%23613%20RenderScript/README.md) | Yes | Yes | Yes | 2/2 | Evidence recorded |
-| #614 | [Rez](../examples/%23614%20Rez/README.md) | Yes | Pending | Pending | 1/1 | Apple Rez with MPW's Types.r not run: Xcode 16.4's Rez stops at Types.r, which current Xcode no longer ships; unofficial Retro68 Rez run kept as reference only. |
+| #614 | [Rez](../examples/%23614%20Rez/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
 | #615 | [Rhai](../examples/%23615%20Rhai/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
 | #616 | [Rich Text Format](../examples/%23616%20Rich%20Text%20Format/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
 | #617 | [Ring](../examples/%23617%20Ring/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |

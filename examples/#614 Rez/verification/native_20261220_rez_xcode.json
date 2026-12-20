@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "ordinal": 614,
+  "language": "Rez",
+  "timestamp_utc": "2026-12-20T18:13:20Z",
+  "platform": "GitHub-hosted runner macos-15-intel (macOS 15.8.3)",
+  "scope": "Main sample hello.r compiled unchanged by the official toolchain.",
+  "toolchain": "Apple Rez and DeRez from Xcode 16.4 (16F6) on macOS 15.8.3 (official)",
+  "toolchain_detail": {
+    "product": "Xcode",
+    "version": "16.4",
+    "build": "16F6",
+    "tools": [
+      "Rez",
+      "DeRez"
+    ]
+  },
+  "workflow": {
+    "file": ".github/workflows/verify-official.yml",
+    "job": "rez",
+    "run_url": "https://github.com/amrierscuo/github-linguist-hello-world-corpus/actions/runs/50661570738",
+    "commit": "0044bb8441fc95840ab879c02aa4ad0375973d93"
+  },
+  "procedure": "Rez compiled hello.r to a resource file. DeRez decompiled it twice, as raw data and with the sample's own type declaration. The raw bytes were compared with Hello, World!. A copy without the type declaration was compiled as a negative control.",
+  "cases": [
+    {
+      "extension": ".r",
+      "folder": ".",
+      "files": [
+        "hello.r"
+      ],
+      "sha256": {
+        "hello.r": "33f527de96f3ed41b173f46b9179ec2aafc89ba2fc01373d37830147616a2f7b"
+      },
+      "commands": [
+        "Rez -useDF -o hello.rsrc hello.r",
+        "DeRez -useDF hello.rsrc"
+      ],
+      "output": "data 'TEXT' (128) {\n\t$\"4865 6C6C 6F2C 2057 6F72 6C64 21\"                   /* Hello, World! */\n};",
+      "expected": "DeRez shows resource 'TEXT' (128) with the data Hello, World!.",
+      "result": "verified"
+    }
+  ],
+  "negative_control": {
+    "change": "hello.r without the type declaration",
+    "output": "broken.r:2: ### Rez - Can't find the declaration for the resource type 'TEXT' (0x54455854).\nbroken.r: ### Rez - Since errors occurred, broken.rsrc's resource fork was not completely updated.",
+    "result": "rejected"
+  },
+  "syntax_verified": true,
+  "semantic_verified": true,
+  "notes": "Verified on 2026-12-20. The sample declares the 'TEXT' type itself instead of including MPW's Types.r, which current Xcode no longer ships. The earlier Retro68 Rez run stays as reference."
+}

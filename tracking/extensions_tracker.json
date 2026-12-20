@@ -33768,22 +33768,22 @@
       ],
       "creation_status": "existing",
       "artifact_created": true,
-      "syntax_verified": false,
-      "semantic_verified": false,
-      "verification_log": "examples/#614 Rez/verification/native_20261118_wave736_main.json",
-      "verified_artifact_sha256": {},
+      "syntax_verified": true,
+      "semantic_verified": true,
+      "verification_log": "examples/#614 Rez/verification/native_20261220_rez_xcode.json",
+      "verified_artifact_sha256": {
+        "examples/#614 Rez/hello.r": "33f527de96f3ed41b173f46b9179ec2aafc89ba2fc01373d37830147616a2f7b"
+      },
       "based_on": null,
       "documentation": "examples/#614 Rez/README.md",
       "supporting_files": [],
-      "validation_command": "Rez -i <MPW RIncludes> -useDF -o hello.rsrc hello.r; DeRez -useDF hello.rsrc",
+      "validation_command": "Rez -useDF -o hello.rsrc hello.r; DeRez -useDF hello.rsrc",
       "expected_result": "DeRez shows resource 'TEXT' (128) with the data Hello, World!.",
       "sources": [
         "https://developer.apple.com/library/archive/documentation/DeveloperTools/Conceptual/Cpp/Resources/Resources.html"
       ],
-      "blockers": [
-        "Apple Rez with MPW's Types.r not run. Xcode 16.4's Rez stops at #include \"Types.r\" because current Xcode ships no Types.r and no 'TEXT' declaration (checked on 2026-12-18). The recorded Retro68 Rez run used an independent, unofficial implementation and is kept as reference evidence only."
-      ],
-      "notes": "Pending: Xcode 16.4's Rez cannot compile the sample without MPW's Types.r (2026-12-18). Only an unofficial Retro68 Rez run is recorded; it is reference evidence, not verification."
+      "blockers": [],
+      "notes": "Verified on 2026-12-20. The sample declares the 'TEXT' type itself instead of including MPW's Types.r, which current Xcode no longer ships. The earlier Retro68 Rez run stays as reference."
     },
     {
       "language_ordinal": 615,

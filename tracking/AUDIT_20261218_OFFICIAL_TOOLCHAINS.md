@@ -2,7 +2,7 @@
 
 Since 2026-12-17 the corpus counts only a language's official or reference toolchain as verification. That rule had been applied only to Jai, Stata and Clarion. This audit read the recorded toolchain and evidence log of every verified main sample and applied the rule to all of them.
 
-Main samples after the audit: **776 / 836** with verified syntax (was 831) and **773 / 836** with verified behavior (was 830). After the [second pass](#second-pass-later-on-2026-12-18): **788 / 836** and **778 / 836**. After the [third pass](#third-pass-github-actions-later-on-2026-12-18): **793 / 836** and **786 / 836**. After the [fourth pass](#fourth-pass-free-online-services-2026-12-19): **798 / 836** and **791 / 836**. After the [fifth pass](#fifth-pass-air-and-soong-on-github-hosted-runners-2026-12-20): **798 / 836** and **793 / 836**. After the [sixth pass](#sixth-pass-tools-that-need-no-account-2026-12-20): **799 / 836** and **796 / 836**.
+Main samples after the audit: **776 / 836** with verified syntax (was 831) and **773 / 836** with verified behavior (was 830). After the [second pass](#second-pass-later-on-2026-12-18): **788 / 836** and **778 / 836**. After the [third pass](#third-pass-github-actions-later-on-2026-12-18): **793 / 836** and **786 / 836**. After the [fourth pass](#fourth-pass-free-online-services-2026-12-19): **798 / 836** and **791 / 836**. After the [fifth pass](#fifth-pass-air-and-soong-on-github-hosted-runners-2026-12-20): **798 / 836** and **793 / 836**. After the [sixth pass](#sixth-pass-tools-that-need-no-account-2026-12-20): **800 / 836** and **797 / 836**.
 
 ## How to tell what ran a sample
 
@@ -48,7 +48,7 @@ The only recorded run used an independent, unofficial implementation. It stays i
 | #579 [Quartus Simulation IP](../examples/%23579%20Quartus%20Simulation%20IP/README.md) | Intel Quartus Prime | Icarus Verilog 12.0 with a Tcl fixture |
 | #580 [QuickBASIC](../examples/%23580%20QuickBASIC/README.md) | Microsoft QuickBASIC | FreeBASIC 1.10.1 in QB mode |
 | #593 [RPGLE](../examples/%23593%20RPGLE/README.md) | The IBM i ILE RPG compiler | JaRIKo 1.5.0 |
-| #614 [Rez](../examples/%23614%20Rez/README.md) | Apple Rez (Xcode or MPW) | Retro68 Rez |
+| #614 [Rez](../examples/%23614%20Rez/README.md) | Apple Rez (Xcode or MPW) | Retro68 Rez (verified on 2026-12-20; see the [sixth pass](#sixth-pass-tools-that-need-no-account-2026-12-20)) |
 | #629 [SAS](../examples/%23629%20SAS/README.md) (verified on 2026-12-19; see the [fourth pass](#fourth-pass-free-online-services-2026-12-19)) | SAS | StatLang 0.2.0 |
 | #635 [SQF](../examples/%23635%20SQF/README.md) | Arma 3 | SQF-VM 2.0.0 |
 | #637 [SQLPL](../examples/%23637%20SQLPL/README.md) (verified on 2026-12-18; see the [third pass](#third-pass-github-actions-later-on-2026-12-18)) | IBM Db2 | HSQLDB 2.7.4 |
@@ -165,7 +165,7 @@ Main samples after the third pass: **793 / 836** with verified syntax and **786 
 
 | Entry | Official toolchain run | Result |
 | --- | --- | --- |
-| #614 [Rez](../examples/%23614%20Rez/README.md) | Apple Rez from Xcode 16.4 on macOS 15.8.3 | Stopped at `#include "Types.r"`: current Xcode ships no Types.r and no `'TEXT'` declaration, so the check needs MPW's Types.r. See the [attempt log](../examples/%23614%20Rez/verification/native_20261218_rez_xcode_attempt.json). |
+| #614 [Rez](../examples/%23614%20Rez/README.md) | Apple Rez from Xcode 16.4 on macOS 15.8.3 | Stopped at `#include "Types.r"`: current Xcode ships no Types.r and no `'TEXT'` declaration, so that version needed MPW's Types.r. Verified on 2026-12-20 after the sample declared the type itself; see the [sixth pass](#sixth-pass-tools-that-need-no-account-2026-12-20). See also the [attempt log](../examples/%23614%20Rez/verification/native_20261218_rez_xcode_attempt.json). |
 
 ## Fourth pass: free online services, 2026-12-19
 
@@ -201,16 +201,18 @@ Main samples after the fifth pass: **798 / 836** with verified syntax and **793 
 
 ## Sixth pass: tools that need no account, 2026-12-20
 
-Three entries ran with the manual workflow [verify-official.yml](../.github/workflows/verify-official.yml), without an account.
+Four entries ran with the manual workflow [verify-official.yml](../.github/workflows/verify-official.yml), without an account.
 
-Main samples after the sixth pass: **799 / 836** with verified syntax and **796 / 836** with verified behavior.
+Main samples after the sixth pass: **800 / 836** with verified syntax and **797 / 836** with verified behavior.
 
 | Entry | Official toolchain run | Result | Superseded check |
 | --- | --- | --- | --- |
 | #002 [2-Dimensional Array](../examples/%23002%202-Dimensional%20Array/README.md) | Neverwinter Nights: Enhanced Edition dedicated server 8193.37-17 | Both cells read; joined they give Hello, World! | GemRB 0.9.2 |
 | #461 [NWScript](../examples/%23461%20NWScript/README.md) | Neverwinter Nights: Enhanced Edition dedicated server 8193.37-17 | The server log shows Hello, World! | nwn.py compatible NWScript VM |
 | #560 [Propeller Spin](../examples/%23560%20Propeller%20Spin/README.md) | OpenSpin 1.00.81 and Parallax's Propeller 1 Design, simulated with Verilator 5.020 | main returns Hello, World! | spin2cpp 7.8.0 and GNU C |
+| #614 [Rez](../examples/%23614%20Rez/README.md) | Apple Rez and DeRez from Xcode 16.4 | Resource 'TEXT' (128) holds Hello, World! | Retro68 Rez |
 
 - **2-Dimensional Array:** the header changed from 2DA V1.0 (Infinity Engine) to 2DA V2.0 (Aurora Engine). The server returned empty cells for the V1.0 file.
 - **Propeller Spin:** the run used Parallax's own hardware description of the chip, not a physical chip.
+- **Rez:** the sample now declares the `'TEXT'` type itself instead of including `Types.r`, which current Xcode no longer ships.
 - **Microsoft Developer Studio Project (#429):** Visual Studio 2022 17.14 did not recognize the `.dsp` file ([run](https://github.com/amrierscuo/github-linguist-hello-world-corpus/actions/runs/50629064440)), so it stays pending.
