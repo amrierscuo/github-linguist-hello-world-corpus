@@ -1,10 +1,10 @@
 # #560 Propeller Spin
 
-## Verification status
+## Verified on December 20, 2026 with Parallax's chip design
 
-Syntax: **verified** with the original OpenSpin compiler ([evidence](verification/toolchain.json)). Behavior: **pending**: a Parallax Propeller (P8X32A) chip, the official runtime, has not run this sample. Since 2026-12-17 the corpus counts only a language's official or reference toolchain as verification. The behavior check recorded below used spin2cpp 7.8.0 and GNU C, which is not the official runtime, so it is kept as reference evidence and is not counted (reopened on 2026-12-18).
+OpenSpin compiled the unchanged sample. Parallax's own Verilog design of the Propeller 1 chip, with its original ROMs, booted the program in simulation: `main` returned and the cog stopped. Called from a small test object, `main` returned the string `Hello, World!`. No physical chip was used. [Evidence](verification/native_20261220_propeller1.json) and [public run](https://github.com/amrierscuo/github-linguist-hello-world-corpus/actions/runs/50629059881).
 
-## Reference run on November 18, 2026 (unofficial, not counted)
+## Earlier run on November 18, 2026 (spin2cpp and GNU C, unofficial, superseded)
 
 The official Spin translator compiled the unchanged source. Host execution of that emitted code dereferenced the returned address and read the exact thirteen-byte data block and NUL terminator.
 
@@ -43,11 +43,9 @@ Caricare/eseguire hello.binary su un runtime Propeller appropriato.
 
 Accepted compilation; main returns the address of Hello, World! NUL.
 
-Artifact created: yes. syntax verified: yes. behavior verified: no.
+Artifact created: yes. Syntax verified: yes. Behavior verified: yes.
 
 The verification/toolchain.json log records SHA-256 of the sources, provenance and versions, actual commands, exit/stdout/stderr and test scope.
-
-Impedimenti: Runtime/emulatore Propeller non preparato; semantica pendente.
 
 ## Primary sources
 
@@ -59,6 +57,6 @@ Verification of the main sample and each variant is recorded separately.
 
 | Extension | File / status |
 | --- | --- |
-| `.spin` | [hello.spin](hello.spin) syntax verified; behavior pending (unofficial reference run only) |
+| `.spin` | [hello.spin](hello.spin) syntax and behavior verified |
 
 </details>

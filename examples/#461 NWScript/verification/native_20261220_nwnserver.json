@@ -1,0 +1,46 @@
+{
+  "schema_version": 1,
+  "ordinal": 461,
+  "language": "NWScript",
+  "timestamp_utc": "2026-12-20T13:12:42Z",
+  "platform": "GitHub-hosted runner ubuntu-24.04",
+  "scope": "Main sample hello.nss run unchanged by the official toolchain.",
+  "toolchain": "Neverwinter Nights: Enhanced Edition dedicated server 8193.37-17 and the official NWScript compiler bundled with nwn.py 0.0.23 (official)",
+  "toolchain_detail": {
+    "product": "Neverwinter Nights: Enhanced Edition dedicated server",
+    "build": "8193.37-17",
+    "download": "https://nwn.beamdog.net/downloads/nwnee-dedicated-8193.37-17.zip",
+    "download_sha256": "e46444749cbd1f8238802b8c6d603ba8ed9252e6f1f835f2b5bd4933db6b96f3",
+    "server_md5": "0fa8c362e21f38321ec8fb9f6d885949",
+    "compiler": "official NWScript compiler bundled with nwn 0.0.23 from PyPI, with nwscript.nss from the server data"
+  },
+  "workflow": {
+    "file": ".github/workflows/verify-official.yml",
+    "job": "nwn",
+    "run_url": "https://github.com/amrierscuo/github-linguist-hello-world-corpus/actions/runs/50629646388",
+    "commit": "dd70b45661a3b535585b5ab81dffae0a1859a2ed"
+  },
+  "procedure": "The workflow compiled the unchanged script and packed it into a minimal one-area module. The server ran it on the module load event.",
+  "cases": [
+    {
+      "extension": ".nss",
+      "folder": ".",
+      "files": [
+        "hello.nss"
+      ],
+      "sha256": {
+        "hello.nss": "086295e9f81e79fa0912cb84d648e5fd3471eedc49e75409ae5371b04814620f"
+      },
+      "commands": [
+        "build_module.py server hello.nss nwscript.mod",
+        "nwserver-linux -module nwscript -publicserver 0 -interactive"
+      ],
+      "output": "Hello, World!",
+      "expected": "The server log contains Hello, World!.",
+      "result": "verified"
+    }
+  ],
+  "syntax_verified": true,
+  "semantic_verified": true,
+  "notes": "Ran in the dedicated server, not in the graphical game. The earlier nwn.py VM check stays as reference."
+}

@@ -2,7 +2,7 @@
 
 Since 2026-12-17 the corpus counts only a language's official or reference toolchain as verification. That rule had been applied only to Jai, Stata and Clarion. This audit read the recorded toolchain and evidence log of every verified main sample and applied the rule to all of them.
 
-Main samples after the audit: **776 / 836** with verified syntax (was 831) and **773 / 836** with verified behavior (was 830). After the [second pass](#second-pass-later-on-2026-12-18): **788 / 836** and **778 / 836**. After the [third pass](#third-pass-github-actions-later-on-2026-12-18): **793 / 836** and **786 / 836**. After the [fourth pass](#fourth-pass-free-online-services-2026-12-19): **798 / 836** and **791 / 836**. After the [fifth pass](#fifth-pass-air-and-soong-on-github-hosted-runners-2026-12-20): **798 / 836** and **793 / 836**.
+Main samples after the audit: **776 / 836** with verified syntax (was 831) and **773 / 836** with verified behavior (was 830). After the [second pass](#second-pass-later-on-2026-12-18): **788 / 836** and **778 / 836**. After the [third pass](#third-pass-github-actions-later-on-2026-12-18): **793 / 836** and **786 / 836**. After the [fourth pass](#fourth-pass-free-online-services-2026-12-19): **798 / 836** and **791 / 836**. After the [fifth pass](#fifth-pass-air-and-soong-on-github-hosted-runners-2026-12-20): **798 / 836** and **793 / 836**. After the [sixth pass](#sixth-pass-tools-that-need-no-account-2026-12-20): **799 / 836** and **796 / 836**.
 
 ## How to tell what ran a sample
 
@@ -15,7 +15,7 @@ The only recorded run used an independent, unofficial implementation. It stays i
 | Entry | Official toolchain needed | Unofficial reference run |
 | --- | --- | --- |
 | #001 [1C Enterprise](../examples/%23001%201C%20Enterprise/README.md) | The 1C:Enterprise 8 platform | OneScript 2.2.0 |
-| #002 [2-Dimensional Array](../examples/%23002%202-Dimensional%20Array/README.md) | The Infinity Engine of the original BioWare games | GemRB 0.9.2, an open-source engine reimplementation |
+| #002 [2-Dimensional Array](../examples/%23002%202-Dimensional%20Array/README.md) | The Infinity Engine of the original BioWare games | GemRB 0.9.2, an open-source engine reimplementation (verified on 2026-12-20; see the [sixth pass](#sixth-pass-tools-that-need-no-account-2026-12-20)) |
 | #004 [ABAP](../examples/%23004%20ABAP/README.md) | The SAP ABAP Platform | The abaplint runtime 2.14.33 |
 | #005 [ABAP CDS](../examples/%23005%20ABAP%20CDS/README.md) | The SAP ABAP Platform | The abaplint transpiler 2.14.34 with SQLite |
 | #014 [APL](../examples/%23014%20APL/README.md) (verified on 2026-12-18; see the [second pass](#second-pass-later-on-2026-12-18)) | Dyalog APL or GNU APL | dzaima/APL |
@@ -136,8 +136,8 @@ Syntax was checked with the language's own compiler or parser. The behavior chec
 | --- | --- | --- | --- |
 | #019 [ActionScript](../examples/%23019%20ActionScript/README.md) (verified on 2026-12-20; see the [fifth pass](#fifth-pass-air-and-soong-on-github-hosted-runners-2026-12-20)) | Apache Flex 4.16.1 mxmlc | Adobe Flash Player or the HARMAN AIR runtime | Ruffle v0.7.1 |
 | #078 [BrighterScript](../examples/%23078%20BrighterScript/README.md) | BrighterScript 0.73.5 (bsc) | A Roku device | brs 0.45.0 |
-| #461 [NWScript](../examples/%23461%20NWScript/README.md) | The official NWScript compiler bundled with nwn.py 0.0.23 | Neverwinter Nights: Enhanced Edition | the nwn.py compatible NWScript VM |
-| #560 [Propeller Spin](../examples/%23560%20Propeller%20Spin/README.md) | The original OpenSpin compiler | A Parallax Propeller (P8X32A) chip | spin2cpp 7.8.0 and GNU C |
+| #461 [NWScript](../examples/%23461%20NWScript/README.md) | The official NWScript compiler bundled with nwn.py 0.0.23 | Neverwinter Nights: Enhanced Edition | the nwn.py compatible NWScript VM (verified on 2026-12-20; see the [sixth pass](#sixth-pass-tools-that-need-no-account-2026-12-20)) |
+| #560 [Propeller Spin](../examples/%23560%20Propeller%20Spin/README.md) | The original OpenSpin compiler | A Parallax Propeller (P8X32A) chip | spin2cpp 7.8.0 and GNU C (verified on 2026-12-20; see the [sixth pass](#sixth-pass-tools-that-need-no-account-2026-12-20)) |
 | #669 [Smali](../examples/%23669%20Smali/README.md) (verified on 2026-12-18; see the [third pass](#third-pass-github-actions-later-on-2026-12-18)) | Smali 2.5.2 | The Android Runtime (ART) | dex2jar 2.4 on a JVM |
 | #675 [Soong](../examples/%23675%20Soong/README.md) (verified on 2026-12-20; see the [fifth pass](#fifth-pass-air-and-soong-on-github-hosted-runners-2026-12-20)) | The AOSP Blueprint parser | Soong in an AOSP build | a minimal genrule fixture with Ninja 1.11.1 |
 | #697 [TL-Verilog](../examples/%23697%20TL-Verilog/README.md) (verified on 2026-12-18; see the [third pass](#third-pass-github-actions-later-on-2026-12-18)) | The TL-X.org SVGen compiler fork 8b0a745130a3 | Redwood EDA SandPiper | Icarus Verilog on adapted SVGen output |
@@ -198,3 +198,19 @@ Main samples after the fifth pass: **798 / 836** with verified syntax and **793 
 | --- | --- | --- | --- |
 | #019 [ActionScript](../examples/%23019%20ActionScript/README.md) | Adobe AIR SDK 51.5.1.3 for Windows | Compiled; showed Hello World on the stage | Ruffle v0.7.1 |
 | #675 [Soong](../examples/%23675%20Soong/README.md) | Soong, AOSP branch android17-release | Generated hello.txt with Hello, World! | Genrule fixture with Ninja 1.11.1 |
+
+## Sixth pass: tools that need no account, 2026-12-20
+
+Three entries ran with the manual workflow [verify-official.yml](../.github/workflows/verify-official.yml), without an account.
+
+Main samples after the sixth pass: **799 / 836** with verified syntax and **796 / 836** with verified behavior.
+
+| Entry | Official toolchain run | Result | Superseded check |
+| --- | --- | --- | --- |
+| #002 [2-Dimensional Array](../examples/%23002%202-Dimensional%20Array/README.md) | Neverwinter Nights: Enhanced Edition dedicated server 8193.37-17 | Both cells read; joined they give Hello, World! | GemRB 0.9.2 |
+| #461 [NWScript](../examples/%23461%20NWScript/README.md) | Neverwinter Nights: Enhanced Edition dedicated server 8193.37-17 | The server log shows Hello, World! | nwn.py compatible NWScript VM |
+| #560 [Propeller Spin](../examples/%23560%20Propeller%20Spin/README.md) | OpenSpin 1.00.81 and Parallax's Propeller 1 Design, simulated with Verilator 5.020 | main returns Hello, World! | spin2cpp 7.8.0 and GNU C |
+
+- **2-Dimensional Array:** the header changed from 2DA V1.0 (Infinity Engine) to 2DA V2.0 (Aurora Engine). The server returned empty cells for the V1.0 file.
+- **Propeller Spin:** the run used Parallax's own hardware description of the chip, not a physical chip.
+- **Microsoft Developer Studio Project (#429):** Visual Studio 2022 17.14 did not recognize the `.dsp` file ([run](https://github.com/amrierscuo/github-linguist-hello-world-corpus/actions/runs/50629064440)), so it stays pending.

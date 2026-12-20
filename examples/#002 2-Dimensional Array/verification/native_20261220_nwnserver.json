@@ -1,0 +1,46 @@
+{
+  "schema_version": 1,
+  "ordinal": 2,
+  "language": "2-Dimensional Array",
+  "timestamp_utc": "2026-12-20T13:12:43Z",
+  "platform": "GitHub-hosted runner ubuntu-24.04",
+  "scope": "Main sample hello.2da run unchanged by the official toolchain.",
+  "toolchain": "Neverwinter Nights: Enhanced Edition dedicated server 8193.37-17 (official)",
+  "toolchain_detail": {
+    "product": "Neverwinter Nights: Enhanced Edition dedicated server",
+    "build": "8193.37-17",
+    "download": "https://nwn.beamdog.net/downloads/nwnee-dedicated-8193.37-17.zip",
+    "download_sha256": "e46444749cbd1f8238802b8c6d603ba8ed9252e6f1f835f2b5bd4933db6b96f3",
+    "server_md5": "0fa8c362e21f38321ec8fb9f6d885949",
+    "compiler": "official NWScript compiler bundled with nwn 0.0.23 from PyPI, with nwscript.nss from the server data"
+  },
+  "workflow": {
+    "file": ".github/workflows/verify-official.yml",
+    "job": "nwn",
+    "run_url": "https://github.com/amrierscuo/github-linguist-hello-world-corpus/actions/runs/50629646388",
+    "commit": "dd70b45661a3b535585b5ab81dffae0a1859a2ed"
+  },
+  "procedure": "The workflow packed the unchanged table into a minimal one-area module. The module load event ran read2da.nss, which reads both cells with Get2DAString and prints them joined by a space.",
+  "cases": [
+    {
+      "extension": ".2da",
+      "folder": ".",
+      "files": [
+        "hello.2da"
+      ],
+      "sha256": {
+        "hello.2da": "1245ddc98d0c28657da441a7c9228f894f2a7d0b46ec60c284f7f49ad8d1330e"
+      },
+      "commands": [
+        "build_module.py server read2da.nss table.mod hello.2da",
+        "nwserver-linux -module table -publicserver 0 -interactive"
+      ],
+      "output": "2DA: [Hello, World!]",
+      "expected": "The game loads the table; GREETING is Hello, and TARGET is World!; joined by a space they give Hello, World!.",
+      "result": "verified"
+    }
+  ],
+  "syntax_verified": true,
+  "semantic_verified": true,
+  "notes": "On 2026-12-20 the header changed from 2DA V1.0 (Infinity Engine) to 2DA V2.0 (Aurora Engine); the cells did not change. The same server returned empty cells for the V1.0 file. The earlier GemRB run used the V1.0 file and stays as reference."
+}

@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "ordinal": 560,
+  "language": "Propeller Spin",
+  "timestamp_utc": "2026-12-20T13:08:16Z",
+  "platform": "GitHub-hosted runner ubuntu-24.04",
+  "scope": "Main sample hello.spin run unchanged by the official toolchain.",
+  "toolchain": "OpenSpin 1.00.81 and Parallax's Propeller 1 Design (P8X32A Verilog and ROMs), simulated with Verilator 5.020 (official)",
+  "toolchain_detail": {
+    "compiler": "https://github.com/parallaxinc/OpenSpin",
+    "compiler_commit": "d1991aa821179209cbd21396dfd1d88f226eb99d",
+    "chip_design": "https://github.com/parallaxinc/Propeller_1_Design",
+    "chip_design_commit": "499b248c62bf09191ff11ba5f762fd68d13151fd",
+    "simulator": "Verilator 5.020",
+    "simulation_files": ".github/verify/propeller"
+  },
+  "workflow": {
+    "file": ".github/workflows/verify-official.yml",
+    "job": "propeller",
+    "run_url": "https://github.com/amrierscuo/github-linguist-hello-world-corpus/actions/runs/50629059881",
+    "commit": "5a8ebf7dffb8a4694e3612453b379dc25f135353"
+  },
+  "procedure": "The ROM booter of Parallax's chip design read the 32 KB image from an EEPROM model and started the ROM Spin interpreter. The sample ran alone until main returned and cog 0 stopped. It then ran as an object of harness.spin, which sent the string that main returned to output pins.",
+  "cases": [
+    {
+      "extension": ".spin",
+      "folder": ".",
+      "files": [
+        "hello.spin"
+      ],
+      "sha256": {
+        "hello.spin": "512b56bd023e6d19eb2fee4aa5b31f19563f071e3fd87275fac9cb09c439b124"
+      },
+      "commands": [
+        "openspin -e -o hello.eeprom hello.spin",
+        "openspin -e -o harness.eeprom harness.spin",
+        "sim hello.eeprom alone",
+        "sim harness.eeprom harness"
+      ],
+      "output": "string returned by main: [Hello, World!] (13 bytes)",
+      "expected": "main returns the address of the bytes Hello, World! followed by NUL.",
+      "result": "verified"
+    }
+  ],
+  "syntax_verified": true,
+  "semantic_verified": true,
+  "notes": "Parallax's own hardware description of the chip was simulated; no physical Propeller chip was used. The earlier spin2cpp check stays as reference."
+}

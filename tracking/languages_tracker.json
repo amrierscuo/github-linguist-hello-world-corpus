@@ -78,17 +78,18 @@
         "ace_mode": "text"
       },
       "example": {
-        "semantic_goal": "Memorizzare Hello, e World! in due celle di una tabella 2DA V1.0; lettura e concatenazione producono Hello, World!.",
+        "semantic_goal": "Store Hello, and World! in two cells of a 2DA V2.0 table; reading and joining them gives Hello, World!.",
         "validation_mode": "parse_table",
-        "toolchain": "The Infinity Engine of the original BioWare games (official toolchain, not yet run); GemRB 0.9.2, an open-source engine reimplementation was run as an unofficial reference only",
+        "toolchain": "Neverwinter Nights: Enhanced Edition dedicated server 8193.37-17 (official)",
         "files": [
           "examples/#002 2-Dimensional Array/hello.2da",
           "examples/#002 2-Dimensional Array/README.md",
-          "examples/#002 2-Dimensional Array/verification/native_20261118_wave736_main.json"
+          "examples/#002 2-Dimensional Array/verification/native_20261118_wave736_main.json",
+          "examples/#002 2-Dimensional Array/verification/native_20261220_nwnserver.json"
         ],
         "build_command": null,
-        "run_or_check_command": "Check the unchanged sample with the Infinity Engine of the original BioWare games and confirm the expected result.",
-        "expected_result": "2DA imports successfully: one row, two columns; GREETING=Hello, and TARGET=World!; combined greeting assertion passes",
+        "run_or_check_command": "build_module.py server read2da.nss table.mod hello.2da; nwserver-linux -module table -publicserver 0 -interactive",
+        "expected_result": "The game loads the table; GREETING is Hello, and TARGET is World!; joined by a space they give Hello, World!.",
         "sources": [
           "https://gibberlings3.github.io/iesdp/file_formats/ie_formats/2da.htm",
           "https://github.com/gemrb/gemrb/blob/master/gemrb/plugins/2DAImporter/2DAImporter.cpp",
@@ -100,18 +101,16 @@
         "implementation_status": "created",
         "existence_verified": true,
         "artifact_created": true,
-        "syntax_verified": false,
-        "semantic_verified": false,
-        "verification_status": "blocked",
-        "verification_platform": "Linux-6.6.87.2-microsoft-standard-WSL2-x86_64-with-glibc2.39",
-        "verification_timestamp_utc": "2026-11-18T20:11:37.884685+00:00",
-        "verification_log": "examples/#002 2-Dimensional Array/verification/native_20261118_wave736_main.json",
-        "blockers": [
-          "The Infinity Engine of the original BioWare games not run. The recorded GemRB 0.9.2, an open-source engine reimplementation run used an independent, unofficial implementation and is kept as reference evidence only."
-        ],
-        "notes": "Reopened as pending on 2026-12-18 by the toolchain audit. Corpus policy counts only a language's official or reference toolchain as verification. The GemRB 0.9.2, an open-source engine reimplementation run stays in the evidence log as reference but is not counted. The Infinity Engine of the original BioWare games remains untested.",
+        "syntax_verified": true,
+        "semantic_verified": true,
+        "verification_status": "verified",
+        "verification_platform": "GitHub-hosted runner ubuntu-24.04",
+        "verification_timestamp_utc": "2026-12-20T13:12:43Z",
+        "verification_log": "examples/#002 2-Dimensional Array/verification/native_20261220_nwnserver.json",
+        "blockers": [],
+        "notes": "Verified on 2026-12-20. On 2026-12-20 the header changed from 2DA V1.0 (Infinity Engine) to 2DA V2.0 (Aurora Engine); the cells did not change. The same server returned empty cells for the V1.0 file. The earlier GemRB run used the V1.0 file and stays as reference.",
         "verified_artifact_sha256": {
-          "examples/#002 2-Dimensional Array/hello.2da": "3e324d7019799d42f71815693d83c40414dbfd4e8fa5c86500fd01ae6a241a75"
+          "examples/#002 2-Dimensional Array/hello.2da": "1245ddc98d0c28657da441a7c9228f894f2a7d0b46ec60c284f7f49ad8d1330e"
         }
       }
     },
@@ -25183,7 +25182,7 @@
         "blockers": [
           "Microsoft Visual C++ 6.0 (Developer Studio) not run. The recorded a custom VC6 project reader with GCC run used an independent, unofficial implementation and is kept as reference evidence only."
         ],
-        "notes": "Reopened as pending on 2026-12-18 by the toolchain audit. Corpus policy counts only a language's official or reference toolchain as verification. The a custom VC6 project reader with GCC run stays in the evidence log as reference but is not counted. Microsoft Visual C++ 6.0 (Developer Studio) remains untested.",
+        "notes": "Reopened as pending on 2026-12-18 by the toolchain audit. Corpus policy counts only a language's official or reference toolchain as verification. The a custom VC6 project reader with GCC run stays in the evidence log as reference but is not counted. Microsoft Visual C++ 6.0 (Developer Studio) remains untested. On 2026-12-20 Visual Studio 2022 17.14 did not recognize the .dsp file (\"No migration was performed\").",
         "verified_artifact_sha256": {
           "examples/#429 Microsoft Developer Studio Project/hello.dsp": "38bb7f4ee5cfe384a153bba647580a7880502ac1776dbc1d49296e90f02fc07a",
           "examples/#429 Microsoft Developer Studio Project/hello.c": "ed022c4313ef7444150bc047da163dd09eb5ae942093b1e6c97e1cf32dfbad7a"
@@ -26957,15 +26956,16 @@
       "example": {
         "semantic_goal": "Eseguire main NWScript e inviare Hello, World! al log tramite PrintString.",
         "validation_mode": "native_compile_or_interpret",
-        "toolchain": "Syntax: the official NWScript compiler bundled with nwn.py 0.0.23 (official). Behavior: Neverwinter Nights: Enhanced Edition (official, not yet run); the nwn.py compatible NWScript VM was run as an unofficial reference only",
+        "toolchain": "Neverwinter Nights: Enhanced Edition dedicated server 8193.37-17 and the official NWScript compiler bundled with nwn.py 0.0.23 (official)",
         "files": [
           "examples/#461 NWScript/README.md",
           "examples/#461 NWScript/hello.nss",
-          "examples/#461 NWScript/verification/native_20261119_wave756_main.json"
+          "examples/#461 NWScript/verification/native_20261119_wave756_main.json",
+          "examples/#461 NWScript/verification/native_20261220_nwnserver.json"
         ],
         "build_command": null,
-        "run_or_check_command": "Behavior: check the unchanged sample with Neverwinter Nights: Enhanced Edition and confirm the expected result. Syntax: see the recorded the official NWScript compiler bundled with nwn.py 0.0.23 check.",
-        "expected_result": "Log del runtime contiene Hello, World!.",
+        "run_or_check_command": "build_module.py server hello.nss nwscript.mod; nwserver-linux -module nwscript -publicserver 0 -interactive",
+        "expected_result": "The server log contains Hello, World!.",
         "sources": [
           "https://forums.beamdog.com/uploads/editor/w4/7kqf0pqj21mb.pdf",
           "https://nwn.beamdog.net/docs/"
@@ -26976,15 +26976,13 @@
         "existence_verified": true,
         "artifact_created": true,
         "syntax_verified": true,
-        "semantic_verified": false,
-        "verification_status": "syntax_only",
-        "verification_platform": "Linux-6.6.87.2-microsoft-standard-WSL2-x86_64-with-glibc2.39",
-        "verification_timestamp_utc": "2026-11-18T23:15:05.889278+00:00",
-        "verification_log": "examples/#461 NWScript/verification/native_20261119_wave756_main.json",
-        "blockers": [
-          "Neverwinter Nights: Enhanced Edition not run for behavior. The recorded the nwn.py compatible NWScript VM check is not the official runtime and is kept as reference evidence only."
-        ],
-        "notes": "Behavior reopened as pending on 2026-12-18 by the second pass of the toolchain audit. Corpus policy counts only a language's official or reference toolchain as verification. Syntax stays verified by the official NWScript compiler bundled with nwn.py 0.0.23. The the nwn.py compatible NWScript VM behavior check stays in the evidence log as reference but is not counted.",
+        "semantic_verified": true,
+        "verification_status": "verified",
+        "verification_platform": "GitHub-hosted runner ubuntu-24.04",
+        "verification_timestamp_utc": "2026-12-20T13:12:42Z",
+        "verification_log": "examples/#461 NWScript/verification/native_20261220_nwnserver.json",
+        "blockers": [],
+        "notes": "Verified on 2026-12-20. Ran in the dedicated server, not in the graphical game. The earlier nwn.py VM check stays as reference.",
         "verified_artifact_sha256": {
           "examples/#461 NWScript/hello.nss": "086295e9f81e79fa0912cb84d648e5fd3471eedc49e75409ae5371b04814620f"
         }
@@ -32665,16 +32663,17 @@
       },
       "example": {
         "semantic_goal": "Compilare Propeller Spin e rendere disponibile la stringa DAT Hello, World! a main.",
-        "validation_mode": "native_openspin_compile_target_pending",
-        "toolchain": "Syntax: the original OpenSpin compiler (official). Behavior: a Parallax Propeller (P8X32A) chip (official, not yet run); spin2cpp 7.8.0 and GNU C was run as an unofficial reference only",
+        "validation_mode": "compile_and_run",
+        "toolchain": "OpenSpin 1.00.81 and Parallax's Propeller 1 Design (P8X32A Verilog and ROMs), simulated with Verilator 5.020 (official)",
         "files": [
           "examples/#560 Propeller Spin/README.md",
           "examples/#560 Propeller Spin/hello.spin",
-          "examples/#560 Propeller Spin/verification/native_20261118_wave736_main.json"
+          "examples/#560 Propeller Spin/verification/native_20261118_wave736_main.json",
+          "examples/#560 Propeller Spin/verification/native_20261220_propeller1.json"
         ],
         "build_command": "openspin -b -o hello.binary hello.spin",
-        "run_or_check_command": "Behavior: check the unchanged sample with a Parallax Propeller (P8X32A) chip and confirm the expected result. Syntax: see the recorded the original OpenSpin compiler check.",
-        "expected_result": "Compilazione accettata; main restituisce l’indirizzo dei byte Hello, World! NUL.",
+        "run_or_check_command": "openspin -e -o hello.eeprom hello.spin; openspin -e -o harness.eeprom harness.spin; sim hello.eeprom alone; sim harness.eeprom harness",
+        "expected_result": "main returns the address of the bytes Hello, World! followed by NUL.",
         "sources": [
           "https://github.com/parallaxinc/OpenSpin"
         ]
@@ -32684,15 +32683,13 @@
         "existence_verified": true,
         "artifact_created": true,
         "syntax_verified": true,
-        "semantic_verified": false,
-        "verification_status": "syntax_only",
-        "verification_platform": "Linux-6.6.87.2-microsoft-standard-WSL2-x86_64-with-glibc2.39",
-        "verification_timestamp_utc": "2026-11-18T20:01:27.601345+00:00",
-        "verification_log": "examples/#560 Propeller Spin/verification/toolchain.json",
-        "blockers": [
-          "a Parallax Propeller (P8X32A) chip not run for behavior. The recorded spin2cpp 7.8.0 and GNU C check is not the official runtime and is kept as reference evidence only."
-        ],
-        "notes": "Behavior reopened as pending on 2026-12-18 by the second pass of the toolchain audit. Corpus policy counts only a language's official or reference toolchain as verification. Syntax stays verified by the original OpenSpin compiler. The spin2cpp 7.8.0 and GNU C behavior check stays in the evidence log as reference but is not counted.",
+        "semantic_verified": true,
+        "verification_status": "verified",
+        "verification_platform": "GitHub-hosted runner ubuntu-24.04",
+        "verification_timestamp_utc": "2026-12-20T13:08:16Z",
+        "verification_log": "examples/#560 Propeller Spin/verification/native_20261220_propeller1.json",
+        "blockers": [],
+        "notes": "Verified on 2026-12-20. Parallax's own hardware description of the chip was simulated; no physical Propeller chip was used. The earlier spin2cpp check stays as reference.",
         "verified_artifact_sha256": {
           "examples/#560 Propeller Spin/hello.spin": "512b56bd023e6d19eb2fee4aa5b31f19563f071e3fd87275fac9cb09c439b124"
         }

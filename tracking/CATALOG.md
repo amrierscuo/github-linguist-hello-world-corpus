@@ -5,7 +5,7 @@ This table reports the main sample's status. Variant states are tracked separate
 | Number | Entry | Created | Syntax | Semantics | Extensions with files | Remaining requirement |
 | ---: | --- | --- | --- | --- | --- | --- |
 | #001 | [1C Enterprise](../examples/%23001%201C%20Enterprise/README.md) | Yes | Pending | Pending | 2/2 | The 1C:Enterprise 8 platform not run; unofficial OneScript 2.2.0 run kept as reference only. |
-| #002 | [2-Dimensional Array](../examples/%23002%202-Dimensional%20Array/README.md) | Yes | Pending | Pending | 1/1 | The Infinity Engine of the original BioWare games not run; unofficial GemRB 0.9.2, an open-source engine reimplementation run kept as reference only. |
+| #002 | [2-Dimensional Array](../examples/%23002%202-Dimensional%20Array/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
 | #003 | [4D](../examples/%23003%204D/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
 | #004 | [ABAP](../examples/%23004%20ABAP/README.md) | Yes | Pending | Pending | 1/1 | The SAP ABAP Platform not run; unofficial the abaplint runtime 2.14.33 run kept as reference only. |
 | #005 | [ABAP CDS](../examples/%23005%20ABAP%20CDS/README.md) | Yes | Pending | Pending | 1/1 | The SAP ABAP Platform not run; unofficial the abaplint transpiler 2.14.34 with SQLite run kept as reference only. |
@@ -464,7 +464,7 @@ This table reports the main sample's status. Variant states are tracked separate
 | #458 | [NMODL](../examples/%23458%20NMODL/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
 | #459 | [NPM Config](../examples/%23459%20NPM%20Config/README.md) | Yes | Yes | Yes | Nomi speciali / altra modalità | Evidence recorded |
 | #460 | [NSIS](../examples/%23460%20NSIS/README.md) | Yes | Yes | Yes | 2/2 | Evidence recorded |
-| #461 | [NWScript](../examples/%23461%20NWScript/README.md) | Yes | Yes | Pending | 1/1 | Behavior needs Neverwinter Nights: Enhanced Edition; syntax verified by the official NWScript compiler bundled with nwn.py 0.0.23; unofficial the nwn.py compatible NWScript VM check kept as reference only. |
+| #461 | [NWScript](../examples/%23461%20NWScript/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
 | #462 | [Nasal](../examples/%23462%20Nasal/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
 | #463 | [Nearley](../examples/%23463%20Nearley/README.md) | Yes | Yes | Yes | 2/2 | Evidence recorded |
 | #464 | [Nemerle](../examples/%23464%20Nemerle/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
@@ -563,7 +563,7 @@ This table reports the main sample's status. Variant states are tracked separate
 | #557 | [Proguard](../examples/%23557%20Proguard/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
 | #558 | [Prolog](../examples/%23558%20Prolog/README.md) | Yes | Yes | Yes | 5/5 | Evidence recorded |
 | #559 | [Promela](../examples/%23559%20Promela/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
-| #560 | [Propeller Spin](../examples/%23560%20Propeller%20Spin/README.md) | Yes | Yes | Pending | 1/1 | Behavior needs a Parallax Propeller (P8X32A) chip; syntax verified by the original OpenSpin compiler; unofficial spin2cpp 7.8.0 and GNU C check kept as reference only. |
+| #560 | [Propeller Spin](../examples/%23560%20Propeller%20Spin/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
 | #561 | [Protocol Buffer](../examples/%23561%20Protocol%20Buffer/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
 | #562 | [Protocol Buffer Text Format](../examples/%23562%20Protocol%20Buffer%20Text%20Format/README.md) | Yes | Yes | Yes | 4/4 | Evidence recorded |
 | #563 | [Public Key](../examples/%23563%20Public%20Key/README.md) | Yes | Yes | Yes | 2/2 | Evidence recorded |
