@@ -686,8 +686,8 @@ jobs:
           "$py" "$v/build_module.py" server read2da.nss table_v2.mod v2.2da
           set +e
           bash "$v/run_server.sh" server nwscript.mod 'Hello, World!' "$out"; a=$?
-          bash "$v/run_server.sh" server table_v1.mod '2DA: [Hello, World!]' "$out"; b=$?
-          bash "$v/run_server.sh" server table_v2.mod '2DA: [Hello, World!]' "$out"; c=$?
+          bash "$v/run_server.sh" server table_v1.mod '2DA: [Hello, World!]' "$out" '2DA: ['; b=$?
+          bash "$v/run_server.sh" server table_v2.mod '2DA: [Hello, World!]' "$out" '2DA: ['; c=$?
           echo "exit nwscript=$a 2da_v1=$b 2da_v2=$c" | tee "$out/exit.txt"; test "$a" = 0 && { test "$b" = 0 || test "$c" = 0; }
       - uses: actions/upload-artifact@v4
         if: always()
