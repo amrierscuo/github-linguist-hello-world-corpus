@@ -601,7 +601,7 @@ jobs:
           for p in make:build blueprint:build/blueprint; do get "build/${p%%:*}" "${p#*:}" & pids+=($!); done
           for p in compiler-rt go-cmp golang-protobuf licenseclassifier pogreb protobuf python/cpython3 spdx-tools sqlite starlark-go; do get "external/$p" "external/$p" & pids+=($!); done
           for p in build-tools siso go/linux-x86; do get "prebuilts/$p" "prebuilts/$p" & pids+=($!); done
-          get prebuilts/sdk prebuilts/sdk tools & pids+=($!)
+          get prebuilts/sdk prebuilts/sdk & pids+=($!)
           get prebuilts/clang/host/linux-x86 prebuilts/clang/host/linux-x86 "$clang" clang-stable soong & pids+=($!)
           for p in "${pids[@]}"; do wait "$p"; done
           sort -o "$out/revisions.txt" "$out/revisions.txt"; cat "$out/revisions.txt"; df -h "$RUNNER_TEMP"
