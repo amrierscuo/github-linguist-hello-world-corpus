@@ -9,7 +9,7 @@ on:
   workflow_dispatch:
     inputs:
       only:
-        description: "One job (dockerfile, proc, tlverilog, smali, kusto, sqlpl, rez, matlab, oberon, max, codekit) or all"
+        description: "One job (dockerfile, proc, tlverilog, smali, kusto, sqlpl, rez, matlab, oberon, max, codekit, actionscript, soong) or all"
         required: false
         default: all
 
@@ -526,4 +526,94 @@ jobs:
         if: always()
         with:
           name: codekit
+          path: ${{ runner.temp }}/out
+
+  # #019 ActionScript: Adobe AIR SDK 51.5.1.3 from Wipro, free tier (AIR SDK license).
+  actionscript:
+    if: inputs.only == 'all' || inputs.only == 'actionscript'
+    runs-on: windows-2022
+    env:
+      SAMPLE_DIR: "examples/#019 ActionScript"
+    steps:
+      - uses: actions/checkout@v6
+      - name: Compile HelloWorld.as and run it in the AIR runtime
+        shell: powershell
+        run: |
+          $out="$env:RUNNER_TEMP\out"; $w="$env:RUNNER_TEMP\work"; mkdir $out,$w | Out-Null
+          $ver='51.5.1.3'
+          curl.exe -fsSL -o "$w\air.zip" "https://airsdk.wxlift.com/api/versions/$ver/sdks/AIRSDK_Windows.zip?license=accepted"
+          if ($LASTEXITCODE) { exit 1 }
+          "{0:N0} bytes" -f (Get-Item "$w\air.zip").Length; (Get-FileHash "$w\air.zip").Hash.ToLower()
+          tar.exe -xf "$w\air.zip" -C (mkdir "$w\sdk").FullName
+          $env:JAVA_HOME=$env:JAVA_HOME_17_X64; $env:PATH="$env:JAVA_HOME\bin;$env:PATH"
+          Get-Content "$w\sdk\air-sdk-description.xml" -ErrorAction SilentlyContinue
+          $adl=(Get-ChildItem "$w\sdk" -Recurse -Filter adl.exe | Select-Object -First 1).FullName; $adl
+          (Get-AuthenticodeSignature $adl).SignerCertificate.Subject
+          $mx=Get-ChildItem "$w\sdk\bin" | Where-Object { $_.Name -match '^mxmlc(\.bat|\.exe)$' } | Select-Object -First 1; $mx.FullName
+          $app=(mkdir "$w\app").FullName; Copy-Item "$env:SAMPLE_DIR\HelloWorld.as" $app; Set-Location $app
+          (Get-FileHash HelloWorld.as).Hash.ToLower()
+          cmd /c "`"$($mx.FullName)`" -strict=true +configname=air -output=HelloWorld.swf HelloWorld.as 2>&1" | Tee-Object "$out\mxmlc.txt"
+          "mxmlc exit $LASTEXITCODE"; if (-not (Test-Path HelloWorld.swf)) { exit 1 }
+          (Get-FileHash HelloWorld.swf).Hash.ToLower(); Copy-Item HelloWorld.swf $out
+          $xml='<?xml version="1.0" encoding="utf-8"?><application xmlns="http://ns.adobe.com/air/application/51.5"><id>corpus.HelloWorld</id><filename>HelloWorld</filename><versionNumber>1.0.0</versionNumber><initialWindow><content>HelloWorld.swf</content><title>HelloWorld</title><visible>true</visible><width>480</width><height>240</height><x>40</x><y>40</y></initialWindow></application>'
+          [IO.File]::WriteAllText("$app\HelloWorld-app.xml",$xml)
+          Add-Type -AssemblyName System.Windows.Forms, System.Drawing
+          function Save-Shot($n) { $b=[Windows.Forms.SystemInformation]::VirtualScreen; $i=New-Object Drawing.Bitmap $b.Width,$b.Height; $g=[Drawing.Graphics]::FromImage($i); $g.CopyFromScreen($b.X,$b.Y,0,0,$i.Size); $i.Save("$out\$n.png"); $g.Dispose(); $i.Dispose() }
+          (New-Object -ComObject Shell.Application).MinimizeAll()
+          $p=Start-Process $adl -ArgumentList 'HelloWorld-app.xml' -WorkingDirectory $app -PassThru -RedirectStandardOutput "$out\adl_stdout.txt" -RedirectStandardError "$out\adl_stderr.txt"
+          foreach ($n in 1..60) { if ($p.HasExited -or $p.MainWindowHandle -ne 0) { break }; Start-Sleep -Milliseconds 500; $p.Refresh() }
+          "window: '$($p.MainWindowTitle)' exited: $($p.HasExited)"
+          Start-Sleep 3; Save-Shot first; Start-Sleep 8; Save-Shot second
+          "still running: $(-not $p.HasExited)"; Get-Content "$out\adl_stdout.txt","$out\adl_stderr.txt"
+          if ($p.HasExited) { "adl exit $($p.ExitCode)"; exit 1 }
+          Stop-Process -Id $p.Id -ErrorAction SilentlyContinue
+          exit 0
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: actionscript
+          path: ${{ runner.temp }}/out
+
+  # #675 Soong: the smallest AOSP tree that Soong's own tests use, android17-release (open source).
+  soong:
+    if: inputs.only == 'all' || inputs.only == 'soong'
+    runs-on: ubuntu-24.04
+    env:
+      SAMPLE_DIR: "examples/#675 Soong"
+    steps:
+      - uses: actions/checkout@v6
+      - name: Build the genrule with Soong
+        shell: bash
+        run: |
+          set -euo pipefail
+          out="$RUNNER_TEMP/out"; top="$RUNNER_TEMP/aosp"; mkdir -p "$out" "$top"; df -h "$RUNNER_TEMP"
+          sample="$GITHUB_WORKSPACE/$SAMPLE_DIR/Android.bp"; sha256sum "$sample" | sed "s#$GITHUB_WORKSPACE/##" | tee "$out/sha256.txt"
+          branch=android17-release; host=https://android.googlesource.com/platform
+          get() { # path, project, optional sparse directories
+            local path=$1 project=$2; shift 2
+            git -c advice.detachedHead=false clone -q --depth 1 --filter=blob:none --no-checkout -b $branch "$host/$project" "$top/$path"
+            if [ $# -gt 0 ]; then git -C "$top/$path" sparse-checkout set --cone "$@"; fi
+            git -C "$top/$path" checkout -q; echo "$project $(git -C "$top/$path" rev-parse HEAD)" >> "$out/revisions.txt"
+          }
+          get build/soong build/soong
+          clang=$(grep -oE 'ClangDefaultVersion += "[^"]+"' "$top/build/soong/cc/config/global.go" | cut -d'"' -f2); echo "clang: $clang"; test -n "$clang"
+          pids=()
+          for p in make:build blueprint:build/blueprint; do get "build/${p%%:*}" "${p#*:}" & pids+=($!); done
+          for p in compiler-rt go-cmp golang-protobuf licenseclassifier pogreb protobuf python/cpython3 spdx-tools sqlite starlark-go; do get "external/$p" "external/$p" & pids+=($!); done
+          for p in build-tools siso go/linux-x86; do get "prebuilts/$p" "prebuilts/$p" & pids+=($!); done
+          get prebuilts/sdk prebuilts/sdk tools & pids+=($!)
+          get prebuilts/clang/host/linux-x86 prebuilts/clang/host/linux-x86 "$clang" clang-stable soong & pids+=($!)
+          for p in "${pids[@]}"; do wait "$p"; done
+          sort -o "$out/revisions.txt" "$out/revisions.txt"; cat "$out/revisions.txt"; df -h "$RUNNER_TEMP"
+          cd "$top"; touch Android.bp; mkdir -p corpus; cp "$sample" corpus/Android.bp
+          export ALLOW_MISSING_DEPENDENCIES=true ALLOW_BP_UNDER_SYMLINKS=true OUT_DIR=out USE_RBE=false TARGET_PRODUCT=test_arm64 TARGET_RELEASE=trunk_staging TARGET_BUILD_VARIANT=eng
+          set +e; build/soong/soong_ui.bash --make-mode --skip-config --soong-only --skip-soong-tests corpus_hello_world 2>&1 | tee "$out/soong.txt"; code=${PIPESTATUS[0]}; set -e
+          echo "exit=$code" | tee "$out/exit.txt"; df -h "$RUNNER_TEMP"
+          file=$(find out/soong/.intermediates/corpus -name hello.txt -path '*gen*' | head -1); echo "output: $file"; cp "$file" "$out/hello.txt"
+          echo "=== hello.txt"; cat "$out/hello.txt"; echo "=== hex"; od -An -tx1 "$out/hello.txt"
+          test "$code" = 0; printf 'Hello, World!\n' | cmp - "$out/hello.txt"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: soong
           path: ${{ runner.temp }}/out
