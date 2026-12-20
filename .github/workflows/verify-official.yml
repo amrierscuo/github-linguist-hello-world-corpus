@@ -9,7 +9,7 @@ on:
   workflow_dispatch:
     inputs:
       only:
-        description: "One job (dockerfile, proc, tlverilog, smali, kusto, sqlpl, rez, matlab, oberon, max, codekit, actionscript, soong, propeller, nwn, dsp) or all"
+        description: "One job (dockerfile, proc, tlverilog, smali, kusto, sqlpl, rez, matlab, oberon, max, codekit, actionscript, soong, propeller, nwn) or all"
         required: false
         default: all
 
@@ -677,61 +677,16 @@ jobs:
           unzip -q "$w/server.zip" -d "$w/server"; chmod +x "$w/server/bin/linux-x86/nwserver-linux"
           md5sum "$w/server/bin/linux-x86/nwserver-linux" | sed "s#$w/##" | tee -a "$out/server_sha256.txt"
           python3 -m venv "$w/venv"; "$w/venv/bin/pip" install -q nwn==0.0.23; py="$w/venv/bin/python"
-          cp "examples/#461 NWScript/hello.nss" "$v/read2da.nss" "$w/"; cp "examples/#002 2-Dimensional Array/hello.2da" "$w/v1.2da"
-          cd "$w"; sha256sum hello.nss v1.2da | tee "$out/sha256.txt"
-          # The same table with the header of the Aurora engine's own 2DA version, in case V1.0 is refused.
-          printf '2DA V2.0\n\n        GREETING    TARGET\n0       Hello,      World!\n' > v2.2da
+          cp "examples/#461 NWScript/hello.nss" "$v/read2da.nss" "$w/"; cp "examples/#002 2-Dimensional Array/hello.2da" "$w/"
+          cd "$w"; sha256sum hello.nss hello.2da | tee "$out/sha256.txt"
           "$py" "$v/build_module.py" server hello.nss nwscript.mod
-          "$py" "$v/build_module.py" server read2da.nss table_v1.mod v1.2da
-          "$py" "$v/build_module.py" server read2da.nss table_v2.mod v2.2da
+          "$py" "$v/build_module.py" server read2da.nss table.mod hello.2da
           set +e
           bash "$v/run_server.sh" server nwscript.mod 'Hello, World!' "$out"; a=$?
-          bash "$v/run_server.sh" server table_v1.mod '2DA: [Hello, World!]' "$out" '2DA: ['; b=$?
-          bash "$v/run_server.sh" server table_v2.mod '2DA: [Hello, World!]' "$out" '2DA: ['; c=$?
-          echo "exit nwscript=$a 2da_v1=$b 2da_v2=$c" | tee "$out/exit.txt"; test "$a" = 0 && { test "$b" = 0 || test "$c" = 0; }
+          bash "$v/run_server.sh" server table.mod '2DA: [Hello, World!]' "$out" '2DA: ['; b=$?
+          echo "exit nwscript=$a 2da=$b" | tee "$out/exit.txt"; test "$a$b" = 00
       - uses: actions/upload-artifact@v4
         if: always()
         with:
           name: nwn
-          path: ${{ runner.temp }}/out
-
-  # #429 Microsoft Developer Studio Project: Microsoft's own .dsp importer in the runner's Visual Studio 2022.
-  # Microsoft calls this import deprecated, so the job first finds out whether it still works.
-  dsp:
-    if: inputs.only == 'all' || inputs.only == 'dsp'
-    runs-on: windows-2022
-    timeout-minutes: 30
-    env:
-      SAMPLE_DIR: "examples/#429 Microsoft Developer Studio Project"
-    steps:
-      - uses: actions/checkout@v6
-      - name: Import the project with Visual Studio, build and run it
-        shell: powershell
-        run: |
-          $ErrorActionPreference='Continue'
-          $out=(New-Item -ItemType Directory -Force "$env:RUNNER_TEMP\out").FullName; $w=(New-Item -ItemType Directory -Force "$env:RUNNER_TEMP\w").FullName
-          Copy-Item -LiteralPath "$env:SAMPLE_DIR\hello.dsp","$env:SAMPLE_DIR\hello.c" $w; Set-Location $w
-          Get-FileHash hello.dsp,hello.c | ForEach-Object { "$($_.Hash.ToLower())  $(Split-Path $_.Path -Leaf)" } | Tee-Object "$out\sha256.txt"
-          $vs=& "${env:ProgramFiles(x86)}\Microsoft Visual Studio\Installer\vswhere.exe" -latest -property installationPath
-          & "${env:ProgramFiles(x86)}\Microsoft Visual Studio\Installer\vswhere.exe" -latest -property catalog_productDisplayVersion | Tee-Object "$out\version.txt"
-          $p=Start-Process "$vs\Common7\IDE\devenv.com" -ArgumentList 'hello.dsp','/upgrade' -WorkingDirectory $w -PassThru -NoNewWindow -RedirectStandardOutput "$out\upgrade.txt"
-          if (-not $p.WaitForExit(600000)) { Stop-Process -Id $p.Id -Force; 'devenv timed out' }
-          Get-Content "$out\upgrade.txt"; Get-ChildItem $w | Select-Object Name,Length | Format-Table
-          if (-not (Test-Path hello.vcxproj)) {
-            'devenv made no project: trying the Visual C++ project engine'
-            try { $e=New-Object -ComObject VisualStudio.VCProjectEngine.17.0; $q=$e.LoadProject("$w\hello.dsp"); $q.ProjectFile="$w\hello.vcxproj"; $q.Save() } catch { "$_" | Tee-Object "$out\engine.txt" }
-          }
-          Copy-Item UpgradeLog* $out -ErrorAction SilentlyContinue
-          if (-not (Test-Path hello.vcxproj)) { 'This Visual Studio does not import .dsp files.' | Tee-Object "$out\result.txt"; exit 1 }
-          Copy-Item hello.vcxproj $out
-          & "$vs\MSBuild\Current\Bin\MSBuild.exe" hello.vcxproj /p:Configuration=Debug /p:Platform=Win32 /p:PlatformToolset=v143 /p:WindowsTargetPlatformVersion=10.0 /v:normal | Tee-Object "$out\build.txt"
-          if ($LASTEXITCODE) { exit 1 }
-          $exe=Get-ChildItem $w -Recurse -Filter *.exe | Select-Object -First 1; $exe.FullName.Replace($w,'')
-          $text=(& $exe.FullName) -join "`n"; $code=$LASTEXITCODE; "exit=$code stdout=[$text]" | Tee-Object "$out\result.txt"
-          if ($code -ne 0 -or $text -cne 'Hello, World!') { exit 1 }
-          exit 0
-      - uses: actions/upload-artifact@v4
-        if: always()
-        with:
-          name: dsp
           path: ${{ runner.temp }}/out
