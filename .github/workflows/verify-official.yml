@@ -287,25 +287,28 @@ jobs:
           cd "$RUNNER_TEMP/work"
           shasum -a 256 hello.r | tee "$out/sha256.txt"
           { sw_vers; xcodebuild -version; xcrun --find Rez; xcrun --find DeRez; } | tee "$out/versions.txt"
-          sdk=$(xcrun --show-sdk-path); echo "sdk=$sdk"
-          echo "=== Rez type definitions for 'TEXT' in this SDK"
-          { grep -rnE --include='*.r' "type[[:space:]]+'TEXT'" "$sdk/System/Library/Frameworks" 2>/dev/null | grep '/Versions/A/' | sed "s#$sdk#<sdk>#" | head -20 || true; } | tee "$out/text_type.txt"
-          echo "=== unchanged hello.r with Xcode's Rez"
-          ok=""
-          if xcrun Rez -isysroot "$sdk" -useDF -o hello.rsrc hello.r > "$out/rez_unchanged.txt" 2>&1; then ok=1; fi
-          cat "$out/rez_unchanged.txt"
-          if [ -z "$ok" ]; then
-            echo "=== probe, not counted: a Types.r that only includes Apple's Carbon.r, like the removed FlatCarbon header"
-            mkdir -p "$RUNNER_TEMP/flat"; printf '#include <Carbon/Carbon.r>\n' > "$RUNNER_TEMP/flat/Types.r"
-            if xcrun Rez -i "$RUNNER_TEMP/flat" -isysroot "$sdk" -useDF -o probe.rsrc hello.r > "$out/rez_probe.txt" 2>&1; then
-              echo "probe compiled"; xxd probe.rsrc | tail -5; xcrun DeRez -useDF probe.rsrc | tee "$out/derez_probe.txt"
-            fi
-            cat "$out/rez_probe.txt"
-            echo "Rez did not compile the unchanged hello.r"; exit 3
-          fi
-          ls -l hello.rsrc
+          echo "=== hello.r with Xcode's Rez"
+          xcrun Rez -useDF -o hello.rsrc hello.r 2>&1 | tee "$out/rez.txt"
           xxd hello.rsrc | tee "$out/rsrc_hex.txt"
-          xcrun DeRez -useDF hello.rsrc | tee "$out/derez.txt"
+          echo "=== DeRez, raw data"
+          xcrun DeRez -useDF hello.rsrc | tee "$out/derez_raw.txt"
+          echo "=== DeRez, with the sample's own type declaration"
+          sed -n '/^type /,/^};/p' hello.r > text_type.r
+          xcrun DeRez -useDF hello.rsrc text_type.r | tee "$out/derez_typed.txt"
+          echo "=== checks"
+          grep -qF "resource 'TEXT' (128)" "$out/derez_typed.txt"
+          grep -qF '"Hello, World!"' "$out/derez_typed.txt"
+          [ "$(grep -cE "^(data|resource) '" "$out/derez_raw.txt")" = 1 ]
+          sed -n 's/^[[:space:]]*\$"\([0-9A-Fa-f ]*\)".*/\1/p' "$out/derez_raw.txt" | xxd -r -p > payload.bin
+          printf 'Hello, World!' > expected.bin
+          cmp payload.bin expected.bin
+          echo "TEXT 128 holds exactly: [$(cat payload.bin)]" | tee "$out/result.txt"
+          echo "=== negative control: the same file without the type declaration must be rejected"
+          sed '/^type /,/^};/d' hello.r > broken.r
+          if xcrun Rez -useDF -o broken.rsrc broken.r > "$out/rez_broken.txt" 2>&1; then
+            echo "broken.r was accepted"; exit 4
+          fi
+          cat "$out/rez_broken.txt"
           cp hello.rsrc "$out/"
       - uses: actions/upload-artifact@v4
         if: always()

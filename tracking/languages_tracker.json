@@ -35920,7 +35920,7 @@
         ],
         "notes": "Reopened as pending on 2026-12-18 by the toolchain audit. Corpus policy counts only a language's official or reference toolchain as verification. The Retro68 Rez run stays in the evidence log as reference but is not counted. Apple Rez (Xcode or MPW) remains untested. On 2026-12-18 Xcode 16.4's Rez ran on a GitHub-hosted macOS runner and stopped at Types.r, which current Xcode no longer ships; see verification/native_20261218_rez_xcode_attempt.json.",
         "verified_artifact_sha256": {
-          "examples/#614 Rez/hello.r": "3fd1a6c3803927c2bf1659b38e4b7680f538394fd8fca0f86a01b5613c636314"
+          "examples/#614 Rez/hello.r": "33f527de96f3ed41b173f46b9179ec2aafc89ba2fc01373d37830147616a2f7b"
         }
       }
     },
