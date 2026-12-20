@@ -924,24 +924,23 @@
       "creation_status": "existing",
       "artifact_created": true,
       "syntax_verified": true,
-      "semantic_verified": false,
-      "verification_log": "examples/#019 ActionScript/verification/native_20261118_wave736_main.json",
+      "semantic_verified": true,
+      "verification_log": "examples/#019 ActionScript/verification/native_20261220_adobe_air.json",
       "verified_artifact_sha256": {
         "examples/#019 ActionScript/HelloWorld.as": "5ee7486b64f63e5163cbaba9a2f7eb9518b5df89231d9904bbf41f2854490729"
       },
       "based_on": null,
       "documentation": "examples/#019 ActionScript/README.md",
       "supporting_files": [],
-      "validation_command": "mxmlc -strict=true -output=HelloWorld.swf HelloWorld.as",
-      "expected_result": "SWF compilato; il runtime mostra Hello World sullo stage.",
+      "validation_command": "mxmlc -strict=true +configname=air -output=HelloWorld.swf HelloWorld.as; adl HelloWorld-app.xml",
+      "expected_result": "The SWF compiles and the AIR window shows Hello World on the stage.",
       "sources": [
+        "https://airsdk.dev/docs/building/air-debug-launcher",
         "https://flex.apache.org/doc/flex/using/flx_mxml_mx.html",
         "https://help.adobe.com/en_US/FlashPlatform/reference/actionscript/3/flash/text/TextField.html"
       ],
-      "blockers": [
-        "Adobe Flash Player or the HARMAN AIR runtime not run for behavior; only an unofficial Ruffle v0.7.1 check is recorded."
-      ],
-      "notes": "Syntax verified by Apache Flex 4.16.1 mxmlc. Behavior pending: only an unofficial Ruffle v0.7.1 check is recorded; it is reference evidence, not verification."
+      "blockers": [],
+      "notes": "Verified on 2026-12-20 with Adobe AIR 51.5.1 on a GitHub-hosted runner. The application descriptor (window size, position and title) was written by the workflow and is not part of the sample. The earlier Ruffle v0.7.1 check stays as reference."
     },
     {
       "language_ordinal": 20,

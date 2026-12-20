@@ -1,10 +1,10 @@
 # #675 Soong
 
-## Verification status
+## Verified on December 20, 2026 with Soong in AOSP
 
-Syntax: **verified** with the AOSP Blueprint parser ([evidence](verification/native_20261119_wave756_main.json)). Behavior: **pending**: Soong in an AOSP build, the official runtime, has not run this sample. Since 2026-12-17 the corpus counts only a language's official or reference toolchain as verification. The behavior check recorded below used a minimal genrule fixture with Ninja 1.11.1, which is not the official runtime, so it is kept as reference evidence and is not counted (reopened on 2026-12-18).
+The official Soong build system, from the AOSP branch android17-release, built the unchanged `Android.bp`. The generated `hello.txt` contained exactly `Hello, World!` and a newline. [Evidence](verification/native_20261220_soong.json) and [public run](https://github.com/amrierscuo/github-linguist-hello-world-corpus/actions/runs/50609717092).
 
-## Run on November 19, 2026 (syntax counted; behavior check unofficial, not counted)
+## Earlier run on November 19, 2026 (Blueprint parser for syntax; genrule fixture for behavior, unofficial, superseded)
 
 The upstream Blueprint engine loaded the original Android.bp, instantiated its module, and emitted a real Ninja build. The test host provides the subset of genrule that binds the declared out and cmd properties. Ninja ran the command and created the greeting file.
 
@@ -30,8 +30,6 @@ m corpus_hello_world
 Expected result: genrule output contains Hello, World! and newline.
 
 It is not JSON or a generic HCL: it requires the Blueprint/Soong. model
-
-Initial state: created; syntax and behavioral verification pending. Checkout AOSP/Soong test unavailable.
 
 Sources:
 

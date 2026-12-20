@@ -2,7 +2,7 @@
 
 Since 2026-12-17 the corpus counts only a language's official or reference toolchain as verification. That rule had been applied only to Jai, Stata and Clarion. This audit read the recorded toolchain and evidence log of every verified main sample and applied the rule to all of them.
 
-Main samples after the audit: **776 / 836** with verified syntax (was 831) and **773 / 836** with verified behavior (was 830). After the [second pass](#second-pass-later-on-2026-12-18): **788 / 836** and **778 / 836**. After the [third pass](#third-pass-github-actions-later-on-2026-12-18): **793 / 836** and **786 / 836**. After the [fourth pass](#fourth-pass-free-online-services-2026-12-19): **798 / 836** and **791 / 836**.
+Main samples after the audit: **776 / 836** with verified syntax (was 831) and **773 / 836** with verified behavior (was 830). After the [second pass](#second-pass-later-on-2026-12-18): **788 / 836** and **778 / 836**. After the [third pass](#third-pass-github-actions-later-on-2026-12-18): **793 / 836** and **786 / 836**. After the [fourth pass](#fourth-pass-free-online-services-2026-12-19): **798 / 836** and **791 / 836**. After the [fifth pass](#fifth-pass-air-and-soong-on-github-hosted-runners-2026-12-20): **798 / 836** and **793 / 836**.
 
 ## How to tell what ran a sample
 
@@ -134,12 +134,12 @@ Syntax was checked with the language's own compiler or parser. The behavior chec
 
 | Entry | Syntax verified with | Behavior needs | Unofficial reference run |
 | --- | --- | --- | --- |
-| #019 [ActionScript](../examples/%23019%20ActionScript/README.md) | Apache Flex 4.16.1 mxmlc | Adobe Flash Player or the HARMAN AIR runtime | Ruffle v0.7.1 |
+| #019 [ActionScript](../examples/%23019%20ActionScript/README.md) (verified on 2026-12-20; see the [fifth pass](#fifth-pass-air-and-soong-on-github-hosted-runners-2026-12-20)) | Apache Flex 4.16.1 mxmlc | Adobe Flash Player or the HARMAN AIR runtime | Ruffle v0.7.1 |
 | #078 [BrighterScript](../examples/%23078%20BrighterScript/README.md) | BrighterScript 0.73.5 (bsc) | A Roku device | brs 0.45.0 |
 | #461 [NWScript](../examples/%23461%20NWScript/README.md) | The official NWScript compiler bundled with nwn.py 0.0.23 | Neverwinter Nights: Enhanced Edition | the nwn.py compatible NWScript VM |
 | #560 [Propeller Spin](../examples/%23560%20Propeller%20Spin/README.md) | The original OpenSpin compiler | A Parallax Propeller (P8X32A) chip | spin2cpp 7.8.0 and GNU C |
 | #669 [Smali](../examples/%23669%20Smali/README.md) (verified on 2026-12-18; see the [third pass](#third-pass-github-actions-later-on-2026-12-18)) | Smali 2.5.2 | The Android Runtime (ART) | dex2jar 2.4 on a JVM |
-| #675 [Soong](../examples/%23675%20Soong/README.md) | The AOSP Blueprint parser | Soong in an AOSP build | a minimal genrule fixture with Ninja 1.11.1 |
+| #675 [Soong](../examples/%23675%20Soong/README.md) (verified on 2026-12-20; see the [fifth pass](#fifth-pass-air-and-soong-on-github-hosted-runners-2026-12-20)) | The AOSP Blueprint parser | Soong in an AOSP build | a minimal genrule fixture with Ninja 1.11.1 |
 | #697 [TL-Verilog](../examples/%23697%20TL-Verilog/README.md) (verified on 2026-12-18; see the [third pass](#third-pass-github-actions-later-on-2026-12-18)) | The TL-X.org SVGen compiler fork 8b0a745130a3 | Redwood EDA SandPiper | Icarus Verilog on adapted SVGen output |
 
 ## Third pass: GitHub Actions, later on 2026-12-18
@@ -187,3 +187,14 @@ Three more samples ran in desktop applications that need no account, with the ma
 | #361 [Kit](../examples/%23361%20Kit/README.md) | CodeKit 3.38 | Compiled to `<p>Hello, World!</p>` | grunt-codekit 1.2.1 |
 | #423 [Max](../examples/%23423%20Max/README.md) | Cycling '74 Max 9.2.2 for Windows | Printed Hello, World! in the Max Console | Pure Data with a Max message-graph adapter |
 | #488 [Oberon](../examples/%23488%20Oberon/README.md) | ETH PlugIn Oberon 2.5 for Windows | Compiled; wrote Hello, World! to the Oberon log | Vishap Oberon Compiler (voc) |
+
+## Fifth pass: AIR and Soong on GitHub-hosted runners, 2026-12-20
+
+Two entries already had official syntax checks and lacked an official behavior check. Both ran with the manual workflow [verify-official.yml](../.github/workflows/verify-official.yml), without an account.
+
+Main samples after the fifth pass: **798 / 836** with verified syntax and **793 / 836** with verified behavior.
+
+| Entry | Official toolchain run | Result | Superseded behavior check |
+| --- | --- | --- | --- |
+| #019 [ActionScript](../examples/%23019%20ActionScript/README.md) | Adobe AIR SDK 51.5.1.3 for Windows | Compiled; showed Hello World on the stage | Ruffle v0.7.1 |
+| #675 [Soong](../examples/%23675%20Soong/README.md) | Soong, AOSP branch android17-release | Generated hello.txt with Hello, World! | Genrule fixture with Ninja 1.11.1 |

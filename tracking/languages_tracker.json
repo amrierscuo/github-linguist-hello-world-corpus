@@ -1076,18 +1076,21 @@
         "ace_mode": "actionscript"
       },
       "example": {
-        "semantic_goal": "Visualizzare Hello World sullo stage in un TextField, usando una classe documento ActionScript 3.",
+        "semantic_goal": "Show Hello World on the stage in a TextField, from an ActionScript 3 document class.",
         "validation_mode": "compile_and_gui_render",
-        "toolchain": "Syntax: Apache Flex 4.16.1 mxmlc (official). Behavior: Adobe Flash Player or the HARMAN AIR runtime (official, not yet run); Ruffle v0.7.1 was run as an unofficial reference only",
+        "toolchain": "Adobe AIR SDK 51.5.1.3 for Windows from Wipro, formerly HARMAN (official): mxmlc and the AIR runtime through adl",
         "files": [
           "examples/#019 ActionScript/HelloWorld.as",
           "examples/#019 ActionScript/README.md",
-          "examples/#019 ActionScript/verification/native_20261118_wave736_main.json"
+          "examples/#019 ActionScript/verification/native_20261118_wave736_main.json",
+          "examples/#019 ActionScript/verification/native_20261220_adobe_air.json",
+          "examples/#019 ActionScript/verification/native_20261220_adobe_air.png"
         ],
-        "build_command": "mxmlc -strict=true -output=HelloWorld.swf HelloWorld.as",
-        "run_or_check_command": "Behavior: check the unchanged sample with Adobe Flash Player or the HARMAN AIR runtime and confirm the expected result. Syntax: see the recorded Apache Flex 4.16.1 mxmlc check.",
-        "expected_result": "SWF compilato; il runtime mostra Hello World sullo stage.",
+        "build_command": "mxmlc -strict=true +configname=air -output=HelloWorld.swf HelloWorld.as",
+        "run_or_check_command": "Run the SWF with adl and an application descriptor whose content is HelloWorld.swf, then read the stage.",
+        "expected_result": "The SWF compiles and the AIR window shows Hello World on the stage.",
         "sources": [
+          "https://airsdk.dev/docs/building/air-debug-launcher",
           "https://flex.apache.org/doc/flex/using/flx_mxml_mx.html",
           "https://help.adobe.com/en_US/FlashPlatform/reference/actionscript/3/flash/text/TextField.html"
         ]
@@ -1097,15 +1100,13 @@
         "existence_verified": true,
         "artifact_created": true,
         "syntax_verified": true,
-        "semantic_verified": false,
-        "verification_status": "syntax_only",
-        "verification_platform": "Linux-6.6.87.2-microsoft-standard-WSL2-x86_64-with-glibc2.39",
-        "verification_timestamp_utc": "2026-11-18T20:25:04.834895+00:00",
-        "verification_log": "examples/#019 ActionScript/verification/native_20261118_wave736_main.json",
-        "blockers": [
-          "Adobe Flash Player or the HARMAN AIR runtime not run for behavior. The recorded Ruffle v0.7.1 check is not the official runtime and is kept as reference evidence only."
-        ],
-        "notes": "Behavior reopened as pending on 2026-12-18 by the second pass of the toolchain audit. Corpus policy counts only a language's official or reference toolchain as verification. Syntax stays verified by Apache Flex 4.16.1 mxmlc. The Ruffle v0.7.1 behavior check stays in the evidence log as reference but is not counted.",
+        "semantic_verified": true,
+        "verification_status": "verified",
+        "verification_platform": "GitHub-hosted runner windows-2022 (Windows Server 2022 Datacenter, build 20348)",
+        "verification_timestamp_utc": "2026-12-20T09:41:23Z",
+        "verification_log": "examples/#019 ActionScript/verification/native_20261220_adobe_air.json",
+        "blockers": [],
+        "notes": "Verified on 2026-12-20 with Adobe AIR 51.5.1 on a GitHub-hosted runner. The application descriptor (window size, position and title) was written by the workflow and is not part of the sample. The earlier Ruffle v0.7.1 check stays as reference.",
         "verified_artifact_sha256": {
           "examples/#019 ActionScript/HelloWorld.as": "5ee7486b64f63e5163cbaba9a2f7eb9518b5df89231d9904bbf41f2854490729"
         }
@@ -39674,20 +39675,25 @@
         "ace_mode": "text"
       },
       "example": {
-        "semantic_goal": "Interpretare un modulo genrule Soong che genera un file di saluto.",
+        "semantic_goal": "Build a Soong genrule module that generates a greeting file.",
         "validation_mode": "parse_build_module_and_execute_genrule",
-        "toolchain": "Syntax: the AOSP Blueprint parser (official). Behavior: Soong in an AOSP build (official, not yet run); a minimal genrule fixture with Ninja 1.11.1 was run as an unofficial reference only",
+        "toolchain": "Soong from AOSP, branch android17-release (official)",
         "files": [
           "examples/#675 Soong/Android.bp",
-          "examples/#675 Soong/verification/native_20261119_wave756_main.json"
+          "examples/#675 Soong/verification/native_20261119_wave756_main.json",
+          "examples/#675 Soong/verification/native_20261220_soong.json"
         ],
         "build_command": null,
-        "run_or_check_command": "Behavior: check the unchanged sample with Soong in an AOSP build and confirm the expected result. Syntax: see the recorded the AOSP Blueprint parser check.",
-        "expected_result": "output del genrule contiene Hello, World! e newline.",
+        "run_or_check_command": "In an AOSP tree, run m corpus_hello_world, or soong_ui.bash as recorded, and read hello.txt.",
+        "expected_result": "Soong builds the genrule and hello.txt contains Hello, World! and a newline.",
         "sources": [
           {
             "title": "Soong",
             "url": "https://android.googlesource.com/platform/build/soong/+/refs/heads/main/README.md"
+          },
+          {
+            "title": "Soong integration test setup",
+            "url": "https://android.googlesource.com/platform/build/soong/+/refs/heads/android17-release/tests/lib.sh"
           }
         ]
       },
@@ -39696,15 +39702,13 @@
         "existence_verified": true,
         "artifact_created": true,
         "syntax_verified": true,
-        "semantic_verified": false,
-        "verification_status": "syntax_only",
-        "verification_platform": "Linux-6.6.87.2-microsoft-standard-WSL2-x86_64-with-glibc2.39",
-        "verification_timestamp_utc": "2026-11-18T23:08:22.442526+00:00",
-        "verification_log": "examples/#675 Soong/verification/native_20261119_wave756_main.json",
-        "blockers": [
-          "Soong in an AOSP build not run for behavior. The recorded a minimal genrule fixture with Ninja 1.11.1 check is not the official runtime and is kept as reference evidence only."
-        ],
-        "notes": "Behavior reopened as pending on 2026-12-18 by the second pass of the toolchain audit. Corpus policy counts only a language's official or reference toolchain as verification. Syntax stays verified by the AOSP Blueprint parser. The a minimal genrule fixture with Ninja 1.11.1 behavior check stays in the evidence log as reference but is not counted.",
+        "semantic_verified": true,
+        "verification_status": "verified",
+        "verification_platform": "GitHub-hosted runner ubuntu-24.04",
+        "verification_timestamp_utc": "2026-12-20T09:54:48Z",
+        "verification_log": "examples/#675 Soong/verification/native_20261220_soong.json",
+        "blockers": [],
+        "notes": "Verified on 2026-12-20 with Soong in AOSP on a GitHub-hosted runner. The tree is a reduced AOSP checkout, not a full one. Soong turned off its nsjail sandbox because the runner does not allow it. The earlier Genrule fixture with Ninja 1.11.1 check stays as reference.",
         "verified_artifact_sha256": {
           "examples/#675 Soong/Android.bp": "64e6cd7c9a62d31611bb9bfe0972dbbcc8f1d1bedd19e0bf0bbd45e3bc62f71f"
         }

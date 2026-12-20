@@ -1,0 +1,71 @@
+{
+  "schema_version": 1,
+  "ordinal": 675,
+  "language": "Soong",
+  "timestamp_utc": "2026-12-20T09:54:48Z",
+  "platform": "GitHub-hosted runner ubuntu-24.04",
+  "scope": "Main sample Android.bp run unchanged by the official toolchain.",
+  "toolchain": "Soong from AOSP, branch android17-release (official)",
+  "toolchain_detail": {
+    "source": "https://android.googlesource.com/platform/build/soong",
+    "branch": "android17-release",
+    "commit": "6722dd8833db7482df1a2543ca3fcf67ddf0f7b1",
+    "project_revisions": {
+      "build": "5ce6f787337d0223710bf7d4a16dbe6d2a35f777",
+      "build/blueprint": "7f2058de8155b05ea3c3f8317d33bfe732cacf8b",
+      "build/soong": "6722dd8833db7482df1a2543ca3fcf67ddf0f7b1",
+      "external/compiler-rt": "a36a1bcac7ec7ac9be29d8b0b5e669d53f7886f7",
+      "external/go-cmp": "2f92873cfcd27cbe5efa168d8399038980aef6be",
+      "external/golang-protobuf": "fcb969a6e0df55f1460721e1b9c4f2c4d2b5a47f",
+      "external/licenseclassifier": "138a524227f441af0b7ae0faf21a771954e3324d",
+      "external/pogreb": "46b62444a3e31bf834331a78234deedee386ad88",
+      "external/protobuf": "db06feae31e2a10ffc7ddaccd9e285ff7c13c0ab",
+      "external/python/cpython3": "122b02112f61db489ac6d741da60296e800d54a4",
+      "external/spdx-tools": "2be2ac6049b9dfc88b9d047ae7b06b6207290cd6",
+      "external/sqlite": "7961228217942c86f2b0bd2ae4115d00e157fc0b",
+      "external/starlark-go": "4947cdc739c985f6d86941e22894f5cefe7c9e9a",
+      "prebuilts/build-tools": "9b6c8c6a2f582a9d7817fd8275c8014959c60cc4",
+      "prebuilts/clang/host/linux-x86": "29182889399818f97baa65ea238c80e8117981eb",
+      "prebuilts/go/linux-x86": "05bc4bad6bdd9e5615c147c54e6f1a53bf04c375",
+      "prebuilts/sdk": "0f07e8d60ab0aba46129e427101f96ba459a95c1",
+      "prebuilts/siso": "41809b921e1888ff851d1094459b1a6875e7f155"
+    }
+  },
+  "workflow": {
+    "file": ".github/workflows/verify-official.yml",
+    "job": "soong",
+    "run_url": "https://github.com/amrierscuo/github-linguist-hello-world-corpus/actions/runs/50609717092",
+    "commit": "1a598514793cbc381d61853eab5353fca20b163f"
+  },
+  "procedure": "The workflow checked out the AOSP projects that Soong's own integration tests use, put Android.bp in a folder named corpus and built the module with the options of those tests. Only cpython3 was taken from external/python, and only the default Clang from prebuilts/clang.",
+  "cases": [
+    {
+      "folder": ".",
+      "files": [
+        "Android.bp"
+      ],
+      "sha256": {
+        "Android.bp": "64e6cd7c9a62d31611bb9bfe0972dbbcc8f1d1bedd19e0bf0bbd45e3bc62f71f"
+      },
+      "commands": [
+        "build/soong/soong_ui.bash --make-mode --skip-config --soong-only --skip-soong-tests corpus_hello_world"
+      ],
+      "environment": {
+        "TARGET_PRODUCT": "test_arm64",
+        "TARGET_RELEASE": "trunk_staging",
+        "TARGET_BUILD_VARIANT": "eng",
+        "ALLOW_MISSING_DEPENDENCIES": "true"
+      },
+      "exit_code": 0,
+      "build_step": "//corpus:corpus_hello_world generate hello.txt",
+      "output_file": "out/soong/.intermediates/corpus/corpus_hello_world/gen/hello.txt",
+      "output_utf8": "Hello, World!\n",
+      "output_utf8_hex": "48656c6c6f2c20576f726c64210a",
+      "expected": "Soong builds the genrule and hello.txt contains Hello, World! and a newline.",
+      "result": "verified"
+    }
+  ],
+  "syntax_verified": true,
+  "semantic_verified": true,
+  "notes": "The tree is a reduced AOSP checkout, not a full one. Soong turned off its nsjail sandbox because the runner does not allow it."
+}

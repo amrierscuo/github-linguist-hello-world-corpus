@@ -1,10 +1,10 @@
 # #019 ActionScript
 
-## Verification status
+## Verified on December 20, 2026 with Adobe AIR 51.5.1
 
-Syntax: **verified** with Apache Flex 4.16.1 mxmlc ([evidence](verification/native_20261118_wave736_main.json)). Behavior: **pending**: Adobe Flash Player or the HARMAN AIR runtime, the official runtime, has not run this sample. Since 2026-12-17 the corpus counts only a language's official or reference toolchain as verification. The behavior check recorded below used Ruffle v0.7.1, which is not the official runtime, so it is kept as reference evidence and is not counted (reopened on 2026-12-18).
+The official Adobe AIR SDK 51.5.1.3 compiled the unchanged `HelloWorld.as` with no errors. Run in the AIR runtime, it showed `Hello World` on the stage. [Evidence](verification/native_20261220_adobe_air.json), [screenshot](verification/native_20261220_adobe_air.png) and [public run](https://github.com/amrierscuo/github-linguist-hello-world-corpus/actions/runs/50608828869).
 
-## Run on November 18, 2026 (syntax counted; behavior check unofficial, not counted)
+## Earlier run on November 18, 2026 (Apache Flex for syntax; Ruffle for behavior, unofficial, superseded)
 
 Apache Flex compiled the original ActionScript 3 class. The compatible AVM rendered its original TextField in a private framebuffer at runtime and the captured stage displayed the exact Hello World text.
 
@@ -34,12 +34,9 @@ both as a voice verification command; it does not verify the rendering alone.
 
 To control the behavior you need to open the file generated in a SWF runtime
 compatible with ActionScript 3 and observe the `Hello World` text on the stage.
-The precise command of execution depends on the chosen runtime; this part
-resta da fissare e verificare.
+With the AIR SDK, `adl` runs the SWF from an application descriptor.
 
-syntax and behavior verified: **no**. Blocchi attuali: compilatore Flex,
-`playerglobal.swc` and SWF runtime not available in the environment used.
-text of the source does not replace compilation and execution.
+Syntax and behavior verified: **yes**.
 
 Riferimenti primari: [compilatori Flex, Apache](https://flex.apache.org/doc/flex/using/flx_mxml_mx.html)
 e [TextField, Adobe](https://help.adobe.com/en_US/FlashPlatform/reference/actionscript/3/flash/text/TextField.html).
@@ -50,6 +47,6 @@ Verification of the main sample and each variant is recorded separately.
 
 | Extension | File / status |
 | --- | --- |
-| `.as` | [HelloWorld.as](HelloWorld.as) syntax verified; behavior pending (unofficial reference run only) |
+| `.as` | [HelloWorld.as](HelloWorld.as) Syntax and behavior verified |
 
 </details>

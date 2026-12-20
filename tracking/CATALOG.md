@@ -22,7 +22,7 @@ This table reports the main sample's status. Variant states are tracked separate
 | #016 | [ASN.1](../examples/%23016%20ASN.1/README.md) | Yes | Yes | Yes | 2/2 | Evidence recorded |
 | #017 | [ASP.NET](../examples/%23017%20ASP.NET/README.md) | Yes | Yes | Yes | 6/6 | Evidence recorded |
 | #018 | [ATS](../examples/%23018%20ATS/README.md) | Yes | Yes | Yes | 3/3 | Evidence recorded |
-| #019 | [ActionScript](../examples/%23019%20ActionScript/README.md) | Yes | Yes | Pending | 1/1 | Behavior needs Adobe Flash Player or the HARMAN AIR runtime; syntax verified by Apache Flex 4.16.1 mxmlc; unofficial Ruffle v0.7.1 check kept as reference only. |
+| #019 | [ActionScript](../examples/%23019%20ActionScript/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
 | #020 | [Ada](../examples/%23020%20Ada/README.md) | Yes | Yes | Yes | 3/3 | Evidence recorded |
 | #021 | [Adblock Filter List](../examples/%23021%20Adblock%20Filter%20List/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
 | #022 | [Adobe Font Metrics](../examples/%23022%20Adobe%20Font%20Metrics/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
@@ -678,7 +678,7 @@ This table reports the main sample's status. Variant states are tracked separate
 | #672 | [Smithy](../examples/%23672%20Smithy/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
 | #673 | [Snakemake](../examples/%23673%20Snakemake/README.md) | Yes | Yes | Yes | 2/2 | Evidence recorded |
 | #674 | [Solidity](../examples/%23674%20Solidity/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
-| #675 | [Soong](../examples/%23675%20Soong/README.md) | Yes | Yes | Pending | Nomi speciali / altra modalità | Behavior needs Soong in an AOSP build; syntax verified by the AOSP Blueprint parser; unofficial a minimal genrule fixture with Ninja 1.11.1 check kept as reference only. |
+| #675 | [Soong](../examples/%23675%20Soong/README.md) | Yes | Yes | Yes | Nomi speciali / altra modalità | Evidence recorded |
 | #676 | [SourcePawn](../examples/%23676%20SourcePawn/README.md) | Yes | Yes | Yes | 2/2 | Evidence recorded |
 | #677 | [SpiceDB Schema](../examples/%23677%20SpiceDB%20Schema/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
 | #678 | [Spline Font Database](../examples/%23678%20Spline%20Font%20Database/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
