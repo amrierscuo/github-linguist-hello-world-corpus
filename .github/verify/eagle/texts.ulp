@@ -1,0 +1,8 @@
+// Writes every text of the schematic that EAGLE has loaded: sheet, layer, value.
+schematic(S) {
+  output("/out/current/texts.txt", "wt") {
+    S.sheets(SH) {
+      SH.texts(T) printf("%d\t%d\t%s\n", SH.number, T.layer, T.value);
+    }
+  }
+}

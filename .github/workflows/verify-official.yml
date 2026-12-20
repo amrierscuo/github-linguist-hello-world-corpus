@@ -9,7 +9,7 @@ on:
   workflow_dispatch:
     inputs:
       only:
-        description: "One job (dockerfile, proc, tlverilog, smali, kusto, sqlpl, rez, matlab, oberon, max, codekit, actionscript, soong, propeller, nwn) or all"
+        description: "One job (dockerfile, proc, tlverilog, smali, kusto, sqlpl, rez, matlab, oberon, max, codekit, actionscript, soong, propeller, nwn, eagle) or all"
         required: false
         default: all
 
@@ -692,4 +692,55 @@ jobs:
         if: always()
         with:
           name: nwn
+          path: ${{ runner.temp }}/out
+
+  # #180 Eagle: CadSoft EAGLE 7.7.0 in its free mode ("Run as Freeware": non-profit use or evaluation,
+  # no registration). The vendor withdrew it; the installer is the Internet Archive's copy of CadSoft's
+  # own download, checked against a SHA-256 published independently by the University of Seville.
+  eagle:
+    if: inputs.only == 'all' || inputs.only == 'eagle'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    env:
+      EAGLE_URL: https://web.archive.org/web/20170306170637id_/http://web.cadsoft.de/ftp/eagle/program/7.7/eagle-lin64-7.7.0.run
+      EAGLE_SHA256: 2f5b1c51d4794d1dd3c16a2e17914237f202a2fb1825a800c43ac08bb9b1aca1
+      DISPLAY: ":99"
+    steps:
+      - uses: actions/checkout@v6
+      - name: Open the schematic in EAGLE
+        shell: bash
+        run: |
+          set -euo pipefail
+          export OUT="$RUNNER_TEMP/out" W="$RUNNER_TEMP/w"; v="$GITHUB_WORKSPACE/.github/verify/eagle"; mkdir -p "$OUT" "$W/home"
+          docker build -q -t eagle770 "$v" > "$W/build.txt" 2>&1 & build=$!
+          curl -fsSL --retry 8 --retry-delay 15 --retry-all-errors -o "$W/eagle.run" "$EAGLE_URL" & get=$!
+          { sudo apt-get update -qq; sudo apt-get install -y -qq xvfb openbox xdotool imagemagick tesseract-ocr; } > "$W/apt.txt" 2>&1
+          wait $get; wait $build || { cat "$W/build.txt"; exit 5; }
+          echo "$EAGLE_SHA256  $W/eagle.run" | sha256sum -c - | sed "s#$W/##" | tee "$OUT/installer.txt"
+          sed '1,/^__DATA__$/d' "$W/eagle.run" | tar -xj -C "$W"
+          mv "$W"/eagle-7.7.0 "$W/eagle"; rm "$W/eagle.run"
+          echo "=== license shipped with EAGLE"; find "$W/eagle" -maxdepth 2 -iname '*licen*' | sed "s#$W/##"; cat "$W"/eagle/doc/license_en.txt 2>/dev/null | head -60 || true
+          echo "=== libraries not found"; docker run --rm -v "$W":/w eagle770 ldd /w/eagle/bin/eagle | grep 'not found' && exit 6 || echo none
+          Xvfb :99 -screen 0 1280x900x24 -ac > /dev/null 2>&1 &
+          for _ in $(seq 50); do xdotool getdisplaygeometry > /dev/null 2>&1 && break; sleep 0.2; done
+          openbox > /dev/null 2>&1 &
+          cp "examples/#180 Eagle/hello.sch" "$W/hello.sch"; cd "$W"
+          sha256sum hello.sch | tee "$OUT/sha256.txt"
+          bash "$v/run_case.sh" hello hello.sch 240
+          echo "=== control 1: the same file with another text must show that text"
+          sed 's/Hello, World!/Control text 42/' hello.sch > other.sch
+          bash "$v/run_case.sh" control_text other.sch 90
+          echo "=== control 2: a truncated file must not load"
+          head -n 20 hello.sch > broken.sch
+          bash "$v/run_case.sh" control_broken broken.sch 25
+          echo "=== checks"
+          printf '1\t97\tHello, World!\n' | cmp - "$OUT/hello/texts.txt"
+          printf '1\t97\tControl text 42\n' | cmp - "$OUT/control_text/texts.txt"
+          if grep -q 'Hello' "$OUT/control_broken/texts.txt" 2>/dev/null; then echo "the truncated file loaded"; exit 7; fi
+          test -s "$OUT/hello/schematic.png"
+          echo "EAGLE 7.7.0 shows exactly: $(cut -f3 "$OUT/hello/texts.txt")" | tee "$OUT/result.txt"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: eagle
           path: ${{ runner.temp }}/out
