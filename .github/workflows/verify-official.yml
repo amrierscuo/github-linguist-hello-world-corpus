@@ -9,7 +9,7 @@ on:
   workflow_dispatch:
     inputs:
       only:
-        description: "One job (dockerfile, proc, tlverilog, smali, kusto, sqlpl, rez, matlab, oberon, max, codekit, actionscript, soong) or all"
+        description: "One job (dockerfile, proc, tlverilog, smali, kusto, sqlpl, rez, matlab, oberon, max, codekit, actionscript, soong, propeller, nwn, dsp) or all"
         required: false
         default: all
 
@@ -616,4 +616,122 @@ jobs:
         if: always()
         with:
           name: soong
+          path: ${{ runner.temp }}/out
+
+  # #560 Propeller Spin: OpenSpin and the Propeller 1 Design, Parallax's own Verilog of the P8X32A chip with
+  # its ROMs (GPL-3.0), simulated with Verilator. The chip boots the compiled sample from an EEPROM model.
+  propeller:
+    if: inputs.only == 'all' || inputs.only == 'propeller'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 45
+    env:
+      SAMPLE_DIR: "examples/#560 Propeller Spin"
+      DESIGN: 499b248c62bf09191ff11ba5f762fd68d13151fd
+      OPENSPIN: d1991aa821179209cbd21396dfd1d88f226eb99d
+    steps:
+      - uses: actions/checkout@v6
+      - name: Compile with OpenSpin and boot it on the chip design
+        shell: bash
+        run: |
+          set -euo pipefail
+          out="$RUNNER_TEMP/out"; w="$RUNNER_TEMP/w"; mkdir -p "$out" "$w"; v="$GITHUB_WORKSPACE/.github/verify/propeller"
+          sudo apt-get update -qq; sudo apt-get install -y -qq verilator
+          verilator --version | tee "$out/versions.txt"
+          fetch() { git init -q "$w/$1"; git -C "$w/$1" fetch -q --depth 1 "https://github.com/parallaxinc/$2" "$3"; git -C "$w/$1" checkout -q FETCH_HEAD; echo "$2 $3" | tee -a "$out/versions.txt"; }
+          fetch openspin OpenSpin "$OPENSPIN"; fetch design Propeller_1_Design "$DESIGN"
+          make -C "$w/openspin" > "$out/openspin_build.txt" 2>&1 || { tail -30 "$out/openspin_build.txt"; exit 1; }
+          spin=$(find "$w/openspin" -type f -name openspin -perm -u+x | head -1); test -n "$spin"
+          mkdir "$w/run"; cp "$SAMPLE_DIR/hello.spin" "$v/harness.spin" "$w/run/"; cd "$w/run"
+          sha256sum hello.spin | tee "$out/sha256.txt"
+          "$spin" -e -o hello.eeprom hello.spin | tee "$out/compile.txt"
+          "$spin" -e -o harness.eeprom harness.spin | tee -a "$out/compile.txt"
+          rtl="$w/design/P8X32A_DE2_115"
+          python3 -I "$v/rom2mem.py" "$rtl/hub_rom_low.hex" rom_low.mem; python3 -I "$v/rom2mem.py" "$rtl/hub_rom_high.hex" rom_high.mem
+          verilator --cc --exe --build -j 2 -O3 -CFLAGS -O2 -Wno-fatal -Wno-lint --top-module tb -I"$rtl" --Mdir "$w/obj" "$v/tb.v" "$rtl/dig.v" "$v/sim.cpp" -o sim > "$out/verilator.txt" 2>&1 || { tail -40 "$out/verilator.txt"; exit 1; }
+          set +e
+          echo "=== sample alone"; "$w/obj/sim" hello.eeprom alone | tee "$out/alone.txt"; a=${PIPESTATUS[0]}
+          echo "=== sample called by the harness"; "$w/obj/sim" harness.eeprom harness | tee "$out/harness.txt"; b=${PIPESTATUS[0]}
+          echo "exit alone=$a harness=$b" | tee "$out/exit.txt"; cp ./*.eeprom "$out/"; test "$a$b" = 00
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: propeller
+          path: ${{ runner.temp }}/out
+
+  # #461 NWScript and #2 2-Dimensional Array: Beamdog's Neverwinter Nights: Enhanced Edition dedicated server,
+  # downloaded from Beamdog without an account. nwn.py (MIT) brings the official script compiler.
+  nwn:
+    if: inputs.only == 'all' || inputs.only == 'nwn'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    env:
+      SERVER_URL: https://nwn.beamdog.net/downloads/nwnee-dedicated-8193.37-17.zip
+    steps:
+      - uses: actions/checkout@v6
+      - name: Run the samples in the dedicated server
+        shell: bash
+        run: |
+          set -euo pipefail
+          out="$RUNNER_TEMP/out"; w="$RUNNER_TEMP/w"; mkdir -p "$out" "$w/server"; v="$GITHUB_WORKSPACE/.github/verify/nwn"
+          curl -fsSL -o "$w/server.zip" "$SERVER_URL"; sha256sum "$w/server.zip" | sed "s#$w/##" | tee "$out/server_sha256.txt"
+          unzip -q "$w/server.zip" -d "$w/server"; chmod +x "$w/server/bin/linux-x86/nwserver-linux"
+          md5sum "$w/server/bin/linux-x86/nwserver-linux" | sed "s#$w/##" | tee -a "$out/server_sha256.txt"
+          python3 -m venv "$w/venv"; "$w/venv/bin/pip" install -q nwn==0.0.23; py="$w/venv/bin/python"
+          cp "examples/#461 NWScript/hello.nss" "$v/read2da.nss" "$w/"; cp "examples/#002 2-Dimensional Array/hello.2da" "$w/v1.2da"
+          cd "$w"; sha256sum hello.nss v1.2da | tee "$out/sha256.txt"
+          # The same table with the header of the Aurora engine's own 2DA version, in case V1.0 is refused.
+          printf '2DA V2.0\n\n        GREETING    TARGET\n0       Hello,      World!\n' > v2.2da
+          "$py" "$v/build_module.py" server hello.nss nwscript.mod
+          "$py" "$v/build_module.py" server read2da.nss table_v1.mod v1.2da
+          "$py" "$v/build_module.py" server read2da.nss table_v2.mod v2.2da
+          set +e
+          bash "$v/run_server.sh" server nwscript.mod 'Hello, World!' "$out"; a=$?
+          bash "$v/run_server.sh" server table_v1.mod '2DA: [Hello, World!]' "$out"; b=$?
+          bash "$v/run_server.sh" server table_v2.mod '2DA: [Hello, World!]' "$out"; c=$?
+          echo "exit nwscript=$a 2da_v1=$b 2da_v2=$c" | tee "$out/exit.txt"; test "$a" = 0 && { test "$b" = 0 || test "$c" = 0; }
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: nwn
+          path: ${{ runner.temp }}/out
+
+  # #429 Microsoft Developer Studio Project: Microsoft's own .dsp importer in the runner's Visual Studio 2022.
+  # Microsoft calls this import deprecated, so the job first finds out whether it still works.
+  dsp:
+    if: inputs.only == 'all' || inputs.only == 'dsp'
+    runs-on: windows-2022
+    timeout-minutes: 30
+    env:
+      SAMPLE_DIR: "examples/#429 Microsoft Developer Studio Project"
+    steps:
+      - uses: actions/checkout@v6
+      - name: Import the project with Visual Studio, build and run it
+        shell: powershell
+        run: |
+          $ErrorActionPreference='Continue'
+          $out=(New-Item -ItemType Directory -Force "$env:RUNNER_TEMP\out").FullName; $w=(New-Item -ItemType Directory -Force "$env:RUNNER_TEMP\w").FullName
+          Copy-Item -LiteralPath "$env:SAMPLE_DIR\hello.dsp","$env:SAMPLE_DIR\hello.c" $w; Set-Location $w
+          Get-FileHash hello.dsp,hello.c | ForEach-Object { "$($_.Hash.ToLower())  $(Split-Path $_.Path -Leaf)" } | Tee-Object "$out\sha256.txt"
+          $vs=& "${env:ProgramFiles(x86)}\Microsoft Visual Studio\Installer\vswhere.exe" -latest -property installationPath
+          & "${env:ProgramFiles(x86)}\Microsoft Visual Studio\Installer\vswhere.exe" -latest -property catalog_productDisplayVersion | Tee-Object "$out\version.txt"
+          $p=Start-Process "$vs\Common7\IDE\devenv.com" -ArgumentList 'hello.dsp','/upgrade' -WorkingDirectory $w -PassThru -NoNewWindow -RedirectStandardOutput "$out\upgrade.txt"
+          if (-not $p.WaitForExit(600000)) { Stop-Process -Id $p.Id -Force; 'devenv timed out' }
+          Get-Content "$out\upgrade.txt"; Get-ChildItem $w | Select-Object Name,Length | Format-Table
+          if (-not (Test-Path hello.vcxproj)) {
+            'devenv made no project: trying the Visual C++ project engine'
+            try { $e=New-Object -ComObject VisualStudio.VCProjectEngine.17.0; $q=$e.LoadProject("$w\hello.dsp"); $q.ProjectFile="$w\hello.vcxproj"; $q.Save() } catch { "$_" | Tee-Object "$out\engine.txt" }
+          }
+          Copy-Item UpgradeLog* $out -ErrorAction SilentlyContinue
+          if (-not (Test-Path hello.vcxproj)) { 'This Visual Studio does not import .dsp files.' | Tee-Object "$out\result.txt"; exit 1 }
+          Copy-Item hello.vcxproj $out
+          & "$vs\MSBuild\Current\Bin\MSBuild.exe" hello.vcxproj /p:Configuration=Debug /p:Platform=Win32 /p:PlatformToolset=v143 /p:WindowsTargetPlatformVersion=10.0 /v:normal | Tee-Object "$out\build.txt"
+          if ($LASTEXITCODE) { exit 1 }
+          $exe=Get-ChildItem $w -Recurse -Filter *.exe | Select-Object -First 1; $exe.FullName.Replace($w,'')
+          $text=(& $exe.FullName) -join "`n"; $code=$LASTEXITCODE; "exit=$code stdout=[$text]" | Tee-Object "$out\result.txt"
+          if ($code -ne 0 -or $text -cne 'Hello, World!') { exit 1 }
+          exit 0
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: dsp
           path: ${{ runner.temp }}/out
