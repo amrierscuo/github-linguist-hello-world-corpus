@@ -1,8 +1,8 @@
 """Answers EAGLE's first-run dialogs on the virtual screen, the way a user would.
 
 usage: drive.py <case folder> <seconds> <container name>
-Reads the screen with Tesseract, clicks "Run as Freeware" (then Yes or OK if asked) and stops
-as soon as EAGLE has written done.txt or its container has ended.
+Reads the screen with Tesseract, clicks "EAGLE Express", the free version (then Yes or OK if
+asked) and stops as soon as EAGLE has written done.txt, its container has ended or nothing changes.
 """
 import csv, io, pathlib, subprocess, sys, time
 
@@ -29,21 +29,25 @@ def words(png):
     return found
 
 
+def clean(text):
+    return text.strip("|[](){}.,&").lower()
+
+
 def choose(found):
-    """The button to press: 'Freeware' right after 'as' on the same line, then Yes, then OK."""
+    """The button to press: "EAGLE Express" (the free version), then Yes, then OK."""
     for text, x, y in found:
-        if text.strip(".,&").lower() == "freeware" and any(
-            t.lower() == "as" and abs(b - y) < 8 and 0 < x - a < 90 for t, a, b in found
-        ):
-            return "Run as Freeware", x, y
+        # The button shares its line with Cancel; the explanation above it does not.
+        if clean(text) == "express" and any(clean(t) == "cancel" and abs(b - y) < 8 for t, a, b in found):
+            return "EAGLE Express", x, y
     for label in ("yes", "ok"):
         for text, x, y in found:
-            if text.strip(".,&").lower() == label:
+            if clean(text) == label:
                 return label, x, y
     return None
 
 
-end, shot, last, repeats = time.time() + limit, 0, None, 0
+STALL = 45  # seconds without any change on the screen
+end, shot, last, repeats, changed = time.time() + limit, 0, None, 0, time.time()
 while time.time() < end:
     if (case / "done.txt").exists():
         print("EAGLE finished its script")
@@ -60,7 +64,10 @@ while time.time() < end:
     else:
         print(f"screen{shot:02d}: {line[:600]}", flush=True)
         shot, last = shot + 1, line
-        repeats = 0
+        repeats, changed = 0, time.time()
+    if time.time() - changed > STALL:
+        print("nothing has changed on the screen, giving up")
+        break
     pick = choose(found)
     if pick and repeats < 6:
         label, x, y = pick

@@ -694,7 +694,7 @@ jobs:
           name: nwn
           path: ${{ runner.temp }}/out
 
-  # #180 Eagle: CadSoft EAGLE 7.7.0 in its free mode ("Run as Freeware": non-profit use or evaluation,
+  # #180 Eagle: CadSoft EAGLE 7.7.0 as its free version ("EAGLE Express": individual, non-commercial use,
   # no registration). The vendor withdrew it; the installer is the Internet Archive's copy of CadSoft's
   # own download, checked against a SHA-256 published independently by the University of Seville.
   eagle:
@@ -719,7 +719,7 @@ jobs:
           echo "$EAGLE_SHA256  $W/eagle.run" | sha256sum -c - | sed "s#$W/##" | tee "$OUT/installer.txt"
           sed '1,/^__DATA__$/d' "$W/eagle.run" | tar -xj -C "$W"
           mv "$W"/eagle-7.7.0 "$W/eagle"; rm "$W/eagle.run"
-          echo "=== license shipped with EAGLE"; find "$W/eagle" -maxdepth 2 -iname '*licen*' | sed "s#$W/##"; cat "$W"/eagle/doc/license_en.txt 2>/dev/null | head -60 || true
+          echo "=== license shipped with EAGLE"; find "$W/eagle" \( -iname '*licen*' -o -iname '*eula*' -o -iname 'README*' \) | sed "s#$W/##"
           echo "=== libraries not found"; docker run --rm -v "$W":/w eagle770 ldd /w/eagle/bin/eagle | grep 'not found' && exit 6 || echo none
           Xvfb :99 -screen 0 1280x900x24 -ac > /dev/null 2>&1 &
           for _ in $(seq 50); do xdotool getdisplaygeometry > /dev/null 2>&1 && break; sleep 0.2; done
@@ -727,6 +727,7 @@ jobs:
           cp "examples/#180 Eagle/hello.sch" "$W/hello.sch"; cd "$W"
           sha256sum hello.sch | tee "$OUT/sha256.txt"
           bash "$v/run_case.sh" hello hello.sch 240
+          test -s "$OUT/hello/texts.txt" || { echo "EAGLE did not report the texts"; exit 8; }
           echo "=== control 1: the same file with another text must show that text"
           sed 's/Hello, World!/Control text 42/' hello.sch > other.sch
           bash "$v/run_case.sh" control_text other.sch 90
