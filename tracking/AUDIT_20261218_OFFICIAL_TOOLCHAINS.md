@@ -2,7 +2,7 @@
 
 Since 2026-12-17 the corpus counts only a language's official or reference toolchain as verification. That rule had been applied only to Jai, Stata and Clarion. This audit read the recorded toolchain and evidence log of every verified main sample and applied the rule to all of them.
 
-Main samples after the audit: **776 / 836** with verified syntax (was 831) and **773 / 836** with verified behavior (was 830). After the [second pass](#second-pass-later-on-2026-12-18): **788 / 836** and **778 / 836**. After the [third pass](#third-pass-github-actions-later-on-2026-12-18): **793 / 836** and **786 / 836**. After the [fourth pass](#fourth-pass-free-online-services-2026-12-19): **798 / 836** and **791 / 836**. After the [fifth pass](#fifth-pass-air-and-soong-on-github-hosted-runners-2026-12-20): **798 / 836** and **793 / 836**. After the [sixth pass](#sixth-pass-tools-that-need-no-account-2026-12-20): **800 / 836** and **797 / 836**. After the [seventh pass](#seventh-pass-cadsoft-eagle-2026-12-21): **800 / 836** and **798 / 836**.
+Main samples after the audit: **776 / 836** with verified syntax (was 831) and **773 / 836** with verified behavior (was 830). After the [second pass](#second-pass-later-on-2026-12-18): **788 / 836** and **778 / 836**. After the [third pass](#third-pass-github-actions-later-on-2026-12-18): **793 / 836** and **786 / 836**. After the [fourth pass](#fourth-pass-free-online-services-2026-12-19): **798 / 836** and **791 / 836**. After the [fifth pass](#fifth-pass-air-and-soong-on-github-hosted-runners-2026-12-20): **798 / 836** and **793 / 836**. After the [sixth pass](#sixth-pass-tools-that-need-no-account-2026-12-20): **800 / 836** and **797 / 836**. After the [seventh pass](#seventh-pass-cadsoft-eagle-2026-12-21): **800 / 836** and **798 / 836**. After the [eighth pass](#eighth-pass-salesforce-2026-12-21): **801 / 836** and **799 / 836**.
 
 ## How to tell what ran a sample
 
@@ -20,7 +20,7 @@ The only recorded run used an independent, unofficial implementation. It stays i
 | #005 [ABAP CDS](../examples/%23005%20ABAP%20CDS/README.md) | The SAP ABAP Platform | The abaplint transpiler 2.14.34 with SQLite |
 | #014 [APL](../examples/%23014%20APL/README.md) (verified on 2026-12-18; see the [second pass](#second-pass-later-on-2026-12-18)) | Dyalog APL or GNU APL | dzaima/APL |
 | #028 [Altium Designer](../examples/%23028%20Altium%20Designer/README.md) | Altium Designer | altiumts |
-| #034 [Apex](../examples/%23034%20Apex/README.md) | A Salesforce org (Execute Anonymous) | The epex interpreter |
+| #034 [Apex](../examples/%23034%20Apex/README.md) | A Salesforce org (Execute Anonymous) | The epex interpreter (verified on 2026-12-21; see the [eighth pass](#eighth-pass-salesforce-2026-12-21)) |
 | #079 [Brightscript](../examples/%23079%20Brightscript/README.md) | A Roku device | The brs 0.45.0 community interpreter |
 | #131 [ColdFusion](../examples/%23131%20ColdFusion/README.md) | Adobe ColdFusion | Lucee Express 6.2.9.4 |
 | #132 [ColdFusion CFC](../examples/%23132%20ColdFusion%20CFC/README.md) | Adobe ColdFusion | Lucee Express 6.2.9.4 |
@@ -229,3 +229,13 @@ Main samples after the seventh pass: **800 / 836** with verified syntax and **79
 
 - **Source of the installer:** the vendor has withdrawn EAGLE 7.7.0. The run used the Internet Archive's copy of CadSoft's own download and checked its SHA-256 against an [independent list](https://woody.us.es/~chavez/eagle-7.7/SHA256SUMS).
 - **Failed runs:** two earlier runs of the same job stopped in the test's own setup, before EAGLE opened the sample.
+
+## Eighth pass: Salesforce, 2026-12-21
+
+One entry ran in a free Salesforce account.
+
+Main samples after the eighth pass: **801 / 836** with verified syntax and **799 / 836** with verified behavior.
+
+| Entry | Official toolchain run | Result | Superseded check |
+| --- | --- | --- | --- |
+| #034 [Apex](../examples/%23034%20Apex/README.md) | Execute Anonymous in a Salesforce Developer Edition org (Trailhead Playground) | The assertion passes and the debug log shows Hello, World! | The epex interpreter |

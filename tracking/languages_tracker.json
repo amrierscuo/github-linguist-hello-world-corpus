@@ -1934,7 +1934,7 @@
       "example": {
         "semantic_goal": "Costruire Hello, World!, controllarla con System.assertEquals e registrarla con System.debug in un blocco Apex anonimo.",
         "validation_mode": "parse_anonymous_apex_then_org_execution",
-        "toolchain": "A Salesforce org (Execute Anonymous) (official toolchain, not yet run); the epex interpreter was run as an unofficial reference only",
+        "toolchain": "Salesforce Developer Edition org (Trailhead Playground), Execute Anonymous, API v68.0 (official)",
         "files": [
           "examples/#034 Apex/hello.apex",
           "examples/#034 Apex/check.cjs",
@@ -1945,11 +1945,13 @@
           "examples/#034 Apex/variants/ext-cls-2e636c73/README.md",
           "examples/#034 Apex/variants/ext-trigger-2e74726967676572/hello.trigger",
           "examples/#034 Apex/variants/ext-trigger-2e74726967676572/README.md",
-          "examples/#034 Apex/verification/native_20261118_wave736_main.json"
+          "examples/#034 Apex/verification/native_20261118_wave736_main.json",
+          "examples/#034 Apex/verification/native_20261221_salesforce_anonymous.json",
+          "examples/#034 Apex/verification/native_20261221_salesforce_log.png"
         ],
         "build_command": null,
-        "run_or_check_command": "Check the unchanged sample with a Salesforce org (Execute Anonymous) and confirm the expected result.",
-        "expected_result": "Controllo locale: zero errori lexer/parser, exit 0. Su Salesforce: assertEquals passa e log USER_DEBUG contiene Hello, World!.",
+        "run_or_check_command": "Developer Console > Debug > Open Execute Anonymous Window: run the source of hello.apex with Open Log",
+        "expected_result": "System.assertEquals passes and the debug log contains USER_DEBUG with Hello, World!.",
         "sources": [
           "https://github.com/apex-dev-tools/apex-parser",
           "https://developer.salesforce.com/docs/platform/sfdx-dev/guide/sfdx-dev-develop-apex-run-anon.html"
@@ -1959,20 +1961,16 @@
         "implementation_status": "created",
         "existence_verified": true,
         "artifact_created": true,
-        "syntax_verified": false,
-        "semantic_verified": false,
-        "verification_status": "blocked",
-        "verification_platform": "Linux-6.6.87.2-microsoft-standard-WSL2-x86_64-with-glibc2.39",
-        "verification_timestamp_utc": "2026-11-18T20:54:02.480333+00:00",
-        "verification_log": "examples/#034 Apex/verification/native_20261118_wave736_main.json",
-        "blockers": [
-          "A Salesforce org (Execute Anonymous) not run. The recorded the epex interpreter run used an independent, unofficial implementation and is kept as reference evidence only."
-        ],
-        "notes": "Reopened as pending on 2026-12-18 by the toolchain audit. Corpus policy counts only a language's official or reference toolchain as verification. The the epex interpreter run stays in the evidence log as reference but is not counted. A Salesforce org (Execute Anonymous) remains untested.",
+        "syntax_verified": true,
+        "semantic_verified": true,
+        "verification_status": "verified",
+        "verification_platform": "Salesforce Developer Edition org (Trailhead Playground)",
+        "verification_timestamp_utc": "2026-12-21T11:37:46Z",
+        "verification_log": "examples/#034 Apex/verification/native_20261221_salesforce_anonymous.json",
+        "blockers": [],
+        "notes": "Verified on 2026-12-21 with Execute Anonymous in a free Trailhead Playground, a Salesforce Developer Edition org. The earlier epex interpreter run stays as reference.",
         "verified_artifact_sha256": {
-          "examples/#034 Apex/hello.apex": "0b001cd82c6fc2307a9b5f480e488017e270e610b084ddd19109ecb27debb15d",
-          "examples/#034 Apex/check.cjs": "2ac6efbb6779c049733104629f5e13e520cdab874718436260c66b217434a2bf",
-          "examples/#034 Apex/package.json": "2549fe3466bd9be8c6920403460976d6a0014d5df7bbc03095d95a66c8f39aa0"
+          "examples/#034 Apex/hello.apex": "0b001cd82c6fc2307a9b5f480e488017e270e610b084ddd19109ecb27debb15d"
         }
       }
     },

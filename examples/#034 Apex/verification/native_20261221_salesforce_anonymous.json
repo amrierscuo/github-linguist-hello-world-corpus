@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "ordinal": 34,
+  "language": "Apex",
+  "timestamp_utc": "2026-12-21T11:37:46Z",
+  "platform": "Salesforce Developer Edition org (Trailhead Playground), hosted by Salesforce",
+  "scope": "Main sample hello.apex run by the Salesforce platform as anonymous Apex.",
+  "toolchain": "Salesforce Developer Edition org (Trailhead Playground), Execute Anonymous, API v68.0 (official)",
+  "toolchain_detail": {
+    "tool": "Developer Console, Execute Anonymous",
+    "endpoint": "/services/data/v68.0/tooling/executeAnonymous/"
+  },
+  "procedure": "The source of hello.apex was placed in the Execute Anonymous window and the account holder ran it once with Open Log selected. The log was then read from the Developer Console page. Account, org and session details are omitted.",
+  "cases": [
+    {
+      "extension": ".apex",
+      "folder": ".",
+      "files": [
+        "hello.apex"
+      ],
+      "sha256": {
+        "hello.apex": "0b001cd82c6fc2307a9b5f480e488017e270e610b084ddd19109ecb27debb15d"
+      },
+      "commands": [
+        "Developer Console > Debug > Open Execute Anonymous Window: run the source of hello.apex with Open Log"
+      ],
+      "log": [
+        "EXECUTION_STARTED",
+        "CODE_UNIT_STARTED|[EXTERNAL]|execute_anonymous_apex",
+        "STATEMENT_EXECUTE|[1]",
+        "VARIABLE_ASSIGNMENT|[1]|greeting|\"Hello, World!\"",
+        "STATEMENT_EXECUTE|[2]",
+        "STATEMENT_EXECUTE|[3]",
+        "USER_DEBUG|[3]|DEBUG|Hello, World!",
+        "CODE_UNIT_FINISHED|execute_anonymous_apex",
+        "EXECUTION_FINISHED"
+      ],
+      "status": "Success",
+      "expected": "System.assertEquals passes and the debug log contains USER_DEBUG with Hello, World!.",
+      "result": "verified"
+    }
+  ],
+  "screenshot": {
+    "file": "native_20261221_salesforce_log.png",
+    "sha256": "17bcd8338661a65d7e76e563206b9086dfd862a5dfea06077debec3f9ed6b16a",
+    "note": "Cropped to the log rows from CODE_UNIT_STARTED to USER_DEBUG; the row with the user name is left out."
+  },
+  "syntax_verified": true,
+  "semantic_verified": true,
+  "notes": "The log is an excerpt: the USER_INFO row, memory rows and limit rows are omitted. Line 2 is the assertion; execution continued to line 3, so it passed. No control with a wrong value was run. The SHA-256 is that of the repository file; Salesforce did not compute it."
+}

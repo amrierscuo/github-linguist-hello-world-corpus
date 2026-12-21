@@ -1,10 +1,14 @@
 # #034 Apex
 
-## Verification status
+## Verified on December 21, 2026 with Salesforce
 
-Syntax and behavior: **pending**. A Salesforce org (Execute Anonymous), the official toolchain, has not run this sample. Since 2026-12-17 the corpus counts only a language's official or reference toolchain as verification. The the epex interpreter run recorded below used an independent, unofficial implementation, so it is kept as reference evidence and is not counted (reopened on 2026-12-18).
+Execute Anonymous ran the unchanged `hello.apex` in a free Trailhead Playground, a Salesforce Developer Edition org. `System.assertEquals` passed and the debug log shows `USER_DEBUG|[3]|DEBUG|Hello, World!`. [Evidence](verification/native_20261221_salesforce_anonymous.json).
 
-## Reference run on November 18, 2026 (unofficial, not counted)
+![Debug log rows from the Developer Console](verification/native_20261221_salesforce_log.png)
+
+To repeat it, open the Developer Console, choose Debug > Open Execute Anonymous Window, paste `hello.apex`, select Open Log and choose Execute. A free Salesforce account is required.
+
+## Earlier run on November 18, 2026 (epex interpreter, unofficial, superseded)
 
 The compatible interpreter ran the exact anonymous Apex statements directly as anonymous Apex. System.assertEquals passed and the runtime executed the original System.debug call with the exact greeting.
 
@@ -55,15 +59,12 @@ Local control: zero lexer/parser errors, exit 0. Su Salesforce: assertEquals pas
 
 ## State of the test
 
-syntax checked only by a community parser (not counted); behavioral verification pending.
+syntax and behavior verified on 2026-12-21 (see the top of this page).
 
 syntax checked by the community ANTLR parser (not counted); this control does not compile Salesforce or Apex asset.
 
 Actual Windows x64 test of 2026-10-08T11:01:56.068379+00:00: [log](verification/result.json).
 The log includes hash SHA-256 of the source, observed versions, commands, exit codes, stdout and stderr.
-
-Remaining requirements:
-- Salesforce execution and type checking were not performed. An authenticated developer org and Salesforce CLI are required.
 
 ## Primary sources
 
@@ -77,7 +78,7 @@ Verification of the main sample and each variant is recorded separately.
 | Extension | File / status |
 | --- | --- |
 | `.cls` | [CorpusGreeting.cls](variants/ext-cls-2e636c73/CorpusGreeting.cls) created; verification pending |
-| `.apex` | [hello.apex](hello.apex) created; verification pending (unofficial reference run only) |
+| `.apex` | [hello.apex](hello.apex) syntax and behavior verified |
 | `.trigger` | [hello.trigger](variants/ext-trigger-2e74726967676572/hello.trigger) created; verification pending |
 
 </details>

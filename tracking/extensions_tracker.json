@@ -1576,23 +1576,23 @@
       ],
       "creation_status": "existing",
       "artifact_created": true,
-      "syntax_verified": false,
-      "semantic_verified": false,
-      "verification_log": "examples/#034 Apex/verification/native_20261118_wave736_main.json",
-      "verified_artifact_sha256": {},
+      "syntax_verified": true,
+      "semantic_verified": true,
+      "verification_log": "examples/#034 Apex/verification/native_20261221_salesforce_anonymous.json",
+      "verified_artifact_sha256": {
+        "examples/#034 Apex/hello.apex": "0b001cd82c6fc2307a9b5f480e488017e270e610b084ddd19109ecb27debb15d"
+      },
       "based_on": null,
       "documentation": "examples/#034 Apex/README.md",
       "supporting_files": [],
-      "validation_command": "npm install; node check.cjs; sf apex run --file hello.apex --target-org ALIAS",
-      "expected_result": "Controllo locale: zero errori lexer/parser, exit 0. Su Salesforce: assertEquals passa e log USER_DEBUG contiene Hello, World!.",
+      "validation_command": "Developer Console > Debug > Open Execute Anonymous Window: run the source of hello.apex with Open Log",
+      "expected_result": "System.assertEquals passes and the debug log contains USER_DEBUG with Hello, World!.",
       "sources": [
         "https://github.com/apex-dev-tools/apex-parser",
         "https://developer.salesforce.com/docs/platform/sfdx-dev/guide/sfdx-dev-develop-apex-run-anon.html"
       ],
-      "blockers": [
-        "A Salesforce org (Execute Anonymous) not run. Only an unofficial the epex interpreter run is recorded; it is reference evidence, not verification."
-      ],
-      "notes": "Pending: only an unofficial the epex interpreter run is recorded; it is reference evidence, not verification."
+      "blockers": [],
+      "notes": "Verified on 2026-12-21 with Execute Anonymous in a free Trailhead Playground, a Salesforce Developer Edition org. The earlier epex interpreter run stays as reference."
     },
     {
       "language_ordinal": 34,

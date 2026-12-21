@@ -37,7 +37,7 @@ This table reports the main sample's status. Variant states are tracked separate
 | #031 | [Ant Build System](../examples/%23031%20Ant%20Build%20System/README.md) | Yes | Yes | Yes | Nomi speciali / altra modalità | Evidence recorded |
 | #032 | [Antlers](../examples/%23032%20Antlers/README.md) | Yes | Yes | Yes | 3/3 | Evidence recorded |
 | #033 | [ApacheConf](../examples/%23033%20ApacheConf/README.md) | Yes | Yes | Yes | 2/2 | Evidence recorded |
-| #034 | [Apex](../examples/%23034%20Apex/README.md) | Yes | Pending | Pending | 3/3 | A Salesforce org (Execute Anonymous) not run; unofficial the epex interpreter run kept as reference only. |
+| #034 | [Apex](../examples/%23034%20Apex/README.md) | Yes | Yes | Yes | 3/3 | Evidence recorded |
 | #035 | [Apollo Guidance Computer](../examples/%23035%20Apollo%20Guidance%20Computer/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
 | #036 | [AppleScript](../examples/%23036%20AppleScript/README.md) | Yes | Yes | Yes | 2/2 | Evidence recorded |
 | #037 | [Arc](../examples/%23037%20Arc/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
