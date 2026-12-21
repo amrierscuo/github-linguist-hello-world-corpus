@@ -13,12 +13,16 @@ WINDOW FIT;
 EXPORT IMAGE '/out/current/schematic.png' 300;
 RUN '/w/done.ulp';
 SCR
+for try in 1 2 3; do
+echo "--- start $try"
 docker rm -f eagle > /dev/null 2>&1
 docker run -d --name eagle --network none --ipc host -e DISPLAY="$DISPLAY" -e HOME=/w/home -e LANG=C \
   -v /tmp/.X11-unix:/tmp/.X11-unix -v "$W":/w -v "$c":/out/current eagle770 \
   /w/eagle/bin/eagle -C "SCRIPT '/w/steps.scr';" /w/open.sch > /dev/null
-python3 "$v/drive.py" "$c" "$limit" eagle | tee "$c/steps.txt"
-docker logs eagle 2>&1 | tail -20 | tee "$c/eagle_console.txt"
+python3 "$v/drive.py" "$c" "$limit" eagle | tee "$c/steps$try.txt"; code=${PIPESTATUS[0]}
+docker logs eagle 2>&1 | tail -20 | tee "$c/eagle_console$try.txt"
+[ "$code" = 3 ] || break
+done
 docker rm -f eagle > /dev/null 2>&1
 sudo chown -R "$(id -u)" "$c" "$W/home"
 echo "=== $name: texts EAGLE reports (sheet, layer, value)"; cat "$c/texts.txt" 2>/dev/null || echo "(none)"

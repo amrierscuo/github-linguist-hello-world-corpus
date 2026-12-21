@@ -3,6 +3,7 @@
 usage: drive.py <case folder> <seconds> <container name>
 Reads the screen with Tesseract, clicks "EAGLE Express", the free version (then Yes or OK if
 asked) and stops as soon as EAGLE has written done.txt, its container has ended or nothing changes.
+Exit code 3 means that EAGLE showed no window at all, so the caller can start it again.
 """
 import csv, io, pathlib, subprocess, sys, time
 
@@ -47,6 +48,8 @@ def choose(found):
 
 
 STALL = 45  # seconds without any change on the screen
+BLANK = 20  # seconds to wait for the first window; it normally takes one or two
+seen, code = False, 0
 end, shot, last, repeats, changed = time.time() + limit, 0, None, 0, time.time()
 while time.time() < end:
     if (case / "done.txt").exists():
@@ -65,6 +68,12 @@ while time.time() < end:
         print(f"screen{shot:02d}: {line[:600]}", flush=True)
         shot, last = shot + 1, line
         repeats, changed = 0, time.time()
+    seen = seen or bool(found)
+    if not seen and time.time() - changed > BLANK:
+        print("EAGLE has shown no window")
+        print(run("xwininfo", "-root", "-tree").stdout[:3000])
+        code = 3
+        break
     if time.time() - changed > STALL:
         print("nothing has changed on the screen, giving up")
         break
@@ -80,3 +89,4 @@ while time.time() < end:
 else:
     print("time limit reached")
 run("import", "-window", "root", str(case / "screen_final.png"))
+sys.exit(code)

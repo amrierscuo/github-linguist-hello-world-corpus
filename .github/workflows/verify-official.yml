@@ -714,7 +714,7 @@ jobs:
           export OUT="$RUNNER_TEMP/out" W="$RUNNER_TEMP/w"; v="$GITHUB_WORKSPACE/.github/verify/eagle"; mkdir -p "$OUT" "$W/home"
           docker build -q -t eagle770 "$v" > "$W/build.txt" 2>&1 & build=$!
           curl -fsSL --retry 8 --retry-delay 15 --retry-all-errors -o "$W/eagle.run" "$EAGLE_URL" & get=$!
-          { sudo apt-get update -qq; sudo apt-get install -y -qq xvfb openbox xdotool imagemagick tesseract-ocr; } > "$W/apt.txt" 2>&1
+          { sudo apt-get update -qq; sudo apt-get install -y -qq xvfb openbox xdotool x11-utils imagemagick tesseract-ocr; } > "$W/apt.txt" 2>&1
           wait $get; wait $build || { cat "$W/build.txt"; exit 5; }
           echo "$EAGLE_SHA256  $W/eagle.run" | sha256sum -c - | sed "s#$W/##" | tee "$OUT/installer.txt"
           sed '1,/^__DATA__$/d' "$W/eagle.run" | tar -xj -C "$W"
@@ -724,6 +724,9 @@ jobs:
           Xvfb :99 -screen 0 1280x900x24 -ac > /dev/null 2>&1 &
           for _ in $(seq 50); do xdotool getdisplaygeometry > /dev/null 2>&1 && break; sleep 0.2; done
           openbox > /dev/null 2>&1 &
+          # EAGLE starts only once the window manager has announced itself.
+          for _ in $(seq 100); do xprop -root _NET_SUPPORTING_WM_CHECK 2>/dev/null | grep -q 'window id' && break; sleep 0.2; done
+          xprop -root _NET_SUPPORTING_WM_CHECK
           cp "examples/#180 Eagle/hello.sch" "$W/hello.sch"; cd "$W"
           sha256sum hello.sch | tee "$OUT/sha256.txt"
           bash "$v/run_case.sh" hello hello.sch 240
