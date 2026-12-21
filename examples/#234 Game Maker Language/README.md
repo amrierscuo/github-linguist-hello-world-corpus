@@ -1,10 +1,14 @@
 # #234 Game Maker Language
 
-## Verification status
+## Verified on December 21, 2026 with GameMaker LTS 2026
 
-Syntax and behavior: **pending**. GameMaker, the official toolchain, has not run this sample. Since 2026-12-17 the corpus counts only a language's official or reference toolchain as verification. The the OpenGMK grammar with a small evaluator run recorded below used an independent, unofficial implementation, so it is kept as reference evidence and is not counted (reopened on 2026-12-18).
+GameMaker compiled the unchanged `hello.gml` as the Create event of an object and ran it on Windows. The Output window shows `Hello, World!`. A broken copy was rejected by the compiler. [Evidence](verification/native_20261221_gamemaker_lts2026.json).
 
-## Reference run on November 19, 2026 (unofficial, not counted)
+![GameMaker Output window](verification/native_20261221_gamemaker_output.jpg)
+
+No account was needed. To repeat it, install [GameMaker](https://gamemaker.io/en/download), create an object, paste `hello.gml` into its Create event, place the object in the room and choose Run (F5).
+
+## Earlier run on November 19, 2026 (OpenGMK grammar, unofficial, superseded)
 
 The compatible parser read the declaration and assignment as separate statements. The evaluator resolved the actual parsed variable and concatenation and captured the exact greeting from the parsed show_debug_message call.
 
@@ -39,11 +43,7 @@ Inserire hello.gml nell’evento Create di un oggetto in una room, poi eseguire 
 
 The debug log shows Hello, World! once.
 
-Artifact created: yes. syntax verified: no. behavior verified: no.
-
-Documented source; no native parser/compilatore/runtime performed for this item.
-
-Impedimenti: IDE/runtime GameMaker non preparati; parser e creazione della room/evento non verificati.
+Artifact created: yes. Syntax and behavior verified on 2026-12-21 (see the top of this page).
 
 ## Primary sources
 
@@ -55,6 +55,6 @@ Verification of the main sample and each variant is recorded separately.
 
 | Extension | File / status |
 | --- | --- |
-| `.gml` | [hello.gml](hello.gml) created; verification pending (unofficial reference run only) |
+| `.gml` | [hello.gml](hello.gml) syntax and behavior verified |
 
 </details>

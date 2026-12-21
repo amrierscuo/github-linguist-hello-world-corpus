@@ -13541,16 +13541,18 @@
       "example": {
         "semantic_goal": "Eseguire codice GML in un evento Create e mostrare Hello, World! nel log di GameMaker.",
         "validation_mode": "native_gamemaker_event_execution",
-        "toolchain": "GameMaker (official toolchain, not yet run); the OpenGMK grammar with a small evaluator was run as an unofficial reference only",
+        "toolchain": "GameMaker LTS 2026, IDE 2026.1.1.34 and GMS2 runtime 2026.1.1.30, Windows VM target (official)",
         "files": [
           "examples/#234 Game Maker Language/README.md",
           "examples/#234 Game Maker Language/hello.gml",
           "examples/#234 Game Maker Language/verification/native_20261119_wave800_prior_attempt.json",
-          "examples/#234 Game Maker Language/verification/native_20261119_wave800_main.json"
+          "examples/#234 Game Maker Language/verification/native_20261119_wave800_main.json",
+          "examples/#234 Game Maker Language/verification/native_20261221_gamemaker_lts2026.json",
+          "examples/#234 Game Maker Language/verification/native_20261221_gamemaker_output.jpg"
         ],
         "build_command": null,
-        "run_or_check_command": "Check the unchanged sample with GameMaker and confirm the expected result.",
-        "expected_result": "Il debug log mostra Hello, World! una volta.",
+        "run_or_check_command": "GameMaker IDE: Run (F5), target Test | GMS2 VM, with hello.gml as the Create event of an object placed in the first room",
+        "expected_result": "The Output window shows Hello, World! once, when the room starts.",
         "sources": [
           "https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Debugging/show_debug_message.htm"
         ]
@@ -13559,16 +13561,14 @@
         "implementation_status": "created",
         "existence_verified": true,
         "artifact_created": true,
-        "syntax_verified": false,
-        "semantic_verified": false,
-        "verification_status": "blocked",
-        "verification_platform": "Linux-6.6.87.2-microsoft-standard-WSL2-x86_64-with-glibc2.39",
-        "verification_timestamp_utc": "2026-11-19T14:02:01.376045+00:00",
-        "verification_log": "examples/#234 Game Maker Language/verification/native_20261119_wave800_main.json",
-        "blockers": [
-          "GameMaker not run. The recorded the OpenGMK grammar with a small evaluator run used an independent, unofficial implementation and is kept as reference evidence only."
-        ],
-        "notes": "Reopened as pending on 2026-12-18 by the toolchain audit. Corpus policy counts only a language's official or reference toolchain as verification. The the OpenGMK grammar with a small evaluator run stays in the evidence log as reference but is not counted. GameMaker remains untested.",
+        "syntax_verified": true,
+        "semantic_verified": true,
+        "verification_status": "verified",
+        "verification_platform": "Windows 11 x64",
+        "verification_timestamp_utc": "2026-12-21T12:02:00Z",
+        "verification_log": "examples/#234 Game Maker Language/verification/native_20261221_gamemaker_lts2026.json",
+        "blockers": [],
+        "notes": "Verified on 2026-12-21 in GameMaker LTS 2026 on Windows, without an account. The earlier OpenGMK grammar run stays as reference.",
         "verified_artifact_sha256": {
           "examples/#234 Game Maker Language/hello.gml": "b3cef3b1f2c0354763ce58dba6dcdc25494566cb9507c65ab62975de9082f270"
         }

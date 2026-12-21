@@ -237,7 +237,7 @@ This table reports the main sample's status. Variant states are tracked separate
 | #231 | [GLSL](../examples/%23231%20GLSL/README.md) | Yes | Yes | Yes | 23/23 | Evidence recorded |
 | #232 | [GN](../examples/%23232%20GN/README.md) | Yes | Yes | Yes | 2/2 | Evidence recorded |
 | #233 | [GSC](../examples/%23233%20GSC/README.md) | Yes | Pending | Pending | 3/3 | the Call of Duty engine's own GSC compiler and runtime not run; unofficial xensik GSC Tool 1.5.1.359 run kept as reference only. |
-| #234 | [Game Maker Language](../examples/%23234%20Game%20Maker%20Language/README.md) | Yes | Pending | Pending | 1/1 | GameMaker not run; unofficial the OpenGMK grammar with a small evaluator run kept as reference only. |
+| #234 | [Game Maker Language](../examples/%23234%20Game%20Maker%20Language/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
 | #235 | [Gemfile.lock](../examples/%23235%20Gemfile.lock/README.md) | Yes | Yes | Yes | Nomi speciali / altra modalità | Evidence recorded |
 | #236 | [Gemini](../examples/%23236%20Gemini/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
 | #237 | [Genero 4gl](../examples/%23237%20Genero%204gl/README.md) | Yes | Pending | Pending | 1/1 | Four Js Genero not run; unofficial Aubit4GL run kept as reference only. |

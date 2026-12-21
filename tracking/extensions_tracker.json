@@ -12663,22 +12663,22 @@
       ],
       "creation_status": "existing",
       "artifact_created": true,
-      "syntax_verified": false,
-      "semantic_verified": false,
-      "verification_log": "examples/#234 Game Maker Language/verification/native_20261119_wave800_main.json",
-      "verified_artifact_sha256": {},
+      "syntax_verified": true,
+      "semantic_verified": true,
+      "verification_log": "examples/#234 Game Maker Language/verification/native_20261221_gamemaker_lts2026.json",
+      "verified_artifact_sha256": {
+        "examples/#234 Game Maker Language/hello.gml": "b3cef3b1f2c0354763ce58dba6dcdc25494566cb9507c65ab62975de9082f270"
+      },
       "based_on": null,
       "documentation": "examples/#234 Game Maker Language/README.md",
       "supporting_files": [],
-      "validation_command": "Inserire hello.gml nell’evento Create di un oggetto in una room, poi eseguire il progetto.",
-      "expected_result": "Il debug log mostra Hello, World! una volta.",
+      "validation_command": "GameMaker IDE: Run (F5), target Test | GMS2 VM, with hello.gml as the Create event of an object placed in the first room",
+      "expected_result": "The Output window shows Hello, World! once, when the room starts.",
       "sources": [
         "https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Debugging/show_debug_message.htm"
       ],
-      "blockers": [
-        "GameMaker not run. Only an unofficial the OpenGMK grammar with a small evaluator run is recorded; it is reference evidence, not verification."
-      ],
-      "notes": "Pending: only an unofficial the OpenGMK grammar with a small evaluator run is recorded; it is reference evidence, not verification."
+      "blockers": [],
+      "notes": "Verified on 2026-12-21 in GameMaker LTS 2026 on Windows, without an account. The earlier OpenGMK grammar run stays as reference."
     },
     {
       "language_ordinal": 236,

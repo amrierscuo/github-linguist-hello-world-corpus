@@ -2,7 +2,7 @@
 
 Since 2026-12-17 the corpus counts only a language's official or reference toolchain as verification. That rule had been applied only to Jai, Stata and Clarion. This audit read the recorded toolchain and evidence log of every verified main sample and applied the rule to all of them.
 
-Main samples after the audit: **776 / 836** with verified syntax (was 831) and **773 / 836** with verified behavior (was 830). After the [second pass](#second-pass-later-on-2026-12-18): **788 / 836** and **778 / 836**. After the [third pass](#third-pass-github-actions-later-on-2026-12-18): **793 / 836** and **786 / 836**. After the [fourth pass](#fourth-pass-free-online-services-2026-12-19): **798 / 836** and **791 / 836**. After the [fifth pass](#fifth-pass-air-and-soong-on-github-hosted-runners-2026-12-20): **798 / 836** and **793 / 836**. After the [sixth pass](#sixth-pass-tools-that-need-no-account-2026-12-20): **800 / 836** and **797 / 836**. After the [seventh pass](#seventh-pass-cadsoft-eagle-2026-12-21): **800 / 836** and **798 / 836**. After the [eighth pass](#eighth-pass-salesforce-2026-12-21): **801 / 836** and **799 / 836**.
+Main samples after the audit: **776 / 836** with verified syntax (was 831) and **773 / 836** with verified behavior (was 830). After the [second pass](#second-pass-later-on-2026-12-18): **788 / 836** and **778 / 836**. After the [third pass](#third-pass-github-actions-later-on-2026-12-18): **793 / 836** and **786 / 836**. After the [fourth pass](#fourth-pass-free-online-services-2026-12-19): **798 / 836** and **791 / 836**. After the [fifth pass](#fifth-pass-air-and-soong-on-github-hosted-runners-2026-12-20): **798 / 836** and **793 / 836**. After the [sixth pass](#sixth-pass-tools-that-need-no-account-2026-12-20): **800 / 836** and **797 / 836**. After the [seventh pass](#seventh-pass-cadsoft-eagle-2026-12-21): **800 / 836** and **798 / 836**. After the [eighth pass](#eighth-pass-salesforce-2026-12-21): **801 / 836** and **799 / 836**. After the [ninth pass](#ninth-pass-gamemaker-2026-12-21): **802 / 836** and **800 / 836**.
 
 ## How to tell what ran a sample
 
@@ -25,7 +25,7 @@ The only recorded run used an independent, unofficial implementation. It stays i
 | #131 [ColdFusion](../examples/%23131%20ColdFusion/README.md) | Adobe ColdFusion | Lucee Express 6.2.9.4 |
 | #132 [ColdFusion CFC](../examples/%23132%20ColdFusion%20CFC/README.md) | Adobe ColdFusion | Lucee Express 6.2.9.4 |
 | #154 [DIGITAL Command Language](../examples/%23154%20DIGITAL%20Command%20Language/README.md) | OpenVMS | The OpenVMX V0.7-15 clone |
-| #234 [Game Maker Language](../examples/%23234%20Game%20Maker%20Language/README.md) | GameMaker | The OpenGMK grammar with a small evaluator |
+| #234 [Game Maker Language](../examples/%23234%20Game%20Maker%20Language/README.md) | GameMaker | The OpenGMK grammar with a small evaluator (verified on 2026-12-21; see the [ninth pass](#ninth-pass-gamemaker-2026-12-21)) |
 | #237 [Genero 4gl](../examples/%23237%20Genero%204gl/README.md) | Four Js Genero | Aubit4GL |
 | #238 [Genero per](../examples/%23238%20Genero%20per/README.md) | Four Js Genero | Aubit4GL fcompile |
 | #296 [HolyC](../examples/%23296%20HolyC/README.md) (verified on 2026-12-18; see the [second pass](#second-pass-later-on-2026-12-18)) | TempleOS | Aiwnios 0.9.0 |
@@ -239,3 +239,13 @@ Main samples after the eighth pass: **801 / 836** with verified syntax and **799
 | Entry | Official toolchain run | Result | Superseded check |
 | --- | --- | --- | --- |
 | #034 [Apex](../examples/%23034%20Apex/README.md) | Execute Anonymous in a Salesforce Developer Edition org (Trailhead Playground) | The assertion passes and the debug log shows Hello, World! | The epex interpreter |
+
+## Ninth pass: GameMaker, 2026-12-21
+
+One entry ran in the free GameMaker IDE on Windows, without an account.
+
+Main samples after the ninth pass: **802 / 836** with verified syntax and **800 / 836** with verified behavior.
+
+| Entry | Official toolchain run | Result | Superseded check |
+| --- | --- | --- | --- |
+| #234 [Game Maker Language](../examples/%23234%20Game%20Maker%20Language/README.md) | GameMaker LTS 2026 (IDE 2026.1.1.34, runtime 2026.1.1.30), Windows VM target | The Output window shows Hello, World! | The OpenGMK grammar with a small evaluator |
