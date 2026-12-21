@@ -1,0 +1,67 @@
+{
+  "schema_version": 1,
+  "ordinal": 734,
+  "language": "Unity3D Asset",
+  "timestamp_utc": "2026-12-21T13:06:31Z",
+  "platform": "Windows 11 x64",
+  "scope": "Main sample hello.unity, with the format version added, opened as a scene.",
+  "toolchain": "Unity 6.7 LTS Editor 6000.7.1f1 on Windows, Direct3D 12 (official)",
+  "toolchain_detail": {
+    "product": "Unity 6.7 LTS",
+    "editor": "6000.7.1f1",
+    "graphics_api": "Direct3D12",
+    "license": "Unity Personal, activated with a free Unity account"
+  },
+  "procedure": "A project held the sample, its control copies and a small Editor script. A person opened it in the Unity Editor and started the script from the menu. The script used Unity's own import, compile, render and scene-loading functions and wrote its results to a text file. The sample files were unchanged after the run.",
+  "cases": [
+    {
+      "extension": ".unity",
+      "folder": ".",
+      "files": [
+        "hello.unity"
+      ],
+      "sha256": {
+        "hello.unity": "2ef565602b642e52e0719d1d6fca921533c9ab63339656c7d7b28a2ec00af1af"
+      },
+      "commands": [
+        "Unity Editor menu: Corpus > Verify Hello World (Editor script in examples/#655 ShaderLab/verification/CorpusVerify.cs.txt)"
+      ],
+      "log": [
+        "PASS scene root object | [Hello, World!]",
+        "PASS scene transform | active, position (0.00, 0.00, 0.00)"
+      ],
+      "expected": "The scene opens with one root GameObject named Hello, World! and its Transform.",
+      "result": "verified"
+    }
+  ],
+  "controls": [
+    {
+      "change": "the name replaced with Control text 42",
+      "output": "PASS control: changed scene text is seen | [Control text 42]",
+      "result": "the changed name is reported"
+    },
+    {
+      "change": "the earlier sample, without serializedVersion",
+      "output": "PASS control: file without serializedVersion loses its name | []",
+      "result": "the GameObject loads without a name"
+    }
+  ],
+  "check_script": {
+    "file": "examples/#655 ShaderLab/verification/CorpusVerify.cs.txt",
+    "sha256": "42b4a8f1cc02792b22070d83be83e52cbad5cc74c73af7ba2129b7a37d165cf4"
+  },
+  "screenshot": {
+    "file": "native_20261221_unity_editor.png",
+    "sha256": "3f51f92fa242bd21f11211901fcaaf1fd71951e8ff88cfc31bc9e43aac656e8e",
+    "note": "Cropped to the Hierarchy, Scene and Inspector panels. One run covers #655 and #734."
+  },
+  "sample_change": {
+    "reason": "The first run, at 2026-12-21T13:05:24Z, opened the earlier file but the GameObject had no name.",
+    "editor_message": "Serialized file \"Assets/hello.unity\" contains a GameObject object at version 1, below the supported minimum (6). Open and re-save the file to upgrade.",
+    "change": "serializedVersion: 6 added to the GameObject",
+    "previous_sha256": "4f57920d6e50f323b6acad063bf4979a384959b4e90e74d0103dd6ae5a87c4b5"
+  },
+  "syntax_verified": true,
+  "semantic_verified": true,
+  "notes": "The log is the excerpt of the script's result file that concerns this sample."
+}

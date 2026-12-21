@@ -1,10 +1,16 @@
 # #734 Unity3D Asset
 
-## Verification status
+## Verified on December 21, 2026 with Unity 6.7 LTS
 
-Syntax and behavior: **pending**. The Unity Editor, the official toolchain, has not run this sample. Since 2026-12-17 the corpus counts only a language's official or reference toolchain as verification. The UnityParser 1.0.0 run recorded below used an independent, unofficial implementation, so it is kept as reference evidence and is not counted (reopened on 2026-12-18).
+The Unity Editor opened `hello.unity` and shows one object named `Hello, World!`, with its Transform. [Evidence](verification/native_20261221_unity_6000_7.json).
 
-## Reference run on November 18, 2026 (unofficial, not counted)
+![Unity Editor with the scene in the Hierarchy](verification/native_20261221_unity_editor.png)
+
+This run corrected the sample. The earlier file did not state a format version, so Unity read the object as version 1, below the minimum it supports (6), and dropped its name. The line `serializedVersion: 6` fixes it. The earlier file was kept as a control and still loses its name.
+
+To repeat it, put `hello.unity` in the `Assets` folder of a Unity project and open it. The Hierarchy shows the object.
+
+## Earlier run on November 18, 2026 (UnityParser, on the file before the correction, unofficial, superseded)
 
 The Unity-specific reader resolved both serialized Unity object types and their reciprocal local file IDs, then read back the exact GameObject name from the original asset.
 
@@ -31,12 +37,12 @@ Hello, World!
 
 ## Status
 
-Syntax and behavioral verification pending.
+Syntax and behavior verified on 2026-12-21 (see the top of this page).
 
 The goal is the name of the object in the hierarchy, not a UI rendered text; no GUID or external scripts are inserted.
 
 Remaining requirements:
-- Unity editor/scene loader unavailable; compatibility of serialized pending fields.
+- None for the main sample; the variants are still pending.
 
 ## Primary sources
 
@@ -54,6 +60,6 @@ Verification of the main sample and each variant is recorded separately.
 | `.mat` | [hello.mat](variants/mat-6b850197/hello.mat) created; verification pending |
 | `.meta` | [greeting.asset.meta](variants/meta-e10ebe20/greeting.asset.meta) created; verification pending |
 | `.prefab` | [hello.prefab](variants/prefab-3814199a/hello.prefab) created; verification pending |
-| `.unity` | [hello.unity](hello.unity) created; verification pending (unofficial reference run only) |
+| `.unity` | [hello.unity](hello.unity) syntax and behavior verified |
 
 </details>

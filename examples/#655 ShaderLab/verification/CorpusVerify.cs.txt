@@ -1,0 +1,111 @@
+using System;
+using System.IO;
+using System.Security.Cryptography;
+using System.Text;
+using UnityEditor;
+using UnityEditor.SceneManagement;
+using UnityEngine;
+using UnityEngine.Rendering;
+
+// Started by hand from the menu: Corpus > Verify Hello World.
+public static class CorpusVerify
+{
+    static StringBuilder log;
+    static bool ok;
+
+    static void Check(string name, bool pass, string detail)
+    {
+        if (!pass) ok = false;
+        log.AppendLine((pass ? "PASS " : "FAIL ") + name + " | " + detail);
+    }
+
+    static string Sha(string path)
+    {
+        using (SHA256 h = SHA256.Create())
+            return BitConverter.ToString(h.ComputeHash(File.ReadAllBytes(path))).Replace("-", "").ToLowerInvariant();
+    }
+
+    [MenuItem("Corpus/Verify Hello World")]
+    public static void Run()
+    {
+        log = new StringBuilder();
+        ok = true;
+        log.AppendLine("Unity " + Application.unityVersion + " | " + SystemInfo.graphicsDeviceType + " | batchmode " + Application.isBatchMode);
+        log.AppendLine("UTC " + DateTime.UtcNow.ToString("yyyy-MM-ddTHH:mm:ssZ"));
+        log.AppendLine("sha256 hello.shader " + Sha("Assets/hello.shader"));
+        log.AppendLine("sha256 hello.unity " + Sha("Assets/hello.unity"));
+        Material mat = null;
+        try { mat = CheckShader(); } catch (Exception e) { Check("shader exception", false, e.GetType().Name + ": " + e.Message); }
+        try { CheckScenes(); } catch (Exception e) { Check("scene exception", false, e.GetType().Name + ": " + e.Message); }
+        log.AppendLine("sha256 after hello.shader " + Sha("Assets/hello.shader"));
+        log.AppendLine("sha256 after hello.unity " + Sha("Assets/hello.unity"));
+        log.AppendLine(ok ? "RESULT PASS" : "RESULT FAIL");
+        File.WriteAllText("corpus_result.txt", log.ToString());
+        if (mat != null) Selection.activeObject = mat;
+        Debug.Log(log.ToString());
+        EditorUtility.DisplayDialog("Corpus", ok ? "RESULT PASS" : "RESULT FAIL: see corpus_result.txt", "OK");
+    }
+
+    static Material CheckShader()
+    {
+        Shader s = AssetDatabase.LoadAssetAtPath<Shader>("Assets/hello.shader");
+        Check("shader imported", s != null, s != null ? s.name : "null");
+        Material mat = new Material(s);
+        ShaderUtil.CompilePass(mat, 0, true);
+        Check("shader has no errors", !ShaderUtil.ShaderHasError(s), "messages " + ShaderUtil.GetShaderMessageCount(s));
+        Check("property label", s.GetPropertyCount() == 1 && s.GetPropertyDescription(0) == "Hello, World!", s.GetPropertyName(0) + " = " + s.GetPropertyDescription(0));
+        Check("property type", s.GetPropertyType(0) == ShaderPropertyType.Color, s.GetPropertyType(0).ToString());
+
+        // Draw one quad (both windings) with the pass and read the colour back.
+        Mesh quad = new Mesh();
+        quad.vertices = new Vector3[] { new Vector3(-1, -1, 0.5f), new Vector3(-1, 1, 0.5f), new Vector3(1, 1, 0.5f), new Vector3(1, -1, 0.5f) };
+        quad.triangles = new int[] { 0, 1, 2, 0, 2, 3, 2, 1, 0, 3, 2, 0 };
+        RenderTexture rt = new RenderTexture(16, 16, 0, RenderTextureFormat.ARGBFloat, RenderTextureReadWrite.Linear);
+        rt.Create();
+        CommandBuffer cb = new CommandBuffer();
+        cb.SetRenderTarget(rt);
+        cb.ClearRenderTarget(true, true, Color.black);
+        cb.DrawMesh(quad, Matrix4x4.identity, mat, 0, 0);
+        Graphics.ExecuteCommandBuffer(cb);
+        cb.Release();
+        RenderTexture old = RenderTexture.active;
+        RenderTexture.active = rt;
+        Texture2D tex = new Texture2D(16, 16, TextureFormat.RGBAFloat, false, true);
+        tex.ReadPixels(new Rect(0, 0, 16, 16), 0, 0);
+        tex.Apply();
+        RenderTexture.active = old;
+        Color got = tex.GetPixel(8, 8);
+        Color want = QualitySettings.activeColorSpace == ColorSpace.Linear ? new Color(0.1f, 0.3f, 0.5f, 1f).linear : new Color(0.1f, 0.3f, 0.5f, 1f);
+        bool same = Mathf.Abs(got.r - want.r) < 0.01f && Mathf.Abs(got.g - want.g) < 0.01f && Mathf.Abs(got.b - want.b) < 0.01f;
+        Check("rendered colour", same, "got " + got.ToString("F3") + " want " + want.ToString("F3") + " " + QualitySettings.activeColorSpace);
+        rt.Release();
+
+        Shader broken = AssetDatabase.LoadAssetAtPath<Shader>("Assets/Control/broken.shader");
+        if (broken != null) ShaderUtil.CompilePass(new Material(broken), 0, true);
+        Check("control: broken shader rejected", broken == null || ShaderUtil.ShaderHasError(broken), "undeclared identifier _Missing");
+
+        AssetDatabase.CreateAsset(mat, "Assets/HelloMaterial.mat");
+        return mat;
+    }
+
+    static string RootNames(string path, out GameObject first)
+    {
+        GameObject[] roots = EditorSceneManager.OpenScene(path, OpenSceneMode.Single).GetRootGameObjects();
+        first = roots.Length > 0 ? roots[0] : null;
+        string names = "";
+        foreach (GameObject g in roots) names += "[" + g.name + "]";
+        return names;
+    }
+
+    static void CheckScenes()
+    {
+        GameObject g;
+        string names = RootNames("Assets/Control/control.unity", out g);
+        Check("control: changed scene text is seen", names == "[Control text 42]", names);
+        names = RootNames("Assets/Control/old_format.unity", out g);
+        Check("control: file without serializedVersion loses its name", names == "[]", names);
+        names = RootNames("Assets/hello.unity", out g);
+        Check("scene root object", names == "[Hello, World!]", names);
+        Check("scene transform", g != null && g.transform.childCount == 0 && g.transform.position == Vector3.zero && g.activeSelf, g != null ? "active, position " + g.transform.position.ToString() : "null");
+    }
+}

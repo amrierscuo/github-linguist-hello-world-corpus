@@ -37314,22 +37314,22 @@
       ],
       "creation_status": "existing",
       "artifact_created": true,
-      "syntax_verified": false,
-      "semantic_verified": false,
-      "verification_log": "examples/#655 ShaderLab/verification/native_20261119_wave800_main.json",
-      "verified_artifact_sha256": {},
+      "syntax_verified": true,
+      "semantic_verified": true,
+      "verification_log": "examples/#655 ShaderLab/verification/native_20261221_unity_6000_7.json",
+      "verified_artifact_sha256": {
+        "examples/#655 ShaderLab/hello.shader": "45a8a330756bff6f4ebbe50d2af11f758c1cb4bbf117240b92800e3b0506eaaa"
+      },
       "based_on": null,
       "documentation": "examples/#655 ShaderLab/README.md",
       "supporting_files": [],
-      "validation_command": "Importare hello.shader in un progetto Unity compatibile con shader fixed-function; creare un materiale e controllare la proprieta.",
-      "expected_result": "Hello, World!",
+      "validation_command": "Unity Editor menu: Corpus > Verify Hello World (Editor script in examples/#655 ShaderLab/verification/CorpusVerify.cs.txt)",
+      "expected_result": "Unity imports and compiles the shader without errors, the material shows the color property as Hello, World!, and the pass draws that color.",
       "sources": [
         "https://docs.unity3d.com/Manual/SL-Properties.html"
       ],
-      "blockers": [
-        "Unity not run. Only an unofficial ShaderLabParser 0.1.0 with glslang run is recorded; it is reference evidence, not verification."
-      ],
-      "notes": "Pending: only an unofficial ShaderLabParser 0.1.0 with glslang run is recorded; it is reference evidence, not verification."
+      "blockers": [],
+      "notes": "Verified on 2026-12-21 in the Unity Editor 6000.7.1f1 on Windows. The earlier ShaderLabParser with glslang run stays as reference."
     },
     {
       "language_ordinal": 656,
@@ -41171,22 +41171,22 @@
       ],
       "creation_status": "existing",
       "artifact_created": true,
-      "syntax_verified": false,
-      "semantic_verified": false,
-      "verification_log": "examples/#734 Unity3D Asset/verification/native_20261118_wave736_main.json",
-      "verified_artifact_sha256": {},
+      "syntax_verified": true,
+      "semantic_verified": true,
+      "verification_log": "examples/#734 Unity3D Asset/verification/native_20261221_unity_6000_7.json",
+      "verified_artifact_sha256": {
+        "examples/#734 Unity3D Asset/hello.unity": "2ef565602b642e52e0719d1d6fca921533c9ab63339656c7d7b28a2ec00af1af"
+      },
       "based_on": null,
       "documentation": "examples/#734 Unity3D Asset/README.md",
       "supporting_files": [],
-      "validation_command": "Importare hello.unity in un progetto Unity e controllare il GameObject Hello, World! con Transform.",
-      "expected_result": "Hello, World!",
+      "validation_command": "Unity Editor menu: Corpus > Verify Hello World (Editor script in examples/#655 ShaderLab/verification/CorpusVerify.cs.txt)",
+      "expected_result": "The scene opens with one root GameObject named Hello, World! and its Transform.",
       "sources": [
         "https://docs.unity3d.com/Manual/FormatDescription.html"
       ],
-      "blockers": [
-        "The Unity Editor not run. Only an unofficial UnityParser 1.0.0 run is recorded; it is reference evidence, not verification."
-      ],
-      "notes": "Pending: only an unofficial UnityParser 1.0.0 run is recorded; it is reference evidence, not verification."
+      "blockers": [],
+      "notes": "Verified on 2026-12-21 in the Unity Editor 6000.7.1f1 on Windows, after serializedVersion: 6 was added to the GameObject. The earlier UnityParser run read the previous file and stays as reference."
     },
     {
       "language_ordinal": 735,

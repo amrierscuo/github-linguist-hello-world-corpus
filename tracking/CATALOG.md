@@ -658,7 +658,7 @@ This table reports the main sample's status. Variant states are tracked separate
 | #652 | [Scheme](../examples/%23652%20Scheme/README.md) | Yes | Yes | Yes | 6/6 | Evidence recorded |
 | #653 | [Scilab](../examples/%23653%20Scilab/README.md) | Yes | Yes | Yes | 3/3 | Evidence recorded |
 | #654 | [Self](../examples/%23654%20Self/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
-| #655 | [ShaderLab](../examples/%23655%20ShaderLab/README.md) | Yes | Pending | Pending | 1/1 | Unity not run; unofficial ShaderLabParser 0.1.0 with glslang run kept as reference only. |
+| #655 | [ShaderLab](../examples/%23655%20ShaderLab/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
 | #656 | [Shell](../examples/%23656%20Shell/README.md) | Yes | Yes | Yes | 16/16 | Evidence recorded |
 | #657 | [ShellCheck Config](../examples/%23657%20ShellCheck%20Config/README.md) | Yes | Yes | Yes | Nomi speciali / altra modalità | Evidence recorded |
 | #658 | [ShellSession](../examples/%23658%20ShellSession/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
@@ -737,7 +737,7 @@ This table reports the main sample's status. Variant states are tracked separate
 | #731 | [TypeSpec](../examples/%23731%20TypeSpec/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
 | #732 | [Typst](../examples/%23732%20Typst/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
 | #733 | [Unified Parallel C](../examples/%23733%20Unified%20Parallel%20C/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
-| #734 | [Unity3D Asset](../examples/%23734%20Unity3D%20Asset/README.md) | Yes | Pending | Pending | 7/7 | The Unity Editor not run; unofficial UnityParser 1.0.0 run kept as reference only. |
+| #734 | [Unity3D Asset](../examples/%23734%20Unity3D%20Asset/README.md) | Yes | Yes | Yes | 7/7 | Evidence recorded |
 | #735 | [Unix Assembly](../examples/%23735%20Unix%20Assembly/README.md) | Yes | Yes | Yes | 2/2 | Evidence recorded |
 | #736 | [Uno](../examples/%23736%20Uno/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
 | #737 | [UnrealScript](../examples/%23737%20UnrealScript/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |

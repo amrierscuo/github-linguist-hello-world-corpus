@@ -1,10 +1,14 @@
 # #655 ShaderLab
 
-## Verification status
+## Verified on December 21, 2026 with Unity 6.7 LTS
 
-Syntax and behavior: **pending**. Unity, the official toolchain, has not run this sample. Since 2026-12-17 the corpus counts only a language's official or reference toolchain as verification. The ShaderLabParser 0.1.0 with glslang run recorded below used an independent, unofficial implementation, so it is kept as reference evidence and is not counted (reopened on 2026-12-18).
+The Unity Editor imported and compiled the unchanged `hello.shader` without errors. A material that uses it shows the color property as `Hello, World!`, and drawing with the pass gives exactly the color set in the file. A broken copy was rejected by the shader compiler. [Evidence](verification/native_20261221_unity_6000_7.json).
 
-## Reference run on November 19, 2026 (unofficial, not counted)
+![Unity Editor with the material in the Inspector](verification/native_20261221_unity_editor.png)
+
+To repeat it, put `hello.shader` in the `Assets` folder of a Unity project, create a material with the shader `Corpus/Hello World` and select it. The Inspector shows the property. The [check script](verification/CorpusVerify.cs.txt) used here also draws with it.
+
+## Earlier run on November 19, 2026 (ShaderLabParser with glslang, unofficial, superseded)
 
 The headless parser resolved the exact greeting as the display label of the typed _Color material property and verified its default RGBA values. The pass uses an HLSL fragment program whose emitted SPIR-V loads the matching property and writes it to the output.
 
@@ -31,12 +35,12 @@ Hello, World!
 
 ## Status
 
-Syntax and behavioral verification pending.
+Syntax and behavior verified on 2026-12-21 (see the top of this page).
 
 The format goal is the property named Hello, World! and the pass that consumes the color, not visible text in the rendering.
 
 Remaining requirements:
-- Unity editor/shader compiler unavailable; fixed-function compatibility to try.
+- None.
 
 ## Primary sources
 
@@ -48,6 +52,6 @@ Verification of the main sample and each variant is recorded separately.
 
 | Extension | File / status |
 | --- | --- |
-| `.shader` | [hello.shader](hello.shader) created; verification pending (unofficial reference run only) |
+| `.shader` | [hello.shader](hello.shader) syntax and behavior verified |
 
 </details>

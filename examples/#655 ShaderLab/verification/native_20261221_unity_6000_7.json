@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "ordinal": 655,
+  "language": "ShaderLab",
+  "timestamp_utc": "2026-12-21T13:06:31Z",
+  "platform": "Windows 11 x64",
+  "scope": "Main sample hello.shader imported, compiled and rendered unchanged.",
+  "toolchain": "Unity 6.7 LTS Editor 6000.7.1f1 on Windows, Direct3D 12 (official)",
+  "toolchain_detail": {
+    "product": "Unity 6.7 LTS",
+    "editor": "6000.7.1f1",
+    "graphics_api": "Direct3D12",
+    "license": "Unity Personal, activated with a free Unity account"
+  },
+  "procedure": "A project held the sample, its control copies and a small Editor script. A person opened it in the Unity Editor and started the script from the menu. The script used Unity's own import, compile, render and scene-loading functions and wrote its results to a text file. The sample files were unchanged after the run.",
+  "cases": [
+    {
+      "extension": ".shader",
+      "folder": ".",
+      "files": [
+        "hello.shader"
+      ],
+      "sha256": {
+        "hello.shader": "45a8a330756bff6f4ebbe50d2af11f758c1cb4bbf117240b92800e3b0506eaaa"
+      },
+      "commands": [
+        "Unity Editor menu: Corpus > Verify Hello World (Editor script in examples/#655 ShaderLab/verification/CorpusVerify.cs.txt)"
+      ],
+      "log": [
+        "PASS shader imported | Corpus/Hello World",
+        "PASS shader has no errors | messages 0",
+        "PASS property label | _Color = Hello, World!",
+        "PASS property type | Color",
+        "PASS rendered colour | got RGBA(0.100, 0.300, 0.500, 1.000) want RGBA(0.100, 0.300, 0.500, 1.000) Gamma"
+      ],
+      "expected": "Unity imports and compiles the shader without errors, the material shows the color property as Hello, World!, and the pass draws that color.",
+      "result": "verified"
+    }
+  ],
+  "controls": [
+    {
+      "change": "the fragment function returns the undeclared name _Missing",
+      "output": "PASS control: broken shader rejected | undeclared identifier _Missing",
+      "result": "Unity reports a shader error"
+    }
+  ],
+  "check_script": {
+    "file": "examples/#655 ShaderLab/verification/CorpusVerify.cs.txt",
+    "sha256": "42b4a8f1cc02792b22070d83be83e52cbad5cc74c73af7ba2129b7a37d165cf4"
+  },
+  "screenshot": {
+    "file": "native_20261221_unity_editor.png",
+    "sha256": "3f51f92fa242bd21f11211901fcaaf1fd71951e8ff88cfc31bc9e43aac656e8e",
+    "note": "Cropped to the Hierarchy, Scene and Inspector panels. One run covers #655 and #734."
+  },
+  "syntax_verified": true,
+  "semantic_verified": true,
+  "notes": "The log is the excerpt of the script's result file that concerns this sample."
+}

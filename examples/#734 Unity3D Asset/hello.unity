@@ -2,6 +2,7 @@
 %TAG !u! tag:unity3d.com,2011:
 --- !u!1 &1000
 GameObject:
+  serializedVersion: 6
   m_ObjectHideFlags: 0
   m_Component:
   - component: {fileID: 4000}

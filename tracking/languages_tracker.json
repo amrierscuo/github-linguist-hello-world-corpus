@@ -38479,15 +38479,18 @@
       "example": {
         "semantic_goal": "Caricare uno shader ShaderLab con proprieta del saluto nel material inspector.",
         "validation_mode": "native_tool_or_format_consumer",
-        "toolchain": "Unity (official toolchain, not yet run); ShaderLabParser 0.1.0 with glslang was run as an unofficial reference only",
+        "toolchain": "Unity 6.7 LTS Editor 6000.7.1f1 on Windows, Direct3D 12 (official)",
         "files": [
           "examples/#655 ShaderLab/README.md",
           "examples/#655 ShaderLab/hello.shader",
-          "examples/#655 ShaderLab/verification/native_20261119_wave800_main.json"
+          "examples/#655 ShaderLab/verification/native_20261119_wave800_main.json",
+          "examples/#655 ShaderLab/verification/native_20261221_unity_6000_7.json",
+          "examples/#655 ShaderLab/verification/native_20261221_unity_editor.png",
+          "examples/#655 ShaderLab/verification/CorpusVerify.cs.txt"
         ],
         "build_command": null,
-        "run_or_check_command": "Check the unchanged sample with Unity and confirm the expected result.",
-        "expected_result": "Hello, World!",
+        "run_or_check_command": "Unity Editor menu: Corpus > Verify Hello World (Editor script in examples/#655 ShaderLab/verification/CorpusVerify.cs.txt)",
+        "expected_result": "Unity imports and compiles the shader without errors, the material shows the color property as Hello, World!, and the pass draws that color.",
         "sources": [
           "https://docs.unity3d.com/Manual/SL-Properties.html"
         ]
@@ -38496,16 +38499,14 @@
         "implementation_status": "created",
         "existence_verified": true,
         "artifact_created": true,
-        "syntax_verified": false,
-        "semantic_verified": false,
-        "verification_status": "blocked",
-        "verification_platform": "Linux-6.6.87.2-microsoft-standard-WSL2-x86_64-with-glibc2.39",
-        "verification_timestamp_utc": "2026-11-19T18:27:02.821154+00:00",
-        "verification_log": "examples/#655 ShaderLab/verification/native_20261119_wave800_main.json",
-        "blockers": [
-          "Unity not run. The recorded ShaderLabParser 0.1.0 with glslang run used an independent, unofficial implementation and is kept as reference evidence only."
-        ],
-        "notes": "Reopened as pending on 2026-12-18 by the toolchain audit. Corpus policy counts only a language's official or reference toolchain as verification. The ShaderLabParser 0.1.0 with glslang run stays in the evidence log as reference but is not counted. Unity remains untested.",
+        "syntax_verified": true,
+        "semantic_verified": true,
+        "verification_status": "verified",
+        "verification_platform": "Windows 11 x64",
+        "verification_timestamp_utc": "2026-12-21T13:06:31Z",
+        "verification_log": "examples/#655 ShaderLab/verification/native_20261221_unity_6000_7.json",
+        "blockers": [],
+        "notes": "Verified on 2026-12-21 in the Unity Editor 6000.7.1f1 on Windows. The earlier ShaderLabParser with glslang run stays as reference.",
         "verified_artifact_sha256": {
           "examples/#655 ShaderLab/hello.shader": "45a8a330756bff6f4ebbe50d2af11f758c1cb4bbf117240b92800e3b0506eaaa"
         }
@@ -43076,7 +43077,7 @@
       "example": {
         "semantic_goal": "Caricare una scena Unity originale con GameObject del saluto.",
         "validation_mode": "native_tool_or_format_consumer",
-        "toolchain": "The Unity Editor (official toolchain, not yet run); UnityParser 1.0.0 was run as an unofficial reference only",
+        "toolchain": "Unity 6.7 LTS Editor 6000.7.1f1 on Windows, Direct3D 12 (official)",
         "files": [
           "examples/#734 Unity3D Asset/README.md",
           "examples/#734 Unity3D Asset/hello.unity",
@@ -43100,11 +43101,13 @@
           "examples/#734 Unity3D Asset/variants/mask-6a9aba18/hello.mask",
           "examples/#734 Unity3D Asset/variants/mask-6a9aba18/LICENSE_UPSTREAM.md",
           "examples/#734 Unity3D Asset/variants/mask-6a9aba18/verification/provenance.json",
-          "examples/#734 Unity3D Asset/verification/native_20261118_wave736_main.json"
+          "examples/#734 Unity3D Asset/verification/native_20261118_wave736_main.json",
+          "examples/#734 Unity3D Asset/verification/native_20261221_unity_6000_7.json",
+          "examples/#734 Unity3D Asset/verification/native_20261221_unity_editor.png"
         ],
         "build_command": null,
-        "run_or_check_command": "Check the unchanged sample with the Unity Editor and confirm the expected result.",
-        "expected_result": "Hello, World!",
+        "run_or_check_command": "Unity Editor menu: Corpus > Verify Hello World (Editor script in examples/#655 ShaderLab/verification/CorpusVerify.cs.txt)",
+        "expected_result": "The scene opens with one root GameObject named Hello, World! and its Transform.",
         "sources": [
           "https://docs.unity3d.com/Manual/FormatDescription.html"
         ]
@@ -43113,18 +43116,16 @@
         "implementation_status": "created",
         "existence_verified": true,
         "artifact_created": true,
-        "syntax_verified": false,
-        "semantic_verified": false,
-        "verification_status": "blocked",
-        "verification_platform": "Linux-6.6.87.2-microsoft-standard-WSL2-x86_64-with-glibc2.39",
-        "verification_timestamp_utc": "2026-11-18T19:36:53.159267+00:00",
-        "verification_log": "examples/#734 Unity3D Asset/verification/native_20261118_wave736_main.json",
-        "blockers": [
-          "The Unity Editor not run. The recorded UnityParser 1.0.0 run used an independent, unofficial implementation and is kept as reference evidence only."
-        ],
-        "notes": "Reopened as pending on 2026-12-18 by the toolchain audit. Corpus policy counts only a language's official or reference toolchain as verification. The UnityParser 1.0.0 run stays in the evidence log as reference but is not counted. The Unity Editor remains untested.",
+        "syntax_verified": true,
+        "semantic_verified": true,
+        "verification_status": "verified",
+        "verification_platform": "Windows 11 x64",
+        "verification_timestamp_utc": "2026-12-21T13:06:31Z",
+        "verification_log": "examples/#734 Unity3D Asset/verification/native_20261221_unity_6000_7.json",
+        "blockers": [],
+        "notes": "Verified on 2026-12-21 in the Unity Editor 6000.7.1f1 on Windows, after serializedVersion: 6 was added to the GameObject. The earlier UnityParser run read the previous file and stays as reference.",
         "verified_artifact_sha256": {
-          "examples/#734 Unity3D Asset/hello.unity": "4f57920d6e50f323b6acad063bf4979a384959b4e90e74d0103dd6ae5a87c4b5"
+          "examples/#734 Unity3D Asset/hello.unity": "2ef565602b642e52e0719d1d6fca921533c9ab63339656c7d7b28a2ec00af1af"
         }
       }
     },

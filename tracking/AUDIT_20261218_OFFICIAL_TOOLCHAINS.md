@@ -2,7 +2,7 @@
 
 Since 2026-12-17 the corpus counts only a language's official or reference toolchain as verification. That rule had been applied only to Jai, Stata and Clarion. This audit read the recorded toolchain and evidence log of every verified main sample and applied the rule to all of them.
 
-Main samples after the audit: **776 / 836** with verified syntax (was 831) and **773 / 836** with verified behavior (was 830). After the [second pass](#second-pass-later-on-2026-12-18): **788 / 836** and **778 / 836**. After the [third pass](#third-pass-github-actions-later-on-2026-12-18): **793 / 836** and **786 / 836**. After the [fourth pass](#fourth-pass-free-online-services-2026-12-19): **798 / 836** and **791 / 836**. After the [fifth pass](#fifth-pass-air-and-soong-on-github-hosted-runners-2026-12-20): **798 / 836** and **793 / 836**. After the [sixth pass](#sixth-pass-tools-that-need-no-account-2026-12-20): **800 / 836** and **797 / 836**. After the [seventh pass](#seventh-pass-cadsoft-eagle-2026-12-21): **800 / 836** and **798 / 836**. After the [eighth pass](#eighth-pass-salesforce-2026-12-21): **801 / 836** and **799 / 836**. After the [ninth pass](#ninth-pass-gamemaker-2026-12-21): **802 / 836** and **800 / 836**.
+Main samples after the audit: **776 / 836** with verified syntax (was 831) and **773 / 836** with verified behavior (was 830). After the [second pass](#second-pass-later-on-2026-12-18): **788 / 836** and **778 / 836**. After the [third pass](#third-pass-github-actions-later-on-2026-12-18): **793 / 836** and **786 / 836**. After the [fourth pass](#fourth-pass-free-online-services-2026-12-19): **798 / 836** and **791 / 836**. After the [fifth pass](#fifth-pass-air-and-soong-on-github-hosted-runners-2026-12-20): **798 / 836** and **793 / 836**. After the [sixth pass](#sixth-pass-tools-that-need-no-account-2026-12-20): **800 / 836** and **797 / 836**. After the [seventh pass](#seventh-pass-cadsoft-eagle-2026-12-21): **800 / 836** and **798 / 836**. After the [eighth pass](#eighth-pass-salesforce-2026-12-21): **801 / 836** and **799 / 836**. After the [ninth pass](#ninth-pass-gamemaker-2026-12-21): **802 / 836** and **800 / 836**. After the [tenth pass](#tenth-pass-unity-2026-12-21): **804 / 836** and **802 / 836**.
 
 ## How to tell what ran a sample
 
@@ -52,12 +52,12 @@ The only recorded run used an independent, unofficial implementation. It stays i
 | #629 [SAS](../examples/%23629%20SAS/README.md) (verified on 2026-12-19; see the [fourth pass](#fourth-pass-free-online-services-2026-12-19)) | SAS | StatLang 0.2.0 |
 | #635 [SQF](../examples/%23635%20SQF/README.md) | Arma 3 | SQF-VM 2.0.0 |
 | #637 [SQLPL](../examples/%23637%20SQLPL/README.md) (verified on 2026-12-18; see the [third pass](#third-pass-github-actions-later-on-2026-12-18)) | IBM Db2 | HSQLDB 2.7.4 |
-| #655 [ShaderLab](../examples/%23655%20ShaderLab/README.md) | Unity | ShaderLabParser 0.1.0 with glslang |
+| #655 [ShaderLab](../examples/%23655%20ShaderLab/README.md) | Unity | ShaderLabParser 0.1.0 with glslang (verified on 2026-12-21; see the [tenth pass](#tenth-pass-unity-2026-12-21)) |
 | #696 [TI Program](../examples/%23696%20TI%20Program/README.md) | TI's calculators or official TI software | ti842py |
 | #699 [TMDL](../examples/%23699%20TMDL/README.md) (verified on 2026-12-18; see the [second pass](#second-pass-later-on-2026-12-18)) | Power BI Desktop or Analysis Services | sidemantic 0.13.1 with DuckDB |
 | #702 [TSQL](../examples/%23702%20TSQL/README.md) | Microsoft SQL Server | AlaSQL 4.23.1 |
 | #707 [Talon](../examples/%23707%20Talon/README.md) (verified on 2026-12-18; see the [second pass](#second-pass-later-on-2026-12-18)) | Talon Voice | A community tree-sitter grammar with a probe |
-| #734 [Unity3D Asset](../examples/%23734%20Unity3D%20Asset/README.md) | The Unity Editor | UnityParser 1.0.0 |
+| #734 [Unity3D Asset](../examples/%23734%20Unity3D%20Asset/README.md) | The Unity Editor | UnityParser 1.0.0 (verified on 2026-12-21; see the [tenth pass](#tenth-pass-unity-2026-12-21)) |
 | #741 [VBA](../examples/%23741%20VBA/README.md) (verified on 2026-12-18; see the [second pass](#second-pass-later-on-2026-12-18)) | Microsoft Office VBA | VBScript (cscript.exe) with a Debug fixture |
 | #756 [Visual Basic 6.0](../examples/%23756%20Visual%20Basic%206.0/README.md) | Microsoft Visual Basic 6.0 | VB6 Studio Web 0.6.0 |
 | #773 [Windows Registry Entries](../examples/%23773%20Windows%20Registry%20Entries/README.md) | Windows Registry Editor or reg.exe | reged from chntpw |
@@ -249,3 +249,14 @@ Main samples after the ninth pass: **802 / 836** with verified syntax and **800 
 | Entry | Official toolchain run | Result | Superseded check |
 | --- | --- | --- | --- |
 | #234 [Game Maker Language](../examples/%23234%20Game%20Maker%20Language/README.md) | GameMaker LTS 2026 (IDE 2026.1.1.34, runtime 2026.1.1.30), Windows VM target | The Output window shows Hello, World! | The OpenGMK grammar with a small evaluator |
+
+## Tenth pass: Unity, 2026-12-21
+
+Two entries ran in the Unity Editor on Windows with a free Unity Personal license, which needs an account. The scene sample was corrected: without `serializedVersion: 6`, Unity dropped the object's name.
+
+Main samples after the tenth pass: **804 / 836** with verified syntax and **802 / 836** with verified behavior.
+
+| Entry | Official toolchain run | Result | Superseded check |
+| --- | --- | --- | --- |
+| #655 [ShaderLab](../examples/%23655%20ShaderLab/README.md) | Unity Editor 6000.7.1f1, Direct3D 12 | The shader compiles, the property is shown as Hello, World! and the pass draws its color | ShaderLabParser 0.1.0 with glslang |
+| #734 [Unity3D Asset](../examples/%23734%20Unity3D%20Asset/README.md) | Unity Editor 6000.7.1f1 | The scene opens with an object named Hello, World! | UnityParser 1.0.0, on the file before the correction |
