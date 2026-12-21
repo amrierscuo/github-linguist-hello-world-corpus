@@ -1,0 +1,62 @@
+{
+  "schema_version": 1,
+  "ordinal": 180,
+  "language": "Eagle",
+  "timestamp_utc": "2026-12-21T11:07:36Z",
+  "platform": "GitHub-hosted runner ubuntu-24.04 (EAGLE in an ubuntu:16.04 container, virtual screen, no network)",
+  "scope": "Main sample hello.sch opened unchanged in the official application.",
+  "toolchain": "CadSoft EAGLE 7.7.0 for Linux, EAGLE Express license (official)",
+  "toolchain_detail": {
+    "product": "CadSoft EAGLE",
+    "version": "7.7.0 for Linux (64 bit)",
+    "license": "EAGLE Express, for non-commercial use and evaluation",
+    "download": "https://web.archive.org/web/20170306170637id_/http://web.cadsoft.de/ftp/eagle/program/7.7/eagle-lin64-7.7.0.run",
+    "download_sha256": "2f5b1c51d4794d1dd3c16a2e17914237f202a2fb1825a800c43ac08bb9b1aca1",
+    "download_sha256_published_by": "https://woody.us.es/~chavez/eagle-7.7/SHA256SUMS"
+  },
+  "workflow": {
+    "file": ".github/workflows/verify-official.yml",
+    "job": "eagle",
+    "run_url": "https://github.com/amrierscuo/github-linguist-hello-world-corpus/actions/runs/50786822039",
+    "commit": "cb58fe3aac81395e4140a9ba54dd697d59dd54e3"
+  },
+  "procedure": "EAGLE opened the schematic. A User Language Program listed every text EAGLE had loaded (sheet, layer, value), then EAGLE exported the drawing as an image.",
+  "cases": [
+    {
+      "extension": ".sch",
+      "folder": ".",
+      "files": [
+        "hello.sch"
+      ],
+      "sha256": {
+        "hello.sch": "254292f02f3d9ed10e45ae37b82b23ee0c795fda7bf0cc7c6ef77c4f7c0ac333"
+      },
+      "commands": [
+        "eagle -C \"SCRIPT 'steps.scr';\" hello.sch (runs texts.ulp and EXPORT IMAGE)"
+      ],
+      "output": "1\t97\tHello, World!",
+      "expected": "EAGLE reports one text, Hello, World!, on layer 97 (Info) of sheet 1.",
+      "result": "verified"
+    }
+  ],
+  "controls": [
+    {
+      "change": "the same file with the text Control text 42",
+      "output": "1\t97\tControl text 42",
+      "result": "EAGLE reported the changed text"
+    },
+    {
+      "change": "the file cut after 20 lines",
+      "output": "Error: line 21, column 0: Premature end of document.",
+      "result": "rejected"
+    }
+  ],
+  "screenshot": {
+    "file": "native_20261221_eagle770.png",
+    "sha256": "d8240f3ca76acd75389ad3c90a3c84c672dfb3820d0be25852058b087b1eedf3",
+    "description": "Drawing exported by EAGLE with EXPORT IMAGE"
+  },
+  "syntax_verified": true,
+  "semantic_verified": true,
+  "notes": "Verified on 2026-12-21 in CadSoft EAGLE 7.7.0, the last release before Autodesk's subscription versions. The vendor withdrew it, so the installer came from the Internet Archive's copy of CadSoft's own download. The earlier eagle-viewer 1.0.0 run stays as reference."
+}

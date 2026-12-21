@@ -10334,7 +10334,7 @@
       "example": {
         "semantic_goal": "Aprire uno schematico EAGLE originale minimo con testo Hello, World! sul layer Info 97.",
         "validation_mode": "vendor_eagle_dtd_then_native_cad_open",
-        "toolchain": "Syntax: the vendor EAGLE 7.7.0 DTD (official). Behavior: Autodesk EAGLE (official, not yet run); eagle-viewer 1.0.0 was run as an unofficial reference only",
+        "toolchain": "CadSoft EAGLE 7.7.0 for Linux, EAGLE Express license (official)",
         "files": [
           "examples/#180 Eagle/README.md",
           "examples/#180 Eagle/hello.sch",
@@ -10343,11 +10343,13 @@
           "examples/#180 Eagle/verify.py",
           "examples/#180 Eagle/variants/ext-brd-2e627264/hello.brd",
           "examples/#180 Eagle/variants/ext-brd-2e627264/README.md",
-          "examples/#180 Eagle/verification/native_20261119_wave756_main.json"
+          "examples/#180 Eagle/verification/native_20261119_wave756_main.json",
+          "examples/#180 Eagle/verification/native_20261221_eagle770.json",
+          "examples/#180 Eagle/verification/native_20261221_eagle770.png"
         ],
         "build_command": null,
-        "run_or_check_command": "Behavior: check the unchanged sample with Autodesk EAGLE and confirm the expected result. Syntax: see the recorded the vendor EAGLE 7.7.0 DTD check.",
-        "expected_result": "DTD valida lo schematico; nella CAD il testo appare sul layer Info.",
+        "run_or_check_command": "eagle -C \"SCRIPT 'steps.scr';\" hello.sch (runs texts.ulp and EXPORT IMAGE)",
+        "expected_result": "EAGLE reports one text, Hello, World!, on layer 97 (Info) of sheet 1.",
         "sources": [
           "https://help.autodesk.com/cloudhelp/ENU/Fusion-ECAD/files/ECD-ULP-OBJECT-TYPES.htm",
           "https://github.com/github-linguist/linguist/blob/main/samples/Eagle/Eagle.sch",
@@ -10359,15 +10361,13 @@
         "existence_verified": true,
         "artifact_created": true,
         "syntax_verified": true,
-        "semantic_verified": false,
-        "verification_status": "syntax_only",
-        "verification_platform": "Windows x64",
-        "verification_timestamp_utc": "2026-10-08T12:01:47.817528+00:00",
-        "verification_log": "examples/#180 Eagle/verification/result.json",
-        "blockers": [
-          "Autodesk EAGLE not run for behavior. The recorded eagle-viewer 1.0.0 run used an independent, unofficial implementation and is kept as reference evidence only."
-        ],
-        "notes": "Behavior reopened as pending on 2026-12-18 by the toolchain audit. Corpus policy counts only a language's official or reference toolchain as verification. Syntax stays verified by the vendor EAGLE 7.7.0 DTD. The eagle-viewer 1.0.0 behavior run stays in the evidence log as reference but is not counted.",
+        "semantic_verified": true,
+        "verification_status": "verified",
+        "verification_platform": "GitHub-hosted runner ubuntu-24.04",
+        "verification_timestamp_utc": "2026-12-21T11:07:36Z",
+        "verification_log": "examples/#180 Eagle/verification/native_20261221_eagle770.json",
+        "blockers": [],
+        "notes": "Verified on 2026-12-21 in CadSoft EAGLE 7.7.0, the last release before Autodesk's subscription versions. The vendor withdrew it, so the installer came from the Internet Archive's copy of CadSoft's own download. The earlier eagle-viewer 1.0.0 run stays as reference.",
         "verified_artifact_sha256": {
           "examples/#180 Eagle/hello.sch": "254292f02f3d9ed10e45ae37b82b23ee0c795fda7bf0cc7c6ef77c4f7c0ac333"
         }

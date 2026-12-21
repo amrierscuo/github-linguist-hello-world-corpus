@@ -2,7 +2,7 @@
 
 Since 2026-12-17 the corpus counts only a language's official or reference toolchain as verification. That rule had been applied only to Jai, Stata and Clarion. This audit read the recorded toolchain and evidence log of every verified main sample and applied the rule to all of them.
 
-Main samples after the audit: **776 / 836** with verified syntax (was 831) and **773 / 836** with verified behavior (was 830). After the [second pass](#second-pass-later-on-2026-12-18): **788 / 836** and **778 / 836**. After the [third pass](#third-pass-github-actions-later-on-2026-12-18): **793 / 836** and **786 / 836**. After the [fourth pass](#fourth-pass-free-online-services-2026-12-19): **798 / 836** and **791 / 836**. After the [fifth pass](#fifth-pass-air-and-soong-on-github-hosted-runners-2026-12-20): **798 / 836** and **793 / 836**. After the [sixth pass](#sixth-pass-tools-that-need-no-account-2026-12-20): **800 / 836** and **797 / 836**.
+Main samples after the audit: **776 / 836** with verified syntax (was 831) and **773 / 836** with verified behavior (was 830). After the [second pass](#second-pass-later-on-2026-12-18): **788 / 836** and **778 / 836**. After the [third pass](#third-pass-github-actions-later-on-2026-12-18): **793 / 836** and **786 / 836**. After the [fourth pass](#fourth-pass-free-online-services-2026-12-19): **798 / 836** and **791 / 836**. After the [fifth pass](#fifth-pass-air-and-soong-on-github-hosted-runners-2026-12-20): **798 / 836** and **793 / 836**. After the [sixth pass](#sixth-pass-tools-that-need-no-account-2026-12-20): **800 / 836** and **797 / 836**. After the [seventh pass](#seventh-pass-cadsoft-eagle-2026-12-21): **800 / 836** and **798 / 836**.
 
 ## How to tell what ran a sample
 
@@ -74,7 +74,7 @@ The only recorded run used an independent, unofficial implementation. It stays i
 
 | Entry | Syntax verified with | Behavior needs | Unofficial reference run |
 | --- | --- | --- | --- |
-| #180 [Eagle](../examples/%23180%20Eagle/README.md) | The vendor EAGLE 7.7.0 DTD | Autodesk EAGLE | eagle-viewer 1.0.0 |
+| #180 [Eagle](../examples/%23180%20Eagle/README.md) | The vendor EAGLE 7.7.0 DTD | Autodesk EAGLE | eagle-viewer 1.0.0 (verified on 2026-12-21; see the [seventh pass](#seventh-pass-cadsoft-eagle-2026-12-21)) |
 | #365 [Kusto](../examples/%23365%20Kusto/README.md) (verified on 2026-12-18; see the [third pass](#third-pass-github-actions-later-on-2026-12-18)) | Microsoft's Kusto.Language parser 12.4.1 | Azure Data Explorer or the Kusto emulator | chDB 3.7.1 (ClickHouse KQL compatibility) |
 
 ## Other corrections
@@ -216,3 +216,16 @@ Main samples after the sixth pass: **800 / 836** with verified syntax and **797 
 - **Propeller Spin:** the run used Parallax's own hardware description of the chip, not a physical chip.
 - **Rez:** the sample now declares the `'TEXT'` type itself instead of including `Types.r`, which current Xcode no longer ships.
 - **Microsoft Developer Studio Project (#429):** Visual Studio 2022 17.14 did not recognize the `.dsp` file ([run](https://github.com/amrierscuo/github-linguist-hello-world-corpus/actions/runs/50629064440)), so it stays pending.
+
+## Seventh pass: CadSoft EAGLE, 2026-12-21
+
+One entry ran with the manual workflow [verify-official.yml](../.github/workflows/verify-official.yml), without an account.
+
+Main samples after the seventh pass: **800 / 836** with verified syntax and **798 / 836** with verified behavior.
+
+| Entry | Official toolchain run | Result | Superseded check |
+| --- | --- | --- | --- |
+| #180 [Eagle](../examples/%23180%20Eagle/README.md) | CadSoft EAGLE 7.7.0 for Linux | The schematic shows Hello, World! on layer 97 | eagle-viewer 1.0.0 |
+
+- **Source of the installer:** the vendor has withdrawn EAGLE 7.7.0. The run used the Internet Archive's copy of CadSoft's own download and checked its SHA-256 against an [independent list](https://woody.us.es/~chavez/eagle-7.7/SHA256SUMS).
+- **Failed runs:** two earlier runs of the same job stopped in the test's own setup, before EAGLE opened the sample.

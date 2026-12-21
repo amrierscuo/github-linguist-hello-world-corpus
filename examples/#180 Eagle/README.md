@@ -1,10 +1,14 @@
 # #180 Eagle
 
-## Verification status
+## Verified on December 21, 2026 with CadSoft EAGLE 7.7.0
 
-Syntax: **verified** with the vendor EAGLE 7.7.0 DTD ([evidence](verification/result.json)). Behavior: **pending**: Autodesk EAGLE, the official toolchain, has not run this sample. Since 2026-12-17 the corpus counts only a language's official or reference toolchain as verification. The eagle-viewer 1.0.0 run recorded below used an independent, unofficial implementation, so it is kept as reference evidence and is not counted (reopened on 2026-12-18).
+EAGLE opened the unchanged `hello.sch` and reported one text, `Hello, World!`, on layer 97 (Info). It then exported the drawing below. A copy with another text showed that text, and a truncated copy was rejected. [Evidence](verification/native_20261221_eagle770.json) and [public run](https://github.com/amrierscuo/github-linguist-hello-world-corpus/actions/runs/50786822039).
 
-## Reference run on November 19, 2026 (unofficial, not counted)
+![Drawing exported by EAGLE](verification/native_20261221_eagle770.png)
+
+The run used EAGLE Express, the free license for non-commercial use and evaluation. The vendor has withdrawn EAGLE 7.7.0, so the installer came from the Internet Archive's copy of CadSoft's own download; its SHA-256 matches the one [published independently](https://woody.us.es/~chavez/eagle-7.7/SHA256SUMS). Syntax was already verified with the vendor EAGLE 7.7.0 DTD ([evidence](verification/result.json)).
+
+## Earlier run on November 19, 2026 (eagle-viewer 1.0.0, unofficial, superseded)
 
 The compatible Eagle viewer parsed the untouched schematic and its native vector renderer exported the Info-layer text geometry as SVG. The rendered SVG text contains the exact greeting.
 
@@ -33,15 +37,12 @@ DTD validates the schematic; in CAD the text appears on the Info layer.
 
 ## Status
 
-syntax verified; behavioral verification pending.
+syntax and behavior verified on 2026-12-21 (see the top of this page).
 
-Lo schematico è un artefatto XML EAGLE con drawing/settings/grid/layers/schematic/sheets/plain/text, senza circuiti o componenti inventati. Il DTD originale del vendor è reperito in un mirror terzo ed è conservato solo in work con hash nel log. Il checker usa quel DTD completo, non una validazione personalizzata. L’apertura e la resa nella CAD restano da provare.
+Lo schematico è un artefatto XML EAGLE con drawing/settings/grid/layers/schematic/sheets/plain/text, senza circuiti o componenti inventati. Il DTD originale del vendor è reperito in un mirror terzo ed è conservato solo in work con hash nel log. Il checker usa quel DTD completo, non una validazione personalizzata.
 
 Actual verification of 2026-10-08T12:01:47.817528+00:00 on Windows x64: [log](verification/result.json).
 Hash of sorgenti/checker, real versions and commands, output codes, stdout/stderr and test limits are in the log.
-
-Remaining requirements:
-- Autodesk EAGLE/Fusion Electronics CAD opening and visual text check not performed.
 
 ## Primary sources and format reference
 
@@ -55,7 +56,7 @@ Verification of the main sample and each variant is recorded separately.
 
 | Extension | File / status |
 | --- | --- |
-| `.sch` | [hello.sch](hello.sch) syntax verified; behavior pending (unofficial reference run only) |
+| `.sch` | [hello.sch](hello.sch) syntax and behavior verified |
 | `.brd` | [hello.brd](variants/ext-brd-2e627264/hello.brd) created; verification pending |
 
 </details>

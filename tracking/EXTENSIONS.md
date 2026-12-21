@@ -318,7 +318,7 @@ Copied aliases do not automatically inherit the original file's checks. Drafts a
 | #178 | [EJS](../examples/%23178%20EJS/README.md) | `.ejs.t` | [hello.ejs.t](../examples/%23178%20EJS/variants/ext-ejs-t-2e656a732e74/hello.ejs.t) | Yes | Yes | alias; Evidence recorded |
 | #178 | [EJS](../examples/%23178%20EJS/README.md) | `.jst` | [hello.jst](../examples/%23178%20EJS/variants/ext-jst-2e6a7374/hello.jst) | Yes | Yes | alias; Evidence recorded |
 | #179 | [EQ](../examples/%23179%20EQ/README.md) | `.eq` | [Greeting.eq](../examples/%23179%20EQ/Greeting.eq) | Pending | Pending | existing; The Jkop project's EQ compiler and runtime could not be located; syntax and method invocation were not checked. |
-| #180 | [Eagle](../examples/%23180%20Eagle/README.md) | `.sch` | [hello.sch](../examples/%23180%20Eagle/hello.sch) | Yes | Pending | existing; behavior needs Autodesk EAGLE; unofficial eagle-viewer 1.0.0 run kept as reference only. |
+| #180 | [Eagle](../examples/%23180%20Eagle/README.md) | `.sch` | [hello.sch](../examples/%23180%20Eagle/hello.sch) | Yes | Yes | existing; Evidence recorded |
 | #180 | [Eagle](../examples/%23180%20Eagle/README.md) | `.brd` | [hello.brd](../examples/%23180%20Eagle/variants/ext-brd-2e627264/hello.brd) | Pending | Pending | adapted; This variant has not yet been checked with the specified native toolchain. |
 | #182 | [Easybuild](../examples/%23182%20Easybuild/README.md) | `.eb` | [HelloWorld-1.0.eb](../examples/%23182%20Easybuild/HelloWorld-1.0.eb) | Yes | Yes | existing; Evidence recorded |
 | #183 | [Ecere Projects](../examples/%23183%20Ecere%20Projects/README.md) | `.epj` | [greeting.epj](../examples/%23183%20Ecere%20Projects/greeting.epj) | Yes | Yes | existing; Evidence recorded |

@@ -9054,25 +9054,23 @@
       "creation_status": "existing",
       "artifact_created": true,
       "syntax_verified": true,
-      "semantic_verified": false,
-      "verification_log": "examples/#180 Eagle/verification/result.json",
+      "semantic_verified": true,
+      "verification_log": "examples/#180 Eagle/verification/native_20261221_eagle770.json",
       "verified_artifact_sha256": {
         "examples/#180 Eagle/hello.sch": "254292f02f3d9ed10e45ae37b82b23ee0c795fda7bf0cc7c6ef77c4f7c0ac333"
       },
       "based_on": null,
       "documentation": "examples/#180 Eagle/README.md",
       "supporting_files": [],
-      "validation_command": "python -m pip install -r requirements.txt; python verify.py /percorso/eagle.dtd; aprire hello.sch in EAGLE/Fusion Electronics",
-      "expected_result": "DTD valida lo schematico; nella CAD il testo appare sul layer Info.",
+      "validation_command": "eagle -C \"SCRIPT 'steps.scr';\" hello.sch (runs texts.ulp and EXPORT IMAGE)",
+      "expected_result": "EAGLE reports one text, Hello, World!, on layer 97 (Info) of sheet 1.",
       "sources": [
         "https://help.autodesk.com/cloudhelp/ENU/Fusion-ECAD/files/ECD-ULP-OBJECT-TYPES.htm",
         "https://github.com/github-linguist/linguist/blob/main/samples/Eagle/Eagle.sch",
         "https://github.com/drtrigon/eagle/blob/master/doc/eagle.dtd"
       ],
-      "blockers": [
-        "Autodesk EAGLE not run for behavior; only an unofficial eagle-viewer 1.0.0 run is recorded."
-      ],
-      "notes": "Syntax verified by the vendor EAGLE 7.7.0 DTD. Behavior pending: only an unofficial eagle-viewer 1.0.0 run is recorded; it is reference evidence, not verification."
+      "blockers": [],
+      "notes": "Verified on 2026-12-21 in CadSoft EAGLE 7.7.0, the last release before Autodesk's subscription versions. The vendor withdrew it, so the installer came from the Internet Archive's copy of CadSoft's own download. The earlier eagle-viewer 1.0.0 run stays as reference."
     },
     {
       "language_ordinal": 180,

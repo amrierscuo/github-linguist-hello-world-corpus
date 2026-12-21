@@ -183,7 +183,7 @@ This table reports the main sample's status. Variant states are tracked separate
 | #177 | [ECLiPSe](../examples/%23177%20ECLiPSe/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
 | #178 | [EJS](../examples/%23178%20EJS/README.md) | Yes | Yes | Yes | 4/4 | Evidence recorded |
 | #179 | [EQ](../examples/%23179%20EQ/README.md) | Yes | Pending | Pending | 1/1 | The Jkop project's EQ compiler and runtime could not be located; syntax and method invocation were not checked. |
-| #180 | [Eagle](../examples/%23180%20Eagle/README.md) | Yes | Yes | Pending | 2/2 | Behavior needs Autodesk EAGLE; syntax verified by the vendor EAGLE 7.7.0 DTD; unofficial eagle-viewer 1.0.0 run kept as reference only. |
+| #180 | [Eagle](../examples/%23180%20Eagle/README.md) | Yes | Yes | Yes | 2/2 | Evidence recorded |
 | #181 | [Earthly](../examples/%23181%20Earthly/README.md) | Yes | Yes | Yes | Nomi speciali / altra modalità | Evidence recorded |
 | #182 | [Easybuild](../examples/%23182%20Easybuild/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
 | #183 | [Ecere Projects](../examples/%23183%20Ecere%20Projects/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
