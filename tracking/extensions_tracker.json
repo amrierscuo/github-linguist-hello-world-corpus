@@ -16243,23 +16243,25 @@
       ],
       "creation_status": "existing",
       "artifact_created": true,
-      "syntax_verified": false,
+      "syntax_verified": true,
       "semantic_verified": false,
-      "verification_log": "examples/#301 IDL/verification/native_20261118_main.json",
-      "verified_artifact_sha256": {},
+      "verification_log": "examples/#301 IDL/verification/native_20261222_idl_parser.json",
+      "verified_artifact_sha256": {
+        "examples/#301 IDL/hello.pro": "a7da4b5c82f4291a8f14c4e35982bcfc98b4ab524a8ea87b3933a569711c773e"
+      },
       "based_on": null,
       "documentation": "examples/#301 IDL/README.md",
       "supporting_files": [],
-      "validation_command": "IDL> .compile hello.pro\nIDL> hello",
+      "validation_command": "node check.cjs hello.pro (check.cjs is .github/verify/idl/check.ts bundled with the extension's parser); then in IDL: .compile hello.pro and hello",
       "expected_result": "Console IDL: Hello, World! più newline.",
       "sources": [
         "https://www.nv5geospatialsoftware.com/docs/PRINT.html",
         "https://www.nv5geospatialsoftware.com/docs/Defining_Procedures.html"
       ],
       "blockers": [
-        "NV5 IDL not run. Only an unofficial GDL 1.0.4 (GNU Data Language) run is recorded; it is reference evidence, not verification."
+        "Behavior not verified: NV5 IDL not run."
       ],
-      "notes": "Pending: only an unofficial GDL 1.0.4 (GNU Data Language) run is recorded; it is reference evidence, not verification."
+      "notes": "Syntax checked with NV5's IDL extension for VS Code 7.0.0 (parser). This is the parser NV5 ships in its editor extension, not the IDL compiler. The program was not run. The unofficial GDL 1.0.4 run is reference evidence, not verification."
     },
     {
       "language_ordinal": 301,
@@ -27319,7 +27321,7 @@
         }
       ],
       "blockers": [
-        "Runtime Progress OpenEdge non disponibile."
+        "Progress OpenEdge is not available to run these files. Progress's proparse accepted hello.p, but driver.p was not checked, so the extension stays pending."
       ],
       "notes": "Richiede il runtime OpenEdge; non viene interpretato come un altro Pascal."
     },

@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "ordinal": 301,
+  "language": "IDL",
+  "timestamp_utc": "2026-12-22T21:09:05Z",
+  "platform": "GitHub-hosted runner, image ubuntu-24.04 version 20261129.29.1 (Ubuntu 24.04.5 LTS, x86_64)",
+  "scope": "Syntax check only of the unchanged main sample hello.pro with the vendor's own published parser.",
+  "toolchain": "NV5 IDL extension for VS Code 7.0.0, IDL parser (commit 81f6e04c626adc821c8d9edf57bd495ff1f314fd, 2026-12-15)",
+  "toolchain_detail": {
+    "source": "https://github.com/interactive-data-language/vscode-idl",
+    "license": "MIT",
+    "runtime": "node v24.22.3",
+    "limit": "This is the parser NV5 ships in its editor extension, not the IDL compiler. The program was not run."
+  },
+  "ci": {
+    "workflow": ".github/workflows/verify-official.yml",
+    "workflow_commit": "8067213ee83c76390aafa509b6e9b135e980fbb7",
+    "run_url": "https://github.com/amrierscuo/github-linguist-hello-world-corpus/actions/runs/51170239201",
+    "job_url": "https://github.com/amrierscuo/github-linguist-hello-world-corpus/actions/runs/51170239201/job/158037903142",
+    "artifact": "idl",
+    "note": "The run as a whole is marked failed because its separate SQF job failed. This job succeeded."
+  },
+  "cases": [
+    {
+      "extension": ".pro",
+      "folder": ".",
+      "files": [
+        "hello.pro"
+      ],
+      "sha256": {
+        "hello.pro": "a7da4b5c82f4291a8f14c4e35982bcfc98b4ab524a8ea87b3933a569711c773e"
+      },
+      "commands": [
+        "node check.cjs hello.pro (check.cjs is .github/verify/idl/check.ts bundled with the extension's parser)"
+      ],
+      "exit_code": 0,
+      "output": "hello.pro: 1 top-level node(s), 1 problem(s)\n  procedures: [\"hello\"]\n  notice NO_COMPILE_OPT at [0,0,4]: No \"compile_opt\" statement present in routine or main level program. While not required, enforces consistency and helps prevent bugs with functions, variables, and arrays.\n",
+      "controls": {
+        "without END": "no_end.pro: 1 top-level node(s), 2 problem(s)\n  procedures: [\"hello\"]\n  ERROR NOT_CLOSED at [0,0,4]: Statement is not closed as expected\n  notice NO_COMPILE_OPT at [0,0,4]: No \"compile_opt\" statement present in routine or main level program. While not required, enforces consistency and helps prevent bugs with functions, variables, and arrays.\n",
+        "extra parenthesis": "paren.pro: 1 top-level node(s), 2 problem(s)\n  procedures: [\"hello\"]\n  ERROR NOT_CLOSED at [1,9,1]: Statement is not closed as expected\n  notice NO_COMPILE_OPT at [0,0,4]: No \"compile_opt\" statement present in routine or main level program. While not required, enforces consistency and helps prevent bugs with functions, variables, and arrays.\n"
+      },
+      "result": "syntax verified"
+    }
+  ],
+  "syntax_verified": true,
+  "semantic_verified": false,
+  "notes": "The parser found the procedure hello and no syntax error. Its one notice, NO_COMPILE_OPT, says that a compile_opt statement is missing; the parser's own text calls the statement \"not required\" and the extension lists the code among those that do not stop IDL from compiling. Copies without END and with an extra parenthesis were both reported as NOT_CLOSED.",
+  "screenshot": "native_20261222_idl_parser.png"
+}

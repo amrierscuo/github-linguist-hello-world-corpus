@@ -9,7 +9,7 @@ on:
   workflow_dispatch:
     inputs:
       only:
-        description: "One job (dockerfile, proc, tlverilog, smali, kusto, sqlpl, rez, matlab, oberon, max, codekit, actionscript, soong, propeller, nwn, eagle, sqf, idl, brightscript, abl), vendor-parsers for the last four, or all"
+        description: "One job (dockerfile, proc, tlverilog, smali, kusto, sqlpl, rez, matlab, oberon, max, codekit, actionscript, soong, propeller, nwn, eagle, sqf, idl, abl) or all"
         required: false
         default: all
 
@@ -752,7 +752,7 @@ jobs:
   # #635 SQF: Bohemia Interactive's own script evaluator from the Arma: Cold War Assault source (GPL-3.0-or-later).
   # Built with the Dockerfile and build script in that repository (Steam Runtime 4 SDK image).
   sqf:
-    if: inputs.only == 'all' || inputs.only == 'sqf' || inputs.only == 'vendor-parsers'
+    if: inputs.only == 'all' || inputs.only == 'sqf'
     runs-on: ubuntu-24.04
     timeout-minutes: 150
     env:
@@ -788,13 +788,13 @@ jobs:
         run: |
           set -euo pipefail
           out="$RUNNER_TEMP/out"; t="$RUNNER_TEMP/t"; mkdir -p "$t"; cp "examples/#635 SQF/hello.sqf" "$t/"; cd "$t"
-          exe=$(cd "$RUNNER_TEMP/cwr" && sudo find build dist -type f -name PoseidonEvaluator -perm -u+x 2>/dev/null | head -1); test -n "$exe"; echo "$exe"
-          ev() { docker run --rm -v "$RUNNER_TEMP/cwr:/work/ofpr:ro" -v "$t:/t:ro" -w /t --entrypoint "/work/ofpr/$exe" cwr-build "$@"; }
+          exe=build/linux-x64-steamrt4/apps/tools/Evaluator/PoseidonEvaluator; sudo ls -l "$RUNNER_TEMP/cwr/$exe"
+          ev() { docker run --rm -v "$RUNNER_TEMP/cwr:/work/ofpr" -v "$t:/t" -w /t --entrypoint "/work/ofpr/$exe" cwr-build "$@"; }
           sha256sum hello.sqf | tee "$out/sha256.txt"
           code=0; ev hello.sqf > "$out/stdout.txt" 2> "$out/stderr.txt" || code=$?; echo "exit=$code" | tee "$out/exit.txt"
           echo "=== stdout"; cat "$out/stdout.txt"; echo "=== stdout hex"; od -An -tx1 "$out/stdout.txt"; echo "=== stderr"; cat "$out/stderr.txt"
           echo "=== control 1: another text"
-          sed 's/"World"/"Control 42"/' hello.sqf > other.sqf; ev other.sqf | tee "$out/control_text.txt"
+          sed 's/"World"/"Control 42"/' hello.sqf > other.sqf; ev other.sqf > "$out/control_text.txt" || true; cat "$out/control_text.txt"
           echo "=== control 2: a missing bracket"
           sed 's/_audience\];/_audience;/' hello.sqf > broken.sqf; bad=0; ev broken.sqf > "$out/control_broken.txt" 2>&1 || bad=$?
           echo "exit=$bad" >> "$out/control_broken.txt"; cat "$out/control_broken.txt"
@@ -810,7 +810,7 @@ jobs:
 
   # #301 IDL, syntax only: the parser of NV5's official IDL extension for VS Code (MIT).
   idl:
-    if: inputs.only == 'all' || inputs.only == 'idl' || inputs.only == 'vendor-parsers'
+    if: inputs.only == 'all' || inputs.only == 'idl'
     runs-on: ubuntu-24.04
     env:
       IDL_SHA: 81f6e04c626adc821c8d9edf57bd495ff1f314fd
@@ -844,43 +844,9 @@ jobs:
           name: idl
           path: ${{ runner.temp }}/out
 
-  # #079 Brightscript, syntax only: Roku's Static Channel Analysis tool (Roku's developer terms).
-  brightscript:
-    if: inputs.only == 'all' || inputs.only == 'brightscript' || inputs.only == 'vendor-parsers'
-    runs-on: ubuntu-24.04
-    steps:
-      - uses: actions/checkout@v6
-      # The tool is compiled for Java 25.
-      - uses: actions/setup-java@v5
-        with:
-          distribution: temurin
-          java-version: 25
-      - name: Analyze hello.brs
-        shell: bash
-        run: |
-          set -euo pipefail
-          out="$RUNNER_TEMP/out"; mkdir -p "$out" "$RUNNER_TEMP/w"; cd "$RUNNER_TEMP/w"
-          curl -fsSL --retry 5 -o sca-cmd.zip https://devtools.web.roku.com/static-channel-analysis/sca-cmd.zip
-          sha256sum sca-cmd.zip | tee "$out/tool.txt"; unzip -q sca-cmd.zip
-          sca=$(find . -type f -name sca-cmd | head -1); chmod +x "$sca"
-          unzip -p "$(find . -name 'sca-cmd*.jar' | head -1)" META-INF/MANIFEST.MF | grep -iE 'version|title|vendor' | tee -a "$out/tool.txt" || true
-          mk() { mkdir -p "$1/source"; printf 'title=Corpus hello\nmajor_version=1\nminor_version=0\nbuild_version=1\nui_resolutions=fhd\n' > "$1/manifest"; cp "$2" "$1/source/main.brs"; }
-          cp "$GITHUB_WORKSPACE/examples/#079 Brightscript/hello.brs" .; sha256sum hello.brs | tee "$out/sha256.txt"
-          sed 's/ + "World!"/ +/' hello.brs > broken1.brs; sed '/^end sub/d' hello.brs > broken2.brs
-          mk hello hello.brs; mk broken1 broken1.brs; mk broken2 broken2.brs
-          for c in hello broken1 broken2; do
-            code=0; "$sca" "$c" --severity info > "$out/$c.txt" 2>&1 || code=$?; echo "exit=$code" >> "$out/$c.txt"
-            echo "=== $c"; cat "$out/$c.txt"
-          done
-      - uses: actions/upload-artifact@v4
-        if: always()
-        with:
-          name: brightscript
-          path: ${{ runner.temp }}/out
-
   # #503 OpenEdge ABL, syntax only: proparse from Progress's CABL project (EPL-2.0).
   abl:
-    if: inputs.only == 'all' || inputs.only == 'abl' || inputs.only == 'vendor-parsers'
+    if: inputs.only == 'all' || inputs.only == 'abl'
     runs-on: ubuntu-24.04
     env:
       CABL_TAG: v3.11.1

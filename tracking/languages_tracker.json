@@ -17467,37 +17467,39 @@
       },
       "example": {
         "semantic_goal": "Stampare Hello, World! con PRINT in una procedura IDL.",
-        "validation_mode": "nv5_idl_compile_and_runtime",
-        "toolchain": "NV5 IDL (official toolchain, not yet run); GDL 1.0.4 (GNU Data Language) was run as an unofficial reference only",
+        "validation_mode": "vendor_parser_check",
+        "toolchain": "Syntax: NV5's IDL extension for VS Code 7.0.0 (parser) (official). Behavior: NV5 IDL (official, not yet run); GDL 1.0.4 (GNU Data Language) was run as an unofficial reference only",
         "files": [
           "examples/#301 IDL/README.md",
           "examples/#301 IDL/hello.pro",
           "examples/#301 IDL/variants/dlm-86f10b11/hello.dlm",
           "examples/#301 IDL/variants/dlm-86f10b11/README.md",
-          "examples/#301 IDL/verification/native_20261118_main.json"
+          "examples/#301 IDL/verification/native_20261118_main.json",
+          "examples/#301 IDL/verification/native_20261222_idl_parser.json"
         ],
         "build_command": null,
-        "run_or_check_command": "Check the unchanged sample with NV5 IDL and confirm the expected result.",
+        "run_or_check_command": "Behavior: check the unchanged sample with NV5 IDL and confirm the expected result. Syntax: see the recorded NV5's IDL extension for VS Code 7.0.0 (parser) check.",
         "expected_result": "Console IDL: Hello, World! più newline.",
         "sources": [
           "https://www.nv5geospatialsoftware.com/docs/PRINT.html",
-          "https://www.nv5geospatialsoftware.com/docs/Defining_Procedures.html"
+          "https://www.nv5geospatialsoftware.com/docs/Defining_Procedures.html",
+          "https://github.com/interactive-data-language/vscode-idl"
         ]
       },
       "tracking": {
         "implementation_status": "created",
         "existence_verified": true,
         "artifact_created": true,
-        "syntax_verified": false,
+        "syntax_verified": true,
         "semantic_verified": false,
-        "verification_status": "blocked",
-        "verification_platform": "Linux-6.6.87.2-microsoft-standard-WSL2-x86_64-with-glibc2.39",
-        "verification_timestamp_utc": "2026-11-18T17:01:01.032460+00:00",
-        "verification_log": "examples/#301 IDL/verification/native_20261118_main.json",
+        "verification_status": "syntax_only",
+        "verification_platform": "GitHub-hosted runner ubuntu-24.04 (image 20261129.29.1), Ubuntu 24.04.5 LTS x86_64",
+        "verification_timestamp_utc": "2026-12-22T21:09:05Z",
+        "verification_log": "examples/#301 IDL/verification/native_20261222_idl_parser.json",
         "blockers": [
-          "NV5 IDL not run. The recorded GDL 1.0.4 (GNU Data Language) run used an independent, unofficial implementation and is kept as reference evidence only."
+          "NV5 IDL not run for behavior. The recorded GDL 1.0.4 (GNU Data Language) run used an independent, unofficial implementation and is kept as reference evidence only."
         ],
-        "notes": "Reopened as pending on 2026-12-18 by the toolchain audit. Corpus policy counts only a language's official or reference toolchain as verification. The GDL 1.0.4 (GNU Data Language) run stays in the evidence log as reference but is not counted. NV5 IDL remains untested.",
+        "notes": "Syntax verified on 2026-12-22 with NV5's IDL extension for VS Code 7.0.0 (parser). The parser found the procedure hello and no syntax error. Its one notice, NO_COMPILE_OPT, says that a compile_opt statement is missing; the parser's own text calls the statement \"not required\" and the extension lists the code among those that do not stop IDL from compiling. Copies without END and with an extra parenthesis were both reported as NOT_CLOSED. This is the parser NV5 ships in its editor extension, not the IDL compiler. The program was not run. The GDL 1.0.4 (GNU Data Language) run stays as reference and is not counted.",
         "verified_artifact_sha256": {
           "examples/#301 IDL/hello.pro": "a7da4b5c82f4291a8f14c4e35982bcfc98b4ab524a8ea87b3933a569711c773e"
         }
@@ -29314,8 +29316,8 @@
       },
       "example": {
         "semantic_goal": "Verify that the unchanged ABL program binds the greeting to an informational message with an OK button.",
-        "validation_mode": "compiler_output",
-        "toolchain": "Progress OpenEdge (official toolchain, not yet run); the Golden Code FWD 4.0.0 converter was run as an unofficial reference only",
+        "validation_mode": "vendor_parser_check",
+        "toolchain": "Syntax: Progress's CABL proparse 3.11.1 (official). Behavior: Progress OpenEdge (official, not yet run); the Golden Code FWD 4.0.0 converter was run as an unofficial reference only",
         "files": [
           "examples/#503 OpenEdge ABL/hello.p",
           "examples/#503 OpenEdge ABL/variants/cls-699ea095/CorpusGreeting.cls",
@@ -29323,15 +29325,20 @@
           "examples/#503 OpenEdge ABL/variants/cls-699ea095/README.md",
           "examples/#503 OpenEdge ABL/variants/w-931a997c/hello.w",
           "examples/#503 OpenEdge ABL/variants/w-931a997c/README.md",
-          "examples/#503 OpenEdge ABL/verification/native_20261119_wave800_main.json"
+          "examples/#503 OpenEdge ABL/verification/native_20261119_wave800_main.json",
+          "examples/#503 OpenEdge ABL/verification/native_20261222_proparse.json"
         ],
         "build_command": null,
-        "run_or_check_command": "Check the unchanged sample with Progress OpenEdge and confirm the expected result.",
+        "run_or_check_command": "Behavior: check the unchanged sample with Progress OpenEdge and confirm the expected result. Syntax: see the recorded Progress's CABL proparse 3.11.1 check.",
         "expected_result": "The FWD conversion and Java compilation produce a messageBox call with Hello, World!, ALERT_INFO and BTN_OK.",
         "sources": [
           {
             "title": "Progress MESSAGE",
             "url": "https://docs.progress.com/bundle/abl-reference/page/MESSAGE-statement.html"
+          },
+          {
+            "title": "Progress CABL proparse",
+            "url": "https://github.com/progress/sonar-openedge"
           }
         ]
       },
@@ -29339,16 +29346,16 @@
         "implementation_status": "created",
         "existence_verified": true,
         "artifact_created": true,
-        "syntax_verified": false,
+        "syntax_verified": true,
         "semantic_verified": false,
-        "verification_status": "blocked",
-        "verification_platform": "Linux-6.6.87.2-microsoft-standard-WSL2-x86_64-with-glibc2.39",
-        "verification_timestamp_utc": "2026-11-19T19:40:29.515137+00:00",
-        "verification_log": "examples/#503 OpenEdge ABL/verification/native_20261119_wave800_main.json",
+        "verification_status": "syntax_only",
+        "verification_platform": "GitHub-hosted runner ubuntu-24.04 (image 20261129.29.1), Ubuntu 24.04.5 LTS x86_64",
+        "verification_timestamp_utc": "2026-12-22T21:08:50Z",
+        "verification_log": "examples/#503 OpenEdge ABL/verification/native_20261222_proparse.json",
         "blockers": [
-          "Progress OpenEdge not run. The recorded the Golden Code FWD 4.0.0 converter run used an independent, unofficial implementation and is kept as reference evidence only."
+          "Progress OpenEdge not run for behavior. The recorded Golden Code FWD 4.0.0 converter run used an independent, unofficial implementation and is kept as reference evidence only."
         ],
-        "notes": "Reopened as pending on 2026-12-18 by the toolchain audit. Corpus policy counts only a language's official or reference toolchain as verification. The the Golden Code FWD 4.0.0 converter run stays in the evidence log as reference but is not counted. Progress OpenEdge remains untested.",
+        "notes": "Syntax verified on 2026-12-22 with Progress's CABL proparse 3.11.1. The parser accepted the unchanged file (11 tokens). It rejected a copy with the statement cut short and a copy with MESSAGE misspelled. This is the parser Progress publishes for its code analysis plugin, not the OpenEdge compiler. The program was not run. The Golden Code FWD 4.0.0 converter run stays as reference and is not counted.",
         "verified_artifact_sha256": {
           "examples/#503 OpenEdge ABL/hello.p": "901b755eec17ef02efe6b19935c80ae6f9f56026237aeb179c53fb3f6ea1093d"
         }

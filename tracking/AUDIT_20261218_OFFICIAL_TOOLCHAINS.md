@@ -2,7 +2,7 @@
 
 Since 2026-12-17 the corpus counts only a language's official or reference toolchain as verification. That rule had been applied only to Jai, Stata and Clarion. This audit read the recorded toolchain and evidence log of every verified main sample and applied the rule to all of them.
 
-Main samples after the audit: **776 / 836** with verified syntax (was 831) and **773 / 836** with verified behavior (was 830). After the [second pass](#second-pass-later-on-2026-12-18): **788 / 836** and **778 / 836**. After the [third pass](#third-pass-github-actions-later-on-2026-12-18): **793 / 836** and **786 / 836**. After the [fourth pass](#fourth-pass-free-online-services-2026-12-19): **798 / 836** and **791 / 836**. After the [fifth pass](#fifth-pass-air-and-soong-on-github-hosted-runners-2026-12-20): **798 / 836** and **793 / 836**. After the [sixth pass](#sixth-pass-tools-that-need-no-account-2026-12-20): **800 / 836** and **797 / 836**. After the [seventh pass](#seventh-pass-cadsoft-eagle-2026-12-21): **800 / 836** and **798 / 836**. After the [eighth pass](#eighth-pass-salesforce-2026-12-21): **801 / 836** and **799 / 836**. After the [ninth pass](#ninth-pass-gamemaker-2026-12-21): **802 / 836** and **800 / 836**. After the [tenth pass](#tenth-pass-unity-2026-12-21): **804 / 836** and **802 / 836**. After the [eleventh pass](#eleventh-pass-a-contributors-clarion-run-2026-12-22): **805 / 836** and **803 / 836**. After the [twelfth pass](#twelfth-pass-world-of-warcraft-2026-12-22): **806 / 836** and **804 / 836**. After the [thirteenth pass](#thirteenth-pass-ibm-i-2026-12-22): **807 / 836** and **805 / 836**. After the [fourteenth pass](#fourteenth-pass-linden-lab-slua-2026-12-22): **808 / 836** and **806 / 836**.
+Main samples after the audit: **776 / 836** with verified syntax (was 831) and **773 / 836** with verified behavior (was 830). After the [second pass](#second-pass-later-on-2026-12-18): **788 / 836** and **778 / 836**. After the [third pass](#third-pass-github-actions-later-on-2026-12-18): **793 / 836** and **786 / 836**. After the [fourth pass](#fourth-pass-free-online-services-2026-12-19): **798 / 836** and **791 / 836**. After the [fifth pass](#fifth-pass-air-and-soong-on-github-hosted-runners-2026-12-20): **798 / 836** and **793 / 836**. After the [sixth pass](#sixth-pass-tools-that-need-no-account-2026-12-20): **800 / 836** and **797 / 836**. After the [seventh pass](#seventh-pass-cadsoft-eagle-2026-12-21): **800 / 836** and **798 / 836**. After the [eighth pass](#eighth-pass-salesforce-2026-12-21): **801 / 836** and **799 / 836**. After the [ninth pass](#ninth-pass-gamemaker-2026-12-21): **802 / 836** and **800 / 836**. After the [tenth pass](#tenth-pass-unity-2026-12-21): **804 / 836** and **802 / 836**. After the [eleventh pass](#eleventh-pass-a-contributors-clarion-run-2026-12-22): **805 / 836** and **803 / 836**. After the [twelfth pass](#twelfth-pass-world-of-warcraft-2026-12-22): **806 / 836** and **804 / 836**. After the [thirteenth pass](#thirteenth-pass-ibm-i-2026-12-22): **807 / 836** and **805 / 836**. After the [fourteenth pass](#fourteenth-pass-linden-lab-slua-2026-12-22): **808 / 836** and **806 / 836**. After the [fifteenth pass](#fifteenth-pass-vendor-parsers-2026-12-22): **810 / 836** and **806 / 836**.
 
 ## How to tell what ran a sample
 
@@ -309,3 +309,16 @@ Main samples after the fourteenth pass: **808 / 836** with verified syntax and *
 | #370 [LSL](../examples/%23370%20LSL/README.md) | Linden Lab SLua 0.751.0 on Windows 11 | `slua --lsl hello.lsl` prints Hello, World! | Lummao 0.5.2 |
 
 - **Limit:** the script did not run inside Second Life. In the command-line program, `llOwnerSay` writes to standard output instead of the owner's chat.
+
+## Fifteenth pass: vendor parsers, 2026-12-22
+
+Two entries passed a syntax check with a parser that the vendor itself publishes. Both ran in a [GitHub Actions job](https://github.com/amrierscuo/github-linguist-hello-world-corpus/actions/runs/51170239201) and need no account. Neither program was run, so behavior stays pending.
+
+Main samples after the fifteenth pass: **810 / 836** with verified syntax and **806 / 836** with verified behavior.
+
+| Entry | Official syntax check | Result | Behavior still needs |
+| --- | --- | --- | --- |
+| #301 [IDL](../examples/%23301%20IDL/README.md) | Parser of NV5's IDL extension for VS Code 7.0.0 | No syntax error; one notice about an optional statement; two broken copies reported | NV5 IDL |
+| #503 [OpenEdge ABL](../examples/%23503%20OpenEdge%20ABL/README.md) | Progress's CABL proparse 3.11.1 | Accepted; two broken copies rejected | Progress OpenEdge |
+
+- **Brightscript, tried and not counted:** Roku's Static Channel Analysis tool 17.2.2 gave the same findings for the sample and for two copies with syntax errors. It checks channel requirements, not syntax, so #079 stays pending.

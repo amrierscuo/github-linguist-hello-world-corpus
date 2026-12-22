@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "ordinal": 503,
+  "language": "OpenEdge ABL",
+  "timestamp_utc": "2026-12-22T21:08:50Z",
+  "platform": "GitHub-hosted runner, image ubuntu-24.04 version 20261129.29.1 (Ubuntu 24.04.5 LTS, x86_64)",
+  "scope": "Syntax check only of the unchanged main sample hello.p with the vendor's own published parser.",
+  "toolchain": "Progress CABL proparse v3.11.1 (commit 6a4df528c6ff1302bf1fb7c62a2c34d6ab3bf767, 2026-11-18)",
+  "toolchain_detail": {
+    "source": "https://github.com/progress/sonar-openedge",
+    "license": "EPL-2.0",
+    "runtime": "JDK 17 of the runner image",
+    "limit": "This is the parser Progress publishes for its code analysis plugin, not the OpenEdge compiler. The program was not run."
+  },
+  "ci": {
+    "workflow": ".github/workflows/verify-official.yml",
+    "workflow_commit": "8067213ee83c76390aafa509b6e9b135e980fbb7",
+    "run_url": "https://github.com/amrierscuo/github-linguist-hello-world-corpus/actions/runs/51170239201",
+    "job_url": "https://github.com/amrierscuo/github-linguist-hello-world-corpus/actions/runs/51170239201/job/158037903161",
+    "artifact": "abl",
+    "note": "The run as a whole is marked failed because its separate SQF job failed. This job succeeded."
+  },
+  "cases": [
+    {
+      "extension": ".p",
+      "folder": ".",
+      "files": [
+        "hello.p"
+      ],
+      "sha256": {
+        "hello.p": "901b755eec17ef02efe6b19935c80ae6f9f56026237aeb179c53fb3f6ea1093d"
+      },
+      "commands": [
+        "java -cp <proparse and its dependencies> Check hello.p (.github/verify/abl/Check.java)"
+      ],
+      "exit_code": 0,
+      "output": "accepted, 11 tokens\nMESSAGE \"Hello, World!\" VIEW-AS ALERT-BOX INFO.\nexit=0\n",
+      "controls": {
+        "statement cut short": "[main] ERROR org.prorefactor.proparse.ProparseErrorListener - Syntax error -- broken1.p:2:0 -- Mismatched input '' expecting { ALERTBOX }\nrejected: ParseCancellationException: Mismatched input '''', expecting 'ALERTBOX'\nexit=1\n",
+        "misspelled keyword": "[main] ERROR org.prorefactor.proparse.ProparseErrorListener - Syntax error -- broken2.p:1:7 -- no viable alternative at input 'MESAGE \"Hello, World!\"'\nrejected: ParseCancellationException: No viable alternative at input 'MESAGE \"Hello, World!\"'\nexit=1\n"
+      },
+      "result": "syntax verified"
+    }
+  ],
+  "syntax_verified": true,
+  "semantic_verified": false,
+  "notes": "The parser accepted the unchanged file (11 tokens). It rejected a copy with the statement cut short and a copy with MESSAGE misspelled.",
+  "screenshot": "native_20261222_proparse.png"
+}

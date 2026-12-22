@@ -304,7 +304,7 @@ This table reports the main sample's status. Variant states are tracked separate
 | #298 | [Hurl](../examples/%23298%20Hurl/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
 | #299 | [Hy](../examples/%23299%20Hy/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
 | #300 | [HyPhy](../examples/%23300%20HyPhy/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
-| #301 | [IDL](../examples/%23301%20IDL/README.md) | Yes | Pending | Pending | 2/2 | NV5 IDL not run; unofficial GDL 1.0.4 (GNU Data Language) run kept as reference only. |
+| #301 | [IDL](../examples/%23301%20IDL/README.md) | Yes | Yes | Pending | 2/2 | Behavior needs NV5 IDL; syntax checked with NV5's own parser; unofficial GDL 1.0.4 (GNU Data Language) run kept as reference only. |
 | #302 | [IGOR Pro](../examples/%23302%20IGOR%20Pro/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
 | #303 | [IL Assembly](../examples/%23303%20IL%20Assembly/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
 | #304 | [INI](../examples/%23304%20INI/README.md) | Yes | Yes | Yes | 17/17 | Evidence recorded |
@@ -506,7 +506,7 @@ This table reports the main sample's status. Variant states are tracked separate
 | #500 | [OpenAPI Specification v2](../examples/%23500%20OpenAPI%20Specification%20v2/README.md) | Yes | Yes | Yes | Nomi speciali / altra modalità | Evidence recorded |
 | #501 | [OpenAPI Specification v3](../examples/%23501%20OpenAPI%20Specification%20v3/README.md) | Yes | Yes | Yes | Nomi speciali / altra modalità | Evidence recorded |
 | #502 | [OpenCL](../examples/%23502%20OpenCL/README.md) | Yes | Yes | Yes | 2/2 | Evidence recorded |
-| #503 | [OpenEdge ABL](../examples/%23503%20OpenEdge%20ABL/README.md) | Yes | Pending | Pending | 3/3 | Progress OpenEdge not run; unofficial the Golden Code FWD 4.0.0 converter run kept as reference only. |
+| #503 | [OpenEdge ABL](../examples/%23503%20OpenEdge%20ABL/README.md) | Yes | Yes | Pending | 3/3 | Behavior needs Progress OpenEdge; syntax checked with Progress's own parser; unofficial Golden Code FWD 4.0.0 converter run kept as reference only. |
 | #504 | [OpenQASM](../examples/%23504%20OpenQASM/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
 | #505 | [OpenRC runscript](../examples/%23505%20OpenRC%20runscript/README.md) | Yes | Yes | Yes | Nomi speciali / altra modalità | Evidence recorded |
 | #506 | [OpenSCAD](../examples/%23506%20OpenSCAD/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
