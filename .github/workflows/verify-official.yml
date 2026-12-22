@@ -795,13 +795,17 @@ jobs:
           echo "=== stdout"; cat "$out/stdout.txt"; echo "=== stdout hex"; od -An -tx1 "$out/stdout.txt"; echo "=== stderr"; cat "$out/stderr.txt"
           echo "=== control 1: another text"
           sed 's/"World"/"Control 42"/' hello.sqf > other.sqf; ev other.sqf > "$out/control_text.txt" || true; cat "$out/control_text.txt"
-          echo "=== control 2: a missing bracket"
-          sed 's/_audience\];/_audience;/' hello.sqf > broken.sqf; bad=0; ev broken.sqf > "$out/control_broken.txt" 2>&1 || bad=$?
-          echo "exit=$bad" >> "$out/control_broken.txt"; cat "$out/control_broken.txt"
+          # The engine reports an unbalanced round bracket. It does not report a missing "]" before ";": that copy just prints nothing.
+          sed 's/log format \(.*\);$/log (format \1;/' hello.sqf > unclosed.sqf; sed 's/_audience\];/_audience]);/' hello.sqf > extra.sqf; sed 's/_audience\];/_audience;/' hello.sqf > square.sqf
+          for c in unclosed extra square; do
+            echo "=== control: $c"; r=0; ev $c.sqf > "$out/control_$c.txt" 2>&1 || r=$?
+            { echo "exit=$r"; echo "--- file"; cat $c.sqf; } >> "$out/control_$c.txt"; cat "$out/control_$c.txt"
+          done
           test "$code" = 0
           printf '[LOG] Hello, World!\n' | cmp - "$out/stdout.txt"
           printf '[LOG] Hello, Control 42!\n' | cmp - "$out/control_text.txt"
-          if grep -q 'Hello, World!' "$out/control_broken.txt" || [ "$bad" = 0 ]; then echo "the broken file was accepted"; exit 7; fi
+          grep -qx 'exit=1' "$out/control_unclosed.txt"; grep -qx 'exit=1' "$out/control_extra.txt"
+          if grep -q 'Hello, World!' "$out"/control_*.txt; then echo "a broken file printed the greeting"; exit 7; fi
       - uses: actions/upload-artifact@v4
         if: always()
         with:
