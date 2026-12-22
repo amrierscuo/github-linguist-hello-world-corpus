@@ -5972,14 +5972,16 @@
       ],
       "creation_status": "existing",
       "artifact_created": true,
-      "syntax_verified": false,
-      "semantic_verified": false,
-      "verification_log": "examples/#119 Clarion/verification/clarion2java_20261215.json",
-      "verified_artifact_sha256": {},
+      "syntax_verified": true,
+      "semantic_verified": true,
+      "verification_log": "examples/#119 Clarion/verification/native_20261222_softvelocity_11_1.json",
+      "verified_artifact_sha256": {
+        "examples/#119 Clarion/hello.clw": "6213c4c543483a42642fb41cf3c08bb16177b046bad0bd9e8fa66f1d0e7cc133"
+      },
       "based_on": null,
       "documentation": "examples/#119 Clarion/README.md",
       "supporting_files": [],
-      "validation_command": "java -cp <generated-classes>;<Clarion2Java JARs> clarion.Main",
+      "validation_command": "start /wait hello.exe, click OK, then echo %errorlevel%",
       "expected_result": "A Windows dialog with title Greeting, text Hello, World!, and an OK button; closing the dialog should end the program.",
       "sources": [
         {
@@ -5999,10 +6001,8 @@
           "url": "https://sourceforge.net/projects/clarion2java/files/"
         }
       ],
-      "blockers": [
-        "SoftVelocity Clarion not run: the native compiler is commercial and not available in this environment. The recorded Clarion2Java 1.5 run used an independent, third-party implementation and is kept as reference evidence only; in that run natural process exit after the dialog was also not confirmed."
-      ],
-      "notes": "Pending: only an unofficial Clarion2Java 1.5 run is recorded; it is reference evidence, not verification."
+      "blockers": [],
+      "notes": "Verified on 2026-12-22 from a contributor's run in SoftVelocity Clarion 11.1.0 build 13855. The file they built differed from hello.clw only in whitespace; the difference was reconstructed to the same SHA-256 and has no meaning in Clarion. The earlier Clarion2Java 1.5 run stays as reference."
     },
     {
       "language_ordinal": 120,

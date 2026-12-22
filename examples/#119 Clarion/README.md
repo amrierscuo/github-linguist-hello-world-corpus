@@ -10,11 +10,22 @@ Canonical type: `programming`; GitHub Linguist `language_id`: `59`.
 
 ## Status
 
-Syntax and behavior: **pending**. SoftVelocity Clarion, the native toolchain, has not built this sample. Since 2026-12-17 the corpus counts only a language's official or reference toolchain as verification, so the Clarion2Java run below is kept as reference evidence and is not counted.
+Syntax and behavior: **verified** on 2026-12-22 with SoftVelocity Clarion 11.1.0 build 13855 on Windows 10. A contributor, Bruce511, built and ran the program and [posted the result](https://github.com/amrierscuo/github-linguist-hello-world-corpus/issues/1#issuecomment-7935926250): the `Greeting` window shows `Hello, World!`, and the process ends with exit code 0 after OK. The [verification record](verification/native_20261222_softvelocity_11_1.json) has the details.
+
+**Whitespace difference:** the contributor's copy was not byte-identical. It had one space less before `PROGRAM`, Windows line endings and no final newline. Applying those three changes to `hello.clw` gives exactly the SHA-256 they reported, so nothing else differed:
+
+```sh
+python -c "import hashlib;b=open('hello.clw','rb').read();print(hashlib.sha256(b[1:].rstrip(b'\n').replace(b'\n',b'\r\n')).hexdigest())"
+# edcacdd5039c076f77a38b1549fd593c2d2f293f54d6a6d37a8aa3fb039c911a
+```
+
+The difference has no meaning in Clarion: `PROGRAM` stays out of column one, which is reserved for labels. See the [whitespace rule](../../docs/AGENT_GUIDE.md#files-that-differ-only-in-whitespace).
+
+A second contributor, PaulAttryde, [showed the program running](<https://clarionhub.com/t/could-someone-run-a-6-line-hello-world-in-clarion-for-me/9574/2>) in Clarion 6.0. That post has no hash or exit code, so it only supports the result.
 
 ## Reference run with an unofficial implementation
 
-The recommended native toolchain is Clarion for Windows by SoftVelocity. It was not available for this check. The unchanged source was instead translated by **Clarion2Java 1.5** (compiler 1.19, runtime 1.53, system runtime 1.11), an independent third-party implementation. The generated Java compiled with Microsoft OpenJDK 21.0.12.1.
+Before the run above, the unchanged source was translated by **Clarion2Java 1.5** (compiler 1.19, runtime 1.53, system runtime 1.11), an independent third-party implementation. The generated Java compiled with Microsoft OpenJDK 21.0.12.1.
 
 The user-provided [dialog capture](verification/hello_dialog_user_capture.png) shows the expected title `Greeting`, text `Hello, World!`, and `OK` button. This verifies the displayed output through Clarion2Java, not compatibility with SoftVelocity Clarion. The Java run was still active when checked after the screenshot and was stopped by the runner, so natural process exit after dismissing the dialog remains unverified. This reference run is not counted as syntax or semantic verification.
 
@@ -35,4 +46,4 @@ A Windows dialog titled `Greeting` displays `Hello, World!` and an `OK` button. 
 
 | Extension | File | Status |
 | --- | --- | --- |
-| `.clw` | [`hello.clw`](hello.clw) | Created; verification pending (unofficial Clarion2Java [reference run](verification/clarion2java_20261215.json) only) |
+| `.clw` | [`hello.clw`](hello.clw) | Verified in [SoftVelocity Clarion 11.1](verification/native_20261222_softvelocity_11_1.json) |

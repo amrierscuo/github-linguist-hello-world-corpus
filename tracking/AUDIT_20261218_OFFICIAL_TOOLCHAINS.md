@@ -2,7 +2,7 @@
 
 Since 2026-12-17 the corpus counts only a language's official or reference toolchain as verification. That rule had been applied only to Jai, Stata and Clarion. This audit read the recorded toolchain and evidence log of every verified main sample and applied the rule to all of them.
 
-Main samples after the audit: **776 / 836** with verified syntax (was 831) and **773 / 836** with verified behavior (was 830). After the [second pass](#second-pass-later-on-2026-12-18): **788 / 836** and **778 / 836**. After the [third pass](#third-pass-github-actions-later-on-2026-12-18): **793 / 836** and **786 / 836**. After the [fourth pass](#fourth-pass-free-online-services-2026-12-19): **798 / 836** and **791 / 836**. After the [fifth pass](#fifth-pass-air-and-soong-on-github-hosted-runners-2026-12-20): **798 / 836** and **793 / 836**. After the [sixth pass](#sixth-pass-tools-that-need-no-account-2026-12-20): **800 / 836** and **797 / 836**. After the [seventh pass](#seventh-pass-cadsoft-eagle-2026-12-21): **800 / 836** and **798 / 836**. After the [eighth pass](#eighth-pass-salesforce-2026-12-21): **801 / 836** and **799 / 836**. After the [ninth pass](#ninth-pass-gamemaker-2026-12-21): **802 / 836** and **800 / 836**. After the [tenth pass](#tenth-pass-unity-2026-12-21): **804 / 836** and **802 / 836**.
+Main samples after the audit: **776 / 836** with verified syntax (was 831) and **773 / 836** with verified behavior (was 830). After the [second pass](#second-pass-later-on-2026-12-18): **788 / 836** and **778 / 836**. After the [third pass](#third-pass-github-actions-later-on-2026-12-18): **793 / 836** and **786 / 836**. After the [fourth pass](#fourth-pass-free-online-services-2026-12-19): **798 / 836** and **791 / 836**. After the [fifth pass](#fifth-pass-air-and-soong-on-github-hosted-runners-2026-12-20): **798 / 836** and **793 / 836**. After the [sixth pass](#sixth-pass-tools-that-need-no-account-2026-12-20): **800 / 836** and **797 / 836**. After the [seventh pass](#seventh-pass-cadsoft-eagle-2026-12-21): **800 / 836** and **798 / 836**. After the [eighth pass](#eighth-pass-salesforce-2026-12-21): **801 / 836** and **799 / 836**. After the [ninth pass](#ninth-pass-gamemaker-2026-12-21): **802 / 836** and **800 / 836**. After the [tenth pass](#tenth-pass-unity-2026-12-21): **804 / 836** and **802 / 836**. After the [eleventh pass](#eleventh-pass-a-contributors-clarion-run-2026-12-22): **805 / 836** and **803 / 836**.
 
 ## How to tell what ran a sample
 
@@ -260,3 +260,16 @@ Main samples after the tenth pass: **804 / 836** with verified syntax and **802 
 | --- | --- | --- | --- |
 | #655 [ShaderLab](../examples/%23655%20ShaderLab/README.md) | Unity Editor 6000.7.1f1, Direct3D 12 | The shader compiles, the property is shown as Hello, World! and the pass draws its color | ShaderLabParser 0.1.0 with glslang |
 | #734 [Unity3D Asset](../examples/%23734%20Unity3D%20Asset/README.md) | Unity Editor 6000.7.1f1 | The scene opens with an object named Hello, World! | UnityParser 1.0.0, on the file before the correction |
+
+## Eleventh pass: a contributor's Clarion run, 2026-12-22
+
+One entry was run by a contributor who answered the [help wanted issue](https://github.com/amrierscuo/github-linguist-hello-world-corpus/issues/1#issuecomment-7935926250).
+
+Main samples after the eleventh pass: **805 / 836** with verified syntax and **803 / 836** with verified behavior.
+
+| Entry | Official toolchain run | Result | Superseded check |
+| --- | --- | --- | --- |
+| #119 [Clarion](../examples/%23119%20Clarion/README.md) | SoftVelocity Clarion 11.1.0 build 13855 on Windows 10 | The message window shows Hello, World! and the exit code is 0 | Clarion2Java 1.5 |
+
+- **Whitespace rule:** the copy that ran differs from the sample only in whitespace. The difference was reconstructed to the same SHA-256 and has no meaning in Clarion. The [rule](../docs/AGENT_GUIDE.md#files-that-differ-only-in-whitespace) is new and does not relax the need for an official toolchain.
+- **Other pending entries:** the recorded blockers of all 34 pending entries were read again. No other entry was waiting for this reason.

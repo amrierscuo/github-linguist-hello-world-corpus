@@ -60,6 +60,16 @@ The imported baseline has 836 entries with artifacts or drafts, 518 syntax-verif
 
 Read `validation_mode` and `semantic_goal`: a data format may have a parse/render goal rather than print to a console. A container or projectional model is not interchangeable with a textual program. Verification scope and platform matter.
 
+### Files that differ only in whitespace
+
+A run counts only for the exact recorded bytes, with one exception. A run on a copy with a different SHA-256 also counts when all three conditions hold:
+
+1. Only spaces, tabs, line endings or the end of the file differ. Code, strings and comments are the same.
+2. The difference is fully known: applying it to the corpus file gives exactly the SHA-256 of the copy that ran.
+3. That difference has no meaning in the language. Indentation in Python or tabs in a Makefile do not qualify.
+
+The evidence log must record both hashes, the changes, a command that reproduces the second hash and why the difference has no meaning. The example's README must say that the file was not byte-identical. The official toolchain is still required. #119 Clarion is the first entry that uses this rule.
+
 Documentary closure is available only for #750 Verse. The `resolved` counter includes the closure while `semantic_verified` continues to count observed checks. Run `python tools/query_corpus.py --ordinal 750 --json` to read the evidence record.
 
 Extension coverage is separately tracked: the baseline has 1737 artifact-bearing pairs out of 1749 language/extension pairs. A byte-identical alias file is still pending its own check if the extension record says so. Some languages have no extensions and are recognized through filenames or other rules.

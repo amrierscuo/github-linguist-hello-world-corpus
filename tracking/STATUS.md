@@ -3,15 +3,15 @@
 | Coverage | Status |
 | --- | ---: |
 | Canonical entries with artifacts or drafts | 836 / 836 |
-| Entries with syntax verified for the main sample | 804 / 836 |
-| Entries with semantics verified for the main sample | 802 / 836 |
+| Entries with syntax verified for the main sample | 805 / 836 |
+| Entries with semantics verified for the main sample | 803 / 836 |
 | Language and extension pairs with files | 1749 / 1749 |
 | Distinct extensions with primary artifacts | 1489 / 1489 |
 | Pairs still missing an artifact | 0 |
 
 The 836 entries cover programming languages, data, markup and prose. The 1,749 language and extension pairs count shared suffixes separately.
 Extensions are not 836 additional languages, and verifying a language sample does not verify all its variants.
-Only a language's official or reference toolchain counts as verification. The [toolchain audit of 2026-12-18](AUDIT_20261218_OFFICIAL_TOOLCHAINS.md) reopened 57 entries whose only recorded run used an unofficial implementation. A second pass the same day verified 23 samples with their official tools and reopened 10 more. A third pass, run with GitHub Actions, verified 8 more. A fourth pass, on 2026-12-19, uses vendors' free online services and trial desktop tools and has verified 5 so far. A fifth pass, on 2026-12-20, checked the behavior of ActionScript in the Adobe AIR runtime and of Soong in a reduced AOSP tree. A sixth pass the same day verified 2-Dimensional Array and NWScript in the Neverwinter Nights server, Propeller Spin on Parallax's own chip design, simulated, and Rez with Apple's Rez from Xcode. A seventh pass, on 2026-12-21, verified the behavior of Eagle in CadSoft EAGLE 7.7.0. An eighth pass the same day verified Apex in a free Salesforce Developer Edition org. A ninth pass the same day verified Game Maker Language in GameMaker LTS 2026. A tenth pass the same day verified ShaderLab and Unity3D Asset in the Unity Editor.
+Only a language's official or reference toolchain counts as verification. The [toolchain audit of 2026-12-18](AUDIT_20261218_OFFICIAL_TOOLCHAINS.md) reopened 57 entries whose only recorded run used an unofficial implementation. A second pass the same day verified 23 samples with their official tools and reopened 10 more. A third pass, run with GitHub Actions, verified 8 more. A fourth pass, on 2026-12-19, uses vendors' free online services and trial desktop tools and has verified 5 so far. A fifth pass, on 2026-12-20, checked the behavior of ActionScript in the Adobe AIR runtime and of Soong in a reduced AOSP tree. A sixth pass the same day verified 2-Dimensional Array and NWScript in the Neverwinter Nights server, Propeller Spin on Parallax's own chip design, simulated, and Rez with Apple's Rez from Xcode. A seventh pass, on 2026-12-21, verified the behavior of Eagle in CadSoft EAGLE 7.7.0. An eighth pass the same day verified Apex in a free Salesforce Developer Edition org. A ninth pass the same day verified Game Maker Language in GameMaker LTS 2026. A tenth pass the same day verified ShaderLab and Unity3D Asset in the Unity Editor. An eleventh pass, on 2026-12-22, verified Clarion from a contributor's run in SoftVelocity Clarion 11.1.
 
 [Verse](../examples/%23750%20Verse/README.md) was previously closed by documentary evidence and now has a direct UEFN and Fortnite run. The [progress tracker](progress.json) records the current resolved total.
 
@@ -39,7 +39,7 @@ New aliases are byte-identical copies of the corresponding sources. Other varian
 Formats that require native generation retain a documented blocker instead of an empty file or fabricated binary.
 Verification flags stay false until a real parser, compiler or consumer passes a recorded check.
 
-The READMEs list the commands. Toolchains, build outputs and caches stay outside the corpus. Logs preserve actual outputs, exit codes, timestamps and hashes; local path prefixes are normalized where noted. Clarion #119, Jai #330 and Stata #683 are pending: their only recorded runs used unofficial implementations (Clarion2Java 1.5, Jacket 0.46.1 and OpenStat 0.1.0), which since 2026-12-17 are kept as reference evidence and not counted.
+The READMEs list the commands. Toolchains, build outputs and caches stay outside the corpus. Logs preserve actual outputs, exit codes, timestamps and hashes; local path prefixes are normalized where noted. Jai #330 and Stata #683 are pending: their only recorded runs used unofficial implementations (Jacket 0.46.1 and OpenStat 0.1.0), which since 2026-12-17 are kept as reference evidence and not counted.
 Text-mode capture may normalize CRLF to LF. Changes to verified sources require a new check.
 
 The original YAML reference retains SHA-256 `183243e30496ba53f5f8743b0e39c9f0e0bccc5a32639f7b541cc2285db0e043`.

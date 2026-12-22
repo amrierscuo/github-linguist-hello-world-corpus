@@ -1,0 +1,74 @@
+{
+  "schema_version": 1,
+  "ordinal": 119,
+  "language": "Clarion",
+  "timestamp_utc": "2026-12-22T03:31:37Z",
+  "platform": "Windows 10",
+  "scope": "Main sample hello.clw, built and run by a contributor from a copy that differs only in whitespace.",
+  "toolchain": "SoftVelocity Clarion 11.1.0 build 13855 on Windows 10 (official), run by a contributor",
+  "source": {
+    "contributor": "Bruce511",
+    "comment": "https://github.com/amrierscuo/github-linguist-hello-world-corpus/issues/1#issuecomment-7935926250",
+    "attachment": "https://github.com/user-attachments/files/36691937/HelloClarion.zip",
+    "attachment_sha256": "c1d8bd7cd91f3a0fe47f400de9237adaa6c5ae00ae57b26703bb11fdedcfdff7"
+  },
+  "procedure": "The contributor built and ran the program on their own computer and posted the hash, exit code, date, operating system and an archive. Here the archive was only inspected; the executable was not run. The timestamp is the build time stored in hello.exe.",
+  "whitespace_difference": {
+    "corpus_sha256": "6213c4c543483a42642fb41cf3c08bb16177b046bad0bd9e8fa66f1d0e7cc133",
+    "built_sha256": "edcacdd5039c076f77a38b1549fd593c2d2f293f54d6a6d37a8aa3fb039c911a",
+    "changes": [
+      "one leading space instead of two before PROGRAM",
+      "CRLF line endings instead of LF",
+      "no newline at the end of the file"
+    ],
+    "reproduce": "python -c \"import hashlib;b=open('hello.clw','rb').read();print(hashlib.sha256(b[1:].rstrip(b'\\n').replace(b'\\n',b'\\r\\n')).hexdigest())\"",
+    "why_it_has_no_meaning": "Clarion reserves column one for labels. PROGRAM stays indented in both files, so no word becomes a label. Line endings and the final newline are not part of the program, and the strings are identical."
+  },
+  "cases": [
+    {
+      "extension": ".clw",
+      "folder": ".",
+      "files": [
+        "hello.clw"
+      ],
+      "sha256": {
+        "hello.clw": "6213c4c543483a42642fb41cf3c08bb16177b046bad0bd9e8fa66f1d0e7cc133"
+      },
+      "commands": [
+        "Build hello.clw in the Clarion 11.1 IDE",
+        "start /wait hello.exe, click OK, then echo %errorlevel%"
+      ],
+      "log": [
+        "About Clarion (about.png): Version 11.1.0, Build 13855, EE",
+        "Message window (Greeting.png): title Greeting, text Hello, World!, button OK",
+        "exit code: 0"
+      ],
+      "expected": "A Windows dialog with title Greeting, text Hello, World!, and an OK button; closing the dialog should end the program.",
+      "result": "verified"
+    }
+  ],
+  "attachment_files": {
+    "about.png": "6ea378f048bba243b2f39f1b38c6d65dd83ab2360a93e4889f39c2a9b4af519f",
+    "Greeting.png": "753b1858c8a4a0671be8b52e719badb8a903cbe598f2b390a28ad482a3972006",
+    "hello.exe": "4e26528fb98b45e22f11128d56327fa5d065e2bbae0cbcb697be41eef9f83a42"
+  },
+  "executable_inspection": [
+    "32-bit Windows GUI program",
+    "contains the strings Greeting and Hello, World!",
+    "imports Cla$MessageBox and other functions from ClaRUN.dll, the Clarion runtime"
+  ],
+  "supporting_run": {
+    "contributor": "PaulAttryde",
+    "post": "https://clarionhub.com/t/could-someone-run-a-6-line-hello-world-in-clarion-for-me/9574/2",
+    "toolchain": "Clarion 6.0.915, as stated by the contributor",
+    "screenshot_sha256": "cae968d8aef1686dab8fa7b085701f035c18bdb0904da97a1fc31086e0555b99",
+    "result": "The screenshot shows the Clarion 6.0 IDE, the sample's code and the Greeting window. No hash or exit code was given, so it supports the result but is not the basis of the verification."
+  },
+  "limits": [
+    "The build output text was not provided; the built executable stands in for it.",
+    "The byte-identical file with LF line endings was not built."
+  ],
+  "syntax_verified": true,
+  "semantic_verified": true,
+  "notes": "The attached files are linked and hashed, not copied into the repository."
+}

@@ -18,3 +18,7 @@ Full commands, timestamps, hashes, limitations and discarded attempts are in the
 ## Update on December 17, 2026
 
 This run is no longer counted as syntax verification. The corpus now counts only a language's official or reference toolchain, and Clarion2Java is an independent third-party implementation. #119 Clarion is pending for both syntax and behavior; the evidence record is kept as reference. The corpus has 831 main samples with verified syntax and 830 with verified behavior.
+
+## Update on December 22, 2026
+
+#119 Clarion is now verified for syntax and behavior from a contributor's run in SoftVelocity Clarion 11.1. See the [new record](../examples/%23119%20Clarion/verification/native_20261222_softvelocity_11_1.json).

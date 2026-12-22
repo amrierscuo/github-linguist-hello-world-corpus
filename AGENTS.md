@@ -22,7 +22,7 @@ The canonical `reference/languages.yml` SHA-256 is `183243e30496ba53f5f8743b0e39
 
 ## Record real verification
 
-Read the chosen example's README and sources before editing. Use its native toolchain or documented validator. Record actual commands, versions, platform, timestamps, exit codes, outputs and SHA-256 values for the exact files checked. Keep unresolved blockers explicit. Never turn file existence, an extension, a copied variant or GitHub recognition into a syntax or semantic success.
+Read the chosen example's README and sources before editing. Use its native toolchain or documented validator. Record actual commands, versions, platform, timestamps, exit codes, outputs and SHA-256 values for the exact files checked. A copy that differs only in meaningless whitespace can count under the [whitespace rule](docs/AGENT_GUIDE.md#files-that-differ-only-in-whitespace). Keep unresolved blockers explicit. Never turn file existence, an extension, a copied variant or GitHub recognition into a syntax or semantic success.
 
 If a verified file changes, rerun its relevant validator and update its evidence and hashes. Update the language tracker and the affected extension records consistently; preserve existing evidence until a replacement is recorded. The integrity audits check recorded evidence and hashes, but do not compile or execute the examples.
 
