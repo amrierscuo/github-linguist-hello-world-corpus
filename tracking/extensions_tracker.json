@@ -32569,25 +32569,25 @@
       ],
       "creation_status": "existing",
       "artifact_created": true,
-      "syntax_verified": false,
-      "semantic_verified": false,
-      "verification_log": "examples/#593 RPGLE/verification/native_20261119_wave800_main.json",
-      "verified_artifact_sha256": {},
+      "syntax_verified": true,
+      "semantic_verified": true,
+      "verification_log": "examples/#593 RPGLE/verification/native_20261222_ibm_i_7_5.json",
+      "verified_artifact_sha256": {
+        "examples/#593 RPGLE/hello.rpgle": "918276726ec8fb90efb489368cc41a53df4b44e354a0608cb8d606c635d56ef1"
+      },
       "based_on": null,
       "documentation": "examples/#593 RPGLE/README.md",
       "supporting_files": [],
-      "validation_command": "CRTBNDRPG PGM(TEST/HELLO) SRCSTMF(hello.rpgle)\nCALL PGM(TEST/HELLO)",
-      "expected_result": "messaggio DSPLY Hello, World!.",
+      "validation_command": "CRTBNDRPG PGM(MYLIB/HELLO) SRCSTMF('hello.rpgle') TGTCCSID(37)\nCALL PGM(MYLIB/HELLO)",
+      "expected_result": "The compiler reports severity 00 and the job log shows DSPLY  Hello, World!.",
       "sources": [
         {
           "title": "IBM RPG free form",
           "url": "https://www.ibm.com/docs/en/i/7.5.0?topic=specifications-fully-free-form-statements"
         }
       ],
-      "blockers": [
-        "The IBM i ILE RPG compiler not run. Only an unofficial JaRIKo 1.5.0 run is recorded; it is reference evidence, not verification."
-      ],
-      "notes": "Pending: only an unofficial JaRIKo 1.5.0 run is recorded; it is reference evidence, not verification."
+      "blockers": [],
+      "notes": "Verified with IBM ILE RPG V7R5M0 on IBM i 7.5 on 2026-12-22."
     },
     {
       "language_ordinal": 593,

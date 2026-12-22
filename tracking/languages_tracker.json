@@ -34627,19 +34627,21 @@
         "ace_mode": "text"
       },
       "example": {
-        "semantic_goal": "Compilare RPGLE free-format e visualizzare il saluto con DSPLY.",
+        "semantic_goal": "Compile an RPGLE program and show the greeting with DSPLY.",
         "validation_mode": "ibmi_compile_and_display",
-        "toolchain": "The IBM i ILE RPG compiler (official toolchain, not yet run); JaRIKo 1.5.0 was run as an unofficial reference only",
+        "toolchain": "IBM ILE RPG 5770WDS V7R5M0 on IBM i 7.5, PUB400.COM (official)",
         "files": [
           "examples/#593 RPGLE/hello.rpgle",
           "examples/#593 RPGLE/variants/sqlrpgle-34018e4d/hello.sqlrpgle",
           "examples/#593 RPGLE/variants/sqlrpgle-34018e4d/README.md",
           "examples/#593 RPGLE/verification/native_20261119_wave800_prior_attempt.json",
-          "examples/#593 RPGLE/verification/native_20261119_wave800_main.json"
+          "examples/#593 RPGLE/verification/native_20261119_wave800_main.json",
+          "examples/#593 RPGLE/verification/native_20261222_ibm_i_7_5.json",
+          "examples/#593 RPGLE/verification/native_20261222_ibm_i_7_5.png"
         ],
-        "build_command": null,
-        "run_or_check_command": "Check the unchanged sample with the IBM i ILE RPG compiler and confirm the expected result.",
-        "expected_result": "messaggio DSPLY Hello, World!.",
+        "build_command": "CRTBNDRPG PGM(MYLIB/HELLO) SRCSTMF('hello.rpgle') TGTCCSID(37)",
+        "run_or_check_command": "CALL PGM(MYLIB/HELLO)",
+        "expected_result": "The compiler reports severity 00 and the job log shows DSPLY  Hello, World!.",
         "sources": [
           {
             "title": "IBM RPG free form",
@@ -34651,16 +34653,14 @@
         "implementation_status": "created",
         "existence_verified": true,
         "artifact_created": true,
-        "syntax_verified": false,
-        "semantic_verified": false,
-        "verification_status": "blocked",
-        "verification_platform": "Linux-6.6.87.2-microsoft-standard-WSL2-x86_64-with-glibc2.39",
-        "verification_timestamp_utc": "2026-11-19T17:39:20.854576+00:00",
-        "verification_log": "examples/#593 RPGLE/verification/native_20261119_wave800_main.json",
-        "blockers": [
-          "The IBM i ILE RPG compiler not run. The recorded JaRIKo 1.5.0 run used an independent, unofficial implementation and is kept as reference evidence only."
-        ],
-        "notes": "Reopened as pending on 2026-12-18 by the toolchain audit. Corpus policy counts only a language's official or reference toolchain as verification. The JaRIKo 1.5.0 run stays in the evidence log as reference but is not counted. The IBM i ILE RPG compiler remains untested.",
+        "syntax_verified": true,
+        "semantic_verified": true,
+        "verification_status": "verified",
+        "verification_platform": "IBM i 7.5",
+        "verification_timestamp_utc": "2026-12-22T16:11:53Z",
+        "verification_log": "examples/#593 RPGLE/verification/native_20261222_ibm_i_7_5.json",
+        "blockers": [],
+        "notes": "Verified on 2026-12-22 with IBM ILE RPG V7R5M0 on the public server PUB400.COM. TGTCCSID(37) makes the exclamation mark display correctly in a CCSID 37 session. The JaRIKo 1.5.0 run stays as unofficial reference. The .sqlrpgle variant is still pending.",
         "verified_artifact_sha256": {
           "examples/#593 RPGLE/hello.rpgle": "918276726ec8fb90efb489368cc41a53df4b44e354a0608cb8d606c635d56ef1"
         }

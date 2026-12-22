@@ -2,7 +2,23 @@
 
 ## Verification status
 
-Syntax and behavior: **pending**. The IBM i ILE RPG compiler, the official toolchain, has not run this sample. Since 2026-12-17 the corpus counts only a language's official or reference toolchain as verification. The JaRIKo 1.5.0 run recorded below used an independent, unofficial implementation, so it is kept as reference evidence and is not counted (reopened on 2026-12-18).
+Syntax and behavior: **verified** on 2026-12-22 with IBM ILE RPG V7R5M0 (5770WDS) on IBM i 7.5. The run used [PUB400.COM](https://pub400.com/), a public IBM i server with free accounts. The unchanged sample compiles with severity 00 and the job log shows `DSPLY  Hello, World!`.
+
+![Compile and run in Command Entry](verification/native_20261222_ibm_i_7_5.png)
+
+To repeat the check, copy `hello.rpgle` to the server and run these commands in a 5250 session, with your own library and path:
+
+```text
+CALL QCMD
+CRTBNDRPG PGM(MYLIB/HELLO) SRCSTMF('/home/USER/hello.rpgle') TGTCCSID(37)
+CALL PGM(MYLIB/HELLO)
+```
+
+Then press F10 to include detailed messages. `DSPLY` writes to the job log, so the greeting may not stay on the screen by itself.
+
+`TGTCCSID` must match the character set of your session. A first run without it was compiled for CCSID 500 and showed `Hello, World|` in a CCSID 37 session, because the two sets use the same code for `!` and `|`. The source was not changed.
+
+[Compiler version, commands, both runs and SHA-256](verification/native_20261222_ibm_i_7_5.json).
 
 ## Reference run on November 19, 2026 (unofficial, not counted)
 
@@ -17,7 +33,7 @@ Run `java -cp <JaRIKo dependencies> RunRpg.java <source directory>`.
 <details>
 <summary>Earlier instructions and evidence</summary>
 
-Fill in RPGLE free-format and view your greeting with DSPLY.
+Compile an RPGLE program and show the greeting with DSPLY.
 
 Canonical type `programming`, language_id `609977990`.
 
@@ -34,8 +50,6 @@ Expected result: DSPLY Hello, World! message.
 
 Bookcase and path names must be adapted to a IBM test.
 
-Stato iniziale: creato; sintassi e semantica in attesa. IBM i e ILE RPG compiler non disponibili.
-
 Sources:
 
 - [IBM RPG free form](https://www.ibm.com/docs/en/i/7.5.0?topic=specifications-fully-free-form-statements)
@@ -46,7 +60,7 @@ Verification of the main sample and each variant is recorded separately.
 
 | Extension | File / status |
 | --- | --- |
-| `.rpgle` | [hello.rpgle](hello.rpgle) created; verification pending (unofficial reference run only) |
+| `.rpgle` | [hello.rpgle](hello.rpgle) verified with IBM ILE RPG on IBM i 7.5 |
 | `.sqlrpgle` | [hello.sqlrpgle](variants/sqlrpgle-34018e4d/hello.sqlrpgle) created; verification pending |
 
 </details>

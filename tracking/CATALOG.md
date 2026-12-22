@@ -596,7 +596,7 @@ This table reports the main sample's status. Variant states are tracked separate
 | #590 | [RON](../examples/%23590%20RON/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
 | #591 | [ROS Interface](../examples/%23591%20ROS%20Interface/README.md) | Yes | Yes | Yes | 3/3 | Evidence recorded |
 | #592 | [RPC](../examples/%23592%20RPC/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
-| #593 | [RPGLE](../examples/%23593%20RPGLE/README.md) | Yes | Pending | Pending | 2/2 | The IBM i ILE RPG compiler not run; unofficial JaRIKo 1.5.0 run kept as reference only. |
+| #593 | [RPGLE](../examples/%23593%20RPGLE/README.md) | Yes | Yes | Yes | 2/2 | Evidence recorded |
 | #594 | [RPM Spec](../examples/%23594%20RPM%20Spec/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
 | #595 | [RUNOFF](../examples/%23595%20RUNOFF/README.md) | Yes | Yes | Yes | 2/2 | Evidence recorded |
 | #596 | [Racket](../examples/%23596%20Racket/README.md) | Yes | Yes | Yes | 4/4 | Evidence recorded |

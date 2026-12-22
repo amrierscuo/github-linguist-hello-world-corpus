@@ -1,0 +1,64 @@
+{
+  "schema_version": 1,
+  "ordinal": 593,
+  "language": "RPGLE",
+  "timestamp_utc": "2026-12-22T16:11:53Z",
+  "platform": "IBM i 7.5",
+  "scope": "Main sample hello.rpgle, unchanged, compiled and run on IBM i.",
+  "toolchain": "IBM ILE RPG 5770WDS V7R5M0 on IBM i 7.5, PUB400.COM (official)",
+  "toolchain_detail": {
+    "product": "5770WDS V7R5M0, IBM ILE RPG",
+    "system": "IBM i 7.5 on PUB400.COM, a public server",
+    "account": "free user profile"
+  },
+  "procedure": "The file was copied to the server over SSH and hashed there. A first compile ran over SSH. The account holder then compiled the same file again with TGTCCSID(37) in a 5250 session and ran the program. The timestamp is the creation time of that program. The user name is omitted and the library is written as MYLIB.",
+  "cases": [
+    {
+      "extension": ".rpgle",
+      "folder": ".",
+      "files": [
+        "hello.rpgle"
+      ],
+      "sha256": {
+        "hello.rpgle": "918276726ec8fb90efb489368cc41a53df4b44e354a0608cb8d606c635d56ef1"
+      },
+      "commands": [
+        "CRTBNDRPG PGM(MYLIB/HELLO) SRCSTMF('hello.rpgle') TGTCCSID(37)",
+        "CALL PGM(MYLIB/HELLO)"
+      ],
+      "log": [
+        "SHA2-256(hello.rpgle)= 918276726ec8fb90efb489368cc41a53df4b44e354a0608cb8d606c635d56ef1",
+        "Program HELLO placed in library MYLIB. 00 highest severity. Created on 26-12-22 at 16:11:53.",
+        "> CALL PGM(MYLIB/HELLO)",
+        "DSPLY  Hello, World!"
+      ],
+      "expected": "The compiler reports severity 00 and the job log shows DSPLY  Hello, World!.",
+      "result": "verified"
+    }
+  ],
+  "earlier_run": {
+    "command": "CRTBNDRPG PGM(MYLIB/HELLO) SRCSTMF('hello.rpgle')",
+    "listing": [
+      "5770WDS V7R5M0  220415 RN        IBM ILE RPG",
+      "Source CCSID: 819",
+      "Target CCSID: *SRC (500)",
+      "Message totals: Information 0, Warning 0, Error 0, Severe Error 0",
+      "Program HELLO placed in library MYLIB. 00 highest severity. Created on 26-12-22 at 16:05:07."
+    ],
+    "output": "DSPLY  Hello, World|",
+    "explanation": "The compiler stored the text in CCSID 500, where the exclamation mark is X'4F'. In CCSID 37, X'4F' is the vertical bar. Compiling the same source for CCSID 37 fixed the display. The source was not changed."
+  },
+  "screenshot": {
+    "file": "native_20261222_ibm_i_7_5.png",
+    "sha256": "3017ec3ae0b6bbe1729d96166bfd707a9684d025c2bf1ff448bd11e6d0e34197",
+    "note": "Three parts of one Command Entry screen, joined. The library name is replaced with MYLIB."
+  },
+  "limits": [
+    "The file was hashed on the server before the first compile, not again before the second.",
+    "No control with a different text was run.",
+    "The .sqlrpgle variant was not compiled."
+  ],
+  "syntax_verified": true,
+  "semantic_verified": true,
+  "notes": "DSPLY writes to the job log. In an interactive session the message can disappear at once, so read it with F10 in Command Entry or with DSPJOBLOG."
+}
