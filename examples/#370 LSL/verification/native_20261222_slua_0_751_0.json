@@ -1,0 +1,67 @@
+{
+  "schema_version": 1,
+  "ordinal": 370,
+  "language": "LSL",
+  "timestamp_utc": "2026-12-22T19:31:12Z",
+  "platform": "Windows 11 x64",
+  "scope": "Main sample hello.lsl, unchanged, compiled and run outside Second Life.",
+  "toolchain": "Linden Lab SLua 0.751.0 for Windows, with its built-in LSL compiler (official)",
+  "toolchain_detail": {
+    "publisher": "Linden Lab, GitHub organization secondlife",
+    "repository": "https://github.com/secondlife/slua",
+    "release": "v0.751.0",
+    "commit": "4dcf1edddc97901f5abc67683461d96fca81eced",
+    "archive": "slua-v0.751.0-windows.zip",
+    "archive_sha256": "a10df0b81f5289a622992cb3cb1922ed78c3498d7ec57809a1799855a525baba",
+    "slua_exe_sha256": "eb34003aac227ab7bb9ab289b4f30114646742bd6b85f4d25290d47d02867f4f",
+    "slua_compile_exe_sha256": "f2b2f4135dbc013baf69e8cc063aeef7b1dd60866b5900ae7bf0aaaaeec7914f",
+    "account": "none needed"
+  },
+  "cases": [
+    {
+      "extension": ".lsl",
+      "folder": ".",
+      "files": [
+        "hello.lsl"
+      ],
+      "sha256": {
+        "hello.lsl": "28efa102dea0f125f0722c1d15b4b5ade5f749c167ec974684d96ba2193160e3"
+      },
+      "commands": [
+        "slua-compile --text hello.lsl",
+        "slua --lsl hello.lsl"
+      ],
+      "exit_codes": [
+        0,
+        0
+      ],
+      "stdout": "Hello, World!\r\n",
+      "log": [
+        "slua-compile lists the bytecode of _e0/state_entry, with a call to ll.OwnerSay",
+        "slua --lsl hello.lsl",
+        "Hello, World!"
+      ],
+      "expected": "Exit code 0 and Hello, World! on standard output.",
+      "result": "verified"
+    }
+  ],
+  "negative_control": {
+    "change": "In a temporary copy, the variable audience was misspelled as audienc in the llOwnerSay call.",
+    "command": "slua --lsl broken.lsl",
+    "exit_code": 1,
+    "output": "Parse Errors:\nLine 6: `audienc' is undeclared."
+  },
+  "screenshot": {
+    "file": "native_20261222_slua_0_751_0.png",
+    "sha256": "be04cac89a5fe005d8e2d7d2536013e386d3cc761a695337039232956f9e6388",
+    "note": "Console window with the hash of the sample, its source, the run and the exit code."
+  },
+  "limits": [
+    "The script did not run inside Second Life, so the owner's chat was not checked.",
+    "In this command-line build llOwnerSay is a simple version that writes its text to standard output.",
+    "The .lslp variant was not run."
+  ],
+  "syntax_verified": true,
+  "semantic_verified": true,
+  "notes": "The program runs the default state_entry event after loading an .lsl file. The source of that behavior is CLI/src/Repl.cpp in the repository."
+}

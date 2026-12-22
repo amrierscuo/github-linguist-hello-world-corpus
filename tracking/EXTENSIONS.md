@@ -733,7 +733,7 @@ Copied aliases do not automatically inherit the original file's checks. Drafts a
 | #367 | [LLVM](../examples/%23367%20LLVM/README.md) | `.ll` | [hello.ll](../examples/%23367%20LLVM/hello.ll) | Yes | Yes | existing; Evidence recorded |
 | #368 | [LLVM TableGen](../examples/%23368%20LLVM%20TableGen/README.md) | `.td` | [hello.td](../examples/%23368%20LLVM%20TableGen/hello.td) | Yes | Yes | existing; Evidence recorded |
 | #369 | [LOLCODE](../examples/%23369%20LOLCODE/README.md) | `.lol` | [hello.lol](../examples/%23369%20LOLCODE/hello.lol) | Yes | Yes | existing; Evidence recorded |
-| #370 | [LSL](../examples/%23370%20LSL/README.md) | `.lsl` | [hello.lsl](../examples/%23370%20LSL/hello.lsl) | Pending | Pending | existing; Second Life not run; unofficial Lummao 0.5.2 run kept as reference only. |
+| #370 | [LSL](../examples/%23370%20LSL/README.md) | `.lsl` | [hello.lsl](../examples/%23370%20LSL/hello.lsl) | Yes | Yes | existing; Evidence recorded |
 | #370 | [LSL](../examples/%23370%20LSL/README.md) | `.lslp` | [hello.lslp](../examples/%23370%20LSL/variants/lslp-5b201320/hello.lslp) | Pending | Pending | alias; This variant has not been checked again with the original parser, compiler or runtime; the main source's verification does not carry over. |
 | #371 | [LTspice Symbol](../examples/%23371%20LTspice%20Symbol/README.md) | `.asy` | [hello.asy](../examples/%23371%20LTspice%20Symbol/hello.asy) | Yes | Yes | existing; Evidence recorded |
 | #372 | [LabVIEW](../examples/%23372%20LabVIEW/README.md) | `.lvproj` | [Hello.lvproj](../examples/%23372%20LabVIEW/Hello.lvproj) | Yes | Yes | native; Evidence recorded |

@@ -373,7 +373,7 @@ This table reports the main sample's status. Variant states are tracked separate
 | #367 | [LLVM](../examples/%23367%20LLVM/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
 | #368 | [LLVM TableGen](../examples/%23368%20LLVM%20TableGen/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
 | #369 | [LOLCODE](../examples/%23369%20LOLCODE/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
-| #370 | [LSL](../examples/%23370%20LSL/README.md) | Yes | Pending | Pending | 2/2 | Second Life not run; unofficial Lummao 0.5.2 run kept as reference only. |
+| #370 | [LSL](../examples/%23370%20LSL/README.md) | Yes | Yes | Yes | 2/2 | Evidence recorded |
 | #371 | [LTspice Symbol](../examples/%23371%20LTspice%20Symbol/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
 | #372 | [LabVIEW](../examples/%23372%20LabVIEW/README.md) | Yes | Yes | Yes | 3/3 | Evidence recorded |
 | #373 | [Lambdapi](../examples/%23373%20Lambdapi/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |

@@ -21728,38 +21728,39 @@
         "ace_mode": "lsl"
       },
       "example": {
-        "semantic_goal": "Al ricevimento di state_entry, comunicare Hello, World! al proprietario tramite LSL.",
-        "validation_mode": "native_linden_lsl_event_execution",
-        "toolchain": "Second Life (official toolchain, not yet run); Lummao 0.5.2 was run as an unofficial reference only",
+        "semantic_goal": "On the state_entry event, say Hello, World! to the owner with llOwnerSay.",
+        "validation_mode": "linden_lab_slua_lsl_execution",
+        "toolchain": "Linden Lab SLua 0.751.0 for Windows, with its built-in LSL compiler (official)",
         "files": [
           "examples/#370 LSL/README.md",
           "examples/#370 LSL/hello.lsl",
           "examples/#370 LSL/variants/lslp-5b201320/hello.lslp",
           "examples/#370 LSL/variants/lslp-5b201320/README.md",
-          "examples/#370 LSL/verification/native_20261118_main.json"
+          "examples/#370 LSL/verification/native_20261118_main.json",
+          "examples/#370 LSL/verification/native_20261222_slua_0_751_0.json",
+          "examples/#370 LSL/verification/native_20261222_slua_0_751_0.png"
         ],
-        "build_command": null,
-        "run_or_check_command": "Check the unchanged sample with Second Life and confirm the expected result.",
-        "expected_result": "Chat del proprietario contiene Hello, World!.",
+        "build_command": "slua-compile --text hello.lsl",
+        "run_or_check_command": "slua --lsl hello.lsl",
+        "expected_result": "slua exits with code 0 and prints Hello, World!.",
         "sources": [
           "https://wiki.secondlife.com/wiki/LSL_Portal",
-          "https://wiki.secondlife.com/wiki/LlOwnerSay"
+          "https://wiki.secondlife.com/wiki/LlOwnerSay",
+          "https://github.com/secondlife/slua"
         ]
       },
       "tracking": {
         "implementation_status": "created",
         "existence_verified": true,
         "artifact_created": true,
-        "syntax_verified": false,
-        "semantic_verified": false,
-        "verification_status": "blocked",
-        "verification_platform": "Linux-6.6.87.2-microsoft-standard-WSL2-x86_64-with-glibc2.39",
-        "verification_timestamp_utc": "2026-11-18T16:16:18.782312+00:00",
-        "verification_log": "examples/#370 LSL/verification/native_20261118_main.json",
-        "blockers": [
-          "Second Life not run. The recorded Lummao 0.5.2 run used an independent, unofficial implementation and is kept as reference evidence only."
-        ],
-        "notes": "Reopened as pending on 2026-12-18 by the toolchain audit. Corpus policy counts only a language's official or reference toolchain as verification. The Lummao 0.5.2 run stays in the evidence log as reference but is not counted. Second Life remains untested.",
+        "syntax_verified": true,
+        "semantic_verified": true,
+        "verification_status": "verified",
+        "verification_platform": "Windows 11 x64",
+        "verification_timestamp_utc": "2026-12-22T19:31:12Z",
+        "verification_log": "examples/#370 LSL/verification/native_20261222_slua_0_751_0.json",
+        "blockers": [],
+        "notes": "Verified on 2026-12-22 with SLua 0.751.0, published by Linden Lab, outside Second Life. In the command-line program llOwnerSay writes to standard output. The Lummao 0.5.2 run stays as unofficial reference. The .lslp variant is still pending.",
         "verified_artifact_sha256": {
           "examples/#370 LSL/hello.lsl": "28efa102dea0f125f0722c1d15b4b5ade5f749c167ec974684d96ba2193160e3"
         }

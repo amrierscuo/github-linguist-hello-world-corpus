@@ -21016,23 +21016,24 @@
       ],
       "creation_status": "existing",
       "artifact_created": true,
-      "syntax_verified": false,
-      "semantic_verified": false,
-      "verification_log": "examples/#370 LSL/verification/native_20261118_main.json",
-      "verified_artifact_sha256": {},
+      "syntax_verified": true,
+      "semantic_verified": true,
+      "verification_log": "examples/#370 LSL/verification/native_20261222_slua_0_751_0.json",
+      "verified_artifact_sha256": {
+        "examples/#370 LSL/hello.lsl": "28efa102dea0f125f0722c1d15b4b5ade5f749c167ec974684d96ba2193160e3"
+      },
       "based_on": null,
       "documentation": "examples/#370 LSL/README.md",
       "supporting_files": [],
-      "validation_command": "Caricare hello.lsl come script di un oggetto e avviare state_entry.",
-      "expected_result": "Chat del proprietario contiene Hello, World!.",
+      "validation_command": "slua --lsl hello.lsl",
+      "expected_result": "slua exits with code 0 and prints Hello, World!.",
       "sources": [
         "https://wiki.secondlife.com/wiki/LSL_Portal",
-        "https://wiki.secondlife.com/wiki/LlOwnerSay"
+        "https://wiki.secondlife.com/wiki/LlOwnerSay",
+        "https://github.com/secondlife/slua"
       ],
-      "blockers": [
-        "Second Life not run. Only an unofficial Lummao 0.5.2 run is recorded; it is reference evidence, not verification."
-      ],
-      "notes": "Pending: only an unofficial Lummao 0.5.2 run is recorded; it is reference evidence, not verification."
+      "blockers": [],
+      "notes": "Verified with Linden Lab SLua 0.751.0 on 2026-12-22."
     },
     {
       "language_ordinal": 370,

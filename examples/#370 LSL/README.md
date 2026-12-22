@@ -2,7 +2,19 @@
 
 ## Verification status
 
-Syntax and behavior: **pending**. Second Life, the official toolchain, has not run this sample. Since 2026-12-17 the corpus counts only a language's official or reference toolchain as verification. The Lummao 0.5.2 run recorded below used an independent, unofficial implementation, so it is kept as reference evidence and is not counted (reopened on 2026-12-18).
+Syntax and behavior: **verified** on 2026-12-22 with [SLua](https://github.com/secondlife/slua) 0.751.0, the script compiler and runtime that Linden Lab publishes for Second Life. It includes Linden Lab's LSL compiler. The unchanged sample compiles, its `state_entry` event runs and the output is exactly `Hello, World!`. A copy with a misspelled variable is rejected.
+
+![Source, run and exit code in a console](verification/native_20261222_slua_0_751_0.png)
+
+To repeat the check, download the [0.751.0 release](https://github.com/secondlife/slua/releases/tag/v0.751.0) for your system and run:
+
+```text
+slua --lsl hello.lsl
+```
+
+No Second Life account is needed. This run did not take place inside Second Life: in the command-line program, `llOwnerSay` writes to standard output instead of the owner's chat.
+
+[Version, commands, output, control and SHA-256](verification/native_20261222_slua_0_751_0.json).
 
 ## Reference run on November 18, 2026 (unofficial, not counted)
 
@@ -54,7 +66,7 @@ Verification of the main sample and each variant is recorded separately.
 
 | Extension | File / status |
 | --- | --- |
-| `.lsl` | [hello.lsl](hello.lsl) created; verification pending (unofficial reference run only) |
+| `.lsl` | [hello.lsl](hello.lsl) verified with Linden Lab SLua 0.751.0 |
 | `.lslp` | [hello.lslp](variants/lslp-5b201320/hello.lslp) created; verification pending |
 
 </details>
