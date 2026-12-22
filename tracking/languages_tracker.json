@@ -37359,36 +37359,36 @@
       "example": {
         "semantic_goal": "Eseguire SQF e scrivere Hello, World! nel log.",
         "validation_mode": "native_sqf_run",
-        "toolchain": "Arma 3 (official toolchain, not yet run); SQF-VM 2.0.0 was run as an unofficial reference only",
+        "toolchain": "PoseidonEvaluator from Bohemia Interactive's Arma: Cold War Assault source (commit ffc6183, 2026-08-18) on a GitHub-hosted Ubuntu 24.04 runner",
         "files": [
           "examples/#635 SQF/README.md",
           "examples/#635 SQF/hello.sqf",
           "examples/#635 SQF/variants/hqf-981d9d8f/hello.hqf",
           "examples/#635 SQF/variants/hqf-981d9d8f/main.sqf",
           "examples/#635 SQF/variants/hqf-981d9d8f/README.md",
-          "examples/#635 SQF/verification/native_20261118_main.json"
+          "examples/#635 SQF/verification/native_20261118_main.json",
+          "examples/#635 SQF/verification/native_20261222_poseidon.json"
         ],
         "build_command": null,
-        "run_or_check_command": "Check the unchanged sample with Arma 3 and confirm the expected result.",
-        "expected_result": "Hello, World! nel log SQF.",
+        "run_or_check_command": "PoseidonEvaluator hello.sqf",
+        "expected_result": "The log shows Hello, World!; PoseidonEvaluator prints [LOG] Hello, World! and a newline, exit 0.",
         "sources": [
-          "https://community.bohemia.net/wiki/diag_log"
+          "https://community.bohemia.net/wiki/diag_log",
+          "https://github.com/BohemiaInteractive/CWR"
         ]
       },
       "tracking": {
         "implementation_status": "created",
         "existence_verified": true,
         "artifact_created": true,
-        "syntax_verified": false,
-        "semantic_verified": false,
-        "verification_status": "blocked",
-        "verification_platform": "Linux-6.6.87.2-microsoft-standard-WSL2-x86_64-with-glibc2.39",
-        "verification_timestamp_utc": "2026-11-18T16:11:01.318259+00:00",
-        "verification_log": "examples/#635 SQF/verification/native_20261118_main.json",
-        "blockers": [
-          "Arma 3 not run. The recorded SQF-VM 2.0.0 run used an independent, unofficial implementation and is kept as reference evidence only."
-        ],
-        "notes": "Reopened as pending on 2026-12-18 by the toolchain audit. Corpus policy counts only a language's official or reference toolchain as verification. The SQF-VM 2.0.0 run stays in the evidence log as reference but is not counted. Arma 3 remains untested.",
+        "syntax_verified": true,
+        "semantic_verified": true,
+        "verification_status": "verified",
+        "verification_platform": "GitHub-hosted runner ubuntu-24.04 (image 20261129.29.1), Ubuntu 24.04.5 LTS x86_64, Steam Runtime 4 SDK container",
+        "verification_timestamp_utc": "2026-12-22T22:07:20Z",
+        "verification_log": "examples/#635 SQF/verification/native_20261222_poseidon.json",
+        "blockers": [],
+        "notes": "Verified on 2026-12-22 with PoseidonEvaluator from Bohemia Interactive's Arma: Cold War Assault source: the unchanged hello.sqf printed [LOG] Hello, World!, exit 0. This is the script engine of Arma: Cold War Assault, not Arma 3, and no game was started. In this command-line program, diag_log writes to standard output with a [LOG] prefix instead of the game's log file. A copy without the closing square bracket printed nothing, but the program reported no error and exited with 0. The SQF-VM 2.0.0 run (2026-11-18) stays as reference.",
         "verified_artifact_sha256": {
           "examples/#635 SQF/hello.sqf": "e43d7de4c661c6aacc3d4a7663846923b44634c87bf35174a6ad1db86574bf43"
         }

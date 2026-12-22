@@ -1,0 +1,58 @@
+{
+  "schema_version": 1,
+  "ordinal": 635,
+  "language": "SQF",
+  "timestamp_utc": "2026-12-22T22:07:20Z",
+  "platform": "GitHub-hosted runner, image ubuntu-24.04 version 20261129.29.1 (Ubuntu 24.04.5 LTS, x86_64), in the Steam Runtime 4 SDK container",
+  "scope": "Main sample hello.sqf run unchanged with Bohemia Interactive's own script evaluator in a manually started GitHub Actions job.",
+  "toolchain": "PoseidonEvaluator from Bohemia Interactive's Arma: Cold War Assault source, commit ffc61838b7e756bec56aafafbf390396e639ac8f (2026-08-18)",
+  "toolchain_detail": {
+    "source": "https://github.com/BohemiaInteractive/CWR",
+    "license": "GPL-3.0-or-later with additional terms",
+    "build": "Dockerfile and run-build.sh in docker/steamrt4 of that repository, preset linux-x64-steamrt4, target PoseidonEvaluator",
+    "version_output": [
+      "BohemiaInteractive/CWR ffc61838b7e756bec56aafafbf390396e639ac8f 2026-08-18",
+      "registry.gitlab.steamos.cloud/steamrt/steamrt4/sdk@sha256:e40be07386a331aac273d901786891f53e335b0b999e3168b8b79d9032ec76a8",
+      "Debian clang version 19.1.7 (3+b1)"
+    ],
+    "limit": "This is the script engine of Arma: Cold War Assault, not Arma 3, and no game was started. In this command-line program, diag_log writes to standard output with a [LOG] prefix instead of the game's log file."
+  },
+  "ci": {
+    "workflow": ".github/workflows/verify-official.yml",
+    "workflow_commit": "4788519d6f4f967ecf990d5eefda4353ab2cfb22",
+    "run_url": "https://github.com/amrierscuo/github-linguist-hello-world-corpus/actions/runs/51179693393",
+    "job_url": "https://github.com/amrierscuo/github-linguist-hello-world-corpus/actions/runs/51179693393/job/158070661051",
+    "artifact": "sqf"
+  },
+  "cases": [
+    {
+      "extension": ".sqf",
+      "folder": ".",
+      "files": [
+        "hello.sqf"
+      ],
+      "sha256": {
+        "hello.sqf": "e43d7de4c661c6aacc3d4a7663846923b44634c87bf35174a6ad1db86574bf43"
+      },
+      "commands": [
+        "PoseidonEvaluator hello.sqf"
+      ],
+      "exit_code": 0,
+      "stdout": "[LOG] Hello, World!\n",
+      "stdout_utf8_hex": "5b4c4f475d2048656c6c6f2c20576f726c64210a",
+      "stderr": "",
+      "controls": {
+        "other text": "[LOG] Hello, Control 42!\n",
+        "round bracket left open": "Error: missing ')' (code 9)\nexit=1\n--- file\nprivate _audience = \"World\";\ndiag_log (format [\"Hello, %1!\", _audience];\n",
+        "extra round bracket": "Error: missing '(' (code 8)\nexit=1\n--- file\nprivate _audience = \"World\";\ndiag_log format [\"Hello, %1!\", _audience]);\n",
+        "square bracket removed": "exit=0\n--- file\nprivate _audience = \"World\";\ndiag_log format [\"Hello, %1!\", _audience;\n"
+      },
+      "expected": "The log shows Hello, World!.",
+      "result": "verified"
+    }
+  ],
+  "syntax_verified": true,
+  "semantic_verified": true,
+  "notes": "A copy without the closing square bracket printed nothing, but the program reported no error and exited with 0. The two copies with unbalanced round brackets were rejected with exit code 1.",
+  "screenshot": "native_20261222_poseidon.png"
+}

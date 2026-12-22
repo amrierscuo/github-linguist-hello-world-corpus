@@ -36239,7 +36239,7 @@
         "https://community.bohemia.net/wiki/diag_log"
       ],
       "blockers": [
-        "Runtime SQF/Arma non disponibile; verifiche pendenti."
+        "Bohemia's PoseidonEvaluator ran hello.sqf, but main.sqf was not checked, so the extension stays pending."
       ],
       "notes": "La variabile locale viene formattata da format e scritta con diag_log; un generico parser C non sostituisce SQF."
     },

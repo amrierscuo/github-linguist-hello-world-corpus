@@ -638,7 +638,7 @@ This table reports the main sample's status. Variant states are tracked separate
 | #632 | [SIP](../examples/%23632%20SIP/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
 | #633 | [SMT](../examples/%23633%20SMT/README.md) | Yes | Yes | Yes | 3/3 | Evidence recorded |
 | #634 | [SPARQL](../examples/%23634%20SPARQL/README.md) | Yes | Yes | Yes | 2/2 | Evidence recorded |
-| #635 | [SQF](../examples/%23635%20SQF/README.md) | Yes | Pending | Pending | 2/2 | Arma 3 not run; unofficial SQF-VM 2.0.0 run kept as reference only. |
+| #635 | [SQF](../examples/%23635%20SQF/README.md) | Yes | Yes | Yes | 2/2 | Evidence recorded |
 | #636 | [SQL](../examples/%23636%20SQL/README.md) | Yes | Yes | Yes | 8/8 | Evidence recorded |
 | #637 | [SQLPL](../examples/%23637%20SQLPL/README.md) | Yes | Yes | Yes | 2/2 | Evidence recorded |
 | #638 | [SRecode Template](../examples/%23638%20SRecode%20Template/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
