@@ -9,7 +9,7 @@ on:
   workflow_dispatch:
     inputs:
       only:
-        description: "One job (dockerfile, proc, tlverilog, smali, kusto, sqlpl, rez, matlab, oberon, max, codekit, actionscript, soong, propeller, nwn, eagle) or all"
+        description: "One job (dockerfile, proc, tlverilog, smali, kusto, sqlpl, rez, matlab, oberon, max, codekit, actionscript, soong, propeller, nwn, eagle, sqf, idl, brightscript, abl), vendor-parsers for the last four, or all"
         required: false
         default: all
 
@@ -747,4 +747,167 @@ jobs:
         if: always()
         with:
           name: eagle
+          path: ${{ runner.temp }}/out
+
+  # #635 SQF: Bohemia Interactive's own script evaluator from the Arma: Cold War Assault source (GPL-3.0-or-later).
+  sqf:
+    if: inputs.only == 'all' || inputs.only == 'sqf' || inputs.only == 'vendor-parsers'
+    runs-on: ubuntu-24.04
+    container: debian:trixie
+    timeout-minutes: 120
+    env:
+      CWR_SHA: ffc61838b7e756bec56aafafbf390396e639ac8f
+      VCPKG_ROOT: /opt/vcpkg
+    steps:
+      - name: Install build tools
+        run: |
+          apt-get update -qq
+          DEBIAN_FRONTEND=noninteractive apt-get install -y -qq --no-install-recommends \
+            ca-certificates git curl zip unzip tar xz-utils build-essential clang clang-format clang-tidy cmake ninja-build ccache pkg-config \
+            python3 python3-venv python3-jinja2 perl bison flex nasm gettext autopoint autoconf autoconf-archive automake libtool libltdl-dev \
+            linux-libc-dev libx11-dev libxext-dev libxrandr-dev libxcursor-dev libxi-dev libxss-dev libxtst-dev libxfixes-dev libxinerama-dev \
+            libxkbcommon-dev libwayland-dev wayland-protocols libegl1-mesa-dev libgl1-mesa-dev libgles-dev libdrm-dev libgbm-dev \
+            libdbus-1-dev libibus-1.0-dev libasound2-dev libpulse-dev libudev-dev > /tmp/apt.txt 2>&1 || { tail -40 /tmp/apt.txt; exit 1; }
+          clang --version | head -1; cmake --version | head -1
+      - uses: actions/checkout@v6
+      - name: Get the engine source and vcpkg
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p out /opt/cwr; cd /opt/cwr
+          git init -q; git remote add origin https://github.com/BohemiaInteractive/CWR
+          git fetch -q --depth 1 origin "$CWR_SHA"; git checkout -q FETCH_HEAD
+          git log -1 --format='BohemiaInteractive/CWR %H %cs' | tee "$GITHUB_WORKSPACE/out/version.txt"
+          git clone -q https://github.com/microsoft/vcpkg "$VCPKG_ROOT"
+          "$VCPKG_ROOT/bootstrap-vcpkg.sh" -disableMetrics | tail -2
+      - name: Build PoseidonEvaluator
+        shell: bash
+        run: |
+          set -euo pipefail
+          cd /opt/cwr
+          cmake --preset linux-x64-clang-rwdi > /tmp/configure.txt 2>&1 || { tail -80 /tmp/configure.txt; exit 1; }
+          tail -5 /tmp/configure.txt
+          cmake --build build/linux-x64-clang-rwdi --target PoseidonEvaluator > /tmp/build.txt 2>&1 || { grep -nE 'error|FAILED' /tmp/build.txt | head -40; tail -40 /tmp/build.txt; exit 1; }
+          tail -3 /tmp/build.txt
+      - name: Run hello.sqf
+        shell: bash
+        run: |
+          set -euo pipefail
+          out="$GITHUB_WORKSPACE/out"; cp "examples/#635 SQF/hello.sqf" /tmp/hello.sqf; cd /tmp
+          exe=$(find /opt/cwr -type f -name PoseidonEvaluator -perm -u+x | head -1); test -n "$exe"
+          sha256sum hello.sqf | tee "$out/sha256.txt"
+          code=0; "$exe" hello.sqf > "$out/stdout.txt" 2> "$out/stderr.txt" || code=$?; echo "exit=$code" | tee "$out/exit.txt"
+          echo "=== stdout"; cat "$out/stdout.txt"; echo "=== stdout hex"; od -An -tx1 "$out/stdout.txt"; echo "=== stderr"; cat "$out/stderr.txt"
+          echo "=== control 1: another text"
+          sed 's/"World"/"Control 42"/' hello.sqf > other.sqf; "$exe" other.sqf | tee "$out/control_text.txt"
+          echo "=== control 2: a missing bracket"
+          sed 's/_audience\];/_audience;/' hello.sqf > broken.sqf; code=0; "$exe" broken.sqf > "$out/control_broken.txt" 2>&1 || code=$?
+          cat "$out/control_broken.txt"; echo "exit=$code" | tee -a "$out/control_broken.txt"
+          printf '[LOG] Hello, World!\n' | cmp - "$out/stdout.txt"
+          printf '[LOG] Hello, Control 42!\n' | cmp - "$out/control_text.txt"
+          if grep -q 'Hello, World!' "$out/control_broken.txt" || [ "$code" = 0 ]; then echo "the broken file was accepted"; exit 7; fi
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: sqf
+          path: out
+
+  # #301 IDL, syntax only: the parser of NV5's official IDL extension for VS Code (MIT).
+  idl:
+    if: inputs.only == 'all' || inputs.only == 'idl' || inputs.only == 'vendor-parsers'
+    runs-on: ubuntu-24.04
+    env:
+      IDL_SHA: 81f6e04c626adc821c8d9edf57bd495ff1f314fd
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - name: Parse hello.pro
+        shell: bash
+        run: |
+          set -euo pipefail
+          out="$RUNNER_TEMP/out"; w="$RUNNER_TEMP/idl"; mkdir -p "$out" "$w"
+          cd "$w"; git init -q; git remote add origin https://github.com/interactive-data-language/vscode-idl
+          git fetch -q --depth 1 origin "$IDL_SHA"; git checkout -q FETCH_HEAD
+          { git log -1 --format='interactive-data-language/vscode-idl %H %cs'; node -p "'extension version ' + require('./package.json').version"; } | tee "$out/version.txt"
+          npx --yes npm@12 ci --ignore-scripts --no-audit --no-fund > "$RUNNER_TEMP/npm.txt" 2>&1 || { tail -40 "$RUNNER_TEMP/npm.txt"; exit 1; }
+          cp "$GITHUB_WORKSPACE/.github/verify/idl/check.ts" ./corpus_check.ts
+          npx esbuild corpus_check.ts --bundle --platform=node --format=cjs --tsconfig=tsconfig.base.json --outfile="$RUNNER_TEMP/check.cjs" 2>&1 | tail -20
+          mkdir -p "$RUNNER_TEMP/t"; cd "$RUNNER_TEMP/t"; cp "$GITHUB_WORKSPACE/examples/#301 IDL/hello.pro" .
+          sha256sum hello.pro | tee "$out/sha256.txt"
+          code=0; node ../check.cjs hello.pro > "$out/hello.txt" 2>&1 || code=$?; cat "$out/hello.txt"; echo "exit=$code" | tee "$out/exit.txt"
+          echo "=== control 1: END removed"; sed '/^END/d' hello.pro > no_end.pro
+          c1=0; node ../check.cjs no_end.pro > "$out/control_no_end.txt" 2>&1 || c1=$?; cat "$out/control_no_end.txt"; echo "exit=$c1"
+          echo "=== control 2: an extra parenthesis"; sed "s/PRINT, /PRINT, (/" hello.pro > paren.pro
+          c2=0; node ../check.cjs paren.pro > "$out/control_paren.txt" 2>&1 || c2=$?; cat "$out/control_paren.txt"; echo "exit=$c2"
+          test "$code" = 0; test "$c1" = 1; test "$c2" = 1
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: idl
+          path: ${{ runner.temp }}/out
+
+  # #079 Brightscript, syntax only: Roku's Static Channel Analysis tool (Roku's developer terms).
+  brightscript:
+    if: inputs.only == 'all' || inputs.only == 'brightscript' || inputs.only == 'vendor-parsers'
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v6
+      - name: Analyze hello.brs
+        shell: bash
+        run: |
+          set -euo pipefail
+          export JAVA_HOME="$JAVA_HOME_17_X64" PATH="$JAVA_HOME_17_X64/bin:$PATH"
+          out="$RUNNER_TEMP/out"; mkdir -p "$out" "$RUNNER_TEMP/w"; cd "$RUNNER_TEMP/w"
+          curl -fsSL --retry 5 -o sca-cmd.zip https://devtools.web.roku.com/static-channel-analysis/sca-cmd.zip
+          sha256sum sca-cmd.zip | tee "$out/tool.txt"; unzip -q sca-cmd.zip
+          sca=$(find . -type f -name sca-cmd | head -1); chmod +x "$sca"
+          unzip -p "$(find . -name 'sca-cmd*.jar' | head -1)" META-INF/MANIFEST.MF | grep -iE 'version|title|vendor' | tee -a "$out/tool.txt" || true
+          mk() { mkdir -p "$1/source"; printf 'title=Corpus hello\nmajor_version=1\nminor_version=0\nbuild_version=1\nui_resolutions=fhd\n' > "$1/manifest"; cp "$2" "$1/source/main.brs"; }
+          cp "$GITHUB_WORKSPACE/examples/#079 Brightscript/hello.brs" .; sha256sum hello.brs | tee "$out/sha256.txt"
+          sed 's/ + "World!"/ +/' hello.brs > broken1.brs; sed '/^end sub/d' hello.brs > broken2.brs
+          mk hello hello.brs; mk broken1 broken1.brs; mk broken2 broken2.brs
+          for c in hello broken1 broken2; do
+            code=0; "$sca" "$c" --severity info > "$out/$c.txt" 2>&1 || code=$?; echo "exit=$code" >> "$out/$c.txt"
+            echo "=== $c"; cat "$out/$c.txt"
+          done
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: brightscript
+          path: ${{ runner.temp }}/out
+
+  # #503 OpenEdge ABL, syntax only: proparse from Progress's CABL project (EPL-2.0).
+  abl:
+    if: inputs.only == 'all' || inputs.only == 'abl' || inputs.only == 'vendor-parsers'
+    runs-on: ubuntu-24.04
+    env:
+      CABL_TAG: v3.11.1
+    steps:
+      - uses: actions/checkout@v6
+      - name: Parse hello.p
+        shell: bash
+        run: |
+          set -euo pipefail
+          export JAVA_HOME="$JAVA_HOME_17_X64" PATH="$JAVA_HOME_17_X64/bin:$PATH"
+          out="$RUNNER_TEMP/out"; mkdir -p "$out"; cd "$RUNNER_TEMP"
+          git clone -q --depth 1 --branch "$CABL_TAG" https://github.com/progress/sonar-openedge cabl; cd cabl
+          git log -1 --format="progress/sonar-openedge $CABL_TAG %H %cs" | tee "$out/version.txt"
+          mvn -q -B -pl proparse -am -DskipTests install > "$RUNNER_TEMP/mvn.txt" 2>&1 || { tail -40 "$RUNNER_TEMP/mvn.txt"; exit 1; }
+          mvn -q -B -pl proparse dependency:build-classpath -Dmdep.outputFile="$RUNNER_TEMP/cp.txt" > "$RUNNER_TEMP/mvn.txt" 2>&1 || { tail -40 "$RUNNER_TEMP/mvn.txt"; exit 1; }
+          cp="$RUNNER_TEMP/cabl/proparse/target/classes:$(cat "$RUNNER_TEMP/cp.txt")"
+          javac -cp "$cp" -d "$RUNNER_TEMP/c" "$GITHUB_WORKSPACE/.github/verify/abl/Check.java"
+          mkdir -p "$RUNNER_TEMP/t"; cd "$RUNNER_TEMP/t"; cp "$GITHUB_WORKSPACE/examples/#503 OpenEdge ABL/hello.p" .
+          sha256sum hello.p | tee "$out/sha256.txt"
+          printf 'MESSAGE "Hello, World!" VIEW-AS\n' > broken1.p; sed 's/MESSAGE/MESAGE/' hello.p > broken2.p
+          for c in hello broken1 broken2; do
+            code=0; java -cp "$RUNNER_TEMP/c:$cp" Check "$c.p" > "$out/$c.txt" 2>&1 || code=$?; echo "exit=$code" >> "$out/$c.txt"
+            echo "=== $c"; cat "$out/$c.txt"
+          done
+          grep -qx 'exit=0' "$out/hello.txt"; grep -qx 'exit=1' "$out/broken1.txt"; grep -qx 'exit=1' "$out/broken2.txt"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: abl
           path: ${{ runner.temp }}/out
