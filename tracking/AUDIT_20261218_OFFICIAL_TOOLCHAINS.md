@@ -2,7 +2,7 @@
 
 Since 2026-12-17 the corpus counts only a language's official or reference toolchain as verification. That rule had been applied only to Jai, Stata and Clarion. This audit read the recorded toolchain and evidence log of every verified main sample and applied the rule to all of them.
 
-Main samples after the audit: **776 / 836** with verified syntax (was 831) and **773 / 836** with verified behavior (was 830). After the [second pass](#second-pass-later-on-2026-12-18): **788 / 836** and **778 / 836**. After the [third pass](#third-pass-github-actions-later-on-2026-12-18): **793 / 836** and **786 / 836**. After the [fourth pass](#fourth-pass-free-online-services-2026-12-19): **798 / 836** and **791 / 836**. After the [fifth pass](#fifth-pass-air-and-soong-on-github-hosted-runners-2026-12-20): **798 / 836** and **793 / 836**. After the [sixth pass](#sixth-pass-tools-that-need-no-account-2026-12-20): **800 / 836** and **797 / 836**. After the [seventh pass](#seventh-pass-cadsoft-eagle-2026-12-21): **800 / 836** and **798 / 836**. After the [eighth pass](#eighth-pass-salesforce-2026-12-21): **801 / 836** and **799 / 836**. After the [ninth pass](#ninth-pass-gamemaker-2026-12-21): **802 / 836** and **800 / 836**. After the [tenth pass](#tenth-pass-unity-2026-12-21): **804 / 836** and **802 / 836**. After the [eleventh pass](#eleventh-pass-a-contributors-clarion-run-2026-12-22): **805 / 836** and **803 / 836**.
+Main samples after the audit: **776 / 836** with verified syntax (was 831) and **773 / 836** with verified behavior (was 830). After the [second pass](#second-pass-later-on-2026-12-18): **788 / 836** and **778 / 836**. After the [third pass](#third-pass-github-actions-later-on-2026-12-18): **793 / 836** and **786 / 836**. After the [fourth pass](#fourth-pass-free-online-services-2026-12-19): **798 / 836** and **791 / 836**. After the [fifth pass](#fifth-pass-air-and-soong-on-github-hosted-runners-2026-12-20): **798 / 836** and **793 / 836**. After the [sixth pass](#sixth-pass-tools-that-need-no-account-2026-12-20): **800 / 836** and **797 / 836**. After the [seventh pass](#seventh-pass-cadsoft-eagle-2026-12-21): **800 / 836** and **798 / 836**. After the [eighth pass](#eighth-pass-salesforce-2026-12-21): **801 / 836** and **799 / 836**. After the [ninth pass](#ninth-pass-gamemaker-2026-12-21): **802 / 836** and **800 / 836**. After the [tenth pass](#tenth-pass-unity-2026-12-21): **804 / 836** and **802 / 836**. After the [eleventh pass](#eleventh-pass-a-contributors-clarion-run-2026-12-22): **805 / 836** and **803 / 836**. After the [twelfth pass](#twelfth-pass-world-of-warcraft-2026-12-22): **806 / 836** and **804 / 836**.
 
 ## How to tell what ran a sample
 
@@ -273,3 +273,15 @@ Main samples after the eleventh pass: **805 / 836** with verified syntax and **8
 
 - **Whitespace rule:** the copy that ran differs from the sample only in whitespace. The difference was reconstructed to the same SHA-256 and has no meaning in Clarion. The [rule](../docs/AGENT_GUIDE.md#files-that-differ-only-in-whitespace) is new and does not relax the need for an official toolchain.
 - **Other pending entries:** the recorded blockers of all 34 pending entries were read again. No other entry was waiting for this reason.
+
+## Twelfth pass: World of Warcraft, 2026-12-22
+
+One entry ran in the World of Warcraft client with a free trial account. A person operated the game.
+
+Main samples after the twelfth pass: **806 / 836** with verified syntax and **804 / 836** with verified behavior.
+
+| Entry | Official toolchain run | Result | Superseded check |
+| --- | --- | --- | --- |
+| #777 [World of Warcraft Addon Data](../examples/%23777%20World%20of%20Warcraft%20Addon%20Data/README.md) | World of Warcraft 12.1.7.71586 retail client on Windows 11 | The client loads the add-on and the chat window shows Hello, World! | WoW Addon Sandbox 0.1.0 with Wasmoon, on the file before the update |
+
+- **Sample update:** the client refused the earlier file because it declared interface 110200. The line now declares 120107; nothing else changed.

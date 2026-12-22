@@ -1,0 +1,78 @@
+{
+  "schema_version": 1,
+  "ordinal": 777,
+  "language": "World of Warcraft Addon Data",
+  "timestamp_utc": "2026-12-22T15:07:14Z",
+  "platform": "Windows 11 x64",
+  "scope": "Main sample Greeting.toc with Greeting.lua, after the interface version was updated.",
+  "toolchain": "World of Warcraft 12.1.7.71586 retail client on Windows 11 (official)",
+  "toolchain_detail": {
+    "product": "World of Warcraft",
+    "version": "12.1.7.71586",
+    "branch": "retail, eu",
+    "account": "free trial, no subscription",
+    "executable": "Wow.exe",
+    "executable_bytes": 81802960,
+    "executable_sha256": "bc1ef98e479433d2013876305592b8b15c4305b7e62d24ff8895346d6523c77c",
+    "signature": "valid, Blizzard Entertainment, Inc."
+  },
+  "procedure": "Both files were placed in the client's AddOns folder. A person operated the game: they opened the AddOn List, entered the world and took the screenshots. The files in the AddOns folder were hashed after the run. The timestamp is when the evidence was recorded, shortly after the run. Account, character and realm names are omitted.",
+  "cases": [
+    {
+      "extension": ".toc",
+      "folder": ".",
+      "files": [
+        "Greeting.toc",
+        "Greeting.lua"
+      ],
+      "sha256": {
+        "Greeting.toc": "e8736a08a530908b6a4eb25db80bf603f8c1acd0c2e02979c6475ac747432781",
+        "Greeting.lua": "07219cd9561b41ce1f39209958076c471b17855679c968b42767b0122423c782"
+      },
+      "commands": [
+        "Copy Greeting.toc and Greeting.lua to World of Warcraft/_retail_/Interface/AddOns/Greeting, start the client, enable the add-on in the AddOn List, enter the world and read the chat window."
+      ],
+      "log": [
+        "AddOn List: Hello, World! is enabled, with no Incompatible label",
+        "AddOn tooltip: Hello, World! 0.0.1, Original corpus greeting addon",
+        "Chat window, General tab: Hello, World!"
+      ],
+      "expected": "The client accepts Greeting.toc, loads Greeting.lua and shows Hello, World! in the chat window.",
+      "result": "verified"
+    }
+  ],
+  "controls": [
+    {
+      "change": "the earlier Greeting.toc, with Interface 110200",
+      "sha256": "63348e1d1e7573793789677be5f67e8c00256b4eca405b7855af37c43cfa938e",
+      "output": "AddOn List: Incompatible",
+      "result": "the client refuses the add-on, even with Load out of date AddOns enabled"
+    }
+  ],
+  "sample_change": {
+    "reason": "The current client marks an add-on for interface 110200 as Incompatible.",
+    "change": "## Interface: 110200 became ## Interface: 120107, the number for version 12.1.7. No other byte changed.",
+    "before_sha256": "63348e1d1e7573793789677be5f67e8c00256b4eca405b7855af37c43cfa938e",
+    "after_sha256": "e8736a08a530908b6a4eb25db80bf603f8c1acd0c2e02979c6475ac747432781"
+  },
+  "screenshots": [
+    {
+      "file": "native_20261222_wow_addon_list.png",
+      "sha256": "46cc7e56a95f963b92846a6ad0382c88683bd993f452907f45e5c5e919b0928e",
+      "note": "Two crops of the AddOn List, with captions added: the earlier file refused and the current file accepted."
+    },
+    {
+      "file": "native_20261222_wow_chat.png",
+      "sha256": "4d19fd32e2138614170f9940470d19d73325be5201f548d5f3553be8221cf1b3",
+      "note": "Cropped to the chat window. The other lines come from the game."
+    }
+  ],
+  "limits": [
+    "The refused file was seen only in the AddOn List; the world was not entered with it.",
+    "The interface number follows the retail client. A later major version may need a new number.",
+    "The other game clients, such as Classic, were not tested."
+  ],
+  "syntax_verified": true,
+  "semantic_verified": true,
+  "notes": "The earlier WoW Addon Sandbox 0.1.0 run used the file with Interface 110200 and stays as unofficial reference."
+}

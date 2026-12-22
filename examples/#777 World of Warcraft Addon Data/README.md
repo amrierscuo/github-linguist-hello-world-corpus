@@ -2,11 +2,27 @@
 
 ## Verification status
 
-Syntax and behavior: **pending**. The World of Warcraft client, the official toolchain, has not run this sample. Since 2026-12-17 the corpus counts only a language's official or reference toolchain as verification. The WoW Addon Sandbox 0.1.0 with Wasmoon run recorded below used an independent, unofficial implementation, so it is kept as reference evidence and is not counted (reopened on 2026-12-18).
+Syntax and behavior: **verified** on 2026-12-22 in the World of Warcraft 12.1.7.71586 retail client on Windows 11, with a free trial account. The client accepts `Greeting.toc`, loads `Greeting.lua` and shows `Hello, World!` in the chat window.
+
+![Chat window with Hello, World!](verification/native_20261222_wow_chat.png)
+
+The sample was updated for this run. The client marked the earlier file, with `## Interface: 110200`, as Incompatible, even with **Load out of date AddOns** enabled. The line is now `## Interface: 120107`, the number for version 12.1.7; nothing else changed.
+
+![AddOn List with the earlier and the current file](verification/native_20261222_wow_addon_list.png)
+
+To repeat the check:
+
+1. Copy `Greeting.toc` and `Greeting.lua` to `World of Warcraft/_retail_/Interface/AddOns/Greeting`.
+2. Start the client. On the character screen, open **AddOns** and make sure **Hello, World!** is enabled.
+3. Enter the world and read the chat window. Type `/reload` to run the add-on again.
+
+If a later version of the game marks the add-on as Incompatible, update the `## Interface:` number.
+
+[Client version, steps, control and SHA-256](verification/native_20261222_wow_retail_12_1_7.json).
 
 ## Reference run on November 18, 2026 (unofficial, not counted)
 
-The compatible addon loader opened the exact original TOC, selected its referenced Lua file and executed it. Its chat hook received the exact greeting.
+This run used the earlier file, with `## Interface: 110200`. The compatible addon loader opened the exact original TOC, selected its referenced Lua file and executed it. Its chat hook received the exact greeting.
 
 Run `npm ci --ignore-scripts; node build.cjs; node check.cjs`.
 
@@ -62,6 +78,6 @@ Verification of the main sample and each variant is recorded separately.
 
 | Extension | File / status |
 | --- | --- |
-| `.toc` | [Greeting.toc](Greeting.toc) created; verification pending (unofficial reference run only) |
+| `.toc` | [Greeting.toc](Greeting.toc) verified in the World of Warcraft client |
 
 </details>

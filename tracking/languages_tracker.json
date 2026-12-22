@@ -45694,19 +45694,22 @@
         "ace_mode": "text"
       },
       "example": {
-        "semantic_goal": "Addon World of Warcraft originale: TOC Greeting.toc dichiara titolo e versione e carica Greeting.lua, che stampa `Hello, World!`.",
-        "validation_mode": "native_wow_addon_loader_and_lua_bootstrap_pending",
-        "toolchain": "The World of Warcraft client (official toolchain, not yet run); WoW Addon Sandbox 0.1.0 with Wasmoon was run as an unofficial reference only",
+        "semantic_goal": "A World of Warcraft add-on: Greeting.toc declares the title and version and loads Greeting.lua, which prints Hello, World! in the chat.",
+        "validation_mode": "run_in_client_and_observe_chat",
+        "toolchain": "World of Warcraft 12.1.7.71586 retail client on Windows 11 (official)",
         "files": [
           "examples/#777 World of Warcraft Addon Data/Greeting.lua",
           "examples/#777 World of Warcraft Addon Data/Greeting.toc",
           "examples/#777 World of Warcraft Addon Data/README.md",
           "examples/#777 World of Warcraft Addon Data/verification/native.json",
-          "examples/#777 World of Warcraft Addon Data/verification/native_20261118_wave736_main.json"
+          "examples/#777 World of Warcraft Addon Data/verification/native_20261118_wave736_main.json",
+          "examples/#777 World of Warcraft Addon Data/verification/native_20261222_wow_addon_list.png",
+          "examples/#777 World of Warcraft Addon Data/verification/native_20261222_wow_chat.png",
+          "examples/#777 World of Warcraft Addon Data/verification/native_20261222_wow_retail_12_1_7.json"
         ],
         "build_command": null,
-        "run_or_check_command": "Check the unchanged sample with the World of Warcraft client and confirm the expected result.",
-        "expected_result": "Loader accetta Greeting.toc, carica Greeting.lua e compare Hello, World! nella chat.",
+        "run_or_check_command": "Copy Greeting.toc and Greeting.lua to World of Warcraft/_retail_/Interface/AddOns/Greeting, start the client, enable the add-on in the AddOn List, enter the world and read the chat window.",
+        "expected_result": "The client accepts Greeting.toc, loads Greeting.lua and shows Hello, World! in the chat window.",
         "primary_artifacts": [
           "examples/#777 World of Warcraft Addon Data/Greeting.lua",
           "examples/#777 World of Warcraft Addon Data/Greeting.toc"
@@ -45720,19 +45723,17 @@
         "implementation_status": "created",
         "existence_verified": true,
         "artifact_created": true,
-        "syntax_verified": false,
-        "semantic_verified": false,
-        "verification_status": "blocked",
-        "verification_platform": "Linux-6.6.87.2-microsoft-standard-WSL2-x86_64-with-glibc2.39",
-        "verification_timestamp_utc": "2026-11-18T21:08:54.992899+00:00",
-        "verification_log": "examples/#777 World of Warcraft Addon Data/verification/native_20261118_wave736_main.json",
-        "blockers": [
-          "The World of Warcraft client not run. The recorded WoW Addon Sandbox 0.1.0 with Wasmoon run used an independent, unofficial implementation and is kept as reference evidence only."
-        ],
-        "notes": "Reopened as pending on 2026-12-18 by the toolchain audit. Corpus policy counts only a language's official or reference toolchain as verification. The WoW Addon Sandbox 0.1.0 with Wasmoon run stays in the evidence log as reference but is not counted. The World of Warcraft client remains untested.",
+        "syntax_verified": true,
+        "semantic_verified": true,
+        "verification_status": "verified",
+        "verification_platform": "Windows 11 x64",
+        "verification_timestamp_utc": "2026-12-22T15:07:14Z",
+        "verification_log": "examples/#777 World of Warcraft Addon Data/verification/native_20261222_wow_retail_12_1_7.json",
+        "blockers": [],
+        "notes": "Verified on 2026-12-22 in the World of Warcraft 12.1.7.71586 retail client with a free trial account. The interface number was updated from 110200 to 120107 because the client refused the earlier file. The WoW Addon Sandbox 0.1.0 run stays as unofficial reference.",
         "verified_artifact_sha256": {
           "examples/#777 World of Warcraft Addon Data/Greeting.lua": "07219cd9561b41ce1f39209958076c471b17855679c968b42767b0122423c782",
-          "examples/#777 World of Warcraft Addon Data/Greeting.toc": "63348e1d1e7573793789677be5f67e8c00256b4eca405b7855af37c43cfa938e"
+          "examples/#777 World of Warcraft Addon Data/Greeting.toc": "e8736a08a530908b6a4eb25db80bf603f8c1acd0c2e02979c6475ac747432781"
         }
       }
     },

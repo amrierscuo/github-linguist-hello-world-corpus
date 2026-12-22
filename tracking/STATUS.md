@@ -3,15 +3,15 @@
 | Coverage | Status |
 | --- | ---: |
 | Canonical entries with artifacts or drafts | 836 / 836 |
-| Entries with syntax verified for the main sample | 805 / 836 |
-| Entries with semantics verified for the main sample | 803 / 836 |
+| Entries with syntax verified for the main sample | 806 / 836 |
+| Entries with semantics verified for the main sample | 804 / 836 |
 | Language and extension pairs with files | 1749 / 1749 |
 | Distinct extensions with primary artifacts | 1489 / 1489 |
 | Pairs still missing an artifact | 0 |
 
 The 836 entries cover programming languages, data, markup and prose. The 1,749 language and extension pairs count shared suffixes separately.
 Extensions are not 836 additional languages, and verifying a language sample does not verify all its variants.
-Only a language's official or reference toolchain counts as verification. The [toolchain audit of 2026-12-18](AUDIT_20261218_OFFICIAL_TOOLCHAINS.md) reopened 57 entries whose only recorded run used an unofficial implementation. A second pass the same day verified 23 samples with their official tools and reopened 10 more. A third pass, run with GitHub Actions, verified 8 more. A fourth pass, on 2026-12-19, uses vendors' free online services and trial desktop tools and has verified 5 so far. A fifth pass, on 2026-12-20, checked the behavior of ActionScript in the Adobe AIR runtime and of Soong in a reduced AOSP tree. A sixth pass the same day verified 2-Dimensional Array and NWScript in the Neverwinter Nights server, Propeller Spin on Parallax's own chip design, simulated, and Rez with Apple's Rez from Xcode. A seventh pass, on 2026-12-21, verified the behavior of Eagle in CadSoft EAGLE 7.7.0. An eighth pass the same day verified Apex in a free Salesforce Developer Edition org. A ninth pass the same day verified Game Maker Language in GameMaker LTS 2026. A tenth pass the same day verified ShaderLab and Unity3D Asset in the Unity Editor. An eleventh pass, on 2026-12-22, verified Clarion from a contributor's run in SoftVelocity Clarion 11.1.
+Only a language's official or reference toolchain counts as verification. The [toolchain audit of 2026-12-18](AUDIT_20261218_OFFICIAL_TOOLCHAINS.md) reopened 57 entries whose only recorded run used an unofficial implementation. A second pass the same day verified 23 samples with their official tools and reopened 10 more. A third pass, run with GitHub Actions, verified 8 more. A fourth pass, on 2026-12-19, uses vendors' free online services and trial desktop tools and has verified 5 so far. A fifth pass, on 2026-12-20, checked the behavior of ActionScript in the Adobe AIR runtime and of Soong in a reduced AOSP tree. A sixth pass the same day verified 2-Dimensional Array and NWScript in the Neverwinter Nights server, Propeller Spin on Parallax's own chip design, simulated, and Rez with Apple's Rez from Xcode. A seventh pass, on 2026-12-21, verified the behavior of Eagle in CadSoft EAGLE 7.7.0. An eighth pass the same day verified Apex in a free Salesforce Developer Edition org. A ninth pass the same day verified Game Maker Language in GameMaker LTS 2026. A tenth pass the same day verified ShaderLab and Unity3D Asset in the Unity Editor. An eleventh pass, on 2026-12-22, verified Clarion from a contributor's run in SoftVelocity Clarion 11.1. A twelfth pass the same day verified World of Warcraft Addon Data in the World of Warcraft client.
 
 [Verse](../examples/%23750%20Verse/README.md) was previously closed by documentary evidence and now has a direct UEFN and Fortnite run. The [progress tracker](progress.json) records the current resolved total.
 

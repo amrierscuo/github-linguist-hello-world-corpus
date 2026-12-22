@@ -780,7 +780,7 @@ This table reports the main sample's status. Variant states are tracked separate
 | #774 | [Witcher Script](../examples/%23774%20Witcher%20Script/README.md) | Yes | Pending | Pending | 1/1 | The Witcher 3 script compiler (game or REDkit) not run; unofficial a tree-sitter WitcherScript grammar with a probe run kept as reference only. |
 | #775 | [Wolfram Language](../examples/%23775%20Wolfram%20Language/README.md) | Yes | Yes | Yes | 9/10 | Evidence recorded |
 | #776 | [Wollok](../examples/%23776%20Wollok/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
-| #777 | [World of Warcraft Addon Data](../examples/%23777%20World%20of%20Warcraft%20Addon%20Data/README.md) | Yes | Pending | Pending | 1/1 | The World of Warcraft client not run; unofficial WoW Addon Sandbox 0.1.0 with Wasmoon run kept as reference only. |
+| #777 | [World of Warcraft Addon Data](../examples/%23777%20World%20of%20Warcraft%20Addon%20Data/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
 | #778 | [Wren](../examples/%23778%20Wren/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
 | #779 | [X BitMap](../examples/%23779%20X%20BitMap/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
 | #780 | [X Font Directory Index](../examples/%23780%20X%20Font%20Directory%20Index/README.md) | Yes | Yes | Yes | Nomi speciali / altra modalità | Evidence recorded |

@@ -43413,23 +43413,23 @@
       ],
       "creation_status": "existing",
       "artifact_created": true,
-      "syntax_verified": false,
-      "semantic_verified": false,
-      "verification_log": "examples/#777 World of Warcraft Addon Data/verification/native_20261118_wave736_main.json",
-      "verified_artifact_sha256": {},
+      "syntax_verified": true,
+      "semantic_verified": true,
+      "verification_log": "examples/#777 World of Warcraft Addon Data/verification/native_20261222_wow_retail_12_1_7.json",
+      "verified_artifact_sha256": {
+        "examples/#777 World of Warcraft Addon Data/Greeting.toc": "e8736a08a530908b6a4eb25db80bf603f8c1acd0c2e02979c6475ac747432781"
+      },
       "based_on": null,
       "documentation": "examples/#777 World of Warcraft Addon Data/README.md",
       "supporting_files": [],
-      "validation_command": "Nel client compatibile, collocare Greeting.toc e Greeting.lua in Interface/AddOns/Greeting; abilitare l’addon; ricaricare l’interfaccia e osservare il saluto nella chat.",
-      "expected_result": "Loader accetta Greeting.toc, carica Greeting.lua e compare Hello, World! nella chat.",
+      "validation_command": "Copy Greeting.toc and Greeting.lua to World of Warcraft/_retail_/Interface/AddOns/Greeting, start the client, enable the add-on in the AddOn List, enter the world and read the chat window.",
+      "expected_result": "The client accepts Greeting.toc, loads Greeting.lua and shows Hello, World! in the chat window.",
       "sources": [
         "https://github.com/Gethe/wow-ui-source",
         "https://raw.githubusercontent.com/Gethe/wow-ui-source/live/Interface/AddOns/Blizzard_APIDocumentation/Blizzard_APIDocumentation.toc"
       ],
-      "blockers": [
-        "The World of Warcraft client not run. Only an unofficial WoW Addon Sandbox 0.1.0 with Wasmoon run is recorded; it is reference evidence, not verification."
-      ],
-      "notes": "Pending: only an unofficial WoW Addon Sandbox 0.1.0 with Wasmoon run is recorded; it is reference evidence, not verification."
+      "blockers": [],
+      "notes": "Verified in the World of Warcraft 12.1.7.71586 retail client on 2026-12-22, after the interface number was updated to 120107."
     },
     {
       "language_ordinal": 778,
