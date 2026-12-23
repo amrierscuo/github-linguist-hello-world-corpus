@@ -1,6 +1,6 @@
 # #125 Closure Templates
 
-Voce canonica: `Closure Templates`, tipo `markup`, `language_id: 357046146`.
+Canonical entry `Closure Templates`, type `markup`, `language_id: 357046146`.
 
 Fill out the parametric Soy template and make Hello, World! in text mode; also check Hello, Reader! by changing the parameter.
 
@@ -8,7 +8,7 @@ Fill out the parametric Soy template and make Hello, World! in text mode; also c
 
 Official Google Closure Templates SoyFileSet compiler and SoyTofu maker, 2024-02-26. Test environment: **Windows x64**.
 
-Scaricare il JAR ufficiale Maven com.google.template:soy:2024-02-26 con classifier SoyToJsSrcCompiler in .tools. Contiene anche SoyFileSet/SoyTofu e le dipendenze Java. Richiede un JDK; qui è stato usato OpenJDK 21.0.12.1.
+Download the official Maven JAR com.google.template:soy:2024-02-26 with classifier SoyToJsSrcCompiler into .tools. It also contains SoyFileSet/SoyTofu and the Java dependencies. Requires a JDK; OpenJDK 21.0.12.1 was used here.
 
 Comando/procedura from the example directory, except the build directory explicitly indicated:
 
@@ -28,7 +28,7 @@ Remaining requirements:
 
 No residual requirement for the stated scope.
 
-Log reale: [native.json](verification/native.json), con comandi, exit code, stdout/stderr,
+Actual log: [native.json](verification/native.json), with commands, exit codes, stdout/stderr,
 toolchain versions and SHA-256 values for the artifacts. The `path_normalization` property documents
 local route replacements. `<corpus>` identifies the relative files included in
 final corpus, which were first verified in the staging directory.

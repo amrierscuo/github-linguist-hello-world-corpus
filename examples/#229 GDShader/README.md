@@ -4,19 +4,19 @@ Fill out a shader canvas_item and represent 13 bytes of Hello, World! in graysca
 
 ## Real Verification
 
-Godot 4.7.2 ufficiale; Mesa 25.2.8 llvmpipe OpenGL 4.5 software; Xvfb
+Official Godot 4.7.2; Mesa 25.2.8 llvmpipe OpenGL 4.5 software; Xvfb
 
 ```sh
 LIBGL_ALWAYS_SOFTWARE=1 xvfb-run -a godot --path . --rendering-method gl_compatibility --rendering-driver opengl3 --audio-driver Dummy --script res://verify_render.gd -- res://hello.gdshader
 ```
 
-**Sintassi e semantica verificate.** Godot 4.7.2 ufficiale renderizza realmente il CanvasItem con OpenGL 4.5 Mesa 25.2.8 llvmpipe, backend software. Readback del SubViewport 130x10: i 13 campioni RGB coincidono esattamente con i byte ASCII di Hello, World!. Anche il consumatore della variante .gdshaderinc supera la stessa prova. Il warning V-Sync è conservato nel log e non altera i pixel; audio Dummy esplicito.
+**Syntax and semantics verified.** Official Godot 4.7.2 actually renders the CanvasItem with OpenGL 4.5 Mesa 25.2.8 llvmpipe, software backend. Readback of the 130x10 SubViewport: the 13 RGB samples match exactly the ASCII bytes of Hello, World!. The consumer of the .gdshaderinc variant also passes the same test. The V-Sync warning is kept in the log and does not alter the pixels; explicit Dummy audio.
 
-[Log con comandi, output e hash](verification/render.json). The previous Dummy compiler test remains in [toolchain.json](verification/toolchain.json).
+[Log with commands, output and hashes](verification/render.json). The previous Dummy compiler test remains in [toolchain.json](verification/toolchain.json).
 
 The pixels represent the bytes of the gray-scale greeting; this is the behavior of the sample, without text drawn by the driver.
 
-![Pixel renderizzati dallo shader](verification/rendered-main.png)
+![Pixels rendered by the shader](verification/rendered-main.png)
 
 ## Primary sources
 

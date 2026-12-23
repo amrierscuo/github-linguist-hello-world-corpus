@@ -8,7 +8,7 @@ Static Tcl template without placeholder: its text remains valid Tcl.
 
 Origin: copy of the original `examples/#709 Tcl/hello.tcl` file.
 
-Artefatto principale: `hello.tcl.in`.
+Main artifact: `hello.tcl.in`.
 
 Control provided, from the folder of the variant:
 

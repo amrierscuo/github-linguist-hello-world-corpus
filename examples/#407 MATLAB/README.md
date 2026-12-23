@@ -36,7 +36,7 @@ Initial state: created; syntax and behavioral verification pending. Toolchain no
 Sources:
 
 - [MathWorks — disp](https://www.mathworks.com/help/matlab/ref/disp.html)
-- [GNU Octave — manuale](https://docs.octave.org/latest/)
+- [GNU Octave — manual](https://docs.octave.org/latest/)
 
 ## Extension coverage
 

@@ -4,7 +4,7 @@ Fixture MSBuild XML with PropertyGroup and Target; .csproj extension retains the
 
 Provenience: original example written for the role of this suffix.
 
-Artefatto principale: `hello.csproj`.
+Main artifact: `hello.csproj`.
 
 Control provided, from the folder of the variant:
 

@@ -21,7 +21,7 @@ syntax and behavior verified.
 Official go is downloaded as portable archive and SHA-256 is verified vs go.dev.
 
 Actual verification of 2026-10-08T12:16:15.084445+00:00 on Windows x64: [log](verification/result.json).
-The log retains SHA-256 of sorgenti/checker, versioni/comandi real, exit codes, stdout/stderr and test limits.
+The log keeps the SHA-256 of sources and checker, the actual versions and commands, exit codes, stdout/stderr and test limits.
 
 ## Primary sources
 

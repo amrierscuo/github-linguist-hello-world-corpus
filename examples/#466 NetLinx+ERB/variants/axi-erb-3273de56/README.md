@@ -4,7 +4,7 @@ Role: ERB Template includes NetLinx with greeting function and audience assignme
 
 Origin: Original source written for the specific role of the variant, using the mentioned documentation.
 
-Required toolchain: ERB originale Ruby3.2.3; compiler/runtime NetLinx non preparati. The exact toolchain version for this variant was not verified in this batch.
+Required toolchain: original ERB Ruby3.2.3; NetLinx compiler/runtime not set up. The exact toolchain version for this variant was not verified in this batch.
 
 Proposed verification procedure, not performed, by the directory of the variant:
 

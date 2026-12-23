@@ -8,7 +8,7 @@ TypeScript CommonJS module determined by the suffix.
 
 Provenience: original example written for the role of this suffix.
 
-Artefatto principale: `hello.cts`.
+Main artifact: `hello.cts`.
 
 Control provided, from the folder of the variant:
 

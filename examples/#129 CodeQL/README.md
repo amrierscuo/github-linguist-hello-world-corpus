@@ -13,7 +13,7 @@ Run `codeql database create <scratch>; codeql query run --database <scratch> --o
 <details>
 <summary>Earlier instructions and evidence</summary>
 
-Voce canonica: `CodeQL`, tipo `programming`, `language_id: 424259634`.
+Canonical entry `CodeQL`, type `programming`, `language_id: 424259634`.
 
 Return one single line CodeQL with greeting column equal to Hello, World! by concatenation of strings.
 
@@ -41,7 +41,7 @@ Remaining requirements:
 
 - CodeQL native CLI is unavailable; query compile/evaluation remains pending and requires no external repository/account.
 
-Log reale: [native.json](verification/native.json), con comandi, exit code, stdout/stderr,
+Actual log: [native.json](verification/native.json), with commands, exit codes, stdout/stderr,
 toolchain versions and SHA-256 values for the artifacts. The `path_normalization` property documents
 local route replacements. `<corpus>` identifies the relative files included in
 final corpus, which were first verified in the staging directory.

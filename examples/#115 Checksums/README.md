@@ -20,7 +20,7 @@ Recorded status: syntax verified; behavior verified. Tried toolchain: GNU Coreut
 
 Primary sources or original references of the project:
 
-- [GNU Coreutils — verifica dei checksum](https://www.gnu.org/software/coreutils/manual/coreutils.html#sha2-utilities)
+- [GNU Coreutils — checksum verification](https://www.gnu.org/software/coreutils/manual/coreutils.html#sha2-utilities)
 
 ## Extension coverage
 

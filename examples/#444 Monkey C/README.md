@@ -13,7 +13,7 @@ Run `monkeyc -f monkey.jungle -d fenix7 -g -o greeting.prg -y <ephemeral DER key
 <details>
 <summary>Earlier instructions and evidence</summary>
 
-Voce canonica `Monkey C`, tipo `programming`, language_id `231751931`.
+Canonical entry `Monkey C`, type `programming`, language_id `231751931`.
 
 Launch a Garmin Connect IQ application and write greetings on the simulator console.
 
@@ -21,7 +21,7 @@ Launch a Garmin Connect IQ application and write greetings on the simulator cons
 
 Required genuine toolchain not available/configured, unavailable / not verified. Test environment: **Windows x64, Ubuntu 24.04 WSL2 for Linux tools**.
 
-Richiede SDK Garmin Connect IQ, device fenix7 e una chiave sviluppatore locale. Il manifest e le risorse PNG/XML sono originali.
+Requires the Garmin Connect IQ SDK, a fenix7 device and a local developer key. The manifest and the PNG/XML resources are original.
 
 Comando/procedura from the directory of the example, unless explicit indications:
 
@@ -41,8 +41,8 @@ Remaining requirements:
 
 - Garmin Connect IQ SDK, target-device simulator and local developer signing key are not configured.
 
-Log reale: [native.json](verification/native.json), con comandi, versioni, exit code,
-stdout/stderr and SHA-256 of artifacts. `path_normalization` describes the sun
+Actual log: [native.json](verification/native.json), with commands, versions, exit codes,
+stdout/stderr and SHA-256 of artifacts. `path_normalization` describes the
 local path substitutions; `<corpus>` identifies the final sources verified
 first in staging. Tool availability checks alone do not establish parsing or execution.
 Dependencies and build outputs stay in the working directory.

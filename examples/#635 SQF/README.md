@@ -45,7 +45,7 @@ The local variable is formatted and written with diag_log; a generic parser C do
 
 ## Toolchain and reproduction
 
-VM SQF Arma, versione da registrare
+Arma SQF VM, version to be recorded
 
 Commands from the example folder; use tools installed in PATH and a temporary copy for build/output. The test dependencies are isolated in work.
 

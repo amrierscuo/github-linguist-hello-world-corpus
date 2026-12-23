@@ -4,7 +4,7 @@ Role: Alias extension for the same text format as the main source.
 
 Origin: Byte-identical copy of the original corpus source: examples/#365 Kusto/hello.kql.
 
-Required toolchain: Microsoft.Azure.Kusto.Language12.4.1; PowerShell7 per il driver; query engine non preparato. The exact toolchain version for this variant was not verified in this batch.
+Required toolchain: Microsoft.Azure.Kusto.Language12.4.1; PowerShell7 for the driver; query engine not set up. The exact toolchain version for this variant was not verified in this batch.
 
 Proposed verification procedure, not performed, by the directory of the variant:
 

@@ -23,7 +23,7 @@ flow.cylc uses cycling mode integer and graph R1, with explicit task runtime. Th
 
 ## Toolchain and reproduction
 
-Cylc Flow 8.6.6; Python 3.12.3 su Ubuntu WSL
+Cylc Flow 8.6.6; Python 3.12.3 on Ubuntu WSL
 
 Commands in the example folder with the toolchain available in PATH. Use a temporary copy: databases, objects, audio and other test outputs do not belong to the corpus.
 

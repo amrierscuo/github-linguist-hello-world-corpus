@@ -4,7 +4,7 @@ Textual variation of the same format, with canon suffix .sql.
 
 Origin: copy of the original `examples/#637 SQLPL/hello.db2` file.
 
-Artefatto principale: `hello.sql`.
+Main artifact: `hello.sql`.
 
 Control provided, from the folder of the variant:
 

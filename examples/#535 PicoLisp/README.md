@@ -1,6 +1,6 @@
 # #535 PicoLisp
 
-Voce canonica `PicoLisp`, tipo `programming`, language_id `285`.
+Canonical entry `PicoLisp`, type `programming`, language_id `285`.
 
 Print greetings with prinl and exit the process PicoLisp.
 

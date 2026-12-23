@@ -22,7 +22,7 @@ On Linux/macOS the classpath separator is `:` instead of `;`.
 
 ## Verification performed
 
-syntax and behavior verified con ANTLR 4.13.2 e OpenJDK 21 su Windows.
+syntax and behavior verified with ANTLR 4.13.2 and OpenJDK 21 on Windows.
 The generation with `-Werror` and Java compilation have succeeded.:
 
 ```text
@@ -36,9 +36,9 @@ see `verification.log` for commands, origin and toolchain footprint.
 
 ## Primary sources
 
-- [ANTLR: download ufficiale 4.13.2](https://www.antlr.org/download.html)
-- [ANTLR: avvio, generazione e compilazione](https://github.com/antlr/antlr4/blob/4.13.2/doc/getting-started.md)
-- [ANTLR: regole del parser](https://github.com/antlr/antlr4/blob/4.13.2/doc/parser-rules.md)
+- [ANTLR: official 4.13.2 download](https://www.antlr.org/download.html)
+- [ANTLR: startup, generation and compilation](https://github.com/antlr/antlr4/blob/4.13.2/doc/getting-started.md)
+- [ANTLR: parser rules](https://github.com/antlr/antlr4/blob/4.13.2/doc/parser-rules.md)
 
 ## Extension coverage
 

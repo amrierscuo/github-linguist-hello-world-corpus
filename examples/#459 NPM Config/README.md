@@ -1,6 +1,6 @@
 # #459 NPM Config
 
-Voce canonica `NPM Config`, tipo `data`, language_id `685022663`.
+Canonical entry `NPM Config`, type `data`, language_id `685022663`.
 
 Read the Hello, World! value from the local NPM configuration of the project.
 
@@ -28,8 +28,8 @@ Remaining requirements:
 
 No residual requirement for the stated scope.
 
-Log reale: [native.json](verification/native.json), con comandi, versioni, exit code,
-stdout/stderr and SHA-256 of artifacts. `path_normalization` describes the sun
+Actual log: [native.json](verification/native.json), with commands, versions, exit codes,
+stdout/stderr and SHA-256 of artifacts. `path_normalization` describes the
 local path substitutions; `<corpus>` identifies the final sources verified
 first in staging. Tool availability checks alone do not establish parsing or execution.
 Dependencies and build outputs stay in the working directory.

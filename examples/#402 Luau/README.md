@@ -13,7 +13,7 @@ luau-analyze hello.luau
 luau hello.luau
 ```
 
-Risultato atteso: analisi senza errori; stdout Hello, World! e LF.
+Expected result: analysis without errors; stdout Hello, World! and LF.
 
 Luau is verified with its analizzatore/runtime, separately from Lua; it does not use API Roblox.
 
@@ -21,8 +21,8 @@ Recorded status: syntax verified; behavior verified. Toolchain: Luau official re
 
 Sources:
 
-- [Luau — sintassi](https://luau.org/syntax)
-- [Luau — release ufficiali](https://github.com/luau-lang/luau/releases)
+- [Luau — syntax](https://luau.org/syntax)
+- [Luau — official releases](https://github.com/luau-lang/luau/releases)
 
 ## Extension coverage
 

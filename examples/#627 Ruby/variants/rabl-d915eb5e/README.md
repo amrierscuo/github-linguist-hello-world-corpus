@@ -4,7 +4,7 @@ Template RABL JSON.
 
 Provenience: original example written for the role of this suffix.
 
-Artefatto principale: `hello.rabl`.
+Main artifact: `hello.rabl`.
 
 Control provided, from the folder of the variant:
 

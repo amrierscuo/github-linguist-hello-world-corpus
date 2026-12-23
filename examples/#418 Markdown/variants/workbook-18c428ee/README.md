@@ -1,6 +1,6 @@
 # 0418: Markdown: `.workbook`
 
-Ruolo: Xamarin Workbook testuale con YAML front matter e cella C#.
+Role: Textual Xamarin Workbook with YAML front matter and C# cell.
 
 Origin: Original source written for the specific role of the variant, using the mentioned documentation.
 

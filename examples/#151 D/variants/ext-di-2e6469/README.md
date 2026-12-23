@@ -1,6 +1,6 @@
 # 0151 D: variant `.di`
 
-Ruolo: Interface file D di con dichiarazione pubblica, implementazione e consumer separati.
+Role: D di interface file with public declaration, separate implementation and consumer.
 
 Type: **adapted**. Starting model: examples/#151 D/hello.d; adattato/originale content for this suffix.
 
@@ -20,7 +20,7 @@ Expected result: Hello, World!
 
 ## Status
 
-Artefatto: **created**.
+Artifact: **created**.
 syntax: **not verified**. behavior: **not verified**.
 No positive flag is inherited from the main sample or another suffix.
 Checking only the bytes or metadata does not establish parsing or execution.

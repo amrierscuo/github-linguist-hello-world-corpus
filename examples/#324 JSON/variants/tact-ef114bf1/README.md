@@ -19,7 +19,7 @@ Individual status: artifact created `true`, syntax verified `true`, behavior ver
 Blockers:
 
 - The language parser accepted the file; the application-specific schema, loader and semantics remain unverified.
-- L’estensione JSON canonica riguarda bHaptics Designer; nessun pattern aptico o progetto bHaptics viene dichiarato valido.
+- The canonical JSON extension concerns bHaptics Designer; no haptic pattern or bHaptics project is declared valid.
 
 SHA-256 of variant files:
 
@@ -36,4 +36,4 @@ Parsing JSON/JSON Lines real of the canonical grammar alone; no progetto/configu
 
 Log: `verification/native.json`. The proposed procedures above that were not run are distinct from the commands recorded in the log.
 
-Tool/versione osservata: 3.13.9
+Tool/version observed: 3.13.9

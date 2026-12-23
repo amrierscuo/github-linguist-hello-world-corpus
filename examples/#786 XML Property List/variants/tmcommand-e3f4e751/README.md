@@ -4,7 +4,7 @@ Property-list XML original for .tmCommand: payload suitable for command/grammar/
 
 Provenience: original example written for the role of this suffix.
 
-Artefatto principale: `hello.tmCommand`.
+Main artifact: `hello.tmCommand`.
 
 Control provided, from the folder of the variant:
 

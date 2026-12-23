@@ -1,10 +1,10 @@
 # 0378: Lean: `.hlean`
 
-Ruolo: Definizione Lean 2 HoTT di una stringa del saluto; eval riduce il termine. Non usa IO/main Lean 3.
+Role: Lean 2 HoTT definition of a greeting string; eval reduces the term. It does not use Lean 3 IO/main.
 
 Origin: Original source written for the specific role of the variant, using the mentioned documentation.
 
-Required toolchain: Lean3.51.1 community ufficiale Windows. The exact toolchain version for this variant was not verified in this batch.
+Required toolchain: Lean3.51.1 official community Windows. The exact toolchain version for this variant was not verified in this batch.
 
 Proposed verification procedure, not performed, by the directory of the variant:
 

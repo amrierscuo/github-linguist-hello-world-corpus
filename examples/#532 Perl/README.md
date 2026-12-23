@@ -1,6 +1,6 @@
 # #532 Perl
 
-Voce canonica `Perl`, tipo `programming`, language_id `282`.
+Canonical entry `Perl`, type `programming`, language_id `282`.
 
 Run a Perl program with World parameter interpolation.
 
@@ -22,14 +22,14 @@ Expected result: The conformed result contains Hello, World!, according to the f
 
 Artifact **created**; syntax **verified**; behavior **verified**.
 
-Syntax check e runtime reali, stdout esatto.
+Real syntax check and runtime, exact stdout.
 
 Remaining requirements:
 
 No residual requirement for the stated scope.
 
-Log reale: [native.json](verification/native.json), con comandi, versioni, exit code,
-stdout/stderr and SHA-256 of artifacts. `path_normalization` describes the sun
+Actual log: [native.json](verification/native.json), with commands, versions, exit codes,
+stdout/stderr and SHA-256 of artifacts. `path_normalization` describes the
 local path substitutions; `<corpus>` identifies the final sources verified
 first in staging. Tool availability checks alone do not establish parsing or execution.
 Dependencies and build outputs stay in the working directory.

@@ -2,7 +2,7 @@
 
 Role: GDB commands that can be loaded as an explicit initialization file; no global init change.
 
-Tipo variante: **alias**. Copia byte-identica di examples/#227 GDB/hello.gdb
+Variant type: **alias**. Byte-identical copy of examples/#227 GDB/hello.gdb
 
 Byte-identical copy of the stated model: byte equality is not equivalent to a new toolchain test on the new suffix.
 
@@ -20,7 +20,7 @@ Expected result: stdout exactly Hello, World! followed by newline; exit 0.
 
 ## Status
 
-Artefatto: **created**.
+Artifact: **created**.
 syntax: **not verified**. behavior: **not verified**.
 No positive flag is inherited from the main sample or another suffix.
 Checking only the bytes or metadata does not establish parsing or execution.

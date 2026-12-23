@@ -10,7 +10,7 @@ SMT - LIB2 uses string theory and str.++; Z3 produces sats and the value of the 
 
 ## Toolchain and reproduction
 
-Z3 solver5.1.0 originale
+Original Z3 solver5.1.0
 
 Commands from the example folder; use tools installed in PATH and a temporary copy for build/output. The test dependencies are isolated in work.
 
@@ -20,7 +20,7 @@ z3 hello.smt2
 
 ## Expected result and status
 
-sat e ((greeting "Hello, World!")).
+sat and ((greeting "Hello, World!")).
 
 Artifact created: yes. syntax verified: yes. behavior verified: yes.
 

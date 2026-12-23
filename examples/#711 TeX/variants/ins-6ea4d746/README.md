@@ -4,7 +4,7 @@ Installer DocStrip to extract a package, not a print program.
 
 Provenience: original example written for the role of this suffix.
 
-Artefatto principale: `hello.ins`.
+Main artifact: `hello.ins`.
 
 Control provided, from the folder of the variant:
 

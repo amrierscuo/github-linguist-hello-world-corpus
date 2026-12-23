@@ -11,11 +11,11 @@ Run `java -cp <E runtime and dependencies> org.erights.e.elang.interp.Rune hello
 <details>
 <summary>Earlier instructions and evidence</summary>
 
-Eseguire println in E e stampare Hello, World!.
+Run println in E and print Hello, World!.
 
 ## Toolchain
 
-E-on-Java ERights, launcher rune e JVM compatibile; versioni da registrare
+E-on-Java ERights, rune launcher and a compatible JVM; versions to be recorded
 
 ## Commands and procedure
 

@@ -17,11 +17,11 @@ Canonical entry and order from reference/languages.yml. The source and fixtures 
 
 Fill in Xtend and print Hello, World!.
 
-Programma Xtend originale con val e println. Un compilatore Java applicato direttamente al file non verifica Xtend.
+Original Xtend program with val and println. A Java compiler applied directly to the file does not verify Xtend.
 
 ## Toolchain and reproduction
 
-Eclipse Xtend compiler/Xbase, versione da registrare
+Eclipse Xtend compiler/Xbase, version to be recorded
 
 Commands from the example folder; use tools installed in PATH and a temporary copy for build/output. The test dependencies are isolated in work.
 
@@ -31,13 +31,13 @@ Eclipse Xtend: compilare Hello.xtend nel progetto Java di prova e avviare Hello.
 
 ## Expected result and status
 
-Hello, World! su stdout.
+Hello, World! on stdout.
 
 Artifact created: yes. syntax verified: no. behavior verified: no.
 
 Documented source; no original parser/compiler/runtime performed for this item.
 
-Impedimenti: Compiler Xtend/Xbase non predisposto; generazione Java ed esecuzione pendenti.
+Blockers: Xtend/Xbase compiler not set up; Java generation and execution pending.
 
 ## Primary sources
 

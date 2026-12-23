@@ -19,7 +19,7 @@ Shen runtime
 
 ## Procedure
 
-Caricare hello.shen in Shen e registrare output/versione.
+Load hello.shen in Shen and record output/version.
 
 ## Expected result
 
@@ -32,7 +32,7 @@ Syntax and behavioral verification pending.
 
 
 Remaining requirements:
-- Runtime Shen non predisposto.
+- Shen runtime not set up.
 
 ## Primary sources
 

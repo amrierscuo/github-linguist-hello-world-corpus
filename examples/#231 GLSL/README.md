@@ -6,7 +6,7 @@ Canonical type `programming`, language_id `124`.
 
 ## Toolchain and reproduction
 
-Compilazione statica con glslang 15.1.0 e SPIRV-Tools 2025.1. La nuova esecuzione usa Python 3.12.3, ModernGL 5.12.0 e glcontext 3.0.0 in Ubuntu 24.04 WSL2, Mesa 25.2.8 e llvmpipe (LLVM 20.1.2). Il contesto EGL riporta OpenGL 4.5 Core Profile.
+Static compilation with glslang 15.1.0 and SPIRV-Tools 2025.1. The new run uses Python 3.12.3, ModernGL 5.12.0 and glcontext 3.0.0 in Ubuntu 24.04 WSL2, Mesa 25.2.8 and llvmpipe (LLVM 20.1.2). The EGL context reports OpenGL 4.5 Core Profile.
 
 The [render_opengl.py](verification/render_opengl.py) driver requires EGL/Mesa and an OpenGL 4.5 context; Python dependencies are installed in an isolated environment outside the clone, for example:
 
@@ -40,13 +40,13 @@ spirv-val --target-env vulkan1.2 /tmp/corpus-hello.spv
 
 ## Status and evidence
 
-Sintassi e semantica del campione principale verificate. Tutti i 23 shader del corpus sono stati compilati separatamente con lo stadio esplicito e il loro SPIR-V è stato validato. I 9 fragment e le 4 varianti geometry sono stati caricati ed eseguiti singolarmente nella pipeline OpenGL.
+Syntax and semantics of the main sample verified. All 23 shaders of the corpus were compiled separately with the explicit stage and their SPIR-V was validated. The 9 fragment and the 4 geometry variants were loaded and run individually in the OpenGL pipeline.
 
 The 6 variants vertex, 2 tessellation and 2 ray-tracing have only syntax verified; their execution remains pending.
 
-Il [log nativo](verification/opengl_native.json) conserva comandi effettivi, versioni, timestamp UTC, exit/stdout/stderr, SHA256 e misure. Il readback RGB8 è esatto; i 13 code point sono `72,101,108,108,111,44,32,87,111,114,108,100,33`.
+The [native log](verification/opengl_native.json) keeps the actual commands, versions, UTC timestamps, exit/stdout/stderr, SHA256 and measurements. The RGB8 readback is exact; the 13 code points are `72,101,108,108,111,44,32,87,111,114,108,100,33`.
 
-La verifica usa un renderer software reale OpenGL; non attesta un'esecuzione Vulkan né hardware GPU fisico. La [precedente prova SPIR-V](verification/toolchain.json) rimane conservata. Dipendenze e prodotti compilati restano nella directory di lavoro.
+The verification uses a real OpenGL software renderer; it does not attest a Vulkan execution or physical GPU hardware. The [previous SPIR-V test](verification/toolchain.json) is still kept. Dependencies and compiled products remain in the working directory.
 
 ## Primary sources
 
@@ -56,7 +56,7 @@ La verifica usa un renderer software reale OpenGL; non attesta un'esecuzione Vul
 - [Context in ModernGL](https://moderngl.readthedocs.io/en/latest/reference/moderngl.html)
 - [Framebuffer readback](https://moderngl.readthedocs.io/en/latest/reference/framebuffer.html)
 - [Transform feedback](https://moderngl.readthedocs.io/en/latest/reference/vertex_array.html)
-- [Mesa e renderer software](https://docs.mesa3d.org/envvars.html)
+- [Mesa and renderer software](https://docs.mesa3d.org/envvars.html)
 
 ## Extension coverage
 

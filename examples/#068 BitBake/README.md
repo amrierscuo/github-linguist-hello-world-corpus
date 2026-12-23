@@ -1,6 +1,6 @@
 # #068 BitBake
 
-Voce canonica: `BitBake`, tipo `programming`, language_id `32`.
+Canonical entry `BitBake`, type `programming`, language_id `32`.
 
 Perform an original BitBake recipe with a Python do_build task that issues Hello, World!.
 

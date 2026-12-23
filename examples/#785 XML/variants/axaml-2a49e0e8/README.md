@@ -1,10 +1,10 @@
 # 0785: XML: `.axaml`
 
-View Avalonia XAML originale.
+Original Avalonia XAML view.
 
 Provenience: original example written for the role of this suffix.
 
-Artefatto principale: `hello.axaml`.
+Main artifact: `hello.axaml`.
 
 Control provided, from the folder of the variant:
 

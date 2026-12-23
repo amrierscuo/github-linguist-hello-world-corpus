@@ -4,7 +4,7 @@ Textual variation of the same format, with canon suffix .mud.
 
 Origin: copy of the original `examples/#803 ZIL/hello.zil` file.
 
-Artefatto principale: `hello.mud`.
+Main artifact: `hello.mud`.
 
 Control provided, from the folder of the variant:
 

@@ -5,7 +5,7 @@
 Latest extension checks:
 - `.regex`: CPython re engine: exact named capture, rejection controls. [Evidence](verification/native_20261104_followup_2e7265676578.json).
 
-Voce canonica `Regular Expression`, tipo `data`, language_id `363378884`.
+Canonical entry `Regular Expression`, type `data`, language_id `363378884`.
 
 Fill out a Python regex that recognizes World greeting and captures.
 
@@ -13,7 +13,7 @@ Fill out a Python regex that recognizes World greeting and captures.
 
 Python standard-library re regular expression engine, 3.13.9. Test environment: **Windows x64, Ubuntu 24.04 WSL2 for Linux tools**.
 
-Python 3.13.9 re nativo; dialetto dichiarato con named group (?P<name>...).
+Python 3.13.9 native re; declared dialect with a named group (?P<name>...).
 
 Comando/procedura from the directory of the example, unless explicit indications:
 
@@ -33,8 +33,8 @@ Remaining requirements:
 
 No residual requirement for the stated scope.
 
-Log reale: [native.json](verification/native.json), con comandi, versioni, exit code,
-stdout/stderr and SHA-256 of artifacts. `path_normalization` describes the sun
+Actual log: [native.json](verification/native.json), with commands, versions, exit codes,
+stdout/stderr and SHA-256 of artifacts. `path_normalization` describes the
 local path substitutions; `<corpus>` identifies the final sources verified
 first in staging. Tool availability checks alone do not establish parsing or execution.
 Dependencies and build outputs stay in the working directory.

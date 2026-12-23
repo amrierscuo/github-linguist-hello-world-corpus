@@ -6,11 +6,11 @@ Voice and canonical order of the `reference/languages.yml` of the corpus.Sources
 
 Run a HTML template + PHP and get the Hello, World! paragraph.
 
-Il template definisce audience in PHP e usa la forma <?= per interpolare htmlspecialchars. La verifica native lint precede l’esecuzione CLI; il markup esterno ai tag PHP viene preservato dal runtime.
+The template defines audience in PHP and uses the <?= form to interpolate htmlspecialchars. The native lint verification precedes the CLI execution; the markup outside the PHP tags is preserved by the runtime.
 
 ## Toolchain and reproduction
 
-PHP CLI8.3.6, Zend Engine4.3.6, pacchetto Ubuntu8.3.6-0ubuntu0.24.04.11
+PHP CLI8.3.6, Zend Engine4.3.6, Ubuntu package8.3.6-0ubuntu0.24.04.11
 
 Commands in the example folder with the tools available in PATH. Use a temporary copy for build and output; test dependencies are isolated in work.
 
@@ -24,7 +24,7 @@ php -n hello.phtml
 
 ## Expected result and status
 
-stdout <p>Hello, World!</p> seguito da newline; exit 0.
+stdout <p>Hello, World!</p> followed by a newline; exit 0.
 
 Artifact created: yes. syntax verified: yes. behavior verified: yes.
 

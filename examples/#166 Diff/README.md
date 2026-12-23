@@ -13,11 +13,11 @@ GNU GNU patch 2.7.6; diff (GNU diffutils) 3.10
 
 ## Commands and procedure
 
-diff -u --label a/hello.txt before/hello.txt --label b/hello.txt after/hello.txt; copiare before/hello.txt in build/hello.txt; da build: patch --batch -p1 -i ../hello.diff
+diff -u --label a/hello.txt before/hello.txt --label b/hello.txt after/hello.txt; copy before/hello.txt into build/hello.txt; from build: patch --batch -p1 -i ../hello.diff
 
 ## Expected result
 
-diff exit 1 perché esistono differenze; patch exit 0; file risultante uguale a after/hello.txt.
+diff exit 1 because there are differences; patch exit 0; resulting file equal to after/hello.txt.
 
 ## Status
 

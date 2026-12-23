@@ -21,7 +21,7 @@ Hello.curry declares a module and the main action:: IO (). ++ concatenate string
 
 ## Toolchain and reproduction
 
-PAKCS o altra implementazione Curry; versione effettiva da registrare
+PAKCS or another Curry implementation; actual version to be recorded
 
 Commands in the example folder with the toolchain available in PATH. Use a temporary copy: databases, objects, audio and other test outputs do not belong to the corpus.
 
@@ -33,7 +33,7 @@ Infine: :quit
 
 ## Expected result and status
 
-stdout Hello, World! seguito da newline.
+stdout Hello, World! followed by newline.
 
 Artifact created: yes. syntax verified: no. behavior verified: no.
 

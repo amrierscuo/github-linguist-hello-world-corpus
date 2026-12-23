@@ -1,10 +1,10 @@
 # 0785: XML: `.xul`
 
-XUL legacy UI markup originale.
+Original XUL legacy UI markup.
 
 Provenience: original example written for the role of this suffix.
 
-Artefatto principale: `hello.xul`.
+Main artifact: `hello.xul`.
 
 Control provided, from the folder of the variant:
 

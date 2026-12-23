@@ -1,6 +1,6 @@
 # #686 SubRip Text
 
-Voce canonica `SubRip Text`, tipo `data`, language_id `360`.
+Canonical entry `SubRip Text`, type `data`, language_id `360`.
 
 Decode a SubRip subtitling with greeting and interval of two seconds.
 
@@ -8,7 +8,7 @@ Decode a SubRip subtitling with greeting and interval of two seconds.
 
 Existing PySRT format parser, 1.1.2. Test environment: **Windows x64, Ubuntu 24.04 WSL2 for Linux tools**.
 
-Parser esistente pysrt 1.1.2.
+Existing pysrt 1.1.2 parser.
 
 Comando/procedura from the directory of the example, unless explicit indications:
 
@@ -28,8 +28,8 @@ Remaining requirements:
 
 No residual requirement for the stated scope.
 
-Log reale: [native.json](verification/native.json), con comandi, versioni, exit code,
-stdout/stderr and SHA-256 of artifacts. `path_normalization` describes the sun
+Actual log: [native.json](verification/native.json), with commands, versions, exit codes,
+stdout/stderr and SHA-256 of artifacts. `path_normalization` describes the
 local path substitutions; `<corpus>` identifies the final sources verified
 first in staging. Tool availability checks alone do not establish parsing or execution.
 Dependencies and build outputs stay in the working directory.

@@ -13,7 +13,7 @@ Run `configure; make; fancy hello.fy`.
 <details>
 <summary>Earlier instructions and evidence</summary>
 
-Voce canonica `Fancy`, tipo `programming`, language_id `109`.
+Canonical entry `Fancy`, type `programming`, language_id `109`.
 
 Send println to a Fancy string containing greeting.
 
@@ -41,10 +41,10 @@ Remaining requirements:
 
 - Fancy and its required Rubinius VM are unavailable.
 
-Log reale: [native.json](verification/native.json), con comandi, versioni, exit code,
-stdout/stderr and SHA-256 of artifacts. `path_normalization` describes the sun
-sostituzioni dei percorsi locali; `<corpus>` identifica la collocazione finale dei
-sources verified in staging. The only available probe do not attest parsing
+Actual log: [native.json](verification/native.json), with commands, versions, exit codes,
+stdout/stderr and SHA-256 of artifacts. `path_normalization` describes the
+local path substitutions; `<corpus>` identifies the final location of the
+sources verified in staging. Tool availability checks alone do not establish parsing
 or execution. Dependencies and build outputs stay in the working directory.
 
 ## Primary sources

@@ -1,12 +1,12 @@
 # #208 Fennel
 
-Voce canonica `Fennel`, tipo `programming`, language_id `239946126`.
+Canonical entry `Fennel`, type `programming`, language_id `239946126`.
 
 Fill out a Fennel program in Lua and concatenare/stampare the recipient.
 
 ## Toolchain and reproduction
 
-Official Fennel compiler/interpreter CLI with Lua 5.4 — Fennel 1.6.0; Lua 5.4.6  Copyright (C) 1994-2023 Lua.org, PUC-Rio. Ambiente della prova: **Ubuntu 24.04 WSL2/Linux x86_64**.
+Official Fennel compiler/interpreter CLI with Lua 5.4 — Fennel 1.6.0; Lua 5.4.6  Copyright (C) 1994-2023 Lua.org, PUC-Rio. Test environment: **Ubuntu 24.04 WSL2/Linux x86_64**.
 
 Compiler/CLI Fennel official 1.6.0 and Lua 5.4.6. fennel-1.6.0 is the original compiler script, placed in an instrument directory external to the corpus.
 
@@ -28,10 +28,10 @@ Remaining requirements:
 
 No residual requirement for the stated scope.
 
-Log reale: [native.json](verification/native.json), con comandi, versioni, exit code,
-stdout/stderr and SHA-256 of artifacts. `path_normalization` describes the sun
-sostituzioni dei percorsi locali; `<corpus>` identifica la collocazione finale dei
-sources verified in staging. The only available probe do not attest parsing
+Actual log: [native.json](verification/native.json), with commands, versions, exit codes,
+stdout/stderr and SHA-256 of artifacts. `path_normalization` describes the
+local path substitutions; `<corpus>` identifies the final location of the
+sources verified in staging. Tool availability checks alone do not establish parsing
 or execution. Dependencies and build outputs stay in the working directory.
 
 ## Primary sources

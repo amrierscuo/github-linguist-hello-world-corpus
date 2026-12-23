@@ -21,7 +21,7 @@ hello.dm redefines /world/New(), recalls..() and uses the output of the world. h
 
 ## Toolchain and reproduction
 
-BYOND DreamMaker e DreamDaemon; versioni effettive da registrare
+BYOND DreamMaker and DreamDaemon; actual versions to be recorded
 
 Commands in the example folder with the toolchain available in PATH. Use a temporary copy: databases, objects, audio and other test outputs do not belong to the corpus.
 
@@ -41,7 +41,7 @@ Artifact created: yes. syntax verified: no. behavior verified: no.
 
 The source is documented; native parser/compilatore/runtime has not been performed for this item.
 
-Impedimenti: Toolchain BYOND non preparata; compilazione DM e runtime DreamDaemon restano da eseguire.
+Blockers: BYOND toolchain not set up; DM compilation and DreamDaemon runtime remain to be run.
 
 ## Primary sources
 

@@ -12,7 +12,7 @@ npm install; node check.cjs
 
 ## Expected result
 
-HTML esattamente <h1>Hello, World!</h1> più newline; <world> viene escaped correttamente.
+HTML exactly <h1>Hello, World!</h1> plus newline; <world> is escaped correctly.
 
 ## Status
 

@@ -7,7 +7,7 @@ Latest extension checks:
 - `.f08`: Compiled and ran the exact variant with the declared fixed or free source form; .fpp also used the compiler preprocessor. [Evidence](verification/native_20261104_followup_2e663038.json).
 - `.f95`: Compiled and ran the exact variant with the declared fixed or free source form; .fpp also used the compiler preprocessor. [Evidence](verification/native_20261104_followup_2e663935.json).
 
-Voce canonica `Fortran Free Form`, tipo `programming`, language_id `761352333`.
+Canonical entry `Fortran Free Form`, type `programming`, language_id `761352333`.
 
 Fill out a Fortran 2008 program in free form and print a parametric concatenation.
 
@@ -35,10 +35,10 @@ Remaining requirements:
 
 No residual requirement for the stated scope.
 
-Log reale: [native.json](verification/native.json), con comandi, versioni, exit code,
-stdout/stderr and SHA-256 of artifacts. `path_normalization` describes the sun
-sostituzioni dei percorsi locali; `<corpus>` identifica la collocazione finale dei
-sources verified in staging. The only available probe do not attest parsing
+Actual log: [native.json](verification/native.json), with commands, versions, exit codes,
+stdout/stderr and SHA-256 of artifacts. `path_normalization` describes the
+local path substitutions; `<corpus>` identifies the final location of the
+sources verified in staging. Tool availability checks alone do not establish parsing
 or execution. Dependencies and build outputs stay in the working directory.
 
 ## Primary sources

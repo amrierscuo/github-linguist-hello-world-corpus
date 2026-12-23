@@ -23,7 +23,7 @@ Hello, World!
 
 syntax and behavior verified.
 
-UID usa example.invalid; nessun evento viene importato in calendari reali. Il parser decodifica l’escaping della virgola e preserva Summary/date.
+UID uses example.invalid; no event is imported into real calendars. The parser decodes the comma escaping and preserves Summary/date.
 
 Real check 2026-10-08T13:38:35.257218+00:00: [log](verification/result.json).
 The log includes SHA-256 of sorgenti/checker, versions, commands, exit codes, stdout/stderr and verification field.

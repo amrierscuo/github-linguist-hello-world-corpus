@@ -21,5 +21,5 @@ Recorded status: syntax verified; behavior verified. Toolchain: Go 1.27.1 + src.
 
 Sources of linguaggio/formato and original implementations:
 
-- [Elvish — formato transcript e parser](https://pkg.go.dev/src.elv.sh/pkg/transcript)
-- [Elvish — test transcript originali](https://github.com/elves/elvish/blob/main/docs/testing.md)
+- [Elvish — transcript format and parser](https://pkg.go.dev/src.elv.sh/pkg/transcript)
+- [Elvish — original transcript tests](https://github.com/elves/elvish/blob/main/docs/testing.md)

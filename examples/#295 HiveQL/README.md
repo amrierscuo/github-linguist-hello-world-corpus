@@ -19,11 +19,11 @@ Voice and canonical order of the `reference/languages.yml` of the corpus.Sources
 
 Analyze HiveQL and, with a Hive engine, return the greeting column = Hello, World!.
 
-Il parser originale SQLGlot viene invocato con read=hive e rigenera la query nel medesimo dialetto. Questo controlla il parsing HiveQL; l’esecuzione Apache Hive della funzione concat non è stata effettuata. Non si equipara un risultato SQLite alla semantica Hive.
+The original SQLGlot parser is invoked with read=hive and regenerates the query in the same dialect. This checks HiveQL parsing; the Apache Hive execution of the concat function was not performed. A SQLite result is not treated as equivalent to Hive semantics.
 
 ## Toolchain and reproduction
 
-SQLGlot30.21.0 parser Hive; Apache Hive per query runtime non preparato
+SQLGlot30.21.0 Hive parser; Apache Hive for runtime queries not set up
 
 Commands in the example folder with the tools available in PATH. Use a temporary copy for build and output; test dependencies are isolated in work.
 
@@ -43,7 +43,7 @@ Artifact created: yes. syntax verified: yes. behavior verified: no.
 
 The `verification/toolchain.json` log records provenance and versions, SHA-256 of sources, actual commands, exit/stdout/stderr and test scope.
 
-Impedimenti: Apache Hive e il relativo runtime query non preparati; semantica pendente.
+Blockers: Apache Hive and its query runtime not set up; semantics pending.
 
 ## Primary sources
 

@@ -1,6 +1,6 @@
 # #809 Zmodel
 
-Voce canonica e ordine originali di reference/languages.yml.
+Original canonical entry and order from reference/languages.yml.
 
 Analyze a Zmodel scheme with default greeting.
 
@@ -17,13 +17,13 @@ python verify.py .tools .tools-prisma
 
 ## Status and evidence
 
-Artefatto created; syntax verified; behavior verified.
+Artifact created; syntax verified; behavior verified.
 
 The official ZenStack parser uploads the original scheme and its PrismaSchemaGenerator produces the Prisma scheme. Prisma 6 valid and generates SQL; SQLite inserts a row without message and checks the default greeting. The policy allow is not exercised through a ORM client. Dependencies and results are isolated from the sample folder.
 
 Expected result: Hello, World!.
 
-Log reale: [verification/result.json](verification/result.json) con comandi, versioni, exit code, stdout/stderr e SHA-256. Nessun accesso a servizi cloud o database remoti.
+Real log: [verification/result.json](verification/result.json) with commands, versions, exit code, stdout/stderr and SHA-256. No access to cloud services or remote databases.
 
 ## Primary sources
 

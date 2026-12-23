@@ -1,6 +1,6 @@
 # #447 MoonScript
 
-Voce canonica `MoonScript`, tipo `programming`, language_id `238`.
+Canonical entry `MoonScript`, type `programming`, language_id `238`.
 
 Fill out a MoonScript source with interpolation and then execute the generated Lua.
 
@@ -22,14 +22,14 @@ Expected result: Hello, World!
 
 Artifact **created**; syntax **verified**; behavior **verified**.
 
-La libreria moonscript.base.to_lua autentica genera codice; il runtime Lua lo carica ed esegue. Nessun parser sostitutivo.
+The authentic moonscript.base.to_lua library generates code; the Lua runtime loads and executes it. No replacement parser.
 
 Remaining requirements:
 
 No residual requirement for the stated scope.
 
-Log reale: [native.json](verification/native.json), con comandi, versioni, exit code,
-stdout/stderr and SHA-256 of artifacts. `path_normalization` describes the sun
+Actual log: [native.json](verification/native.json), with commands, versions, exit codes,
+stdout/stderr and SHA-256 of artifacts. `path_normalization` describes the
 local path substitutions; `<corpus>` identifies the final sources verified
 first in staging. Tool availability checks alone do not establish parsing or execution.
 Dependencies and build outputs stay in the working directory.

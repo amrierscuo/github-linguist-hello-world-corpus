@@ -10,7 +10,7 @@ Analyze SSH Config and evaluate the GREETING = Hello, World! option.
 
 ## Toolchain and reproduction
 
-OpenSSH9.6p1 originale
+Original OpenSSH9.6p1
 
 Commands from the example folder; use tools installed in PATH and a temporary copy for build/output. The test dependencies are isolated in work.
 
@@ -20,7 +20,7 @@ ssh -G -F ssh-config hello-world
 
 ## Expected result and status
 
-hostname hello-world.example.invalid e setenv GREETING=Hello, World!.
+hostname hello-world.example.invalid and setenv GREETING=Hello, World!.
 
 Artifact created: yes. syntax verified: yes. behavior verified: yes.
 

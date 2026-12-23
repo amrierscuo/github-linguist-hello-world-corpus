@@ -8,7 +8,7 @@ Textual variation of the same format, with canon suffix .bash.
 
 Origin: copy of the original `examples/#656 Shell/hello.sh` file.
 
-Artefatto principale: `hello.bash`.
+Main artifact: `hello.bash`.
 
 Control provided, from the folder of the variant:
 

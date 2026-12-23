@@ -6,7 +6,7 @@
 
 Role: GraphQL SDL diagram, distinct from the operating document; byte-identical copy of the original native scheme.
 
-Tipo variante: **alias**. Copia byte-identica di examples/#270 GraphQL/schema.graphql
+Variant type: **alias**. Byte-identical copy of examples/#270 GraphQL/schema.graphql
 
 Byte-identical copy of the stated model: byte equality is not equivalent to a new toolchain test on the new suffix.
 
@@ -23,7 +23,7 @@ GraphQL buildSchema(readFileSync("hello.graphqls")); query { greeting } con reso
 Expected result: greeting= Hello, World!; correct Reader control and null input; PASS.
 
 ## Earlier status
-Artefatto: **created**.
+Artifact: **created**.
 syntax: **not verified**. behavior: **not verified**.
 No positive flag is inherited from the main sample or another suffix.
 Checking only the bytes or metadata does not establish parsing or execution.

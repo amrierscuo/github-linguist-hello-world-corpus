@@ -15,7 +15,7 @@ Show greeting with alert in the .opal dialect of the baseline.
 
 ## Toolchain
 
-Runtime Opal compatibile con StoneCypher/DeepakChopra_Opal
+Opal runtime compatible with StoneCypher/DeepakChopra_Opal
 
 ## Procedure
 
@@ -23,7 +23,7 @@ Charge hello.opal in the runtime compatible with the upstream sample; record com
 
 ## Expected result
 
-Finestra alert con Hello, World!.
+Alert window with Hello, World!.
 
 ## Status
 

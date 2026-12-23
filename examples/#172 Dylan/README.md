@@ -15,7 +15,7 @@ Fill out an executable Dylan library and write Hello, World! with format-out.
 
 ## Toolchain
 
-Open Dylan con librerie common-dylan/io; versione concreta da registrare
+Open Dylan with common-dylan/io libraries; concrete version to be recorded
 
 ## Commands and procedure
 
@@ -32,7 +32,7 @@ Syntax and behavioral verification pending.
 library.dylan declares library and module, hello.lid first lists the statement and then the program. The program uses the format-out module console format. Dylan toolchain has not been replaced with a generic parser.
 
 Remaining requirements:
-- Toolchain Open Dylan e librerie non predisposte; compilazione/linking/esecuzione pending.
+- Open Dylan toolchain and libraries not set up; compilation/linking/execution pending.
 
 ## Primary sources and format reference
 

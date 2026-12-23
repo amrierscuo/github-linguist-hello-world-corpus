@@ -23,7 +23,7 @@ msgfmt --check --check-format hello.pot -o <output>/template.mo; gettext reader:
 Expected result: valid template catalog; msgid Hello, World! not translated.
 
 ## Earlier status and evidence
-Artefatto: **created**.
+Artifact: **created**.
 syntax: **not verified**. behavior: **not verified**.
 No positive flag is inherited from the main sample or another suffix.
 Checking only the bytes or metadata does not establish parsing or execution.

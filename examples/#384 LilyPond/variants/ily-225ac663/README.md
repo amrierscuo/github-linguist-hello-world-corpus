@@ -4,7 +4,7 @@ Role: Includes LilyPond with greeting markup; separate driver includes it.
 
 Origin: Original source written for the specific role of the variant, using the mentioned documentation.
 
-Required toolchain: LilyPond 2.24 compatibile; versione effettiva da registrare. The exact toolchain version for this variant was not verified in this batch.
+Required toolchain: compatible LilyPond 2.24; actual version to be recorded. The exact toolchain version for this variant was not verified in this batch.
 
 Proposed verification procedure, not performed, by the directory of the variant:
 

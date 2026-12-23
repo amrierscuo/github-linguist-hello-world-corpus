@@ -44,7 +44,7 @@ This protocol has not been executed and there is no proof of print.
 
 ## Expected result
 
-Assembly exit 0, zero errori fatali e warning. Obiettivo CPU: A=00110 e HOLD ripetuto; codici dati 00110 00145 00154 00154 00157 00054 00040 00127 00157 00162 00154 00144 00041.
+Assembly exit 0, zero fatal errors and warnings. CPU target: A=00110 and repeated HOLD; data codes 00110 00145 00154 00154 00157 00054 00040 00127 00157 00162 00154 00144 00041.
 
 ## State of the test
 

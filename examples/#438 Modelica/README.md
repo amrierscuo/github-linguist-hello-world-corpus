@@ -31,7 +31,7 @@ Initial state: created; syntax and behavioral verification pending. Toolchain no
 
 Sources:
 
-- [Modelica — linguaggio e specifica](https://specification.modelica.org/maint/3.6/)
+- [Modelica — language and specification](https://specification.modelica.org/maint/3.6/)
 - [OpenModelica — scripting](https://openmodelica.org/doc/OpenModelicaUsersGuide/latest/scripting_api.html)
 
 ## Extension coverage

@@ -20,7 +20,7 @@ python verify.py
 
 ## Expected result and status
 
-1 file/request riuscito, body esatto Hello, World!, seguito da CLEANUP; exit 0.
+1 file/request succeeded, exact body Hello, World!, followed by CLEANUP; exit 0.
 
 Artifact created: yes. syntax verified: yes. behavior verified: yes.
 

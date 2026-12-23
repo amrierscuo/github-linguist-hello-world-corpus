@@ -31,13 +31,13 @@ Caricare hello.nas nel contesto Nasal FlightGear.
 
 ## Expected result and status
 
-Hello, World! seguito da newline; exit0.
+Hello, World! followed by a newline; exit0.
 
 Artifact created: yes. syntax verified: no. behavior verified: no.
 
 Documented source; no original parser/compiler/runtime performed for this item.
 
-Impedimenti: Nasal/FlightGear non preparati; runtime pendente.
+Blockers: Nasal/FlightGear not set up; runtime pending.
 
 ## Primary sources
 

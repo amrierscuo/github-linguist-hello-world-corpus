@@ -4,7 +4,7 @@ Role: Header Pawn with stock function not to impose main in the included file.
 
 Origin: Original source written for the specific role of the variant, using the mentioned documentation.
 
-Required toolchain: Required genuine compiler/runtime, non disponibile / non verificata. The exact toolchain version for this variant was not verified in this batch.
+Required toolchain: Required genuine compiler/runtime, unavailable / not verified. The exact toolchain version for this variant was not verified in this batch.
 
 Proposed verification procedure, not performed, by the directory of the variant:
 

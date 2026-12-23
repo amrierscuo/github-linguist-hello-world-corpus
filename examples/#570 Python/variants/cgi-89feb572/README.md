@@ -8,7 +8,7 @@ Entrypoint CGI emitting header HTTP and greeting body.
 
 Provenience: original example written for the role of this suffix.
 
-Artefatto principale: `hello.cgi`.
+Main artifact: `hello.cgi`.
 
 Control provided, from the folder of the variant:
 

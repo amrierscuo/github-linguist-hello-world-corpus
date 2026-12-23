@@ -1,6 +1,6 @@
 # #124 Clojure
 
-Voce canonica: `Clojure`, tipo `programming`, `language_id: 62`.
+Canonical entry `Clojure`, type `programming`, `language_id: 62`.
 
 Concatenate the two parts of the greeting in a binding let Clojure and print them with println.
 
@@ -28,7 +28,7 @@ Remaining requirements:
 
 No residual requirement for the stated scope.
 
-Log reale: [native.json](verification/native.json), con comandi, exit code, stdout/stderr,
+Actual log: [native.json](verification/native.json), with commands, exit codes, stdout/stderr,
 toolchain versions and SHA-256 values for the artifacts. The `path_normalization` property documents
 local route replacements. `<corpus>` identifies the relative files included in
 final corpus, which were first verified in the staging directory.

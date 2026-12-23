@@ -21,7 +21,7 @@ syntax and behavior verified.
 The verification uses the original CLI running GnoVM, not the Go compiler on a renamed source.
 
 Actual verification of 2026-10-08T12:15:44.133484+00:00 on WSL Ubuntu 24.04.3 x86_64: [log](verification/result.json).
-The log retains SHA-256 of sorgenti/checker, versioni/comandi real, exit codes, stdout/stderr and test limits.
+The log keeps the SHA-256 of sources and checker, the actual versions and commands, exit codes, stdout/stderr and test limits.
 
 ## Primary sources
 

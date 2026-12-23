@@ -1,6 +1,6 @@
 # 0537: Pike: `.pmod`
 
-Ruolo: Modulo Pike con funzione greeting; driver usa compile_file.
+Role: Pike module with greeting function; driver uses compile_file.
 
 Origin: Original source written for the specific role of the variant, using the mentioned documentation.
 

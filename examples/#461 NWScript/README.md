@@ -19,13 +19,13 @@ Canonical entry and order from reference/languages.yml. The source and fixtures 
 
 ## Goal
 
-Eseguire main NWScript e inviare Hello, World! al log tramite PrintString.
+Run NWScript main and send Hello, World! to the log via PrintString.
 
 main concatenate a string and call PrintString. Requires builtin statements and VM of the game; GCC is not a NWScript compiler.
 
 ## Toolchain and reproduction
 
-Compiler e VM Neverwinter Nights/NWScript originali; versione da registrare
+Original Neverwinter Nights/NWScript compiler and VM; version to be recorded
 
 Commands from the example folder; use tools installed in PATH and a temporary copy for build/output. The test dependencies are isolated in work.
 

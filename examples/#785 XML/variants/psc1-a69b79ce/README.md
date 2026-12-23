@@ -4,7 +4,7 @@ PowerShell console descriptor without snap-in; companion performs greeting in th
 
 Provenience: original example written for the role of this suffix.
 
-Artefatto principale: `hello.psc1`.
+Main artifact: `hello.psc1`.
 
 Control provided, from the folder of the variant:
 

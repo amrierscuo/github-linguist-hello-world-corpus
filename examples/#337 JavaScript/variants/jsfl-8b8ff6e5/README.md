@@ -1,6 +1,6 @@
 # 0337: JavaScript: `.jsfl`
 
-Ruolo: Script Adobe Animate JSFL; log tramite host fl.
+Role: Adobe Animate JSFL script; logging through the fl host.
 
 Origin: Original source written for the specific role of the variant, using the mentioned documentation.
 

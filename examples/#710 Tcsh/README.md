@@ -4,13 +4,13 @@ Canonical entry and order from reference/languages.yml. The source and fixtures 
 
 ## Goal
 
-Eseguire Tcsh e stampare Hello, World!.
+Run Tcsh and print Hello, World!.
 
 The script uses set and expansion of the variable; -f disables personal boot files.
 
 ## Toolchain and reproduction
 
-Tcsh6.24.10 originale
+Original Tcsh6.24.10
 
 Commands from the example folder; use tools installed in PATH and a temporary copy for build/output. The test dependencies are isolated in work.
 
@@ -20,7 +20,7 @@ tcsh -f hello.tcsh
 
 ## Expected result and status
 
-Hello, World! su stdout.
+Hello, World! on stdout.
 
 Artifact created: yes. syntax verified: yes. behavior verified: yes.
 

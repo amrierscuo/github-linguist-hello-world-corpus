@@ -12,7 +12,7 @@ dhall version; dhall type --file hello.dhall; dhall text --file hello.dhall
 
 ## Expected result
 
-Tipo Text; export text restituisce esattamente Hello, World!, exit 0.
+Type Text; export text returns exactly Hello, World!, exit 0.
 
 ## Status
 

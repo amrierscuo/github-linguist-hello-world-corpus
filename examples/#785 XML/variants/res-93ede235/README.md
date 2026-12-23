@@ -1,10 +1,10 @@
 # 0785: XML: `.res`
 
-Fixture IEC61499 ResourceType XML con rete vuota; nessuna esecuzione PLC dichiarata.
+IEC61499 ResourceType XML fixture with empty network; no PLC execution declared.
 
 Provenience: original example written for the role of this suffix.
 
-Artefatto principale: `hello.res`.
+Main artifact: `hello.res`.
 
 Control provided, from the folder of the variant:
 

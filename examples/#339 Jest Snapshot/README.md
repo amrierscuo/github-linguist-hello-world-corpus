@@ -21,7 +21,7 @@ Recorded status: syntax verified; behavior verified. Toolchain: Node.js 22.20.0 
 Sources:
 
 - [Jest — snapshot testing](https://jestjs.io/docs/snapshot-testing)
-- [Jest — implementazione SnapshotState](https://github.com/jestjs/jest/tree/main/packages/jest-snapshot)
+- [Jest — SnapshotState implementation](https://github.com/jestjs/jest/tree/main/packages/jest-snapshot)
 
 Install the dependencies in a separate directory:
 

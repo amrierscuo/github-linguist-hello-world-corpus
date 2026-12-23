@@ -15,7 +15,7 @@ Send println to a string in the runtime I.
 
 ## Toolchain
 
-IoLanguage Io; versione da registrare
+IoLanguage Io; version to be recorded
 
 ## Commands and procedure
 
@@ -32,7 +32,7 @@ Syntax and behavioral verification pending.
 The program uses the dispatch to messages of Io and the println method of the string. No translation to other languages is used to count verification.
 
 Remaining requirements:
-- Interprete Io nativo non preparato; parsing/evaluation pending.
+- Native Io interpreter not set up; parsing/evaluation pending.
 
 ## Primary sources
 

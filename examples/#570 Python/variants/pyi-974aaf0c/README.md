@@ -4,7 +4,7 @@ Type stub Python: describes the function, does not perform the body.
 
 Provenience: original example written for the role of this suffix.
 
-Artefatto principale: `hello.pyi`.
+Main artifact: `hello.pyi`.
 
 Control provided, from the folder of the variant:
 

@@ -4,7 +4,7 @@ Sketch Processing Python Mode: defines setup and uses API host.
 
 Provenience: original example written for the role of this suffix.
 
-Artefatto principale: `hello.pyde`.
+Main artifact: `hello.pyde`.
 
 Control provided, from the folder of the variant:
 

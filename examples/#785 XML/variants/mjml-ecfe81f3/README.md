@@ -4,7 +4,7 @@ Template MJML for original email.
 
 Provenience: original example written for the role of this suffix.
 
-Artefatto principale: `hello.mjml`.
+Main artifact: `hello.mjml`.
 
 Control provided, from the folder of the variant:
 

@@ -1,6 +1,6 @@
 # 0180 Eagle: variant `.brd`
 
-Ruolo: Documento PCB EAGLE XML con board/plain/text su layer tPlace; non schematic rinominato.
+Role: EAGLE XML PCB document with board/plain/text on layer tPlace; not a renamed schematic.
 
 Type: **adapted**. Starting model: examples/#180 Eagle/hello.sch; adattato/originale content for this suffix.
 
@@ -20,7 +20,7 @@ Expected result: Hello, World!
 
 ## Status
 
-Artefatto: **created**.
+Artifact: **created**.
 syntax: **not verified**. behavior: **not verified**.
 No positive flag is inherited from the main sample or another suffix.
 Checking only the bytes or metadata does not establish parsing or execution.

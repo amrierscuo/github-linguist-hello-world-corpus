@@ -4,7 +4,7 @@ VB6 UserControl containing a native Label; no resource .frx invented.
 
 Provenience: original example written for the role of this suffix.
 
-Artefatto principale: `hello.ctl`.
+Main artifact: `hello.ctl`.
 
 Control provided, from the folder of the variant:
 

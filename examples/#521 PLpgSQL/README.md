@@ -1,12 +1,12 @@
 # #521 PLpgSQL
 
-Voce canonica `PLpgSQL`, tipo `programming`, language_id `274`.
+Canonical entry `PLpgSQL`, type `programming`, language_id `274`.
 
-Creare una funzione PL/pgSQL temporanea parametrica e verificarne due risultati.
+Create a temporary parametric PL/pgSQL function and verify two of its results.
 
 ## Toolchain and reproduction
 
-Authentic PostgreSQL PL/pgSQL engine — psql (PostgreSQL) 16.15 (Ubuntu 16.15-0ubuntu0.24.04.1). Ambiente della prova: **Windows x64, Ubuntu 24.04 WSL2 for Linux tools**.
+Authentic PostgreSQL PL/pgSQL engine — psql (PostgreSQL) 16.15 (Ubuntu 16.15-0ubuntu0.24.04.1). Test environment: **Windows x64, Ubuntu 24.04 WSL2 for Linux tools**.
 
 PostgreSQL 16.15 with local role and test database; the function lives in pg_temp and the transaction ends with ROLLBACK.
 
@@ -22,14 +22,14 @@ Expected result: The conformed result contains Hello, World!, according to the f
 
 Artifact **created**; syntax **verified**; behavior **verified**.
 
-La prova autentica esegue CREATE FUNCTION, SELECT World, controllo Reader e rollback. Nessun oggetto persistente.
+The authentic test runs CREATE FUNCTION, SELECT World, Reader check and rollback. No persistent object.
 
 Remaining requirements:
 
 No residual requirement for the stated scope.
 
-Log reale: [native.json](verification/native.json), con comandi, versioni, exit code,
-stdout/stderr and SHA-256 of artifacts. `path_normalization` describes the sun
+Actual log: [native.json](verification/native.json), with commands, versions, exit codes,
+stdout/stderr and SHA-256 of artifacts. `path_normalization` describes the
 local path substitutions; `<corpus>` identifies the final sources verified
 first in staging. Tool availability checks alone do not establish parsing or execution.
 Dependencies and build outputs stay in the working directory.

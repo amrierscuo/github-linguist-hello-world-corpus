@@ -4,7 +4,7 @@ Original handwritten TeX auxiliary control: defines a persistent macro for the c
 
 Provenience: original example written for the role of this suffix.
 
-Artefatto principale: `hello.aux`.
+Main artifact: `hello.aux`.
 
 Control provided, from the folder of the variant:
 
@@ -17,9 +17,9 @@ Expected result: law document hello.aux and display Hello, World!.
 
 Status: created; syntax verified; behavior verified.
 
-Toolchain osservata: TeX 3.141592653 (TeX Live 2023/Debian).
+Observed toolchain: TeX 3.141592653 (TeX Live 2023/Debian).
 
-Ambito reale: Motore originale TeX crea un vero file ausiliario e lo rilegge; espansione della macro osservata nel log console. Nessun formato LaTeX simulato.
+Actual scope: The original TeX engine creates a real auxiliary file and reads it back; macro expansion observed in the console log. No simulated LaTeX format.
 
 Log: `verification/result.json`; SHA-256 of each sorgente/supporto of the variant, commands, exit code and actual output. Build/cache remain under `work/verify_extensions_561_836`.
 

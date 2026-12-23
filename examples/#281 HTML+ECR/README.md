@@ -10,7 +10,7 @@ ECR.render incorporates the template into the Crystal program during compilation
 
 ## Toolchain and reproduction
 
-Crystal 1.11.2, LLVM17.0.6, ECR stdlib; GNU linker e PCRE8.39 isolata
+Crystal 1.11.2, LLVM17.0.6, ECR stdlib; GNU linker and isolated PCRE8.39
 
 Commands in the example folder with the tools available in PATH. Use a temporary copy for build and output; test dependencies are isolated in work.
 
@@ -24,7 +24,7 @@ crystal build render.cr -o render
 
 ## Expected result and status
 
-stdout <p>Hello, World!</p> seguito da newline; exit 0.
+stdout <p>Hello, World!</p> followed by a newline; exit 0.
 
 Artifact created: yes. syntax verified: yes. behavior verified: yes.
 

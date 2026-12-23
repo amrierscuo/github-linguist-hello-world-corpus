@@ -1,6 +1,6 @@
 # 0337: JavaScript: `.xsjslib`
 
-Ruolo: Libreria SAP HANA XS classic esportabile con funzione greeting.
+Role: Exportable SAP HANA XS classic library with a greeting function.
 
 Origin: Original source written for the specific role of the variant, using the mentioned documentation.
 

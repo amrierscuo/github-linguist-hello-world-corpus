@@ -8,7 +8,7 @@ Textual variation of the same format, with canon suffix .pprx.
 
 Origin: copy of the original `examples/#588 REXX/hello.rexx` file.
 
-Artefatto principale: `hello.pprx`.
+Main artifact: `hello.pprx`.
 
 Control provided, from the folder of the variant:
 

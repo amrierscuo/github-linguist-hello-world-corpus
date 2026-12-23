@@ -10,7 +10,7 @@ Use String, IO Unit and the tactic decides of Lean4. The distribuzione4.0.0 is h
 
 ## Toolchain and reproduction
 
-Lean4.0.0 ufficiale Linux
+Lean4.0.0 official Linux
 
 Commands in the example folder with the tools available in PATH. Use a temporary copy for build and output; test dependencies are isolated in work.
 

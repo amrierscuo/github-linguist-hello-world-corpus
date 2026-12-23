@@ -4,7 +4,7 @@ Grammar highlighting YAML for Sublime/syntect with greeting pattern.
 
 Provenience: original example written for the role of this suffix.
 
-Artefatto principale: `hello.sublime-syntax`.
+Main artifact: `hello.sublime-syntax`.
 
 Control provided, from the folder of the variant:
 

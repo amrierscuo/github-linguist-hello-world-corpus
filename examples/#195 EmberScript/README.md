@@ -20,7 +20,7 @@ Recorded status: syntax verified; behavior verified. Toolchain: Node.js 22.20.0 
 
 Sources of linguaggio/formato and original implementations:
 
-- [EmberScript — progetto originale](https://github.com/ghempton/ember-script)
+- [EmberScript — original project](https://github.com/ghempton/ember-script)
 
 Install the dependencies in a separate directory:
 

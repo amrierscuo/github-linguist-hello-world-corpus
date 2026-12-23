@@ -1,10 +1,10 @@
 # 0785: XML: `.meta4`
 
-Metalink4 originale con hash dei byte companion effettivi; URL riservato illustrativo, nessun download.
+Original Metalink4 with hash of the actual companion bytes; illustrative reserved URL, no download.
 
 Provenience: original example written for the role of this suffix.
 
-Artefatto principale: `hello.meta4`.
+Main artifact: `hello.meta4`.
 
 Control provided, from the folder of the variant:
 

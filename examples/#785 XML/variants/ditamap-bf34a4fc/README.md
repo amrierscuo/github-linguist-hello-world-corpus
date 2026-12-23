@@ -1,10 +1,10 @@
 # 0785: XML: `.ditamap`
 
-DITA map con topic companion originale.
+DITA map with original companion topic.
 
 Provenience: original example written for the role of this suffix.
 
-Artefatto principale: `hello.ditamap`.
+Main artifact: `hello.ditamap`.
 
 Control provided, from the folder of the variant:
 

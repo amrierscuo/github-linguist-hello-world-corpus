@@ -4,7 +4,7 @@ Mind map FreeMind original with a text node.
 
 Provenience: original example written for the role of this suffix.
 
-Artefatto principale: `hello.mm`.
+Main artifact: `hello.mm`.
 
 Control provided, from the folder of the variant:
 

@@ -4,7 +4,7 @@ Role: Modula- 3 generic: formal parameter of T interface and inscription with Te
 
 Origin: Original source written for the specific role of the variant, using the mentioned documentation.
 
-Required toolchain: Critical Mass Modula-3 cm3 e libm3. The exact toolchain version for this variant was not verified in this batch.
+Required toolchain: Critical Mass Modula-3 cm3 and libm3. The exact toolchain version for this variant was not verified in this batch.
 
 Proposed verification procedure, not performed, by the directory of the variant:
 

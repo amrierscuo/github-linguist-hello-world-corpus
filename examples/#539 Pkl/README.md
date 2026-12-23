@@ -1,6 +1,6 @@
 # #539 Pkl
 
-Voce canonica `Pkl`, tipo `programming`, language_id `288822799`.
+Canonical entry `Pkl`, type `programming`, language_id `288822799`.
 
 Evaluate a Pkl configuration with interpolation string and serialize it in JSON.
 
@@ -28,8 +28,8 @@ Remaining requirements:
 
 No residual requirement for the stated scope.
 
-Log reale: [native.json](verification/native.json), con comandi, versioni, exit code,
-stdout/stderr and SHA-256 of artifacts. `path_normalization` describes the sun
+Actual log: [native.json](verification/native.json), with commands, versions, exit codes,
+stdout/stderr and SHA-256 of artifacts. `path_normalization` describes the
 local path substitutions; `<corpus>` identifies the final sources verified
 first in staging. Tool availability checks alone do not establish parsing or execution.
 Dependencies and build outputs stay in the working directory.

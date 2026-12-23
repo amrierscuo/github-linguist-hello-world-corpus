@@ -8,7 +8,7 @@ Document for the macro ms package.
 
 Provenience: original example written for the role of this suffix.
 
-Artefatto principale: `hello.ms`.
+Main artifact: `hello.ms`.
 
 Control provided, from the folder of the variant:
 

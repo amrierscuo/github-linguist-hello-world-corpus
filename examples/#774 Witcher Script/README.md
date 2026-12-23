@@ -17,7 +17,7 @@ Run `cargo run --quiet (recorded exact upstream parser dependency)`.
 <details>
 <summary>Earlier instructions and evidence</summary>
 
-Voce canonica `Witcher Script`, tipo `programming`, language_id `686821385`.
+Canonical entry `Witcher Script`, type `programming`, language_id `686821385`.
 
 Original WitcherScript Global Function CorpusGreeting() that returns `Hello, World!` as string.
 
@@ -43,10 +43,10 @@ Owner environment absent: the function is created, but no generic parser or read
 
 Remaining requirements:
 
-- Compilatore/runtime WitcherScript e REDkit assenti.
+- WitcherScript compiler/runtime and REDkit absent.
 
-Log reale: [native.json](verification/native.json), con comandi, versioni, exit code,
-stdout/stderr and SHA-256 of artifacts. `path_normalization` describes the sun
+Actual log: [native.json](verification/native.json), with commands, versions, exit codes,
+stdout/stderr and SHA-256 of artifacts. `path_normalization` describes the
 local path substitutions; `<corpus>` identifies the final sources verified
 first in staging. Tool availability checks alone do not establish parsing or execution.
 Dependencies and build outputs stay in the working directory.

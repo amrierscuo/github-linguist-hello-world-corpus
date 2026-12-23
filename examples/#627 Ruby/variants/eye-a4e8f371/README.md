@@ -1,10 +1,10 @@
 # 0627: Ruby: `.eye`
 
-Configurazione Eye di processo locale, auto_start disabilitato; nessun daemon avviato.
+Local process Eye configuration, auto_start disabled; no daemon started.
 
 Provenience: original example written for the role of this suffix.
 
-Artefatto principale: `hello.eye`.
+Main artifact: `hello.eye`.
 
 Control provided, from the folder of the variant:
 

@@ -31,8 +31,8 @@ Initial state: artifact created, syntax and behavioral verification pending. Spe
 
 Primary sources or original references of the project:
 
-- [Cadence — funzioni](https://cadence-lang.org/docs/language/functions)
-- [Cadence — interprete standalone originale](https://github.com/onflow/cadence/tree/master/cmd/main)
+- [Cadence — functions](https://cadence-lang.org/docs/language/functions)
+- [Cadence — original standalone interpreter](https://github.com/onflow/cadence/tree/master/cmd/main)
 
 ## Extension coverage
 

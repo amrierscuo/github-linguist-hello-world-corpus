@@ -33,8 +33,8 @@ Initial state: artifact created, syntax and behavioral verification pending. Spe
 
 Primary sources or original references of the project:
 
-- [Cairo Zero — serialize_word originale](https://github.com/starkware-libs/cairo-lang/blob/master/src/starkware/cairo/common/serialize.cairo)
-- [Cairo Zero — segmenti e output](https://docs.cairo-lang.org/cairozero/how_cairo_works/segments.html)
+- [Cairo Zero — original serialize_word](https://github.com/starkware-libs/cairo-lang/blob/master/src/starkware/cairo/common/serialize.cairo)
+- [Cairo Zero — segments and output](https://docs.cairo-lang.org/cairozero/how_cairo_works/segments.html)
 
 ## Extension coverage
 

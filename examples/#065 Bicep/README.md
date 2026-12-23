@@ -10,7 +10,7 @@ The verification runs the compiler and controls the output ARM generated. It doe
 
 ## Toolchain and reproduction
 
-Microsoft Bicep CLI 0.48.1, Windows x64 ufficiale
+Microsoft Bicep CLI 0.48.1, official Windows x64
 
 Command from the example folder, with the toolchain indicated available in the PATH. Run the build in a temporary copy to keep the generated files out of the corpus.
 

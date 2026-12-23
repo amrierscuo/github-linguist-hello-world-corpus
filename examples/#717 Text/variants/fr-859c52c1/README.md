@@ -4,7 +4,7 @@ Textual variation of the same format, with canon suffix .fr.
 
 Origin: copy of the original `examples/#717 Text/hello.txt` file.
 
-Artefatto principale: `hello.fr`.
+Main artifact: `hello.fr`.
 
 Control provided, from the folder of the variant:
 

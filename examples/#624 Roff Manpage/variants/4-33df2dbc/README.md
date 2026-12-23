@@ -8,7 +8,7 @@ Original man page of the 4 section; .in is a static template without replacement
 
 Provenience: original example written for the role of this suffix.
 
-Artefatto principale: `hello.4`.
+Main artifact: `hello.4`.
 
 Control provided, from the folder of the variant:
 

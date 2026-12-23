@@ -1,10 +1,10 @@
 # 0785: XML: `.ux`
 
-Fuse UX markup con Text originale.
+Fuse UX markup with original Text.
 
 Provenience: original example written for the role of this suffix.
 
-Artefatto principale: `hello.ux`.
+Main artifact: `hello.ux`.
 
 Control provided, from the folder of the variant:
 

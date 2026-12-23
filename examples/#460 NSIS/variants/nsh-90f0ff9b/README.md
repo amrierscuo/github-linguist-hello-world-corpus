@@ -1,6 +1,6 @@
 # 0460: NSIS: `.nsh`
 
-Ruolo: Header NSIS con macro di messaggio, include guard e script driver.
+Role: NSIS header with message macro, include guard and driver script.
 
 Origin: Original source written for the specific role of the variant, using the mentioned documentation.
 

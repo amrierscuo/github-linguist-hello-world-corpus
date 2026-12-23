@@ -25,7 +25,7 @@ npm install; node check.cjs; integrate hello.gjs as a component in a compatible 
 
 ## Expected result
 
-Parser accetta template-tag e JavaScript generato; runtime Ember rende <h1>Hello, World!</h1>.
+The parser accepts template-tag and the generated JavaScript; the Ember runtime renders <h1>Hello, World!</h1>.
 
 ## Status
 
@@ -34,7 +34,7 @@ syntax verified; behavioral verification pending.
 content-tag uses the Rust/SWC preprocessor in WASM; Glimmer analyzes the template and Babel the host code generated. The title in the AST template is verified. This compilazione/parsing test does not attest to the rendering of the Ember component, which remains pending.
 
 Actual verification of 2026-10-08T12:17:25.190660+00:00 on Windows x64: [log](verification/result.json).
-The log retains SHA-256 of sorgenti/checker, versioni/comandi real, exit codes, stdout/stderr and test limits.
+The log keeps the SHA-256 of sources and checker, the actual versions and commands, exit codes, stdout/stderr and test limits.
 
 Remaining requirements:
 - Ember application/runtime DOM rendering not yet performed.

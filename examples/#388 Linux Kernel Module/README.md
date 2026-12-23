@@ -19,7 +19,7 @@ Associate metadata .mod and Kbuild to the original form that contains the greeti
 
 ## Toolchain
 
-Linux kernel headers/toolchain Kbuild compatibili; versione da registrare
+Compatible Linux kernel headers/Kbuild toolchain; version to be recorded
 
 ## Commands and procedure
 

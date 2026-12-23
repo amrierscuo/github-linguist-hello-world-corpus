@@ -1,6 +1,6 @@
 # 0304: INI: `.network`
 
-Ruolo: Configurazione systemd-networkd con nome interfaccia illustrativo.
+Role: systemd-networkd configuration with an illustrative interface name.
 
 Origin: Original source written for the specific role of the variant, using the mentioned documentation.
 

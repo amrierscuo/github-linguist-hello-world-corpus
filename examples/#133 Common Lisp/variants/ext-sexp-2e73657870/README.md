@@ -6,7 +6,7 @@
 
 Role: Common Lisp/S-expression Shapes; this suffix remains in Common Lisp, not in the omonymous dialects of other folders.
 
-Tipo variante: **alias**. Copia byte-identica di examples/#133 Common Lisp/hello.lisp
+Variant type: **alias**. Byte-identical copy of examples/#133 Common Lisp/hello.lisp
 
 Byte-identical copy of the stated model: byte equality is not equivalent to a new toolchain test on the new suffix.
 
@@ -23,7 +23,7 @@ sbcl --script hello.sexp
 Exit 0; stdout Hello, World! followed by newline.
 
 ## Earlier status and evidence
-Artefatto: **created**.
+Artifact: **created**.
 syntax: **not verified**. behavior: **not verified**.
 No positive flag is inherited from the main sample or another suffix.
 Checking only the bytes or metadata does not establish parsing or execution.

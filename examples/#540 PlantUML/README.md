@@ -1,12 +1,12 @@
 # #540 PlantUML
 
-Voce canonica `PlantUML`, tipo `data`, language_id `833504686`.
+Canonical entry `PlantUML`, type `data`, language_id `833504686`.
 
 Render a PlantUML sequence diagram with greeting on the message.
 
 ## Toolchain and reproduction
 
-Official PlantUML MIT Light sequence-diagram parser/renderer — PlantUML version 1.2026.8 / 149874a [2026-09-05 15:59:17 UTC]. Ambiente della prova: **Windows x64, Ubuntu 24.04 WSL2 for Linux tools**.
+Official PlantUML MIT Light sequence-diagram parser/renderer — PlantUML version 1.2026.8 / 149874a [2026-09-05 15:59:17 UTC]. Test environment: **Windows x64, Ubuntu 24.04 WSL2 for Linux tools**.
 
 PlantUML 1.2026.8 MIT Official Light and Java 21; sequence does not require Graphviz for rendering.
 
@@ -28,8 +28,8 @@ Remaining requirements:
 
 No residual requirement for the stated scope.
 
-Log reale: [native.json](verification/native.json), con comandi, versioni, exit code,
-stdout/stderr and SHA-256 of artifacts. `path_normalization` describes the sun
+Actual log: [native.json](verification/native.json), with commands, versions, exit codes,
+stdout/stderr and SHA-256 of artifacts. `path_normalization` describes the
 local path substitutions; `<corpus>` identifies the final sources verified
 first in staging. Tool availability checks alone do not establish parsing or execution.
 Dependencies and build outputs stay in the working directory.

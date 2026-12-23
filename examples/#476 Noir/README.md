@@ -17,11 +17,11 @@ Canonical entry and order from reference/languages.yml. The source and fixtures 
 
 Fill Noir and return the public array ASCII which represents Hello, World!.
 
-main returns13u8 as the public output of the circuit; Nargo.toml describes the local package. Greeting is given tipato of the circuit, not a comment or print foreign to the language.
+main returns13u8 as the public output of the circuit; Nargo.toml describes the local package. Greeting is a typed datum of the circuit, not a comment or print foreign to the language.
 
 ## Toolchain and reproduction
 
-Noir/nargo originale; versione da registrare
+Original Noir/nargo; version to be recorded
 
 Commands from the example folder; use tools installed in PATH and a temporary copy for build/output. The test dependencies are isolated in work.
 

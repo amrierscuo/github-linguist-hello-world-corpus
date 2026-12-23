@@ -4,7 +4,7 @@ Entrypoint shell for tmux plugin/script, not renamed tmux configuration.
 
 Provenience: original example written for the role of this suffix.
 
-Artefatto principale: `hello.tmux`.
+Main artifact: `hello.tmux`.
 
 Control provided, from the folder of the variant:
 

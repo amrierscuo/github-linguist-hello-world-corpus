@@ -1,10 +1,10 @@
 # 0711: TeX: `.sty`
 
-Package LaTeX con macro originale.
+LaTeX package with an original macro.
 
 Provenience: original example written for the role of this suffix.
 
-Artefatto principale: `hello.sty`.
+Main artifact: `hello.sty`.
 
 Control provided, from the folder of the variant:
 

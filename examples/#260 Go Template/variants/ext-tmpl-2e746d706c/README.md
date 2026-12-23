@@ -6,7 +6,7 @@
 
 Role: Template Go with define/template and interpolation; conventional suffix of the view, no template engine of other languages.
 
-Tipo variante: **alias**. Copia byte-identica di examples/#260 Go Template/hello.gotmpl
+Variant type: **alias**. Byte-identical copy of examples/#260 Go Template/hello.gotmpl
 
 Byte-identical copy of the stated model: byte equality is not equivalent to a new toolchain test on the new suffix.
 
@@ -23,7 +23,7 @@ Go html/template: ParseFiles("hello.tmpl"); Execute con Recipient="World"; confr
 Expected result: World produces Hello, World! more newline; <world> produces Hello, &lt;world&gt;! more newline.
 
 ## Earlier status
-Artefatto: **created**.
+Artifact: **created**.
 syntax: **not verified**. behavior: **not verified**.
 No positive flag is inherited from the main sample or another suffix.
 Checking only the bytes or metadata does not establish parsing or execution.

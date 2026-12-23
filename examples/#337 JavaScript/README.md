@@ -1,6 +1,6 @@
 # #337 JavaScript
 
-Eseguire JavaScript e stampare Hello, World!.
+Run JavaScript and print Hello, World!.
 
 Canonical type `programming`, language_id `183`.
 

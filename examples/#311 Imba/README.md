@@ -21,7 +21,7 @@ syntax and behavior verified.
 The original CLI compiles the .imba file and actually executes it. package.json fixes the tried version; bundle/cache stays in work. No browser is required.
 
 Actual verification of 2026-10-08T12:30:00.143794+00:00 on Windows x64: [log](verification/result.json).
-The log retains SHA-256 of sorgenti/checker, versioni/comandi real, exit codes, stdout/stderr and test limits.
+The log keeps the SHA-256 of sources and checker, the actual versions and commands, exit codes, stdout/stderr and test limits.
 
 ## Primary sources
 

@@ -11,7 +11,7 @@ Run `M2 --script hello.m2`.
 <details>
 <summary>Earlier instructions and evidence</summary>
 
-Stampare Hello, World! in Macaulay2.
+Print Hello, World! in Macaulay2.
 
 Canonical type `programming`, language_id `34167825`.
 

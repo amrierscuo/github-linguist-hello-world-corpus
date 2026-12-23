@@ -15,8 +15,8 @@ python --version
 python verify.py
 ```
 
-The greeting is between double apex because it contains a comma. verify.py law with
-newline='' e csv.reader(strict=True), controlla tutte le celle e riscrive con
+The greeting is between double quotes because it contains a comma. verify.py reads with
+newline='' and csv.reader(strict=True), checks all cells and rewrites with
 csv.writer and CRLF; it compares bytes with the original.
 
 ## Expected result

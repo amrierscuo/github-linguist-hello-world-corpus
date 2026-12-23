@@ -4,7 +4,7 @@ Property-list XML original for .stTheme: payload suitable for command/grammar/pr
 
 Provenience: original example written for the role of this suffix.
 
-Artefatto principale: `hello.stTheme`.
+Main artifact: `hello.stTheme`.
 
 Control provided, from the folder of the variant:
 

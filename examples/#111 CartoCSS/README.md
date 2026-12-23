@@ -20,8 +20,8 @@ Recorded status: syntax verified; behavior verified. Tried toolchain: Node.js 22
 
 Primary sources or original references of the project:
 
-- [CartoCSS — implementazione originale](https://github.com/mapbox/carto)
-- [CARTO — proprietà del testo](https://cartodb.github.io/developers/styling/cartocss/)
+- [CartoCSS — original implementation](https://github.com/mapbox/carto)
+- [CARTO — text properties](https://cartodb.github.io/developers/styling/cartocss/)
 
 Reproducible dependencies in a dedicated workbook:
 

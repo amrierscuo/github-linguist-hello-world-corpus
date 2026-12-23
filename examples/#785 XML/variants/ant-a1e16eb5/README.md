@@ -1,10 +1,10 @@
 # 0785: XML: `.ant`
 
-Buildfile Apache Ant con target originale.
+Apache Ant buildfile with original target.
 
 Provenience: original example written for the role of this suffix.
 
-Artefatto principale: `hello.ant`.
+Main artifact: `hello.ant`.
 
 Control provided, from the folder of the variant:
 

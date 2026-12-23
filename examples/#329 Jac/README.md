@@ -20,8 +20,8 @@ Recorded status: syntax verified; behavior verified. Toolchain: Python 3.13.9 + 
 
 Sources:
 
-- [Jac — documentazione originale](https://docs.jaseci.org/reference/language/foundation/)
-- [Jaseci/Jac — implementazione](https://github.com/Jaseci-Labs/jaseci)
+- [Jac — original documentation](https://docs.jaseci.org/reference/language/foundation/)
+- [Jaseci/Jac — implementation](https://github.com/Jaseci-Labs/jaseci)
 
 Install the dependencies in a separate directory:
 

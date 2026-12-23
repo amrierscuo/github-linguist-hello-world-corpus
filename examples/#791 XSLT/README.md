@@ -9,13 +9,13 @@ Canonical entry and order from reference/languages.yml. The source and fixtures 
 
 ## Goal
 
-Applicare XSLT1.0 a XML e produrre Hello, World!.
+Apply XSLT1.0 to XML and produce Hello, World!.
 
 The XSLT processor compiles the sheet and evaluates concat on the content /audience of the original fixture.
 
 ## Toolchain and reproduction
 
-lxml6.1.3 con libxslt originale
+lxml6.1.3 with original libxslt
 
 Commands from the example folder; use tools installed in PATH and a temporary copy for build/output. The test dependencies are isolated in work.
 

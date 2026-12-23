@@ -6,7 +6,7 @@
 
 Role: Textual Alias of the same format and of the same programma/dataset of the original model.
 
-Tipo variante: **alias**. Copia byte-identica di examples/#271 Graphviz (DOT)/hello.dot
+Variant type: **alias**. Byte-identical copy of examples/#271 Graphviz (DOT)/hello.dot
 
 Byte-identical copy of the stated model: byte equality is not equivalent to a new toolchain test on the new suffix.
 
@@ -23,7 +23,7 @@ dot -Tsvg hello.gv -o <output>/hello.svg; controllare il testo del nodo nel SVG.
 Expected result: SVG valid with Hello, World! text; PASS.
 
 ## Earlier status and evidence
-Artefatto: **created**.
+Artifact: **created**.
 syntax: **not verified**. behavior: **not verified**.
 No positive flag is inherited from the main sample or another suffix.
 Checking only the bytes or metadata does not establish parsing or execution.

@@ -25,7 +25,7 @@ perl logos.pl -c generator=internal -c warnings=error hello.xm; fill out the Obj
 
 ## Expected result
 
-Preprocessore senza errori genera constructor; NSLog del target contiene Hello, World!.
+Preprocessor without errors generates constructor; the target's NSLog contains Hello, World!.
 
 ## Status
 
@@ -34,7 +34,7 @@ syntax verified; behavioral verification pending.
 The original Perl pre-processor expands the directive and keeps NSLog; hashs of all files of the snapshot tool are recorded. This test only applies to the syntax Logos/preprocessing. Foundation and Apple runtimes have not been simulated or executed.
 
 Actual verification of 2026-10-08T12:48:20.545080+00:00 on WSL Ubuntu 24.04.3 x86_64: [log](verification/result.json).
-The log retains SHA-256 of sorgenti/checker, versioni/comandi real, exit codes, stdout/stderr and test limits.
+The log keeps the SHA-256 of sources and checker, the actual versions and commands, exit codes, stdout/stderr and test limits.
 
 Remaining requirements:
 - Apple Foundation Objective-C compile/runtime unavailable; NSLog execution pending.

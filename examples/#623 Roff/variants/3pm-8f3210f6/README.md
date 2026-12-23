@@ -8,7 +8,7 @@ Original man page of the 3pm section; .in is a static template without replaceme
 
 Provenience: original example written for the role of this suffix.
 
-Artefatto principale: `hello.3pm`.
+Main artifact: `hello.3pm`.
 
 Control provided, from the folder of the variant:
 

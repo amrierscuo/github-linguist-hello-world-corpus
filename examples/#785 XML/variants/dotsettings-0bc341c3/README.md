@@ -4,7 +4,7 @@ ResourceDictionary fixtures of .DotSettings storage; original key, no recognised
 
 Provenience: original example written for the role of this suffix.
 
-Artefatto principale: `hello.dotsettings`.
+Main artifact: `hello.dotsettings`.
 
 Control provided, from the folder of the variant:
 

@@ -25,7 +25,7 @@ The artifact is a graphic symbol .asy with window3 for Value. Greeting is a labe
 
 ## Toolchain and reproduction
 
-Editor simboli LTspice originale; versione da registrare
+Original LTspice symbol editor; version to be recorded
 
 Commands in the example folder with the tools available in PATH. Use a temporary copy for build and output; test dependencies are isolated in work.
 
@@ -35,13 +35,13 @@ Aprire hello.asy nell’editor simboli LTspice.
 
 ## Expected result and status
 
-Rettangolo, due pin e attributo Value visibile: Hello, World!.
+Rectangle, two pins and visible Value attribute: Hello, World!.
 
 Artifact created: yes. syntax verified: no. behavior verified: no.
 
 Documented source; no native parser/compilatore/runtime performed for this item.
 
-Impedimenti: LTspice non preparato; parsing e visualizzazione nativi pendenti.
+Blockers: LTspice not set up; native parsing and display pending.
 
 ## Primary sources
 

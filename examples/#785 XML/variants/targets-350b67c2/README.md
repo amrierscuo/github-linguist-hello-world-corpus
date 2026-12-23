@@ -4,7 +4,7 @@ Fixture MSBuild XML with PropertyGroup and Target; .targets extension retains th
 
 Provenience: original example written for the role of this suffix.
 
-Artefatto principale: `hello.targets`.
+Main artifact: `hello.targets`.
 
 Control provided, from the folder of the variant:
 

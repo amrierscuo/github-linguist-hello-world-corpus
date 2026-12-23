@@ -27,7 +27,7 @@ Expected result: JSON with derived element greeting and tag message Hello, World
 
 make creates a local element and does not require a geographical query; the engine remains necessary.
 
-Stato iniziale: creato; sintassi e semantica in attesa. Motore Overpass locale non disponibile.
+Initial state: created; syntax and semantics pending. Local Overpass engine not available.
 
 Sources:
 

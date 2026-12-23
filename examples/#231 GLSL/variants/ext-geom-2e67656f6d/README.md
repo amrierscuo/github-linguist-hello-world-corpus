@@ -1,6 +1,6 @@
 # GLSL .geom
 
-Stadio originale `geom`. File: `hello.geom`.
+Original stage `geom`. File: `hello.geom`.
 
 Status: syntax and behavior verified in OpenGL.
 
@@ -17,8 +17,8 @@ verified native execution separately for this file. With Python, ModernGL 5.12.0
 LIBGL_ALWAYS_SOFTWARE=1 python ../../verification/render_opengl.py --stage geom hello.geom
 ```
 
-Transform feedback13 float, query 13 primitive, recupero ASCII esatto Hello, World!, errore<1e-6.
+Transform feedback13 float, query 13 primitives, exact ASCII recovery of Hello, World!, error<1e-6.
 
-[Log reale](../../verification/opengl_native.json) records versions, UTC timestamp, commands, exit codes, stdout/stderr, source SHA256 and per-file results. The shader bytes are unchanged. [Procedura principale](../../README.md).
+[Actual log](../../verification/opengl_native.json) records versions, UTC timestamp, commands, exit codes, stdout/stderr, source SHA256 and per-file results. The shader bytes are unchanged. [Main procedure](../../README.md).
 
 Sources: [GLSL](https://registry.khronos.org/OpenGL/specs/gl/GLSLangSpec.4.50.pdf), [glslang](https://github.com/KhronosGroup/glslang), [SPIRV-Tools](https://github.com/KhronosGroup/SPIRV-Tools).

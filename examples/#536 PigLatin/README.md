@@ -13,7 +13,7 @@ Run `pig -x local hello.pig`.
 <details>
 <summary>Earlier instructions and evidence</summary>
 
-Voce canonica `PigLatin`, tipo `programming`, language_id `286`.
+Canonical entry `PigLatin`, type `programming`, language_id `286`.
 
 Upload a local TSV and turn World into a PigLatin record with greeting.
 
@@ -35,14 +35,14 @@ Expected result: The conformed result contains Hello, World!, according to the f
 
 Artifact **created**; syntax verification **pending**; behavioral verification **pending**.
 
-LOAD, FOREACH GENERATE e CONCAT originali. DUMP deve mostrare (Hello, World!); toolchain locale non configurata.
+Original LOAD, FOREACH GENERATE and CONCAT. DUMP must show (Hello, World!); local toolchain not configured.
 
 Remaining requirements:
 
 - Required pig compiler/interpreter and matching host libraries are not configured.
 
-Log reale: [native.json](verification/native.json), con comandi, versioni, exit code,
-stdout/stderr and SHA-256 of artifacts. `path_normalization` describes the sun
+Actual log: [native.json](verification/native.json), with commands, versions, exit codes,
+stdout/stderr and SHA-256 of artifacts. `path_normalization` describes the
 local path substitutions; `<corpus>` identifies the final sources verified
 first in staging. Tool availability checks alone do not establish parsing or execution.
 Dependencies and build outputs stay in the working directory.

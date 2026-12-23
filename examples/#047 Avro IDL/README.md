@@ -1,6 +1,6 @@
 # #047 Avro IDL
 
-Voce canonica: `Avro IDL`, tipo `data`, `language_id: 785497837`.
+Canonical entry `Avro IDL`, type `data`, `language_id: 785497837`.
 
 Fill in a record Avro IDL with default Hello, World!, read the default and save the greeting during encode/decode binary Avro.
 
@@ -28,7 +28,7 @@ Remaining requirements:
 
 No residual requirement for the stated scope.
 
-Log reale: [native.json](verification/native.json), con comandi, exit code, stdout/stderr,
+Actual log: [native.json](verification/native.json), with commands, exit codes, stdout/stderr,
 toolchain and SHA-256 of artifacts. `path_normalization` describes the replacements of artifacts.
 machine paths; source bytes remain those identified by checksums.
 If the log only records the availability of the tools, no parsing or runtime is attested.

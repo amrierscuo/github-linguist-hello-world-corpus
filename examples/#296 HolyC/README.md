@@ -19,13 +19,13 @@ Voice and canonical order of the `reference/languages.yml` of the corpus.Sources
 
 ## Goal
 
-Caricare codice HolyC in TempleOS e stampare Hello, World! con Print.
+Load HolyC code in TempleOS and print Hello, World! with Print.
 
 The top-level code calls Greeting(), as predicted by HolyC; does not use a main C. The %s format is interpreted by the native TempleOS Print.
 
 ## Toolchain and reproduction
 
-TempleOS/HolyC originale; versione effettiva da registrare
+Original TempleOS/HolyC; actual version to be recorded
 
 Commands in the example folder with the tools available in PATH. Use a temporary copy for build and output; test dependencies are isolated in work.
 
@@ -35,7 +35,7 @@ Nel terminale TempleOS: #include "hello.hc"
 
 ## Expected result and status
 
-Print emette Hello, World! seguito da newline.
+Print emits Hello, World! followed by newline.
 
 Artifact created: yes. syntax verified: no. behavior verified: no.
 

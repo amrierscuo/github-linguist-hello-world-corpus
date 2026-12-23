@@ -4,7 +4,7 @@ Module DTD XML original; not an autonomous XML document.
 
 Provenience: original example written for the role of this suffix.
 
-Artefatto principale: `hello.mod`.
+Main artifact: `hello.mod`.
 
 Control provided, from the folder of the variant:
 

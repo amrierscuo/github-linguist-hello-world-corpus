@@ -1,10 +1,10 @@
 # 0627: Ruby: `.pluginspec`
 
-Descrittore Jenkins Ruby plugin, soli metadata originali; URL riservato illustrativo e nessun repository/pubblicazione dichiarati.
+Jenkins Ruby plugin descriptor, original metadata only; illustrative reserved URL and no repository/publication declared.
 
 Provenience: original example written for the role of this suffix.
 
-Artefatto principale: `hello.pluginspec`.
+Main artifact: `hello.pluginspec`.
 
 Control provided, from the folder of the variant:
 

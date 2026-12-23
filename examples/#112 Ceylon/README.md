@@ -32,7 +32,7 @@ Initial state: artifact created, syntax and behavioral verification pending. Spe
 
 Primary sources or original references of the project:
 
-- [Eclipse Ceylon — tour e riga di comando](https://site.ceylon-lang.dev/documentation/1.2/tour/)
+- [Eclipse Ceylon — tour and command line](https://site.ceylon-lang.dev/documentation/1.2/tour/)
 
 ## Extension coverage
 

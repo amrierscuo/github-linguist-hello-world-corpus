@@ -4,7 +4,7 @@ Cloud Services definition fixtures, no server or distributed package.
 
 Provenience: original example written for the role of this suffix.
 
-Artefatto principale: `hello.csdef`.
+Main artifact: `hello.csdef`.
 
 Control provided, from the folder of the variant:
 

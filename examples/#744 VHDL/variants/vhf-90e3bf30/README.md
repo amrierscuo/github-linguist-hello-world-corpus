@@ -8,7 +8,7 @@ Textual variation of the same format, with canon suffix .vhf.
 
 Origin: copy of the original `examples/#744 VHDL/hello.vhdl` file.
 
-Artefatto principale: `hello.vhf`.
+Main artifact: `hello.vhf`.
 
 Control provided, from the folder of the variant:
 

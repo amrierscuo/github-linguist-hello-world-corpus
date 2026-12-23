@@ -10,7 +10,7 @@ main uses a final variable, string concatenation and print. The toolchain is the
 
 ## Toolchain and reproduction
 
-Dart SDK ufficiale 3.13.5 stable, Windows x64
+Official Dart SDK 3.13.5 stable, Windows x64
 
 Commands in the example folder with the toolchain available in PATH. Use a temporary copy: databases, objects, audio and other test outputs do not belong to the corpus.
 
@@ -21,7 +21,7 @@ dart run hello.dart
 
 ## Expected result and status
 
-No issues found; stdout esatto Hello, World! seguito da newline; exit 0.
+No issues found; exact stdout Hello, World! followed by newline; exit 0.
 
 Artifact created: yes. syntax verified: yes. behavior verified: yes.
 

@@ -15,7 +15,7 @@ Perform a classic Q# entry point that invokes Message.
 
 ## Toolchain
 
-Q# compiler/runtime compatibile
+Compatible Q# compiler/runtime
 
 ## Procedure
 

@@ -1,6 +1,6 @@
 # 0485: OCaml: `.mli`
 
-Ruolo: Interfaccia OCaml dichiarativa: val greeting, implementazione e main separati.
+Role: Declarative OCaml interface: val greeting, separate implementation and main.
 
 Origin: Original source written for the specific role of the variant, using the mentioned documentation.
 

@@ -6,7 +6,7 @@ Voice and canonical order of the `reference/languages.yml` of the corpus.Sources
 
 Analyze a GEDCOM 5.5.1 and recover a NOTE with Hello, World! value.
 
-HEAD dichiara versione, formato e UTF-8; la NOTE top-level ha un identificatore e TRLR conclude il documento. La verifica usa Parser.parse_file(strict=True) della libreria originale e controlla la NOTE ottenuta. Non è una validazione completa di tutte le regole genealogiche dello standard.
+HEAD declares version, format and UTF-8; the top-level NOTE has an identifier and TRLR ends the document. The verification uses Parser.parse_file(strict=True) from the original library and checks the resulting NOTE. It is not a complete validation of all the genealogical rules of the standard.
 
 ## Toolchain and reproduction
 

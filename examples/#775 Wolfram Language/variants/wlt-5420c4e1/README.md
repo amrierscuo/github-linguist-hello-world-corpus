@@ -4,7 +4,7 @@ Wolfram file of unit test, not Print script.
 
 Provenience: original example written for the role of this suffix.
 
-Artefatto principale: `hello.wlt`.
+Main artifact: `hello.wlt`.
 
 Control provided, from the folder of the variant:
 

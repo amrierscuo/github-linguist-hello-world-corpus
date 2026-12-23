@@ -4,7 +4,7 @@ Layout Android XML with TextView, not a generic greeting document.
 
 Provenience: original example written for the role of this suffix.
 
-Artefatto principale: `hello.axml`.
+Main artifact: `hello.axml`.
 
 Control provided, from the folder of the variant:
 

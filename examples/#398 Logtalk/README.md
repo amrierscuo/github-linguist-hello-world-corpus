@@ -8,20 +8,20 @@ Logtalk 3.102.0 original lgt31020stable; SWI-Prolog version 9.0.4 for x86_64-lin
 
 ## Commands and procedure
 
-Configurare LOGTALKHOME/LOGTALKUSER locali e SWI_HOME_DIR; swipl -q -f <logtalk>/integration/logtalk_swi.pl -g "logtalk_load(hello,[report(off)]),hello::greet,halt"
+Set local LOGTALKHOME/LOGTALKUSER and SWI_HOME_DIR; swipl -q -f <logtalk>/integration/logtalk_swi.pl -g "logtalk_load(hello,[report(off)]),hello::greet,halt"
 
 ## Expected result
 
-Oggetto/public preached compiled; message send emette Hello, World! more newline, exit 0.
+Object/public preached compiled; message send emits Hello, World! more newline, exit 0.
 
 ## Status
 
 syntax and behavior verified.
 
-Il compilatore Logtalk autentico genera codice per SWI e il backend Prolog lo esegue realmente. Configurazione utente/librerie/cache restano in work.
+The authentic Logtalk compiler generates code for SWI and the Prolog backend actually executes it. User configuration/libraries/cache stay in work.
 
 Actual verification of 2026-10-08T12:51:45.286956+00:00 on WSL Ubuntu 24.04.3 x86_64: [log](verification/result.json).
-The log retains SHA-256 of sorgenti/checker, versioni/comandi real, exit codes, stdout/stderr and test limits.
+The log keeps the SHA-256 of sources and checker, the actual versions and commands, exit codes, stdout/stderr and test limits.
 
 ## Primary sources
 

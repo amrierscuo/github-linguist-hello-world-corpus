@@ -1,10 +1,10 @@
 # 0726: Turing: `.tu`
 
-Compilation unit Turing con modulo e funzione esportata.
+Turing compilation unit with a module and an exported function.
 
 Provenience: original example written for the role of this suffix.
 
-Artefatto principale: `hello.tu`.
+Main artifact: `hello.tu`.
 
 Control provided, from the folder of the variant:
 

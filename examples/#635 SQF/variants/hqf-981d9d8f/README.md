@@ -4,7 +4,7 @@ Header SQF of preprocessor, included by a companion program.
 
 Provenience: original example written for the role of this suffix.
 
-Artefatto principale: `hello.hqf`.
+Main artifact: `hello.hqf`.
 
 Control provided, from the folder of the variant:
 

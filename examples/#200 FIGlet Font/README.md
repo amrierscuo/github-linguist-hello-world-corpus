@@ -20,8 +20,8 @@ Recorded status: syntax verified; behavior verified. Toolchain: Python 3.13.9 + 
 
 Sources of linguaggio/formato and original implementations:
 
-- [FIGfont — specifica originale](https://github.com/cmatsuoka/figlet/blob/master/figfont.txt)
-- [pyfiglet — parser e renderer](https://github.com/pwaller/pyfiglet)
+- [FIGfont — original specification](https://github.com/cmatsuoka/figlet/blob/master/figfont.txt)
+- [pyfiglet — parser and renderer](https://github.com/pwaller/pyfiglet)
 
 Install the dependencies in a separate directory:
 

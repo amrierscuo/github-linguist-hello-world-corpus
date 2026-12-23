@@ -38,7 +38,7 @@ Initial state: created; syntax and behavioral verification pending. Toolchain no
 
 Sources:
 
-- [Mirah — guida e compiler](https://github.com/mirah/mirah)
+- [Mirah — guide and compiler](https://github.com/mirah/mirah)
 
 ## Extension coverage
 

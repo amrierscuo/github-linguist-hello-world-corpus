@@ -13,7 +13,7 @@ Run `gcc check.c -o check $(pkg-config --cflags --libs gtk+-2.0); xvfb-run -a ./
 <details>
 <summary>Earlier instructions and evidence</summary>
 
-Voce canonica `GtkRC`, tipo `data`, language_id `876401352`.
+Canonical entry `GtkRC`, type `data`, language_id `876401352`.
 
 Define a GtkRC style called Hello, World! and apply the color to the widget greeting of a GTK 2. test
 
@@ -41,8 +41,8 @@ Remaining requirements:
 
 - GTK 2 runtime package is available locally, but headers/toolchain and a headless display for widget style assertion are not configured.
 
-Log reale: [native.json](verification/native.json), con comandi, versioni, exit code,
-stdout/stderr and SHA-256 of artifacts. `path_normalization` describes the sun
+Actual log: [native.json](verification/native.json), with commands, versions, exit codes,
+stdout/stderr and SHA-256 of artifacts. `path_normalization` describes the
 local path substitutions; `<corpus>` identifies the final sources verified
 first in staging. Tool availability checks alone do not establish parsing or execution.
 Dependencies and build outputs stay in the working directory.

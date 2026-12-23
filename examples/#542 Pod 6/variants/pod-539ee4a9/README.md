@@ -4,7 +4,7 @@ Role: Alias extension for the same text format as the main source.
 
 Origin: Byte-identical copy of the original corpus source: examples/#542 Pod 6/hello.pod6.
 
-Required toolchain: Rakudo/MoarVM2022.12 originale, parser Pod6 e renderer Pod::To::Text. The exact toolchain version for this variant was not verified in this batch.
+Required toolchain: original Rakudo/MoarVM2022.12, Pod6 parser and Pod::To::Text renderer. The exact toolchain version for this variant was not verified in this batch.
 
 Proposed verification procedure, not performed, by the directory of the variant:
 

@@ -29,7 +29,7 @@ Grammatic program as repeat token and main rewriting function; the stringlit out
 
 ## Toolchain and reproduction
 
-TXL, versione da registrare
+TXL, version to be recorded
 
 Commands from the example folder; use tools installed in PATH and a temporary copy for build/output. The test dependencies are isolated in work.
 

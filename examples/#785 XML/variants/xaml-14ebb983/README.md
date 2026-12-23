@@ -1,10 +1,10 @@
 # 0785: XML: `.xaml`
 
-WPF XAML Window con TextBlock originale.
+WPF XAML Window with original TextBlock.
 
 Provenience: original example written for the role of this suffix.
 
-Artefatto principale: `hello.xaml`.
+Main artifact: `hello.xaml`.
 
 Control provided, from the folder of the variant:
 

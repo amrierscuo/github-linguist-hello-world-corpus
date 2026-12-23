@@ -10,7 +10,7 @@ main uses val and the ++ concatenation operator. The original compiler parses an
 
 ## Toolchain and reproduction
 
-Koka3.2.9, backend C e GCC
+Koka3.2.9, backend C and GCC
 
 Commands in the example folder with the tools available in PATH. Use a temporary copy for build and output; test dependencies are isolated in work.
 
@@ -24,7 +24,7 @@ koka -o hello hello.kk
 
 ## Expected result and status
 
-stdout esattamente Hello, World! seguito da newline; exit0.
+stdout is exactly Hello, World! followed by a newline; exit0.
 
 Artifact created: yes. syntax verified: yes. behavior verified: yes.
 

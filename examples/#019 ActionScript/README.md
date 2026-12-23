@@ -19,10 +19,10 @@ Run `mxmlc -output=hello.swf HelloWorld.as; xvfb-run -a ruffle hello.swf; OCR th
 The manufacturer creates a `TextField`, assigns `Hello World` and adds it to the
 View list. Greetings appear on stage, not in the console.
 
-Required toolchain: compilatore `mxmlc` (Apache Flex SDK con la libreria
-`playerglobal.swc` appropriate) and a SWF compatible runtime.
+Required toolchain: `mxmlc` compiler (Apache Flex SDK with the appropriate
+`playerglobal.swc` library) and a SWF compatible runtime. From the directory
 of the example, with the compiler configured in the PATH, this command compiles
-e controlla la syntax ActionScript:
+and checks the ActionScript syntax:
 
 ```sh
 mxmlc -strict=true -output=HelloWorld.swf HelloWorld.as
@@ -38,8 +38,8 @@ With the AIR SDK, `adl` runs the SWF from an application descriptor.
 
 Syntax and behavior verified: **yes**.
 
-Riferimenti primari: [compilatori Flex, Apache](https://flex.apache.org/doc/flex/using/flx_mxml_mx.html)
-e [TextField, Adobe](https://help.adobe.com/en_US/FlashPlatform/reference/actionscript/3/flash/text/TextField.html).
+Primary references: [Flex compilers, Apache](https://flex.apache.org/doc/flex/using/flx_mxml_mx.html)
+and [TextField, Adobe](https://help.adobe.com/en_US/FlashPlatform/reference/actionscript/3/flash/text/TextField.html).
 
 ## Extension coverage
 

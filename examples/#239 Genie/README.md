@@ -10,7 +10,7 @@ init is the entry point Genie; [indent= 4 ] declares the indentation and print a
 
 ## Toolchain and reproduction
 
-Vala/Genie 0.56.16, GNU C 13.3.0 e GLib 2.80.0
+Vala/Genie 0.56.16, GNU C 13.3.0 and GLib 2.80.0
 
 Commands in the example folder with the tools available in PATH. Use a temporary copy for build and output; test dependencies are isolated in work.
 
@@ -24,7 +24,7 @@ valac hello.gs -o hello
 
 ## Expected result and status
 
-stdout esattamente Hello, World! seguito da newline; exit 0.
+stdout is exactly Hello, World! followed by a newline; exit 0.
 
 Artifact created: yes. syntax verified: yes. behavior verified: yes.
 

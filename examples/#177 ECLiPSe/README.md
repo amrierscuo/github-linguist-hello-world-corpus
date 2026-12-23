@@ -18,7 +18,7 @@ Upload exit 0; main writes Hello, World! more newline, exit 0.
 
 syntax and behavior verified.
 
-Runtime nativo ufficiale ECLiPSe CLP. La distribuzione portabile usa ECLIPSEDIR per trovare il proprio kernel e le librerie. %n è il controllo formato della newline; niente dipendenza da HPCC.
+Official native ECLiPSe CLP runtime. The portable distribution uses ECLIPSEDIR to find its own kernel and libraries. %n is the format control for the newline; no dependency on HPCC.
 
 Actual verification of 2026-10-08T12:01:23.327370+00:00 on WSL Ubuntu 24.04.3 x86_64: [log](verification/result.json).
 Hash of sorgenti/checker, real versions and commands, output codes, stdout/stderr and test limits are in the log.

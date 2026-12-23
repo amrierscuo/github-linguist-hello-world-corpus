@@ -4,7 +4,7 @@ Scribble document; not a Racket file to be renamed.
 
 Provenience: original example written for the role of this suffix.
 
-Artefatto principale: `hello.scrbl`.
+Main artifact: `hello.scrbl`.
 
 Control provided, from the folder of the variant:
 

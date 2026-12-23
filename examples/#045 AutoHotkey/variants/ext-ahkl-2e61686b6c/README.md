@@ -2,7 +2,7 @@
 
 Role: Script AutoHotkey v2 with #Requires explicit; suffix .ahkl of the source.
 
-Tipo variante: **alias**. Copia byte-identica di examples/#045 AutoHotkey/hello.ahk
+Variant type: **alias**. Byte-identical copy of examples/#045 AutoHotkey/hello.ahk
 
 Byte-identical copy of the stated model: byte equality is not equivalent to a new toolchain test on the new suffix.
 
@@ -20,7 +20,7 @@ Exit 0; stdout captured exactly Hello, World! followed by LF.
 
 ## Status
 
-Artefatto: **created**.
+Artifact: **created**.
 syntax: **not verified**. behavior: **not verified**.
 No positive flag is inherited from the main sample or another suffix.
 Checking only the bytes or metadata does not establish parsing or execution.

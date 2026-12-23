@@ -18,10 +18,10 @@ Excess ignored, indented code compiled; stdout Hello, World! plus newline.
 
 syntax and behavior verified.
 
-Il formato .litcoffee viene riconosciuto dal compilatore ufficiale; l’esecuzione sul runtime Node è reale. Non si estrae manualmente il blocco per contare la verifica.
+The .litcoffee format is recognized by the official compiler; execution on the Node runtime is real. The block is not extracted manually to count the verification.
 
 Actual verification of 2026-10-08T12:48:17.110423+00:00 on Windows x64: [log](verification/result.json).
-The log retains SHA-256 of sorgenti/checker, versioni/comandi real, exit codes, stdout/stderr and test limits.
+The log keeps the SHA-256 of sources and checker, the actual versions and commands, exit codes, stdout/stderr and test limits.
 
 ## Primary sources
 

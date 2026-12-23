@@ -1,6 +1,6 @@
 # 0093 COBOL: variant `.cpy`
 
-Ruolo: Copybook COBOL di Working-Storage, incluso da COPY.
+Role: COBOL Working-Storage copybook, included by COPY.
 
 Type: **adapted**. Starting model: examples/#093 COBOL/hello.cob; adattato/originale content for this suffix.
 
@@ -20,7 +20,7 @@ Expected result: Hello, World!
 
 ## Status
 
-Artefatto: **created**.
+Artifact: **created**.
 syntax: **not verified**. behavior: **not verified**.
 No positive flag is inherited from the main sample or another suffix.
 Checking only the bytes or metadata does not establish parsing or execution.

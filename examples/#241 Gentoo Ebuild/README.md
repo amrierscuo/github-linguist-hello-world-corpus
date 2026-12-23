@@ -21,7 +21,7 @@ GNU bash, version 5.2.21(1)-release (x86_64-pc-linux-gnu)
 
 ## Commands and procedure
 
-bash -n hello-world-1.0.ebuild; ebuild hello-world-1.0.ebuild install; eseguire hello-world dall’immagine di installazione temporanea
+bash -n hello-world-1.0.ebuild; ebuild hello-world-1.0.ebuild install; run hello-world from the temporary install image
 
 ## Expected result
 
@@ -31,10 +31,10 @@ syntax Bash accepted; Portage installs binary shell that print Hello, World! mor
 
 syntax verified; behavioral verification pending.
 
-La verifica presente è limitata al parser Bash reale e alla fixture shell originale, che stampa il saluto. Le funzioni newbin e le fasi EAPI non sono simulate: l’installazione Portage resta pending. L’URL example.invalid è illustrativo e il pacchetto non scarica sorgenti.
+The current verification is limited to the real Bash parser and the original shell fixture, which prints the greeting. The newbin functions and the EAPI phases are not simulated: the Portage installation remains pending. The example.invalid URL is illustrative and the package does not download sources.
 
 Actual verification of 2026-10-08T12:15:42.652678+00:00 on WSL Ubuntu 24.04.3 x86_64: [log](verification/result.json).
-The log retains SHA-256 of sorgenti/checker, versioni/comandi real, exit codes, stdout/stderr and test limits.
+The log keeps the SHA-256 of sources and checker, the actual versions and commands, exit codes, stdout/stderr and test limits.
 
 Remaining requirements:
 - Gentoo Portage package environment not available: native install/inherit phases pending.

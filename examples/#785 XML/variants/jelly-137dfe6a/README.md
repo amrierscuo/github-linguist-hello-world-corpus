@@ -1,10 +1,10 @@
 # 0785: XML: `.jelly`
 
-Fixtures of the XML language for .jelly suffix associated with Apache Jelly template. The payload is a well-format original XML; NON represents the proprietary scheme or an export that can be imported from that application.
+Fixtures of the XML language for .jelly suffix associated with Apache Jelly template. The payload is a well-formed original XML; it does NOT represent the proprietary scheme or an export that can be imported from that application.
 
 Provenience: original example written for the role of this suffix.
 
-Artefatto principale: `hello.jelly`.
+Main artifact: `hello.jelly`.
 
 Control provided, from the folder of the variant:
 

@@ -29,12 +29,12 @@ Expected result: step COPY with RC 0; SYSUT2 contains Hello, World!.
 
 The JOB card is illustrated: ACCT, CLASS and MSGCLASS depend on the installation. No job has been performed on a mainframe.
 
-Stato iniziale: creato; sintassi e semantica in attesa. Ambiente IBM z/OS JES non disponibile.
+Initial status: created; syntax and semantics pending. IBM z/OS JES environment not available.
 
 Sources:
 
 - [IBM — IEBGENER](https://www.ibm.com/docs/en/zos/3.1.0?topic=utilities-iebgener-sequential-copygenerate-data-set-program)
-- [IBM — dati in-stream JCL](https://www.ibm.com/docs/en/zos/3.1.0?topic=statement-dd-data)
+- [IBM — JCL in-stream data](https://www.ibm.com/docs/en/zos/3.1.0?topic=statement-dd-data)
 
 ## Extension coverage
 

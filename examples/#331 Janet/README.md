@@ -1,6 +1,6 @@
 # #331 Janet
 
-Stampare Hello, World! usando Janet.
+Print Hello, World! using Janet.
 
 Canonical type `programming`, language_id `1028705371`.
 
@@ -20,8 +20,8 @@ Recorded status: syntax verified; behavior verified. Toolchain: Janet 1.42.1 off
 
 Sources:
 
-- [Janet — manuale](https://janet-lang.org/docs/)
-- [Janet — sorgenti e release](https://github.com/janet-lang/janet)
+- [Janet — manual](https://janet-lang.org/docs/)
+- [Janet — sources and releases](https://github.com/janet-lang/janet)
 
 ## Extension coverage
 

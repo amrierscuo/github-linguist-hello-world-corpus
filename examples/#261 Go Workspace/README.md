@@ -1,6 +1,6 @@
 # #261 Go Workspace
 
-Voce canonica `Go Workspace`, tipo `data`, language_id `934546256`.
+Canonical entry `Go Workspace`, type `data`, language_id `934546256`.
 
 Define a workspace Go with two local modules: app import greeting and print the result.
 
@@ -8,7 +8,7 @@ Define a workspace Go with two local modules: app import greeting and print the 
 
 Official Go toolchain workspace loader and compiler, go version go1.27.1 windows/amd64. Test environment: **Windows x64, Ubuntu 24.04 WSL2 for Linux tools**.
 
-Go 1.27.1 portable Windows x64. go.work elenca app e greeting; app richiede example.org/corpus/greeting v0.0.0. Il workspace risolve quella dipendenza alla directory locale. La prova usa GOPROXY=off, GOSUMDB=off, GOTOOLCHAIN=local e cache sotto work.
+Go 1.27.1 portable Windows x64. go.work lists app and greeting; app requires example.org/corpus/greeting v0.0.0. The workspace resolves that dependency to the local directory. The test uses GOPROXY=off, GOSUMDB=off, GOTOOLCHAIN=local and caches under work.
 
 Comando/procedura from the directory of the example, unless explicit indications:
 
@@ -28,8 +28,8 @@ Remaining requirements:
 
 No residual requirement for the stated scope.
 
-Log reale: [native.json](verification/native.json), con comandi, versioni, exit code,
-stdout/stderr and SHA-256 of artifacts. `path_normalization` describes the sun
+Actual log: [native.json](verification/native.json), with commands, versions, exit codes,
+stdout/stderr and SHA-256 of artifacts. `path_normalization` describes the
 local path substitutions; `<corpus>` identifies the final sources verified
 first in staging. Tool availability checks alone do not establish parsing or execution.
 Dependencies and build outputs stay in the working directory.

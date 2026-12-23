@@ -1,6 +1,6 @@
 # 0529: Pascal: `.inc`
 
-Ruolo: Include Pascal con procedura Greet; driver usa direttiva I.
+Role: Pascal include with Greet procedure; driver uses the I directive.
 
 Origin: Original source written for the specific role of the variant, using the mentioned documentation.
 

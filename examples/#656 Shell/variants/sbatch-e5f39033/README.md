@@ -1,10 +1,10 @@
 # 0656: Shell: `.sbatch`
 
-Script Slurm batch con direttive scheduler.
+Slurm batch script with scheduler directives.
 
 Provenience: original example written for the role of this suffix.
 
-Artefatto principale: `hello.sbatch`.
+Main artifact: `hello.sbatch`.
 
 Control provided, from the folder of the variant:
 

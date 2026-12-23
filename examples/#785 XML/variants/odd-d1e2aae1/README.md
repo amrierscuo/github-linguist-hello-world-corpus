@@ -1,10 +1,10 @@
 # 0785: XML: `.odd`
 
-Fixture TEI ODD di schema/documentazione originale.
+Original TEI ODD schema/documentation fixture.
 
 Provenience: original example written for the role of this suffix.
 
-Artefatto principale: `hello.odd`.
+Main artifact: `hello.odd`.
 
 Control provided, from the folder of the variant:
 

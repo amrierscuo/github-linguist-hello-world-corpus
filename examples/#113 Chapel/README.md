@@ -32,7 +32,7 @@ Initial state: artifact created, syntax and behavioral verification pending. Spe
 
 Primary sources or original references of the project:
 
-- [Chapel — primo programma](https://chapel-lang.org/docs/users-guide/base/hello.html)
+- [Chapel — first program](https://chapel-lang.org/docs/users-guide/base/hello.html)
 
 ## Extension coverage
 

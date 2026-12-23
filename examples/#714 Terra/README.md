@@ -21,7 +21,7 @@ The host Lua program declares a ground function, imports stunt and invokes it; L
 
 ## Toolchain and reproduction
 
-Terra con LLVM/Clang, versione da registrare
+Terra with LLVM/Clang, version to be recorded
 
 Commands from the example folder; use tools installed in PATH and a temporary copy for build/output. The test dependencies are isolated in work.
 
@@ -31,13 +31,13 @@ terra hello.t
 
 ## Expected result and status
 
-Hello, World! su stdout.
+Hello, World! on stdout.
 
 Artifact created: yes. syntax verified: no. behavior verified: no.
 
 Documented source; no original parser/compiler/runtime performed for this item.
 
-Impedimenti: Terra runtime non predisposto; verifica JIT e chiamata C pendenti.
+Blockers: Terra runtime not set up; JIT verification and C call pending.
 
 ## Primary sources
 

@@ -1,4 +1,4 @@
-# #502 OpenCL variante .opencl
+# #502 OpenCL .opencl variant
 
 The `hello.opencl` file is a byte-identical copy of the original `hello.cl` source; the native test was performed separately on its path.
 
@@ -10,7 +10,7 @@ From the main directory of the example:
 python3 verify_runtime.py variants/opencl-1927a002/hello.opencl
 ```
 
-Toolchain, prerequisiti e cache esterne sono descritti nel [README principale](../../README.md). PoCL 5.0+debian compila OpenCL C 1.2 sul dispositivo CPU, esegue 13 work-item e il readback produce `Hello, World!`. Otto byte sentinella restano invariati. Questo risultato riguarda l'esecuzione CPU software.
+Toolchain, prerequisites and external caches are described in the [main README](../../README.md). PoCL 5.0+debian compiles OpenCL C 1.2 on the CPU device, executes 13 work-item and the readback produces `Hello, World!`. Eight sentinel bytes remain unchanged. This result concerns software CPU execution.
 
 [Prova runtime](verification/runtime.json) with real command, versions, exit code 0, output and hash. The previous test of only syntax is preserved in [native.json](verification/native.json).
 

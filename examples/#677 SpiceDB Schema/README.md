@@ -34,7 +34,7 @@ Sources:
 - [SpiceDB schema](https://authzed.com/docs/spicedb/concepts/schema)
 - [SpiceDB caveats](https://authzed.com/docs/spicedb/concepts/caveats)
 
-zed validated also accepts raw .zed files; the control of the caveat in a backend remains a distinct requirement. [CLI originale](https://github.com/authzed/zed/blob/main/internal/cmd/validate.go).
+zed validated also accepts raw .zed files; the control of the caveat in a backend remains a distinct requirement. [Original CLI](https://github.com/authzed/zed/blob/main/internal/cmd/validate.go).
 
 ## Extension coverage
 

@@ -8,7 +8,7 @@ Thrift version 0.19.0
 
 ## Procedure
 
-thrift --gen py -out build hello.thrift; controllare corpus/constants.py generato con HELLO.
+thrift --gen py -out build hello.thrift; check the generated corpus/constants.py with HELLO.
 
 ## Expected result
 

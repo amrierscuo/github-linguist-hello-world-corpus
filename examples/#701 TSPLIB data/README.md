@@ -10,7 +10,7 @@ Three cities, distances EUC_2D and COMMENT containing greeting. The driver uses 
 
 ## Toolchain and reproduction
 
-tsplib95 0.7.1 originale
+Original tsplib95 0.7.1
 
 Commands from the example folder; use tools installed in PATH and a temporary copy for build/output. The test dependencies are isolated in work.
 
@@ -20,7 +20,7 @@ python verify.py
 
 ## Expected result and status
 
-COMMENT = Hello, World!, tre nodi e distanza1 fra nodi1 e2.
+COMMENT = Hello, World!, three nodes and distance1 between nodes1 and2.
 
 Artifact created: yes. syntax verified: yes. behavior verified: yes.
 

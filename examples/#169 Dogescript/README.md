@@ -18,7 +18,7 @@ Filler generates valid JavaScript; execution produces exactly a greeting.
 
 syntax and behavior verified.
 
-check.cjs chiama il compilatore Dogescript originale, compila il risultato con vm.Script di Node e ne esegue il codice catturando console.log. Il checker non traduce il linguaggio.
+check.cjs calls the original Dogescript compiler, compiles the result with Node's vm.Script and runs its code while capturing console.log. The checker does not translate the language.
 
 Actual verification of 2026-10-08T11:56:12.746770+00:00 on Windows x64: [log](verification/result.json).
 Hash of sorgenti/checker, real versions and commands, output codes, stdout/stderr and test limits are in the log.

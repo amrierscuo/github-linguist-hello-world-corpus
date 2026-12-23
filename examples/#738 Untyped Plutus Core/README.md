@@ -38,7 +38,7 @@ Syntax and behavioral verification pending.
 The program is a constant, no transactions or deployment.
 
 Remaining requirements:
-- Toolchain UPLC/CEK non predisposta; valutazione pending.
+- UPLC/CEK toolchain not set up; evaluation pending.
 
 ## Primary sources
 

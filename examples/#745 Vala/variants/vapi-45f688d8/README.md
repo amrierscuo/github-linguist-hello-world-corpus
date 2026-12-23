@@ -4,7 +4,7 @@ Binding Vala for an original C function; distinguished by an entrypoint Vala.
 
 Provenience: original example written for the role of this suffix.
 
-Artefatto principale: `hello.vapi`.
+Main artifact: `hello.vapi`.
 
 Control provided, from the folder of the variant:
 

@@ -1,13 +1,13 @@
 # #022 Adobe Font Metrics
 
-Voce canonica: `Adobe Font Metrics`, tipo `data`, `language_id: 147198098`.
+Canonical entry `Adobe Font Metrics`, type `data`, `language_id: 147198098`.
 `hello.afm` contains original synthetic metrics in AFM 4.1 format for the ten
 distinct glyphs used by `Hello, World!`. The glyph codes reconstruct the greeting;
-the sum of the advances of the thirteen characters must be **7500 unità**.
+the sum of the advances of the thirteen characters must be **7500 units**.
 
 ## Toolchain and reproduction
 
-verified su Windows x64 con Python **3.13.9** e **FontTools 4.60.1**.
+verified on Windows x64 with Python **3.13.9** and **FontTools 4.60.1**.
 From the directory of this example:
 
 ```powershell
@@ -24,20 +24,20 @@ codes, widths and bounding box of the actual file.
 
 ## Status and evidence
 
-Artefatto created; syntax **verified**; behavior **verified** con afmLib.
+Artifact created; syntax **verified**; behavior **verified** with afmLib.
 Real negative control: replacing the code of glyph H with `broken`, the parser
 generate `fontTools.afmLib.error` and exit with 1. code The file is a demonstration of
 metrics without contours; it is not a font to use to make greetings.
 The verification covers the AFM subset supported by afmLib; the library declares
 not to implement the entire Adobe specification. No residual requirement for this test.
 
-Log: [fonttools.json](verification/fonttools.json), con comandi, output, versioni e
+Log: [fonttools.json](verification/fonttools.json), with commands, output, versions and
 SHA-256. `path_normalization` describes the replacement of the machine paths;
 the bytes of the sources and the results of the assertions remain unchanged.
 
 ## Official sources
 
-- [FontTools afmLib: parser, accesso alle metriche e limiti](https://fonttools.readthedocs.io/en/latest/afmLib.html).
+- [FontTools afmLib: parser, access to metrics and limits](https://fonttools.readthedocs.io/en/latest/afmLib.html).
 
 ## Extension coverage
 

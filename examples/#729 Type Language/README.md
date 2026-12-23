@@ -15,7 +15,7 @@ Fill out a manufacturer in the Type Language TL of Telegram.
 
 ## Toolchain
 
-TL compiler e runtime generato
+TL compiler and generated runtime
 
 ## Procedure
 
@@ -32,7 +32,7 @@ Syntax and behavioral verification pending.
 The scheme does not invent a ID constructor: the compiler must calculate it from the canonical constructor.
 
 Remaining requirements:
-- Compiler TL/runtime per schema originale non predisposti.
+- TL compiler/runtime for the original schema not set up.
 
 ## Primary sources
 

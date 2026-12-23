@@ -9,13 +9,13 @@ Canonical entry and order from reference/languages.yml. The source and fixtures 
 
 ## Goal
 
-Analizzare YAML e leggere la stringa Hello, World!.
+Parse YAML and read the string Hello, World!.
 
 The safe loader interprets an original YAML mapping; the driver controls the scalar value.
 
 ## Toolchain and reproduction
 
-PyYAML6.0.3 originale
+Original PyYAML6.0.3
 
 Commands from the example folder; use tools installed in PATH and a temporary copy for build/output. The test dependencies are isolated in work.
 
@@ -25,7 +25,7 @@ python verify.py
 
 ## Expected result and status
 
-Mapping con greeting = Hello, World!.
+Mapping with greeting = Hello, World!.
 
 Artifact created: yes. syntax verified: yes. behavior verified: yes.
 

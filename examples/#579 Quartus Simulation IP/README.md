@@ -36,7 +36,7 @@ Syntax and behavioral verification pending.
 MISC_FILE/file join/quartus(sip_path) follow the canonical sample format; the original testbench is the consumer of the reference.
 
 Remaining requirements:
-- Quartus project reader e simulatore non predisposti.
+- Quartus project reader and simulator not set up.
 
 ## Primary sources
 

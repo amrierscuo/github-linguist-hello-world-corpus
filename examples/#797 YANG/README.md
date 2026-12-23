@@ -10,7 +10,7 @@ Pyang controls the grammar and constraints of modello/default and the driver rea
 
 ## Toolchain and reproduction
 
-Pyang2.7.1 originale
+Original Pyang2.7.1
 
 Commands from the example folder; use tools installed in PATH and a temporary copy for build/output. The test dependencies are isolated in work.
 
@@ -20,7 +20,7 @@ python verify.py
 
 ## Expected result and status
 
-Modello valido, leaf greeting di tipo string con default Hello, World!.
+Valid model, leaf greeting of type string with default Hello, World!.
 
 Artifact created: yes. syntax verified: yes. behavior verified: yes.
 

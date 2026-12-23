@@ -8,7 +8,7 @@ Textual variation of the same format, with canon suffix .r.
 
 Origin: copy of the original `examples/#605 Rebol/hello.reb` file.
 
-Artefatto principale: `hello.r`.
+Main artifact: `hello.r`.
 
 Control provided, from the folder of the variant:
 

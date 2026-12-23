@@ -1,6 +1,6 @@
 # #213 Fluent
 
-Voce canonica `Fluent`, tipo `programming`, language_id `206353404`.
+Canonical entry `Fluent`, type `programming`, language_id `206353404`.
 
 Analyze the Fluent localization message and render Hello, World! with a variable name; check also Reader.
 
@@ -22,16 +22,16 @@ Expected result: World greeting and correct Reader control; PASS.
 
 Artifact **created**; syntax **verified**; behavior **verified**.
 
-Il parser ufficiale deve produrre zero Junk; FluentBundle riceve una FluentResource e controlla errori e rendering parametrico. useIsolating=false rende il confronto testuale esplicito. Questa .ftl è localizzazione Fluent.
+The official parser must produce zero Junk; FluentBundle receives a FluentResource and checks errors and parametric rendering. useIsolating=false makes the textual comparison explicit. This .ftl is Fluent localization.
 
 Remaining requirements:
 
 No residual requirement for the stated scope.
 
-Log reale: [native.json](verification/native.json), con comandi, versioni, exit code,
-stdout/stderr and SHA-256 of artifacts. `path_normalization` describes the sun
-sostituzioni dei percorsi locali; `<corpus>` identifica la collocazione finale dei
-sources verified in staging. The only available probe do not attest parsing
+Actual log: [native.json](verification/native.json), with commands, versions, exit codes,
+stdout/stderr and SHA-256 of artifacts. `path_normalization` describes the
+local path substitutions; `<corpus>` identifies the final location of the
+sources verified in staging. Tool availability checks alone do not establish parsing
 or execution. Dependencies and build outputs stay in the working directory.
 
 ## Primary sources

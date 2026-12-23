@@ -4,7 +4,7 @@ YAML document of the same format; .yaml.sed composite suffix preserved exactly. 
 
 Origin: copy of the original `examples/#796 YAML/hello.yml` file.
 
-Artefatto principale: `hello.yaml.sed`.
+Main artifact: `hello.yaml.sed`.
 
 Control provided, from the folder of the variant:
 

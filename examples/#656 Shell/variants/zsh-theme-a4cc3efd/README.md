@@ -4,7 +4,7 @@ Zsh Prompt Theme: PROMPT modification in the trial process alone.
 
 Provenience: original example written for the role of this suffix.
 
-Artefatto principale: `hello.zsh-theme`.
+Main artifact: `hello.zsh-theme`.
 
 Control provided, from the folder of the variant:
 

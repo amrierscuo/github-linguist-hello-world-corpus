@@ -1,14 +1,14 @@
 # #537 Pike
 
-Voce canonica `Pike`, tipo `programming`, language_id `287`.
+Canonical entry `Pike`, type `programming`, language_id `287`.
 
 Run a main Pike that format and writes greeting.
 
 ## Toolchain and reproduction
 
-Genuine Pike language interpreter — Pike v8.0 release 1738 Copyright © 1994-2022 Linköping University; Pike comes with ABSOLUTELY NO WARRANTY; This is free software and you are; welcome to redistribute it under certain conditions; read the files; COPYING and COPYRIGHT in the Pike distribution for more details.. Ambiente della prova: **Windows x64, Ubuntu 24.04 WSL2 for Linux tools**.
+Genuine Pike language interpreter — Pike v8.0 release 1738 Copyright © 1994-2022 Linköping University; Pike comes with ABSOLUTELY NO WARRANTY; This is free software and you are; welcome to redistribute it under certain conditions; read the files; COPYING and COPYRIGHT in the Pike distribution for more details.. Test environment: **Windows x64, Ubuntu 24.04 WSL2 for Linux tools**.
 
-Pike 8.0 release 1738 autentico. La distribuzione relocata usa PIKE_MODULE_PATH, PIKE_INCLUDE_PATH e -m master.pike, tutti registrati nel log.
+Authentic Pike 8.0 release 1738. The relocated distribution uses PIKE_MODULE_PATH, PIKE_INCLUDE_PATH and -m master.pike, all recorded in the log.
 
 Comando/procedura from the directory of the example, unless explicit indications:
 
@@ -28,8 +28,8 @@ Remaining requirements:
 
 No residual requirement for the stated scope.
 
-Log reale: [native.json](verification/native.json), con comandi, versioni, exit code,
-stdout/stderr and SHA-256 of artifacts. `path_normalization` describes the sun
+Actual log: [native.json](verification/native.json), with commands, versions, exit codes,
+stdout/stderr and SHA-256 of artifacts. `path_normalization` describes the
 local path substitutions; `<corpus>` identifies the final sources verified
 first in staging. Tool availability checks alone do not establish parsing or execution.
 Dependencies and build outputs stay in the working directory.

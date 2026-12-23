@@ -4,7 +4,7 @@ The GYP configuration uses Python literal syntax and is not arbitrary executable
 
 Provenience: original example written for the role of this suffix.
 
-Artefatto principale: `hello.gyp`.
+Main artifact: `hello.gyp`.
 
 Control provided, from the folder of the variant:
 

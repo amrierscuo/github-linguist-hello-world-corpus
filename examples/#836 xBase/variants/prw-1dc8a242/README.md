@@ -4,7 +4,7 @@ Source AdvPL/TOTVS xBase with entrypoint User Function; not Harbour main renamed
 
 Provenience: original example written for the role of this suffix.
 
-Artefatto principale: `hello.prw`.
+Main artifact: `hello.prw`.
 
 Control provided, from the folder of the variant:
 

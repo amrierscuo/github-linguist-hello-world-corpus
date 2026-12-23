@@ -4,7 +4,7 @@ Property-list XML original for .tmTheme: payload suitable for command/grammar/pr
 
 Provenience: original example written for the role of this suffix.
 
-Artefatto principale: `hello.tmTheme`.
+Main artifact: `hello.tmTheme`.
 
 Control provided, from the folder of the variant:
 

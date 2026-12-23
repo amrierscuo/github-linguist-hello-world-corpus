@@ -1,6 +1,6 @@
 # #128 CoNLL-U
 
-Voce canonica: `CoNLL-U`, tipo `data`, `language_id: 421026389`.
+Canonical entry `CoNLL-U`, type `data`, `language_id: 421026389`.
 
 Represent Hello, World! as four tokens CoNLL-U with a UD tree and rebuild exactly the text using SpaceAfter.
 
@@ -28,7 +28,7 @@ Remaining requirements:
 
 No residual requirement for the stated scope.
 
-Log reale: [native.json](verification/native.json), con comandi, exit code, stdout/stderr,
+Actual log: [native.json](verification/native.json), with commands, exit codes, stdout/stderr,
 toolchain versions and SHA-256 values for the artifacts. The `path_normalization` property documents
 local route replacements. `<corpus>` identifies the relative files included in
 final corpus, which were first verified in the staging directory.

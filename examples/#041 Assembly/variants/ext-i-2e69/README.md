@@ -2,7 +2,7 @@
 
 Role: GNU assembly source already free of pre-processor macros; .i indicates here the pre-processed text input.
 
-Tipo variante: **alias**. Copia byte-identica di examples/#041 Assembly/hello.s
+Variant type: **alias**. Byte-identical copy of examples/#041 Assembly/hello.s
 
 Byte-identical copy of the stated model: byte equality is not equivalent to a new toolchain test on the new suffix.
 
@@ -20,7 +20,7 @@ Exit 0; stdout exactly Hello, World! followed by newline.
 
 ## Status
 
-Artefatto: **created**.
+Artifact: **created**.
 syntax: **not verified**. behavior: **not verified**.
 No positive flag is inherited from the main sample or another suffix.
 Checking only the bytes or metadata does not establish parsing or execution.

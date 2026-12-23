@@ -21,7 +21,7 @@ Recorded status: syntax verified; behavior verified. Tried toolchain: Node.js 22
 Primary sources or original references of the project:
 
 - [Clarity — define-read-only](https://docs.stacks.co/reference/clarity)
-- [Clarinet SDK — deployContract e callReadOnlyFn](https://docs.stacks.co/reference/clarinet-js-sdk/sdk-reference)
+- [Clarinet SDK — deployContract and callReadOnlyFn](https://docs.stacks.co/reference/clarinet-js-sdk/sdk-reference)
 
 Automatic verification included: `node verify.cjs`.
 

@@ -8,7 +8,7 @@ Textual variation of the same format, with canon suffix .regex.
 
 Origin: copy of the original `examples/#611 Regular Expression/hello.regexp` file.
 
-Artefatto principale: `hello.regex`.
+Main artifact: `hello.regex`.
 
 Control provided, from the folder of the variant:
 

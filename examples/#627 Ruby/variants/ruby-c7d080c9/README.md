@@ -4,7 +4,7 @@ Ruby Source of the same format; .rbw normally selects the frontend GUI.
 
 Origin: copy of the original `examples/#627 Ruby/hello.rb` file.
 
-Artefatto principale: `hello.ruby`.
+Main artifact: `hello.ruby`.
 
 Control provided, from the folder of the variant:
 

@@ -1,6 +1,6 @@
 # 0529: Pascal: `.dpr`
 
-Ruolo: Programma Delphi console con direttiva APPTYPE; mantiene entry point program.
+Role: Delphi console program with APPTYPE directive; keeps the program entry point.
 
 Origin: Original source written for the specific role of the variant, using the mentioned documentation.
 

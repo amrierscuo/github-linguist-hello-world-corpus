@@ -1,6 +1,6 @@
 # 0304: INI: `.socket`
 
-Ruolo: Socket unit systemd; solo descriptor offline, nessuna porta aperta.
+Role: systemd socket unit; offline descriptor only, no port opened.
 
 Origin: Original source written for the specific role of the variant, using the mentioned documentation.
 

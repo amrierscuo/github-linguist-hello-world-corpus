@@ -4,7 +4,7 @@ Role: Alias extension for the same text format as the main source.
 
 Origin: Byte-identical copy of the original corpus source: examples/#283 HTML+ERB/hello.erb.
 
-Required toolchain: Ruby3.2.3, ERB della libreria standard. The exact toolchain version for this variant was not verified in this batch.
+Required toolchain: Ruby3.2.3, ERB from the standard library. The exact toolchain version for this variant was not verified in this batch.
 
 Proposed verification procedure, not performed, by the directory of the variant:
 

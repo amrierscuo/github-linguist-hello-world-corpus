@@ -4,7 +4,7 @@ Source Prawn for PDF document.
 
 Provenience: original example written for the role of this suffix.
 
-Artefatto principale: `hello.prawn`.
+Main artifact: `hello.prawn`.
 
 Control provided, from the folder of the variant:
 

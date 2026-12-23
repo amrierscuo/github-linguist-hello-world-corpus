@@ -4,7 +4,7 @@ Role: Alias extension for the same text format as the main source.
 
 Origin: Byte-identical copy of the original corpus source: examples/#470 Nginx/hello.nginxconf.
 
-Required toolchain: Nginx1.24.0 Ubuntu, Python3 della fixture locale. The exact toolchain version for this variant was not verified in this batch.
+Required toolchain: Nginx1.24.0 Ubuntu, Python3 of the local fixture. The exact toolchain version for this variant was not verified in this batch.
 
 Proposed verification procedure, not performed, by the directory of the variant:
 

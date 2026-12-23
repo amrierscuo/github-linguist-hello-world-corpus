@@ -1,6 +1,6 @@
 # #127 Clue
 
-Voce canonica: `Clue`, tipo `programming`, `language_id: 163763508`.
+Canonical entry `Clue`, type `programming`, `language_id: 163763508`.
 
 Fill out the source Clue in Lua and perform it in the official embedded interpreter to print greetings.
 
@@ -22,13 +22,13 @@ Exit 0; compiler banner plus a Hello, World! line.
 
 Artifact **created**; syntax **verified**; behavior **verified**.
 
-Questo è Clue di ClueLang, con concatenamento Lua .. e sintassi C/Rust; local e print sono compilati veramente. Il log mostra compilazione ed esecuzione e registra SHA-256 del binario ufficiale.
+This is Clue by ClueLang, with Lua concatenation .. and C/Rust syntax; local and print are genuinely compiled. The log shows compilation and execution and records the SHA-256 of the official binary.
 
 Remaining requirements:
 
 No residual requirement for the stated scope.
 
-Log reale: [native.json](verification/native.json), con comandi, exit code, stdout/stderr,
+Actual log: [native.json](verification/native.json), with commands, exit codes, stdout/stderr,
 toolchain versions and SHA-256 values for the artifacts. The `path_normalization` property documents
 local route replacements. `<corpus>` identifies the relative files included in
 final corpus, which were first verified in the staging directory.

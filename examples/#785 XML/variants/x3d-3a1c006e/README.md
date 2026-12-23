@@ -1,10 +1,10 @@
 # 0785: XML: `.x3d`
 
-X3D scene originale con Text; nessuna mesh/font redistribuita.
+Original X3D scene with Text; no redistributed mesh/font.
 
 Provenience: original example written for the role of this suffix.
 
-Artefatto principale: `hello.x3d`.
+Main artifact: `hello.x3d`.
 
 Control provided, from the folder of the variant:
 

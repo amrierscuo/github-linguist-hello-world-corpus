@@ -1,10 +1,10 @@
 # 0785: XML: `.mxml`
 
-Adobe/Apache Flex MXML con Label originale.
+Adobe/Apache Flex MXML with original Label.
 
 Provenience: original example written for the role of this suffix.
 
-Artefatto principale: `hello.mxml`.
+Main artifact: `hello.mxml`.
 
 Control provided, from the folder of the variant:
 

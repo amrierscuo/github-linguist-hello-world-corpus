@@ -4,7 +4,7 @@ Original draft of the Menu component in the format tagged text REALbasic/Xojo. S
 
 Provenience: original example written for the role of this suffix.
 
-Artefatto principale: `hello.rbmnu`.
+Main artifact: `hello.rbmnu`.
 
 Control provided, from the folder of the variant:
 

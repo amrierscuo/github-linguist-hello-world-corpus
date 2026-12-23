@@ -4,7 +4,7 @@ Original draft of the Toolbar component in the format tagged text REALbasic/Xojo
 
 Provenience: original example written for the role of this suffix.
 
-Artefatto principale: `hello.xojo_toolbar`.
+Main artifact: `hello.xojo_toolbar`.
 
 Control provided, from the folder of the variant:
 

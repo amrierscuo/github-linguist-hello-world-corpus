@@ -15,7 +15,7 @@ Run `php verify.php (placed in the root of the versioned application scaffold)`.
 
 Expected prerequisites: a working Statamic 6.x application with Composer, PHP 8.3 or later, and the extensions listed in the documentation. Actual versions have not been recorded because this environment has not been set up or run.
 
-To check, copy `hello.antlers.html` and `verify.php` in **root di una copia temporanea del sito Statamic**, next to `vendor/` and `bootstrap/`. The bootstrap in `verify.php` refers deliberately to this application structure.
+To check, copy `hello.antlers.html` and `verify.php` into the **root of a temporary copy of the Statamic site**, next to `vendor/` and `bootstrap/`. The bootstrap in `verify.php` deliberately refers to this application structure.
 
 ```sh
 php verify.php
@@ -23,17 +23,17 @@ php verify.php
 
 The helper uploads the site, invokes `Statamic\Facades\Antlers::parse` with `audience=World` and compares the entire output with the expected result. syntax and behavior remain waiting: the comparison with the documentation and the presence of the helper do not count as a test of the engine.
 
-Toolchain: **Target Statamic 6.x in applicazione Laravel configurata; PHP >=8.3 e Composer; nessuna versione eseguita**.
+Toolchain: **Target Statamic 6.x in a configured Laravel application; PHP >=8.3 and Composer; no version executed**.
 
-Status: **Sintassi e semantica in attesa.**
+Status: **Syntax and semantics pending.**
 
 Residual requirement: Statamic application and PHP/Composer environment with unprepared dependencies; parser Antlers not performed.
 
 Primary sources:
 
-- [Documentazione / sorgente ufficiale 1](https://statamic.dev/frontend/antlers)
-- [Documentazione / sorgente ufficiale 2](https://statamic.dev/getting-started/requirements)
-- [Documentazione / sorgente ufficiale 3](https://github.com/statamic/cms/discussions/8696)
+- [Official documentation / source 1](https://statamic.dev/frontend/antlers)
+- [Official documentation / source 2](https://statamic.dev/getting-started/requirements)
+- [Official documentation / source 3](https://github.com/statamic/cms/discussions/8696)
 
 ## Extension coverage
 

@@ -4,11 +4,11 @@
 
 **Syntax and behavior verified** for `.cgi`. Git for Windows sh.exe, GNU Bash invoked as POSIX sh, checks and executes the exact source. No OS file association, package manager or GUI integration is claimed. Check serialized CGI Content-Type header and body without starting a server. [Recorded evidence](../../verification/native_20261104_followup_2e636769.json).
 
-CGI POSIX shell con header e body.
+POSIX shell CGI with header and body.
 
 Provenience: original example written for the role of this suffix.
 
-Artefatto principale: `hello.cgi`.
+Main artifact: `hello.cgi`.
 
 Control provided, from the folder of the variant:
 

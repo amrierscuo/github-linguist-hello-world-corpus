@@ -21,7 +21,7 @@ Recorded status: syntax verified; behavior verified. Toolchain: OpenJDK 21.0.12.
 
 Sources:
 
-- [Oracle — Java main e primo programma](https://docs.oracle.com/javase/tutorial/getStarted/cupojava/win32.html)
+- [Oracle — Java main and first program](https://docs.oracle.com/javase/tutorial/getStarted/cupojava/win32.html)
 
 ## Extension coverage
 

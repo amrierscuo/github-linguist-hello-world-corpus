@@ -4,7 +4,7 @@ Role: Inno Setup messages file: WelcomeLabel1 localized override.
 
 Origin: Original source written for the specific role of the variant, using the mentioned documentation.
 
-Required toolchain: Inno Setup ISCC; versione da registrare. The exact toolchain version for this variant was not verified in this batch.
+Required toolchain: Inno Setup ISCC; version to be recorded. The exact toolchain version for this variant was not verified in this batch.
 
 Proposed verification procedure, not performed, by the directory of the variant:
 

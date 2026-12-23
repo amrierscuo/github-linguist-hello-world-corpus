@@ -8,7 +8,7 @@ Textual variation of the same format, with canon suffix .vhs.
 
 Origin: copy of the original `examples/#744 VHDL/hello.vhdl` file.
 
-Artefatto principale: `hello.vhs`.
+Main artifact: `hello.vhs`.
 
 Control provided, from the folder of the variant:
 

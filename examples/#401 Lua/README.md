@@ -1,6 +1,6 @@
 # #401 Lua
 
-Stampare Hello, World! in Lua.
+Print Hello, World! in Lua.
 
 Canonical type `programming`, language_id `213`.
 
@@ -20,7 +20,7 @@ Recorded status: syntax verified; behavior verified. Toolchain: Lua 5.4.8 native
 
 Sources:
 
-- [Lua — manuale](https://www.lua.org/manual/5.4/)
+- [Lua — manual](https://www.lua.org/manual/5.4/)
 
 ## Extension coverage
 

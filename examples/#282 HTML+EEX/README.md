@@ -4,13 +4,13 @@ Voice and canonical order of the `reference/languages.yml` of the corpus.Sources
 
 ## Goal
 
-Renderizzare HTML+EEx e sostituire audience con World.
+Render HTML+EEx and replace audience with World.
 
 EEx.eval_file analyzes the template and performs the expression with binding audience. The maker is original EEx. The test launcher sets ROOTDIR/BINDIR for the isolated ERTS and then performs original erlexec; it does not replace parser or maker.
 
 ## Toolchain and reproduction
 
-Elixir1.14.0, Erlang/OTP25 e ERTS13.2.2.5, pacchetti Ubuntu
+Elixir1.14.0, Erlang/OTP25 and ERTS13.2.2.5, Ubuntu packages
 
 Commands in the example folder with the tools available in PATH. Use a temporary copy for build and output; test dependencies are isolated in work.
 
@@ -20,7 +20,7 @@ elixir render.exs
 
 ## Expected result and status
 
-stdout <p>Hello, World!</p> seguito da newline; exit 0.
+stdout <p>Hello, World!</p> followed by a newline; exit 0.
 
 Artifact created: yes. syntax verified: yes. behavior verified: yes.
 

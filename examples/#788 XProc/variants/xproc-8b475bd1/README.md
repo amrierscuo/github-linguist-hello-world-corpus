@@ -4,7 +4,7 @@ Textual variation of the same format, with canon suffix .xproc.
 
 Origin: copy of the original `examples/#788 XProc/hello.xpl` file.
 
-Artefatto principale: `hello.xproc`.
+Main artifact: `hello.xproc`.
 
 Control provided, from the folder of the variant:
 

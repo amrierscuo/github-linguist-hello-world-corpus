@@ -6,7 +6,7 @@
 
 Role: Code C incorporated by FFI ATS; .cats file with C grammar, not ATS source.
 
-Tipo variante: **alias**. Copia byte-identica di examples/#083 C/hello.c
+Variant type: **alias**. Byte-identical copy of examples/#083 C/hello.c
 
 Byte-identical copy of the stated model: byte equality is not equivalent to a new toolchain test on the new suffix.
 
@@ -23,7 +23,7 @@ gcc -x c hello.cats -o <output>/hello; <output>/hello
 Expected result: Exit 0; exit program 0 and stdout Hello, World! plus newline.
 
 ## Earlier status and evidence
-Artefatto: **created**.
+Artifact: **created**.
 syntax: **not verified**. behavior: **not verified**.
 No positive flag is inherited from the main sample or another suffix.
 Checking only the bytes or metadata does not establish parsing or execution.

@@ -4,7 +4,7 @@
 
 Before you run the commands, set `CORPUS_ROOT` to the absolute path of this folder, `CORPUS_RUN` to a temporary folder already written created and `APACHE_MODULE_DIR` to the module directory of the same build of Apache. If the distribution uses different names per user and group, adapt them and repeat the tests; registered results refer to the bytes delivered here.
 
-Example for Alpine, initiated by the example folder with root user **nel solo rootfs isolato**:
+Example for Alpine, started from the example folder with the root user **in the isolated rootfs only**:
 
 ```sh
 export CORPUS_ROOT="$PWD"
@@ -21,9 +21,9 @@ The expected result is `Syntax OK` and a HTTP body of exactly `Hello, World!` wi
 
 Toolchain: **Apache HTTP Server 2.4.69 in Alpine Linux 3.23.6 x86_64; curl; mod_mpm_event, mod_unixd, mod_authz_core**.
 
-Status: **Sintassi e semantica verificate.**
+Status: **Syntax and semantics verified.**
 
-Evidence: [log dei comandi e SHA-256 dei sorgenti](verification/toolchain.json). The log keeps exit code, stdout and stderr; the machine paths are normalized.
+Evidence: [log of commands and SHA-256 of the sources](verification/toolchain.json). The log keeps exit code, stdout and stderr; the machine paths are normalized.
 
 Control detail: the Apache parser, the successful HTTP request and the exact comparison of the body have passed.The external wrapper then ended with exit 32 because the `/dev` temporary binding mount was still occupied at the time of disassembly.This cleaning error is kept in the log and is distinguished from the completed functional tests; the Apache stop had already been required by the control trap.
 
@@ -31,9 +31,9 @@ Final cleanup was verified with exit code 0. No Apache processes belonging to th
 
 Primary sources:
 
-- [Documentazione / sorgente ufficiale 1](https://httpd.apache.org/docs/2.4/programs/httpd.html)
-- [Documentazione / sorgente ufficiale 2](https://httpd.apache.org/docs/2.4/mod/core.html)
-- [Documentazione / sorgente ufficiale 3](https://httpd.apache.org/docs/2.4/mod/mod_authz_core.html)
+- [Official documentation / source 1](https://httpd.apache.org/docs/2.4/programs/httpd.html)
+- [Official documentation / source 2](https://httpd.apache.org/docs/2.4/mod/core.html)
+- [Official documentation / source 3](https://httpd.apache.org/docs/2.4/mod/mod_authz_core.html)
 
 ## Extension coverage
 

@@ -23,7 +23,7 @@ FXC: fxc /T fx_4_0 /Fo <output>/hello.fxo hello.fx; caricare l’effetto in un h
 Expected result: Accepted effect; 13 pixel codify Hello, World!.
 
 ## Earlier status
-Artefatto: **created**.
+Artifact: **created**.
 syntax: **not verified**. behavior: **not verified**.
 No positive flag is inherited from the main sample or another suffix.
 Checking only the bytes or metadata does not establish parsing or execution.

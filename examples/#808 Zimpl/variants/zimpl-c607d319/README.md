@@ -8,7 +8,7 @@ Textual variation of the same format, with canon suffix .zimpl.
 
 Origin: copy of the original `examples/#808 Zimpl/hello.zpl` file.
 
-Artefatto principale: `hello.zimpl`.
+Main artifact: `hello.zimpl`.
 
 Control provided, from the folder of the variant:
 

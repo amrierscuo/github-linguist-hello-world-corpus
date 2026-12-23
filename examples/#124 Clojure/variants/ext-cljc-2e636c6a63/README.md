@@ -1,6 +1,6 @@
 # 0124 Clojure: variant `.cljc`
 
-Ruolo: Sorgente portabile con reader conditional Clojure/ClojureScript.
+Role: Portable source with Clojure/ClojureScript reader conditional.
 
 Type: **adapted**. Starting model: examples/#124 Clojure/hello.clj; adattato/originale content for this suffix.
 
@@ -20,7 +20,7 @@ Expected result: Hello, World!
 
 ## Status
 
-Artefatto: **created**.
+Artifact: **created**.
 syntax: **not verified**. behavior: **not verified**.
 No positive flag is inherited from the main sample or another suffix.
 Checking only the bytes or metadata does not establish parsing or execution.

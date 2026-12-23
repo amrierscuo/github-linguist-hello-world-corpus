@@ -21,7 +21,7 @@ syntax and behavior verified.
 The h1 values are produced by Go for the original module and its go.mod; they are not written manually. go mod verify the contents of the cache module. main.go really uses cases.Title, and go.mod provides the context of the checksum format.
 
 Actual verification of 2026-10-08T12:16:15.315614+00:00 on Windows x64: [log](verification/result.json).
-The log retains SHA-256 of sorgenti/checker, versioni/comandi real, exit codes, stdout/stderr and test limits.
+The log keeps the SHA-256 of sources and checker, the actual versions and commands, exit codes, stdout/stderr and test limits.
 
 ## Primary sources
 

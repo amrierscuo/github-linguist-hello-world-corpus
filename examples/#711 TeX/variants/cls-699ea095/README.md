@@ -1,10 +1,10 @@
 # 0711: TeX: `.cls`
 
-Classe LaTeX originale basata su article.
+Original LaTeX class based on article.
 
 Provenience: original example written for the role of this suffix.
 
-Artefatto principale: `hello.cls`.
+Main artifact: `hello.cls`.
 
 Control provided, from the folder of the variant:
 

@@ -21,7 +21,7 @@ main is exported, audience is a constant string and Hello format, {}! replaces W
 
 ## Toolchain and reproduction
 
-Hare, harec, backend QBE e assembler/linker; versioni effettive da registrare
+Hare, harec, QBE backend and assembler/linker; actual versions to be recorded
 
 Commands in the example folder with the tools available in PATH. Use a temporary copy for build and output; test dependencies are isolated in work.
 
@@ -35,13 +35,13 @@ hare build -o hello hello.ha
 
 ## Expected result and status
 
-stdout Hello, World! seguito da newline.
+stdout Hello, World! followed by newline.
 
 Artifact created: yes. syntax verified: no. behavior verified: no.
 
 Documented source; no native parser/compilatore/runtime performed for this item.
 
-Impedimenti: Hare/harec e QBE non preparati; compiler e runtime pendenti.
+Blockers: Hare/harec and QBE not set up; compiler and runtime pending.
 
 ## Primary sources
 

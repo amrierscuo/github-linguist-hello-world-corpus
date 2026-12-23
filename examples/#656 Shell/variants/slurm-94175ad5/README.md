@@ -1,10 +1,10 @@
 # 0656: Shell: `.slurm`
 
-Script Slurm batch con direttive scheduler.
+Slurm batch script with scheduler directives.
 
 Provenience: original example written for the role of this suffix.
 
-Artefatto principale: `hello.slurm`.
+Main artifact: `hello.slurm`.
 
 Control provided, from the folder of the variant:
 

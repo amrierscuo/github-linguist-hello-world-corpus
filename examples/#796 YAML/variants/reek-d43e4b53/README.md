@@ -4,7 +4,7 @@ Configuration Reek YAML; greeting is in companion Ruby analyzed.
 
 Provenience: original example written for the role of this suffix.
 
-Artefatto principale: `hello.reek`.
+Main artifact: `hello.reek`.
 
 Control provided, from the folder of the variant:
 

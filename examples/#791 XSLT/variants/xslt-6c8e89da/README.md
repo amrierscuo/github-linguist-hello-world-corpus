@@ -8,7 +8,7 @@ Textual variation of the same format, with canon suffix .xslt.
 
 Origin: copy of the original `examples/#791 XSLT/hello.xsl` file.
 
-Artefatto principale: `hello.xslt`.
+Main artifact: `hello.xslt`.
 
 Control provided, from the folder of the variant:
 

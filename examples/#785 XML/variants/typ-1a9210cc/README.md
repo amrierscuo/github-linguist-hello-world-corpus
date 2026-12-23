@@ -1,10 +1,10 @@
 # 0785: XML: `.typ`
 
-Fixtures of XML language for .typ suffix associated with application type descriptor. The payload is XML original well format; NON represents the proprietary scheme or an export importable from that application.
+Fixtures of XML language for .typ suffix associated with application type descriptor. The payload is original well-formed XML; it does NOT represent the proprietary scheme or an export importable from that application.
 
 Provenience: original example written for the role of this suffix.
 
-Artefatto principale: `hello.typ`.
+Main artifact: `hello.typ`.
 
 Control provided, from the folder of the variant:
 

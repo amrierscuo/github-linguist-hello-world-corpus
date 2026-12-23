@@ -4,7 +4,7 @@ Textual variation of the same format, with canon suffix .ncl.
 
 Origin: copy of the original `examples/#717 Text/hello.txt` file.
 
-Artefatto principale: `hello.ncl`.
+Main artifact: `hello.ncl`.
 
 Control provided, from the folder of the variant:
 

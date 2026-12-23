@@ -8,7 +8,7 @@ Macro troff files loaded by a companion document.
 
 Provenience: original example written for the role of this suffix.
 
-Artefatto principale: `hello.tmac`.
+Main artifact: `hello.tmac`.
 
 Control provided, from the folder of the variant:
 

@@ -1,10 +1,10 @@
 # 0785: XML: `.nuspec`
 
-Manifest NuGet originale; nessuna pubblicazione.
+Original NuGet manifest; no publication.
 
 Provenience: original example written for the role of this suffix.
 
-Artefatto principale: `hello.nuspec`.
+Main artifact: `hello.nuspec`.
 
 Control provided, from the folder of the variant:
 

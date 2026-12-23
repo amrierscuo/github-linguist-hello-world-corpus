@@ -1,14 +1,14 @@
 # #006 ABNF
 
 `hello.abnf` defines the `greeting` rule, which recognizes exactly the 13
-ASCII `Hello, World!` characters. Use ABNF RFC 5234 with `%s` extension
-RFC 7405 to make matching case-sensitive. The file is ASCII
-con terminatori CRLF.
+ASCII `Hello, World!` characters. It uses ABNF RFC 5234 with the `%s` extension
+of RFC 7405 to make matching case-sensitive. The file is ASCII
+with CRLF terminators.
 
 ## Toolchain and commands
 
-**Python 3.10 o successivo** e pacchetto esterno **abnf 2.9.0**. Installazione
-isolated, from the example folder (Windows PowerShell):
+**Python 3.10 or later** and the external package **abnf 2.9.0**. Isolated
+installation, from the example folder (Windows PowerShell):
 
 ```powershell
 python -m venv .venv
@@ -22,21 +22,21 @@ counterexamples: a capital changed, the absent comma and a final space.
 The construction phase of the parser takes place in the verification.
 
 Expected result: 0 code, confirmation of grammar loading,
-`ACCEPT: Hello, World!`, tre righe `REJECT` e
+`ACCEPT: Hello, World!`, three `REJECT` lines and
 `PASS: syntax and exact greeting semantics`.
 
 ## Status
 
-syntax **verified** e behavior **verified** tramite abnf 2.9.0 con
-Python 3.13.9 su Windows x64. Comando effettivo, output, codice di uscita e hash
-are in `verification/abnf.json`. The dependence used in the session is isolated
-in the external workbook to the corpus.
+syntax **verified** and behavior **verified** with abnf 2.9.0 with
+Python 3.13.9 on Windows x64. Actual command, output, exit code and hashes
+are in `verification/abnf.json`. The dependency used in the session is isolated
+in the working folder external to the corpus.
 
 ## Primary sources
 
 - [RFC Editor, RFC 5234: ABNF](https://www.rfc-editor.org/rfc/rfc5234).
-- [RFC Editor, RFC 7405: stringhe sensibili alle maiuscole](https://www.rfc-editor.org/rfc/rfc7405.html).
-- [abnf, progetto e API del parser](https://github.com/declaresub/abnf).
+- [RFC Editor, RFC 7405: case-sensitive strings](https://www.rfc-editor.org/rfc/rfc7405.html).
+- [abnf, project and parser API](https://github.com/declaresub/abnf).
 
 ## Extension coverage
 

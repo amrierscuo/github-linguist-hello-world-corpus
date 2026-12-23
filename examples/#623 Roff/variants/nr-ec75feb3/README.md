@@ -8,7 +8,7 @@ Source nroff/troff textual; no conversion to RUNOFF DEC is declared.
 
 Origin: copy of the original `examples/#623 Roff/hello.roff` file.
 
-Artefatto principale: `hello.nr`.
+Main artifact: `hello.nr`.
 
 Control provided, from the folder of the variant:
 

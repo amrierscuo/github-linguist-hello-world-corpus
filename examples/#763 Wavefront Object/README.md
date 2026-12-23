@@ -1,6 +1,6 @@
 # #763 Wavefront Object
 
-Voce canonica `Wavefront Object`, tipo `data`, language_id `393`.
+Canonical entry `Wavefront Object`, type `data`, language_id `393`.
 
 Wavefront OBJ original object: a three-sided planar triangle with three vertices and a face, associated with the material called `Hello, World!`.
 
@@ -28,8 +28,8 @@ Remaining requirements:
 
 No residual requirement for the stated scope.
 
-Log reale: [native.json](verification/native.json), con comandi, versioni, exit code,
-stdout/stderr and SHA-256 of artifacts. `path_normalization` describes the sun
+Actual log: [native.json](verification/native.json), with commands, versions, exit codes,
+stdout/stderr and SHA-256 of artifacts. `path_normalization` describes the
 local path substitutions; `<corpus>` identifies the final sources verified
 first in staging. Tool availability checks alone do not establish parsing or execution.
 Dependencies and build outputs stay in the working directory.

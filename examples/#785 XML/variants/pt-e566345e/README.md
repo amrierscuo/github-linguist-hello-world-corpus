@@ -1,10 +1,10 @@
 # 0785: XML: `.pt`
 
-Zope Page Template XML/TAL originale.
+Original Zope Page Template XML/TAL.
 
 Provenience: original example written for the role of this suffix.
 
-Artefatto principale: `hello.pt`.
+Main artifact: `hello.pt`.
 
 Control provided, from the folder of the variant:
 

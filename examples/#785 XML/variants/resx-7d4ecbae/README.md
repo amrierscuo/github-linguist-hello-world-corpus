@@ -1,10 +1,10 @@
 # 0785: XML: `.resx`
 
-Risorsa .NET RESX textuale, distinta da output binario .resources.
+Textual .NET RESX resource, distinct from binary .resources output.
 
 Provenience: original example written for the role of this suffix.
 
-Artefatto principale: `hello.resx`.
+Main artifact: `hello.resx`.
 
 Control provided, from the folder of the variant:
 

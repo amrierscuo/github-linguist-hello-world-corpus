@@ -1,10 +1,10 @@
 # 0711: TeX: `.dtx`
 
-Sorgente documentato DocStrip con driver e package originali.
+Documented DocStrip source with original driver and package.
 
 Provenience: original example written for the role of this suffix.
 
-Artefatto principale: `hello.dtx`.
+Main artifact: `hello.dtx`.
 
 Control provided, from the folder of the variant:
 

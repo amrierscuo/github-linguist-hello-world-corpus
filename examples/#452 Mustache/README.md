@@ -1,6 +1,6 @@
 # #452 Mustache
 
-Voce canonica `Mustache`, tipo `markup`, language_id `638334590`.
+Canonical entry `Mustache`, type `markup`, language_id `638334590`.
 
 Render a parametric Mustache template and check the HTML scaling.
 
@@ -8,7 +8,7 @@ Render a parametric Mustache template and check the HTML scaling.
 
 Existing Pystache Mustache compiler/renderer, 0.6.8. Test environment: **Windows x64, Ubuntu 24.04 WSL2 for Linux tools**.
 
-Python e Pystache 0.6.8; installazione isolata sotto work.
+Python and Pystache 0.6.8; isolated installation under work.
 
 Comando/procedura from the directory of the example, unless explicit indications:
 
@@ -28,8 +28,8 @@ Remaining requirements:
 
 No residual requirement for the stated scope.
 
-Log reale: [native.json](verification/native.json), con comandi, versioni, exit code,
-stdout/stderr and SHA-256 of artifacts. `path_normalization` describes the sun
+Actual log: [native.json](verification/native.json), with commands, versions, exit codes,
+stdout/stderr and SHA-256 of artifacts. `path_normalization` describes the
 local path substitutions; `<corpus>` identifies the final sources verified
 first in staging. Tool availability checks alone do not establish parsing or execution.
 Dependencies and build outputs stay in the working directory.

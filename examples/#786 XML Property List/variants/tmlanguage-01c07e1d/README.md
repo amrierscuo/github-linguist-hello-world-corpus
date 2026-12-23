@@ -4,7 +4,7 @@ Property-list XML original for .tmLanguage: payload suitable for command/grammar
 
 Provenience: original example written for the role of this suffix.
 
-Artefatto principale: `hello.tmLanguage`.
+Main artifact: `hello.tmLanguage`.
 
 Control provided, from the folder of the variant:
 

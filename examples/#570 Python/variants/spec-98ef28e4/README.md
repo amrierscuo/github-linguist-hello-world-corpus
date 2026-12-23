@@ -4,7 +4,7 @@ Spec file PyInstaller for an executable original console.
 
 Provenience: original example written for the role of this suffix.
 
-Artefatto principale: `hello.spec`.
+Main artifact: `hello.spec`.
 
 Control provided, from the folder of the variant:
 

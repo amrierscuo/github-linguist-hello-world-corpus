@@ -2,7 +2,7 @@
 
 Role: Files of the same G-code dialect: the control remains offline, with the dati/obiettivo of the model.
 
-Tipo variante: **alias**. Copia byte-identica di examples/#222 G-code/hello.gcode
+Variant type: **alias**. Byte-identical copy of examples/#222 G-code/hello.gcode
 
 Byte-identical copy of the stated model: byte equality is not equivalent to a new toolchain test on the new suffix.
 
@@ -20,7 +20,7 @@ Expected result: The M117 command has the Hello, World! message; it does not con
 
 ## Status
 
-Artefatto: **created**.
+Artifact: **created**.
 syntax: **not verified**. behavior: **not verified**.
 No positive flag is inherited from the main sample or another suffix.
 Checking only the bytes or metadata does not establish parsing or execution.

@@ -4,7 +4,7 @@ Fixture BattleScribe game-system XML original; unverified schema and upload edit
 
 Provenience: original example written for the role of this suffix.
 
-Artefatto principale: `hello.gst`.
+Main artifact: `hello.gst`.
 
 Control provided, from the folder of the variant:
 

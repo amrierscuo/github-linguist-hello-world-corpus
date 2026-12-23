@@ -1,6 +1,6 @@
 # 0262 Godot Resource: variant `.gdnlib`
 
-Ruolo: Descriptor GDNative Godot 3 ConfigFile della libreria nativa il cui nome file contiene il saluto; non include l’header gd_resource dei .tres.
+Role: Godot 3 GDNative ConfigFile descriptor of the native library whose file name contains the greeting; it does not include the gd_resource header of .tres files.
 
 Version type: **adapted**. Starting model: examples/#262 Godot Resource/hello.tscn; adattato/originale content for this suffix.
 
@@ -20,7 +20,7 @@ Expected result: Importable Descriptor with library path containing Hello, World
 
 ## Status
 
-Artefatto: **created**.
+Artifact: **created**.
 syntax: **not verified**. behavior: **not verified**.
 No positive flag is inherited from the main sample or another suffix.
 Checking only the bytes or metadata does not establish parsing or execution.

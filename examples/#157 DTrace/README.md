@@ -21,7 +21,7 @@ The .d extension here contains the D language of DTrace, distinct from the D-gen
 
 ## Toolchain and reproduction
 
-DTrace originale su sistema supportato; versione effettiva da registrare
+Original DTrace on a supported system; actual version to be recorded
 
 Commands in the example folder with the toolchain available in PATH. Use a temporary copy: databases, objects, audio and other test outputs do not belong to the corpus.
 

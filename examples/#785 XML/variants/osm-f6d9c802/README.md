@@ -4,7 +4,7 @@ OSM XML synthetic test; it does not describe a real place and should not be load
 
 Provenience: original example written for the role of this suffix.
 
-Artefatto principale: `hello.osm`.
+Main artifact: `hello.osm`.
 
 Control provided, from the folder of the variant:
 

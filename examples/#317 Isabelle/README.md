@@ -15,7 +15,7 @@ Define greeting in Isabelle/HOL, demonstrate its value and evaluate it.
 
 ## Toolchain
 
-Isabelle/HOL; versione da registrare
+Isabelle/HOL; version to be recorded
 
 ## Commands and procedure
 
@@ -23,7 +23,7 @@ isabelle build -D. Hello; or open Hello.thy in Isabelle/jEdit and check value gr
 
 ## Expected result
 
-Teoria accettata, lemma greeting_correct dimostrato; value restituisce la stringa Hello, World!.
+Theory accepted, lemma greeting_correct proved; value returns the string Hello, World!.
 
 ## Status
 

@@ -20,7 +20,7 @@ Recorded status: syntax verified; behavior verified. Toolchain: MiniZinc 2.10.1 
 
 Sources:
 
-- [MiniZinc — manuale](https://docs.minizinc.dev/en/stable/)
+- [MiniZinc — manual](https://docs.minizinc.dev/en/stable/)
 
 ## Extension coverage
 

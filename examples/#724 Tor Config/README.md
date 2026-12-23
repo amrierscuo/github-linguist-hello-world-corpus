@@ -15,7 +15,7 @@ tor --verify-config -f torrc --DataDirectory <work-directory>
 
 ## Expected result
 
-Configuration was valid; nessun listener/rete avviati.
+Configuration was valid; no listener/network started.
 
 ## Status
 

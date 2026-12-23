@@ -1,10 +1,10 @@
 # 0785: XML: `.tml`
 
-Template Tapestry markup originale.
+Original Tapestry markup template.
 
 Provenience: original example written for the role of this suffix.
 
-Artefatto principale: `hello.tml`.
+Main artifact: `hello.tml`.
 
 Control provided, from the folder of the variant:
 

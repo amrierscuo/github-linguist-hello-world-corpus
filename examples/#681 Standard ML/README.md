@@ -1,6 +1,6 @@
 # #681 Standard ML
 
-Voce canonica `Standard ML`, tipo `programming`, language_id `357`.
+Canonical entry `Standard ML`, type `programming`, language_id `357`.
 
 Fill and execute a standard ML source with concatenation and print.
 
@@ -8,7 +8,7 @@ Fill and execute a standard ML source with concatenation and print.
 
 Original Poly/ML Standard ML compiler/interpreter, Poly/ML 5.7.1 Release. Test environment: **Windows x64, Ubuntu 24.04 WSL2 for Linux tools**.
 
-Poly/ML 5.7.1 autentico Ubuntu, estratto sotto work.
+Authentic Ubuntu Poly/ML 5.7.1, extracted under work.
 
 Comando/procedura from the directory of the example, unless explicit indications:
 
@@ -22,14 +22,14 @@ Expected result: Hello, World! in the conformed result, according to the framewo
 
 Artifact **created**; syntax **verified**; behavior **verified**.
 
-Compiler/interpreter originali, stdout esatto e termine normale.
+Original compiler/interpreter, exact stdout and normal termination.
 
 Remaining requirements:
 
 No residual requirement for the stated scope.
 
-Log reale: [native.json](verification/native.json), con comandi, versioni, exit code,
-stdout/stderr and SHA-256 of artifacts. `path_normalization` describes the sun
+Actual log: [native.json](verification/native.json), with commands, versions, exit codes,
+stdout/stderr and SHA-256 of artifacts. `path_normalization` describes the
 local path substitutions; `<corpus>` identifies the final sources verified
 first in staging. Tool availability checks alone do not establish parsing or execution.
 Dependencies and build outputs stay in the working directory.

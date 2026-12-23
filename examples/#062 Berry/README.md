@@ -24,7 +24,7 @@ berry hello.be
 
 ## Expected result and status
 
-stdout esatto: Hello, World! seguito da newline; exit 0.
+exact stdout: Hello, World! followed by newline; exit 0.
 
 Artifact created: yes. syntax verified: yes. behavior verified: yes.
 

@@ -4,7 +4,7 @@ Bookcase Scheme R7RS-small, distinct from a R5RS program.
 
 Provenience: original example written for the role of this suffix.
 
-Artefatto principale: `hello.sld`.
+Main artifact: `hello.sld`.
 
 Control provided, from the folder of the variant:
 

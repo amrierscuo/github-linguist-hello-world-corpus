@@ -4,7 +4,7 @@ Chargeable Starlark module that returns greeting.
 
 Provenience: original example written for the role of this suffix.
 
-Artefatto principale: `hello.bzl`.
+Main artifact: `hello.bzl`.
 
 Control provided, from the folder of the variant:
 

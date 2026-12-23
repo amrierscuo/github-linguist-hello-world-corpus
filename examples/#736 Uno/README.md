@@ -32,7 +32,7 @@ Syntax and behavioral verification pending.
 
 
 Remaining requirements:
-- Uno/Fuse compiler e backend non predisposti.
+- Uno/Fuse compiler and backend not set up.
 
 ## Primary sources
 

@@ -4,7 +4,7 @@ Textual variation of the same format, with canon suffix. 6pl.
 
 Origin: copy of the original `examples/#598 Raku/hello.raku` file.
 
-Artefatto principale: `hello.6pl`.
+Main artifact: `hello.6pl`.
 
 Control provided, from the folder of the variant:
 

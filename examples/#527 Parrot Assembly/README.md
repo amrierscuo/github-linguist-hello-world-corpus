@@ -13,7 +13,7 @@ Run `parrot hello.pasm`.
 <details>
 <summary>Earlier instructions and evidence</summary>
 
-Voce canonica `Parrot Assembly`, tipo `programming`, language_id `279`.
+Canonical entry `Parrot Assembly`, type `programming`, language_id `279`.
 
 Perform PASM instructions that set the string log and invoke print.
 
@@ -35,14 +35,14 @@ Expected result: The conformed result contains Hello, World!, according to the f
 
 Artifact **created**; syntax verification **pending**; behavioral verification **pending**.
 
-Sorgente assembly originale; interpreter non configurato. L’estensione .pasm distingue l’assembly dalla voce generica e dal PIR.
+Original assembly source; interpreter not configured. The .pasm extension distinguishes the assembly from the generic entry and from PIR.
 
 Remaining requirements:
 
 - Required parrot compiler/interpreter and matching host libraries are not configured.
 
-Log reale: [native.json](verification/native.json), con comandi, versioni, exit code,
-stdout/stderr and SHA-256 of artifacts. `path_normalization` describes the sun
+Actual log: [native.json](verification/native.json), with commands, versions, exit codes,
+stdout/stderr and SHA-256 of artifacts. `path_normalization` describes the
 local path substitutions; `<corpus>` identifies the final sources verified
 first in staging. Tool availability checks alone do not establish parsing or execution.
 Dependencies and build outputs stay in the working directory.

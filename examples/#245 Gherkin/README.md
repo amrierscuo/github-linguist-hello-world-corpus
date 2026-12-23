@@ -21,7 +21,7 @@ syntax and behavior verified.
 steps.cjs is the glue required for behavior Gherkin. The original Cucumber runner interprets Given/When/Then and the JSON real report attestes three step passed; no custom parser.
 
 Actual verification of 2026-10-08T12:17:26.464731+00:00 on Windows x64: [log](verification/result.json).
-The log retains SHA-256 of sorgenti/checker, versioni/comandi real, exit codes, stdout/stderr and test limits.
+The log keeps the SHA-256 of sources and checker, the actual versions and commands, exit codes, stdout/stderr and test limits.
 
 ## Primary sources
 

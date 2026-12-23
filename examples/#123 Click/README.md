@@ -13,7 +13,7 @@ Run `click hello.click`.
 <details>
 <summary>Earlier instructions and evidence</summary>
 
-Voce canonica: `Click`, tipo `programming`, `language_id: 61`.
+Canonical entry `Click`, type `programming`, `language_id: 61`.
 
 Run a Click Active Script that issues Hello, World! and stops the userlevel driver.
 
@@ -21,7 +21,7 @@ Run a Click Active Script that issues Hello, World! and stops the userlevel driv
 
 Required native toolchain unavailable or not configured, unavailable version / not verified. Test environment: **Windows x64**.
 
-Richiede il driver userlevel di The Click Modular Router, compilato dal repository kohler/click con l’elemento standard Script. Nessuna scheda di rete, pacchetto reale o modulo kernel è necessario.
+Requires the userlevel driver of The Click Modular Router, compiled from the kohler/click repository with the standard Script element. No network card, real packet or kernel module is needed.
 
 Comando/procedura from the example directory, except the build directory explicitly indicated:
 
@@ -41,7 +41,7 @@ Remaining requirements:
 
 - Click Modular Router userlevel binary is not available; Script configuration has not been parsed/run.
 
-Log reale: [native.json](verification/native.json), con comandi, exit code, stdout/stderr,
+Actual log: [native.json](verification/native.json), with commands, exit codes, stdout/stderr,
 toolchain versions and SHA-256 values for the artifacts. The `path_normalization` property documents
 local route replacements. `<corpus>` identifies the relative files included in
 final corpus, which were first verified in the staging directory.

@@ -5,7 +5,7 @@ The original `greeting.txt` fixture contains `Hello, World!` followed by LF.
 
 ## Toolchain and reproduction
 
-RHash 1.4.3, pacchetti Ubuntu amd64 `rhash` e `librhash0` 1.4.3-3build1.
+RHash 1.4.3, Ubuntu amd64 packages `rhash` and `librhash0` 1.4.3-3build1.
 The test is performed with the original packages extracted in a work directory,
 without global installation, on Ubuntu 24.04 via WSL2.
 
@@ -29,16 +29,16 @@ CRC32 does not certify authenticity or cryptographic security.
 
 ## Evidence
 
-[Log nativo](verification/native.json): versione, comandi, cwd, stdout/stderr,
+[Native log](verification/native.json): version, commands, cwd, stdout/stderr,
 exit code and SHA-256 of the two original artifacts and tool packages.
-La nota `path_normalization` descrive le sostituzioni dei soli percorsi locali.
+The `path_normalization` note describes the replacements of local paths only.
 No changes were made to the bytes of the payload or SFV file.
 Dependencies and binaries are stored only in the work directory.
 
 ## Primary sources
 
-- [Progetto RHash](https://github.com/rhash/RHash)
-- [Manuale del progetto](https://github.com/rhash/RHash/blob/master/docs/rhash.1)
+- [RHash project](https://github.com/rhash/RHash)
+- [Project manual](https://github.com/rhash/RHash/blob/master/docs/rhash.1)
 
 ## Extension coverage
 

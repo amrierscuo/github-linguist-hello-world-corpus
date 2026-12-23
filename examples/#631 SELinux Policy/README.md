@@ -23,7 +23,7 @@ hello_world_t is the equivalent greeting identifier for a policy. The compiler c
 
 ## Toolchain and reproduction
 
-Checkmodule3.5 originale
+Original Checkmodule3.5
 
 Commands from the example folder; use tools installed in PATH and a temporary copy for build/output. The test dependencies are isolated in work.
 

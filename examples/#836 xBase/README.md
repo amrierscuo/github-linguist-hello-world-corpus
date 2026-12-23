@@ -32,7 +32,7 @@ Syntax and behavioral verification pending.
 
 
 Remaining requirements:
-- Harbour/xBase compiler/runtime non predisposti.
+- Harbour/xBase compiler/runtime not set up.
 
 ## Primary sources
 

@@ -1,10 +1,10 @@
 # 0593: RPGLE: `.sqlrpgle`
 
-RPG free form con embedded SQL; necessita SQL precompiler IBM i.
+Free-form RPG with embedded SQL; requires the IBM i SQL precompiler.
 
 Provenience: original example written for the role of this suffix.
 
-Artefatto principale: `hello.sqlrpgle`.
+Main artifact: `hello.sqlrpgle`.
 
 Control provided, from the folder of the variant:
 

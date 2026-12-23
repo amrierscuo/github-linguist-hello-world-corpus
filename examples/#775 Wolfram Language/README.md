@@ -1,6 +1,6 @@
 # #775 Wolfram Language
 
-Voce canonica `Wolfram Language`, tipo `programming`, language_id `224`.
+Canonical entry `Wolfram Language`, type `programming`, language_id `224`.
 
 Original Wolfram Language Expressions that assign the recipient, make up the string with StringJoin and print it with Print.
 
@@ -12,7 +12,7 @@ The Mathics3 10.0.1 run described below used an independent, unofficial implemen
 
 ## Toolchain and reproduction
 
-Mathics3 (compatible Wolfram Language evaluator) — Mathics3 10.0.1; Running on win32 CPython 3.13.9 | packaged by Anaconda, Inc. | (main, Oct 21 2025, 19:09:58) [MSC v.1929 64 bit (AMD64)]; using SymPy 1.14.0, mpmath 1.3.0, numpy 2.3.5, cython Not installed, scipy 1.16.3, skimage 0.25.2. Ambiente della prova: **Windows x64, Ubuntu 24.04 WSL2 for Linux tools**.
+Mathics3 (compatible Wolfram Language evaluator) — Mathics3 10.0.1; Running on win32 CPython 3.13.9 | packaged by Anaconda, Inc. | (main, Oct 21 2025, 19:09:58) [MSC v.1929 64 bit (AMD64)]; using SymPy 1.14.0, mpmath 1.3.0, numpy 2.3.5, cython Not installed, scipy 1.16.3, skimage 0.25.2. Test environment: **Windows x64, Ubuntu 24.04 WSL2 for Linux tools**.
 
 Python 3.13.9 and Mathics3 10.0.1, Mathics3-Scanner 10.0.1, SymPy 1.14.0; install Mathics3 dependencies in an isolated environment. The driver initializes the builtin and the original engine session.
 
@@ -28,14 +28,14 @@ Expected result: Hello, World! from the output Print and PASS.
 
 Artifact **created**; syntax **verified**; behavior **verified** for `hello.wl` (Wolfram Cloud, December 19, 2026).
 
-Il sorgente .wl è interpretato realmente da Mathics3, motore open source compatibile con questo sottoinsieme Wolfram Language. Il driver controlla l’output Print della sessione. Non viene dichiarata una verifica con Wolfram Kernel proprietario.
+The .wl source is really interpreted by Mathics3, an open source engine compatible with this Wolfram Language subset. The driver checks the Print output of the session. No verification with the proprietary Wolfram Kernel is declared.
 
 Remaining requirements:
 
 No residual requirement for the stated scope.
 
-Log reale: [native.json](verification/native.json), con comandi, versioni, exit code,
-stdout/stderr and SHA-256 of artifacts. `path_normalization` describes the sun
+Actual log: [native.json](verification/native.json), with commands, versions, exit codes,
+stdout/stderr and SHA-256 of artifacts. `path_normalization` describes the
 local path substitutions; `<corpus>` identifies the final sources verified
 first in staging. Tool availability checks alone do not establish parsing or execution.
 Dependencies and build outputs stay in the working directory.

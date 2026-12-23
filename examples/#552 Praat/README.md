@@ -6,11 +6,11 @@ Canonical entry and order from reference/languages.yml. The source and fixtures 
 
 Run a Praat script and write Hello, World! in the Info/stdout batch window.
 
-audience$ è una stringa Praat. writeInfoLine usa il comando nativo; il runtime batch restituisce output UTF16LE, decodificato nel log e confrontato con il saluto. Nessun audio viene registrato o riprodotto.
+audience$ is a Praat string. writeInfoLine uses the native command; the batch runtime returns UTF16LE output, decoded in the log and compared with the greeting. No audio is recorded or played.
 
 ## Toolchain and reproduction
 
-Praat7.0.02 ufficiale Windows x64v1
+Official Windows Praat7.0.02 x64v1
 
 Commands from the example folder; use tools installed in PATH and a temporary copy for build/output. The test dependencies are isolated in work.
 
@@ -20,7 +20,7 @@ Praat.exe --run hello.praat
 
 ## Expected result and status
 
-Hello, World! seguito da newline; exit0.
+Hello, World! followed by a newline; exit0.
 
 Artifact created: yes. syntax verified: yes. behavior verified: yes.
 

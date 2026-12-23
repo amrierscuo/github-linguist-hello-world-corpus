@@ -1,6 +1,6 @@
 # #778 Wren
 
-Voce canonica `Wren`, tipo `programming`, language_id `713580619`.
+Canonical entry `Wren`, type `programming`, language_id `713580619`.
 
 Original Wren program that interpolates the name World and writes greeting with System.print.
 
@@ -23,14 +23,14 @@ Expected result: Hello, World! followed by newline; exit code 0.
 
 Artifact **created**; syntax **verified**; behavior **verified**.
 
-Compilazione della VM ufficiale con i moduli optional originali, poi wrenInterpret sul sorgente .wren. Il codice di ritorno WREN_RESULT_SUCCESS e stdout sono verificati. Nessun interprete scritto ad hoc viene usato.
+Compilation of the official VM with the original optional modules, then wrenInterpret on the .wren source. The return code WREN_RESULT_SUCCESS and stdout are verified. No ad hoc interpreter is used.
 
 Remaining requirements:
 
 No residual requirement for the stated scope.
 
-Log reale: [native.json](verification/native.json), con comandi, versioni, exit code,
-stdout/stderr and SHA-256 of artifacts. `path_normalization` describes the sun
+Actual log: [native.json](verification/native.json), with commands, versions, exit codes,
+stdout/stderr and SHA-256 of artifacts. `path_normalization` describes the
 local path substitutions; `<corpus>` identifies the final sources verified
 first in staging. Tool availability checks alone do not establish parsing or execution.
 Dependencies and build outputs stay in the working directory.

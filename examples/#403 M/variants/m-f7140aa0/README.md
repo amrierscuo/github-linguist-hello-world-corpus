@@ -4,7 +4,7 @@ Role: Alias extension for the same text format as the main source.
 
 Origin: Byte-identical copy of the original corpus source: examples/#403 M/hello.mumps.
 
-Required toolchain: YottaDB o GT.M con routine M abilitata. The exact toolchain version for this variant was not verified in this batch.
+Required toolchain: YottaDB or GT.M with M routine enabled. The exact toolchain version for this variant was not verified in this batch.
 
 Proposed verification procedure, not performed, by the directory of the variant:
 

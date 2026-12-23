@@ -1,10 +1,10 @@
 # 0293: Haskell: `.hsc`
 
-Ruolo: Sorgente hsc2hs: preprocessamento include C, poi normale programma Haskell.
+Role: hsc2hs source: preprocessing of C includes, then a normal Haskell program.
 
 Origin: Original source written for the specific role of the variant, using the mentioned documentation.
 
-Required toolchain: Hugs98 September2006, pacchetto98.200609.21-6build3 e librerie bundled Ubuntu. The exact toolchain version for this variant was not verified in this batch.
+Required toolchain: Hugs98 September2006, package98.200609.21-6build3 and bundled Ubuntu libraries. The exact toolchain version for this variant was not verified in this batch.
 
 Proposed verification procedure, not performed, by the directory of the variant:
 

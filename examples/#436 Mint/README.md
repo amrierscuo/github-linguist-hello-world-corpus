@@ -34,7 +34,7 @@ Initial state: created; syntax and behavioral verification pending. Toolchain no
 Sources:
 
 - [Mint — Main component](https://api.mint-lang.com/guide/getting-started/the-main-component)
-- [Mint — implementazione](https://github.com/mint-lang/mint)
+- [Mint — implementation](https://github.com/mint-lang/mint)
 
 ## Extension coverage
 

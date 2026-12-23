@@ -4,7 +4,7 @@
 
 **Syntax and behavior verified** for `.cfg`. Unchanged suffix variant; main example status unchanged. [Recorded evidence](../../verification/native_20261104_followup_2e636667.json).
 
-Ruolo: Configurazione INI generica.
+Role: Generic INI configuration.
 
 Origin: Original source written for the specific role of the variant, using the mentioned documentation.
 

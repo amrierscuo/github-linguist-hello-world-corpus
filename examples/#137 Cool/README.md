@@ -13,7 +13,7 @@ Run `coolc -o greeting.s hello.cl; spim -file greeting.s`.
 <details>
 <summary>Earlier instructions and evidence</summary>
 
-Voce canonica: `Cool`, tipo `programming`, `language_id: 68`.
+Canonical entry `Cool`, type `programming`, `language_id: 68`.
 
 Define the Main class of Cool language, inherit IO and print greetings through out_string and String.concat.
 
@@ -29,19 +29,19 @@ Comando/procedura from the example directory, except the build directory explici
 coolc -o hello hello.cl; eseguire hello con il wrapper/SPIM della stessa distribuzione Cool
 ```
 
-Expected result: Cool typecheck/codegen successful; runtime MIPS/SPIM emette Hello, World! followed by newline.
+Expected result: Cool typecheck/codegen successful; MIPS/SPIM runtime emits Hello, World! followed by newline.
 
 ## Status and evidence
 
 Artifact **created**; syntax verification **pending**; behavioral verification **pending**.
 
-Cool qui è Classroom Object-Oriented Language. Main.main restituisce Object; out_string restituisce SELF_TYPE compatibile. Le stringhe sono concatenate dal metodo String.concat. Non sono stati usati lexer/compiler inventati o equivalenti in un altro linguaggio.
+Cool here is Classroom Object-Oriented Language. Main.main returns Object; out_string returns a compatible SELF_TYPE. The strings are concatenated by the String.concat method. No invented lexer/compiler or equivalents in another language were used.
 
 Remaining requirements:
 
 - Stanford Cool coolc and compatible SPIM runtime are unavailable.
 
-Log reale: [native.json](verification/native.json), con comandi, exit code, stdout/stderr,
+Actual log: [native.json](verification/native.json), with commands, exit codes, stdout/stderr,
 toolchain versions and SHA-256 values for the artifacts. The `path_normalization` property documents
 local route replacements. `<corpus>` identifies the relative files included in
 final corpus, which were first verified in the staging directory.

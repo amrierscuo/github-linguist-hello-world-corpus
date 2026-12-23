@@ -1,10 +1,10 @@
 # 0785: XML: `.xmp`
 
-XMP RDF metadata packet originale.
+Original XMP RDF metadata packet.
 
 Provenience: original example written for the role of this suffix.
 
-Artefatto principale: `hello.xmp`.
+Main artifact: `hello.xmp`.
 
 Control provided, from the folder of the variant:
 

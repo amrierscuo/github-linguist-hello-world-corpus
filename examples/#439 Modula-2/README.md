@@ -36,7 +36,7 @@ Initial state: created; syntax and behavioral verification pending. Toolchain no
 
 Sources:
 
-- [GNU Modula-2 — manuale](https://gcc.gnu.org/onlinedocs/gm2/)
+- [GNU Modula-2 — manual](https://gcc.gnu.org/onlinedocs/gm2/)
 
 ## Extension coverage
 

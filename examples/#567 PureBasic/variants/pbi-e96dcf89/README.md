@@ -4,7 +4,7 @@ Includes PureBasic that defines a procedure; the caller program opens the consol
 
 Provenience: original example written for the role of this suffix.
 
-Artefatto principale: `hello.pbi`.
+Main artifact: `hello.pbi`.
 
 Control provided, from the folder of the variant:
 

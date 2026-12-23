@@ -1,10 +1,10 @@
 # Unity3D Asset: variant .mask
 
-Questo esempio è un asset Unity YAML nativo di tipo `AvatarMask` (classID `319`), adattato da un file reale del repository primario `giacomelli/unity-avatar-mask-and-animation-layers`, pubblicato da Diego Giacomelli, autore del tutorial originale. Il saluto è il valore della proprietà `m_Name`, consultabile nell’Inspector: non è una promessa di stampa a console o di testo disegnato dall’asset.
+This example is a native Unity YAML asset of type `AvatarMask` (classID `319`), adapted from a real file in the primary repository `giacomelli/unity-avatar-mask-and-animation-layers`, published by Diego Giacomelli, author of the original tutorial. The greeting is the value of the `m_Name` property, visible in the Inspector: it is not a promise of console printing or of text drawn by the asset.
 
-L’unica modifica ai byte dell’asset è `UpperBody` → `"Hello, World!"` nel campo `m_Name`. Curve, proprietà, riferimenti, identificatori e versioni di serializzazione originali sono conservati. La provenienza è ancorata al commit `1f267607f39ef842a991972e386b1ca2243408b1`, con SHA256 dell’originale e confronto con SHA256 dell’originale recuperato indipendentemente. Nessun asset di un tipo diverso viene rinominato come .mask.
+The only change to the asset bytes is `UpperBody` → `"Hello, World!"` in the `m_Name` field. Original curves, properties, references, identifiers and serialization versions are preserved. Provenance is anchored to commit `1f267607f39ef842a991972e386b1ca2243408b1`, with SHA256 of the original and comparison with SHA256 of the independently retrieved original. No asset of a different type is renamed as .mask.
 
-Toolchain prevista: Unity Editor; versione dichiarata dal progetto upstream `2019.1.3f1`. L’Editor non è stato eseguito qui. Sintassi verificata: **false**. Semantica verificata: **false**. I controlli di provenienza in `verification/provenance.json` sono confronti di byte e hash, non verifiche del parser Unity.
+Intended toolchain: Unity Editor; version declared by the upstream project `2019.1.3f1`. The Editor was not run here. Syntax verified: **false**. Semantics verified: **false**. The provenance checks in `verification/provenance.json` are byte and hash comparisons, not Unity parser verifications.
 
 Provisional verification procedure: In compatible separate Unity project, import hello.mask; check in the inspector the type AvatarMask and name == "Hello, World!".
 
@@ -14,11 +14,11 @@ License: `MIT`. `LICENSE_UPSTREAM.md` retains without modification the copyright
 
 Primary sources:
 
-- [Asset originale, commit immutabile](https://github.com/giacomelli/unity-avatar-mask-and-animation-layers/blob/1f267607f39ef842a991972e386b1ca2243408b1/avatar-mask-complete/Assets/_Tutorial/Animations/UpperBody.mask)
-- [Licenza originale](https://github.com/giacomelli/unity-avatar-mask-and-animation-layers/blob/1f267607f39ef842a991972e386b1ca2243408b1/LICENSE)
-- [Formato testuale Unity](https://docs.unity3d.com/Manual/FormatDescription.html)
+- [Original asset, immutable commit](https://github.com/giacomelli/unity-avatar-mask-and-animation-layers/blob/1f267607f39ef842a991972e386b1ca2243408b1/avatar-mask-complete/Assets/_Tutorial/Animations/UpperBody.mask)
+- [Original license](https://github.com/giacomelli/unity-avatar-mask-and-animation-layers/blob/1f267607f39ef842a991972e386b1ca2243408b1/LICENSE)
+- [Unity text format](https://docs.unity3d.com/Manual/FormatDescription.html)
 - [Tipo AvatarMask](https://docs.unity3d.com/ScriptReference/AvatarMask.html)
 
 The author’s primary source explains the creation of this AvatarMask via Assets/Create/Avatar Mask. This fixture retains the author’s MIT license; it does not include other files, models or tutorial animations.
 
-- [Tutorial originale dell’autore](https://diegogiacomelli.com.br/unity-avatar-mask-and-animation-layers/)
+- [Original tutorial by the author](https://diegogiacomelli.com.br/unity-avatar-mask-and-animation-layers/)

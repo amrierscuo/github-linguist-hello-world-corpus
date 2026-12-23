@@ -1,6 +1,6 @@
 # #139 Creole
 
-Voce canonica: `Creole`, tipo `prose`, `language_id: 71`.
+Canonical entry `Creole`, type `prose`, `language_id: 71`.
 
 Rendering a document Creole 1.0 with heading, Greeting in bold and a phrase in italics.
 
@@ -28,7 +28,7 @@ Remaining requirements:
 
 No residual requirement for the stated scope.
 
-Log reale: [native.json](verification/native.json), con comandi, exit code, stdout/stderr,
+Actual log: [native.json](verification/native.json), with commands, exit codes, stdout/stderr,
 toolchain versions and SHA-256 values for the artifacts. The `path_normalization` property documents
 local route replacements. `<corpus>` identifies the relative files included in
 final corpus, which were first verified in the staging directory.

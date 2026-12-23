@@ -15,7 +15,7 @@ Engage a short original LilyPond score with Hello, World! title.
 
 ## Toolchain
 
-LilyPond 2.24 compatibile; versione effettiva da registrare
+Compatible LilyPond 2.24; actual version to be recorded
 
 ## Commands and procedure
 
@@ -32,7 +32,7 @@ Syntax and behavioral verification pending.
 The goal is the score with title, not vocal reproduction of the text. No external score or redistributed font.
 
 Remaining requirements:
-- Toolchain LilyPond/font/rendering non preparata; compilazione e lettura SVG pending.
+- LilyPond/font/rendering toolchain not set up; compilation and SVG reading pending.
 
 ## Primary sources
 

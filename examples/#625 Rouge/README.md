@@ -4,7 +4,7 @@ Canonical entry and order from reference/languages.yml. The source and fixtures 
 
 ## Goal
 
-Eseguire Rouge e stampare Hello, World!.
+Run Rouge and print Hello, World!.
 
 It is the Clojure language on Ruby identified by the canonical entry .rg. The driver calls Rouge.repl and the parser/evaluatore authentic currency puts and str.
 
@@ -20,7 +20,7 @@ ruby -I /path/to/rouge/lib run.rb hello.rg
 
 ## Expected result and status
 
-Hello, World! su stdout.
+Hello, World! on stdout.
 
 Artifact created: yes. syntax verified: yes. behavior verified: yes.
 

@@ -19,7 +19,7 @@ Expected result: C2HS generates Haskell with constant 1; GHC compile; Hello, Wor
 
 syntax and behavior verified 2026-10-08T23:34:12.651012+00:00. The variants have separate evidence in the log when consumed.
 
-[Prova nativa](verification/finish_native.json) contains versions, real commands, exit code, output and SHA-256. The local routes are replaced by placeholders.
+[Native check](verification/finish_native.json) contains versions, real commands, exit code, output and SHA-256. The local routes are replaced by placeholders.
 
 ## Primary sources
 

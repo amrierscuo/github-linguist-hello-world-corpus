@@ -20,7 +20,7 @@ Expected result: GET / hello.axd answers 200 text/plain UTF - 8 with the content
 
 ## Status
 
-Artefatto: **created**.
+Artifact: **created**.
 syntax: **not verified**. behavior: **not verified**.
 No positive flag is inherited from the main sample or another suffix.
 Checking only the bytes or metadata does not establish parsing or execution.

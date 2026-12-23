@@ -13,7 +13,7 @@ Run `componentize-py -d hello.wit -w greeting componentize --stub-wasi greeter_i
 <details>
 <summary>Earlier instructions and evidence</summary>
 
-Voce canonica `WebAssembly Interface Type`, tipo `data`, language_id `134534086`.
+Canonical entry `WebAssembly Interface Type`, type `data`, language_id `134534086`.
 
 Original WebAssembly WIT interface: the package corpus:greeting defines greeter.greet (string) -> string and the world greeting export the interface.
 
@@ -41,8 +41,8 @@ Remaining requirements:
 
 - Component deployment and runtime Component Model absent: verified only the interface.
 
-Log reale: [native.json](verification/native.json), con comandi, versioni, exit code,
-stdout/stderr and SHA-256 of artifacts. `path_normalization` describes the sun
+Actual log: [native.json](verification/native.json), with commands, versions, exit codes,
+stdout/stderr and SHA-256 of artifacts. `path_normalization` describes the
 local path substitutions; `<corpus>` identifies the final sources verified
 first in staging. Tool availability checks alone do not establish parsing or execution.
 Dependencies and build outputs stay in the working directory.

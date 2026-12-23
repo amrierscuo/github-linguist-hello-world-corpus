@@ -19,7 +19,7 @@ Canonical entry and order from reference/languages.yml. The source and fixtures 
 
 Perform the greet procedure of a NetLogo model and print Hello, World!.
 
-La procedura usa word e print; le sezioni .nlogo includono codice, info, versione e un esperimento BehaviorSpace originale. L’obiettivo è l’output della procedura, non il testo informativo del modello.
+The procedure uses word and print; the .nlogo sections include code, info, version and an original BehaviorSpace experiment. The goal is the output of the procedure, not the informational text of the model.
 
 ## Toolchain and reproduction
 
@@ -39,7 +39,7 @@ Artifact created: yes. syntax verified: no. behavior verified: no.
 
 Documented source; no original parser/compiler/runtime performed for this item.
 
-Impedimenti: Loader/compiler/runtime NetLogo non preparati; modello non aperto.
+Blockers: NetLogo loader/compiler/runtime not set up; model not opened.
 
 ## Primary sources
 

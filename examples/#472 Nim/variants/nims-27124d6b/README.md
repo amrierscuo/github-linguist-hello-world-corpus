@@ -1,6 +1,6 @@
 # 0472: Nim: `.nims`
 
-Ruolo: NimScript con istruzione top-level echo, separato da codice C generato Nim.
+Role: NimScript with top-level echo statement, separate from Nim-generated C code.
 
 Origin: Original source written for the specific role of the variant, using the mentioned documentation.
 

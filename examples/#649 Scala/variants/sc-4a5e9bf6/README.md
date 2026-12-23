@@ -4,7 +4,7 @@ Script scale for scala-cli/Ammonite.
 
 Provenience: original example written for the role of this suffix.
 
-Artefatto principale: `hello.sc`.
+Main artifact: `hello.sc`.
 
 Control provided, from the folder of the variant:
 

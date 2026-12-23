@@ -15,7 +15,7 @@ Run HelloWorld in Igor Pro and write greeting in History.
 
 ## Toolchain
 
-WaveMetrics Igor Pro; versione da registrare
+WaveMetrics Igor Pro; version to be recorded
 
 ## Commands and procedure
 
@@ -29,10 +29,10 @@ History contains Hello, World!.
 
 Syntax and behavioral verification pending.
 
-La funzione originale usa Print; rtGlobals=3 sceglie l’accesso moderno rigoroso alle variabili. Nessuna finestra/grafico è necessaria per il risultato.
+The original function uses Print; rtGlobals=3 selects strict modern access to variables. No window/graph is needed for the result.
 
 Remaining requirements:
-- Igor Pro proprietario/licenza unavailable; compilazione e History pending.
+- Proprietary Igor Pro/license unavailable; compilation and History pending.
 
 ## Primary sources
 

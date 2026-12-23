@@ -1,10 +1,10 @@
 # Unity3D Asset: variant .mat
 
-Questo esempio è un asset Unity YAML nativo di tipo `Material` (classID `21`), adattato da un file reale del repository primario `Unity-Technologies/ml-agents`, pubblicato da Unity Technologies. Il saluto è il valore della proprietà `m_Name`, consultabile nell’Inspector: non è una promessa di stampa a console o di testo disegnato dall’asset.
+This example is a native Unity YAML asset of type `Material` (classID `21`), adapted from a real file in the primary repository `Unity-Technologies/ml-agents`, published by Unity Technologies. The greeting is the value of the `m_Name` property, visible in the Inspector: it is not a promise of console printing or of text drawn by the asset.
 
-L’unica modifica ai byte dell’asset è `UIDefault` → `"Hello, World!"` nel campo `m_Name`. Curve, proprietà, riferimenti, identificatori e versioni di serializzazione originali sono conservati. La provenienza è ancorata al commit `2f97e1cbb408fe40169b720aa82a46f3f8a0a8e9`, con SHA256 dell’originale e confronto del blob Git con l’albero upstream. Nessun asset di un tipo diverso viene rinominato come .mat.
+The only change to the asset bytes is `UIDefault` → `"Hello, World!"` in the `m_Name` field. Original curves, properties, references, identifiers and serialization versions are preserved. Provenance is anchored to commit `2f97e1cbb408fe40169b720aa82a46f3f8a0a8e9`, with SHA256 of the original and comparison of the Git blob with the upstream tree. No asset of a different type is renamed as .mat.
 
-Toolchain prevista: Unity Editor; versione dichiarata dal progetto upstream `6000.0.77f1`. L’Editor non è stato eseguito qui. Sintassi verificata: **false**. Semantica verificata: **false**. I controlli di provenienza in `verification/provenance.json` sono confronti di byte e hash, non verifiche del parser Unity.
+Intended toolchain: Unity Editor; version declared by the upstream project `6000.0.77f1`. The Editor was not run here. Syntax verified: **false**. Semantics verified: **false**. The provenance checks in `verification/provenance.json` are byte and hash comparisons, not Unity parser verifications.
 
 Provisional verification procedure: In compatible separate Unity project, import hello.mat; check in the Inspector the Material type and name == "Hello, World!".
 
@@ -14,7 +14,7 @@ License: `Apache-2.0`. `LICENSE_UPSTREAM.md` without modification retains the co
 
 Primary sources:
 
-- [Asset originale, commit immutabile](https://github.com/Unity-Technologies/ml-agents/blob/2f97e1cbb408fe40169b720aa82a46f3f8a0a8e9/Project/Assets/ML-Agents/Examples/SharedAssets/Materials/UIDefault.mat)
-- [Licenza originale](https://github.com/Unity-Technologies/ml-agents/blob/2f97e1cbb408fe40169b720aa82a46f3f8a0a8e9/LICENSE.md)
-- [Formato testuale Unity](https://docs.unity3d.com/Manual/FormatDescription.html)
+- [Original asset, immutable commit](https://github.com/Unity-Technologies/ml-agents/blob/2f97e1cbb408fe40169b720aa82a46f3f8a0a8e9/Project/Assets/ML-Agents/Examples/SharedAssets/Materials/UIDefault.mat)
+- [Original license](https://github.com/Unity-Technologies/ml-agents/blob/2f97e1cbb408fe40169b720aa82a46f3f8a0a8e9/LICENSE.md)
+- [Unity text format](https://docs.unity3d.com/Manual/FormatDescription.html)
 - [Tipo Material](https://docs.unity3d.com/ScriptReference/Material.html)

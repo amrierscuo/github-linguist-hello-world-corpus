@@ -4,7 +4,7 @@ Textual variation of the same format, with canon suffix .smk.
 
 Origin: copy of the original `examples/#673 Snakemake/Snakefile` file.
 
-Artefatto principale: `Snakefile.smk`.
+Main artifact: `Snakefile.smk`.
 
 Control provided, from the folder of the variant:
 

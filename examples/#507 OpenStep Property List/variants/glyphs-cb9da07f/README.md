@@ -1,6 +1,6 @@
 # 0507: OpenStep Property List: `.glyphs`
 
-Ruolo: Dati del linguaggio canonico OpenStep Property List; schema progetto Glyphs e font completo non verificati.
+Role: Data in the canonical OpenStep Property List language; Glyphs project schema and complete font not verified.
 
 Origin: Original source written for the specific role of the variant, using the mentioned documentation.
 

@@ -5,7 +5,7 @@
 Latest extension checks:
 - `.toml.example`: CPython tomllib: exact parsed configuration and language field. [Evidence](verification/native_20261104_followup_2e746f6d6c2e6578616d706c65.json).
 
-Voce canonica `TOML`, tipo `data`, language_id `365`.
+Canonical entry `TOML`, type `data`, language_id `365`.
 
 Decode an original TOML configuration with message and language.
 
@@ -13,7 +13,7 @@ Decode an original TOML configuration with message and language.
 
 Python standard-library TOML parser, 3.13.9. Test environment: **Windows x64, Ubuntu 24.04 WSL2 for Linux tools**.
 
-Python3.13.9 tomllib nativo.
+Native Python3.13.9 tomllib.
 
 Comando/procedura from the directory of the example, unless explicit indications:
 
@@ -33,8 +33,8 @@ Remaining requirements:
 
 No residual requirement for the stated scope.
 
-Log reale: [native.json](verification/native.json), con comandi, versioni, exit code,
-stdout/stderr and SHA-256 of artifacts. `path_normalization` describes the sun
+Actual log: [native.json](verification/native.json), with commands, versions, exit codes,
+stdout/stderr and SHA-256 of artifacts. `path_normalization` describes the
 local path substitutions; `<corpus>` identifies the final sources verified
 first in staging. Tool availability checks alone do not establish parsing or execution.
 Dependencies and build outputs stay in the working directory.

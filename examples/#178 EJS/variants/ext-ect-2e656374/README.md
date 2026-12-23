@@ -1,6 +1,6 @@
 # 0178 EJS: variant `.ect`
 
-Ruolo: Template ECT: interpolazione CoffeeScript del membro @greeting, non espressione JavaScript EJS.
+Role: ECT template: CoffeeScript interpolation of the @greeting member, not an EJS JavaScript expression.
 
 Type: **adapted**. Starting model: examples/#178 EJS/hello.ejs; adattato/originale content for this suffix.
 
@@ -20,7 +20,7 @@ Expected result: Hello, World!
 
 ## Status
 
-Artefatto: **created**.
+Artifact: **created**.
 syntax: **not verified**. behavior: **not verified**.
 No positive flag is inherited from the main sample or another suffix.
 Checking only the bytes or metadata does not establish parsing or execution.

@@ -1,6 +1,6 @@
 # #042 Astro
 
-Voce canonica e ordine originali di reference/languages.yml.
+Original canonical entry and order from reference/languages.yml.
 
 Calculate greeting in the frontmatter Astro and render a HTML document with h1 Hello, World!.
 
@@ -17,13 +17,13 @@ node verify.mjs .tools src/pages/index.astro
 
 ## Status and evidence
 
-Artefatto created; syntax verified; behavior verified.
+Artifact created; syntax verified; behavior verified.
 
 The official Astro builder compiles and renders the original source. The frontmatter calculates the greeting and the HTML product file contains the expected h1 title. The old incompatible container is replaced with the normal static build.
 
 Expected result: Hello, World!; for Astro is the content of a h1 in the HTML document.
 
-Log reale: [verification/native.json](verification/native.json) con comandi, versioni, exit code, stdout/stderr e SHA-256. Nessun accesso a servizi cloud o database remoti.
+Real log: [verification/native.json](verification/native.json) with commands, versions, exit code, stdout/stderr and SHA-256. No access to cloud services or remote databases.
 
 ## Primary sources
 

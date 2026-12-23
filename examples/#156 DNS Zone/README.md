@@ -20,7 +20,7 @@ named-checkzone -D -o normalized.zone corpus.example hello.zone
 
 ## Expected result and status
 
-Zona accettata con serial 2026100801, OK ed exit 0; dump canonico conserva greeting.corpus.example. TXT "Hello, World!".
+Zone accepted with serial 2026100801, OK and exit 0; canonical dump keeps greeting.corpus.example. TXT "Hello, World!".
 
 Artifact created: yes. syntax verified: yes. behavior verified: yes.
 

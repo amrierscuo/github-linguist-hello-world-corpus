@@ -32,7 +32,7 @@ Initial state: created; syntax and behavioral verification pending. Toolchain no
 
 Sources:
 
-- [CM3 — repository originale](https://github.com/modula3/cm3)
+- [CM3 — original repository](https://github.com/modula3/cm3)
 
 ## Extension coverage
 

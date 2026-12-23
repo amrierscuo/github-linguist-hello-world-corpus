@@ -4,7 +4,7 @@ Automation script Xojo IDE, distinguished by the #tag module exported.
 
 Provenience: original example written for the role of this suffix.
 
-Artefatto principale: `hello.xojo_script`.
+Main artifact: `hello.xojo_script`.
 
 Control provided, from the folder of the variant:
 

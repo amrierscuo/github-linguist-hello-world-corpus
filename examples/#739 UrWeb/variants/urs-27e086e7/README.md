@@ -1,10 +1,10 @@
 # 0739: UrWeb: `.urs`
 
-Signature UrWeb corrispondente al modulo di pagina originale.
+UrWeb signature matching the original page module.
 
 Provenience: original example written for the role of this suffix.
 
-Artefatto principale: `hello.urs`.
+Main artifact: `hello.urs`.
 
 Control provided, from the folder of the variant:
 

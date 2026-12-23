@@ -21,7 +21,7 @@ Textual module source file with Greeting method and Xojo format tag. The module 
 
 ## Toolchain and reproduction
 
-Xojo IDE/compiler, versione da registrare
+Xojo IDE/compiler, version to be recorded
 
 Commands from the example folder; use tools installed in PATH and a temporary copy for build/output. The test dependencies are isolated in work.
 

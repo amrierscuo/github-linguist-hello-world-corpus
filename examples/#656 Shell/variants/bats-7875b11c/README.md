@@ -4,7 +4,7 @@ Bats test with function and assertion of the framework.
 
 Provenience: original example written for the role of this suffix.
 
-Artefatto principale: `hello.bats`.
+Main artifact: `hello.bats`.
 
 Control provided, from the folder of the variant:
 

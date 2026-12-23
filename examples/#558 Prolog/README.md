@@ -10,7 +10,7 @@ initialization(main,main) defines the program startup. Atomic_list_concat builds
 
 ## Toolchain and reproduction
 
-SWI-Prolog9.0.4 ufficiale Ubuntu
+Official Ubuntu SWI-Prolog9.0.4
 
 Commands from the example folder; use tools installed in PATH and a temporary copy for build/output. The test dependencies are isolated in work.
 
@@ -20,7 +20,7 @@ swipl -q hello.pl
 
 ## Expected result and status
 
-Hello, World! seguito da newline; exit0.
+Hello, World! followed by a newline; exit0.
 
 Artifact created: yes. syntax verified: yes. behavior verified: yes.
 

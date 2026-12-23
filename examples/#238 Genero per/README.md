@@ -27,7 +27,7 @@ hello.per declares a GRID and a static LABEL by item tag, identifier and TEXT. T
 
 ## Toolchain and reproduction
 
-Genero BDL fglform e front-end compatibile; versioni effettive da registrare
+Genero BDL fglform and compatible front-end; actual versions to be recorded
 
 Commands in the example folder with the tools available in PATH. Use a temporary copy for build and output; test dependencies are isolated in work.
 

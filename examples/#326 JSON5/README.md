@@ -1,6 +1,6 @@
 # #326 JSON5
 
-Analizzare JSON5 con chiave non quotata, stringa con apici e virgola finale.
+Parse JSON5 with an unquoted key, a single-quoted string and a trailing comma.
 
 Canonical type `data`, language_id `175`.
 
@@ -20,8 +20,8 @@ Recorded status: syntax verified; behavior verified. Toolchain: Python 3.13.9 + 
 
 Sources:
 
-- [JSON5 — specifica](https://spec.json5.org/)
-- [pyjson5 — implementazione](https://github.com/dpranke/pyjson5)
+- [JSON5 — specification](https://spec.json5.org/)
+- [pyjson5 — implementation](https://github.com/dpranke/pyjson5)
 
 Install the dependencies in a separate directory:
 

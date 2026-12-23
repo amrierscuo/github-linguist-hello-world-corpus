@@ -8,7 +8,7 @@ Library module XQuery with namespace and function, distinct from the main query.
 
 Provenience: original example written for the role of this suffix.
 
-Artefatto principale: `hello.xqm`.
+Main artifact: `hello.xqm`.
 
 Control provided, from the folder of the variant:
 

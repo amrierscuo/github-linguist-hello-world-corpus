@@ -1,10 +1,10 @@
 # 0627: Ruby: `.rake`
 
-Rake task originale.
+Original Rake task.
 
 Provenience: original example written for the role of this suffix.
 
-Artefatto principale: `hello.rake`.
+Main artifact: `hello.rake`.
 
 Control provided, from the folder of the variant:
 

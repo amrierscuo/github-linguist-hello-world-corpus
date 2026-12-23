@@ -27,7 +27,7 @@ This entry uses the Game Script dialect of the IW engine, identified by the orig
 
 ## Toolchain and reproduction
 
-xensik GSC Tool 1.5.1.359, distribuzione Windows x64
+xensik GSC Tool 1.5.1.359, Windows x64 distribution
 
 Commands in the example folder with the tools available in PATH. Use a temporary copy for build and output; test dependencies are isolated in work.
 

@@ -25,7 +25,7 @@ The file declares a global context and the insert action. The execution requires
 
 ## Toolchain and reproduction
 
-Talon, versione da registrare
+Talon, version to be recorded
 
 Commands from the example folder; use tools installed in PATH and a temporary copy for build/output. The test dependencies are isolated in work.
 

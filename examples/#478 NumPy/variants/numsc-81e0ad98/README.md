@@ -1,6 +1,6 @@
 # 0478: NumPy: `.numsc`
 
-Ruolo: Alias lessicale Python/NumPy: il produttore CAST elenca .numsc tra gli input Python e NumPyLexer eredita PythonLexer. Non si asserisce un formato compilato né compatibilità con loader storici.
+Role: Python/NumPy lexical alias: the CAST producer lists .numsc among the Python inputs and NumPyLexer inherits PythonLexer. No compiled format nor compatibility with historical loaders is claimed.
 
 Origin: Byte-identical copy of the original corpus source: examples/#478 NumPy/hello.numpy.
 

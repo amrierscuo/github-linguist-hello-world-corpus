@@ -1,10 +1,10 @@
 # 0683: Stata: `.matah`
 
-Header preprocessore Mata con macro stringa.
+Mata preprocessor header with a string macro.
 
 Provenience: original example written for the role of this suffix.
 
-Artefatto principale: `hello.matah`.
+Main artifact: `hello.matah`.
 
 Control provided, from the folder of the variant:
 

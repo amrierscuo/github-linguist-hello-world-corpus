@@ -1,12 +1,12 @@
 # #136 Cooklang
 
-Voce canonica: `Cooklang`, tipo `markup`, `language_id: 788037493`.
+Canonical entry `Cooklang`, type `markup`, `language_id: 788037493`.
 
 Represent greeting as title and instruction of a Cooklang recipe and check out the extracted objects: water, containers and timers.
 
 ## Toolchain and reproduction
 
-Official CookCLI Cooklang parser — cookcli 0.37.0 - in food we trust. Ambiente della prova: **Windows x64**.
+Official CookCLI Cooklang parser — cookcli 0.37.0 - in food we trust. Test environment: **Windows x64**.
 
 CookCLI official 0.37.0 portable Windows x64. The recipe uses YAML frontmatter, ingredients @, cookware # and timer ~ according to the extensions supported by this version.
 
@@ -22,13 +22,13 @@ Expected result: JSON valid: title Hello, World!, servings 1, toilet 250 ml, coo
 
 Artifact **created**; syntax **verified**; behavior **verified**.
 
-Il parser autentico produce il modello JSON, e la prova confronta i valori strutturati sopra indicati. È una verifica dei dati della ricetta, non una esecuzione o un risultato fisico di cucina. Non serve la funzione import con AI né una chiave API.
+The authentic parser produces the JSON model, and the test compares the structured values listed above. It is a verification of the recipe data, not an execution or a physical cooking result. Neither the AI import function nor an API key is needed.
 
 Remaining requirements:
 
 No residual requirement for the stated scope.
 
-Log reale: [native.json](verification/native.json), con comandi, exit code, stdout/stderr,
+Actual log: [native.json](verification/native.json), with commands, exit codes, stdout/stderr,
 toolchain versions and SHA-256 values for the artifacts. The `path_normalization` property documents
 local route replacements. `<corpus>` identifies the relative files included in
 final corpus, which were first verified in the staging directory.

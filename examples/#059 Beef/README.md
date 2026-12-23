@@ -13,7 +13,7 @@ Run `BeefBuild -workspace=<isolated project> -config=Release -platform=Win64 && 
 <details>
 <summary>Earlier instructions and evidence</summary>
 
-Voce canonica: `Beef`, tipo `programming`, `language_id: 545626333`.
+Canonical entry `Beef`, type `programming`, `language_id: 545626333`.
 
 Fill out a Beef console application and print Hello, World! from Program.Main.
 
@@ -41,7 +41,7 @@ Remaining requirements:
 
 - BeefBuild.exe toolchain not installed or not available in this isolated verification environment.
 
-Log reale: [native.json](verification/native.json), con comandi, exit code, stdout/stderr,
+Actual log: [native.json](verification/native.json), with commands, exit codes, stdout/stderr,
 toolchain and SHA-256 of artifacts. `path_normalization` describes the replacements of artifacts.
 machine paths; source bytes remain those identified by checksums.
 If the log only records the availability of the tools, no parsing or runtime is attested.

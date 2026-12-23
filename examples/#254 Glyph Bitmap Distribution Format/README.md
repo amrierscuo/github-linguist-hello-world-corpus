@@ -18,10 +18,10 @@ FreeType charge BDF; each string character has bitmap 5 × 7 correct; PNG reads 
 
 syntax and behavior verified.
 
-hello.bdf definisce dieci glifi 5×7 originali, inclusi spazio e punteggiatura. glyphs.json esplicita il disegno per il confronto. Il driver BDF di FreeType restituisce le bitmap reali, confrontate pixel per pixel per ogni lettera; il risultato è stato anche ispezionato. Nessun font redistribuito; PNG derivato solo in work.
+hello.bdf defines ten original 5×7 glyphs, including space and punctuation. glyphs.json spells out the drawing for comparison. The FreeType BDF driver returns the real bitmaps, compared pixel by pixel for each letter; the result was also inspected. No font redistributed; derived PNG only in work.
 
 Actual verification of 2026-10-08T12:15:39.471165+00:00 on Windows x64: [log](verification/result.json).
-The log retains SHA-256 of sorgenti/checker, versioni/comandi real, exit codes, stdout/stderr and test limits.
+The log keeps the SHA-256 of sources and checker, the actual versions and commands, exit codes, stdout/stderr and test limits.
 
 ## Primary sources
 

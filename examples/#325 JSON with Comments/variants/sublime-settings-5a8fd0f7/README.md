@@ -35,4 +35,4 @@ Microsoft jsonc-parser performed actual JSONC parsing; the VS Code and Sublime a
 
 Log: `verification/native.json`. The proposed procedures above that were not run are distinct from the commands recorded in the log.
 
-Tool/versione osservata: 3.3.1
+Tool/version observed: 3.3.1

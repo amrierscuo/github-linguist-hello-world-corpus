@@ -21,7 +21,7 @@ Original xC source with entry point and IO stdio. It is necessary a toolchain/ta
 
 ## Toolchain and reproduction
 
-XMOS XTC/xcc con target appropriato, versione da registrare
+XMOS XTC/xcc with appropriate target, version to be recorded
 
 Commands from the example folder; use tools installed in PATH and a temporary copy for build/output. The test dependencies are isolated in work.
 

@@ -32,7 +32,7 @@ Syntax and behavioral verification pending.
 
 
 Remaining requirements:
-- UPC compiler e runtime shared-memory non predisposti.
+- UPC compiler and shared-memory runtime not set up.
 
 ## Primary sources
 

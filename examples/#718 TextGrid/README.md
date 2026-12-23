@@ -10,7 +10,7 @@ Original TextGrid with an IntervalTier from0 to1 second. Praat reads the format 
 
 ## Toolchain and reproduction
 
-Praat7.0.02 originale
+Original Praat7.0.02
 
 Commands from the example folder; use tools installed in PATH and a temporary copy for build/output. The test dependencies are isolated in work.
 

@@ -23,10 +23,10 @@ Accepted catalog; lookup greeting returns greeting; unknown key keeps your text.
 
 syntax and behavior verified.
 
-Il .po include header completi e indirizzi illustrativi example.invalid. GNU msgfmt valida e compila un MO reale; GNUTranslations lo carica per il lookup. Il MO binario è mantenuto solo in work.
+The .po includes complete headers and illustrative example.invalid addresses. GNU msgfmt validates and compiles a real MO; GNUTranslations loads it for the lookup. The binary MO is kept only in work.
 
 Actual verification of 2026-10-08T12:17:31.360561+00:00 on WSL msgfmt + Windows Python: [log](verification/result.json).
-The log retains SHA-256 of sorgenti/checker, versioni/comandi real, exit codes, stdout/stderr and test limits.
+The log keeps the SHA-256 of sources and checker, the actual versions and commands, exit codes, stdout/stderr and test limits.
 
 ## Primary sources
 

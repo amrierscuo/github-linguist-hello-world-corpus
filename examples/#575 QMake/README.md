@@ -37,7 +37,7 @@ Syntax and behavioral verification pending.
 
 
 Remaining requirements:
-- qmake e Qt Core development libraries non predisposti.
+- qmake and Qt Core development libraries not set up.
 
 ## Primary sources
 

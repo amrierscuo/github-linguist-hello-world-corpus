@@ -4,7 +4,7 @@ Template JSON Jbuilder with json object provided by renderr.
 
 Provenience: original example written for the role of this suffix.
 
-Artefatto principale: `hello.jbuilder`.
+Main artifact: `hello.jbuilder`.
 
 Control provided, from the folder of the variant:
 

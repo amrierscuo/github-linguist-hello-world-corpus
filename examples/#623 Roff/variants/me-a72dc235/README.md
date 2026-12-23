@@ -8,7 +8,7 @@ Document for the macro me package.
 
 Provenience: original example written for the role of this suffix.
 
-Artefatto principale: `hello.me`.
+Main artifact: `hello.me`.
 
 Control provided, from the folder of the variant:
 

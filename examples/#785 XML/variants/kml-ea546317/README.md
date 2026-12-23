@@ -1,10 +1,10 @@
 # 0785: XML: `.kml`
 
-KML document con soli metadati originali, nessuna posizione personale.
+KML document with only original metadata, no personal location.
 
 Provenience: original example written for the role of this suffix.
 
-Artefatto principale: `hello.kml`.
+Main artifact: `hello.kml`.
 
 Control provided, from the folder of the variant:
 

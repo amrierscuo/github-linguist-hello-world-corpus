@@ -4,13 +4,13 @@ Canonical entry and order from reference/languages.yml. The source and fixtures 
 
 ## Goal
 
-Valutare XQuery3.1 e restituire Hello, World!.
+Evaluate XQuery3.1 and return Hello, World!.
 
 Saxon analyzes and evaluates the variabile/concat. On Windows use; as a classpath separator instead of:.
 
 ## Toolchain and reproduction
 
-Saxon-HE12.9 originale e XML Resolver5.3.3, OpenJDK21
+Original Saxon-HE12.9 and XML Resolver5.3.3, OpenJDK21
 
 Commands from the example folder; use tools installed in PATH and a temporary copy for build/output. The test dependencies are isolated in work.
 

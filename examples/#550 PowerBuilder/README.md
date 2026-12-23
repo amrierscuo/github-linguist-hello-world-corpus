@@ -21,7 +21,7 @@ The exported source .sru defines a non-visual object and a public function Power
 
 ## Toolchain and reproduction
 
-Appeon PowerBuilder originale; versione da registrare
+Original Appeon PowerBuilder; version to be recorded
 
 Commands from the example folder; use tools installed in PATH and a temporary copy for build/output. The test dependencies are isolated in work.
 
@@ -37,7 +37,7 @@ Artifact created: yes. syntax verified: no. behavior verified: no.
 
 Documented source; no original parser/compiler/runtime performed for this item.
 
-Impedimenti: Ambiente PowerBuilder non preparato; import/compilazione/esecuzione pendenti.
+Blockers: PowerBuilder environment not prepared; import/compile/execution pending.
 
 ## Primary sources
 

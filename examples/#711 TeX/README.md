@@ -10,7 +10,7 @@ The source explicitly sets the categories of the scratches and uses immediate/wr
 
 ## Toolchain and reproduction
 
-pdfTeX1.40.25 originale (TeX Live2023)
+Original pdfTeX1.40.25 (TeX Live2023)
 
 Commands from the example folder; use tools installed in PATH and a temporary copy for build/output. The test dependencies are isolated in work.
 

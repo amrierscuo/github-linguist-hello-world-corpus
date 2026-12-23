@@ -31,11 +31,11 @@ Expected result: stdout Hello, World! and LF.
 
 In M the initial space distinguishes the commands from the labels. For the runtime to install the routine as HELLO.m in a dedicated routine directory; the .mumps remains the canon artifact.
 
-Stato iniziale: creato; sintassi e semantica in attesa. Runtime YottaDB/GT.M non ancora disponibile.
+Initial state: created; syntax and semantics pending. YottaDB/GT.M runtime not yet available.
 
 Sources:
 
-- [YottaDB — programmare in M](https://docs.yottadb.com/ProgrammersGuide/langfeat.html)
+- [YottaDB — programming in M](https://docs.yottadb.com/ProgrammersGuide/langfeat.html)
 
 ## Extension coverage
 

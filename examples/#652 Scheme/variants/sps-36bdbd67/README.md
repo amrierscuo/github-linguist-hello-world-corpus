@@ -1,10 +1,10 @@
 # 0652: Scheme: `.sps`
 
-Programma Scheme R6RS con import esplicito.
+R6RS Scheme program with an explicit import.
 
 Provenience: original example written for the role of this suffix.
 
-Artefatto principale: `hello.sps`.
+Main artifact: `hello.sps`.
 
 Control provided, from the folder of the variant:
 

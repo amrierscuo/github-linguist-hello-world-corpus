@@ -4,7 +4,7 @@ FastCGI process via the original flick server; requires a local FastCGI frontend
 
 Provenience: original example written for the role of this suffix.
 
-Artefatto principale: `hello.fcgi`.
+Main artifact: `hello.fcgi`.
 
 Control provided, from the folder of the variant:
 

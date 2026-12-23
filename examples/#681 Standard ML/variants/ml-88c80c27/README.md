@@ -4,7 +4,7 @@ Standard Source ML of the same format; no identification as OCaml.
 
 Origin: copy of the original `examples/#681 Standard ML/hello.sml` file.
 
-Artefatto principale: `hello.ml`.
+Main artifact: `hello.ml`.
 
 Control provided, from the folder of the variant:
 

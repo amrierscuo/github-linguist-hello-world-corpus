@@ -1,10 +1,10 @@
 # 0785: XML: `.rss`
 
-RSS2.0 feed originale con URL riservato, nessun fetch.
+Original RSS2.0 feed with reserved URL, no fetch.
 
 Provenience: original example written for the role of this suffix.
 
-Artefatto principale: `hello.rss`.
+Main artifact: `hello.rss`.
 
 Control provided, from the folder of the variant:
 

@@ -10,7 +10,7 @@ The di14byte array includes NUL terminator. main calls puts with a LLVM pointer 
 
 ## Toolchain and reproduction
 
-LLVM18.1.3 Ubuntu, llvm-as e lli
+LLVM18.1.3 Ubuntu, llvm-as and lli
 
 Commands in the example folder with the tools available in PATH. Use a temporary copy for build and output; test dependencies are isolated in work.
 
@@ -24,7 +24,7 @@ lli hello.bc
 
 ## Expected result and status
 
-stdout esattamente Hello, World! seguito da newline; exit0.
+stdout is exactly Hello, World! followed by a newline; exit0.
 
 Artifact created: yes. syntax verified: yes. behavior verified: yes.
 

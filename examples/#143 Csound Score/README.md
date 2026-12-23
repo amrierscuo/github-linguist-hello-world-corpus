@@ -10,7 +10,7 @@ hello.sco is an authentic score: i-statement with tool, time, duration and strin
 
 ## Toolchain and reproduction
 
-Csound 6.18, pacchetto Ubuntu 6.18.1+dfsg-1ubuntu4 x86_64
+Csound 6.18, Ubuntu package 6.18.1+dfsg-1ubuntu4 x86_64
 
 Commands in the example folder with the toolchain available in PATH. Use a temporary copy: databases, objects, audio and other test outputs do not belong to the corpus.
 

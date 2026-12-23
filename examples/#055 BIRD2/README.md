@@ -1,12 +1,12 @@
 # #055 BIRD2
 
-Voce canonica: `BIRD2`, tipo `data`, language_id `584191811`.
+Canonical entry `BIRD2`, type `data`, language_id `584191811`.
 
 Upload a BIRD2 configuration with constant GREETING = Hello, World! and a blackhole route in the internal table; read greetings with the BIRD client.
 
 ## Toolchain and reproduction
 
-BIRD 2.14, pacchetto Ubuntu estratto localmente.
+BIRD 2.14, Ubuntu package extracted locally.
 
 BIRD 2.14. Use an Unix socket and an exclusive PID on Linux filesystem. Launch the daemon in a separate session and always end with birdc down.
 

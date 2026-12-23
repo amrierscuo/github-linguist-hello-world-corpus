@@ -4,7 +4,7 @@ Textual variation of the same format, with canon suffix .wls.
 
 Origin: copy of the original `examples/#775 Wolfram Language/hello.wl` file.
 
-Artefatto principale: `hello.wls`.
+Main artifact: `hello.wls`.
 
 Control provided, from the folder of the variant:
 

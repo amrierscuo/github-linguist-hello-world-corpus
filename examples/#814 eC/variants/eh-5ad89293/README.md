@@ -1,10 +1,10 @@
 # 0814: eC: `.eh`
 
-Header eC con classe e funzione, distinto dall’Application principale.
+eC header with class and function, distinct from the main Application.
 
 Provenience: original example written for the role of this suffix.
 
-Artefatto principale: `hello.eh`.
+Main artifact: `hello.eh`.
 
 Control provided, from the folder of the variant:
 

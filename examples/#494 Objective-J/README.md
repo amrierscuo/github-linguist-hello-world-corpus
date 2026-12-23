@@ -1,6 +1,6 @@
 # #494 Objective-J
 
-Voce canonica e ordine originali di reference/languages.yml.
+Original canonical entry and order from reference/languages.yml.
 
 Fill and invoke an original Objective-J method.
 
@@ -17,13 +17,13 @@ node verify.cjs .tools hello.j
 
 ## Status and evidence
 
-Artefatto created; syntax verified; behavior verified.
+Artifact created; syntax verified; behavior verified.
 
 The original compiler produces JavaScript, evaluated with the class functions and dispatches of the original Objective-J runtime.The checker invokes main and controls the issued message.This procedure only prevents the runtime Windows loader file, keeping compiler and native dispatcher.
 
 Expected result: Hello, World!.
 
-Log reale: [verification/result.json](verification/result.json) con comandi, versioni, exit code, stdout/stderr e SHA-256. Nessun accesso a servizi cloud o database remoti.
+Real log: [verification/result.json](verification/result.json) with commands, versions, exit code, stdout/stderr and SHA-256. No access to cloud services or remote databases.
 
 ## Primary sources
 

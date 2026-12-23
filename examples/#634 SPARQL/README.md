@@ -15,7 +15,7 @@ Query SPARQL1.1 on blank graph; the driver uses parser/evaluatore RDFlib and con
 
 ## Toolchain and reproduction
 
-RDFlib7.6.0 originale
+Original RDFlib7.6.0
 
 Commands from the example folder; use tools installed in PATH and a temporary copy for build/output. The test dependencies are isolated in work.
 

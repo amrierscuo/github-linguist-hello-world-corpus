@@ -1,10 +1,10 @@
 # 0756: Visual Basic 6.0: `.frm`
 
-Form VB6 testuale con Caption originale e nessun OleObjectBlob.
+Textual VB6 form with original Caption and no OleObjectBlob.
 
 Provenience: original example written for the role of this suffix.
 
-Artefatto principale: `hello.frm`.
+Main artifact: `hello.frm`.
 
 Control provided, from the folder of the variant:
 

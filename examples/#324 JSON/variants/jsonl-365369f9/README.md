@@ -39,4 +39,4 @@ Parsing JSON/JSON Lines real of the canonical grammar alone; no progetto/configu
 
 Log: `verification/native.json`. The proposed procedures above that were not run are distinct from the commands recorded in the log.
 
-Tool/versione osservata: 3.13.9
+Tool/version observed: 3.13.9

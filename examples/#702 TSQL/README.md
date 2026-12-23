@@ -19,13 +19,13 @@ Canonical entry and order from reference/languages.yml. The source and fixtures 
 
 ## Goal
 
-Eseguire TSQL e restituire Hello, World! da SELECT.
+Run TSQL and return Hello, World! from SELECT.
 
 The Unicode nvarchar variable is chained with the operator + of the TSQL dialect.
 
 ## Toolchain and reproduction
 
-Microsoft SQL Server TSQL, versione da registrare
+Microsoft SQL Server TSQL, version to be recorded
 
 Commands from the example folder; use tools installed in PATH and a temporary copy for build/output. The test dependencies are isolated in work.
 

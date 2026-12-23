@@ -12,7 +12,7 @@ python -m pip install -r requirements.txt; python verify.py
 
 ## Expected result
 
-Motore senza errori; risultato JSON esattamente {"greeting":"Hello, World!"}.
+Engine without errors; JSON result exactly {"greeting":"Hello, World!"}.
 
 ## Status
 

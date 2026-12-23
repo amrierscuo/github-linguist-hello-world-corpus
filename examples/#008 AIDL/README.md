@@ -38,13 +38,13 @@ For IPC behavior, it also needs to implement `IHello.Stub`, return
 
 ## Status
 
-created; syntax and behavior **non verificate**. The `aidl` command is not present.
-in the PATH of the working environment. The control of existence of files is not coming
+created; syntax and behavior **not verified**. The `aidl` command is not present
+in the PATH of the working environment. The file existence check is not
 counted as validation of the language. See `verification.log`.
 
 ## Primary sources
 
-- [Android Developers: definizione e implementazione AIDL](https://developer.android.com/develop/background-work/services/aidl)
+- [Android Developers: AIDL definition and implementation](https://developer.android.com/develop/background-work/services/aidl)
 - [Android SDK Build Tools](https://developer.android.com/tools/releases/build-tools)
 
 ## Extension coverage

@@ -4,7 +4,7 @@ Serialization CLIXML of a string; parser/import original still pendant.
 
 Provenience: original example written for the role of this suffix.
 
-Artefatto principale: `hello.clixml`.
+Main artifact: `hello.clixml`.
 
 Control provided, from the folder of the variant:
 

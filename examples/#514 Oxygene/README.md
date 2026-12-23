@@ -27,7 +27,7 @@ Expected result: .NET printing program Hello, World!.
 
 To complete the build you also need an Elements project that is consistent with the compiler available.
 
-Stato iniziale: creato; sintassi e semantica in attesa. RemObjects Elements compiler e progetto di build non predisposti.
+Initial state: created; syntax and semantics pending. RemObjects Elements compiler and build project not set up.
 
 Sources:
 

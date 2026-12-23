@@ -1,6 +1,6 @@
 # #041 Assembly
 
-Voce canonica: `Assembly`, tipo `programming`, `language_id: 24`.
+Canonical entry `Assembly`, type `programming`, `language_id: 24`.
 
 Print exactly Hello, World! with syscall Linux x86_64 write, then finish with 0. status
 
@@ -28,7 +28,7 @@ Remaining requirements:
 
 No residual requirement for the stated scope.
 
-Log reale: [native.json](verification/native.json), con comandi, exit code, stdout/stderr,
+Actual log: [native.json](verification/native.json), with commands, exit codes, stdout/stderr,
 toolchain and SHA-256 of artifacts. `path_normalization` describes the replacements of artifacts.
 machine paths; source bytes remain those identified by checksums.
 If the log only records the availability of the tools, no parsing or runtime is attested.

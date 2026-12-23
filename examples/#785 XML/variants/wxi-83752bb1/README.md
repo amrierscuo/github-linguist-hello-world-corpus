@@ -1,10 +1,10 @@
 # 0785: XML: `.wxi`
 
-Include WiX3 con definizione preprocessore originale.
+WiX3 include with original preprocessor definition.
 
 Provenience: original example written for the role of this suffix.
 
-Artefatto principale: `hello.wxi`.
+Main artifact: `hello.wxi`.
 
 Control provided, from the folder of the variant:
 

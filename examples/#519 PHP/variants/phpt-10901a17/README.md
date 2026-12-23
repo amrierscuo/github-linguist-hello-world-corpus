@@ -1,6 +1,6 @@
 # 0519: PHP: `.phpt`
 
-Ruolo: Test PHPT originale con sezioni TEST/FILE/EXPECT, distinto da sorgente PHP rinominato.
+Role: Original PHPT test with TEST/FILE/EXPECT sections, distinct from a renamed PHP source.
 
 Origin: Original source written for the specific role of the variant, using the mentioned documentation.
 

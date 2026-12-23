@@ -33,7 +33,7 @@ Syntax and behavioral verification pending.
 
 
 Remaining requirements:
-- Sail compiler/prelude non predisposti; type check e REPL pending.
+- Sail compiler/prelude not set up; type check and REPL pending.
 
 ## Primary sources
 

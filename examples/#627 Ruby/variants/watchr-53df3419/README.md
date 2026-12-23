@@ -4,7 +4,7 @@ Setup Watchr that reacts to a local test file.
 
 Provenience: original example written for the role of this suffix.
 
-Artefatto principale: `hello.watchr`.
+Main artifact: `hello.watchr`.
 
 Control provided, from the folder of the variant:
 

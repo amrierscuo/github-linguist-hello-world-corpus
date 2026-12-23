@@ -1,6 +1,6 @@
 # #354 Kaitai Struct
 
-Voce canonica `Kaitai Struct`, tipo `programming`, language_id `818804755`.
+Canonical entry `Kaitai Struct`, type `programming`, language_id `818804755`.
 
 Fill in a specific Kaitai Struct and read an original binary fixture with magic, length and string UTF - 8.
 
@@ -22,14 +22,14 @@ Expected result: Magic HW, length= 13, message= Hello, World!, stream consumed; 
 
 Artifact **created**; syntax **verified**; behavior **verified**.
 
-La specifica è compilata dal vero compiler. Il helper importa solo il Python realmente generato in build, legge la fixture, verifica posizione finale e rifiuto di magic errato. Il parser generato e le dipendenze non sono inclusi nel corpus.
+The specification is compiled by the real compiler. The helper imports only the Python actually generated in build, reads the fixture, verifies the final position and the rejection of a wrong magic. The generated parser and the dependencies are not included in the corpus.
 
 Remaining requirements:
 
 No residual requirement for the stated scope.
 
-Log reale: [native.json](verification/native.json), con comandi, versioni, exit code,
-stdout/stderr and SHA-256 of artifacts. `path_normalization` describes the sun
+Actual log: [native.json](verification/native.json), with commands, versions, exit codes,
+stdout/stderr and SHA-256 of artifacts. `path_normalization` describes the
 local path substitutions; `<corpus>` identifies the final sources verified
 first in staging. Tool availability checks alone do not establish parsing or execution.
 Dependencies and build outputs stay in the working directory.

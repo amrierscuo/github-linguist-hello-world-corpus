@@ -4,7 +4,7 @@ Test Raku with Test, not entrypoint plain say.
 
 Provenience: original example written for the role of this suffix.
 
-Artefatto principale: `hello.t`.
+Main artifact: `hello.t`.
 
 Control provided, from the folder of the variant:
 

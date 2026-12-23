@@ -6,11 +6,11 @@ The canonical entry and order come from the corpus's `reference/languages.yml`. 
 
 Run a Cypher query that returns a single greeting line = Hello, World!.
 
-La query usa RETURN, concatenazione di stringhe e alias. verify.py apre un database locale temporaneo nella copia di lavoro, esegue hello.cypher con il motore Kuzu e controlla colonne e righe. La verifica riguarda il dialetto Cypher implementato da Kuzu; non richiede un server Neo4j o connessioni esterne.
+The query uses RETURN, string concatenation and an alias. verify.py opens a temporary local database in the working copy, runs hello.cypher with the Kuzu engine and checks columns and rows. The verification concerns the Cypher dialect implemented by Kuzu; it does not require a Neo4j server or external connections.
 
 ## Toolchain and reproduction
 
-Kuzu 0.11.3, motore Cypher originale via Python 3.13.9
+Kuzu 0.11.3, original Cypher engine via Python 3.13.9
 
 Commands in the example folder with the toolchain available in PATH. Use a temporary copy: databases, objects, audio and other test outputs do not belong to the corpus.
 

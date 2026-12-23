@@ -1,10 +1,10 @@
 # 0305: IRC log: `.irclog`
 
-Ruolo: Trascrizione IRC testuale offline in formato timestamp/nickname; nessuna sessione o messaggio reale.
+Role: Offline textual IRC transcript in timestamp/nickname format; no real session or message.
 
 Origin: Original source written for the specific role of the variant, using the mentioned documentation.
 
-Required toolchain: WeeChat logger/backlog; versione da registrare. The exact toolchain version for this variant was not verified in this batch.
+Required toolchain: WeeChat logger/backlog; version to be recorded. The exact toolchain version for this variant was not verified in this batch.
 
 Proposed verification procedure, not performed, by the directory of the variant:
 

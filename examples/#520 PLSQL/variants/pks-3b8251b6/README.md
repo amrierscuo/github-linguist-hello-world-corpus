@@ -4,11 +4,11 @@
 
 **Syntax and behavior verified** for `.pks`. Oracle AI Database 26ai Free 23.26.4 ran @hello.pks then @body.sql then SELECT corpus_greeting.greeting FROM dual; in an empty schema and printed exactly Hello, World!, with no compilation errors. [Recorded evidence](../../verification/native_20261213_oracle_free_plsql.json).
 
-Ruolo: Specifica package PL/SQL con sola firma; corpo separato.
+Role: PL/SQL package specification with signature only; separate body.
 
 Origin: Original source written for the specific role of the variant, using the mentioned documentation.
 
-Required toolchain: Oracle Database e SQL*Plus. The exact toolchain version for this variant was not verified in this batch.
+Required toolchain: Oracle Database and SQL*Plus. The exact toolchain version for this variant was not verified in this batch.
 
 Proposed verification procedure, not performed, by the directory of the variant:
 

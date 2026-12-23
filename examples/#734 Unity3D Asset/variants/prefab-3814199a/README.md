@@ -4,7 +4,7 @@ Prefab Unity text serialization with original GameObject/Transform; the same pai
 
 Provenience: original example written for the role of this suffix.
 
-Artefatto principale: `hello.prefab`.
+Main artifact: `hello.prefab`.
 
 Control provided, from the folder of the variant:
 

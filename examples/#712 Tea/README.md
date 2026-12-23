@@ -21,7 +21,7 @@ Tea Template in the Java TeaTrove system: the text region and the audience expre
 
 ## Toolchain and reproduction
 
-Tea compiler/runtime TeaTrove, versione da registrare
+TeaTrove Tea compiler/runtime, version to be recorded
 
 Commands from the example folder; use tools installed in PATH and a temporary copy for build/output. The test dependencies are isolated in work.
 
@@ -31,7 +31,7 @@ TeaTrove: compilare hello.tea e invocare hello con parametro World
 
 ## Expected result and status
 
-Hello, World! con newline finale.
+Hello, World! with a final newline.
 
 Artifact created: yes. syntax verified: no. behavior verified: no.
 

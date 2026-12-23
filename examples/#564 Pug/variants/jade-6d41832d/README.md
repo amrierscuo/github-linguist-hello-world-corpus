@@ -8,7 +8,7 @@ Textual variation of the same format, with canon suffix .jade.
 
 Origin: copy of the original `examples/#564 Pug/hello.pug` file.
 
-Artefatto principale: `hello.jade`.
+Main artifact: `hello.jade`.
 
 Control provided, from the folder of the variant:
 

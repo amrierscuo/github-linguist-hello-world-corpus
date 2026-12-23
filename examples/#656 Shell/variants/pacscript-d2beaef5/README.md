@@ -4,7 +4,7 @@ Original Pacstall recipe without download, dependencies or checksum invented; pa
 
 Provenience: original example written for the role of this suffix.
 
-Artefatto principale: `hello.pacscript`.
+Main artifact: `hello.pacscript`.
 
 Control provided, from the folder of the variant:
 

@@ -4,7 +4,7 @@ Fixture MSBuild XML with PropertyGroup and Target; .wixproj extension retains th
 
 Provenience: original example written for the role of this suffix.
 
-Artefatto principale: `hello.wixproj`.
+Main artifact: `hello.wixproj`.
 
 Control provided, from the folder of the variant:
 

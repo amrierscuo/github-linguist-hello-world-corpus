@@ -11,7 +11,7 @@ Run `osacompile -o hello.scpt hello.applescript && osascript hello.scpt`.
 <details>
 <summary>Earlier instructions and evidence</summary>
 
-Restituire la stringa Hello, World! dallo script AppleScript e farla mostrare da osascript su stdout.
+Return the string Hello, World! from the AppleScript script and have osascript show it on stdout.
 
 ## File
 
@@ -29,14 +29,14 @@ osacompile -o /tmp/hello.scpt hello.applescript
 osascript hello.applescript
 ```
 
-`return` returns the string to the caller; `osascript` makes the result on
-stdout. The separate compilation serves to distinguish control of syntax
-dall'esecuzione. Registrare versione macOS/AppleScript, codici di uscita e
+`return` returns the string to the caller; `osascript` puts the result on
+stdout. The separate compilation serves to distinguish the syntax check
+from execution. Record macOS/AppleScript version, exit codes and
 stdout. No external applications or events sent to other apps are required.
 
 ## Expected result
 
-Compilazione exit 0. osascript: exit 0 e stdout esattamente Hello, World! seguito da newline.
+Compilation exit 0. osascript: exit 0 and stdout is exactly Hello, World! followed by a newline.
 
 ## State of the test
 
@@ -45,7 +45,7 @@ Syntax and behavioral verification pending.
 Source compared with Apple documentation. Manual consultation is not a syntax or runtime verification.
 
 Remaining requirements:
-- Ambiente corrente Windows: runtime AppleScript/macOS unavailable; nessun parser o interprete AppleScript eseguito.
+- Current Windows environment: AppleScript/macOS runtime unavailable; no AppleScript parser or interpreter executed.
 
 ## Primary sources
 

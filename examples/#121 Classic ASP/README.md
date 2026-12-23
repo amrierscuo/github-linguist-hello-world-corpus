@@ -17,7 +17,7 @@ Run `cscript.exe //B //Nologo program.vbs; request /hello.asp from the local Res
 <details>
 <summary>Earlier instructions and evidence</summary>
 
-Voce canonica: `Classic ASP`, tipo `programming`, `language_id: 8`.
+Canonical entry `Classic ASP`, type `programming`, `language_id: 8`.
 
 Serve a Classic ASP page in VBScript and write Hello, World! in the response body HTTP text/plain.
 
@@ -45,7 +45,7 @@ Remaining requirements:
 
 - Classic ASP requires IIS ASP request context; cscript/WScript VBScript alone does not provide Response.
 
-Log reale: [native.json](verification/native.json), con comandi, exit code, stdout/stderr,
+Actual log: [native.json](verification/native.json), with commands, exit codes, stdout/stderr,
 toolchain versions and SHA-256 values for the artifacts. The `path_normalization` property documents
 local route replacements. `<corpus>` identifies the relative files included in
 final corpus, which were first verified in the staging directory.

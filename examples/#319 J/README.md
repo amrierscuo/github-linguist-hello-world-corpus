@@ -18,10 +18,10 @@ Version engine observed; console Hello, World! plus newline; exit 0.
 
 syntax and behavior verified.
 
-La primitive 1!:2 con file numero 2 scrive alla console; 2!:55 termina la sessione con codice 0. -jprofile sceglie direttamente questo script senza bootstrap della libreria standard. Si usa il Jsoftware jconsole originale.
+The 1!:2 primitive with file number 2 writes to the console; 2!:55 ends the session with code 0. -jprofile directly selects this script without bootstrapping the standard library. The original Jsoftware jconsole is used.
 
 Actual verification of 2026-10-08T12:32:59.299767+00:00 on Windows x64: [log](verification/result.json).
-The log retains SHA-256 of sorgenti/checker, versioni/comandi real, exit codes, stdout/stderr and test limits.
+The log keeps the SHA-256 of sources and checker, the actual versions and commands, exit codes, stdout/stderr and test limits.
 
 ## Primary sources
 

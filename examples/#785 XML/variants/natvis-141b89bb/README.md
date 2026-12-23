@@ -4,7 +4,7 @@ Natvis original visualizer for a demonstration type; no real process inspected.
 
 Provenience: original example written for the role of this suffix.
 
-Artefatto principale: `hello.natvis`.
+Main artifact: `hello.natvis`.
 
 Control provided, from the folder of the variant:
 

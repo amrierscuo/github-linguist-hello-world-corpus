@@ -31,7 +31,7 @@ Initial state: artifact created, syntax and behavioral verification pending. Spe
 
 Primary sources or original references of the project:
 
-- [Carbon — esempio originale fissato a commit](https://github.com/carbon-language/carbon-lang/blob/df3cf9294397bed0db1aae31aa7c3584dce6a075/examples/hello_world.carbon)
+- [Carbon — original example pinned to a commit](https://github.com/carbon-language/carbon-lang/blob/df3cf9294397bed0db1aae31aa7c3584dce6a075/examples/hello_world.carbon)
 - [Carbon — driver](https://github.com/carbon-language/carbon-lang/blob/df3cf9294397bed0db1aae31aa7c3584dce6a075/toolchain/docs/driver.md)
 
 ## Extension coverage

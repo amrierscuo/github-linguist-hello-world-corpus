@@ -4,7 +4,7 @@ Role: Descriptor IDL Dynamically Loadable Module: name, version and declaration 
 
 Origin: Original source written for the specific role of the variant, using the mentioned documentation.
 
-Required toolchain: NV5 Geospatial IDL proprietario; versione da registrare. The exact toolchain version for this variant was not verified in this batch.
+Required toolchain: Proprietary NV5 Geospatial IDL; version to be recorded. The exact toolchain version for this variant was not verified in this batch.
 
 Proposed verification procedure, not performed, by the directory of the variant:
 

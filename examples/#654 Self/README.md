@@ -15,7 +15,7 @@ Evaluate a printLine message in the standard Self world.
 
 ## Toolchain
 
-Self VM e standard world
+Self VM and standard world
 
 ## Procedure
 
@@ -32,7 +32,7 @@ Syntax and behavioral verification pending.
 
 
 Remaining requirements:
-- VM Self e standard world non predisposti.
+- Self VM and standard world not set up.
 
 ## Primary sources
 

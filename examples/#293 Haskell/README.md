@@ -6,11 +6,11 @@ Voice and canonical order of the `reference/languages.yml` of the corpus.Sources
 
 Interpret Haskell98 and print the value greeting = Hello, World!.
 
-The Main module states greeting::String and main:: IO (). ++ concatena stringhe and putStrLn realizes the IO. The test uses the authentic Haskell Hugs interpreter in + 98 mode, with HUGSDIR and search path of isolated libraries.
+The Main module states greeting::String and main:: IO (). ++ concatenates strings and putStrLn realizes the IO. The test uses the authentic Haskell Hugs interpreter in + 98 mode, with HUGSDIR and search path of isolated libraries.
 
 ## Toolchain and reproduction
 
-Hugs98 September2006, pacchetto98.200609.21-6build3 e librerie bundled Ubuntu
+Hugs98 September2006, package98.200609.21-6build3 and bundled Ubuntu libraries
 
 Commands in the example folder with the tools available in PATH. Use a temporary copy for build and output; test dependencies are isolated in work.
 
@@ -20,7 +20,7 @@ runhugs +98 Hello.hs
 
 ## Expected result and status
 
-stdout esattamente Hello, World! seguito da newline; exit 0.
+stdout is exactly Hello, World! followed by a newline; exit 0.
 
 Artifact created: yes. syntax verified: yes. behavior verified: yes.
 

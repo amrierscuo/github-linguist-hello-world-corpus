@@ -11,7 +11,7 @@ Run: kosrun.exe <dir> hello.ks (harness in the evidence record, compiled with .N
 <details>
 <summary>Earlier instructions and evidence</summary>
 
-Voce canonica `KerboScript`, tipo `programming`, language_id `59716426`.
+Canonical entry `KerboScript`, type `programming`, language_id `59716426`.
 
 Run a KerboScript program that concatenates a variable and prints greetings on the kOS console.
 
@@ -19,7 +19,7 @@ Run a KerboScript program that concatenates a variable and prints greetings on t
 
 Required genuine toolchain not available/configured, unavailable / not verified. Test environment: **Windows x64, Ubuntu 24.04 WSL2 for Linux tools**.
 
-Richiede Kerbal Space Program con il mod kOS e una CPU di bordo. Copiare il file nel volume disponibile. Il programma non pilota un veicolo o modifica controlli di volo.
+Requires Kerbal Space Program with the kOS mod and an onboard CPU. Copy the file into the available volume. The program does not fly a vehicle or modify flight controls.
 
 Comando/procedura from the directory of the example, unless explicit indications:
 
@@ -27,7 +27,7 @@ Comando/procedura from the directory of the example, unless explicit indications
 Nel terminale kOS di KSP: RUNPATH("hello.ks").
 ```
 
-Expected result: Console kOS emette Hello, World!.
+Expected result: The kOS console emits Hello, World!.
 
 ## Status and evidence
 
@@ -39,8 +39,8 @@ Remaining requirements:
 
 - Kerbal Space Program with the kOS mod/runtime is not available.
 
-Log reale: [native.json](verification/native.json), con comandi, versioni, exit code,
-stdout/stderr and SHA-256 of artifacts. `path_normalization` describes the sun
+Actual log: [native.json](verification/native.json), with commands, versions, exit codes,
+stdout/stderr and SHA-256 of artifacts. `path_normalization` describes the
 local path substitutions; `<corpus>` identifies the final sources verified
 first in staging. Tool availability checks alone do not establish parsing or execution.
 Dependencies and build outputs stay in the working directory.

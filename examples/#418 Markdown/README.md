@@ -30,8 +30,8 @@ Recorded status: syntax verified; behavior verified. Toolchain: Python 3.13.9 + 
 
 Sources:
 
-- [CommonMark — specifica](https://spec.commonmark.org/0.31.2/)
-- [markdown-it-py — motore](https://github.com/executablebooks/markdown-it-py)
+- [CommonMark — specification](https://spec.commonmark.org/0.31.2/)
+- [markdown-it-py — engine](https://github.com/executablebooks/markdown-it-py)
 
 Install the dependencies in a separate directory:
 

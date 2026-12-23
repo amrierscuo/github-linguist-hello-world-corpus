@@ -1,10 +1,10 @@
 # 0645: Sage: `.sagews`
 
-Worksheet Sage/CoCalc originale: separatori cella FE20, UUID assegnato localmente e input Sage. Nessun record output simulato.
+Original Sage/CoCalc worksheet: FE20 cell separators, locally assigned UUID and Sage input. No simulated output record.
 
 Provenience: original example written for the role of this suffix.
 
-Artefatto principale: `hello.sagews`.
+Main artifact: `hello.sagews`.
 
 Control provided, from the folder of the variant:
 

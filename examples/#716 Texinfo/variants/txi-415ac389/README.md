@@ -8,7 +8,7 @@ Textual variation of the same format, with canon suffix .txi.
 
 Origin: copy of the original `examples/#716 Texinfo/hello.texi` file.
 
-Artefatto principale: `hello.txi`.
+Main artifact: `hello.txi`.
 
 Control provided, from the folder of the variant:
 

@@ -10,7 +10,7 @@ Native program compiled with official rustc; interpolation of the audience varia
 
 ## Toolchain and reproduction
 
-Rustc1.90.0 ufficiale
+Official Rustc1.90.0
 
 Commands from the example folder; use tools installed in PATH and a temporary copy for build/output. The test dependencies are isolated in work.
 
@@ -20,7 +20,7 @@ rustc hello.rs -o hello && ./hello
 
 ## Expected result and status
 
-Hello, World! su stdout.
+Hello, World! on stdout.
 
 Artifact created: yes. syntax verified: yes. behavior verified: yes.
 

@@ -1,6 +1,6 @@
 # #603 Reason
 
-Voce canonica `Reason`, tipo `programming`, language_id `869538413`.
+Canonical entry `Reason`, type `programming`, language_id `869538413`.
 
 Fill Reason and invoke print_endline from the original program.
 
@@ -8,7 +8,7 @@ Fill Reason and invoke print_endline from the original program.
 
 Original BuckleScript ReScript/Reason compiler with standard library, BuckleScript 9.0.2 (Using OCaml: 4.06.1+BS ). Test environment: **Windows x64, Ubuntu 24.04 WSL2 for Linux tools**.
 
-Frontend Reason di BuckleScript 9.0.2 autentico.
+Reason frontend of authentic BuckleScript 9.0.2.
 
 Comando/procedura from the directory of the example, unless explicit indications:
 
@@ -28,8 +28,8 @@ Remaining requirements:
 
 No residual requirement for the stated scope.
 
-Log reale: [native.json](verification/native.json), con comandi, versioni, exit code,
-stdout/stderr and SHA-256 of artifacts. `path_normalization` describes the sun
+Actual log: [native.json](verification/native.json), with commands, versions, exit codes,
+stdout/stderr and SHA-256 of artifacts. `path_normalization` describes the
 local path substitutions; `<corpus>` identifies the final sources verified
 first in staging. Tool availability checks alone do not establish parsing or execution.
 Dependencies and build outputs stay in the working directory.

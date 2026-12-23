@@ -1,6 +1,6 @@
 # #632 SIP
 
-Voce e ordine canonici di `reference/languages.yml`. Sorgente e fixture originali.
+Canonical entry and order from `reference/languages.yml`. Original source and fixtures.
 
 ## Goal
 
@@ -12,7 +12,7 @@ Generate and compile Python binding for a C function that returns `Hello, World!
 
 Authentic test with SIP 6.17.0, CPython 3.12.3, setuptools 84.0.0 and GCC 13.3.0 on Ubuntu 24.04 WSL2 x86_64.
 
-Copiare `hello.sip`, `pyproject.toml` e `verify_runtime.py` in una directory temporanea. Servono un compilatore C e gli header di sviluppo di Python. Dalla copia dell'esempio, con SIP installato nel Python scelto:
+Copy `hello.sip`, `pyproject.toml` and `verify_runtime.py` into a temporary directory. A C compiler and the Python development headers are needed. From the copy of the example, with SIP installed in the chosen Python:
 
 ```sh
 python -m sipbuild.tools.build --build-dir build --verbose
@@ -35,9 +35,9 @@ The generation of wrappers, compilation, linking and import with call C end with
 
 ## Primary sources
 
-- [Direttiva Module](https://python-sip.readthedocs.io/en/latest/directives.html#directive-Module)
-- [Strumenti di compilazione SIP](https://python-sip.readthedocs.io/en/stable/command_line_tools.html)
-- [Distribuzione SIP 6.17.0](https://pypi.org/project/sip/6.17.0/)
+- [Module directive](https://python-sip.readthedocs.io/en/latest/directives.html#directive-Module)
+- [SIP build tools](https://python-sip.readthedocs.io/en/stable/command_line_tools.html)
+- [SIP 6.17.0 distribution](https://pypi.org/project/sip/6.17.0/)
 
 ## Extension coverage
 

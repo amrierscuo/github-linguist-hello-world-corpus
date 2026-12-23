@@ -21,7 +21,7 @@ SuperStrict enables strict checking. Framework BRL.StandardIO provides console o
 
 ## Toolchain and reproduction
 
-BlitzMax NG con bmk e modulo BRL.StandardIO; versione effettiva da registrare
+BlitzMax NG with bmk and the BRL.StandardIO module; actual version to be recorded
 
 Command from the example folder, with the toolchain indicated available in the PATH. Run the build in a temporary copy to keep the generated files out of the corpus.
 
@@ -35,13 +35,13 @@ bmk makeapp -t console -o hello hello.bmx
 
 ## Expected result and status
 
-stdout Hello, World! seguito da newline; exit 0.
+stdout Hello, World! followed by newline; exit 0.
 
 Artifact created: yes. syntax verified: no. behavior verified: no.
 
 The source is documented; no native parser or runtime has been performed for this item.
 
-Impedimenti: BlitzMax NG/bmk unavailable; compilazione ed esecuzione restano da verificare.
+Blockers: BlitzMax NG/bmk unavailable; compilation and execution remain to be verified.
 
 ## Primary sources
 

@@ -23,7 +23,7 @@ mIRC Script runtime
 
 ## Procedure
 
-In mIRC caricare hello.mrc con /load -rs; invocare /hello.
+In mIRC load hello.mrc with /load -rs; invoke /hello.
 
 ## Expected result
 

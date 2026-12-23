@@ -1,6 +1,6 @@
 # #303 IL Assembly
 
-Assemblare CIL .NET e invocare Console.WriteLine da Main.
+Assemble .NET CIL and invoke Console.WriteLine from Main.
 
 ## Toolchain
 
@@ -21,7 +21,7 @@ syntax and behavior verified.
 This entry is IL Assembly for CLR. .entrypoint, ldstr, call and ret are assembled by the original tool.
 
 Actual verification of 2026-10-08T12:29:57.289941+00:00 on Windows x64: [log](verification/result.json).
-The log retains SHA-256 of sorgenti/checker, versioni/comandi real, exit codes, stdout/stderr and test limits.
+The log keeps the SHA-256 of sources and checker, the actual versions and commands, exit codes, stdout/stderr and test limits.
 
 ## Primary sources
 

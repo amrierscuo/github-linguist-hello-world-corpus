@@ -4,13 +4,13 @@ Canonical entry and order from reference/languages.yml. The source and fixtures 
 
 ## Goal
 
-Eseguire Xonsh e stampare Hello, World!.
+Run Xonsh and print Hello, World!.
 
 The authentic parser/runtime Xonsh scripts. The log also keeps the notice of the absence of readline for interactive use; the greeting is the final line and the test does not use an interactive shell.
 
 ## Toolchain and reproduction
 
-Xonsh0.24.2 originale, Python3.13
+Original Xonsh0.24.2, Python3.13
 
 Commands from the example folder; use tools installed in PATH and a temporary copy for build/output. The test dependencies are isolated in work.
 
@@ -20,7 +20,7 @@ python -m xonsh --no-rc --shell-type dumb hello.xsh
 
 ## Expected result and status
 
-Exit0 e riga finale Hello, World! su stdout.
+Exit0 and final line Hello, World! on stdout.
 
 Artifact created: yes. syntax verified: yes. behavior verified: yes.
 

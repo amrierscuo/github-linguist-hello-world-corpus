@@ -15,7 +15,7 @@ The native Asymptote interpreter loaded its matching standard modules and concat
 <details>
 <summary>Original instructions and earlier status</summary>
 
-Voce canonica: `Asymptote`, tipo `programming`, `language_id: 591605007`.
+Canonical entry `Asymptote`, type `programming`, `language_id: 591605007`.
 
 Concatenate Hello, and World! and write greetings on stdout Asymptote.
 
@@ -43,7 +43,7 @@ Remaining requirements:
 
 - Asymptote interpreter runs, but local MiKTeX standard plain modules produce compiler errors; coherent interpreter/library installation required.
 
-Log reale: [native.json](verification/native.json), con comandi, exit code, stdout/stderr,
+Actual log: [native.json](verification/native.json), with commands, exit codes, stdout/stderr,
 toolchain and SHA-256 of artifacts. `path_normalization` describes the replacements of artifacts.
 machine paths; source bytes remain those identified by checksums.
 If the log only records the availability of the tools, no parsing or runtime is attested.

@@ -32,7 +32,7 @@ Syntax and behavioral verification pending.
 
 
 Remaining requirements:
-- Compilatore purs e librerie Spago compatibili non predisposti.
+- purs compiler and compatible Spago libraries not set up.
 
 ## Primary sources
 

@@ -1,8 +1,8 @@
 # #553 Prisma
 
-Voce canonica e ordine originali di reference/languages.yml.
+Original canonical entry and order from reference/languages.yml.
 
-Validare Prisma Schema Language con modello Greeting e default Hello, World!.
+Validate Prisma Schema Language with a Greeting model and default Hello, World!.
 
 ## Toolchain and reproduction
 
@@ -17,13 +17,13 @@ python verify.py .tools
 
 ## Status and evidence
 
-Artefatto created; syntax verified; behavior verified.
+Artifact created; syntax verified; behavior verified.
 
-Prisma valida lo schema originale e genera la migrazione SQL con migrate diff. SQLite esegue il SQL e inserisce una riga omettendo text: il valore letto deve essere Hello, World!. Config e database sono locali temporanei. Non viene dichiarata una prova del Prisma Client.
+Prisma validates the original schema and generates the SQL migration with migrate diff. SQLite runs the SQL and inserts a row omitting text: the value read must be Hello, World!. Config and database are temporary local ones. No Prisma Client test is claimed.
 
 Expected result: Hello, World!.
 
-Log reale: [verification/toolchain.json](verification/toolchain.json) con comandi, versioni, exit code, stdout/stderr e SHA-256. Nessun accesso a servizi cloud o database remoti.
+Real log: [verification/toolchain.json](verification/toolchain.json) with commands, versions, exit code, stdout/stderr and SHA-256. No access to cloud services or remote databases.
 
 ## Primary sources
 

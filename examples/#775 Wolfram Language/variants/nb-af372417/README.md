@@ -4,7 +4,7 @@ Notebook Wolfram textual with cell Text and cell Input; not a renamed script.
 
 Provenience: original example written for the role of this suffix.
 
-Artefatto principale: `hello.nb`.
+Main artifact: `hello.nb`.
 
 Control provided, from the folder of the variant:
 

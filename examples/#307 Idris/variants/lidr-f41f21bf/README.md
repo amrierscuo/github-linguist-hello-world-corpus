@@ -1,10 +1,10 @@
 # 0307: Idris: `.lidr`
 
-Ruolo: Sorgente Idris literate in stile Bird: codice preceduto da >.
+Role: Literate Idris source in Bird style: code preceded by >.
 
 Origin: Original source written for the specific role of the variant, using the mentioned documentation.
 
-Required toolchain: Idris; scegliere/registrare una versione compatibile con .idr. The exact toolchain version for this variant was not verified in this batch.
+Required toolchain: Idris; choose/record a version compatible with .idr. The exact toolchain version for this variant was not verified in this batch.
 
 Proposed verification procedure, not performed, by the directory of the variant:
 

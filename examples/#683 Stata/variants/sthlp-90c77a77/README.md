@@ -1,10 +1,10 @@
 # 0683: Stata: `.sthlp`
 
-Documento di aiuto Stata SMCL.
+Stata SMCL help document.
 
 Provenience: original example written for the role of this suffix.
 
-Artefatto principale: `hello.sthlp`.
+Main artifact: `hello.sthlp`.
 
 Control provided, from the folder of the variant:
 

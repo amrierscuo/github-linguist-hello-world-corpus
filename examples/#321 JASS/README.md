@@ -29,14 +29,14 @@ pjass common.j Blizzard.j hello.j
 
 Expected result: accepted script; Hello, World! message visible in the test map.
 
-common.j e Blizzard.j appartengono alla toolchain del gioco e non vengono inventati o redistribuiti qui. La semantica richiede la mappa e il runtime Warcraft III.
+common.j and Blizzard.j belong to the game toolchain and are not invented or redistributed here. The semantics require the map and the Warcraft III runtime.
 
-Stato iniziale: creato; sintassi e semantica in attesa. Librerie JASS del gioco e runtime della mappa non disponibili.
+Initial status: created; syntax and semantics pending. Game JASS libraries and map runtime not available.
 
 Sources:
 
-- [pjass — compilatore originale](https://github.com/lep/pjass)
-- [GitHub Linguist — esempi JASS](https://github.com/github-linguist/linguist/tree/main/samples/JASS)
+- [pjass — original compiler](https://github.com/lep/pjass)
+- [GitHub Linguist — JASS examples](https://github.com/github-linguist/linguist/tree/main/samples/JASS)
 
 ## Extension coverage
 

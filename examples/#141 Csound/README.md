@@ -10,7 +10,7 @@ hello.orc contains the orchestra program; schedule.sco activates the tool. Greet
 
 ## Toolchain and reproduction
 
-Csound 6.18, pacchetto Ubuntu 6.18.1+dfsg-1ubuntu4 x86_64
+Csound 6.18, Ubuntu package 6.18.1+dfsg-1ubuntu4 x86_64
 
 Commands in the example folder with the toolchain available in PATH. Use a temporary copy: databases, objects, audio and other test outputs do not belong to the corpus.
 
@@ -20,7 +20,7 @@ csound -n -d -m0 hello.orc schedule.sco
 
 ## Expected result and status
 
-Messaggio Hello, World! seguito da newline; 0 errors in performance e exit 0.
+Message Hello, World! followed by newline; 0 errors in performance and exit 0.
 
 Artifact created: yes. syntax verified: yes. behavior verified: yes.
 

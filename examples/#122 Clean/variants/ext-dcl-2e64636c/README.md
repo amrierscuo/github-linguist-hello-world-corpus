@@ -1,6 +1,6 @@
 # 0122 Clean: variant `.dcl`
 
-Ruolo: Modulo di definizione Clean .dcl, con implementazione .icl e programma consumer.
+Role: Clean .dcl definition module, with .icl implementation and consumer program.
 
 Type: **adapted**. Starting model: examples/#122 Clean/Hello.icl; adattato/originale content for this suffix.
 
@@ -20,7 +20,7 @@ Expected result: Hello, World!
 
 ## Status
 
-Artefatto: **created**.
+Artifact: **created**.
 syntax: **not verified**. behavior: **not verified**.
 No positive flag is inherited from the main sample or another suffix.
 Checking only the bytes or metadata does not establish parsing or execution.

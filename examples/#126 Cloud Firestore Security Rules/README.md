@@ -13,7 +13,7 @@ Run `firebase emulators:exec --only firestore --project demo-corpus "node verify
 <details>
 <summary>Earlier instructions and evidence</summary>
 
-Voce canonica: `Cloud Firestore Security Rules`, tipo `data`, `language_id: 407996372`.
+Canonical entry `Cloud Firestore Security Rules`, type `data`, `language_id: 407996372`.
 
 Allow public reading of the greetings/hello document only and authenticated creation of the message= Hello, World! field only; deny other scriptures.
 
@@ -21,7 +21,7 @@ Allow public reading of the greetings/hello document only and authenticated crea
 
 Required native toolchain unavailable or not configured, unavailable version / not verified. Test environment: **Windows x64**.
 
-package.json fissa firebase 13.0.0, @firebase/rules-unit-testing 6.0.0 e firebase-tools 15.33.0. firebase.json configura Firestore su 127.0.0.1:8788. Eseguire in una copia di lavoro con Node compatibile e JDK richiesto dal Firebase Emulator Suite. Il project ID demo-corpus è locale; nessun account o deployment cloud è necessario.
+package.json pins firebase 13.0.0, @firebase/rules-unit-testing 6.0.0 and firebase-tools 15.33.0. firebase.json configures Firestore on 127.0.0.1:8788. Run in a working copy with a compatible Node and the JDK required by the Firebase Emulator Suite. The project ID demo-corpus is local; no cloud account or deployment is needed.
 
 Comando/procedura from the example directory, except the build directory explicitly indicated:
 
@@ -41,7 +41,7 @@ Remaining requirements:
 
 - Firebase Firestore rules emulator and unit test client are not installed/configured; no cloud deployment is needed.
 
-Log reale: [native.json](verification/native.json), con comandi, exit code, stdout/stderr,
+Actual log: [native.json](verification/native.json), with commands, exit codes, stdout/stderr,
 toolchain versions and SHA-256 values for the artifacts. The `path_normalization` property documents
 local route replacements. `<corpus>` identifies the relative files included in
 final corpus, which were first verified in the staging directory.

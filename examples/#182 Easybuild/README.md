@@ -38,7 +38,7 @@ Initial state: created; syntax and behavioral verification pending. native toolc
 Sources of linguaggio/formato and original implementations:
 
 - [EasyBuild — easyconfig](https://docs.easybuild.io/writing-easyconfig-files/)
-- [Bundle easyblock originale](https://github.com/easybuilders/easybuild-easyblocks/blob/develop/easybuild/easyblocks/generic/bundle.py)
+- [Original Bundle easyblock](https://github.com/easybuilders/easybuild-easyblocks/blob/develop/easybuild/easyblocks/generic/bundle.py)
 
 ## Extension coverage
 

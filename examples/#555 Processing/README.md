@@ -21,7 +21,7 @@ The Hello directory contains Hello.pde. setup declares a String variable, calls 
 
 ## Toolchain and reproduction
 
-Processing Java mode originale; versione da registrare
+Original Processing Java mode; version to be recorded
 
 Commands from the example folder; use tools installed in PATH and a temporary copy for build/output. The test dependencies are isolated in work.
 
@@ -31,13 +31,13 @@ processing-java --sketch=Hello --run
 
 ## Expected result and status
 
-Hello, World! seguito da newline; exit0.
+Hello, World! followed by a newline; exit0.
 
 Artifact created: yes. syntax verified: no. behavior verified: no.
 
 Documented source; no original parser/compiler/runtime performed for this item.
 
-Impedimenti: Processing/Java-mode preprocessor e host non preparati.
+Blockers: Processing/Java-mode preprocessor and host not prepared.
 
 ## Primary sources
 

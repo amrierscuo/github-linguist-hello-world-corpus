@@ -13,7 +13,7 @@ Run `aptos move test --package-dir . --named-addresses std=0x1`.
 <details>
 <summary>Earlier instructions and evidence</summary>
 
-Voce canonica `Move`, tipo `programming`, language_id `638334599`.
+Canonical entry `Move`, type `programming`, language_id `638334599`.
 
 Build a module in the original Move language and test the function that returns a string.
 
@@ -41,8 +41,8 @@ Remaining requirements:
 
 - Original Move compiler/test runner and matching stdlib are not configured.
 
-Log reale: [native.json](verification/native.json), con comandi, versioni, exit code,
-stdout/stderr and SHA-256 of artifacts. `path_normalization` describes the sun
+Actual log: [native.json](verification/native.json), with commands, versions, exit codes,
+stdout/stderr and SHA-256 of artifacts. `path_normalization` describes the
 local path substitutions; `<corpus>` identifies the final sources verified
 first in staging. Tool availability checks alone do not establish parsing or execution.
 Dependencies and build outputs stay in the working directory.

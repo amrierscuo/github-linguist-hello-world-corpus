@@ -1,10 +1,10 @@
 # 0711: TeX: `.cbx`
 
-Stile citazione biblatex con comando greetingcite.
+biblatex citation style with a greetingcite command.
 
 Provenience: original example written for the role of this suffix.
 
-Artefatto principale: `hello.cbx`.
+Main artifact: `hello.cbx`.
 
 Control provided, from the folder of the variant:
 

@@ -8,7 +8,7 @@ Includeable Fragment SQL which retains the original query.
 
 Origin: copy of the original `examples/#636 SQL/hello.sql` file.
 
-Artefatto principale: `hello.inc`.
+Main artifact: `hello.inc`.
 
 Control provided, from the folder of the variant:
 

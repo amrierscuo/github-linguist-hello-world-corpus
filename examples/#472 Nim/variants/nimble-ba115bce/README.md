@@ -1,6 +1,6 @@
 # 0472: Nim: `.nimble`
 
-Ruolo: Manifest Nimble in NimScript con metadata e task hello.
+Role: Nimble manifest in NimScript with metadata and hello task.
 
 Origin: Original source written for the specific role of the variant, using the mentioned documentation.
 

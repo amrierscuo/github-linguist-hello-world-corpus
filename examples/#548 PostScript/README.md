@@ -6,11 +6,11 @@ Canonical entry and order from reference/languages.yml. The source and fixtures 
 
 Play PostScript and print Hello, World! without opening a display.
 
-def lega greeting a una stringa; print usa lo stack e l’IO PostScript nativo. Il file è un programma PostScript, senza invocazioni shell.
+def binds greeting to a string; print uses the stack and native PostScript I/O. The file is a PostScript program, with no shell invocations.
 
 ## Toolchain and reproduction
 
-Ghostscript10.02.1 ufficiale Ubuntu
+Official Ubuntu Ghostscript10.02.1
 
 Commands from the example folder; use tools installed in PATH and a temporary copy for build/output. The test dependencies are isolated in work.
 
@@ -20,7 +20,7 @@ gs -q -dNODISPLAY -dBATCH -dNOPAUSE hello.ps
 
 ## Expected result and status
 
-Hello, World! seguito da newline; exit0.
+Hello, World! followed by a newline; exit0.
 
 Artifact created: yes. syntax verified: yes. behavior verified: yes.
 

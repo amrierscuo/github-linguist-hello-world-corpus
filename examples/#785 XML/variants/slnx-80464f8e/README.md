@@ -1,10 +1,10 @@
 # 0785: XML: `.slnx`
 
-Fixture Visual Studio solution XML con folder originale; nessun progetto esterno.
+Visual Studio solution XML fixture with original folder; no external project.
 
 Provenience: original example written for the role of this suffix.
 
-Artefatto principale: `hello.slnx`.
+Main artifact: `hello.slnx`.
 
 Control provided, from the folder of the variant:
 

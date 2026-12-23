@@ -32,7 +32,7 @@ Syntax and behavioral verification pending.
 
 
 Remaining requirements:
-- Turing compiler/runtime non predisposto.
+- Turing compiler/runtime not set up.
 
 ## Primary sources
 

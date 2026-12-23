@@ -1,10 +1,10 @@
 # 0619: RobotFramework: `.resource`
 
-Resource file Robot Framework con keyword riutilizzabile.
+Robot Framework resource file with a reusable keyword.
 
 Provenience: original example written for the role of this suffix.
 
-Artefatto principale: `hello.resource`.
+Main artifact: `hello.resource`.
 
 Control provided, from the folder of the variant:
 

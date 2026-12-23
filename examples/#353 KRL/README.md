@@ -1,12 +1,12 @@
 # #353 KRL
 
-Voce canonica `KRL`, tipo `programming`, language_id `186`.
+Canonical entry `KRL`, type `programming`, language_id `186`.
 
 The ruleset reacts to the `corpus:hello` event and sends a `greeting` directive with `message=Hello, World!`.
 
 ## Toolchain and reproduction
 
-Picolab Pico Engine core 1.6.4, pico-framework 0.8.1, krl-compiler e krl-parser 1.5.0, Node.js 22.20.0. La baseline Linguist identifica qui Kinetic Rule Language.
+Picolab Pico Engine core 1.6.4, pico-framework 0.8.1, krl-compiler and krl-parser 1.5.0, Node.js 22.20.0. The Linguist baseline identifies Kinetic Rule Language here.
 
 From the directory of the example, with dependencies in a dedicated folder external to the sources of the corpus:
 
@@ -20,7 +20,7 @@ Replace `/path/to` with your working directories outside the clone. The checker 
 
 ## Status and evidence
 
-Artefatto created, syntax verified, behavior verified su Windows x64.
+Artifact created, syntax verified, behavior verified on Windows x64.
 
 The test sends first `corpus:unrelated`, which does not generate directives, and then `corpus:hello`. The actual result contains only one `greeting` directive with `options.message` equal to `Hello, World!`. The ruleset is uninstalled and the database closed at the end.
 
@@ -28,9 +28,9 @@ Real log: [runtime.json](verification/runtime.json), with timestamp UTC, version
 
 ## Primary sources
 
-- [Picolab Pico Engine e componenti ufficiali](https://github.com/Picolab/pico-engine)
+- [Picolab Pico Engine and official components](https://github.com/Picolab/pico-engine)
 - [Picolab pico-framework](https://github.com/Picolab/pico-framework)
-- [Grammatica KRL](https://picolabs.atlassian.net/wiki/spaces/docs/pages/223117313/Grammar)
+- [KRL grammar](https://picolabs.atlassian.net/wiki/spaces/docs/pages/223117313/Grammar)
 
 ## Extension coverage
 

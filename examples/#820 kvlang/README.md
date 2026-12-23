@@ -12,11 +12,11 @@ pip install Kivy==2.3.1; xvfb-run -a python verify_render.py; aprire verificatio
 
 Expected result: Hello, World!
 
-**Sintassi e semantica verificate.** Builder.load_file creates the authentic Label and the Kivy loop event renders the 202x43 texture in the SDL2 window. Native screenshot and visual inspection confirm Hello, World!. The optional multitouch MTDev provider is not available; rendering and capture exceed the test with exit 0.
+**Syntax and semantics verified.** Builder.load_file creates the authentic Label and the Kivy loop event renders the 202x43 texture in the SDL2 window. Native screenshot and visual inspection confirm Hello, World!. The optional multitouch MTDev provider is not available; rendering and capture pass the test with exit 0.
 
-[Log della prova](verification/render.json). The previous syntactic test remains in [result.json](verification/result.json).
+[Test log](verification/render.json). The previous syntactic test remains in [result.json](verification/result.json).
 
-![Rendering del campione](verification/rendered.png)
+![Sample rendering](verification/rendered.png)
 
 ## Primary sources
 

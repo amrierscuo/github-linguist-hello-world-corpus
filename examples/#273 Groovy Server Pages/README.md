@@ -13,7 +13,7 @@ Run `java -cp <Grails GSP jars> groovy.ui.GroovyMain check.groovy`.
 <details>
 <summary>Earlier instructions and evidence</summary>
 
-Voce canonica `Groovy Server Pages`, tipo `programming`, language_id `143`.
+Canonical entry `Groovy Server Pages`, type `programming`, language_id `143`.
 
 Render a GSP text/plain page by interpolating the name model variable.
 
@@ -41,8 +41,8 @@ Remaining requirements:
 
 - Native Grails GSP engine and web application context are not configured.
 
-Log reale: [native.json](verification/native.json), con comandi, versioni, exit code,
-stdout/stderr and SHA-256 of artifacts. `path_normalization` describes the sun
+Actual log: [native.json](verification/native.json), with commands, versions, exit codes,
+stdout/stderr and SHA-256 of artifacts. `path_normalization` describes the
 local path substitutions; `<corpus>` identifies the final sources verified
 first in staging. Tool availability checks alone do not establish parsing or execution.
 Dependencies and build outputs stay in the working directory.

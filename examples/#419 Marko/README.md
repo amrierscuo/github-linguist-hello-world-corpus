@@ -20,8 +20,8 @@ Recorded status: syntax verified; behavior verified. Toolchain: Node.js 22.20.0 
 
 Sources:
 
-- [Marko — documentazione](https://markojs.com/docs/)
-- [Marko — compilatore](https://github.com/marko-js/marko)
+- [Marko — documentation](https://markojs.com/docs/)
+- [Marko — compiler](https://github.com/marko-js/marko)
 
 Install the dependencies in a separate directory:
 

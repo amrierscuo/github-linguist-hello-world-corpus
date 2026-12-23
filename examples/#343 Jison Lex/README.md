@@ -1,6 +1,6 @@
 # #343 Jison Lex
 
-Voce canonica `Jison Lex`, tipo `programming`, language_id `406395330`.
+Canonical entry `Jison Lex`, type `programming`, language_id `406395330`.
 
 Generate a Jison Lex scanner and check tokens and lexeme of greeting.
 
@@ -28,8 +28,8 @@ Remaining requirements:
 
 No residual requirement for the stated scope.
 
-Log reale: [native.json](verification/native.json), con comandi, versioni, exit code,
-stdout/stderr and SHA-256 of artifacts. `path_normalization` describes the sun
+Actual log: [native.json](verification/native.json), with commands, versions, exit codes,
+stdout/stderr and SHA-256 of artifacts. `path_normalization` describes the
 local path substitutions; `<corpus>` identifies the final sources verified
 first in staging. Tool availability checks alone do not establish parsing or execution.
 Dependencies and build outputs stay in the working directory.

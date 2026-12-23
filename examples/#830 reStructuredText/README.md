@@ -7,7 +7,7 @@ Latest extension checks:
 - `.rest.txt`: Docutils: original AST and HTML5 renderer preserve exact paragraph and inline emphasis. [Evidence](verification/native_20261104_followup_2e726573742e747874.json).
 - `.rst.txt`: Docutils: original AST and HTML5 renderer preserve exact paragraph and inline emphasis. [Evidence](verification/native_20261104_followup_2e7273742e747874.json).
 
-Analizzare e renderizzare reStructuredText in HTML con enfasi.
+Parse and render reStructuredText to HTML with emphasis.
 
 ## Toolchain
 

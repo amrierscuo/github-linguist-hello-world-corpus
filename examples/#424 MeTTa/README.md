@@ -35,7 +35,7 @@ Initial state: created; syntax and behavioral verification pending. Toolchain no
 
 Sources:
 
-- [Hyperon — implementazione MeTTa](https://github.com/trueagi-io/hyperon-experimental)
+- [Hyperon — MeTTa implementation](https://github.com/trueagi-io/hyperon-experimental)
 
 ## Extension coverage
 

@@ -15,7 +15,7 @@ Role: Variant with ruolo/formato distinct from the main source.
 
 Provenience: Only block documentation; no artifact with required extension was manufactured.
 
-Required toolchain: Ox Console/OxMetrics e oxstd. The exact toolchain version for this variant was not verified in this batch.
+Required toolchain: Ox Console/OxMetrics and oxstd. The exact toolchain version for this variant was not verified in this batch.
 
 Proposed verification procedure, not performed, by the directory of the variant:
 

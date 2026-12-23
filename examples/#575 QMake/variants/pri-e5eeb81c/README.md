@@ -8,7 +8,7 @@ Includes qmake with variable and message, consumed by a companion project.
 
 Provenience: original example written for the role of this suffix.
 
-Artefatto principale: `hello.pri`.
+Main artifact: `hello.pri`.
 
 Control provided, from the folder of the variant:
 

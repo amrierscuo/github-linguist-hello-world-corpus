@@ -4,7 +4,7 @@ Textual variation of the same format, with canon suffix .p6.
 
 Origin: copy of the original `examples/#598 Raku/hello.raku` file.
 
-Artefatto principale: `hello.p6`.
+Main artifact: `hello.p6`.
 
 Control provided, from the folder of the variant:
 

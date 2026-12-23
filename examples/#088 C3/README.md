@@ -1,6 +1,6 @@
 # #088 C3
 
-Stampare esattamente Hello, World! seguito da newline con std::io in C3.
+Print exactly Hello, World! followed by newline with std::io in C3.
 
 ## Toolchain
 

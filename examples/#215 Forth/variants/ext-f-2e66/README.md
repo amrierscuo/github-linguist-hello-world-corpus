@@ -6,7 +6,7 @@
 
 Role: Textual Source Forth; .f / .for / .fs in this folder are not Fortran or F# sources.
 
-Tipo variante: **alias**. Copia byte-identica di examples/#215 Forth/hello.fth
+Variant type: **alias**. Byte-identical copy of examples/#215 Forth/hello.fth
 
 Byte-identical copy of the stated model: byte equality is not equivalent to a new toolchain test on the new suffix.
 
@@ -23,7 +23,7 @@ gforth hello.f
 Exit 0; exact greeting followed by newline.
 
 ## Earlier status and evidence
-Artefatto: **created**.
+Artifact: **created**.
 syntax: **not verified**. behavior: **not verified**.
 No positive flag is inherited from the main sample or another suffix.
 Checking only the bytes or metadata does not establish parsing or execution.

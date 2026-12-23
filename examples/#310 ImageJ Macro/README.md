@@ -21,7 +21,7 @@ syntax and behavior verified.
 The macro uses print, without GUI operations or images. ImageJVersion.java consults the real runtime to record ij.IJ.getVersion (); it does not implement the macro interpreter.
 
 Actual verification of 2026-10-08T12:29:58.567762+00:00 on Windows x64: [log](verification/result.json).
-The log retains SHA-256 of sorgenti/checker, versioni/comandi real, exit codes, stdout/stderr and test limits.
+The log keeps the SHA-256 of sources and checker, the actual versions and commands, exit codes, stdout/stderr and test limits.
 
 ## Primary sources
 

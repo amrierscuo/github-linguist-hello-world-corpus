@@ -4,7 +4,7 @@ Signature Standard ML; not implementation.
 
 Provenience: original example written for the role of this suffix.
 
-Artefatto principale: `hello.sig`.
+Main artifact: `hello.sig`.
 
 Control provided, from the folder of the variant:
 

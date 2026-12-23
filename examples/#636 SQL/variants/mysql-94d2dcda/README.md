@@ -4,7 +4,7 @@ Query MySQL; the CONCAT function requires the appropriate dialect.
 
 Provenience: original example written for the role of this suffix.
 
-Artefatto principale: `hello.mysql`.
+Main artifact: `hello.mysql`.
 
 Control provided, from the folder of the variant:
 

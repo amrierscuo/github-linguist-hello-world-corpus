@@ -40,7 +40,7 @@ Syntax and behavioral verification pending.
 Original indexed variables have bounds [ ASCII, ASCII + 1 ]; the minimizing objective must choose the lower codes.
 
 Remaining requirements:
-- Zimpl compiler unavailable nei pacchetti isolati; parsing/generazione LP e soluzione pending.
+- Zimpl compiler unavailable in the isolated packages; LP parsing/generation and solution pending.
 
 ## Primary sources
 

@@ -10,7 +10,7 @@ The native Previewer from the same SDK ran the page and produced a native 720×1
 
 syntax and behavior of the page are **verified**. This test concerns the compilation and rendering of the page; it does not certify HAP packaging, signature, installation on device or a complete project.
 
-[Ricevuta e comandi](verification/native_20261009.json), [immagine originale del Previewer](verification/native-frame.jpg), [log nativo](verification/previewer.log).
+[Receipt and commands](verification/native_20261009.json), [original Previewer image](verification/native-frame.jpg), [native log](verification/previewer.log).
 
 ## Reproduce from the terminal
 
@@ -27,10 +27,10 @@ The second uses named Windows pipe and WebSocket only local, acquires the origin
 
 ## Primary sources
 
-- [Release e checksum del SDK](https://github.com/openharmony/docs/blob/master/en/release-notes/OpenHarmony-v5.0.0-release.md)
-- [SDK originale](https://repo.huaweicloud.com/openharmony/os/5.0.0-Release/ohos-sdk-windows_linux-public.tar.gz)
-- [Compilatore ArkUI ufficiale](https://github.com/openharmony/developtools_ace_ets2bundle/tree/OpenHarmony-5.0.0-Release)
-- [Previewer ufficiale](https://github.com/openharmony/ide_previewer/tree/OpenHarmony-5.0.0-Release)
+- [SDK release and checksum](https://github.com/openharmony/docs/blob/master/en/release-notes/OpenHarmony-v5.0.0-release.md)
+- [Original SDK](https://repo.huaweicloud.com/openharmony/os/5.0.0-Release/ohos-sdk-windows_linux-public.tar.gz)
+- [Official ArkUI compiler](https://github.com/openharmony/developtools_ace_ets2bundle/tree/OpenHarmony-5.0.0-Release)
+- [Official Previewer](https://github.com/openharmony/ide_previewer/tree/OpenHarmony-5.0.0-Release)
 
 ## GitHub Languages
 

@@ -4,7 +4,7 @@ VSIX manifest fixtures with only metadata; no binary extension pubblicata/instal
 
 Provenience: original example written for the role of this suffix.
 
-Artefatto principale: `hello.vsixmanifest`.
+Main artifact: `hello.vsixmanifest`.
 
 Control provided, from the folder of the variant:
 

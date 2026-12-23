@@ -10,7 +10,7 @@ The HXML file is the main artifact: classpath tax, main class and backend --inte
 
 ## Toolchain and reproduction
 
-Haxe4.3.3, pacchetto Ubuntu4.3.3-1build2
+Haxe4.3.3, Ubuntu package4.3.3-1build2
 
 Commands in the example folder with the tools available in PATH. Use a temporary copy for build and output; test dependencies are isolated in work.
 
@@ -20,7 +20,7 @@ haxe hello.hxml
 
 ## Expected result and status
 
-stdout esattamente Hello, World! seguito da newline; exit 0.
+stdout is exactly Hello, World! followed by a newline; exit 0.
 
 Artifact created: yes. syntax verified: yes. behavior verified: yes.
 

@@ -15,11 +15,11 @@ Read a STON map in Smalltalk.
 
 ## Toolchain
 
-STON originale su Pharo/Squeak
+Original STON on Pharo/Squeak
 
 ## Procedure
 
-STON fromString: (FileSystem workingDirectory / 'hello.ston') contents; leggere la chiave greeting.
+STON fromString: (FileSystem workingDirectory / 'hello.ston') contents; read the greeting key.
 
 ## Expected result
 
@@ -32,7 +32,7 @@ Syntax and behavioral verification pending.
 
 
 Remaining requirements:
-- VM Smalltalk e libreria STON non predisposte.
+- Smalltalk VM and STON library not set up.
 
 ## Primary sources
 

@@ -4,7 +4,7 @@ Script R of the Processing/QGIS provider with output statement.
 
 Provenience: original example written for the role of this suffix.
 
-Artefatto principale: `hello.rsx`.
+Main artifact: `hello.rsx`.
 
 Control provided, from the folder of the variant:
 

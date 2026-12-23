@@ -19,7 +19,7 @@ Canonical entry and order from reference/languages.yml. The source and fixtures 
 
 ## Goal
 
-Eseguire Roc e stampare Hello, World!.
+Run Roc and print Hello, World!.
 
 main! uses the syntax of the new compiler described in the official tutorial. The alpha4-rolling release obtained contains the historical compiler, which requires a header and does not verify this source.
 
@@ -35,7 +35,7 @@ roc hello.roc
 
 ## Expected result and status
 
-Hello, World! su stdout.
+Hello, World! on stdout.
 
 Artifact created: yes. syntax verified: no. behavior verified: no.
 

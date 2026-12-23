@@ -21,7 +21,7 @@ X10 program with main(Rail[String]) and x10.io.Console; the ordinary Java toolch
 
 ## Toolchain and reproduction
 
-Compilatore/runtime X10, versione da registrare
+X10 compiler/runtime, version to be recorded
 
 Commands from the example folder; use tools installed in PATH and a temporary copy for build/output. The test dependencies are isolated in work.
 
@@ -31,7 +31,7 @@ x10c Hello.x10; x10 Hello
 
 ## Expected result and status
 
-Hello, World! su stdout.
+Hello, World! on stdout.
 
 Artifact created: yes. syntax verified: no. behavior verified: no.
 

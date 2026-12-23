@@ -15,13 +15,13 @@ Canonical entry and order from reference/languages.yml. The source and fixtures 
 
 ## Goal
 
-Interpretare Nu e stampare Hello, World!.
+Interpret Nu and print Hello, World!.
 
 The puts form is the builtin of the Nu language. The .nu file is kept distinct from Nushell, which shares the extension.
 
 ## Toolchain and reproduction
 
-Nu/nush originale con runtime Objective-C/Foundation; versione da registrare
+Original Nu/nush with Objective-C/Foundation runtime; version to be recorded
 
 Commands from the example folder; use tools installed in PATH and a temporary copy for build/output. The test dependencies are isolated in work.
 
@@ -31,13 +31,13 @@ nush hello.nu
 
 ## Expected result and status
 
-Hello, World! seguito da newline; exit0.
+Hello, World! followed by a newline; exit0.
 
 Artifact created: yes. syntax verified: no. behavior verified: no.
 
 Documented source; no original parser/compiler/runtime performed for this item.
 
-Impedimenti: Nu/Objective-C Foundation non preparati; runtime pendente.
+Blockers: Nu/Objective-C Foundation not set up; runtime pending.
 
 ## Primary sources
 

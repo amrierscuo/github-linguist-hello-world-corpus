@@ -4,7 +4,7 @@ Valve Map Format with original worldspawn and metadata message; not generic rena
 
 Provenience: original example written for the role of this suffix.
 
-Artefatto principale: `hello.vmf`.
+Main artifact: `hello.vmf`.
 
 Control provided, from the folder of the variant:
 

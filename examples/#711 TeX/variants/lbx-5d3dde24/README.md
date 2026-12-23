@@ -4,7 +4,7 @@ Localization biblatex redefines a note string without inventing keys.
 
 Provenience: original example written for the role of this suffix.
 
-Artefatto principale: `hello.lbx`.
+Main artifact: `hello.lbx`.
 
 Control provided, from the folder of the variant:
 

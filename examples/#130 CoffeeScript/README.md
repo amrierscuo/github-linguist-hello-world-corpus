@@ -6,7 +6,7 @@ Latest extension checks:
 - `._coffee`: Unchanged suffix variant; main example status unchanged. [Evidence](verification/native_20261104_followup_2e5f636f66666565.json).
 - `.cake`: Original .cake copied byte-identically as Cakefile. Official Cake task executed; main example unchanged. [Evidence](verification/native_20261104_followup_2e63616b65.json).
 
-Voce canonica: `CoffeeScript`, tipo `programming`, `language_id: 63`.
+Canonical entry `CoffeeScript`, type `programming`, `language_id: 63`.
 
 Interpolate the recipient in a CoffeeScript string, fill in JavaScript and print the greeting with Node.
 
@@ -34,7 +34,7 @@ Remaining requirements:
 
 No residual requirement for the stated scope.
 
-Log reale: [native.json](verification/native.json), con comandi, exit code, stdout/stderr,
+Actual log: [native.json](verification/native.json), with commands, exit codes, stdout/stderr,
 toolchain versions and SHA-256 values for the artifacts. The `path_normalization` property documents
 local route replacements. `<corpus>` identifies the relative files included in
 final corpus, which were first verified in the staging directory.

@@ -4,7 +4,7 @@ URDF original descriptor robot without mesh/giunti/hardware.x
 
 Provenience: original example written for the role of this suffix.
 
-Artefatto principale: `hello.urdf`.
+Main artifact: `hello.urdf`.
 
 Control provided, from the folder of the variant:
 

@@ -8,7 +8,7 @@ Document Fourth with cell R, distinct from the frontend RMarkdown.
 
 Provenience: original example written for the role of this suffix.
 
-Artefatto principale: `hello.qmd`.
+Main artifact: `hello.qmd`.
 
 Control provided, from the folder of the variant:
 

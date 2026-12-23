@@ -32,7 +32,7 @@ Syntax and behavioral verification pending.
 
 
 Remaining requirements:
-- Zephir/PHP extension compiler/runtime non predisposti.
+- Zephir/PHP extension compiler/runtime not set up.
 
 ## Primary sources
 

@@ -13,7 +13,7 @@ Run `parrot hello.pir`.
 <details>
 <summary>Earlier instructions and evidence</summary>
 
-Voce canonica `Parrot Internal Representation`, tipo `programming`, language_id `280`.
+Canonical entry `Parrot Internal Representation`, type `programming`, language_id `280`.
 
 Perform a main PIR with local binding and concatenation via print/say.
 
@@ -35,14 +35,14 @@ Expected result: The conformed result contains Hello, World!, according to the f
 
 Artifact **created**; syntax verification **pending**; behavioral verification **pending**.
 
-La subroutine:main è originale; interpreter unavailable. PIR usa dichiarazioni e astrazioni proprie rispetto a PASM.
+The :main subroutine is original; interpreter unavailable. PIR uses its own declarations and abstractions compared with PASM.
 
 Remaining requirements:
 
 - Required parrot compiler/interpreter and matching host libraries are not configured.
 
-Log reale: [native.json](verification/native.json), con comandi, versioni, exit code,
-stdout/stderr and SHA-256 of artifacts. `path_normalization` describes the sun
+Actual log: [native.json](verification/native.json), with commands, versions, exit codes,
+stdout/stderr and SHA-256 of artifacts. `path_normalization` describes the
 local path substitutions; `<corpus>` identifies the final sources verified
 first in staging. Tool availability checks alone do not establish parsing or execution.
 Dependencies and build outputs stay in the working directory.

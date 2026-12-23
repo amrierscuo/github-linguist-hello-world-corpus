@@ -2,7 +2,7 @@
 
 Role: Apache configuration: the suffix varies, the directives and the standalone profile of the model remain identical.
 
-Tipo variante: **alias**. Copia byte-identica di examples/#033 ApacheConf/httpd.conf
+Variant type: **alias**. Byte-identical copy of examples/#033 ApacheConf/httpd.conf
 
 Byte-identical copy of the stated model: byte equality is not equivalent to a new toolchain test on the new suffix.
 
@@ -20,7 +20,7 @@ Expected result: Syntax OK and exit 0; HTTP successful request with body exactly
 
 ## Status
 
-Artefatto: **created**.
+Artifact: **created**.
 syntax: **not verified**. behavior: **not verified**.
 No positive flag is inherited from the main sample or another suffix.
 Checking only the bytes or metadata does not establish parsing or execution.

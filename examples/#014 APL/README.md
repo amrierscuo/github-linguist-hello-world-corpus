@@ -33,18 +33,18 @@ the build carried out with OpenJDK 21 has succeeded.
 ## Result of the earlier dzaima/APL run
 
 syntax and behavior checked on Windows (unofficial reference run, not counted) through the compiled interpreter
-The control has observed code 0, stderr vacuum and stdout
+The check observed code 0, empty stderr and stdout
 exactly `b'Hello, World!\r\n'` on Windows. The checker accepts only one
-terminatore LF oppure CRLF. `verify.py` avvia Java e
-compare stdout; do not interpret APL. See `verification.log`.
+LF or CRLF terminator. `verify.py` starts Java and
+compares stdout; it does not interpret APL. See `verification.log`.
 The interpreter's code and JAR are excluded from the corpus.
 
 ## Primary sources
 
 - [GNU APL](https://www.gnu.org/software/apl/)
-- [dzaima/APL: repository dell'autore](https://github.com/dzaima/APL)
-- [dzaima/APL: build al commit verificato](https://github.com/dzaima/APL/blob/5eb0a4205e27afa6122096a25008474eec562dc0/build)
-- [dzaima/APL: invocazione -f e lettura UTF-8](https://github.com/dzaima/APL/blob/5eb0a4205e27afa6122096a25008474eec562dc0/src/APL/Main.java)
+- [dzaima/APL: author's repository](https://github.com/dzaima/APL)
+- [dzaima/APL: build at the verified commit](https://github.com/dzaima/APL/blob/5eb0a4205e27afa6122096a25008474eec562dc0/build)
+- [dzaima/APL: -f invocation and UTF-8 reading](https://github.com/dzaima/APL/blob/5eb0a4205e27afa6122096a25008474eec562dc0/src/APL/Main.java)
 
 ## Extension coverage
 

@@ -1,6 +1,6 @@
 # 0324: JSON: `.4DProject`
 
-Ruolo: Descriptor di progetto 4D con commento riconosciuto; nessuna base dati binaria.
+Role: 4D project descriptor with a recognized comment; no binary database.
 
 Origin: Original source written for the specific role of the variant, using the mentioned documentation.
 
@@ -36,4 +36,4 @@ Parsing JSON/JSON Lines real of the canonical grammar alone; no progetto/configu
 
 Log: `verification/native.json`. The proposed procedures above that were not run are distinct from the commands recorded in the log.
 
-Tool/versione osservata: 3.13.9
+Tool/version observed: 3.13.9

@@ -4,7 +4,7 @@ Textual variation of the same format, with canon suffix .yacc.
 
 Origin: copy of the original `examples/#800 Yacc/hello.y` file.
 
-Artefatto principale: `hello.yacc`.
+Main artifact: `hello.yacc`.
 
 Control provided, from the folder of the variant:
 

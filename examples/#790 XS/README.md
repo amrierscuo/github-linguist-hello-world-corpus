@@ -10,7 +10,7 @@ xsubpp really interprets Greeting.xs; GCC generates a shared library then import
 
 ## Toolchain and reproduction
 
-Perl5.38.2/xsubpp/ExtUtils::MakeMaker originali, GCC e header libperl-dev isolati
+Original Perl5.38.2/xsubpp/ExtUtils::MakeMaker, isolated GCC and libperl-dev headers
 
 Commands from the example folder; use tools installed in PATH and a temporary copy for build/output. The test dependencies are isolated in work.
 
@@ -20,7 +20,7 @@ perl Makefile.PL; make; perl verify.pl
 
 ## Expected result and status
 
-Corpus::Greeting::greeting() restituisce Hello, World!.
+Corpus::Greeting::greeting() returns Hello, World!.
 
 Artifact created: yes. syntax verified: yes. behavior verified: yes.
 

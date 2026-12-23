@@ -21,12 +21,12 @@ The compilation command ends with exit code 0. The native track returns exactly 
 
 syntax and behavior verified. The only presence of `.v` file does not determine this state: the V compiler has accepted the registered bytes and the track has been executed.
 
-[Log nativo](verification/native.json) con comandi effettivi, timestamp UTC, versioni, stdout/stderr e SHA256 di sorgente, toolchain e prodotto compilato. I percorsi personali sono sostituiti da `<corpus>`, `<work>` e `<workspace>`; i byte del sorgente rimangono invariati.
+[Native log](verification/native.json) with actual commands, UTC timestamps, versions, stdout/stderr and SHA256 of source, toolchain and compiled product. Personal paths are replaced by `<corpus>`, `<work>` and `<workspace>`; the source bytes remain unchanged.
 
 ## Primary sources
 
-- [Documentazione V](https://docs.vlang.io/)
-- [Release ufficiale V 0.5.2](https://github.com/vlang/v/releases/tag/0.5.2)
+- [V documentation](https://docs.vlang.io/)
+- [Official V 0.5.2 release](https://github.com/vlang/v/releases/tag/0.5.2)
 
 ## Extension coverage
 

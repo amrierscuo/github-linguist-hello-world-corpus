@@ -4,7 +4,7 @@ VHDL instance template to be inserted in the storage system; not autonomous VHDL
 
 Provenience: original example written for the role of this suffix.
 
-Artefatto principale: `hello.vhi`.
+Main artifact: `hello.vhi`.
 
 Control provided, from the folder of the variant:
 

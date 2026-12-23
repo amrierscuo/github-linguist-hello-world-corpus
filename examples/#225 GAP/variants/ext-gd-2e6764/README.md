@@ -1,6 +1,6 @@
 # 0225 GAP: variant `.gd`
 
-Ruolo: Dichiarazione globale GAP gd, con implementazione gi e consumer.
+Role: GAP global declaration gd, with gi implementation and consumer.
 
 Type: **adapted**. Starting model: examples/#225 GAP/hello.g; adattato/originale content for this suffix.
 
@@ -20,7 +20,7 @@ Expected result: Hello, World!
 
 ## Status
 
-Artefatto: **created**.
+Artifact: **created**.
 syntax: **not verified**. behavior: **not verified**.
 No positive flag is inherited from the main sample or another suffix.
 Checking only the bytes or metadata does not establish parsing or execution.

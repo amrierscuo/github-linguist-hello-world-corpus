@@ -4,13 +4,13 @@ Canonical entry and order from reference/languages.yml. The source and fixtures 
 
 ## Goal
 
-Interpretare newLISP e stampare Hello, World!.
+Interpret newLISP and print Hello, World!.
 
 set alloy audience; string builds greeting, println realizes the IO and exit0 ends the program.
 
 ## Toolchain and reproduction
 
-newLISP10.7.5 Linux ufficiale Ubuntu
+newLISP10.7.5 official Linux Ubuntu
 
 Commands from the example folder; use tools installed in PATH and a temporary copy for build/output. The test dependencies are isolated in work.
 
@@ -20,7 +20,7 @@ newlisp hello.nl
 
 ## Expected result and status
 
-Hello, World! seguito da newline; exit0.
+Hello, World! followed by a newline; exit0.
 
 Artifact created: yes. syntax verified: yes. behavior verified: yes.
 

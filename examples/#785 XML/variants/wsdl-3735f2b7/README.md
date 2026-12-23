@@ -4,7 +4,7 @@ Description WSDL1.1 original without binding/endpoint remote.
 
 Provenience: original example written for the role of this suffix.
 
-Artefatto principale: `hello.wsdl`.
+Main artifact: `hello.wsdl`.
 
 Control provided, from the folder of the variant:
 

@@ -2,7 +2,7 @@
 
 Role: Textual Alias of the same format and of the same programma/dataset of the original model.
 
-Tipo variante: **alias**. Copia byte-identica di examples/#016 ASN.1/hello.asn
+Variant type: **alias**. Byte-identical copy of examples/#016 ASN.1/hello.asn
 
 Byte-identical copy of the stated model: byte equality is not equivalent to a new toolchain test on the new suffix.
 
@@ -20,7 +20,7 @@ Expected result: DER 0c0b48656c6c6f20576f726c64; decoded value Hello World; PASS
 
 ## Status
 
-Artefatto: **created**.
+Artifact: **created**.
 syntax: **not verified**. behavior: **not verified**.
 No positive flag is inherited from the main sample or another suffix.
 Checking only the bytes or metadata does not establish parsing or execution.

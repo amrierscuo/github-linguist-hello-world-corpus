@@ -15,7 +15,7 @@ The official Minigrace compiler parsed and compiled the unchanged Grace source w
 <details>
 <summary>Original instructions and earlier status</summary>
 
-Voce canonica `Grace`, tipo `programming`, language_id `135`.
+Canonical entry `Grace`, type `programming`, language_id `135`.
 
 Interpolate an unchangeable binding in Grace and print the result with the standard dialect.
 
@@ -43,8 +43,8 @@ Remaining requirements:
 
 - Minigrace compiler and standard dialect modules are not configured.
 
-Log reale: [native.json](verification/native.json), con comandi, versioni, exit code,
-stdout/stderr and SHA-256 of artifacts. `path_normalization` describes the sun
+Actual log: [native.json](verification/native.json), with commands, versions, exit codes,
+stdout/stderr and SHA-256 of artifacts. `path_normalization` describes the
 local path substitutions; `<corpus>` identifies the final sources verified
 first in staging. Tool availability checks alone do not establish parsing or execution.
 Dependencies and build outputs stay in the working directory.

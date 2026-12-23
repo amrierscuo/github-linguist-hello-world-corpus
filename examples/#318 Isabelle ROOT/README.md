@@ -15,7 +15,7 @@ Define a Isabelle ROOT session that compiles the original greeting theory.
 
 ## Toolchain
 
-Isabelle/HOL; versione da registrare
+Isabelle/HOL; version to be recorded
 
 ## Commands and procedure
 
@@ -32,7 +32,7 @@ Syntax and behavioral verification pending.
 ROOT is the canonical file of the session. Hello.thy is included as a consumer to make the build result verifiable; it does not declare the format verification by a parser made here.
 
 Remaining requirements:
-- Isabelle session build unavailable; ROOT e consumer restano pending.
+- Isabelle session build unavailable; ROOT and consumer remain pending.
 
 ## Primary sources
 

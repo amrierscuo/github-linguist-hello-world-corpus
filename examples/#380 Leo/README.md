@@ -23,7 +23,7 @@ The Leo circuits return typic data instead of printing text: the transition expo
 
 ## Toolchain and reproduction
 
-Leo/Aleo originale; versione da registrare
+Original Leo/Aleo; version to be recorded
 
 Commands in the example folder with the tools available in PATH. Use a temporary copy for build and output; test dependencies are isolated in work.
 
@@ -43,7 +43,7 @@ Artifact created: yes. syntax verified: no. behavior verified: no.
 
 Documented source; no native parser/compilatore/runtime performed for this item.
 
-Impedimenti: Compiler/runtime Leo non preparati; build e valutazione locale pendenti.
+Blockers: Leo compiler/runtime not set up; local build and evaluation pending.
 
 ## Primary sources
 

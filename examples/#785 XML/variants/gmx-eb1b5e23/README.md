@@ -1,10 +1,10 @@
 # 0785: XML: `.gmx`
 
-Fixtures of XML language for .gmx suffix associated with GameMaker resource/project. The payload is XML original well formed; NON represents the proprietary scheme or an export that can be imported from that application.
+Fixtures of XML language for .gmx suffix associated with GameMaker resource/project. The payload is original well-formed XML; it does NOT represent the proprietary scheme or an export that can be imported from that application.
 
 Provenience: original example written for the role of this suffix.
 
-Artefatto principale: `hello.gmx`.
+Main artifact: `hello.gmx`.
 
 Control provided, from the folder of the variant:
 

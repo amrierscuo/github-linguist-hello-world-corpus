@@ -1,10 +1,10 @@
 # 0711: TeX: `.bbx`
 
-Stile bibliografia biblatex con driver misc originale.
+biblatex bibliography style with the original misc driver.
 
 Provenience: original example written for the role of this suffix.
 
-Artefatto principale: `hello.bbx`.
+Main artifact: `hello.bbx`.
 
 Control provided, from the folder of the variant:
 

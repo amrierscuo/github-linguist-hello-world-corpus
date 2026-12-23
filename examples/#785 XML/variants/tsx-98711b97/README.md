@@ -4,7 +4,7 @@ Fixture Tiled external tileset XML with original property; no immagine/font inve
 
 Provenience: original example written for the role of this suffix.
 
-Artefatto principale: `hello.tsx`.
+Main artifact: `hello.tsx`.
 
 Control provided, from the folder of the variant:
 

@@ -1,10 +1,10 @@
 # 0785: XML: `.dll.config`
 
-Config .NET di libreria/app con appSettings; nessun assembly fittizio.
+.NET library/app config with appSettings; no fake assembly.
 
 Provenience: original example written for the role of this suffix.
 
-Artefatto principale: `hello.dll.config`.
+Main artifact: `hello.dll.config`.
 
 Control provided, from the folder of the variant:
 

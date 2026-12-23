@@ -10,7 +10,7 @@ The Sass compiler evaluates interpolation in the string; the test involves the C
 
 ## Toolchain and reproduction
 
-Dart Sass1.105.1 originale, Node22.20.0
+Original Dart Sass1.105.1, Node22.20.0
 
 Commands from the example folder; use tools installed in PATH and a temporary copy for build/output. The test dependencies are isolated in work.
 

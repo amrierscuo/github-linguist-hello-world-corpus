@@ -31,9 +31,9 @@ performed on the 1C:Enterprise commercial platform or on its application API.
 
 ## Primary sources
 
-- [Progetto OneScript: linguaggio e `Сообщить`](https://www.oscript.io/).
-- [Tutorial ufficiale: esecuzione con `oscript file.os`](https://www.oscript.io/learn/tutorial-info).
-- [Release ufficiale e archivio portabile 2.2.0](https://github.com/EvilBeaver/OneScript/releases/tag/v2.2.0).
+- [OneScript project: language and `Сообщить`](https://www.oscript.io/).
+- [Official tutorial: execution with `oscript file.os`](https://www.oscript.io/learn/tutorial-info).
+- [Official release and portable archive 2.2.0](https://github.com/EvilBeaver/OneScript/releases/tag/v2.2.0).
 
 ## Extension coverage
 

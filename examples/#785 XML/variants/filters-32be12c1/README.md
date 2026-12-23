@@ -4,7 +4,7 @@ Visual Studio filter with original GUID assigned by the corpus.
 
 Provenience: original example written for the role of this suffix.
 
-Artefatto principale: `hello.filters`.
+Main artifact: `hello.filters`.
 
 Control provided, from the folder of the variant:
 

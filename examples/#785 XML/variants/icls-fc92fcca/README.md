@@ -1,10 +1,10 @@
 # 0785: XML: `.icls`
 
-Fixture IntelliJ color scheme con nome originale.
+IntelliJ color scheme fixture with original name.
 
 Provenience: original example written for the role of this suffix.
 
-Artefatto principale: `hello.icls`.
+Main artifact: `hello.icls`.
 
 Control provided, from the folder of the variant:
 

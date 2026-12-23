@@ -21,7 +21,7 @@ The fixture loads the autoloader and bootstrap/app.php, starts the console kerne
 
 ## Toolchain and reproduction
 
-Laravel 12.x con PHP compatibile e applicazione configurata; versione effettiva da registrare
+Laravel 12.x with compatible PHP and a configured application; actual version to be recorded
 
 Command from the example folder, with the toolchain indicated available in the PATH. Run the build in a temporary copy to keep the generated files out of the corpus.
 
@@ -31,7 +31,7 @@ Copiare hello.blade.php e verify.php nella root di un’app Laravel configurata,
 
 ## Expected result and status
 
-stdout esatto <p>Hello, World!</p> seguito da newline; exit 0.
+exact stdout <p>Hello, World!</p> followed by newline; exit 0.
 
 Artifact created: yes. syntax verified: no. behavior verified: no.
 

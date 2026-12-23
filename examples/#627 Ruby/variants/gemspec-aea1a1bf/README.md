@@ -4,7 +4,7 @@ Gemspec for original gems; not published.
 
 Provenience: original example written for the role of this suffix.
 
-Artefatto principale: `hello.gemspec`.
+Main artifact: `hello.gemspec`.
 
 Control provided, from the folder of the variant:
 

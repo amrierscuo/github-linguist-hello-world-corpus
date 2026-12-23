@@ -20,7 +20,7 @@ python verify.py
 
 ## Expected result and status
 
-Albero start con token Hello e World; exit0.
+start tree with tokens Hello and World; exit0.
 
 Artifact created: yes. syntax verified: yes. behavior verified: yes.
 

@@ -1,10 +1,10 @@
 # 0670: Smalltalk: `.cs`
 
-Smalltalk changeset/fileout in stile Squeak, distinto da C# e dallo script gst.
+Smalltalk changeset/fileout in Squeak style, distinct from C# and from the gst script.
 
 Provenience: original example written for the role of this suffix.
 
-Artefatto principale: `hello.cs`.
+Main artifact: `hello.cs`.
 
 Control provided, from the folder of the variant:
 

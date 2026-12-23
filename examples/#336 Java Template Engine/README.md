@@ -20,8 +20,8 @@ Recorded status: syntax verified; behavior verified. Toolchain: OpenJDK 21.0.12 
 
 Sources:
 
-- [JTE — sintassi](https://jte.gg/syntax/)
-- [JTE — implementazione](https://github.com/casid/jte)
+- [JTE — syntax](https://jte.gg/syntax/)
+- [JTE — implementation](https://github.com/casid/jte)
 
 Classpath required: `jte-3.1.16.jar`, `jte-runtime-3.1.16.jar`, `jte-extension-api-3.1.16.jar`. The original JAR are available from [Maven Central](https://repo.maven.apache.org/maven2/). Set the command classpath variable; `;` separator on Windows, `:` on Unix.
 

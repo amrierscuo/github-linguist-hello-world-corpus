@@ -4,7 +4,7 @@ Manifest Zig Object Notation of local package without invented dipendenze/hash.
 
 Provenience: original example written for the role of this suffix.
 
-Artefatto principale: `build.zig.zon`.
+Main artifact: `build.zig.zon`.
 
 Control provided, from the folder of the variant:
 
@@ -19,7 +19,7 @@ Expected result: accepted poster and original program produces Hello, World!.
 
 Status: created; syntax verified; behavior verified.
 
-Toolchain osservata: Zig 0.15.2.
+Observed toolchain: Zig 0.15.2.
 
 Real ambition: Manifest ZON original with fingerprint assigned by zig init; zig build accepts the local package and the program produces Hello, World! on stderr.
 

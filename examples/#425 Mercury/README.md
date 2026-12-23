@@ -32,7 +32,7 @@ Initial state: created; syntax and behavioral verification pending. Toolchain no
 
 Sources:
 
-- [Mercury — programma hello](https://www.mercurylang.org/information/doc-latest/mercury_user_guide/Hello-world.html)
+- [Mercury — hello program](https://www.mercurylang.org/information/doc-latest/mercury_user_guide/Hello-world.html)
 
 ## Extension coverage
 

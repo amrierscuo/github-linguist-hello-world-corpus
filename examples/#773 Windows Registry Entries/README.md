@@ -17,9 +17,9 @@ Run `reged -C -I registry.hive HKEY_CURRENT_USER hello.reg; reged -x registry.hi
 <details>
 <summary>Earlier instructions and evidence</summary>
 
-Voce canonica `Windows Registry Entries`, tipo `data`, language_id `969674868`.
+Canonical entry `Windows Registry Entries`, type `data`, language_id `969674868`.
 
-File di importazione Windows Registry originale, con valore Message = `Hello, World!` sotto HKCU\Software\CorpusGreeting.
+Original Windows Registry import file, with value Message = `Hello, World!` under HKCU\Software\CorpusGreeting.
 
 ## Toolchain and reproduction
 
@@ -45,8 +45,8 @@ Remaining requirements:
 
 - Native import requires a disposable Windows hive; no changes to the current registry performed.
 
-Log reale: [native.json](verification/native.json), con comandi, versioni, exit code,
-stdout/stderr and SHA-256 of artifacts. `path_normalization` describes the sun
+Actual log: [native.json](verification/native.json), with commands, versions, exit codes,
+stdout/stderr and SHA-256 of artifacts. `path_normalization` describes the
 local path substitutions; `<corpus>` identifies the final sources verified
 first in staging. Tool availability checks alone do not establish parsing or execution.
 Dependencies and build outputs stay in the working directory.

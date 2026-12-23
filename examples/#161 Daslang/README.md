@@ -1,6 +1,6 @@
 # #161 Daslang
 
-Stampare Hello, World! e newline da main esportata in Daslang gen2.
+Print Hello, World! and newline from an exported main in Daslang gen2.
 
 ## Toolchain
 

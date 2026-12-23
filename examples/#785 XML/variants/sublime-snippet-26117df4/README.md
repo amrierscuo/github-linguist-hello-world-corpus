@@ -1,10 +1,10 @@
 # 0785: XML: `.sublime-snippet`
 
-Snippet Sublime XML con espansione originale.
+Sublime XML snippet with original expansion.
 
 Provenience: original example written for the role of this suffix.
 
-Artefatto principale: `hello.sublime-snippet`.
+Main artifact: `hello.sublime-snippet`.
 
 Control provided, from the folder of the variant:
 

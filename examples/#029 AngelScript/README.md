@@ -16,16 +16,16 @@ Hello, World!
 
 The test performed includes filling in bytecode of the source by the engine and calling `main()` in VM. Invoke `asrun` without print file version and use with exit 255: that code belongs to the information command, while the execution of the example ends with exit 0.
 
-Toolchain: **AngelScript SDK 2.38.0; runner ufficiale asrun compilato con GNU C++ su Ubuntu WSL x86_64**.
+Toolchain: **AngelScript SDK 2.38.0; official asrun runner compiled with GNU C++ on Ubuntu WSL x86_64**.
 
-Status: **Sintassi e semantica verificate.**
+Status: **Syntax and semantics verified.**
 
-Evidence: [log dei comandi e SHA-256 dei sorgenti](verification/toolchain.json). The log keeps exit code, stdout and stderr; the machine paths are normalized.
+Evidence: [log of commands and SHA-256 of the sources](verification/toolchain.json). The log keeps exit code, stdout and stderr; the machine paths are normalized.
 
 Primary sources:
 
-- [Documentazione / sorgente ufficiale 1](https://www.angelcode.com/angelscript/sdk/docs/manual/doc_samples_asrun.html)
-- [Documentazione / sorgente ufficiale 2](https://github.com/anjo76/angelscript/releases/tag/v2.38.0)
+- [Official documentation / source 1](https://www.angelcode.com/angelscript/sdk/docs/manual/doc_samples_asrun.html)
+- [Official documentation / source 2](https://github.com/anjo76/angelscript/releases/tag/v2.38.0)
 
 ## Extension coverage
 

@@ -1,6 +1,6 @@
 # #609 Redirect Rules
 
-Voce canonica `Redirect Rules`, tipo `data`, language_id `1020148948`.
+Canonical entry `Redirect Rules`, type `data`, language_id `1020148948`.
 
 Read a Netlify rule that rewrites the hello path on a local file with greeting.
 
@@ -8,7 +8,7 @@ Read a Netlify rule that rewrites the hello path on a local file with greeting.
 
 Official Netlify Redirect Parser, 16.1.1. Test environment: **Windows x64, Ubuntu 24.04 WSL2 for Linux tools**.
 
-Parser Netlify ufficiale 16.1.1, Node 22.20.0.
+Official Netlify parser 16.1.1, Node 22.20.0.
 
 Comando/procedura from the directory of the example, unless explicit indications:
 
@@ -28,8 +28,8 @@ Remaining requirements:
 
 No residual requirement for the stated scope.
 
-Log reale: [native.json](verification/native.json), con comandi, versioni, exit code,
-stdout/stderr and SHA-256 of artifacts. `path_normalization` describes the sun
+Actual log: [native.json](verification/native.json), with commands, versions, exit codes,
+stdout/stderr and SHA-256 of artifacts. `path_normalization` describes the
 local path substitutions; `<corpus>` identifies the final sources verified
 first in staging. Tool availability checks alone do not establish parsing or execution.
 Dependencies and build outputs stay in the working directory.

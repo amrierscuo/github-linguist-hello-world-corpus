@@ -17,7 +17,7 @@ Run the Lucee Express server on a private loopback port, then fetch `/hello.cfm`
 <details>
 <summary>Earlier instructions and evidence</summary>
 
-Voce canonica: `ColdFusion`, tipo `programming`, `language_id: 64`.
+Canonical entry `ColdFusion`, type `programming`, `language_id: 64`.
 
 Serve a ColdFusion .cfm template that concatenates the greeting parts in cfoutput.
 
@@ -45,7 +45,7 @@ Remaining requirements:
 
 - No Adobe ColdFusion/Lucee engine is configured to serve the template.
 
-Log reale: [native.json](verification/native.json), con comandi, exit code, stdout/stderr,
+Actual log: [native.json](verification/native.json), with commands, exit codes, stdout/stderr,
 toolchain versions and SHA-256 values for the artifacts. The `path_normalization` property documents
 local route replacements. `<corpus>` identifies the relative files included in
 final corpus, which were first verified in the staging directory.

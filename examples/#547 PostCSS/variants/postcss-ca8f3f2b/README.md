@@ -8,7 +8,7 @@ Role: Alias extension for the same text format as the main source.
 
 Origin: Byte-identical copy of the original corpus source: examples/#547 PostCSS/hello.pcss.
 
-Required toolchain: PostCSS8 e postcss-custom-properties originali; versioni effettive nel log. The exact toolchain version for this variant was not verified in this batch.
+Required toolchain: original PostCSS8 and postcss-custom-properties; actual versions in the log. The exact toolchain version for this variant was not verified in this batch.
 
 Proposed verification procedure, not performed, by the directory of the variant:
 

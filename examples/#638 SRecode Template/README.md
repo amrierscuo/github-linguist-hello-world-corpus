@@ -1,6 +1,6 @@
 # #638 SRecode Template
 
-Voce e ordine canonici di `reference/languages.yml`.
+Canonical entry and order from `reference/languages.yml`.
 
 Upload a SRecode template and enter Hello, World!.
 
@@ -20,7 +20,7 @@ The Checker empowers Semantic, compile hello.srt with srecode-compile-file and i
 
 syntax and behavior verified `2026-10-08T23:33:35.675753+00:00`. Real result: `Hello, World!`.
 
-[Log della verifica](verification/runtime.json) con comandi, versioni, output, exit code e SHA-256 dei file effettivamente controllati.
+[Verification log](verification/runtime.json) with commands, versions, output, exit code and SHA-256 of the files actually checked.
 
 ## Primary sources
 

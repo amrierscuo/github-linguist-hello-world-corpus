@@ -4,9 +4,9 @@
 
 **Syntax and behavior verified** for `.f95`. Compiled and ran the exact variant with the declared fixed or free source form; .fpp also used the compiler preprocessor. [Recorded evidence](../../verification/native_20261104_followup_2e663935.json).
 
-Role: Sorgente Fortran free form, distinguished by the heading Fortran fixed form.
+Role: Fortran free form source, distinguished by the heading Fortran fixed form.
 
-Tipo variante: **alias**. Copia byte-identica di examples/#217 Fortran Free Form/hello.f90
+Variant type: **alias**. Byte-identical copy of examples/#217 Fortran Free Form/hello.f90
 
 Byte-identical copy of the stated model: byte equality is not equivalent to a new toolchain test on the new suffix.
 
@@ -23,7 +23,7 @@ gfortran -x f95 -ffree-form hello.f95 -o <output>/hello; <output>/hello
 Expected result: Compilazione/run exit 0; exact greeting followed by newline.
 
 ## Earlier status and evidence
-Artefatto: **created**.
+Artifact: **created**.
 syntax: **not verified**. behavior: **not verified**.
 No positive flag is inherited from the main sample or another suffix.
 Checking only the bytes or metadata does not establish parsing or execution.

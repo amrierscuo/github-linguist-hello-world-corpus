@@ -4,7 +4,7 @@ Grammar highlighting YAML for TextMate converter with greeting pattern.
 
 Provenience: original example written for the role of this suffix.
 
-Artefatto principale: `hello.yaml-tmlanguage`.
+Main artifact: `hello.yaml-tmlanguage`.
 
 Control provided, from the folder of the variant:
 

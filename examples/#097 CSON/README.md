@@ -20,7 +20,7 @@ returned object, including the absence of additional fields.
 
 ## Expected result
 
-Parser restituisce esattamente {greeting: "Hello, World!"}; exit 0 e saluto su stdout.
+Parser returns exactly {greeting: "Hello, World!"}; exit 0 and greeting on stdout.
 
 ## Status
 

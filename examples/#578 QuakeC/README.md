@@ -25,7 +25,7 @@ fteqcc; load progs.dat in a compatible VM Quake and call worldspawn.
 
 ## Expected result
 
-Compilazione senza errori; worldspawn emette Hello, World! nel runtime Quake.
+Compilation without errors; worldspawn emits Hello, World! in the Quake runtime.
 
 ## Status
 

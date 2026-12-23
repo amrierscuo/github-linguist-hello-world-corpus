@@ -14,9 +14,9 @@ Run `agscc -H minimal-display.ash -o room1.o room1.asc && agsdisas room1.o room1
 <summary>Earlier instructions and evidence</summary>
 
 `room1.asc` is a room script for **Adventure Game Studio (AGS)**.
-`room_AfterFadeIn` operator shows `Hello, World!` in the message window after
-The call is blocking until the player closes the room.
-messaggio.
+The `room_AfterFadeIn` handler shows `Hello, World!` in the message window after
+the player enters the room. The call is blocking until the player closes the
+message.
 
 ## Toolchain and commands
 
@@ -29,25 +29,25 @@ In the Events properties of the room connect `Enters room after fade-in` to the
 link for a room event. If the template already has the manager,
 add the `Display` call without defining two functions.
 
-Comando reale di compilazione: `Build > Build EXE` nell'AGS Editor. Comando di
-execution of the game compiled on Windows: `Compiled/Windows/<nome_gioco>.exe`,
+Actual compilation command: `Build > Build EXE` in the AGS Editor. Command to
+execute the compiled game on Windows: `Compiled/Windows/<nome_gioco>.exe`,
 where `<nome_gioco>` is the Game file name of the host project.
-window with `Hello, World!` at the entrance into the room, after the fade-in.
+A window with `Hello, World!` appears on entering the room, after the fade-in.
 
 The `.asc` file is the source drive of the example; this folder does not contain
 a complete AGS project, pictures, binary room or a compiled game.
 
 ## Status and limitations
 
-Artifact created; syntax and behavior **non ancora verificate** by compiler
-and from the AGS engine. Editor, host project and resources are not available in this
-sessione.
+Artifact created; syntax and behavior **not yet verified** by the compiler
+and by the AGS engine. Editor, host project and resources are not available in this
+session.
 
 ## Official sources
 
-- [AGS, funzione `Display`](https://adventuregamestudio.github.io/ags-manual/Globalfunctions_Message.html).
-- [AGS, eventi della stanza e `room_AfterFadeIn`](https://adventuregamestudio.github.io/ags-manual/EventTypes.html).
-- [AGS, distribuzione e `Build EXE`](https://adventuregamestudio.github.io/ags-manual/DistGame.html).
+- [AGS, `Display` function](https://adventuregamestudio.github.io/ags-manual/Globalfunctions_Message.html).
+- [AGS, room events and `room_AfterFadeIn`](https://adventuregamestudio.github.io/ags-manual/EventTypes.html).
+- [AGS, distribution and `Build EXE`](https://adventuregamestudio.github.io/ags-manual/DistGame.html).
 
 ## Extension coverage
 

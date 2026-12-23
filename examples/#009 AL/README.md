@@ -12,10 +12,10 @@ Run `alc /project:. /packagecachepath:<BC 25 symbols> /out:hello.app && al-runne
 <summary>Earlier instructions and evidence</summary>
 
 The Business Central extension contains an original codeunit showing
-`Hello, World!` and a Card page that recalls it when opened.
+`Hello, World!` and a Card page that calls it when opened.
 `app.json` identifies the project and uses AL 14.0 runtime, compatible with
 Business Central 25. The page and codeunit objects both have ID 50100;
-appartengono a categorie diverse.
+they belong to different categories.
 
 ## Toolchain and commands
 
@@ -36,16 +36,16 @@ the URL already contains parameters). The expected result is the `Hello, World!`
 
 ## Status
 
-created; syntax e behavior **non verificate**. Compilatore AL, cache dei simboli
-and Sandbox Business Central are not available in the session. No access
+created; syntax and behavior **not verified**. AL compiler, symbol cache
+and Business Central Sandbox are not available in the session. No access
 or remote publication has been executed. See `verification.log`.
 
 ## Primary sources
 
-- [Microsoft: oggetto codeunit](https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/devenv-codeunit-object)
+- [Microsoft: codeunit object](https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/devenv-codeunit-object)
 - [Microsoft: Message](https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/methods-auto/dialog/dialog-message-method)
-- [Microsoft: manifest e launch.json](https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/devenv-json-files)
-- [Microsoft: versioni runtime AL](https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/devenv-choosing-runtime)
+- [Microsoft: manifest and launch.json](https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/devenv-json-files)
+- [Microsoft: AL runtime versions](https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/devenv-choosing-runtime)
 
 ## Extension coverage
 

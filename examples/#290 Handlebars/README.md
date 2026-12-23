@@ -20,7 +20,7 @@ node render.js
 
 ## Expected result and status
 
-stdout <p>Hello, World!</p> seguito da newline; exit 0.
+stdout <p>Hello, World!</p> followed by a newline; exit 0.
 
 Artifact created: yes. syntax verified: yes. behavior verified: yes.
 

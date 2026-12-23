@@ -1,10 +1,10 @@
 # 0785: XML: `.launch`
 
-Configurazione Eclipse Java launch associata al companion; nessun progetto reale esterno.
+Eclipse Java launch configuration associated with the companion; no real external project.
 
 Provenience: original example written for the role of this suffix.
 
-Artefatto principale: `hello.launch`.
+Main artifact: `hello.launch`.
 
 Control provided, from the folder of the variant:
 

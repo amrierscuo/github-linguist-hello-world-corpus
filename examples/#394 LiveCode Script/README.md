@@ -15,7 +15,7 @@ Upload a script-only LiveCode stack and invoke helloWorld.
 
 ## Toolchain
 
-LiveCode Script engine; versione da registrare
+LiveCode Script engine; version to be recorded
 
 ## Commands and procedure
 

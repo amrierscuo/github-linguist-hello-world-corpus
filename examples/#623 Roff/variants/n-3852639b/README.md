@@ -8,7 +8,7 @@ Original man page of section n; .in is a static template without replacements.
 
 Provenience: original example written for the role of this suffix.
 
-Artefatto principale: `hello.n`.
+Main artifact: `hello.n`.
 
 Control provided, from the folder of the variant:
 

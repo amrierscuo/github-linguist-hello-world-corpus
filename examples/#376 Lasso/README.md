@@ -15,13 +15,13 @@ Voice and canonical order of the `reference/languages.yml` of the corpus.Sources
 
 ## Goal
 
-Interpretare Lasso9 e scrivere Hello, World! su stdout.
+Interpret Lasso9 and write Hello, World! to stdout.
 
 The block <?lasso declares local audience; stdoutnl writes the result of the concatenation.
 
 ## Toolchain and reproduction
 
-Lasso9 originale; versione da registrare
+Original Lasso9; version to be recorded
 
 Commands in the example folder with the tools available in PATH. Use a temporary copy for build and output; test dependencies are isolated in work.
 
@@ -31,7 +31,7 @@ lasso9 hello.lasso9
 
 ## Expected result and status
 
-stdout Hello, World! seguito da newline.
+stdout Hello, World! followed by newline.
 
 Artifact created: yes. syntax verified: no. behavior verified: no.
 

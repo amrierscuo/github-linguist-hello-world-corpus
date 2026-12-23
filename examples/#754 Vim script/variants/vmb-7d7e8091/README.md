@@ -4,7 +4,7 @@ Authentic Vimball produced by the original Vimball plugin; .vmb and .vba are sup
 
 Origin: produttore/serializzatore original executed, as recorded in the log.
 
-Artefatto principale: `hello.vmb`.
+Main artifact: `hello.vmb`.
 
 Control provided:
 
@@ -17,7 +17,7 @@ Expected result: Vimball generated with original payload; later isolated extract
 
 State: created; syntax not verified; behavior not verified.
 
-Toolchain osservata: VIM - Vi IMproved 9.1 (2024 Jan 02, compiled Aug 24 2026 22:13:04).
+Observed toolchain: VIM - Vi IMproved 9.1 (2024 Jan 02, compiled Aug 24 2026 22:13:04).
 
 Real ambition: Original MkVimball generator produces the real text archive with original payload. The batch extraction attempt ends before the final check: no parser/estrazione/esecuzione outcome is declared.
 

@@ -1,10 +1,10 @@
 # 0785: XML: `.workflow`
 
-Fixtures of the XML language for suffix .workflow associated with application workflow. The payload is a well formed original XML; NON represents the proprietary scheme or an exportable from that application.
+Fixtures of the XML language for suffix .workflow associated with application workflow. The payload is a well-formed original XML; it does NOT represent the proprietary scheme or an exportable from that application.
 
 Provenience: original example written for the role of this suffix.
 
-Artefatto principale: `hello.workflow`.
+Main artifact: `hello.workflow`.
 
 Control provided, from the folder of the variant:
 

@@ -4,7 +4,7 @@ Role: EPS with section preview ASCII 1-bit conform EPSI; minimum white illustrat
 
 Origin: Original source written for the specific role of the variant, using the mentioned documentation.
 
-Required toolchain: Ghostscript10.02.1 ufficiale Ubuntu. The exact toolchain version for this variant was not verified in this batch.
+Required toolchain: official Ubuntu Ghostscript10.02.1. The exact toolchain version for this variant was not verified in this batch.
 
 Proposed verification procedure, not performed, by the directory of the variant:
 

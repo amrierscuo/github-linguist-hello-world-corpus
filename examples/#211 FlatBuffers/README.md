@@ -1,6 +1,6 @@
 # #211 FlatBuffers
 
-Voce canonica `FlatBuffers`, tipo `data`, language_id `577640576`.
+Canonical entry `FlatBuffers`, type `data`, language_id `577640576`.
 
 Define the FlatBuffers Greeting scheme and codificare/decodificare a JSON message with HELO binary identifier.
 
@@ -22,16 +22,16 @@ Expected result: JSON decoded { "message": "Hello, World!" }; HELO identifier; e
 
 Artifact **created**; syntax **verified**; behavior **verified**.
 
-La prova verifica il JSON decodificato esatto, il campo message e l’identificatore HELO ai byte 4..7 del vero FlatBuffer. L’hash del binario temporaneo è nel log.
+The test verifies the exact decoded JSON, the message field and the HELO identifier at bytes 4..7 of the real FlatBuffer. The hash of the temporary binary is in the log.
 
 Remaining requirements:
 
 No residual requirement for the stated scope.
 
-Log reale: [native.json](verification/native.json), con comandi, versioni, exit code,
-stdout/stderr and SHA-256 of artifacts. `path_normalization` describes the sun
-sostituzioni dei percorsi locali; `<corpus>` identifica la collocazione finale dei
-sources verified in staging. The only available probe do not attest parsing
+Actual log: [native.json](verification/native.json), with commands, versions, exit codes,
+stdout/stderr and SHA-256 of artifacts. `path_normalization` describes the
+local path substitutions; `<corpus>` identifies the final location of the
+sources verified in staging. Tool availability checks alone do not establish parsing
 or execution. Dependencies and build outputs stay in the working directory.
 
 ## Primary sources

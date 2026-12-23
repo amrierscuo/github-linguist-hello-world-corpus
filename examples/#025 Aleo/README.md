@@ -13,7 +13,7 @@ Run `cargo build && target/debug/corpus_greeting`.
 <details>
 <summary>Earlier instructions and evidence</summary>
 
-Voce canonica: `Aleo`, tipo `programming`, `language_id: 566431048`.
+Canonical entry `Aleo`, type `programming`, `language_id: 566431048`.
 `hello.aleo` is written in Aleo Instructions. The `greeting` function, without
 arguments, builds a public array of thirteen `u8` that encodes
 `Hello, World!` in ASCII. It is a local function of the program
@@ -21,7 +21,7 @@ arguments, builds a public array of thirteen `u8` that encodes
 
 ## Toolchain and reproduction
 
-Parser verified su Windows x64 con Node.js **22.20.0** e pacchetto ufficiale
+Parser verified on Windows x64 with Node.js **22.20.0** and the official package
 **@provablehq/wasm 0.12.0, mainnet**; SDK 0.12.0 available in the environment.
 The Verifier directly imports WASM SnarkVM bindings. From the directory
 of this example:
@@ -47,12 +47,12 @@ SnarkVM. The expected output is
 
 ## Status and evidence
 
-Artefatto created; syntax **verified**; behavior **in attesa**.
-Residual Requirement: Get VM offline execution complete with parameters
-the previous attempt via SDK did not have
-provided a complete log of execution and is not counted. Current test
-is limited to parsing and signing of the function; the temporary XHR of that attempt
-they were moved out of the corpus.
+Artifact created; syntax **verified**; behavior **pending**.
+Residual Requirement: complete offline VM execution with parameters
+the previous attempt via SDK did not
+provide a complete execution log and is not counted. The current test
+is limited to parsing and signature of the function; the temporary XHR files of that attempt
+were moved out of the corpus.
 
 Log: [aleo-wasm.json](verification/aleo-wasm.json), with output of the parser,
 version, SHA-256 of the source and the verification. `path_normalization` describes
@@ -60,8 +60,8 @@ normalized routes; no VM execution result is attested.
 
 ## Official sources
 
-- [Tipi e costruzione di array Aleo](https://docs.aleo.org/build/aleo-instructions/reference/types/index.html).
-- [SDK e binding SnarkVM WASM ufficiali](https://github.com/ProvableHQ/sdk).
+- [Aleo array types and construction](https://docs.aleo.org/build/aleo-instructions/reference/types/index.html).
+- [Official SDK and SnarkVM WASM bindings](https://github.com/ProvableHQ/sdk).
 
 ## Extension coverage
 

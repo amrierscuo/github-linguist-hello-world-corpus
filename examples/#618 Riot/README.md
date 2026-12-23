@@ -1,6 +1,6 @@
 # #618 Riot
 
-Voce canonica `Riot`, tipo `markup`, language_id `878396783`.
+Canonical entry `Riot`, type `markup`, language_id `878396783`.
 
 Fill and make a parameter Riot component.
 
@@ -22,14 +22,14 @@ Expected result: Hello, World! in output or compliant data, according to the sco
 
 Artifact **created**; syntax **verified**; behavior **verified**.
 
-Il vero compiler emette ESM, SSR monta/rende World e Reader con il risultato p esatto. Il goal verificato eÌ€ server rendering; nessun browser richiesto.
+The real compiler emits ESM, SSR mounts/renders World and Reader with the exact p result. The verified goal is server rendering; no browser required.
 
 Remaining requirements:
 
 No residual requirement for the stated scope.
 
-Log reale: [native.json](verification/native.json), con comandi, versioni, exit code,
-stdout/stderr and SHA-256 of artifacts. `path_normalization` describes the sun
+Actual log: [native.json](verification/native.json), with commands, versions, exit codes,
+stdout/stderr and SHA-256 of artifacts. `path_normalization` describes the
 local path substitutions; `<corpus>` identifies the final sources verified
 first in staging. Tool availability checks alone do not establish parsing or execution.
 Dependencies and build outputs stay in the working directory.

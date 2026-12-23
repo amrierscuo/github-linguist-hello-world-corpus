@@ -8,7 +8,7 @@ Source Python 3; for .pyw execution GUI normally does not expose a console, whil
 
 Origin: copy of the original `examples/#570 Python/hello.py` file.
 
-Artefatto principale: `hello.py3`.
+Main artifact: `hello.py3`.
 
 Control provided, from the folder of the variant:
 

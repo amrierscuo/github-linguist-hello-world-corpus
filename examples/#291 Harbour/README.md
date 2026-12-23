@@ -27,7 +27,7 @@ The Main procedure creates a local xBase variable and uses OutStd with hb_eol. T
 
 ## Toolchain and reproduction
 
-Harbour hbmk2 o hbrun originali; versioni effettive da registrare
+Original Harbour hbmk2 or hbrun; actual versions to be recorded
 
 Commands in the example folder with the tools available in PATH. Use a temporary copy for build and output; test dependencies are isolated in work.
 
@@ -47,7 +47,7 @@ Artifact created: yes. syntax verified: no. behavior verified: no.
 
 Documented source; no native parser/compilatore/runtime performed for this item.
 
-Impedimenti: Compiler/runtime Harbour non preparati; parsing ed esecuzione pendenti.
+Blockers: Harbour compiler/runtime not set up; parsing and execution pending.
 
 ## Primary sources
 

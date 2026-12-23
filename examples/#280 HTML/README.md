@@ -5,7 +5,7 @@
 Latest extension checks:
 - `.htm`: Unchanged suffix variant; main example status unchanged. [Evidence](verification/native_20261104_followup_2e68746d.json).
 
-Voce canonica `HTML`, tipo `markup`, language_id `146`.
+Canonical entry `HTML`, type `markup`, language_id `146`.
 
 Analyze a valid HTML5 document and check the visible text of a heading h1 under main.
 
@@ -13,7 +13,7 @@ Analyze a valid HTML5 document and check the visible text of a heading h1 under 
 
 Existing html5lib strict HTML5 tree builder, 1.1. Test environment: **Windows x64, Ubuntu 24.04 WSL2 for Linux tools**.
 
-html5lib 1.1 su Python 3.13.9. Il documento include doctype, lingua, charset e title. Il parser strict solleva errori su parsing non conforme.
+html5lib 1.1 on Python 3.13.9. The document includes doctype, language, charset and title. The strict parser raises errors on non-conforming parsing.
 
 Comando/procedura from the directory of the example, unless explicit indications:
 
@@ -33,8 +33,8 @@ Remaining requirements:
 
 No residual requirement for the stated scope.
 
-Log reale: [native.json](verification/native.json), con comandi, versioni, exit code,
-stdout/stderr and SHA-256 of artifacts. `path_normalization` describes the sun
+Actual log: [native.json](verification/native.json), with commands, versions, exit codes,
+stdout/stderr and SHA-256 of artifacts. `path_normalization` describes the
 local path substitutions; `<corpus>` identifies the final sources verified
 first in staging. Tool availability checks alone do not establish parsing or execution.
 Dependencies and build outputs stay in the working directory.

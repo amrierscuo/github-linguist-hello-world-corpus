@@ -7,7 +7,7 @@ Latest extension checks:
 - `.tfstate`: Terraform show only, local state file read. No init, apply, providers, or cloud activity. [Evidence](verification/native_20261104_followup_2e74667374617465.json).
 - `.tfstate.backup`: Terraform show only, local state file read. No init, apply, providers, or cloud activity. [Evidence](verification/native_20261104_followup_2e746673746174652e6261636b7570.json).
 
-Analizzare JSON e recuperare greeting uguale a Hello, World!.
+Parse JSON and retrieve greeting equal to Hello, World!.
 
 Canonical type `data`, language_id `174`.
 

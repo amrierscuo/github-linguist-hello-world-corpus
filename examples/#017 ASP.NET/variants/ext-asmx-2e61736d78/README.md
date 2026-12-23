@@ -1,6 +1,6 @@
 # 0017 ASP.NET: variant `.asmx`
 
-Ruolo: Servizio Web ASMX con WebMethod Hello.
+Role: ASMX Web Service with WebMethod Hello.
 
 Type: **adapted**. Starting model: examples/#017 ASP.NET / hello.aspx; adattato/originale content for this suffix.
 
@@ -20,7 +20,7 @@ Expected result: Hello, World!
 
 ## Status
 
-Artefatto: **created**.
+Artifact: **created**.
 syntax: **not verified**. behavior: **not verified**.
 No positive flag is inherited from the main sample or another suffix.
 Checking only the bytes or metadata does not establish parsing or execution.

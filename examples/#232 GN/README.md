@@ -6,11 +6,11 @@ Voice and canonical order of the `reference/languages.yml` of the corpus.Sources
 
 Evaluate a GN build and produce greeting.txt to a true Ninja action.
 
-.gn seleziona il buildconfig originale e l’interprete Python per le action. BUILD.gn definisce un toolchain minimale con stamp e una action. hello.py è una fixture che scrive l’output richiesto. La verifica passa tramite GN e Ninja, non esegue la fixture da sola.
+.gn selects the original buildconfig and the Python interpreter for actions. BUILD.gn defines a minimal toolchain with stamp and one action. hello.py is a fixture that writes the required output. The verification goes through GN and Ninja, it does not run the fixture on its own.
 
 ## Toolchain and reproduction
 
-GN 1000 (03d10f1), pacchetto Ubuntu generate-ninja; Ninja 1.11.1; Python 3.12.3
+GN 1000 (03d10f1), Ubuntu package generate-ninja; Ninja 1.11.1; Python 3.12.3
 
 Commands in the example folder with the tools available in PATH. Use a temporary copy for build and output; test dependencies are isolated in work.
 
@@ -24,7 +24,7 @@ ninja -C out greeting
 
 ## Expected result and status
 
-Action reale produce out/gen/greeting.txt esattamente Hello, World! seguito da newline; exit 0.
+The real action produces out/gen/greeting.txt exactly Hello, World! followed by newline; exit 0.
 
 Artifact created: yes. syntax verified: yes. behavior verified: yes.
 

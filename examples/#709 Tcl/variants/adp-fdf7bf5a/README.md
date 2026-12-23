@@ -4,7 +4,7 @@ NaviServer ADP with Tcl command of the renderr.
 
 Provenience: original example written for the role of this suffix.
 
-Artefatto principale: `hello.adp`.
+Main artifact: `hello.adp`.
 
 Control provided, from the folder of the variant:
 

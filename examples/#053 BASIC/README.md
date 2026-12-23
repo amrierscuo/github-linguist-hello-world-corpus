@@ -1,6 +1,6 @@
 # #053 BASIC
 
-Voce canonica `BASIC`, tipo `programming`, language_id `28923963`.
+Canonical entry `BASIC`, type `programming`, language_id `28923963`.
 
 Print Hello, World! in a BASIC program by choosing the Yabasic dialect.
 

@@ -14,14 +14,14 @@ node verify.cjs
 
 Expected result: exact stdout `Hello, World!\n`, 0. output
 
-Il dato passato al renderer è locale e costante. Non viene avviato un server web.
+The data passed to the renderer is local and constant. No web server is started.
 
 Recorded status: syntax verified; behavior verified. Toolchain: Node.js 22.20.0 + edge.js 6.5.1. See [log](verification/verification.log).
 
 Sources of linguaggio/formato and original implementations:
 
-- [Edge — documentazione del motore](https://edgejs.dev/docs/introduction)
-- [Edge — implementazione](https://github.com/edge-js/edge)
+- [Edge — engine documentation](https://edgejs.dev/docs/introduction)
+- [Edge — implementation](https://github.com/edge-js/edge)
 
 Install the dependencies in a separate directory:
 

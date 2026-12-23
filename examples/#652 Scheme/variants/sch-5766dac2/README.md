@@ -4,7 +4,7 @@ Textual variation of the same format, with canon suffix .sch.
 
 Origin: copy of the original `examples/#652 Scheme/hello.scm` file.
 
-Artefatto principale: `hello.sch`.
+Main artifact: `hello.sch`.
 
 Control provided, from the folder of the variant:
 

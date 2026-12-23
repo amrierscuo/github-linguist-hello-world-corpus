@@ -20,7 +20,7 @@ Recorded status: syntax verified; behavior verified. Toolchain: FSharp.Compiler.
 
 Sources of linguaggio/formato and original implementations:
 
-- [F# — riga di comando e FSI](https://learn.microsoft.com/en-us/dotnet/fsharp/get-started/get-started-command-line)
+- [F# — command line and FSI](https://learn.microsoft.com/en-us/dotnet/fsharp/get-started/get-started-command-line)
 
 ## Extension coverage
 

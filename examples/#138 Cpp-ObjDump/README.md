@@ -1,6 +1,6 @@
 # #138 Cpp-ObjDump
 
-Voce canonica: `Cpp-ObjDump`, tipo `data`, `language_id: 70`.
+Canonical entry `Cpp-ObjDump`, type `data`, `language_id: 70`.
 
 Produce an authentic dump GNU objdump of an executable C++ Hello World, keeping disassembly main and byte sections.
 
@@ -22,13 +22,13 @@ Expected result: Dump ELF x86_64 with <main>: and .rodata section; strings ident
 
 Artifact **created**; syntax **verified**; behavior **verified**.
 
-Cpp-ObjDump è un formato di dati generati. Sintassi positiva indica generazione nativa del formato; semantica positiva associa il dump alla vera compilazione, al simbolo main, alla stringa incorporata e alla esecuzione del binario. Il binario non è incluso nel corpus. Gli indirizzi e l’ordine delle sezioni possono differire con compilatori diversi.
+Cpp-ObjDump is a format of generated data. Positive syntax indicates native generation of the format; positive semantics ties the dump to the real compilation, the main symbol, the embedded string and the execution of the binary. The binary is not included in the corpus. Addresses and section order may differ with different compilers.
 
 Remaining requirements:
 
 No residual requirement for the stated scope.
 
-Log reale: [native.json](verification/native.json), con comandi, exit code, stdout/stderr,
+Actual log: [native.json](verification/native.json), with commands, exit codes, stdout/stderr,
 toolchain versions and SHA-256 values for the artifacts. The `path_normalization` property documents
 local route replacements. `<corpus>` identifies the relative files included in
 final corpus, which were first verified in the staging directory.

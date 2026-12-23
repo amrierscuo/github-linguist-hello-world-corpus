@@ -1,6 +1,6 @@
 # 0411: MQL4: `.mqh`
 
-Ruolo: Header MQL con funzione di saluto e include guard; script driver separato.
+Role: MQL header with greeting function and include guard; separate driver script.
 
 Origin: Original source written for the specific role of the variant, using the mentioned documentation.
 

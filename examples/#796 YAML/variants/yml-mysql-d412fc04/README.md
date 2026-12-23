@@ -4,7 +4,7 @@ YAML document of the same format; .yml.mysql composite suffix preserved exactly.
 
 Origin: copy of the original `examples/#796 YAML/hello.yml` file.
 
-Artefatto principale: `hello.yml.mysql`.
+Main artifact: `hello.yml.mysql`.
 
 Control provided, from the folder of the variant:
 

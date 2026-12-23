@@ -17,11 +17,11 @@ Voice and canonical order of the `reference/languages.yml` of the corpus.Sources
 
 Run the Hack entry point and print Hello, World!.
 
-Il sorgente Hack dichiara <<__EntryPoint>> e main():void, con concatenazione ed echo. Il tag <?hh non è richiesto nei file .hack moderni. PHP non verifica questo punto di ingresso o il sistema di tipi Hack.
+The Hack source declares <<__EntryPoint>> and main():void, with concatenation and echo. The <?hh tag is not required in modern .hack files. PHP does not verify this entry point or the Hack type system.
 
 ## Toolchain and reproduction
 
-HHVM/Hack e typechecker hh_client; versioni effettive da registrare
+HHVM/Hack and hh_client typechecker; actual versions to be recorded
 
 Commands in the example folder with the tools available in PATH. Use a temporary copy for build and output; test dependencies are isolated in work.
 
@@ -35,7 +35,7 @@ hhvm hello.hack
 
 ## Expected result and status
 
-stdout Hello, World! seguito da newline.
+stdout Hello, World! followed by newline.
 
 Artifact created: yes. syntax verified: no. behavior verified: no.
 

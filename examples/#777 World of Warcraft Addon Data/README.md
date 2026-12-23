@@ -33,7 +33,7 @@ Run `npm ci --ignore-scripts; node build.cjs; node check.cjs`.
 <details>
 <summary>Earlier instructions and evidence</summary>
 
-Voce canonica `World of Warcraft Addon Data`, tipo `data`, language_id `396`.
+Canonical entry `World of Warcraft Addon Data`, type `data`, language_id `396`.
 
 Addon World of Warcraft original: TOC Greeting.toc declares title and version and charge Greeting.lua, which prints `Hello, World!`.
 
@@ -59,10 +59,10 @@ The TOC title and the script have a real purpose, but only one Lua test would no
 
 Remaining requirements:
 
-- Client World of Warcraft e caricatore addon assenti; metadata TOC e script sono creati, caricamento non provato.
+- World of Warcraft client and addon loader absent; TOC metadata and script are created, loading not tried.
 
-Log reale: [native.json](verification/native.json), con comandi, versioni, exit code,
-stdout/stderr and SHA-256 of artifacts. `path_normalization` describes the sun
+Actual log: [native.json](verification/native.json), with commands, versions, exit codes,
+stdout/stderr and SHA-256 of artifacts. `path_normalization` describes the
 local path substitutions; `<corpus>` identifies the final sources verified
 first in staging. Tool availability checks alone do not establish parsing or execution.
 Dependencies and build outputs stay in the working directory.

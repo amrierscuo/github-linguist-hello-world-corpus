@@ -10,7 +10,7 @@ This example STAR uses only the subset scalar compatible with CIF. Gemmi reads t
 
 ## Toolchain and reproduction
 
-Gemmi0.7.5 originale
+Original Gemmi0.7.5
 
 Commands from the example folder; use tools installed in PATH and a temporary copy for build/output. The test dependencies are isolated in work.
 

@@ -21,7 +21,7 @@ The source uses the original Boo syntax and the inference of the string type. It
 
 ## Toolchain and reproduction
 
-Boo con booi e runtime .NET/Mono compatibile; versione effettiva da registrare
+Boo with booi and a compatible .NET/Mono runtime; actual version to be recorded
 
 Command from the example folder, with the toolchain indicated available in the PATH. Run the build in a temporary copy to keep the generated files out of the corpus.
 
@@ -31,7 +31,7 @@ booi hello.boo
 
 ## Expected result and status
 
-stdout Hello, World! seguito da newline; exit 0.
+stdout Hello, World! followed by newline; exit 0.
 
 Artifact created: yes. syntax verified: no. behavior verified: no.
 

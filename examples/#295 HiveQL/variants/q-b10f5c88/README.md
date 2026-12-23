@@ -4,7 +4,7 @@ Role: Alias extension for the same text format as the main source.
 
 Origin: Byte-identical copy of the original corpus source: examples/#295 HiveQL/check.py.
 
-Required toolchain: SQLGlot30.21.0 parser Hive; Apache Hive per query runtime non preparato. The exact toolchain version for this variant was not verified in this batch.
+Required toolchain: SQLGlot30.21.0 Hive parser; Apache Hive for runtime queries not set up. The exact toolchain version for this variant was not verified in this batch.
 
 Proposed verification procedure, not performed, by the directory of the variant:
 

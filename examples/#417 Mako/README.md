@@ -20,7 +20,7 @@ Recorded status: syntax verified; behavior verified. Toolchain: Python 3.13.9 + 
 
 Sources:
 
-- [Mako — manuale](https://docs.makotemplates.org/en/latest/syntax.html)
+- [Mako — manual](https://docs.makotemplates.org/en/latest/syntax.html)
 
 Install the dependencies in a separate directory:
 

@@ -1,6 +1,6 @@
 # #212 Flix
 
-Voce canonica `Flix`, tipo `programming`, language_id `800935960`.
+Canonical entry `Flix`, type `programming`, language_id `800935960`.
 
 Check the Flix program tipi/effetti and print a concatenation in the main with IO effect.
 
@@ -28,10 +28,10 @@ Remaining requirements:
 
 No residual requirement for the stated scope.
 
-Log reale: [native.json](verification/native.json), con comandi, versioni, exit code,
-stdout/stderr and SHA-256 of artifacts. `path_normalization` describes the sun
-sostituzioni dei percorsi locali; `<corpus>` identifica la collocazione finale dei
-sources verified in staging. The only available probe do not attest parsing
+Actual log: [native.json](verification/native.json), with commands, versions, exit codes,
+stdout/stderr and SHA-256 of artifacts. `path_normalization` describes the
+local path substitutions; `<corpus>` identifies the final location of the
+sources verified in staging. Tool availability checks alone do not establish parsing
 or execution. Dependencies and build outputs stay in the working directory.
 
 ## Primary sources

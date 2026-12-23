@@ -1,6 +1,6 @@
 # 0485: OCaml: `.eliomi`
 
-Ruolo: Interfaccia Eliom lato server; implementazione corrispondente inclusa.
+Role: Server-side Eliom interface; matching implementation included.
 
 Origin: Original source written for the specific role of the variant, using the mentioned documentation.
 

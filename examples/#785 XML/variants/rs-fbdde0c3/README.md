@@ -1,10 +1,10 @@
 # 0785: XML: `.rs`
 
-Fixtures of the XML language for suffix .rs associated with application XML resource. The payload is XML original well formed; NON represents the proprietary scheme or an export that can be imported from that application.
+Fixtures of the XML language for suffix .rs associated with application XML resource. The payload is original well-formed XML; it does NOT represent the proprietary scheme or an export that can be imported from that application.
 
 Provenience: original example written for the role of this suffix.
 
-Artefatto principale: `hello.rs`.
+Main artifact: `hello.rs`.
 
 Control provided, from the folder of the variant:
 

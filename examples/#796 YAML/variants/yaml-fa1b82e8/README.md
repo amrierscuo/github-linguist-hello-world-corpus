@@ -8,7 +8,7 @@ YAML document of the same format; .yaml composite suffix preserved exactly. The 
 
 Origin: copy of the original `examples/#796 YAML/hello.yml` file.
 
-Artefatto principale: `hello.yaml`.
+Main artifact: `hello.yaml`.
 
 Control provided, from the folder of the variant:
 

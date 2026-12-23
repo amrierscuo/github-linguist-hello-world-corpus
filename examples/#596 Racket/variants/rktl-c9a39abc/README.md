@@ -8,7 +8,7 @@ Racket files to be uploaded to a basic namespace without #lang directive.
 
 Provenience: original example written for the role of this suffix.
 
-Artefatto principale: `hello.rktl`.
+Main artifact: `hello.rktl`.
 
 Control provided, from the folder of the variant:
 

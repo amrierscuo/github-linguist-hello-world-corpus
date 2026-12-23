@@ -32,7 +32,7 @@ Title Greeting, exactly a paragraph Hello, World!, HTML contains <p> Hello, Worl
 
 syntax verified. behavior verified.
 
-Parsing e conversione HTML realmente eseguiti con API asincrona v4. HTML derivato controllato in memoria; nessun file .build consegnato.
+Parsing and HTML conversion actually executed with the v4 asynchronous API. Derived HTML checked in memory; no .build file delivered.
 
 Actual Windows x64 test of 2026-10-08T11:01:56.068379+00:00: [log](verification/result.json).
 The log includes hash SHA-256 of the source, observed versions, commands, exit codes, stdout and stderr.

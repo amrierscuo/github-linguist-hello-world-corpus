@@ -4,13 +4,13 @@ Voice and canonical order of the `reference/languages.yml` of the corpus.Sources
 
 ## Goal
 
-Interpretare LOLCODE1.2 e stampare Hello, World!.
+Interpret LOLCODE1.2 and print Hello, World!.
 
 The program declares two variables, uses SMOOSH for concatenation and VISIBLE for output.
 
 ## Toolchain and reproduction
 
-lci0.11.2 originale justinmeza, branch future; GCC e librerie readline/ncurses
+Original justinmeza lci0.11.2, future branch; GCC and readline/ncurses libraries
 
 Commands in the example folder with the tools available in PATH. Use a temporary copy for build and output; test dependencies are isolated in work.
 
@@ -20,7 +20,7 @@ lci hello.lol
 
 ## Expected result and status
 
-stdout esattamente Hello, World! seguito da newline; exit0.
+stdout is exactly Hello, World! followed by a newline; exit0.
 
 Artifact created: yes. syntax verified: yes. behavior verified: yes.
 

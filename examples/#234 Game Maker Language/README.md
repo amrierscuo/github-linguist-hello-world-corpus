@@ -27,11 +27,11 @@ Voice and canonical order of the `reference/languages.yml` of the corpus.Sources
 
 Run GML code in a Create event and show Hello, World! in GameMaker log.
 
-L’artefatto è codice Game Maker Language per il contesto di un evento, con variabile locale e show_debug_message. Il file non viene dichiarato come un progetto GameMaker completo.
+The artifact is Game Maker Language code for the context of an event, with a local variable and show_debug_message. The file is not declared to be a complete GameMaker project.
 
 ## Toolchain and reproduction
 
-GameMaker IDE/runtime, versione effettiva da registrare
+GameMaker IDE/runtime, actual version to be recorded
 
 Commands in the example folder with the tools available in PATH. Use a temporary copy for build and output; test dependencies are isolated in work.
 

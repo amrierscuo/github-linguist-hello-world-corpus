@@ -1,6 +1,6 @@
 # 0133 Common Lisp: variant `.ny`
 
-Ruolo: Plugin Nyquist/Audacity: header del plugin e corpo XLISP/Nyquist, non ANSI Common Lisp completo.
+Role: Nyquist/Audacity plugin: plugin header and XLISP/Nyquist body, not full ANSI Common Lisp.
 
 Version type: **adapted**. Start model: examples/#133 Common Lisp/hello.lisp; adattato/originale content for this suffix.
 
@@ -20,7 +20,7 @@ Expected result: Hello, World!
 
 ## Status
 
-Artefatto: **created**.
+Artifact: **created**.
 syntax: **not verified**. behavior: **not verified**.
 No positive flag is inherited from the main sample or another suffix.
 Checking only the bytes or metadata does not establish parsing or execution.

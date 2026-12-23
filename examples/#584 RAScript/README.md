@@ -27,7 +27,7 @@ Expected result: Rich Presence output with Display: and Hello, World!.
 
 Rich presence is a state string of a game: it is not published or sent to RetroAchievements.
 
-Stato iniziale: creato; sintassi e semantica in attesa. RATools compiler non configurato.
+Initial status: created; syntax and semantics pending. RATools compiler not configured.
 
 Sources:
 

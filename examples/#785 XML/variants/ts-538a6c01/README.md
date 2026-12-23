@@ -1,10 +1,10 @@
 # 0785: XML: `.ts`
 
-Qt Linguist translation-source XML, distinto da TypeScript.
+Qt Linguist translation-source XML, distinct from TypeScript.
 
 Provenience: original example written for the role of this suffix.
 
-Artefatto principale: `hello.ts`.
+Main artifact: `hello.ts`.
 
 Control provided, from the folder of the variant:
 

@@ -32,7 +32,7 @@ Syntax and behavioral verification pending.
 
 
 Remaining requirements:
-- UrWeb compiler/runtime e dipendenze native non predisposti.
+- UrWeb compiler/runtime and native dependencies not set up.
 
 ## Primary sources
 

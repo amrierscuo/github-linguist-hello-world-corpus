@@ -8,7 +8,7 @@ cobc (GnuCOBOL) 3.1.2.0
 
 ## Commands and procedure
 
-Con GnuCOBOL e la propria libreria libcob disponibili:
+With GnuCOBOL and its own libcob library available:
 
 ```sh
 mkdir -p build
@@ -18,8 +18,8 @@ cobc -x -free -o build/hello hello.cob
 ```
 
 In the test the packages were extracted in a work folder and invoked with
-COB_CONFIG_DIR, COB_COPY_DIR, LD_LIBRARY_PATH e percorsi include/library
-local. In a normal installation these paths are already configured.
+COB_CONFIG_DIR, COB_COPY_DIR, LD_LIBRARY_PATH and local include/library
+paths. In a normal installation these paths are already configured.
 
 ## Expected result
 

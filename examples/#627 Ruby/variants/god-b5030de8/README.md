@@ -4,7 +4,7 @@ Local Ruby Process Configuration, written for the original DSL; not loaded by th
 
 Provenience: original example written for the role of this suffix.
 
-Artefatto principale: `hello.god`.
+Main artifact: `hello.god`.
 
 Control provided, from the folder of the variant:
 

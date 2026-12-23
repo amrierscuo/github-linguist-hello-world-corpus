@@ -1,6 +1,6 @@
 # 0196 Erlang: variant `.app`
 
-Ruolo: Application resource Erlang (.app), con callback application:start/2.
+Role: Erlang application resource (.app), with application:start/2 callback.
 
 Type: **adapted**. Starting model: examples/#196 Erlang/hello.erl; adattato/originale content for this suffix.
 
@@ -20,7 +20,7 @@ Expected result: Hello, World!
 
 ## Status
 
-Artefatto: **created**.
+Artifact: **created**.
 syntax: **not verified**. behavior: **not verified**.
 No positive flag is inherited from the main sample or another suffix.
 Checking only the bytes or metadata does not establish parsing or execution.

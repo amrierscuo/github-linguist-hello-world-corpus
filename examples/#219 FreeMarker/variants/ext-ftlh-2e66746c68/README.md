@@ -1,6 +1,6 @@
 # 0219 FreeMarker: variant `.ftlh`
 
-Ruolo: Template FreeMarker HTML con output format e autoescaping espliciti.
+Role: FreeMarker HTML template with explicit output format and autoescaping.
 
 Type: **adapted**. Starting model: examples/#219 FreeMarker/hello.ftl; adattato/originale content for this suffix.
 
@@ -20,7 +20,7 @@ Expected result: <p> Hello, World! </p>
 
 ## Status
 
-Artefatto: **created**.
+Artifact: **created**.
 syntax: **not verified**. behavior: **not verified**.
 No positive flag is inherited from the main sample or another suffix.
 Checking only the bytes or metadata does not establish parsing or execution.

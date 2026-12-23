@@ -1,6 +1,6 @@
 # #760 WDL
 
-Voce canonica `WDL`, tipo `programming`, language_id `374521672`.
+Canonical entry `WDL`, type `programming`, language_id `374521672`.
 
 The workflow performs the `hello` task, which writes the greeting on its stdout. `read_string(stdout())` reads the file and the workflow exposes `greeting.message` equal to `Hello, World!`.
 
@@ -25,11 +25,11 @@ MINIWDL__SCHEDULER__CONTAINER_BACKEND=udocker MINIWDL__CALL_CACHE__GET=false MIN
 python3 verify_output.py /path/to/result.json
 ```
 
-Sostituire i percorsi `/path/to` con le proprie cartelle di lavoro esterne al clone. Il primo comando richiede il supporto `venv` della propria installazione Python. Il checker finale confronta sia il valore del workflow sia stdout e stderr realmente prodotti dal task. udocker esegue il container in spazio utente e non richiede di avviare Docker o riconfigurare un daemon.
+Replace the `/path/to` paths with your own working folders outside the clone. The first command requires `venv` support in your Python installation. The final checker compares both the workflow value and the stdout and stderr actually produced by the task. udocker runs the container in user space and does not require starting Docker or reconfiguring a daemon.
 
 ## Status and evidence
 
-Artefatto created, syntax verified, behavior verified.
+Artifact created, syntax verified, behavior verified.
 
 The original miniwdl runner ends with exit code 0, returns `{"greeting.message": "Hello, World!"}` and the task produces exactly `Hello, World!` followed by newline, without stderr. The parsing/typecheck and the checker on the real results pass. `miniwdl check` reports the preexisting notice `NameCollision` for the `greeting` name; the
 
@@ -38,9 +38,9 @@ The original miniwdl runner ends with exit code 0, returns `{"greeting.message":
 ## Primary sources
 
 - [WDL specification](https://github.com/openwdl/wdl/blob/wdl-1.0/SPEC.md)
-- [miniwdl originale](https://github.com/chanzuckerberg/miniwdl)
-- [Backend ufficiali miniwdl, incluso udocker](https://miniwdl.readthedocs.io/en/latest/runner_backends.html)
-- [udocker originale](https://github.com/indigo-dc/udocker)
+- [Original miniwdl](https://github.com/chanzuckerberg/miniwdl)
+- [Official miniwdl backends, including udocker](https://miniwdl.readthedocs.io/en/latest/runner_backends.html)
+- [Original udocker](https://github.com/indigo-dc/udocker)
 
 ## Extension coverage
 

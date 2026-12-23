@@ -21,8 +21,8 @@ Recorded status: syntax verified; behavior verified. Tried toolchain: Caddy 2.11
 
 Primary sources or original references of the project:
 
-- [Caddy — direttiva respond](https://caddyserver.com/docs/caddyfile/directives/respond)
-- [Caddy — riga di comando](https://caddyserver.com/docs/command-line)
+- [Caddy — respond directive](https://caddyserver.com/docs/caddyfile/directives/respond)
+- [Caddy — command line](https://caddyserver.com/docs/command-line)
 
 ## Extension coverage
 

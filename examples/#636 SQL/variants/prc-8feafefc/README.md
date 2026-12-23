@@ -4,7 +4,7 @@ Procedure SQL MySQL in local test database.
 
 Provenience: original example written for the role of this suffix.
 
-Artefatto principale: `hello.prc`.
+Main artifact: `hello.prc`.
 
 Control provided, from the folder of the variant:
 

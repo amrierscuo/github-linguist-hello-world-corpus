@@ -4,7 +4,7 @@ ISO Schematron with assertion on the original document.
 
 Provenience: original example written for the role of this suffix.
 
-Artefatto principale: `hello.sch`.
+Main artifact: `hello.sch`.
 
 Control provided, from the folder of the variant:
 

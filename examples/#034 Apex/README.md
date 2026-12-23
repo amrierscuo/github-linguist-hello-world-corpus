@@ -31,7 +31,7 @@ Build Hello, World!, control it with System.assertEquals and register it with Sy
 
 ## Toolchain and verification
 
-Node.js v22.20.0; @apexdevtools/apex-parser 5.2.0 (parser comunitario). behavior: Salesforce CLI e org di sviluppo autenticata.
+Node.js v22.20.0; @apexdevtools/apex-parser 5.2.0 (community parser). behavior: Salesforce CLI and authenticated development org.
 
 Run the commands in the example folder. `package.json` fixes the parser
 Community version 5.2.0. `check.cjs` collects errors of the lexer and the

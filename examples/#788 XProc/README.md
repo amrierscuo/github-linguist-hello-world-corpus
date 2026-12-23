@@ -17,7 +17,7 @@ Canonical entry and order from reference/languages.yml. The source and fixtures 
 
 Perform an XProc3 pipeline that produces a greeting document.
 
-La pipeline identity usa un input inline originale e porta result. Un parser XML generico non verifica il linguaggio di pipeline.
+The identity pipeline uses an original inline input and result port. A generic XML parser does not verify the pipeline language.
 
 ## Toolchain and reproduction
 
@@ -31,13 +31,13 @@ xmlcalabash hello.xpl
 
 ## Expected result and status
 
-Documento <greeting>Hello, World!</greeting>.
+Document <greeting>Hello, World!</greeting>.
 
 Artifact created: yes. syntax verified: no. behavior verified: no.
 
 Documented source; no original parser/compiler/runtime performed for this item.
 
-Impedimenti: Processore XProc3 non predisposto; validazione e pipeline pendenti.
+Blockers: XProc3 processor not set up; validation and pipeline pending.
 
 ## Primary sources
 

@@ -36,7 +36,7 @@ Syntax and behavioral verification pending.
 The script returns a string as a final value; the consumer C++ uses evaluate and controls native exceptions.
 
 Remaining requirements:
-- Qt5Script/Qt Core compiler e librerie non predisposti.
+- Qt5Script/Qt Core compiler and libraries not set up.
 
 ## Primary sources
 

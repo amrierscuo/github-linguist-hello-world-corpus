@@ -4,9 +4,9 @@
 
 **Syntax and behavior verified** on November 4, 2026. Compile and render each original template with ejs.renderFile; assert greeting and escaped input. .ect requires a distinct engine and is not tested. [Evidence](../../verification/native_20261104_178_variants_result.json).
 
-Ruolo: Template EJS/JST nello stesso sottoinsieme di interpolazione <%= greeting %>.
+Role: EJS/JST template in the same <%= greeting %> interpolation subset.
 
-Tipo variante: **alias**. Copia byte-identica di examples/#178 EJS/hello.ejs
+Variant type: **alias**. Byte-identical copy of examples/#178 EJS/hello.ejs
 
 Byte-identical copy of the stated model: byte equality is not equivalent to a new toolchain test on the new suffix.
 
@@ -23,7 +23,7 @@ EJS originale: ejs.renderFile("hello.jst", {greeting:"Hello, World!"}); controll
 Expected result: HTML exactly <h1> Hello, World! </h1> more newline; <world> is escaped correctly.
 
 ## Earlier status
-Artefatto: **created**.
+Artifact: **created**.
 syntax: **not verified**. behavior: **not verified**.
 No positive flag is inherited from the main sample or another suffix.
 Checking only the bytes or metadata does not establish parsing or execution.

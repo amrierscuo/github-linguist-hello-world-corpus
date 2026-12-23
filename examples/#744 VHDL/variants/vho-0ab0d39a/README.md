@@ -4,11 +4,11 @@
 
 **Syntax and behavior verified** for `.vho`. Exact file analyzed, elaborated and simulated by GHDL. The .vho testbench also asserts the greeting signal value. [Recorded evidence](../../verification/native_20261104_followup_2e76686f.json).
 
-Netlist VHDL strutturale scritta a mano con wire/constant cell originali; non dichiarata come export Quartus.
+Hand-written structural VHDL netlist with original wire/constant cells; not declared as a Quartus export.
 
 Provenience: original example written for the role of this suffix.
 
-Artefatto principale: `hello.vho`.
+Main artifact: `hello.vho`.
 
 Control provided, from the folder of the variant:
 

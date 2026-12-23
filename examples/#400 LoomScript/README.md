@@ -15,7 +15,7 @@ Launch an original LoomScript application and draw the greeting from run.
 
 ## Toolchain
 
-LoomSDK storico; versione da registrare
+Historical LoomSDK; version to be recorded
 
 ## Commands and procedure
 
@@ -23,7 +23,7 @@ Insert HelloWorld.ls as the main class of the Loom project; loom build; loom run
 
 ## Expected result
 
-run invoca base initialization e trace emette Hello, World!.
+run invokes base initialization and trace emits Hello, World!.
 
 ## Status
 
@@ -32,7 +32,7 @@ Syntax and behavioral verification pending.
 It is the LoomScript language of the Loom Native SDK for applicazioni/giochi. The class extends loom.Application and keeps super.run as indicated by the vendor code. It is not a SDK blockchain of the same name.
 
 Remaining requirements:
-- Loom compiler/runtime storico non predisposto; build/avvio applicazione pending.
+- Historical Loom compiler/runtime not set up; application build/startup pending.
 
 ## Primary sources
 

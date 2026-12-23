@@ -4,7 +4,7 @@ Full LaTeX document, distinct from the plain TeX source.
 
 Provenience: original example written for the role of this suffix.
 
-Artefatto principale: `hello.ltx`.
+Main artifact: `hello.ltx`.
 
 Control provided, from the folder of the variant:
 

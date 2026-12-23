@@ -4,7 +4,7 @@ Original RViz2 configuration without subscription/robot; root view name keeps gr
 
 Provenience: original example written for the role of this suffix.
 
-Artefatto principale: `hello.rviz`.
+Main artifact: `hello.rviz`.
 
 Control provided, from the folder of the variant:
 

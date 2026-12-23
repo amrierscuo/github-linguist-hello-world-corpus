@@ -1,6 +1,6 @@
 # 0233 GSC: variant `.csc`
 
-Ruolo: Client script CSC con entry point main.
+Role: CSC client script with entry point main.
 
 Type: **adapted**. Starting model: examples/#233 GSC/hello.gsc; adattato/originale content for this suffix.
 
@@ -20,7 +20,7 @@ Expected result: Hello, World!
 
 ## Status
 
-Artefatto: **created**.
+Artifact: **created**.
 syntax: **not verified**. behavior: **not verified**.
 No positive flag is inherited from the main sample or another suffix.
 Checking only the bytes or metadata does not establish parsing or execution.

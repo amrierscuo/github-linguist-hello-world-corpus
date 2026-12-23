@@ -22,8 +22,8 @@ Recorded status: syntax verified; behavior verified. Tried toolchain: Circom 2.2
 
 Primary sources or original references of the project:
 
-- [Circom — segnali e vincoli](https://docs.circom.io/circom-language/signals/)
-- [Circom — implementazione originale](https://github.com/iden3/circom)
+- [Circom — signals and constraints](https://docs.circom.io/circom-language/signals/)
+- [Circom — original implementation](https://github.com/iden3/circom)
 
 Automatic verification included: `node verify.cjs build/hello_js`.
 

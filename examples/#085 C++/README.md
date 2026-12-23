@@ -26,7 +26,7 @@ Latest extension checks:
 - `.tpp`: Variant only. Main language status and other suffixes unchanged. [Evidence](verification/native_20261104_followup_2e747070.json).
 - `.txx`: Variant only. Main language status and other suffixes unchanged. [Evidence](verification/native_20261104_followup_2e747878.json).
 
-Stampare esattamente Hello, World! seguito da newline con std::cout in C++17.
+Print exactly Hello, World! followed by newline with std::cout in C++17.
 
 ## Toolchain
 
@@ -51,7 +51,7 @@ Exit 0; exit program 0, stdout Hello, World! plus newline.
 
 syntax and behavior verified.
 
-Compilatore C++ e programma realmente eseguiti; nessun interprete sostitutivo.
+C++ compiler and program actually executed; no substitute interpreter.
 
 Actual verification of 2026-10-08T11:33:37.086545+00:00 on WSL Ubuntu 24.04.3 x86_64: [log](verification/result.json).
 The log includes hash SHA-256 of the source and the checkers, versions, commands, exit codes, stdout, stderr and test limits.

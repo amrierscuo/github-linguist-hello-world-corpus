@@ -31,8 +31,8 @@ Initial state: created; syntax and behavioral verification pending. Toolchain no
 
 Sources:
 
-- [JSONiq — specifica](https://www.jsoniq.org/docs/JSONiq/html-single/index.html)
-- [RumbleDB — motore originale](https://github.com/RumbleDB/rumble)
+- [JSONiq — specification](https://www.jsoniq.org/docs/JSONiq/html-single/index.html)
+- [RumbleDB — original engine](https://github.com/RumbleDB/rumble)
 
 ## Extension coverage
 

@@ -1,10 +1,10 @@
 # 0785: XML: `.nproj`
 
-Fixtures of the XML language for suffix .nproj associated with NuSphere PhpED project. The payload is XML original well formed; NON represents the proprietary scheme or an exportable from that application.
+Fixtures of the XML language for suffix .nproj associated with NuSphere PhpED project. The payload is original well-formed XML; it does NOT represent the proprietary scheme or an exportable from that application.
 
 Provenience: original example written for the role of this suffix.
 
-Artefatto principale: `hello.nproj`.
+Main artifact: `hello.nproj`.
 
 Control provided, from the folder of the variant:
 

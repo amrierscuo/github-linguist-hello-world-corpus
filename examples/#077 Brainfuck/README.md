@@ -10,7 +10,7 @@ The program uses a cell and arithmetic variations between the ASCII codes later.
 
 ## Toolchain and reproduction
 
-fabianishere/brainfuck 2.7.3, interprete C originale compilato con GNU C
+fabianishere/brainfuck 2.7.3, original C interpreter compiled with GNU C
 
 Command from the example folder, with the toolchain indicated available in the PATH. Run the build in a temporary copy to keep the generated files out of the corpus.
 
@@ -24,7 +24,7 @@ brainfuck hello.bf
 
 ## Expected result and status
 
-stdout esatto Hello, World! seguito da newline; exit 0.
+exact stdout Hello, World! followed by newline; exit 0.
 
 Artifact created: yes. syntax verified: yes. behavior verified: yes.
 

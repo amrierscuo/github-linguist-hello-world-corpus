@@ -1,6 +1,6 @@
 # #347 Julia REPL
 
-Voce canonica `Julia REPL`, tipo `programming`, language_id `220689142`.
+Canonical entry `Julia REPL`, type `programming`, language_id `220689142`.
 
 Record a real Julia REPL session with prompt, assignment value, greeting and exit printing.
 
@@ -8,7 +8,7 @@ Record a real Julia REPL session with prompt, assignment value, greeting and exi
 
 Official Julia native runtime and actual terminal REPL, julia version 1.13.1. Test environment: **Windows x64, Ubuntu 24.04 WSL2 for Linux tools**.
 
-Julia ufficiale 1.13.1 e pywinpty già presente su Windows. Il helper usa un terminale ConPTY senza finestra visibile, TERM=dumb e depot isolata. repl-input.txt contiene i comandi originali; replay.jl è una forma batch ausiliaria dello stesso saluto.
+Official Julia 1.13.1 and pywinpty already present on Windows. The helper uses a ConPTY terminal with no visible window, TERM=dumb and an isolated depot. repl-input.txt contains the original commands; replay.jl is an auxiliary batch form of the same greeting.
 
 Comando/procedura from the directory of the example, unless explicit indications:
 
@@ -22,14 +22,14 @@ Expected result: Prompt julia>, "World", Hello, World!, prompt exit(); PASS of t
 
 Artifact **created**; syntax **verified**; behavior **verified**.
 
-hello.julia-repl.txt è il transcript catturato realmente, distinto dal normale sorgente Julia. Il log conserva l’output terminale grezzo; il transcript rimuove solo controlli VT/cursore, normalizza CRLF e righe vuote, e omette l’avviso di terminale prima del primo prompt. Il controllo richiede prompt, valore "World", stampa e exit 0.
+hello.julia-repl.txt is the actually captured transcript, distinct from the normal Julia source. The log keeps the raw terminal output; the transcript only removes VT/cursor controls, normalizes CRLF and blank lines, and omits the terminal notice before the first prompt. The check requires prompt, value "World", print and exit 0.
 
 Remaining requirements:
 
 No residual requirement for the stated scope.
 
-Log reale: [native.json](verification/native.json), con comandi, versioni, exit code,
-stdout/stderr and SHA-256 of artifacts. `path_normalization` describes the sun
+Actual log: [native.json](verification/native.json), with commands, versions, exit codes,
+stdout/stderr and SHA-256 of artifacts. `path_normalization` describes the
 local path substitutions; `<corpus>` identifies the final sources verified
 first in staging. Tool availability checks alone do not establish parsing or execution.
 Dependencies and build outputs stay in the working directory.

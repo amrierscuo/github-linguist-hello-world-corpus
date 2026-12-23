@@ -1,6 +1,6 @@
 # #685 Stylus
 
-Voce canonica `Stylus`, tipo `markup`, language_id `359`.
+Canonical entry `Stylus`, type `markup`, language_id `359`.
 
 Fill Stylus in a CSS content rule that contains greeting.
 
@@ -8,7 +8,7 @@ Fill Stylus in a CSS content rule that contains greeting.
 
 Official stylus compiler/parser, 0.64.0. Test environment: **Windows x64, Ubuntu 24.04 WSL2 for Linux tools**.
 
-Compiler Stylus 0.64.0 autentico.
+Authentic Stylus 0.64.0 compiler.
 
 Comando/procedura from the directory of the example, unless explicit indications:
 
@@ -28,8 +28,8 @@ Remaining requirements:
 
 No residual requirement for the stated scope.
 
-Log reale: [native.json](verification/native.json), con comandi, versioni, exit code,
-stdout/stderr and SHA-256 of artifacts. `path_normalization` describes the sun
+Actual log: [native.json](verification/native.json), with commands, versions, exit codes,
+stdout/stderr and SHA-256 of artifacts. `path_normalization` describes the
 local path substitutions; `<corpus>` identifies the final sources verified
 first in staging. Tool availability checks alone do not establish parsing or execution.
 Dependencies and build outputs stay in the working directory.

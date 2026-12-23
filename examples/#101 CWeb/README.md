@@ -22,8 +22,8 @@ Recorded status: syntax verified; behavior verified. Tried toolchain: MiKTeX CTA
 
 Primary sources or original references of the project:
 
-- [CWEB — Knuth e Levy](https://www-cs-faculty.stanford.edu/~knuth/cweb.html)
-- [Implementazione CWEB](https://github.com/ascherer/cweb)
+- [CWEB — Knuth and Levy](https://www-cs-faculty.stanford.edu/~knuth/cweb.html)
+- [CWEB implementation](https://github.com/ascherer/cweb)
 
 ## Extension coverage
 

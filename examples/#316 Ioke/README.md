@@ -21,7 +21,7 @@ Invoke println on the greeting text in the Ioke runtime.
 
 ## Toolchain
 
-Ioke JVM/CLR; versione da registrare
+Ioke JVM/CLR; version to be recorded
 
 ## Commands and procedure
 
@@ -38,7 +38,7 @@ Syntax and behavioral verification pending.
 Ioke is the language to messages of the original project, distinct from Io. The .ik file is a concrete example; compatibility with Java/CLR and runtime are still tested.
 
 Remaining requirements:
-- Runtime Ioke historical unavailable; no verification with Io generico.
+- Historical Ioke runtime unavailable; no verification with generic Io.
 
 ## Primary sources
 

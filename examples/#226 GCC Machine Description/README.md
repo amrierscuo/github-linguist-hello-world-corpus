@@ -35,7 +35,7 @@ Controllare CORPUS_CHAR_00..12 nell’header generato.
 
 ## Expected result and status
 
-Le 13 macro emesse hanno i valori ASCII 72,101,108,108,111,44,32,87,111,114,108,100,33.
+The 13 emitted macros have the ASCII values 72,101,108,108,111,44,32,87,111,114,108,100,33.
 
 Artifact created: yes. syntax verified: no. behavior verified: no.
 

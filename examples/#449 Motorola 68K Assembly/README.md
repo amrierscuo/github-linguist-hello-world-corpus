@@ -1,12 +1,12 @@
 # #449 Motorola 68K Assembly
 
-Voce canonica: `Motorola 68K Assembly`, tipo `programming`, language_id `477582706`.
+Canonical entry `Motorola 68K Assembly`, type `programming`, language_id `477582706`.
 
 Assemble a Motorola 68000 program that uses Linux write and exit syscalls.
 
 ## Toolchain and reproduction
 
-GNU Binutils m68k 2.42; QEMU user 8.2.2 (pacchetti Ubuntu estratti).
+GNU Binutils m68k 2.42; QEMU user 8.2.2 (extracted Ubuntu packages).
 
 GNU Binutils m68k and qemu-m68k. .i / .inc files are included GNU as with a .s. driver .asm suffix / .x68 explicitly use the GNU dialect as, not other assemblies
 
@@ -23,7 +23,7 @@ Expected result: ELF m68k executed with exit 0; stdout exactly Hello, World! fol
 
 Artifact **created**; syntax **verified**; behavior **verified**.
 
-Il vero assembler/linker GNU produce un ELF Motorola 68000; QEMU user esegue le istruzioni e traduce le syscall Linux write/exit. Tutte le varianti .asm, .i, .inc e .x68 sono state assemblate, linkate ed eseguite separatamente; nessun esito viene ereditato solo per uguaglianza dei byte.
+The real GNU assembler/linker produces a Motorola 68000 ELF; QEMU user executes the instructions and translates the Linux write/exit syscalls. All .asm, .i, .inc and .x68 variants were assembled, linked and executed separately; no outcome is inherited just because the bytes are equal.
 
 Real test: [finish.json](verification/finish.json), with UTC, commands, versions, exit code, stdout/stderr and SHA-256 of sources.
 

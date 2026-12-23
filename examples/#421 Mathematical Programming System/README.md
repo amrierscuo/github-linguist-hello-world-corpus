@@ -20,8 +20,8 @@ Recorded status: syntax verified; behavior verified. Toolchain: Python 3.13.9 + 
 
 Sources:
 
-- [HiGHS — modello e solver](https://highs.dev/)
-- [MPS — formato IBM CPLEX](https://www.ibm.com/docs/en/icos/22.1.2?topic=standard-records-in-mps-format)
+- [HiGHS — model and solver](https://highs.dev/)
+- [MPS — IBM CPLEX format](https://www.ibm.com/docs/en/icos/22.1.2?topic=standard-records-in-mps-format)
 
 Install the dependencies in a separate directory:
 

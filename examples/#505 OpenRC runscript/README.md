@@ -28,7 +28,7 @@ Expected result: valid syntax shell; demonstrative start with Hello, World! mess
 
 The script remains in the corpus and is not installed in / etc/init.d. sh -n does not test the OpenRC functions.
 
-Registered state: syntax verified; behavioral verification pending. Toolchain: Ubuntu POSIX sh syntax only. [Log](verification/result.json). Sintassi POSIX shell verificata; openrc-run non eseguito. Semantica e funzioni OpenRC pendenti.
+Registered state: syntax verified; behavioral verification pending. Toolchain: Ubuntu POSIX sh syntax only. [Log](verification/result.json). POSIX shell syntax verified; openrc-run not executed. OpenRC semantics and functions pending.
 
 Sources:
 

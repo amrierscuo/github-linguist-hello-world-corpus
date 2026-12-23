@@ -8,7 +8,7 @@ Original man page of the 3x section; .in is a static template without replacemen
 
 Provenience: original example written for the role of this suffix.
 
-Artefatto principale: `hello.3x`.
+Main artifact: `hello.3x`.
 
 Control provided, from the folder of the variant:
 

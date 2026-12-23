@@ -1,10 +1,10 @@
 # 0785: XML: `.dita`
 
-Topic DITA con contenuto originale.
+DITA topic with original content.
 
 Provenience: original example written for the role of this suffix.
 
-Artefatto principale: `hello.dita`.
+Main artifact: `hello.dita`.
 
 Control provided, from the folder of the variant:
 

@@ -2,7 +2,7 @@
 
 Role: Build file in the Dockerfile language; suffix does not indicate YAML/Quadlet .container.
 
-Tipo variante: **alias**. Copia byte-identica di examples/#168 Dockerfile/Dockerfile
+Variant type: **alias**. Byte-identical copy of examples/#168 Dockerfile/Dockerfile
 
 Byte-identical copy of the stated model: byte equality is not equivalent to a new toolchain test on the new suffix.
 
@@ -20,7 +20,7 @@ Expected result: Parser: FROM alpine: 3.22.2 and CMD exec-form correct; runtime 
 
 ## Status
 
-Artefatto: **created**.
+Artifact: **created**.
 syntax: **not verified**. behavior: **not verified**.
 No positive flag is inherited from the main sample or another suffix.
 Checking only the bytes or metadata does not establish parsing or execution.

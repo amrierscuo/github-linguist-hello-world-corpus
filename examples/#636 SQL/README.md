@@ -14,7 +14,7 @@ Canonical entry and order from reference/languages.yml. The source and fixtures 
 
 Execute SQL and return greeting Hello, World!.
 
-Dialetto SQLite dichiarato; SELECT viene realmente analizzato ed eseguito su database in memoria.
+Declared SQLite dialect; SELECT is actually parsed and executed on an in-memory database.
 
 ## Toolchain and reproduction
 

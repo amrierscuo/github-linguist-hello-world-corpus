@@ -4,7 +4,7 @@ Interface Sorbet RBI; the body is intentionally declaring.
 
 Provenience: original example written for the role of this suffix.
 
-Artefatto principale: `hello.rbi`.
+Main artifact: `hello.rbi`.
 
 Control provided, from the folder of the variant:
 

@@ -20,7 +20,7 @@ tsc --jsx react-jsx --module commonjs --target es2020 --skipLibCheck --outDir bu
 
 ## Expected result and status
 
-<p>Hello, World!</p> su stdout.
+<p>Hello, World!</p> on stdout.
 
 Artifact created: yes. syntax verified: yes. behavior verified: yes.
 

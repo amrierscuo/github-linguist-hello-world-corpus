@@ -4,7 +4,7 @@ Textual variation of the same format, with canon suffix .swig.
 
 Origin: copy of the original `examples/#644 SWIG/hello.i` file.
 
-Artefatto principale: `hello.swig`.
+Main artifact: `hello.swig`.
 
 Control provided, from the folder of the variant:
 

@@ -13,7 +13,7 @@ Run `llvm-rs-cc -I <AOSP RS headers> -target-api 23 -o obj -d obj hello.fs; comp
 <details>
 <summary>Earlier instructions and evidence</summary>
 
-Voce canonica `Filterscript`, tipo `programming`, language_id `112`.
+Canonical entry `Filterscript`, type `programming`, language_id `112`.
 
 Describe an Android FilterScript kernel that writes the ASCII character corresponding to each U8 allocation index of thirteen items.
 
@@ -41,10 +41,10 @@ Remaining requirements:
 
 - Historical Android FilterScript compiler/SDK runtime and compatible device/emulator are unavailable.
 
-Log reale: [native.json](verification/native.json), con comandi, versioni, exit code,
-stdout/stderr and SHA-256 of artifacts. `path_normalization` describes the sun
-sostituzioni dei percorsi locali; `<corpus>` identifica la collocazione finale dei
-sources verified in staging. The only available probe do not attest parsing
+Actual log: [native.json](verification/native.json), with commands, versions, exit codes,
+stdout/stderr and SHA-256 of artifacts. `path_normalization` describes the
+local path substitutions; `<corpus>` identifies the final location of the
+sources verified in staging. Tool availability checks alone do not establish parsing
 or execution. Dependencies and build outputs stay in the working directory.
 
 ## Primary sources

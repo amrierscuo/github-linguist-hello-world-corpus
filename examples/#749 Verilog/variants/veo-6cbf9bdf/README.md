@@ -4,7 +4,7 @@ Verilog instance template to be included in the caller.
 
 Provenience: original example written for the role of this suffix.
 
-Artefatto principale: `hello.veo`.
+Main artifact: `hello.veo`.
 
 Control provided, from the folder of the variant:
 

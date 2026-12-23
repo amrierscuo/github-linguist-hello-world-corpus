@@ -1,10 +1,10 @@
 # 0385: Limbo: `.m`
 
-Ruolo: Interfaccia di modulo Limbo: dichiarazioni pubbliche, nessun implement init.
+Role: Limbo module interface: public declarations, no implement init.
 
 Origin: Original source written for the specific role of the variant, using the mentioned documentation.
 
-Required toolchain: Inferno/Limbo; versione da registrare. The exact toolchain version for this variant was not verified in this batch.
+Required toolchain: Inferno/Limbo; version to be recorded. The exact toolchain version for this variant was not verified in this batch.
 
 Proposed verification procedure, not performed, by the directory of the variant:
 

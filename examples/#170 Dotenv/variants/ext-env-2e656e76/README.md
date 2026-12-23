@@ -2,7 +2,7 @@
 
 Role: Dotenv file; .env suffix with the same key/value of the .env.example. model
 
-Tipo variante: **alias**. Copia byte-identica di examples/#170 Dotenv/.env.example
+Variant type: **alias**. Byte-identical copy of examples/#170 Dotenv/.env.example
 
 Byte-identical copy of the stated model: byte equality is not equivalent to a new toolchain test on the new suffix.
 
@@ -20,7 +20,7 @@ Expected result: Item exactly { GREETING: "Hello, World!" }; printed greeting an
 
 ## Status
 
-Artefatto: **created**.
+Artifact: **created**.
 syntax: **not verified**. behavior: **not verified**.
 No positive flag is inherited from the main sample or another suffix.
 Checking only the bytes or metadata does not establish parsing or execution.

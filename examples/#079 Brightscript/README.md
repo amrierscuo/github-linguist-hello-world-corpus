@@ -24,7 +24,7 @@ brs hello.brs
 
 ## Expected result and status
 
-stdout esatto Hello, World! seguito da newline; exit 0.
+exact stdout Hello, World! followed by newline; exit 0.
 
 Artifact created: yes. syntax verified: no. behavior verified: no (only an unofficial brs reference run).
 

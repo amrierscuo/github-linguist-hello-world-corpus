@@ -2,7 +2,7 @@
 
 Role: Source FLUX UMass in the same .fx format; not InfluxDB Flux language.
 
-Tipo variante: **alias**. Copia byte-identica di examples/#202 FLUX/hello.fx
+Variant type: **alias**. Byte-identical copy of examples/#202 FLUX/hello.fx
 
 Byte-identical copy of the stated model: byte equality is not equivalent to a new toolchain test on the new suffix.
 
@@ -20,7 +20,7 @@ Expected result: Generazione/compilazione successful; server outputs a Hello, Wo
 
 ## Status
 
-Artefatto: **created**.
+Artifact: **created**.
 syntax: **not verified**. behavior: **not verified**.
 No positive flag is inherited from the main sample or another suffix.
 Checking only the bytes or metadata does not establish parsing or execution.

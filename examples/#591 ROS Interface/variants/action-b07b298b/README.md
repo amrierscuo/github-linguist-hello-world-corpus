@@ -1,10 +1,10 @@
 # 0591: ROS Interface: `.action`
 
-Interfaccia ROS action con goal, result e feedback.
+ROS action interface with goal, result and feedback.
 
 Provenience: original example written for the role of this suffix.
 
-Artefatto principale: `hello.action`.
+Main artifact: `hello.action`.
 
 Control provided, from the folder of the variant:
 

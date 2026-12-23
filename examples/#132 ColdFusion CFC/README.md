@@ -17,7 +17,7 @@ Run the Lucee Express server on a private loopback port, then fetch `/check.cfm`
 <details>
 <summary>Earlier instructions and evidence</summary>
 
-Voce canonica: `ColdFusion CFC`, tipo `programming`, `language_id: 65`.
+Canonical entry `ColdFusion CFC`, type `programming`, `language_id: 65`.
 
 Define the CFML Greeting component and call hello() from the control template, also checking a different recipient.
 
@@ -39,13 +39,13 @@ Expected result: Component loaded; hello() returns Hello, World!; hello( "Reader
 
 Artifact **created**; syntax verification **pending**; behavioral verification **pending**.
 
-La voce canonica CFC è separata dal template ColdFusion. Il saluto è il risultato effettivo di un metodo, e il controllo usa un secondo argomento. Nessuna invocazione del componente è attestata finché il motore manca.
+The canonical CFC entry is separate from the ColdFusion template. The greeting is the actual result of a method, and the check uses a second argument. No invocation of the component is attested as long as the engine is missing.
 
 Remaining requirements:
 
 - No Adobe ColdFusion/Lucee engine is configured to load and invoke the component.
 
-Log reale: [native.json](verification/native.json), con comandi, exit code, stdout/stderr,
+Actual log: [native.json](verification/native.json), with commands, exit codes, stdout/stderr,
 toolchain versions and SHA-256 values for the artifacts. The `path_normalization` property documents
 local route replacements. `<corpus>` identifies the relative files included in
 final corpus, which were first verified in the staging directory.

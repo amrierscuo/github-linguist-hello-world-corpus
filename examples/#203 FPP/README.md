@@ -13,7 +13,7 @@ Run `fpp-check hello.fpp; fpp-to-json -d output hello.fpp`.
 <details>
 <summary>Earlier instructions and evidence</summary>
 
-Voce canonica `FPP`, tipo `programming`, language_id `252360067`.
+Canonical entry `FPP`, type `programming`, language_id `252360067`.
 
 Declare a constant Greeting string in the Corpus module of the NASA FPP language.
 
@@ -21,7 +21,7 @@ Declare a constant Greeting string in the Corpus module of the NASA FPP language
 
 Required authentic toolchain not available/configured, unavailable / not verified. Test environment: **Windows x64**.
 
-Richiede gli strumenti autentici NASA FPP. La build corrente upstream usa Scala/sbt e JDK 25; non sono configurati qui. Il modello è una dichiarazione FPP, quindi l’obiettivo è il valore della costante, non un processo console autonomo.
+Requires the authentic NASA FPP tools. The current upstream build uses Scala/sbt and JDK 25; they are not configured here. The model is an FPP declaration, so the goal is the value of the constant, not a standalone console process.
 
 Comando/procedura from the directory of the example, unless explicit indications:
 
@@ -41,10 +41,10 @@ Remaining requirements:
 
 - FPP analysis/translation tools are unavailable; current upstream build requires Scala sbt and JDK 25.
 
-Log reale: [native.json](verification/native.json), con comandi, versioni, exit code,
-stdout/stderr and SHA-256 of artifacts. `path_normalization` describes the sun
-sostituzioni dei percorsi locali; `<corpus>` identifica la collocazione finale dei
-sources verified in staging. The only available probe do not attest parsing
+Actual log: [native.json](verification/native.json), with commands, versions, exit codes,
+stdout/stderr and SHA-256 of artifacts. `path_normalization` describes the
+local path substitutions; `<corpus>` identifies the final location of the
+sources verified in staging. Tool availability checks alone do not establish parsing
 or execution. Dependencies and build outputs stay in the working directory.
 
 ## Primary sources

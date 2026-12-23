@@ -1,10 +1,10 @@
 # 0785: XML: `.fxml`
 
-JavaFX FXML con Label originale.
+JavaFX FXML with original Label.
 
 Provenience: original example written for the role of this suffix.
 
-Artefatto principale: `hello.fxml`.
+Main artifact: `hello.fxml`.
 
 Control provided, from the folder of the variant:
 

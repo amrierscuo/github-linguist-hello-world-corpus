@@ -1,10 +1,10 @@
 # 0785: XML: `.vstemplate`
 
-Visual Studio item-template XML con source companion originale.
+Visual Studio item-template XML with original companion source.
 
 Provenience: original example written for the role of this suffix.
 
-Artefatto principale: `hello.vstemplate`.
+Main artifact: `hello.vstemplate`.
 
 Control provided, from the folder of the variant:
 

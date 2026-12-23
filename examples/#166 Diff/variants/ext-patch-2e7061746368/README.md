@@ -6,7 +6,7 @@
 
 Role: Textual Alias of the same format and of the same programma/dataset of the original model.
 
-Tipo variante: **alias**. Copia byte-identica di examples/#166 Diff/hello.diff
+Variant type: **alias**. Byte-identical copy of examples/#166 Diff/hello.diff
 
 Byte-identical copy of the stated model: byte equality is not equivalent to a new toolchain test on the new suffix.
 
@@ -23,7 +23,7 @@ GNU patch --dry-run -p1 -d <copia-fixture-originale> < hello.patch; applicare al
 Expected result: diff exit 1 because there are differences; patch exit 0; resulting file equal to after/hello.txt.
 
 ## Earlier status and evidence
-Artefatto: **created**.
+Artifact: **created**.
 syntax: **not verified**. behavior: **not verified**.
 No positive flag is inherited from the main sample or another suffix.
 Checking only the bytes or metadata does not establish parsing or execution.

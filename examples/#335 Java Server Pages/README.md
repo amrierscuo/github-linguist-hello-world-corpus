@@ -22,9 +22,9 @@ Sources:
 
 - [Apache Tomcat — Jasper JSP engine](https://tomcat.apache.org/tomcat-10.1-doc/jasper-howto.html)
 
-Il checker avvia Tomcat soltanto su 127.0.0.1 e una porta assegnata dal sistema, richiede la pagina, controlla corpo e Content-Type e arresta/distrugge il server in finally. I file Jasper generati vanno in build/tomcat.
+The checker starts Tomcat only on 127.0.0.1 and a system-assigned port, requests the page, checks body and Content-Type and stops/destroys the server in finally. The generated Jasper files go into build/tomcat.
 
-Classpath: tomcat-embed-core, tomcat-embed-el e tomcat-embed-jasper 10.1.42; ecj 3.33.0; jakarta.annotation-api 2.1.1. Artifact originali da Maven Central. Su Windows separare i JAR con punto e virgola, su Unix con due punti.
+Classpath: tomcat-embed-core, tomcat-embed-el and tomcat-embed-jasper 10.1.42; ecj 3.33.0; jakarta.annotation-api 2.1.1. Original artifacts from Maven Central. On Windows separate the JARs with semicolons, on Unix with colons.
 
 ## Extension coverage
 

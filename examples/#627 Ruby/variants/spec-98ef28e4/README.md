@@ -1,10 +1,10 @@
 # 0627: Ruby: `.spec`
 
-Spec Ruby con assertion nel DSL MSpec/RSpec storico, non puts rinominato.
+Ruby spec with an assertion in the historical MSpec/RSpec DSL, not a renamed puts.
 
 Provenience: original example written for the role of this suffix.
 
-Artefatto principale: `hello.spec`.
+Main artifact: `hello.spec`.
 
 Control provided, from the folder of the variant:
 

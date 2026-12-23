@@ -4,13 +4,13 @@ Canonical entry and order from reference/languages.yml. The source and fixtures 
 
 ## Goal
 
-Interpretare Nushell e stampare Hello, World!.
+Interpret Nushell and print Hello, World!.
 
 let alloy audience and the $ "..." interpolated string uses ($audience).The original performer is started without loading the personal configuration.
 
 ## Toolchain and reproduction
 
-Nushell0.116.1 ufficiale Windows
+Nushell0.116.1 official Windows
 
 Commands from the example folder; use tools installed in PATH and a temporary copy for build/output. The test dependencies are isolated in work.
 
@@ -20,7 +20,7 @@ nu --no-config-file hello.nu
 
 ## Expected result and status
 
-Hello, World! seguito da newline; exit0.
+Hello, World! followed by a newline; exit0.
 
 Artifact created: yes. syntax verified: yes. behavior verified: yes.
 

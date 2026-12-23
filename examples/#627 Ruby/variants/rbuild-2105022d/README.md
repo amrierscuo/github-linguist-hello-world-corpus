@@ -4,7 +4,7 @@ Build Ruby script with original Rake task; suffix does not impose a different Ru
 
 Provenience: original example written for the role of this suffix.
 
-Artefatto principale: `hello.rbuild`.
+Main artifact: `hello.rbuild`.
 
 Control provided, from the folder of the variant:
 

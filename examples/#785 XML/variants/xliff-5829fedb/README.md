@@ -1,10 +1,10 @@
 # 0785: XML: `.xliff`
 
-XLIFF1.2 translation unit originale.
+Original XLIFF1.2 translation unit.
 
 Provenience: original example written for the role of this suffix.
 
-Artefatto principale: `hello.xliff`.
+Main artifact: `hello.xliff`.
 
 Control provided, from the folder of the variant:
 

@@ -4,7 +4,7 @@ Configuration Vim in Vimscript, loaded in the trial process with -u.
 
 Origin: copy of the original `examples/#754 Vim script/hello.vim` file.
 
-Artefatto principale: `hello.vimrc`.
+Main artifact: `hello.vimrc`.
 
 Control provided, from the folder of the variant:
 

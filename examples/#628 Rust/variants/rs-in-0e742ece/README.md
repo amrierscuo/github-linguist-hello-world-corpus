@@ -4,7 +4,7 @@ Textual variation of the same format, with canon suffix .rs.in.
 
 Origin: copy of the original `examples/#628 Rust/hello.rs` file.
 
-Artefatto principale: `hello.rs.in`.
+Main artifact: `hello.rs.in`.
 
 Control provided, from the folder of the variant:
 

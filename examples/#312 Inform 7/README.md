@@ -8,7 +8,7 @@ inform7 version 10.1.2 'Krypton' (29 August 2022); Inform 6 Inform 6.41 for Linu
 
 ## Commands and procedure
 
-inform7 -internal <risorse-vendor> -external build/external -transient build/transient -no-index -no-problems -no-census-update -format=Inform6/16 -source hello.ni -o build/hello.inf; inform6 -wSDv8 build/hello.inf build/hello.z8; dfrotz -m build/hello.z8 (stdin: quit più newline)
+inform7 -internal <risorse-vendor> -external build/external -transient build/transient -no-index -no-problems -no-census-update -format=Inform6/16 -source hello.ni -o build/hello.inf; inform6 -wSDv8 build/hello.inf build/hello.z8; dfrotz -m build/hello.z8 (stdin: quit plus newline)
 
 ## Expected result
 
@@ -21,7 +21,7 @@ syntax and behavior verified.
 The rules in natural language are compiled by Inform 7, translated into the Backend Inform 6 and interpreted by Frotz as true story Z-machine v8. The standard final menu is part of the transcript; no stdout is required composed only by the greeting. Story/Inter/output binaries remain in work.
 
 Actual verification of 2026-10-08T12:34:30.772531+00:00 on WSL Ubuntu 24.04.3 x86_64: [log](verification/result.json).
-The log retains SHA-256 of sorgenti/checker, versioni/comandi real, exit codes, stdout/stderr and test limits.
+The log keeps the SHA-256 of sources and checker, the actual versions and commands, exit codes, stdout/stderr and test limits.
 
 ## Primary sources
 

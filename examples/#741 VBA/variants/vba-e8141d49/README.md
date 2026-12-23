@@ -4,7 +4,7 @@ Textual variation of the same format, with canon suffix .vba.
 
 Origin: copy of the original `examples/#741 VBA/hello.bas` file.
 
-Artefatto principale: `hello.vba`.
+Main artifact: `hello.vba`.
 
 Control provided, from the folder of the variant:
 

@@ -4,7 +4,7 @@ Profile DITAVAL which includes the original topic intended for World.
 
 Provenience: original example written for the role of this suffix.
 
-Artefatto principale: `hello.ditaval`.
+Main artifact: `hello.ditaval`.
 
 Control provided, from the folder of the variant:
 

@@ -1,6 +1,6 @@
 # GLSL .glsl
 
-Stadio originale `frag`. File: `hello.glsl`.
+Original stage `frag`. File: `hello.glsl`.
 
 Status: syntax and behavior verified in OpenGL.
 
@@ -17,8 +17,8 @@ verified native execution separately for this file. With Python, ModernGL 5.12.0
 LIBGL_ALWAYS_SOFTWARE=1 python ../../verification/render_opengl.py --stage frag hello.glsl
 ```
 
-Readback RGB8 esatto dei 13 code point ASCII.
+Exact RGB8 readback of the 13 ASCII code points.
 
-[Log reale](../../verification/opengl_native.json) records versions, UTC timestamp, commands, exit codes, stdout/stderr, source SHA256 and per-file results. The shader bytes are unchanged. [Procedura principale](../../README.md).
+[Actual log](../../verification/opengl_native.json) records versions, UTC timestamp, commands, exit codes, stdout/stderr, source SHA256 and per-file results. The shader bytes are unchanged. [Main procedure](../../README.md).
 
 Sources: [GLSL](https://registry.khronos.org/OpenGL/specs/gl/GLSLangSpec.4.50.pdf), [glslang](https://github.com/KhronosGroup/glslang), [SPIRV-Tools](https://github.com/KhronosGroup/SPIRV-Tools).

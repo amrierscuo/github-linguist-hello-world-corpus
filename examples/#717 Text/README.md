@@ -20,7 +20,7 @@ python verify.py
 
 ## Expected result and status
 
-Hello, World! con LF finale.
+Hello, World! with a final LF.
 
 Artifact created: yes. syntax verified: yes. behavior verified: yes.
 

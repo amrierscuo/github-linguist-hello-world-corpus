@@ -4,7 +4,7 @@ Textual variation of the same format, with canon suffix .desktop.in.
 
 Origin: copy of the original `examples/#812 desktop/hello.desktop` file.
 
-Artefatto principale: `hello.desktop.in`.
+Main artifact: `hello.desktop.in`.
 
 Control provided, from the folder of the variant:
 

@@ -32,7 +32,7 @@ Syntax and behavioral verification pending.
 
 
 Remaining requirements:
-- Compiler/runtime Pyret non predisposto; valutazione pending.
+- Pyret compiler/runtime not set up; evaluation pending.
 
 ## Primary sources
 

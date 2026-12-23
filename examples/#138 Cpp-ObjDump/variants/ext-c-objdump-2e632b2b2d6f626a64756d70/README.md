@@ -2,7 +2,7 @@
 
 Role: Disassembly objdump authentic textual of the C++ program already present: only alias of the format, not code C+++ compiled.
 
-Tipo variante: **alias**. Copia byte-identica di examples/#138 Cpp-ObjDump/hello.cppobjdump
+Variant type: **alias**. Byte-identical copy of examples/#138 Cpp-ObjDump/hello.cppobjdump
 
 Byte-identical copy of the stated model: byte equality is not equivalent to a new toolchain test on the new suffix.
 
@@ -20,7 +20,7 @@ Expected result: Dump ELF x86_64 with <main>: and .rodata section; strings ident
 
 ## Status
 
-Artefatto: **created**.
+Artifact: **created**.
 syntax: **not verified**. behavior: **not verified**.
 No positive flag is inherited from the main sample or another suffix.
 Checking only the bytes or metadata does not establish parsing or execution.

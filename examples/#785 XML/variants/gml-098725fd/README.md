@@ -4,7 +4,7 @@ Fixture GML feature collection without private geospatial data.
 
 Provenience: original example written for the role of this suffix.
 
-Artefatto principale: `hello.gml`.
+Main artifact: `hello.gml`.
 
 Control provided, from the folder of the variant:
 

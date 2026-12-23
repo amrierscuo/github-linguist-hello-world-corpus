@@ -34,14 +34,14 @@ Follow the manual to configure jff-algol and runtime paths.
 
 ## Status
 
-created; syntax and behavior **non verificate**. There are no jff-algol or
-its toolchain C/Cygwin in the PATH of the environment.
-the syntax and the procedures documented by the author; this review of the sources
-do not replace compilation. See `verification.log`.
+created; syntax and behavior **not verified**. There are no jff-algol or
+its C/Cygwin toolchain in the PATH of the environment.
+The sources document the syntax and the procedures of the author; this review of the sources
+does not replace compilation. See `verification.log`.
 
 ## Primary source
 
-- [Manuale dell'autore di jff-algol, conservato nell'archivio ALGOL](https://gtoal.com/languages/algol60/jff-algol-60-compiler/doc/jff-manual.pdf)
+- [jff-algol author's manual, kept in the ALGOL archive](https://gtoal.com/languages/algol60/jff-algol-60-compiler/doc/jff-manual.pdf)
 
 ## Extension coverage
 

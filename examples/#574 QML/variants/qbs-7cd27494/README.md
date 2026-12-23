@@ -4,7 +4,7 @@ Project Qbs with a JavaScript rule that produces greeting; distinct from QtQuick
 
 Provenience: original example written for the role of this suffix.
 
-Artefatto principale: `hello.qbs`.
+Main artifact: `hello.qbs`.
 
 Control provided, from the folder of the variant:
 

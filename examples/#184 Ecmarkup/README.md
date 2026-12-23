@@ -20,7 +20,7 @@ Recorded status: syntax verified; behavior verified. Toolchain: Node.js 22.20.0 
 
 Sources of linguaggio/formato and original implementations:
 
-- [Ecmarkup — progetto TC39](https://github.com/tc39/ecmarkup)
+- [Ecmarkup — TC39 project](https://github.com/tc39/ecmarkup)
 
 Install the dependencies in a separate directory:
 

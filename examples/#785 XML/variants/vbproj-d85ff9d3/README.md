@@ -4,7 +4,7 @@ Fixture MSBuild XML with PropertyGroup and Target; .vbproj extension retains the
 
 Provenience: original example written for the role of this suffix.
 
-Artefatto principale: `hello.vbproj`.
+Main artifact: `hello.vbproj`.
 
 Control provided, from the folder of the variant:
 

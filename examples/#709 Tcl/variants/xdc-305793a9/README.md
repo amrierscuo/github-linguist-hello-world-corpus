@@ -4,7 +4,7 @@ Constraint Tcl for Xilinx XDC timing; requires a design with clk port.
 
 Provenience: original example written for the role of this suffix.
 
-Artefatto principale: `hello.xdc`.
+Main artifact: `hello.xdc`.
 
 Control provided, from the folder of the variant:
 

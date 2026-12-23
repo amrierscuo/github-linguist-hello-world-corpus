@@ -10,7 +10,7 @@ Concatenation builds greeting, Print produces greeting and QUIT_GAP (0) conclude
 
 ## Toolchain and reproduction
 
-GAP 4.12.1, pacchetti Ubuntu 4.12.1-2build2
+GAP 4.12.1, Ubuntu packages 4.12.1-2build2
 
 Commands in the example folder with the tools available in PATH. Use a temporary copy for build and output; test dependencies are isolated in work.
 
@@ -20,7 +20,7 @@ gap -q -A -T hello.g
 
 ## Expected result and status
 
-stdout esattamente Hello, World! seguito da newline; exit 0.
+stdout is exactly Hello, World! followed by a newline; exit 0.
 
 Artifact created: yes. syntax verified: yes. behavior verified: yes.
 

@@ -4,7 +4,7 @@ Command ClassData for Python Cinema 4D plugins; no ID plugin invented.
 
 Provenience: original example written for the role of this suffix.
 
-Artefatto principale: `hello.pyp`.
+Main artifact: `hello.pyp`.
 
 Control provided, from the folder of the variant:
 

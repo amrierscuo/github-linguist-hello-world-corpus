@@ -15,7 +15,7 @@ Canonical entry from the corpus's `reference/languages.yml`. The reference and i
 
 ## Goal
 
-Eseguire Print in BlitzBasic e visualizzare Hello, World!.
+Run Print in BlitzBasic and display Hello, World!.
 
 The .bb extension is shared with BitBake, but this file uses the syntax BASIC of Blitz3D. The source does not require graphics, media or external resources.
 

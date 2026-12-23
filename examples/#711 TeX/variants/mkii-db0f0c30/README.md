@@ -4,7 +4,7 @@ ConTeXt document for MKII generation, without macros that depend on other genera
 
 Provenience: original example written for the role of this suffix.
 
-Artefatto principale: `hello.mkii`.
+Main artifact: `hello.mkii`.
 
 Control provided, from the folder of the variant:
 

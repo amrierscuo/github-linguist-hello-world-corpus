@@ -1,4 +1,4 @@
-# #194 Emacs Lisp variante `.emacs.desktop`
+# #194 Emacs Lisp variant `.emacs.desktop`
 
 Original file with specific role of the suffix.Explainly executed with GNU Emacs 29.3, without inherit the verification of another file.
 
@@ -10,6 +10,6 @@ emacs -Q --batch --eval '(require '"'"'desktop)' --load variants/ext-emacs-deskt
 
 Result real `Hello, World!`, exit 0. syntax and behavior verified `2026-10-08T23:33:35.178799+00:00`.
 
-[Log della verifica](../../verification/runtime.json) with command and SHA-256 of this file.
+[Verification log](../../verification/runtime.json) with command and SHA-256 of this file.
 
 The desktop fixture restores corpus-greeting via Lisp loading. The graphical restoration of a session is not part of the test.

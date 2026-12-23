@@ -23,7 +23,7 @@ re2c hello.re -o <output>/hello.cpp; g++ <output>/hello.cpp -o <output>/hello; <
 Expected result: Hello, World!
 
 ## Earlier status and evidence
-Artefatto: **created**.
+Artifact: **created**.
 syntax: **not verified**. behavior: **not verified**.
 No positive flag is inherited from the main sample or another suffix.
 Checking only the bytes or metadata does not establish parsing or execution.

@@ -4,7 +4,7 @@ Role: Alias extension for the same text format as the main source.
 
 Origin: Byte-identical copy of the original corpus source: examples/#468 NewLisp/hello.nl.
 
-Required toolchain: newLISP10.7.5 Linux ufficiale Ubuntu. The exact toolchain version for this variant was not verified in this batch.
+Required toolchain: newLISP10.7.5 official Linux Ubuntu. The exact toolchain version for this variant was not verified in this batch.
 
 Proposed verification procedure, not performed, by the directory of the variant:
 

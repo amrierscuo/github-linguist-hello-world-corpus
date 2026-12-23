@@ -4,7 +4,7 @@ ReScript interface that describes the binding name of the original implementatio
 
 Provenience: original example written for the role of this suffix.
 
-Artefatto principale: `Hello.resi`.
+Main artifact: `Hello.resi`.
 
 Control provided, from the folder of the variant:
 

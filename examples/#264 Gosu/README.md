@@ -13,7 +13,7 @@ Run `java -cp <Gosu jars> gw.lang.Gosu -classpath . Run.gsp`.
 <details>
 <summary>Earlier instructions and evidence</summary>
 
-Voce canonica `Gosu`, tipo `programming`, language_id `134`.
+Canonical entry `Gosu`, type `programming`, language_id `134`.
 
 Define the Gosu Hello class with a main static that concatenates and prints greeting.
 
@@ -29,7 +29,7 @@ Comando/procedura from the directory of the example, unless explicit indications
 Toolchain Gosu: aggiungere la directory della classe al classpath e invocare Hello.main(new String[0]) dal launcher/host della distribuzione
 ```
 
-Expected result: Accepted class; main invocation emette Hello, World!.
+Expected result: Accepted class; main invocation emits Hello, World!.
 
 ## Status and evidence
 
@@ -41,8 +41,8 @@ Remaining requirements:
 
 - Gosu compiler/runtime is not configured.
 
-Log reale: [native.json](verification/native.json), con comandi, versioni, exit code,
-stdout/stderr and SHA-256 of artifacts. `path_normalization` describes the sun
+Actual log: [native.json](verification/native.json), with commands, versions, exit codes,
+stdout/stderr and SHA-256 of artifacts. `path_normalization` describes the
 local path substitutions; `<corpus>` identifies the final sources verified
 first in staging. Tool availability checks alone do not establish parsing or execution.
 Dependencies and build outputs stay in the working directory.

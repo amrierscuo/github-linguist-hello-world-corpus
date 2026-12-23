@@ -1,6 +1,6 @@
 # 0304: INI: `.url`
 
-Ruolo: Internet shortcut Windows con destinazione riservata example.invalid; nessuna navigazione.
+Role: Windows Internet shortcut with reserved destination example.invalid; no navigation.
 
 Origin: Original source written for the specific role of the variant, using the mentioned documentation.
 

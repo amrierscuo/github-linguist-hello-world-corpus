@@ -12,7 +12,7 @@ Proposed verification procedure, not performed, by the directory of the variant:
 Usare la toolchain del README principale sul file hello.logtalk; eventuali file generati e rinomine richieste dal compilatore vanno in una directory di lavoro.
 ```
 
-Expected result: Oggetto/public preached compiled; message send emette Hello, World! more newline, exit 0.
+Expected result: Object/public preached compiled; message send emits Hello, World! more newline, exit 0.
 
 Individual status: artifact created `true`, syntax verified `false`, behavior verified `false`. Greeting data or configuration alone does not establish execution.
 

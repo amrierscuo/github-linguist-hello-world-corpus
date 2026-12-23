@@ -4,11 +4,11 @@
 
 **Syntax and behavior verified** for `.ddl`. Native SQLite engine through CPython sqlite3, using a new in-memory database; execute every SQL statement in the exact file and assert its only result set. [Recorded evidence](../../verification/native_20261104_followup_2e64646c.json).
 
-SQL DDL SQLite con tabella e dato originale.
+SQLite SQL DDL with a table and original data.
 
 Provenience: original example written for the role of this suffix.
 
-Artefatto principale: `hello.ddl`.
+Main artifact: `hello.ddl`.
 
 Control provided, from the folder of the variant:
 

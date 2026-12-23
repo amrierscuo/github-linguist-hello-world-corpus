@@ -4,7 +4,7 @@ Textual variation of the same format, with canon suffix .pm.
 
 Origin: copy of the original `examples/#781 X PixMap/hello.xpm` file.
 
-Artefatto principale: `hello.pm`.
+Main artifact: `hello.pm`.
 
 Control provided, from the folder of the variant:
 

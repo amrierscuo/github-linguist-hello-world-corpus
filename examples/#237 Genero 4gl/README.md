@@ -25,7 +25,7 @@ MAIN defines the program, DISPLAY issues string concatenation by |||. The toolch
 
 ## Toolchain and reproduction
 
-Genero BDL fglcomp e fglrun; versioni effettive da registrare
+Genero BDL fglcomp and fglrun; actual versions to be recorded
 
 Commands in the example folder with the tools available in PATH. Use a temporary copy for build and output; test dependencies are isolated in work.
 
@@ -45,7 +45,7 @@ Artifact created: yes. syntax verified: no. behavior verified: no.
 
 Documented source; no native parser/compilatore/runtime performed for this item.
 
-Impedimenti: Compilatore/runtime proprietari Genero BDL non preparati; sintassi ed esecuzione pendenti.
+Blockers: Proprietary Genero BDL compiler/runtime not set up; syntax and execution pending.
 
 ## Primary sources
 

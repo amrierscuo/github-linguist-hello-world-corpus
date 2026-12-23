@@ -20,8 +20,8 @@ Recorded status: syntax verified; behavior verified. Toolchain: Python 3.13.9 + 
 
 Sources of linguaggio/formato and original implementations:
 
-- [EditorConfig — specifica e proprietà](https://editorconfig.org/)
-- [EditorConfig core Python originale](https://github.com/editorconfig/editorconfig-core-py)
+- [EditorConfig — specification and properties](https://editorconfig.org/)
+- [Original EditorConfig Python core](https://github.com/editorconfig/editorconfig-core-py)
 
 Install the dependencies in a separate directory:
 

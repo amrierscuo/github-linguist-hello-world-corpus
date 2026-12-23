@@ -2,7 +2,7 @@
 
 Role: a textual BibTeX database, not an AUX file or BST style.
 
-Tipo variante: **alias**. Copia byte-identica di examples/#063 BibTeX/hello.bib
+Variant type: **alias**. Byte-identical copy of examples/#063 BibTeX/hello.bib
 
 Byte-identical copy of the stated model: byte equality is not equivalent to a new toolchain test on the new suffix.
 
@@ -20,7 +20,7 @@ Expected result: driver.bbl contains the title { Hello, World! }; exit 0.
 
 ## Status
 
-Artefatto: **created**.
+Artifact: **created**.
 syntax: **not verified**. behavior: **not verified**.
 No positive flag is inherited from the main sample or another suffix.
 Checking only the bytes or metadata does not establish parsing or execution.

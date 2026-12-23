@@ -4,7 +4,7 @@ TI program - 84 Plus tokenized and contenitore/checksum products really from the
 
 Origin: produttore/serializzatore original executed, as recorded in the log.
 
-Artefatto principale: `hello.8xp`.
+Main artifact: `hello.8xp`.
 
 Control provided:
 
@@ -17,9 +17,9 @@ Expected result: tivars reinterprets identical "Hello, World!"; execution on TI 
 
 State: created; syntax verified; behavior not verified.
 
-Toolchain osservata: tivars 1.1.1; Python 3.13.9.
+Observed toolchain: tivars 1.1.1; Python 3.13.9.
 
-Ambito reale: Serializzazione/tokenizzazione nativa e roundtrip con tivars. Il parser riconosce il programma e preserva i token di Disp; un runtime TI non è stato eseguito.
+Actual scope: Native serialization/tokenization and roundtrip with tivars. The parser recognizes the program and preserves the Disp tokens; a TI runtime was not run.
 
 Log: `verification/result.json`; SHA-256 of each sorgente/supporto of the variant, commands, exit code and actual output. Build/cache remain under `work/verify_extensions_561_836`.
 

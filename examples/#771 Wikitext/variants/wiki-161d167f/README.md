@@ -8,7 +8,7 @@ Textual variation of the same format, with canon suffix .wiki.
 
 Origin: copy of the original `examples/#771 Wikitext/hello.mediawiki` file.
 
-Artefatto principale: `hello.wiki`.
+Main artifact: `hello.wiki`.
 
 Control provided, from the folder of the variant:
 

@@ -2,7 +2,7 @@
 
 Role: Alias conventional Gerber RS - 274X: same vector image, not Excellon/NC. The suffix is not used to declare functions or completeness of a PCB card; the Linguist .ncl sample contains the same grammar RS - 274X.
 
-Tipo variante: **alias**. Copia byte-identica di examples/#243 Gerber Image/hello.gbr
+Variant type: **alias**. Byte-identical copy of examples/#243 Gerber Image/hello.gbr
 
 Byte-identical copy of the stated model: byte equality is not equivalent to a new toolchain test on the new suffix.
 
@@ -20,7 +20,7 @@ Expected result: Parser without errors; PNG law Hello, World! with comma and exc
 
 ## Status
 
-Artefatto: **created**.
+Artifact: **created**.
 syntax: **not verified**. behavior: **not verified**.
 No positive flag is inherited from the main sample or another suffix.
 Checking only the bytes or metadata does not establish parsing or execution.

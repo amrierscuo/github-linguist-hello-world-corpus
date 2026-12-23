@@ -1,10 +1,10 @@
 # 0756: Visual Basic 6.0: `.cls`
 
-Modulo classe VB6 con attributi di file e funzione Message.
+VB6 class module with file attributes and Message function.
 
 Provenience: original example written for the role of this suffix.
 
-Artefatto principale: `hello.cls`.
+Main artifact: `hello.cls`.
 
 Control provided, from the folder of the variant:
 

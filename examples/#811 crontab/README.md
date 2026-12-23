@@ -12,7 +12,7 @@ pip install python-crontab; python verify.py
 
 ## Expected result
 
-Schedule 0 9 * * * valida; comando emette Hello, World!.
+Schedule 0 9 * * * valid; command emits Hello, World!.
 
 ## Status
 

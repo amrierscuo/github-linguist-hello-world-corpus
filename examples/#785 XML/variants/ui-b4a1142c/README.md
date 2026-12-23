@@ -1,10 +1,10 @@
 # 0785: XML: `.ui`
 
-Qt Designer UI XML con QLabel originale.
+Qt Designer UI XML with original QLabel.
 
 Provenience: original example written for the role of this suffix.
 
-Artefatto principale: `hello.ui`.
+Main artifact: `hello.ui`.
 
 Control provided, from the folder of the variant:
 

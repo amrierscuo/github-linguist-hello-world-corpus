@@ -8,7 +8,7 @@ Textual variation of the same format, with canon suffix .sh.in.
 
 Origin: copy of the original `examples/#656 Shell/hello.sh` file.
 
-Artefatto principale: `hello.sh.in`.
+Main artifact: `hello.sh.in`.
 
 Control provided, from the folder of the variant:
 

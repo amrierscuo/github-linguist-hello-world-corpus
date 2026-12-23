@@ -15,7 +15,7 @@ Return a Hello, World! scale string as OUTPUT result of a HPCC ECL workunit.
 
 ## Toolchain
 
-HPCC Systems ECL compiler eclcc e cluster locale; versioni da registrare
+HPCC Systems ECL compiler eclcc and a local cluster; versions to be recorded
 
 ## Commands and procedure
 

@@ -32,7 +32,7 @@ Syntax and behavioral verification pending.
 
 
 Remaining requirements:
-- Ecere compiler/SDK non predisposti.
+- Ecere compiler/SDK not set up.
 
 ## Primary sources
 

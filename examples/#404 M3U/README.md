@@ -21,7 +21,7 @@ Recorded status: syntax verified; behavior verified. Toolchain: Python 3.13.9 + 
 Sources:
 
 - [RFC 8216 — playlist HLS/M3U](https://www.rfc-editor.org/rfc/rfc8216)
-- [m3u8 — implementazione](https://github.com/globocom/m3u8)
+- [m3u8 — implementation](https://github.com/globocom/m3u8)
 
 Install the dependencies in a separate directory:
 

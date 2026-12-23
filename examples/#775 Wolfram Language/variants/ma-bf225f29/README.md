@@ -1,10 +1,10 @@
 # 0775: Wolfram Language: `.ma`
 
-Fixtures ASCII Wolfram Notebook expression for .ma; original static document. Compatibilità/deployment frontend of this NON extension verified and no signature invented Player.
+ASCII Wolfram Notebook expression fixtures for .ma; original static document. Compatibility/deployment frontend of this extension NOT verified and no Player signature invented.
 
 Provenience: original example written for the role of this suffix.
 
-Artefatto principale: `hello.ma`.
+Main artifact: `hello.ma`.
 
 Control provided, from the folder of the variant:
 

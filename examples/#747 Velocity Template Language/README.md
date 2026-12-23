@@ -1,6 +1,6 @@
 # #747 Velocity Template Language
 
-Renderizzare Velocity Template Language con parametro target.
+Render Velocity Template Language with a target parameter.
 
 Canonical type `markup`, language_id `292377326`.
 

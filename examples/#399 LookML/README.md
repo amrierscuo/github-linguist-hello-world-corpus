@@ -35,10 +35,10 @@ Parser accepts view/derived_table/dimension; SQL returns greeting; Looker must v
 
 syntax checked only with lkml (unofficial, not counted); behavioral verification pending.
 
-lkml è un parser community esistente, non un validatore implementato qui. SQLite esegue il SQL estratto dal vero AST e trova il saluto. La sostituzione ${TABLE}, connessione e semantica Looker restano pending.
+lkml is an existing community parser, not a validator implemented here. SQLite executes the SQL extracted from the real AST and finds the greeting. The ${TABLE} substitution, connection and Looker semantics remain pending.
 
 Actual verification of 2026-10-08T12:49:21.017261+00:00 on Windows x64: [log](verification/result.json).
-The log retains SHA-256 of sorgenti/checker, versioni/comandi real, exit codes, stdout/stderr and test limits.
+The log keeps the SHA-256 of sources and checker, the actual versions and commands, exit codes, stdout/stderr and test limits.
 
 Remaining requirements:
 - Google Looker project/database connection and native validator/runtime pending.

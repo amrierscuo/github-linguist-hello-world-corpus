@@ -1,6 +1,6 @@
 # #601 ReScript
 
-Voce canonica `ReScript`, tipo `programming`, language_id `501875647`.
+Canonical entry `ReScript`, type `programming`, language_id `501875647`.
 
 Fill ReScript with local binding and Js.log, then run the genuine JavaScript.
 
@@ -8,7 +8,7 @@ Fill ReScript with local binding and Js.log, then run the genuine JavaScript.
 
 Original BuckleScript ReScript/Reason compiler with standard library, BuckleScript 9.0.2 (Using OCaml: 4.06.1+BS ). Test environment: **Windows x64, Ubuntu 24.04 WSL2 for Linux tools**.
 
-BuckleScript/ReScript 9.0.2 autentico con libreria OCaml della stessa distribuzione. Progetto bsconfig.json originale.
+Authentic BuckleScript/ReScript 9.0.2 with the OCaml library from the same distribution. Original bsconfig.json project.
 
 Comando/procedura from the directory of the example, unless explicit indications:
 
@@ -22,14 +22,14 @@ Expected result: Hello, World! in output or compliant data, according to the sco
 
 Artifact **created**; syntax **verified**; behavior **verified**.
 
-Il frontend .res autentico compila in JS, eseguito da Node. La prova usa il binario Linux con cwd di progetto per la risoluzione bsconfig.
+The authentic .res frontend compiles to JS, run by Node. The test uses the Linux binary with the project cwd for bsconfig resolution.
 
 Remaining requirements:
 
 No residual requirement for the stated scope.
 
-Log reale: [native.json](verification/native.json), con comandi, versioni, exit code,
-stdout/stderr and SHA-256 of artifacts. `path_normalization` describes the sun
+Actual log: [native.json](verification/native.json), with commands, versions, exit codes,
+stdout/stderr and SHA-256 of artifacts. `path_normalization` describes the
 local path substitutions; `<corpus>` identifies the final sources verified
 first in staging. Tool availability checks alone do not establish parsing or execution.
 Dependencies and build outputs stay in the working directory.

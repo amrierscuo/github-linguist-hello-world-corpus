@@ -18,10 +18,10 @@ java.util.jar.Manifest reads three correct attributes; JAR starts Hello and Hell
 
 syntax and behavior verified.
 
-MANIFEST.MF originale usa CRLF e riga vuota finale. Il tool jar e il launcher leggono davvero Main-Class; attributo custom Corpus-Greeting conserva il testo. Solo sorgenti e manifest vengono consegnati, nessuna classe/JAR binaria.
+The original MANIFEST.MF uses CRLF and a trailing blank line. The jar tool and the launcher really read Main-Class; the custom attribute Corpus-Greeting keeps the text. Only sources and manifest are delivered, no binary class/JAR.
 
 Actual verification of 2026-10-08T12:30:00.202779+00:00 on Windows x64: [log](verification/result.json).
-The log retains SHA-256 of sorgenti/checker, versioni/comandi real, exit codes, stdout/stderr and test limits.
+The log keeps the SHA-256 of sources and checker, the actual versions and commands, exit codes, stdout/stderr and test limits.
 
 ## Primary sources
 

@@ -4,7 +4,7 @@ Variant Call Format: Synthetic data in TSV columns with VCF header and GREETING 
 
 Provenience: original example written for the role of this suffix.
 
-Artefatto principale: `hello.vcf`.
+Main artifact: `hello.vcf`.
 
 Control provided, from the folder of the variant:
 

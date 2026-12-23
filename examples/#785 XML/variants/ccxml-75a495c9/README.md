@@ -1,10 +1,10 @@
 # 0785: XML: `.ccxml`
 
-Fixtures of the XML language for .ccxml suffix associated with TI/Code Composer target configuration. The payload is XML original well formed; NON represents the proprietary scheme or an export that can be imported from that application.
+Fixtures of the XML language for .ccxml suffix associated with TI/Code Composer target configuration. The payload is original well-formed XML; it does NOT represent the proprietary scheme or an export that can be imported from that application.
 
 Provenience: original example written for the role of this suffix.
 
-Artefatto principale: `hello.ccxml`.
+Main artifact: `hello.ccxml`.
 
 Control provided, from the folder of the variant:
 

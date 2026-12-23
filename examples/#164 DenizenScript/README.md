@@ -15,11 +15,11 @@ Run a DenizenScript task that announces Hello, World! in the server console.
 
 ## Toolchain
 
-Denizen plugin su server Minecraft/Paper compatibile; versioni effettive da registrare
+Denizen plugin on a compatible Minecraft/Paper server; actual versions to be recorded
 
 ## Commands and procedure
 
-Copiare hello.dsc in plugins/Denizen/scripts; eseguire /ex reload e /ex run hello_world
+Copy hello.dsc into plugins/Denizen/scripts; run /ex reload and /ex run hello_world
 
 ## Expected result
 

@@ -8,7 +8,7 @@ Application WSGI conforms to the application convention; it is not a print scrip
 
 Provenience: original example written for the role of this suffix.
 
-Artefatto principale: `hello.wsgi`.
+Main artifact: `hello.wsgi`.
 
 Control provided, from the folder of the variant:
 

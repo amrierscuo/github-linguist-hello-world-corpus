@@ -1,10 +1,10 @@
 # 0785: XML: `.wxs`
 
-Fixture WiX3 product XML con GUID originale; nessuna installazione o MSI simulato.
+WiX3 product XML fixture with original GUID; no installation or simulated MSI.
 
 Provenience: original example written for the role of this suffix.
 
-Artefatto principale: `hello.wxs`.
+Main artifact: `hello.wxs`.
 
 Control provided, from the folder of the variant:
 

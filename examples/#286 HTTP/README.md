@@ -10,7 +10,7 @@ hello.http is a wire response with header CRLF, blank line and 13 byte body. A f
 
 ## Toolchain and reproduction
 
-h11 0.16.0 e CPython3.13.9
+h11 0.16.0 and CPython3.13.9
 
 Commands in the example folder with the tools available in PATH. Use a temporary copy for build and output; test dependencies are isolated in work.
 
@@ -20,7 +20,7 @@ python verify.py
 
 ## Expected result and status
 
-h11 accetta HTTP200, Content-Length13 e body Hello, World!; fixture conclusa con CLEANUP.
+h11 accepts HTTP200, Content-Length13 and body Hello, World!; fixture ended with CLEANUP.
 
 Artifact created: yes. syntax verified: yes. behavior verified: yes.
 

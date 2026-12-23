@@ -13,7 +13,7 @@ Run `python2.7 check.py (with Myghty and MyghtyUtils)`.
 <details>
 <summary>Earlier instructions and evidence</summary>
 
-Voce canonica `Myghty`, tipo `programming`, language_id `239`.
+Canonical entry `Myghty`, type `programming`, language_id `239`.
 
 Render a Myghty component with a stated parameter in the args block.
 
@@ -35,14 +35,14 @@ Expected result: Hello, World!
 
 Artifact **created**; syntax verification **pending**; behavioral verification **pending**.
 
-Componente originale; engine storico non configurato. Il nome è un parametro args e l’espressione lo inserisce nel corpo.
+Original component; historical engine not configured. The name is an args parameter and the expression inserts it into the body.
 
 Remaining requirements:
 
 - Historical Myghty template runtime/Python compatibility is not configured.
 
-Log reale: [native.json](verification/native.json), con comandi, versioni, exit code,
-stdout/stderr and SHA-256 of artifacts. `path_normalization` describes the sun
+Actual log: [native.json](verification/native.json), with commands, versions, exit codes,
+stdout/stderr and SHA-256 of artifacts. `path_normalization` describes the
 local path substitutions; `<corpus>` identifies the final sources verified
 first in staging. Tool availability checks alone do not establish parsing or execution.
 Dependencies and build outputs stay in the working directory.

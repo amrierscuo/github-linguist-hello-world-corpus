@@ -1,10 +1,10 @@
 # 0785: XML: `.rdf`
 
-RDF/XML con triple originale di saluto.
+RDF/XML with original greeting triple.
 
 Provenience: original example written for the role of this suffix.
 
-Artefatto principale: `hello.rdf`.
+Main artifact: `hello.rdf`.
 
 Control provided, from the folder of the variant:
 

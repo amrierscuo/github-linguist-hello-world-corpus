@@ -46,7 +46,7 @@ The .com file is a DIGITAL Command Language procedure. Each command line begins 
 
 ## Toolchain and reproduction
 
-VSI OpenVMS con DCL; versione effettiva da registrare
+VSI OpenVMS with DCL; actual version to be recorded
 
 Commands in the example folder with the toolchain available in PATH. Use a temporary copy: databases, objects, audio and other test outputs do not belong to the corpus.
 

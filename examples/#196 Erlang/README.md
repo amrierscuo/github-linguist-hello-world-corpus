@@ -22,7 +22,7 @@ Recorded status: syntax verified; behavior verified. Toolchain: Erlang OTP 25 / 
 
 Sources of linguaggio/formato and original implementations:
 
-- [Erlang — moduli e output](https://www.erlang.org/doc/system/seq_prog.html)
+- [Erlang — modules and output](https://www.erlang.org/doc/system/seq_prog.html)
 
 ## Extension coverage
 

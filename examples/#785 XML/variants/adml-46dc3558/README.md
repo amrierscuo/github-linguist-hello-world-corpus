@@ -4,7 +4,7 @@ Resource ADML with original stringTable, distinct from ADMX definitions.
 
 Provenience: original example written for the role of this suffix.
 
-Artefatto principale: `hello.adml`.
+Main artifact: `hello.adml`.
 
 Control provided, from the folder of the variant:
 

@@ -8,7 +8,7 @@ Textual variation of the same format, with canon suffix .command.
 
 Origin: copy of the original `examples/#656 Shell/hello.sh` file.
 
-Artefatto principale: `hello.command`.
+Main artifact: `hello.command`.
 
 Control provided, from the folder of the variant:
 

@@ -10,7 +10,7 @@ templatefile really interprets .tftpl file and variable. The test does not use p
 
 ## Toolchain and reproduction
 
-Terraform1.16.5 ufficiale
+Official Terraform1.16.5
 
 Commands from the example folder; use tools installed in PATH and a temporary copy for build/output. The test dependencies are isolated in work.
 

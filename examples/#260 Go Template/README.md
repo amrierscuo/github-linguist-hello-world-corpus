@@ -21,7 +21,7 @@ syntax and behavior verified.
 render.go uses html/template.ParseFiles and Execute of the Go runtime, without hand-translating the actions. The named template greeting and its invocation are evaluated; the additional input controls escaping. The checker is support, hello.gotmpl is the canonical sample.
 
 Actual verification of 2026-10-08T12:16:16.831119+00:00 on Windows x64: [log](verification/result.json).
-The log retains SHA-256 of sorgenti/checker, versioni/comandi real, exit codes, stdout/stderr and test limits.
+The log keeps the SHA-256 of sources and checker, the actual versions and commands, exit codes, stdout/stderr and test limits.
 
 ## Primary sources
 

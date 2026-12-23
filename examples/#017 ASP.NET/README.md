@@ -27,14 +27,14 @@ Rendered: Hello World
 PASS: ASP.NET compiled and executed hello.aspx
 ```
 
-syntax and behavior verified: **sì**, vedere `verification.log`.
+syntax and behavior verified: **yes**, see `verification.log`.
 The verification exercises the Web Forms runtime without opening network ports.
 To reproduce it you need .NET Framework for Windows with ASP.NET components;
-the only runtime/SDK ASP.NET Core does not support these pages.
+the ASP.NET Core runtime/SDK alone does not support these pages.
 
-Riferimenti primari: [Web Forms, Microsoft](https://learn.microsoft.com/en-us/aspnet/web-forms/what-is-web-forms),
-[compilatore ASP.NET](https://learn.microsoft.com/en-us/aspnet/web-forms/overview/moving-to-aspnet-20/configuration-and-instrumentation)
-e [ApplicationHost](https://learn.microsoft.com/en-us/dotnet/api/system.web.hosting.applicationhost?view=netframework-4.8.1).
+Primary references: [Web Forms, Microsoft](https://learn.microsoft.com/en-us/aspnet/web-forms/what-is-web-forms),
+[ASP.NET compiler](https://learn.microsoft.com/en-us/aspnet/web-forms/overview/moving-to-aspnet-20/configuration-and-instrumentation)
+and [ApplicationHost](https://learn.microsoft.com/en-us/dotnet/api/system.web.hosting.applicationhost?view=netframework-4.8.1).
 
 ## Extension coverage
 

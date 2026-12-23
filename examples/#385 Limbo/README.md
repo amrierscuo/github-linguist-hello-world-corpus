@@ -19,7 +19,7 @@ Fill out a Limbo module for Inferno that uses Sys->print.
 
 ## Toolchain
 
-Inferno/Limbo; versione da registrare
+Inferno/Limbo; version to be recorded
 
 ## Commands and procedure
 

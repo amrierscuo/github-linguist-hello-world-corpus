@@ -4,7 +4,7 @@ Tcl module with package provide and version in the filename.
 
 Provenience: original example written for the role of this suffix.
 
-Artefatto principale: `corpus-greeting-0.1.tm`.
+Main artifact: `corpus-greeting-0.1.tm`.
 
 Control provided, from the folder of the variant:
 

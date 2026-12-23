@@ -1,14 +1,14 @@
 # #768 WebVTT
 
-Voce canonica `WebVTT`, tipo `data`, language_id `658679714`.
+Canonical entry `WebVTT`, type `data`, language_id `658679714`.
 
-Sottotitolo WebVTT originale, identificatore greeting: `Hello, World!` nell’intervallo da 0 a 2 secondi.
+Original WebVTT subtitle, identifier greeting: `Hello, World!` in the interval from 0 to 2 seconds.
 
 ## Toolchain and reproduction
 
 webvtt-py / Python 3.13.9, 0.5.1. Test environment: **Windows x64, Ubuntu 24.04 WSL2 for Linux tools**.
 
-Python 3.13.9 e webvtt-py 0.5.1 in ambiente isolato.
+Python 3.13.9 and webvtt-py 0.5.1 in an isolated environment.
 
 Comando/procedura from the directory of the example, unless explicit indications:
 
@@ -28,8 +28,8 @@ Remaining requirements:
 
 No residual requirement for the stated scope.
 
-Log reale: [native.json](verification/native.json), con comandi, versioni, exit code,
-stdout/stderr and SHA-256 of artifacts. `path_normalization` describes the sun
+Actual log: [native.json](verification/native.json), with commands, versions, exit codes,
+stdout/stderr and SHA-256 of artifacts. `path_normalization` describes the
 local path substitutions; `<corpus>` identifies the final sources verified
 first in staging. Tool availability checks alone do not establish parsing or execution.
 Dependencies and build outputs stay in the working directory.

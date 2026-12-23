@@ -8,11 +8,11 @@ CPython Python 3.13.9
 
 ## Procedure
 
-python hello.py; confrontare stderr normalizzato con hello.pytb
+python hello.py; compare the normalized stderr with hello.pytb
 
 ## Expected result
 
-Traceback reale termina con RuntimeError: Hello, World!, exit 1.
+The real traceback ends with RuntimeError: Hello, World!, exit 1.
 
 ## Status
 

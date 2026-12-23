@@ -4,7 +4,7 @@ Textual variation of the same format, with canon suffix .txtpb.
 
 Origin: copy of the original `examples/#562 Protocol Buffer Text Format/hello.textproto` file.
 
-Artefatto principale: `hello.txtpb`.
+Main artifact: `hello.txtpb`.
 
 Control provided, from the folder of the variant:
 

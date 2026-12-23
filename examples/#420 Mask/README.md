@@ -20,7 +20,7 @@ Recorded status: syntax verified; behavior verified. Toolchain: Node.js 22.20.0 
 
 Sources:
 
-- [MaskJS — motore originale](https://github.com/atmajs/MaskJS)
+- [MaskJS — original engine](https://github.com/atmajs/MaskJS)
 
 Fixed dependence: `npm install --ignore-scripts --no-audit --no-fund maskjs@0.73.3`. The build Node exposes render, used by the checker.
 

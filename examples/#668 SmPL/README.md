@@ -1,12 +1,12 @@
 # #668 SmPL
 
-La semantic patch originale `hello.cocci` sostituisce `puts("Goodbye")` con
+The original semantic patch `hello.cocci` replaces `puts("Goodbye")` with
 `puts("Hello, World!")` in the original C fixtures `input.c`.
 
 ## Toolchain and reproduction
 
-Coccinelle spatch 1.1.1, pacchetto Ubuntu amd64 1.1.1.deb-5build1, compilato
-con OCaml 4.14.1; GCC 13.3.0. Ubuntu 24.04 tramite WSL2.
+Coccinelle spatch 1.1.1, Ubuntu amd64 package 1.1.1.deb-5build1, compiled
+with OCaml 4.14.1; GCC 13.3.0. Ubuntu 24.04 via WSL2.
 The original Coccinelle package is extracted only in a work directory;
 no global installations or additional dependencies are required for this patch.
 
@@ -20,11 +20,11 @@ gcc -std=c11 -Wall -Wextra -pedantic <output>/build/hello.c -o <output>/build/he
 <output>/build/hello
 ```
 
-For the extracted package, use the `<prefisso>/usr/bin/spatch` track and set
+For the extracted package, use the `<prefisso>/usr/bin/spatch` path and set
 `COCCINELLE_HOME=<prefisso>/usr/lib/coccinelle`, as in the real log.
 Result: patch applied, successful compilation and `Hello, World!` followed by LF,
 exit code 0. The source generated contains replacement and no longer contains
-la chiamata precedente.
+the previous call.
 
 ## Status and evidence
 
@@ -33,15 +33,15 @@ real transformation, GCC compilation and execution of the result.
 The test only concerns the original fixtures, without patching project sources
 The bytes of `hello.cocci` and `input.c` remain unchanged.
 
-[Log nativo](verification/native.json): versioni, comandi, exit code, stdout/stderr,
-hash SHA-256 of original artifacts, package tool, C generated and
-binario eseguito. La nota `path_normalization` descrive le sostituzioni dei percorsi.
+[Native log](verification/native.json): versions, commands, exit code, stdout/stderr,
+SHA-256 hash of original artifacts, package tool, C generated and
+executed binary. The `path_normalization` note describes the path replacements.
 Sources and generated tracks remain in the external work directory.
 
 ## Primary sources
 
-- [Coccinelle, progetto originale](https://coccinelle.gitlabpages.inria.fr/website/)
-- [Repository e documentazione originale](https://github.com/coccinelle/coccinelle)
+- [Coccinelle, original project](https://coccinelle.gitlabpages.inria.fr/website/)
+- [Original repository and documentation](https://github.com/coccinelle/coccinelle)
 
 ## Extension coverage
 

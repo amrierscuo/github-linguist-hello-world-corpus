@@ -1,6 +1,6 @@
 # 0084 C#: variant `.linq`
 
-Ruolo: Query LINQPad di tipo Program, con header XML LINQPad e Main.
+Role: LINQPad query of type Program, with LINQPad XML header and Main.
 
 Type: **adapted**. Starting model: examples/#084 C#/Hello.cs; adattato/originale content for this suffix.
 
@@ -20,7 +20,7 @@ Expected result: Hello, World!
 
 ## Status
 
-Artefatto: **created**.
+Artifact: **created**.
 syntax: **not verified**. behavior: **not verified**.
 No positive flag is inherited from the main sample or another suffix.
 Checking only the bytes or metadata does not establish parsing or execution.

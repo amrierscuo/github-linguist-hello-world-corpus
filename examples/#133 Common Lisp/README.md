@@ -10,9 +10,9 @@ Latest extension checks:
 - `.lsp`: SBCL natively read and executed the exact Lisp variant; when declared, ASDF loaded the original system definition and companion source. The actual script/load output includes Hello, World!. No editor or historical plugin host is implied. [Evidence](verification/native_20261105_batch_2e6c7370.json).
 - `.sexp`: SBCL natively read and executed the exact Lisp variant; when declared, ASDF loaded the original system definition and companion source. The actual script/load output includes Hello, World!. No editor or historical plugin host is implied. [Evidence](verification/native_20261105_batch_2e73657870.json).
 
-Voce canonica: `Common Lisp`, tipo `programming`, `language_id: 66`.
+Canonical entry `Common Lisp`, type `programming`, `language_id: 66`.
 
-Concatenare stringhe Common Lisp e scriverle sullo standard output con format.
+Concatenate Common Lisp strings and write them to standard output with format.
 
 ## Toolchain and reproduction
 
@@ -38,7 +38,7 @@ Remaining requirements:
 
 No residual requirement for the stated scope.
 
-Log reale: [native.json](verification/native.json), con comandi, exit code, stdout/stderr,
+Actual log: [native.json](verification/native.json), with commands, exit codes, stdout/stderr,
 toolchain versions and SHA-256 values for the artifacts. The `path_normalization` property documents
 local route replacements. `<corpus>` identifies the relative files included in
 final corpus, which were first verified in the staging directory.

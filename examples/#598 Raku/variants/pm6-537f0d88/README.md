@@ -4,7 +4,7 @@ Modulo/libreria Raku exposing message; the caller produces stdout.
 
 Provenience: original example written for the role of this suffix.
 
-Artefatto principale: `Greeting.pm6`.
+Main artifact: `Greeting.pm6`.
 
 Control provided, from the folder of the variant:
 

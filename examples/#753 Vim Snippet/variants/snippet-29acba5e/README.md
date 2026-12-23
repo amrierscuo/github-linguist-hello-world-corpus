@@ -4,7 +4,7 @@ Snippet Vim in syntax SnipMate/neosnippet with indented expansion, distinct from
 
 Provenience: original example written for the role of this suffix.
 
-Artefatto principale: `hello.snippet`.
+Main artifact: `hello.snippet`.
 
 Control provided, from the folder of the variant:
 

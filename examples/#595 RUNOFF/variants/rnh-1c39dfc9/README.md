@@ -4,7 +4,7 @@ Textual source RUNOFF with suffix .rnh; the historical form is required.
 
 Origin: copy of the original `examples/#595 RUNOFF/hello.rno` file.
 
-Artefatto principale: `hello.rnh`.
+Main artifact: `hello.rnh`.
 
 Control provided, from the folder of the variant:
 

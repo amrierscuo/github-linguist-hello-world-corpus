@@ -15,7 +15,7 @@ Load the ZenScript greeting script to CraftTweaker.
 
 ## Toolchain
 
-CraftTweaker ZenScript compatibile
+Compatible CraftTweaker ZenScript
 
 ## Procedure
 
@@ -32,7 +32,7 @@ Syntax and behavioral verification pending.
 The sample chooses ZenScript CraftTweaker1.12 with println; no recipe or external content is modified.
 
 Remaining requirements:
-- CraftTweaker/Minecraft runtime unavailable; versione ZenScript da registrare.
+- CraftTweaker/Minecraft runtime unavailable; ZenScript version to be recorded.
 
 ## Primary sources
 

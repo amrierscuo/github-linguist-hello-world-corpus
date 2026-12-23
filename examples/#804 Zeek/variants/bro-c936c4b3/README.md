@@ -4,7 +4,7 @@ Textual variation of the same format, with canon suffix .bro.
 
 Origin: copy of the original `examples/#804 Zeek/hello.zeek` file.
 
-Artefatto principale: `hello.bro`.
+Main artifact: `hello.bro`.
 
 Control provided, from the folder of the variant:
 

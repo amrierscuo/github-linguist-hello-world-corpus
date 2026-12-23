@@ -31,8 +31,8 @@ Initial state: created; syntax and behavioral verification pending. native toolc
 
 Sources of linguaggio/formato and original implementations:
 
-- [Eiffel — Hello World e compilazione](https://www.eiffel.org/article/hello_world)
-- [Eiffel — tutorial del linguaggio](https://www.eiffel.org/doc/eiffel/ET-_Hello_World)
+- [Eiffel — Hello World and compilation](https://www.eiffel.org/article/hello_world)
+- [Eiffel — language tutorial](https://www.eiffel.org/doc/eiffel/ET-_Hello_World)
 
 ## Extension coverage
 

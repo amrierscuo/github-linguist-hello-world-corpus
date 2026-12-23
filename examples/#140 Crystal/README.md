@@ -1,6 +1,6 @@
 # #140 Crystal
 
-Voce canonica: `Crystal`, tipo `programming`, language_id `72`.
+Canonical entry `Crystal`, type `programming`, language_id `72`.
 
 Interpolate the recipient in a Crystal string, fill it in a native executable and print it.
 

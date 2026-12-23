@@ -4,7 +4,7 @@
 
 **Syntax and behavior verified** for `.inc`. Original NASL parsed and display() emitted the exact greeting through Greenbone GLib message logging on stderr using a disposable Unix-socket Redis knowledge base. TCP was disabled; no vulnerability scans, probe scripts or remote targets were used. [Recorded evidence](../../verification/native_20261105_batch_main.json).
 
-Ruolo: Include NASL con funzione di saluto e caller separato.
+Role: NASL include with greeting function and separate caller.
 
 Origin: Original source written for the specific role of the variant, using the mentioned documentation.
 

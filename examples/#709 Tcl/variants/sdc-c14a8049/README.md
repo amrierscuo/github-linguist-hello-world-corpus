@@ -4,7 +4,7 @@ Constraint Tcl for Synopsys SDC timing; requires a design with clk port.
 
 Provenience: original example written for the role of this suffix.
 
-Artefatto principale: `hello.sdc`.
+Main artifact: `hello.sdc`.
 
 Control provided, from the folder of the variant:
 

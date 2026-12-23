@@ -1,6 +1,6 @@
 # #348 Jupyter Notebook
 
-Voce canonica `Jupyter Notebook`, tipo `markup`, language_id `185`.
+Canonical entry `Jupyter Notebook`, type `markup`, language_id `185`.
 
 Validate an original notebook and start the real Python kernel to calculate and print the greeting.
 
@@ -22,14 +22,14 @@ Expected result: valid Notebook; cell performed once; stdout Hello, World!; PASS
 
 Artifact **created**; syntax **verified**; behavior **verified**.
 
-Il validator autentico controlla la struttura prima e dopo l’esecuzione. Il kernel esegue la cella originale e il controllo confronta execution_count e stream stdout; il log registra l’hash del notebook prodotto. Un warning Windows ZMQ sulla selector thread non impedisce l’esecuzione.
+The authentic validator checks the structure before and after execution. The kernel runs the original cell and the check compares execution_count and the stdout stream; the log records the hash of the produced notebook. A Windows ZMQ warning about the selector thread does not prevent execution.
 
 Remaining requirements:
 
 No residual requirement for the stated scope.
 
-Log reale: [native.json](verification/native.json), con comandi, versioni, exit code,
-stdout/stderr and SHA-256 of artifacts. `path_normalization` describes the sun
+Actual log: [native.json](verification/native.json), with commands, versions, exit codes,
+stdout/stderr and SHA-256 of artifacts. `path_normalization` describes the
 local path substitutions; `<corpus>` identifies the final sources verified
 first in staging. Tool availability checks alone do not establish parsing or execution.
 Dependencies and build outputs stay in the working directory.

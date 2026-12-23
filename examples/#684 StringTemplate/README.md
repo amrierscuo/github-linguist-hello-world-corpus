@@ -1,6 +1,6 @@
 # #684 StringTemplate
 
-Voce canonica `StringTemplate`, tipo `markup`, language_id `89855901`.
+Canonical entry `StringTemplate`, type `markup`, language_id `89855901`.
 
 Compilare/renderizzare a StringTemplate template with name parameter.
 
@@ -20,7 +20,7 @@ Expected result: Driver ST4 exit 0; rendering World and Reader conforms. The com
 
 Artifact **created**; syntax **verified**; behavior **verified**.
 
-Un commento valido StringTemplate descrive il parametro name. ST4 riconosce il commento, lo elimina dal rendering e verifica nativamente sia World sia Reader con il driver Java invariato. Il commento identifica il template rispetto agli altri linguaggi .st.
+A valid StringTemplate comment describes the name parameter. ST4 recognizes the comment, removes it from the rendering and natively verifies both World and Reader with the unchanged Java driver. The comment identifies the template compared with the other .st languages.
 
 Current evidence: [recognition.json](verification/recognition.json), with a UTC timestamp, native commands, exit codes, stdout/stderr, toolchain details and SHA-256 values for modified sources and drivers. Earlier evidence is retained as history. Expected Linguist classification is distinct from the statistics actually observed on GitHub. This batch applies no language override.
 

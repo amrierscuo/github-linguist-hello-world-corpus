@@ -4,7 +4,7 @@ Textual variation of the same format, with canon suffix .ms.
 
 Origin: copy of the original `examples/#735 Unix Assembly/hello.s` file.
 
-Artefatto principale: `hello.ms`.
+Main artifact: `hello.ms`.
 
 Control provided, from the folder of the variant:
 

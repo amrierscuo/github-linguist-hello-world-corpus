@@ -1,6 +1,6 @@
 # #620 Robots Exclusion Rules
 
-Voce canonica `Robots Exclusion Rules`, tipo `data`, language_id `674736065`.
+Canonical entry `Robots Exclusion Rules`, type `data`, language_id `674736065`.
 
 Verify a robots.txt policy that admits the greeting file and blocks a private path.
 
@@ -8,7 +8,7 @@ Verify a robots.txt policy that admits the greeting file and blocks a private pa
 
 Python standard-library urllib.robotparser policy engine, 3.13.9. Test environment: **Windows x64, Ubuntu 24.04 WSL2 for Linux tools**.
 
-urllib.robotparser Python standard library; file e target locale originali.
+urllib.robotparser from the Python standard library; original file and local target.
 
 Comando/procedura from the directory of the example, unless explicit indications:
 
@@ -28,8 +28,8 @@ Remaining requirements:
 
 No residual requirement for the stated scope.
 
-Log reale: [native.json](verification/native.json), con comandi, versioni, exit code,
-stdout/stderr and SHA-256 of artifacts. `path_normalization` describes the sun
+Actual log: [native.json](verification/native.json), with commands, versions, exit codes,
+stdout/stderr and SHA-256 of artifacts. `path_normalization` describes the
 local path substitutions; `<corpus>` identifies the final sources verified
 first in staging. Tool availability checks alone do not establish parsing or execution.
 Dependencies and build outputs stay in the working directory.

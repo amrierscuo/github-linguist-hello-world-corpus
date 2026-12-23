@@ -8,13 +8,13 @@ Latest extension checks:
 - `.r3`: Rebol/Bulk original interpreter executes the exact variant filename as a console program. [Evidence](verification/native_20261104_followup_2e7233.json).
 - `.rebol`: Rebol/Bulk original interpreter executes the exact variant filename as a console program. [Evidence](verification/native_20261104_followup_2e7265626f6c.json).
 
-Voce canonica `Rebol`, tipo `programming`, language_id `319`.
+Canonical entry `Rebol`, type `programming`, language_id `319`.
 
 Run a Rebol program with rejoin and print.
 
 ## Toolchain and reproduction
 
-Original Rebol3 Oldes branch interpreter — Rebol/Bulk 3.22.1 (2026-05-27 19:59:00 UTC); Copyright (c) 2012 REBOL Technologies; Copyright (c) 2012-2026 Rebol Open Source Contributors; Source:       https://github.com/Oldes/Rebol3. Ambiente della prova: **Windows x64, Ubuntu 24.04 WSL2 for Linux tools**.
+Original Rebol3 Oldes branch interpreter — Rebol/Bulk 3.22.1 (2026-05-27 19:59:00 UTC); Copyright (c) 2012 REBOL Technologies; Copyright (c) 2012-2026 Rebol Open Source Contributors; Source:       https://github.com/Oldes/Rebol3. Test environment: **Windows x64, Ubuntu 24.04 WSL2 for Linux tools**.
 
 Rebol/Bulk 3.22.1 Oldes branch, original Linux x64 release. SHA of the axit corresponds to the primary release.
 
@@ -36,8 +36,8 @@ Remaining requirements:
 
 No residual requirement for the stated scope.
 
-Log reale: [native.json](verification/native.json), con comandi, versioni, exit code,
-stdout/stderr and SHA-256 of artifacts. `path_normalization` describes the sun
+Actual log: [native.json](verification/native.json), with commands, versions, exit codes,
+stdout/stderr and SHA-256 of artifacts. `path_normalization` describes the
 local path substitutions; `<corpus>` identifies the final sources verified
 first in staging. Tool availability checks alone do not establish parsing or execution.
 Dependencies and build outputs stay in the working directory.

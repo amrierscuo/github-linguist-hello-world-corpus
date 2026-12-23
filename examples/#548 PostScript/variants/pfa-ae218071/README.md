@@ -1,10 +1,10 @@
 # 0548: PostScript: `.pfa`
 
-Ruolo: Font PostScript Type 1 ASCII minimo: FullName del saluto e sola glyph .notdef con hsbw/endchar; lenIV -1 disabilita cifratura delle charstring. Non contiene glifi delle lettere del saluto.
+Role: Minimal ASCII PostScript Type 1 font: FullName of the greeting and only the .notdef glyph with hsbw/endchar; lenIV -1 disables charstring encryption. It contains no glyphs for the letters of the greeting.
 
 Origin: Original source written for the specific role of the variant, using the mentioned documentation.
 
-Required toolchain: Ghostscript10.02.1 ufficiale Ubuntu. The log records the version used for the check. Other application environments remain unverified.
+Required toolchain: official Ubuntu Ghostscript10.02.1. The log records the version used for the check. Other application environments remain unverified.
 
 Proposed verification procedure, not performed, by the directory of the variant:
 
@@ -37,4 +37,4 @@ Ghostscript defines type1 font, fullName exact Hello, World! and plays show of g
 
 Log: `verification/native.json`. The proposed procedures above that were not run are distinct from the commands recorded in the log.
 
-Tool/versione osservata: 10.02.1
+Tool/version observed: 10.02.1

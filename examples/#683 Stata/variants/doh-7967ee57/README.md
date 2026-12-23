@@ -1,10 +1,10 @@
 # 0683: Stata: `.doh`
 
-Header Stata do-file caricato con include.
+Stata do-file header loaded with include.
 
 Provenience: original example written for the role of this suffix.
 
-Artefatto principale: `hello.doh`.
+Main artifact: `hello.doh`.
 
 From the OpenStat source checkout, run the companion `.do` file with this folder as its working directory:
 

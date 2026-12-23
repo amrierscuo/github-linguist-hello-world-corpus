@@ -21,11 +21,11 @@ Canonical entry and order from reference/languages.yml. The source and fixtures 
 
 Upload a custom XPages control configured to show Hello, World!.
 
-L’artefatto canonico .xsp-config registra il controllo, namespace, tag e file composito. La fixture .xsp contiene il valore da renderizzare. Non si attribuisce una verifica XPages alla sola buona formazione XML.
+The canonical .xsp-config artifact registers the control, namespace, tag and composite file. The .xsp fixture contains the value to render. No XPages verification is attributed to XML well-formedness alone.
 
 ## Toolchain and reproduction
 
-HCL Domino Designer/XPages, versione da registrare
+HCL Domino Designer/XPages, version to be recorded
 
 Commands from the example folder; use tools installed in PATH and a temporary copy for build/output. The test dependencies are isolated in work.
 
@@ -35,7 +35,7 @@ Domino Designer: importare Greeting.xsp-config e Greeting.xsp nella cartella Cus
 
 ## Expected result and status
 
-Controllo Greeting renderizzato con Hello, World!.
+Greeting control rendered with Hello, World!.
 
 Artifact created: yes. syntax verified: no. behavior verified: no.
 

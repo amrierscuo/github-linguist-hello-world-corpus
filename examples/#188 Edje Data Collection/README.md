@@ -32,7 +32,7 @@ Initial state: created; syntax and behavioral verification pending. native toolc
 
 Sources of linguaggio/formato and original implementations:
 
-- [Edje — riferimento EDC originale](https://github.com/Enlightenment/efl/blob/master/doc/edcref.dox)
+- [Edje — original EDC reference](https://github.com/Enlightenment/efl/blob/master/doc/edcref.dox)
 
 ## Extension coverage
 

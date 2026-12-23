@@ -13,7 +13,7 @@ Run `asem8 hello.pep && pep8 (stdin: l, hello, x, q)`.
 <details>
 <summary>Earlier instructions and evidence</summary>
 
-Voce canonica `Pep8`, tipo `programming`, language_id `840372442`.
+Canonical entry `Pep8`, type `programming`, language_id `840372442`.
 
 Print a string finished from scratch in the educational simulator Pep/8.
 
@@ -41,8 +41,8 @@ Remaining requirements:
 
 - Required pep8 compiler/interpreter and matching host libraries are not configured.
 
-Log reale: [native.json](verification/native.json), con comandi, versioni, exit code,
-stdout/stderr and SHA-256 of artifacts. `path_normalization` describes the sun
+Actual log: [native.json](verification/native.json), with commands, versions, exit codes,
+stdout/stderr and SHA-256 of artifacts. `path_normalization` describes the
 local path substitutions; `<corpus>` identifies the final sources verified
 first in staging. Tool availability checks alone do not establish parsing or execution.
 Dependencies and build outputs stay in the working directory.

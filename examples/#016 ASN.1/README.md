@@ -22,11 +22,11 @@ Decoded: Hello World
 PASS: parse, compile, encode and decode
 ```
 
-syntax and behavior verified: **sì**, vedere `verification.log`.
-The verification concerns the subset ASN.1 used by the module and the codec DER.
+syntax and behavior verified: **yes**, see `verification.log`.
+The verification concerns the ASN.1 subset used by the module and the DER codec.
 
-Riferimenti primari: [documentazione asn1tools](https://asn1tools.readthedocs.io/en/latest/)
-e [codice/documentazione del progetto](https://github.com/eerimoq/asn1tools).
+Primary references: [asn1tools documentation](https://asn1tools.readthedocs.io/en/latest/)
+and [project code/documentation](https://github.com/eerimoq/asn1tools).
 
 ## Extension coverage
 

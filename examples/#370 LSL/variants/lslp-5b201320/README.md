@@ -4,7 +4,7 @@ Role: Alias extension for the same text format as the main source.
 
 Origin: Byte-identical copy of the original corpus source: examples/#370 LSL/hello.lsl.
 
-Required toolchain: Second Life/LSL o runtime compatibile; versione da registrare. The exact toolchain version for this variant was not verified in this batch.
+Required toolchain: Second Life/LSL or a compatible runtime; version to be recorded. The exact toolchain version for this variant was not verified in this batch.
 
 Proposed verification procedure, not performed, by the directory of the variant:
 

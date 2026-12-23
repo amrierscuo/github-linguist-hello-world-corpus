@@ -6,7 +6,7 @@
 
 Role: Source AWK in subset POSIX common: concatenation of strings and print in BEGIN.
 
-Tipo variante: **alias**. Copia byte-identica di examples/#048 Awk/hello.awk
+Variant type: **alias**. Byte-identical copy of examples/#048 Awk/hello.awk
 
 Byte-identical copy of the stated model: byte equality is not equivalent to a new toolchain test on the new suffix.
 
@@ -23,7 +23,7 @@ nawk -f hello.nawk
 Exit 0; stdout Hello, World! followed by newline.
 
 ## Earlier status and evidence
-Artefatto: **created**.
+Artifact: **created**.
 syntax: **not verified**. behavior: **not verified**.
 No positive flag is inherited from the main sample or another suffix.
 Checking only the bytes or metadata does not establish parsing or execution.

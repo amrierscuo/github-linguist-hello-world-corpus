@@ -12,11 +12,11 @@ pip install trimesh==4.9.0 matplotlib==3.10.6; python verify_render.py; aprire v
 
 Expected result: STL accepted; triangles of extruded pixels show Hello, World! from above.
 
-**Sintassi e semantica verificate.** Original Mesh loaded by Trimesh: 1668 triangles, 278 triangles on the upper surface. The view from above is rendered by the only STL triangles, without overlapping text. Visual inspection: Hello, World! readable.
+**Syntax and semantics verified.** Original Mesh loaded by Trimesh: 1668 triangles, 278 triangles on the upper surface. The view from above is rendered by the only STL triangles, without overlapping text. Visual inspection: Hello, World! readable.
 
-[Log della prova](verification/render.json). The previous syntactic test remains in [result.json](verification/result.json).
+[Test log](verification/render.json). The previous syntactic test remains in [result.json](verification/result.json).
 
-![Rendering del campione](verification/top-view.png)
+![Rendering of the sample](verification/top-view.png)
 
 ## Primary sources
 

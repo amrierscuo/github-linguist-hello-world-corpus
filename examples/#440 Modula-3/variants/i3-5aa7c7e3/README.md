@@ -1,10 +1,10 @@
 # 0440: Modula-3: `.i3`
 
-Ruolo: Interfaccia Modula-3 con PROCEDURE Greet, implementazione e main distinti.
+Role: Modula-3 interface with PROCEDURE Greet, separate implementation and main.
 
 Origin: Original source written for the specific role of the variant, using the mentioned documentation.
 
-Required toolchain: Critical Mass Modula-3 cm3 e libm3. The exact toolchain version for this variant was not verified in this batch.
+Required toolchain: Critical Mass Modula-3 cm3 and libm3. The exact toolchain version for this variant was not verified in this batch.
 
 Proposed verification procedure, not performed, by the directory of the variant:
 

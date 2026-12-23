@@ -1,10 +1,10 @@
 # 0785: XML: `.csl`
 
-Citation Style Language con citazione costante originale.
+Citation Style Language with original constant citation.
 
 Provenience: original example written for the role of this suffix.
 
-Artefatto principale: `hello.csl`.
+Main artifact: `hello.csl`.
 
 Control provided, from the folder of the variant:
 

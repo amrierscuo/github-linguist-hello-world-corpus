@@ -1,6 +1,6 @@
 # #458 NMODL
 
-Voce canonica `NMODL`, tipo `programming`, `language_id: 136456478`.
+Canonical entry `NMODL`, type `programming`, `language_id: 136456478`.
 
 ## Goal
 
@@ -21,20 +21,20 @@ nrniv -nogui check.hoc
 
 ## Expected result and status
 
-L'esecuzione di `INITIAL` stampa una riga `Hello, World!`. La console HOC mostra anche il valore di ritorno `1` di `finitialize`; il banner e l'elenco dei meccanismi caricati sono su stderr.
+Running `INITIAL` prints one line `Hello, World!`. The HOC console also shows the return value `1` of `finitialize`; the banner and the list of loaded mechanisms are on stderr.
 
 Artifact created: yes. syntax verified: yes. behavior verified: yes.
 
-La traduzione, la compilazione e il linking terminano con exit code 0. Il processo NEURON carica `greeting.mod`, lo inserisce nella sezione e produce il saluto una sola volta durante l'inizializzazione. La prova precedente con `nocmodl` 8.2.2 resta in [verification/native.json](verification/native.json). La nuova prova completa è [verification/runtime.json](verification/runtime.json), con versioni, comandi, output, ambiente rilevante e SHA-256 dei sorgenti e della libreria compilata. Le sorgenti originali non sono cambiate.
+Translation, compilation and linking finish with exit code 0. The NEURON process loads `greeting.mod`, inserts it into the section and produces the greeting only once during initialization. The previous test with `nocmodl` 8.2.2 remains in [verification/native.json](verification/native.json). The new complete test is [verification/runtime.json](verification/runtime.json), with versions, commands, output, relevant environment and SHA-256 of the sources and of the compiled library. The original sources have not changed.
 
 The compilation log keeps a `make` warning on the clock scrap of the mounted filesystem, equal to 0, 013 seconds. Linking, loading and running the mechanism have been successful.
 
 ## Primary sources
 
-- [Linguaggio NMODL e INITIAL](https://www.neuronsimulator.org/en/latest/nmodl/language/nmodl.html#initial)
-- [Installazione ufficiale e compilazione dei file MOD](https://www.neuronsimulator.org/en/latest/install/install_instructions.html)
-- [Distribuzione NEURON 9.0.1](https://pypi.org/project/neuron/9.0.1/)
-- [Documentazione originaria dell'esempio](https://www.neuronsimulator.org/en/latest/nmodl/NMODL_language.html)
+- [NMODL language and INITIAL](https://www.neuronsimulator.org/en/latest/nmodl/language/nmodl.html#initial)
+- [Official installation and compilation of MOD files](https://www.neuronsimulator.org/en/latest/install/install_instructions.html)
+- [NEURON 9.0.1 distribution](https://pypi.org/project/neuron/9.0.1/)
+- [Original documentation of the example](https://www.neuronsimulator.org/en/latest/nmodl/NMODL_language.html)
 
 ## Extension coverage
 

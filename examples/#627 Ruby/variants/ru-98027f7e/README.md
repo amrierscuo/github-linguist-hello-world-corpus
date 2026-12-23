@@ -1,10 +1,10 @@
 # 0627: Ruby: `.ru`
 
-Configurazione Rack con applicazione inline.
+Rack configuration with an inline application.
 
 Provenience: original example written for the role of this suffix.
 
-Artefatto principale: `hello.ru`.
+Main artifact: `hello.ru`.
 
 Control provided, from the folder of the variant:
 

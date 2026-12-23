@@ -4,7 +4,7 @@ Minimum independent specification that generates the Greeting section with the H
 
 ## Reproduction
 
-Bikeshed 7.1.3 and Python 3.13.9. Install Bikeshed in an isolated Python environment, as from [manuale ufficiale](https://speced.github.io/bikeshed/).
+Bikeshed 7.1.3 and Python 3.13.9. Install Bikeshed in an isolated Python environment, as in the [official manual](https://speced.github.io/bikeshed/).
 
 ```sh
 bikeshed --die-on=everything spec hello.bs hello.html
@@ -14,7 +14,7 @@ The document uses the general `Status: DREAM` value without `Group`. The generat
 
 ## Try
 
-syntax and behavior verified 2026-10-08T23:35:51.294764+00:00: [log nativo](verification/finish_native.json), commands, versions, SHA-256 and values extracted from the real HTML output. The generated output and dependencies remain out of the corpus.
+syntax and behavior verified 2026-10-08T23:35:51.294764+00:00: [native log](verification/finish_native.json), commands, versions, SHA-256 and values extracted from the real HTML output. The generated output and dependencies remain out of the corpus.
 
 ## Primary sources
 

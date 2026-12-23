@@ -17,7 +17,7 @@ Current native command or procedure: `Compile both original GF modules and linea
 <details>
 <summary>Original instructions and earlier status</summary>
 
-Voce canonica `Grammatical Framework`, tipo `programming`, language_id `137`.
+Canonical entry `Grammatical Framework`, type `programming`, language_id `137`.
 
 Define a GF grammar with an abstract Hello tree and linearize it in the concrete English syntax.
 
@@ -45,8 +45,8 @@ Remaining requirements:
 
 - GF compiler and interactive grammar runtime are not configured.
 
-Log reale: [native.json](verification/native.json), con comandi, versioni, exit code,
-stdout/stderr and SHA-256 of artifacts. `path_normalization` describes the sun
+Actual log: [native.json](verification/native.json), with commands, versions, exit codes,
+stdout/stderr and SHA-256 of artifacts. `path_normalization` describes the
 local path substitutions; `<corpus>` identifies the final sources verified
 first in staging. Tool availability checks alone do not establish parsing or execution.
 Dependencies and build outputs stay in the working directory.

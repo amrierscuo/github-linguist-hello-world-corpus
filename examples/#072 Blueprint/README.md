@@ -1,6 +1,6 @@
 # #072 Blueprint
 
-Voce canonica: `Blueprint`, tipo `markup`, language_id `765545512`.
+Canonical entry `Blueprint`, type `markup`, language_id `765545512`.
 
 Fill out a Blueprint GTK 4 that describes a GtkLabel with Hello, World! text.
 

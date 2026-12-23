@@ -8,7 +8,7 @@ Textual variation of the same format, with canon suffix .xqy.
 
 Origin: copy of the original `examples/#789 XQuery/hello.xq` file.
 
-Artefatto principale: `hello.xqy`.
+Main artifact: `hello.xqy`.
 
 Control provided, from the folder of the variant:
 

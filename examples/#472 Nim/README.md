@@ -6,7 +6,7 @@ Canonical entry and order from reference/languages.yml. The source and fixtures 
 
 Fill in Nim and print Hello, World!.
 
-let lega una stringa, & concatena e echo effettua l’IO. Il compiler originale esegue parsing/typecheck e produce il programma C compilato da GCC; binario e cache restano in work.
+let binds a string, & concatenates and echo performs the IO. The original compiler runs parsing/typecheck and produces the C program compiled by GCC; binary and cache stay in work.
 
 ## Toolchain and reproduction
 
@@ -24,7 +24,7 @@ nim c --out:hello hello.nim
 
 ## Expected result and status
 
-Hello, World! seguito da newline; exit0.
+Hello, World! followed by a newline; exit0.
 
 Artifact created: yes. syntax verified: yes. behavior verified: yes.
 

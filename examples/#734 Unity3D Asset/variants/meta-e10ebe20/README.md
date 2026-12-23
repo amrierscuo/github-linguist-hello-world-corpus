@@ -4,7 +4,7 @@ Metadata will matter Unity for TextAsset original; the GUID is assigned by the c
 
 Provenience: original example written for the role of this suffix.
 
-Artefatto principale: `greeting.asset.meta`.
+Main artifact: `greeting.asset.meta`.
 
 Control provided, from the folder of the variant:
 

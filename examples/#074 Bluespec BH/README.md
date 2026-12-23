@@ -25,7 +25,7 @@ bsc -sim -e mkHello -o hello
 
 ## Expected result and status
 
-stdout esatto Hello, World! seguito da newline; simulazione exit 0.
+exact stdout Hello, World! followed by newline; simulation exit 0.
 
 Artifact created: yes. syntax verified: yes. behavior verified: yes.
 

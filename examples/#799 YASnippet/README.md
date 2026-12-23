@@ -1,6 +1,6 @@
 # #799 YASnippet
 
-Voce e ordine canonici di `reference/languages.yml`.
+Canonical entry and order from `reference/languages.yml`.
 
 Expand a YASnippet with the default World.
 
@@ -20,7 +20,7 @@ Install YASnippet original 0.14.0 and replace the path between angular brackets.
 
 syntax and behavior verified `2026-10-08T23:33:35.865605+00:00`. Real result: `Hello, World!`.
 
-[Log della verifica](verification/runtime.json) con comandi, versioni, output, exit code e SHA-256 dei file effettivamente controllati.
+[Verification log](verification/runtime.json) with commands, versions, output, exit code and SHA-256 of the files actually checked.
 
 ## Primary sources
 

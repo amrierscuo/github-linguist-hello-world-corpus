@@ -21,11 +21,11 @@ Canonical entry and order from reference/languages.yml. The source and fixtures 
 
 Evaluate an expression PowerQuery M and get Hello, World!.
 
-le alloy Audience and Greeting; & concatena stringhe and in return the value. The program is M, distinguished by PowerShell.
+The alloy Audience and Greeting; & concatenates strings and in returns the value. The program is M, distinguished from PowerShell.
 
 ## Toolchain and reproduction
 
-PowerQuery M engine originale; versione da registrare
+Original PowerQuery M engine; version to be recorded
 
 Commands from the example folder; use tools installed in PATH and a temporary copy for build/output. The test dependencies are isolated in work.
 

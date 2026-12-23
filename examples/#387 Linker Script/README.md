@@ -21,7 +21,7 @@ syntax and behavior verified.
 INSERT AFTER .rodata integrates the script into the standard ELF layout. KEEP retains the section and the program really uses __greeting_start; it does not print a second independent string from the linker. No ELF delivered.
 
 Actual verification of 2026-10-08T12:48:20.800152+00:00 on WSL Ubuntu 24.04.3 x86_64: [log](verification/result.json).
-The log retains SHA-256 of sorgenti/checker, versioni/comandi real, exit codes, stdout/stderr and test limits.
+The log keeps the SHA-256 of sources and checker, the actual versions and commands, exit codes, stdout/stderr and test limits.
 
 ## Primary sources
 

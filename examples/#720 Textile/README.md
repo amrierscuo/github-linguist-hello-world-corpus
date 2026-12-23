@@ -10,7 +10,7 @@ The authentic Textile maker evaluates the paragraph and the bold. HTMLParser rea
 
 ## Toolchain and reproduction
 
-Python Textile4.0.4 originale
+Original Python Textile4.0.4
 
 Commands from the example folder; use tools installed in PATH and a temporary copy for build/output. The test dependencies are isolated in work.
 
@@ -20,7 +20,7 @@ python verify.py
 
 ## Expected result and status
 
-HTML <p>Hello, <strong>World</strong>!</p>, testo Hello, World!.
+HTML <p>Hello, <strong>World</strong>!</p>, text Hello, World!.
 
 Artifact created: yes. syntax verified: yes. behavior verified: yes.
 

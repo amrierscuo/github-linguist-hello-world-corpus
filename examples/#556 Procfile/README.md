@@ -6,7 +6,7 @@ Canonical entry and order from reference/languages.yml. The source and fixtures 
 
 Validate and execute a local Procfile that starts the greeting process.
 
-Foreman originale legge la dichiarazione greeting: ruby greeting.rb, avvia il processo locale e registra il saluto e la sua terminazione con exit0. Un launcher reloca soltanto il Ruby autentico nel PATH isolato. Nessun deploy Heroku è effettuato.
+The original Foreman reads the declaration greeting: ruby greeting.rb, starts the local process and records the greeting and its termination with exit0. A launcher only relocates the authentic Ruby in the isolated PATH. No Heroku deploy is performed.
 
 ## Toolchain and reproduction
 
@@ -20,7 +20,7 @@ foreman check -f Procfile; foreman start -f Procfile
 
 ## Expected result and status
 
-Procfile valido; processo greeting emette Hello, World! e termina0.
+Valid Procfile; the greeting process emits Hello, World! and exits 0.
 
 Artifact created: yes. syntax verified: yes. behavior verified: yes.
 

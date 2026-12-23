@@ -4,7 +4,7 @@ Header preprocessor Harbour/xBase included by the companion program.
 
 Provenience: original example written for the role of this suffix.
 
-Artefatto principale: `hello.ch`.
+Main artifact: `hello.ch`.
 
 Control provided, from the folder of the variant:
 

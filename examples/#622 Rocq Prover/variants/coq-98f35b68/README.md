@@ -4,7 +4,7 @@ Textual variation of the same format, with canon suffix .coq.
 
 Origin: copy of the original `examples/#622 Rocq Prover/hello.v` file.
 
-Artefatto principale: `hello.coq`.
+Main artifact: `hello.coq`.
 
 Control provided, from the folder of the variant:
 

@@ -2,7 +2,7 @@
 
 Role: AppleScript text source readable by osascript; the suffix .scpt does not declare here a compiled OSA track.
 
-Tipo variante: **alias**. Copia byte-identica di examples/#036 AppleScript/hello.applescript
+Variant type: **alias**. Byte-identical copy of examples/#036 AppleScript/hello.applescript
 
 Byte-identical copy of the stated model: byte equality is not equivalent to a new toolchain test on the new suffix.
 
@@ -20,7 +20,7 @@ Expected result: Exit 0. osascript: exit 0 and stdout exactly Hello, World! foll
 
 ## Status
 
-Artefatto: **created**.
+Artifact: **created**.
 syntax: **not verified**. behavior: **not verified**.
 No positive flag is inherited from the main sample or another suffix.
 Checking only the bytes or metadata does not establish parsing or execution.

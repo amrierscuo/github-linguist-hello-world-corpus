@@ -4,7 +4,7 @@ Ruby source executable under Rubinius/Ruby; same grammar of the original file.
 
 Origin: copy of the original `examples/#627 Ruby/hello.rb` file.
 
-Artefatto principale: `hello.rbx`.
+Main artifact: `hello.rbx`.
 
 Control provided, from the folder of the variant:
 

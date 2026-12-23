@@ -4,7 +4,7 @@ UDF scale T- SQL for SQL Server in test database.
 
 Provenience: original example written for the role of this suffix.
 
-Artefatto principale: `hello.udf`.
+Main artifact: `hello.udf`.
 
 Control provided, from the folder of the variant:
 

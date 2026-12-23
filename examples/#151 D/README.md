@@ -10,7 +10,7 @@ Source D declares greeting with const(char)*, @nogc and nothrow. main and puts u
 
 ## Toolchain and reproduction
 
-LDC 1.43.0, Linux x86_64 ufficiale; linker GNU su Ubuntu WSL
+LDC 1.43.0, official Linux x86_64; GNU linker on Ubuntu WSL
 
 Commands in the example folder with the toolchain available in PATH. Use a temporary copy: databases, objects, audio and other test outputs do not belong to the corpus.
 
@@ -24,7 +24,7 @@ ldc2 -betterC hello.d -of=hello
 
 ## Expected result and status
 
-stdout esatto Hello, World! seguito da newline; exit 0.
+exact stdout Hello, World! followed by newline; exit 0.
 
 Artifact created: yes. syntax verified: yes. behavior verified: yes.
 

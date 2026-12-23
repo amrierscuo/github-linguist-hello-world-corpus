@@ -1,10 +1,10 @@
 # 0695: SystemVerilog: `.svh`
 
-Header SystemVerilog con macro e guard.
+SystemVerilog header with macro and guard.
 
 Provenience: original example written for the role of this suffix.
 
-Artefatto principale: `hello.svh`.
+Main artifact: `hello.svh`.
 
 Control provided, from the folder of the variant:
 

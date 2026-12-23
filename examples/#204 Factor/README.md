@@ -15,7 +15,7 @@ Authentic Factor VM loaded the unchanged script, concatenated the two stack stri
 <details>
 <summary>Original instructions and earlier status</summary>
 
-Voce canonica `Factor`, tipo `programming`, language_id `108`.
+Canonical entry `Factor`, type `programming`, language_id `108`.
 
 Concatenate two strings on the Factor stack and print the greeting.
 
@@ -43,10 +43,10 @@ Remaining requirements:
 
 - Factor language VM/image is unavailable; GNU coreutils factor would not verify Factor language.
 
-Log reale: [native.json](verification/native.json), con comandi, versioni, exit code,
-stdout/stderr and SHA-256 of artifacts. `path_normalization` describes the sun
-sostituzioni dei percorsi locali; `<corpus>` identifica la collocazione finale dei
-sources verified in staging. The only available probe do not attest parsing
+Actual log: [native.json](verification/native.json), with commands, versions, exit codes,
+stdout/stderr and SHA-256 of artifacts. `path_normalization` describes the
+local path substitutions; `<corpus>` identifies the final location of the
+sources verified in staging. Tool availability checks alone do not establish parsing
 or execution. Dependencies and build outputs stay in the working directory.
 
 ## Primary sources

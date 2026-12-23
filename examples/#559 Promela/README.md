@@ -10,7 +10,7 @@ The model uses init and printf. Spin original analyzes and performs the model in
 
 ## Toolchain and reproduction
 
-Spin6.5.2 ufficiale Ubuntu
+Official Ubuntu Spin6.5.2
 
 Commands from the example folder; use tools installed in PATH and a temporary copy for build/output. The test dependencies are isolated in work.
 

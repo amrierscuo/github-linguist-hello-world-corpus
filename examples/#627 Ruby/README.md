@@ -4,13 +4,13 @@ Canonical entry and order from reference/languages.yml. The source and fixtures 
 
 ## Goal
 
-Eseguire Ruby e stampare Hello, World!.
+Run Ruby and print Hello, World!.
 
-La variabile audience viene concatenata da Ruby e inviata a puts.
+The audience variable is concatenated by Ruby and sent to puts.
 
 ## Toolchain and reproduction
 
-Ruby3.2.3 originale
+Original Ruby3.2.3
 
 Commands from the example folder; use tools installed in PATH and a temporary copy for build/output. The test dependencies are isolated in work.
 
@@ -20,7 +20,7 @@ ruby hello.rb
 
 ## Expected result and status
 
-Hello, World! su stdout.
+Hello, World! on stdout.
 
 Artifact created: yes. syntax verified: yes. behavior verified: yes.
 

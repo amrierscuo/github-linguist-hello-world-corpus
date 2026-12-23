@@ -10,7 +10,7 @@ the original evaluator exports the JSON record, compared with the expected value
 
 ## Toolchain and reproduction
 
-Nickel1.18.0 ufficiale Windows
+Nickel1.18.0 official Windows
 
 Commands from the example folder; use tools installed in PATH and a temporary copy for build/output. The test dependencies are isolated in work.
 

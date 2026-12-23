@@ -23,7 +23,7 @@ The original gcodeparser parser recognizes M117 but treats the message letters a
 
 ## Toolchain and reproduction
 
-Marlin M117; parser Python gcodeparser 0.3.0 provato offline
+Marlin M117; Python parser gcodeparser 0.3.0 tested offline
 
 Commands in the example folder with the tools available in PATH. Use a temporary copy for build and output; test dependencies are isolated in work.
 

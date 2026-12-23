@@ -4,7 +4,7 @@ Configuration MSpec with path of the original test; distinct from the spec file.
 
 Provenience: original example written for the role of this suffix.
 
-Artefatto principale: `hello.mspec`.
+Main artifact: `hello.mspec`.
 
 Control provided, from the folder of the variant:
 

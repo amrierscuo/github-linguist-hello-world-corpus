@@ -1,6 +1,6 @@
 # 0245 Gherkin: variant `.story`
 
-Ruolo: Story JBehave (Scenario/Given/When/Then), distinto dall’header Feature di Gherkin feature.
+Role: JBehave Story (Scenario/Given/When/Then), distinct from the Feature header of Gherkin feature.
 
 Type: **adapted**. Starting model: examples/#245 Gherkin/hello.feature; adattato/originale content for this suffix.
 
@@ -20,7 +20,7 @@ Expected result: Hello, World!
 
 ## Status
 
-Artefatto: **created**.
+Artifact: **created**.
 syntax: **not verified**. behavior: **not verified**.
 No positive flag is inherited from the main sample or another suffix.
 Checking only the bytes or metadata does not establish parsing or execution.

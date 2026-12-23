@@ -4,7 +4,7 @@ Fixture MSBuild XML with PropertyGroup and Target; .jsproj extension retains the
 
 Provenience: original example written for the role of this suffix.
 
-Artefatto principale: `hello.jsproj`.
+Main artifact: `hello.jsproj`.
 
 Control provided, from the folder of the variant:
 

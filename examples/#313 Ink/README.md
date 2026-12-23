@@ -21,7 +21,7 @@ syntax and behavior verified.
 Both phases use the original inklecate tool; the compiler and runtime of Play are real. JSON compiled only in work.
 
 Actual verification of 2026-10-08T12:29:57.976554+00:00 on Windows x64: [log](verification/result.json).
-The log retains SHA-256 of sorgenti/checker, versioni/comandi real, exit codes, stdout/stderr and test limits.
+The log keeps the SHA-256 of sources and checker, the actual versions and commands, exit codes, stdout/stderr and test limits.
 
 ## Primary sources
 

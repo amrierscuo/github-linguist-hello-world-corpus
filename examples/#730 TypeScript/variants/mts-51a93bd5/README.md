@@ -8,7 +8,7 @@ TypeScript ECMAScript module determined by the suffix.
 
 Provenience: original example written for the role of this suffix.
 
-Artefatto principale: `hello.mts`.
+Main artifact: `hello.mts`.
 
 Control provided, from the folder of the variant:
 

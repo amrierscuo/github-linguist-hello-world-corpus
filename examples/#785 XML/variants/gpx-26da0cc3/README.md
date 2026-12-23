@@ -1,10 +1,10 @@
 # 0785: XML: `.gpx`
 
-GPX con soli metadati originali, nessuna posizione personale.
+GPX with only original metadata, no personal location.
 
 Provenience: original example written for the role of this suffix.
 
-Artefatto principale: `hello.gpx`.
+Main artifact: `hello.gpx`.
 
 Control provided, from the folder of the variant:
 

@@ -25,7 +25,7 @@ earthly +greeting
 
 Expected result: local artifact greeting.txt, exactly 14 byte `Hello, World!\n`.
 
-Il target salva soltanto un artefatto locale. L’immagine Alpine è fissata alla serie 3.20; riproduzione stretta richiede anche il digest dell’immagine. Il backend container non è stato predisposto.
+The target only saves a local artifact. The Alpine image is pinned to the 3.20 series; strict reproduction also requires the image digest. The container backend was not set up.
 
 Initial state: created; syntax and behavioral verification pending. native toolchain not yet performed: syntax and behavior verifications remain pending.
 

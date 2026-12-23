@@ -31,7 +31,7 @@ Expected result: Hello, World! in the immediate window.
 
 Requires a VBA host; the code does not automate user documents.
 
-Stato iniziale: creato; sintassi e semantica in attesa. Host VBA di prova non predisposto.
+Initial state: created; syntax and semantics pending. Test VBA host not set up.
 
 Sources:
 

@@ -1,6 +1,6 @@
 # 0337: JavaScript: `.ssjs`
 
-Ruolo: Marketing Cloud SSJS con funzione host Write.
+Role: Marketing Cloud SSJS with the host function Write.
 
 Origin: Original source written for the specific role of the variant, using the mentioned documentation.
 

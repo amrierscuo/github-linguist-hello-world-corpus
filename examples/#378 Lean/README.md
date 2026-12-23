@@ -10,7 +10,7 @@ Import system.io, use string and i API unit Lean3. The rfl test and the program 
 
 ## Toolchain and reproduction
 
-Lean3.51.1 community ufficiale Windows
+Lean3.51.1 official community Windows
 
 Commands in the example folder with the tools available in PATH. Use a temporary copy for build and output; test dependencies are isolated in work.
 

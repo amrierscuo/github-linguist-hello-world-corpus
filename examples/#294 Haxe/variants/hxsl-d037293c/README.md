@@ -4,7 +4,7 @@ Role: Haxe class with shader HXSL Heaps real in SRC and constant greeting side h
 
 Origin: Original source written for the specific role of the variant, using the mentioned documentation.
 
-Required toolchain: Haxe4.3.3, pacchetto Ubuntu4.3.3-1build2. The exact toolchain version for this variant was not verified in this batch.
+Required toolchain: Haxe4.3.3, Ubuntu package4.3.3-1build2. The exact toolchain version for this variant was not verified in this batch.
 
 Proposed verification procedure, not performed, by the directory of the variant:
 
@@ -12,7 +12,7 @@ Proposed verification procedure, not performed, by the directory of the variant:
 In una directory di lavoro copiare GreetingShader.hxsl come GreetingShader.hx; con Haxe + Heaps: haxe -lib heaps -main Main --interp. L’importer nativo del suffisso e il rendering GPU restano da verificare.
 ```
 
-Risultato atteso: Il driver host stampa Hello, World!; il macro compiler HXSL analizza SRC. Non si promette testo renderizzato dallo shader.
+Expected result: The host driver prints Hello, World!; the HXSL macro compiler analyzes SRC. No text rendered by the shader is promised.
 
 Individual status: artifact created `true`, syntax verified `false`, behavior verified `false`. Greeting data or configuration alone does not establish execution.
 

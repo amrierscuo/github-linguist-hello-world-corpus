@@ -4,7 +4,7 @@ Role: Target PowerBuilder: AppName and LibList, text descriptor that reports a l
 
 Origin: Original source written for the specific role of the variant, using the mentioned documentation.
 
-Required toolchain: Appeon PowerBuilder originale; versione da registrare. The exact toolchain version for this variant was not verified in this batch.
+Required toolchain: original Appeon PowerBuilder; version to be recorded. The exact toolchain version for this variant was not verified in this batch.
 
 Proposed verification procedure, not performed, by the directory of the variant:
 

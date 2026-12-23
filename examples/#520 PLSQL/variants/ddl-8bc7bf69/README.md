@@ -8,7 +8,7 @@ Role: Script DDL with private test table and greeting default.
 
 Origin: Original source written for the specific role of the variant, using the mentioned documentation.
 
-Required toolchain: Oracle Database e SQL*Plus. The exact toolchain version for this variant was not verified in this batch.
+Required toolchain: Oracle Database and SQL*Plus. The exact toolchain version for this variant was not verified in this batch.
 
 Proposed verification procedure, not performed, by the directory of the variant:
 

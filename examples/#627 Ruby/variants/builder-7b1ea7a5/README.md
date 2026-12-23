@@ -4,7 +4,7 @@ Template Builder XML; requires the xml context provided by the renderr.
 
 Provenience: original example written for the role of this suffix.
 
-Artefatto principale: `hello.builder`.
+Main artifact: `hello.builder`.
 
 Control provided, from the folder of the variant:
 

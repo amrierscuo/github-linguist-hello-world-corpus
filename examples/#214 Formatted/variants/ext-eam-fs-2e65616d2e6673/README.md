@@ -20,7 +20,7 @@ Expected result: Reader accepts header, array F(rho), rho(r) and r*phi(r); 13 sa
 
 ## Status
 
-Artefatto: **created**.
+Artifact: **created**.
 syntax: **not verified**. behavior: **not verified**.
 No positive flag is inherited from the main sample or another suffix.
 Checking only the bytes or metadata does not establish parsing or execution.

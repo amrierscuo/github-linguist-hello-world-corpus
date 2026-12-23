@@ -17,7 +17,7 @@ Run `python evaluate_measure.py`.
 <details>
 <summary>Earlier instructions and evidence</summary>
 
-Voce canonica `TMDL`, tipo `data`, language_id `769162295`.
+Canonical entry `TMDL`, type `data`, language_id `769162295`.
 
 Describe a tabular TMDL model with an original DAX size that returns greeting.
 
@@ -45,8 +45,8 @@ Remaining requirements:
 
 - Required Microsoft.AnalysisServices.Tabular TmdlSerializer toolchain and matching execution/format resources are not configured.
 
-Log reale: [native.json](verification/native.json), con comandi, versioni, exit code,
-stdout/stderr and SHA-256 of artifacts. `path_normalization` describes the sun
+Actual log: [native.json](verification/native.json), with commands, versions, exit codes,
+stdout/stderr and SHA-256 of artifacts. `path_normalization` describes the
 local path substitutions; `<corpus>` identifies the final sources verified
 first in staging. Tool availability checks alone do not establish parsing or execution.
 Dependencies and build outputs stay in the working directory.

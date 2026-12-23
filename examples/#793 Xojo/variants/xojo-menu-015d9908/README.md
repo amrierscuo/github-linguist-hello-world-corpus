@@ -4,7 +4,7 @@ Original draft of the Menu component in the format tagged text REALbasic/Xojo. S
 
 Provenience: original example written for the role of this suffix.
 
-Artefatto principale: `hello.xojo_menu`.
+Main artifact: `hello.xojo_menu`.
 
 Control provided, from the folder of the variant:
 

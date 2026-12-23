@@ -1,10 +1,10 @@
 # 0785: XML: `.iml`
 
-Descrittore modulo IntelliJ con sorgente companion originale.
+IntelliJ module descriptor with original companion source.
 
 Provenience: original example written for the role of this suffix.
 
-Artefatto principale: `hello.iml`.
+Main artifact: `hello.iml`.
 
 Control provided, from the folder of the variant:
 

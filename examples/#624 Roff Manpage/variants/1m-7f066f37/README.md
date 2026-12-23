@@ -8,7 +8,7 @@ Original man page of the 1m section; .in is a static template without replacemen
 
 Provenience: original example written for the role of this suffix.
 
-Artefatto principale: `hello.1m`.
+Main artifact: `hello.1m`.
 
 Control provided, from the folder of the variant:
 

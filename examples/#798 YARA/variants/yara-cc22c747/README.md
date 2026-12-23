@@ -8,7 +8,7 @@ Textual variation of the same format, with canon suffix .yara.
 
 Origin: copy of the original `examples/#798 YARA/hello.yar` file.
 
-Artefatto principale: `hello.yara`.
+Main artifact: `hello.yara`.
 
 Control provided, from the folder of the variant:
 

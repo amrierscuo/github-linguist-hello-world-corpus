@@ -12,7 +12,7 @@ Proposed verification procedure, not performed, by the directory of the variant:
 Pure Data con pdlua: creare [hello], inviare bang e leggere outlet con [print]
 ```
 
-Expected result: Simbolo Hello, World!
+Expected result: Symbol Hello, World!
 
 Individual status: artifact created `true`, syntax verified `false`, behavior verified `false`. Greeting data or configuration alone does not establish execution.
 

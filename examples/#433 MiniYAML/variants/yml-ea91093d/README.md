@@ -4,7 +4,7 @@ Role: Alias extension for the same text format as the main source.
 
 Origin: Byte-identical copy of the original corpus source: examples/#433 MiniYAML/hello.yaml.
 
-Required toolchain: OpenRA MiniYaml parser originale. The exact toolchain version for this variant was not verified in this batch.
+Required toolchain: original OpenRA MiniYaml parser. The exact toolchain version for this variant was not verified in this batch.
 
 Proposed verification procedure, not performed, by the directory of the variant:
 

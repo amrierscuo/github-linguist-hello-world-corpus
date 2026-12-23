@@ -1,6 +1,6 @@
 # #122 Clean
 
-Voce canonica: `Clean`, tipo `programming`, `language_id: 60`.
+Canonical entry `Clean`, type `programming`, `language_id: 60`.
 
 Open the stream console through the world unique Clean, concatenate greeting, write it and close the stream.
 
@@ -8,7 +8,7 @@ Open the stream console through the world unique Clean, concatenate greeting, wr
 
 Clean 3.1 stable distribution, local clm, 3.1. Test environment: **Ubuntu 24.04 WSL2/Linux x86_64**.
 
-Distribuzione ufficiale Clean 3.1 Linux x86_64, installata con make in una directory di lavoro. Se clm non risolve i percorsi interni, impostare CLEANLIB=<clean>/lib/exe, CLEANPATH=<clean>/lib/StdEnv e CLEANILIB=<clean>/lib. Compilare una copia di Hello.icl: clm crea i suoi prodotti accanto al modulo.
+Official Clean 3.1 Linux x86_64 distribution, installed with make in a working directory. If clm does not resolve the internal paths, set CLEANLIB=<clean>/lib/exe, CLEANPATH=<clean>/lib/StdEnv and CLEANILIB=<clean>/lib. Compile a copy of Hello.icl: clm creates its products next to the module.
 
 Comando/procedura from the example directory, except the build directory explicitly indicated:
 
@@ -28,7 +28,7 @@ Remaining requirements:
 
 No residual requirement for the stated scope.
 
-Log reale: [native.json](verification/native.json), con comandi, exit code, stdout/stderr,
+Actual log: [native.json](verification/native.json), with commands, exit codes, stdout/stderr,
 toolchain versions and SHA-256 values for the artifacts. The `path_normalization` property documents
 local route replacements. `<corpus>` identifies the relative files included in
 final corpus, which were first verified in the staging directory.

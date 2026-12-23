@@ -1,6 +1,6 @@
 # #616 Rich Text Format
 
-Voce canonica `Rich Text Format`, tipo `markup`, language_id `51601661`.
+Canonical entry `Rich Text Format`, type `markup`, language_id `51601661`.
 
 Decode an original Rich Text Format document in plain text greeting.
 
@@ -8,7 +8,7 @@ Decode an original Rich Text Format document in plain text greeting.
 
 Existing striprtf authentic format parser, 0.0.33. Test environment: **Windows x64, Ubuntu 24.04 WSL2 for Linux tools**.
 
-Parser esistente striprtf 0.0.33.
+Existing striprtf 0.0.33 parser.
 
 Comando/procedura from the directory of the example, unless explicit indications:
 
@@ -22,14 +22,14 @@ Expected result: Hello, World! in output or compliant data, according to the sco
 
 Artifact **created**; syntax **verified**; behavior **verified**.
 
-Il parser reale interpreta rtf1, font table, f0 e par: confronto del corpo decodificato. Il goal eÌ€ estrazione testuale, non impaginazione grafica.
+The real parser interprets rtf1, font table, f0 and par: comparison of the decoded body. The goal is text extraction, not graphical layout.
 
 Remaining requirements:
 
 No residual requirement for the stated scope.
 
-Log reale: [native.json](verification/native.json), con comandi, versioni, exit code,
-stdout/stderr and SHA-256 of artifacts. `path_normalization` describes the sun
+Actual log: [native.json](verification/native.json), with commands, versions, exit codes,
+stdout/stderr and SHA-256 of artifacts. `path_normalization` describes the
 local path substitutions; `<corpus>` identifies the final sources verified
 first in staging. Tool availability checks alone do not establish parsing or execution.
 Dependencies and build outputs stay in the working directory.

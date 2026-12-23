@@ -4,7 +4,7 @@ Descriptor Apache Ivy without dipendenze/download.
 
 Provenience: original example written for the role of this suffix.
 
-Artefatto principale: `hello.ivy`.
+Main artifact: `hello.ivy`.
 
 Control provided, from the folder of the variant:
 

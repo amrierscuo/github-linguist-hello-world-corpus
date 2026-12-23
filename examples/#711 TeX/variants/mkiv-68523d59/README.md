@@ -4,7 +4,7 @@ ConTeXt document for MKIV generation, without macros that depend on other genera
 
 Provenience: original example written for the role of this suffix.
 
-Artefatto principale: `hello.mkiv`.
+Main artifact: `hello.mkiv`.
 
 Control provided, from the folder of the variant:
 

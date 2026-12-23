@@ -10,7 +10,7 @@ hello.pod contains POD directives and an original paragraph. The driver uses the
 
 ## Toolchain and reproduction
 
-Perl5.38.2, Pod::Simple::Text originale
+Perl5.38.2, original Pod::Simple::Text
 
 Commands from the example folder; use tools installed in PATH and a temporary copy for build/output. The test dependencies are isolated in work.
 

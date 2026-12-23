@@ -4,7 +4,7 @@ Fragment LaTeX handwritten summary in contentline format; not declared as a comp
 
 Provenience: original example written for the role of this suffix.
 
-Artefatto principale: `hello.toc`.
+Main artifact: `hello.toc`.
 
 Control provided, from the folder of the variant:
 

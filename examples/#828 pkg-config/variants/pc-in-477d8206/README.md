@@ -8,7 +8,7 @@ Pkg-config template with real Autoconf placeholder; it requires replacement befo
 
 Provenience: original example written for the role of this suffix.
 
-Artefatto principale: `hello.pc.in`.
+Main artifact: `hello.pc.in`.
 
 Control provided, from the folder of the variant:
 

@@ -25,7 +25,7 @@ The pure expression let/in uses ${audience} interpolation. It does not contain d
 
 ## Toolchain and reproduction
 
-Nix evaluator originale; versione da registrare
+Original Nix evaluator; version to be recorded
 
 Commands from the example folder; use tools installed in PATH and a temporary copy for build/output. The test dependencies are isolated in work.
 
@@ -35,13 +35,13 @@ nix-instantiate --eval --strict hello.nix
 
 ## Expected result and status
 
-Valore stringa "Hello, World!".
+String value "Hello, World!".
 
 Artifact created: yes. syntax verified: no. behavior verified: no.
 
 Documented source; no original parser/compiler/runtime performed for this item.
 
-Impedimenti: Nix originale non preparato; evaluator pendente.
+Blockers: original Nix not set up; evaluator pending.
 
 ## Primary sources
 

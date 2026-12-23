@@ -11,7 +11,7 @@ Role: Variant with ruolo/formato distinct from the main source.
 
 Provenience: Only block documentation; no artifact with required extension was manufactured.
 
-Required toolchain: Oracle Database e SQL*Plus. The exact toolchain version for this variant was not verified in this batch.
+Required toolchain: Oracle Database and SQL*Plus. The exact toolchain version for this variant was not verified in this batch.
 
 Proposed verification procedure, not performed, by the directory of the variant:
 

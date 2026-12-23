@@ -1,10 +1,10 @@
 # 0785: XML: `.xmi`
 
-Fixtures of the XML language for suffix .xmi associated with XMI model interchange. The payload is XML original well format; NON represents the proprietary scheme or an export that can be imported from that application.
+Fixtures of the XML language for suffix .xmi associated with XMI model interchange. The payload is original well-formed XML; it does NOT represent the proprietary scheme or an export that can be imported from that application.
 
 Provenience: original example written for the role of this suffix.
 
-Artefatto principale: `hello.xmi`.
+Main artifact: `hello.xmi`.
 
 Control provided, from the folder of the variant:
 

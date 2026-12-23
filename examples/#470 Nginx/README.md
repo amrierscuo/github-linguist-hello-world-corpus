@@ -20,7 +20,7 @@ python3 verify.py
 
 ## Expected result and status
 
-Configurazione accettata; HTTP200/body esatto Hello, World!; CLEANUP confermato.
+Configuration accepted; HTTP200/exact body Hello, World!; CLEANUP confirmed.
 
 Artifact created: yes. syntax verified: yes. behavior verified: yes.
 

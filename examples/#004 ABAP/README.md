@@ -22,8 +22,8 @@ Run `abap_transpile abap_transpile.json; node execute.mjs`.
 
 ## Toolchain and commands
 
-Controllo statico: **Node.js 22** e **abaplint 2.120.70**. Installazione locale
-isolated, from the example folder:
+Static check: **Node.js 22** and **abaplint 2.120.70**. Isolated local
+installation, from the example folder:
 
 ```powershell
 npm install --prefix .tools --ignore-scripts --no-audit --no-fund @abaplint/cli@2.120.70
@@ -42,17 +42,17 @@ There is no local executable to be compiled separately.
 
 ## Status and limitations
 
-syntax **verificata staticamente** con abaplint; behavior di esecuzione
-**non ancora verificata**. `verification/abaplint.json` also records a
+syntax **statically verified** with abaplint; execution behavior
+**not yet verified**. `verification/abaplint.json` also records a
 negative control: a malformed string is rejected by the same analyzer.
-There is no SAP system available. Static control does not constitute
+There is no SAP system available. The static check does not constitute
 a SAP activation or check the rendering of the list.
 
 ## Primary sources
 
-- [SAP, istruzione `WRITE`](https://help.sap.com/docs/SAP_NETWEAVER_701/6da3d9466c4b1014a5a2e370bd8c5dc8/4a49ea1bea8b1c46e10000000a42189c.html).
-- [SAP, programmi eseguibili e `REPORT`](https://help.sap.com/saphelp_scm700_ehp02/helpdata/en/fc/eb2d5a358411d1829f0000e829fbfe/content.htm?no_cache=true).
-- [abaplint, progetto del verificatore](https://github.com/abaplint/abaplint).
+- [SAP, `WRITE` statement](https://help.sap.com/docs/SAP_NETWEAVER_701/6da3d9466c4b1014a5a2e370bd8c5dc8/4a49ea1bea8b1c46e10000000a42189c.html).
+- [SAP, executable programs and `REPORT`](https://help.sap.com/saphelp_scm700_ehp02/helpdata/en/fc/eb2d5a358411d1829f0000e829fbfe/content.htm?no_cache=true).
+- [abaplint, the checker project](https://github.com/abaplint/abaplint).
 
 ## Extension coverage
 

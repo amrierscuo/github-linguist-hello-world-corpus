@@ -39,7 +39,7 @@ Run `MMK /DESCRIPTION=SYS$SYSROOT:[SYSMGR]DESCRIP.MMS /RULES_FILE=SYS$SYSROOT:[S
 <details>
 <summary>Earlier instructions and evidence</summary>
 
-Voce canonica `Module Management System`, tipo `programming`, language_id `235`.
+Canonical entry `Module Management System`, type `programming`, language_id `235`.
 
 Invoke WRITE SYS $ OUTPUT from an OpenVMS Module Management System target.
 
@@ -67,8 +67,8 @@ Remaining requirements:
 
 - OpenVMS with MMS/MMK is not available.
 
-Log reale: [native.json](verification/native.json), con comandi, versioni, exit code,
-stdout/stderr and SHA-256 of artifacts. `path_normalization` describes the sun
+Actual log: [native.json](verification/native.json), with commands, versions, exit codes,
+stdout/stderr and SHA-256 of artifacts. `path_normalization` describes the
 local path substitutions; `<corpus>` identifies the final sources verified
 first in staging. Tool availability checks alone do not establish parsing or execution.
 Dependencies and build outputs stay in the working directory.

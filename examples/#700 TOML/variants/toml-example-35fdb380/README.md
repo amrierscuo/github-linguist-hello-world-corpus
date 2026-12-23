@@ -8,7 +8,7 @@ Textual variation of the same format, with canon suffix .toml.example.
 
 Origin: copy of the original `examples/#700 TOML/hello.toml` file.
 
-Artefatto principale: `hello.toml.example`.
+Main artifact: `hello.toml.example`.
 
 Control provided, from the folder of the variant:
 

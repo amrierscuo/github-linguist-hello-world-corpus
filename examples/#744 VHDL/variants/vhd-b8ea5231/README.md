@@ -8,7 +8,7 @@ Textual variation of the same format, with canon suffix .vhd.
 
 Origin: copy of the original `examples/#744 VHDL/hello.vhdl` file.
 
-Artefatto principale: `hello.vhd`.
+Main artifact: `hello.vhd`.
 
 Control provided, from the folder of the variant:
 

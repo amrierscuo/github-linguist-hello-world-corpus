@@ -1,10 +1,10 @@
 # 0785: XML: `.storyboard`
 
-Fixtures of XML language for .storyboard suffix associated with Apple Interface Builder storyboard. The payload is XML original well format; NON represents the proprietary scheme or an export that can be imported from that application.
+Fixtures of XML language for .storyboard suffix associated with Apple Interface Builder storyboard. The payload is original well-formed XML; it does NOT represent the proprietary scheme or an export that can be imported from that application.
 
 Provenience: original example written for the role of this suffix.
 
-Artefatto principale: `hello.storyboard`.
+Main artifact: `hello.storyboard`.
 
 Control provided, from the folder of the variant:
 

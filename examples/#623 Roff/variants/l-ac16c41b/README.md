@@ -8,7 +8,7 @@ Original man page of section l; .in is a static template without replacements.
 
 Provenience: original example written for the role of this suffix.
 
-Artefatto principale: `hello.l`.
+Main artifact: `hello.l`.
 
 Control provided, from the folder of the variant:
 

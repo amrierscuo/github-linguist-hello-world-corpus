@@ -1,6 +1,6 @@
 # #275 HAProxy
 
-Voce canonica `HAProxy`, tipo `data`, language_id `366607477`.
+Canonical entry `HAProxy`, type `data`, language_id `366607477`.
 
 Serve greeting as a local HTTP response built by HAProxy without backend.
 
@@ -22,14 +22,14 @@ Expected result: HTTP 200; body Hello, World!; PASS; finished process.
 
 Artifact **created**; syntax **verified**; behavior **verified**.
 
-La prova prima usa il parser -c, poi avvia un processo privato in foreground, effettua una richiesta locale e lo termina in finally. Verifica HTTP 200, Content-Type text/plain e body esatto.
+The test first uses the -c parser, then starts a private process in the foreground, makes a local request and terminates it in finally. It verifies HTTP 200, Content-Type text/plain and the exact body.
 
 Remaining requirements:
 
 No residual requirement for the stated scope.
 
-Log reale: [native.json](verification/native.json), con comandi, versioni, exit code,
-stdout/stderr and SHA-256 of artifacts. `path_normalization` describes the sun
+Actual log: [native.json](verification/native.json), with commands, versions, exit codes,
+stdout/stderr and SHA-256 of artifacts. `path_normalization` describes the
 local path substitutions; `<corpus>` identifies the final sources verified
 first in staging. Tool availability checks alone do not establish parsing or execution.
 Dependencies and build outputs stay in the working directory.

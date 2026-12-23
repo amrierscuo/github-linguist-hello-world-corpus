@@ -19,11 +19,11 @@ Canonical entry and order from reference/languages.yml. The source and fixtures 
 
 Describe a terminal recording with echo Hello, World! in the language Tape of VHS.
 
-Tape .tape è il linguaggio di registrazione di VHS nella voce canonica. Il parser originale valida il file senza avviare una registrazione.
+Tape .tape is the VHS recording language in the canonical entry. The original parser validates the file without starting a recording.
 
 ## Toolchain and reproduction
 
-VHS0.12.1 originale
+Original VHS0.12.1
 
 Commands from the example folder; use tools installed in PATH and a temporary copy for build/output. The test dependencies are isolated in work.
 

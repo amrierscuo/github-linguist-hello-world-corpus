@@ -29,7 +29,7 @@ Print Hello, World! with PRINT in a IDL procedure.
 
 ## Toolchain
 
-NV5 Geospatial IDL proprietario; versione da registrare
+Proprietary NV5 Geospatial IDL; version to be recorded
 
 ## Commands and procedure
 
@@ -47,7 +47,7 @@ Superseded: see the verification status at the top.
 IDL is Interactive Data Language, identified by the .pro extension of the baseline. The procedure is not CORBA IDL. PRINT and syntax are documented by the vendor.
 
 Remaining requirements:
-- Runtime NV5 IDL/licenza unavailable; compilazione ed esecuzione pending.
+- NV5 IDL runtime/license unavailable; compilation and execution pending.
 
 ## Primary sources
 

@@ -24,7 +24,7 @@ erl -noshell -pa . -eval "hello:main(), halt(0)."
 
 ## Expected result and status
 
-stdout esattamente Hello, World! seguito da newline; exit0.
+stdout is exactly Hello, World! followed by a newline; exit0.
 
 Artifact created: yes. syntax verified: yes. behavior verified: yes.
 

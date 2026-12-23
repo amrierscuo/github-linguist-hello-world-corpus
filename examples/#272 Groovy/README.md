@@ -1,12 +1,12 @@
 # #272 Groovy
 
-Voce canonica `Groovy`, tipo `programming`, language_id `142`.
+Canonical entry `Groovy`, type `programming`, language_id `142`.
 
 Interpolate a variable in a GString Groovy and print it.
 
 ## Toolchain and reproduction
 
-Official Apache Groovy compiler/runtime jar — Groovy Version: 3.0.24 JVM: 21.0.12.1 Vendor: Microsoft OS: Windows 11. Ambiente della prova: **Windows x64, Ubuntu 24.04 WSL2 for Linux tools**.
+Official Apache Groovy compiler/runtime jar — Groovy Version: 3.0.24 JVM: 21.0.12.1 Vendor: Microsoft OS: Windows 11. Test environment: **Windows x64, Ubuntu 24.04 WSL2 for Linux tools**.
 
 Apache Groovy 3.0.24 official, JAR original present in the distribution Gradle 8.14.3; JDK 21. The test invokes java -cp groovy-3.0.24.jar groovy.ui.GroovyMain hello.groovy.
 
@@ -22,14 +22,14 @@ Exit 0; exact greeting followed by newline.
 
 Artifact **created**; syntax **verified**; behavior **verified**.
 
-Il compiler/runtime Groovy autentico analizza ed esegue il sorgente. Non è necessario un progetto Gradle per questa voce.
+The authentic Groovy compiler/runtime parses and runs the source. A Gradle project is not needed for this entry.
 
 Remaining requirements:
 
 No residual requirement for the stated scope.
 
-Log reale: [native.json](verification/native.json), con comandi, versioni, exit code,
-stdout/stderr and SHA-256 of artifacts. `path_normalization` describes the sun
+Actual log: [native.json](verification/native.json), with commands, versions, exit codes,
+stdout/stderr and SHA-256 of artifacts. `path_normalization` describes the
 local path substitutions; `<corpus>` identifies the final sources verified
 first in staging. Tool availability checks alone do not establish parsing or execution.
 Dependencies and build outputs stay in the working directory.

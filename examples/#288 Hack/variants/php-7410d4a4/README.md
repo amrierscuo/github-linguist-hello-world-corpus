@@ -4,7 +4,7 @@ Role: Source Hack tagged <?hh and entry point HHVM; it is not a PHP program.
 
 Origin: Original source written for the specific role of the variant, using the mentioned documentation.
 
-Required toolchain: HHVM/Hack e typechecker hh_client; versioni effettive da registrare. The exact toolchain version for this variant was not verified in this batch.
+Required toolchain: HHVM/Hack and hh_client typechecker; actual versions to be recorded. The exact toolchain version for this variant was not verified in this batch.
 
 Proposed verification procedure, not performed, by the directory of the variant:
 

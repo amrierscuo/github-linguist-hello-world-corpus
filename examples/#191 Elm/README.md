@@ -28,17 +28,17 @@ The control performs the original JavaScript produced by Elm, `Elm.Main.init` ve
 
 syntax and behavior verified. The real browser shows `Hello, World!`; the accessibility tree confirms the same text. The console only reports Elm's notice on the DEV mode.
 
-[Log nativo](verification/native.json) con comandi reali, versioni, stdout/stderr, timestamp UTC e SHA256 degli input e dell'HTML generato. La compilazione avviene su copie byte-identiche del manifest e del sorgente in una directory di lavoro isolata. Il DOM jsdom verifica l'esecuzione; la prova nel browser documenta anche l'osservazione visiva.
+[Native log](verification/native.json) with real commands, versions, stdout/stderr, UTC timestamp and SHA256 of the inputs and of the generated HTML. Compilation takes place on byte-identical copies of the manifest and the source in an isolated working directory. The jsdom DOM verifies execution; the browser test also documents the visual observation.
 
-![Pagina prodotta da Elm nel browser](verification/browser.png)
+![Page produced by Elm in the browser](verification/browser.png)
 
 Toolchain, packages and HTML compiled remain in the work directory.
 
 ## Primary sources
 
-- [Compilare con elm make](https://guide.elm-lang.org/install/elm.html)
-- [Elm e testo HTML](https://guide.elm-lang.org/architecture/text_fields.html)
-- [Esecuzione script in jsdom](https://github.com/jsdom/jsdom#executing-scripts)
+- [Compile with elm make](https://guide.elm-lang.org/install/elm.html)
+- [Elm and HTML text](https://guide.elm-lang.org/architecture/text_fields.html)
+- [Script execution in jsdom](https://github.com/jsdom/jsdom#executing-scripts)
 
 ## Extension coverage
 

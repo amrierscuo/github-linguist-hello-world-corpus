@@ -10,7 +10,7 @@ The .bf file is HyPhy Batch Language, distinguished by Brainfuck. greeting is a 
 
 ## Toolchain and reproduction
 
-HyPhy2.5.59(MP), binario Linux x86SSE4 e pacchetti Ubuntu2.5.59+dfsg-1build3
+HyPhy2.5.59(MP), Linux x86SSE4 binary and Ubuntu packages2.5.59+dfsg-1build3
 
 Commands in the example folder with the tools available in PATH. Use a temporary copy for build and output; test dependencies are isolated in work.
 
@@ -20,7 +20,7 @@ hyphy hello.bf
 
 ## Expected result and status
 
-stdout esattamente Hello, World! seguito da newline; exit 0.
+stdout is exactly Hello, World! followed by a newline; exit 0.
 
 Artifact created: yes. syntax verified: yes. behavior verified: yes.
 

@@ -21,7 +21,7 @@ The source combines ECMAScript concatenation and the Cycript cast (typedef const
 
 ## Toolchain and reproduction
 
-Cycript con JavaScriptCore e binding libc, su piattaforma supportata; versione effettiva da registrare
+Cycript with JavaScriptCore and libc binding, on a supported platform; actual version to be recorded
 
 Commands in the example folder with the toolchain available in PATH. Use a temporary copy: databases, objects, audio and other test outputs do not belong to the corpus.
 
@@ -31,7 +31,7 @@ cycript hello.cy
 
 ## Expected result and status
 
-puts emette Hello, World! e newline.
+puts emits Hello, World! and newline.
 
 Artifact created: yes. syntax verified: no. behavior verified: no.
 

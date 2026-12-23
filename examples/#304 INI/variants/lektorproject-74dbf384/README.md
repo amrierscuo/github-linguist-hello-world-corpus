@@ -1,6 +1,6 @@
 # 0304: INI: `.lektorproject`
 
-Ruolo: Descriptor minimo Lektor, project.name.
+Role: Minimal Lektor descriptor, project.name.
 
 Origin: Original source written for the specific role of the variant, using the mentioned documentation.
 

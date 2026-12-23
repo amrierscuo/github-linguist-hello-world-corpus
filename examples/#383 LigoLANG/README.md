@@ -32,7 +32,7 @@ Syntax and behavioral verification pending.
 The .ligo canonical extension identifies historical PascaLIGO. The file is not renamed as JsLIGO: recent compilers require a migration path.
 
 Remaining requirements:
-- Compilatore con supporto PascaLIGO unavailable; sintassi/evaluation pending.
+- Compiler with PascaLIGO support unavailable; syntax/evaluation pending.
 
 ## Primary sources
 

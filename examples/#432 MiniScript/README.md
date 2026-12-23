@@ -1,8 +1,8 @@
 # #432 MiniScript
 
-Voce canonica `MiniScript`, tipo `programming`, language_id `704299647`.
+Canonical entry `MiniScript`, type `programming`, language_id `704299647`.
 
-Stampare Hello, World! in MiniScript.
+Print Hello, World! in MiniScript.
 
 ## Toolchain and reproduction
 
@@ -20,7 +20,7 @@ Exit 0, stdout exactly Hello, World! followed by newline.
 
 Artifact **created**; syntax **verified**; behavior **verified**.
 
-La funzione greet riceve il destinatario e stampa il saluto; viene realmente compilata ed eseguita dal parser/runtime MiniScript originale. end function distingue questo sorgente dagli altri linguaggi che usano .ms. Il driver C# resta invariato.
+The greet function receives the recipient and prints the greeting; it is actually compiled and executed by the original MiniScript parser/runtime. end function distinguishes this source from the other languages that use .ms. The C# driver remains unchanged.
 
 Current evidence: [recognition.json](verification/recognition.json), with a UTC timestamp, native commands, exit codes, stdout/stderr, toolchain details and SHA-256 values for modified sources and drivers. Earlier evidence is retained as history. Expected Linguist classification is distinct from the statistics actually observed on GitHub. This batch applies no language override.
 

@@ -13,15 +13,15 @@ python verify.py
 
 Toolchain: **Potassco clingo 5.8.0 Python wheel; CPython 3.13.9 Windows x64**.
 
-Status: **Sintassi e semantica verificate.**
+Status: **Syntax and semantics verified.**
 
-Evidence: [log dei comandi e SHA-256 dei sorgenti](verification/toolchain.json). The log keeps exit code, stdout and stderr; the machine paths are normalized.
+Evidence: [log of commands and SHA-256 of the sources](verification/toolchain.json). The log keeps exit code, stdout and stderr; the machine paths are normalized.
 
 Primary sources:
 
-- [Documentazione / sorgente ufficiale 1](https://potassco.org/clingo/)
-- [Documentazione / sorgente ufficiale 2](https://github.com/potassco/clingo/releases/tag/v5.8.0)
-- [Documentazione / sorgente ufficiale 3](https://github.com/potassco/clingo/blob/v5.8.0/libpyclingo/clingo/control.py)
+- [Official documentation / source 1](https://potassco.org/clingo/)
+- [Official documentation / source 2](https://github.com/potassco/clingo/releases/tag/v5.8.0)
+- [Official documentation / source 3](https://github.com/potassco/clingo/blob/v5.8.0/libpyclingo/clingo/control.py)
 
 ## Extension coverage
 

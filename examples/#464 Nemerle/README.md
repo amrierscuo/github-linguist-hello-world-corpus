@@ -21,7 +21,7 @@ Hello module exposes Main():void; def defines audience and Console.WriteLine per
 
 ## Toolchain and reproduction
 
-Compiler Nemerle/.NET originale; versione da registrare
+Original Nemerle/.NET compiler; version to be recorded
 
 Commands from the example folder; use tools installed in PATH and a temporary copy for build/output. The test dependencies are isolated in work.
 
@@ -35,7 +35,7 @@ Eseguire Hello.exe dopo compilazione.
 
 ## Expected result and status
 
-Hello, World! seguito da newline; exit0.
+Hello, World! followed by a newline; exit0.
 
 Artifact created: yes. syntax verified: no. behavior verified: no.
 

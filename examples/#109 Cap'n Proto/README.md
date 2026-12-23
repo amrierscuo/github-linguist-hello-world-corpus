@@ -20,8 +20,8 @@ Recorded status: syntax verified; behavior verified. Toolchain proven: Python 3.
 
 Primary sources or original references of the project:
 
-- [Cap’n Proto — linguaggio degli schemi](https://capnproto.org/language.html)
-- [pycapnp — lettura e scrittura](https://capnproto.github.io/pycapnp/quickstart.html)
+- [Cap’n Proto — schema language](https://capnproto.org/language.html)
+- [pycapnp — reading and writing](https://capnproto.github.io/pycapnp/quickstart.html)
 
 Reproducible dependencies in a dedicated workbook:
 

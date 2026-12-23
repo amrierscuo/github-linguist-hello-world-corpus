@@ -48,10 +48,10 @@ Syntax and behavior verified with the Neverwinter Nights server; see the section
 
 ## Primary sources
 
-- [IESDP, specifica di 2DA V1.0](https://gibberlings3.github.io/iesdp/file_formats/ie_formats/2da.htm).
-- [GemRB, implementazione dell'importatore 2DA](https://github.com/gemrb/gemrb/blob/master/gemrb/plugins/2DAImporter/2DAImporter.cpp).
-- [GemRB, caricamento dei dati tabellari](https://gemrb.org/GUIScript/functions/LoadTable.html).
-- [GemRB, lettura delle celle e tipo `GTV_STR`](https://gemrb.org/GUIScript/functions/Table_GetValue.html).
+- [IESDP, 2DA V1.0 specification](https://gibberlings3.github.io/iesdp/file_formats/ie_formats/2da.htm).
+- [GemRB, implementation of the 2DA importer](https://github.com/gemrb/gemrb/blob/master/gemrb/plugins/2DAImporter/2DAImporter.cpp).
+- [GemRB, loading tabular data](https://gemrb.org/GUIScript/functions/LoadTable.html).
+- [GemRB, reading cells and the `GTV_STR` type](https://gemrb.org/GUIScript/functions/Table_GetValue.html).
 
 ## Extension coverage
 

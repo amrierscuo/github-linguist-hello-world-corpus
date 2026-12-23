@@ -11,7 +11,7 @@ Latest extension checks:
 - `.frt`: Gforth loaded its original VM image, compiled and executed the exact suffix variant, and printed exactly Hello, World! plus LF without stderr. [Evidence](verification/native_20261105_batch_2e667274.json).
 - `.fs`: Gforth loaded its original VM image, compiled and executed the exact suffix variant, and printed exactly Hello, World! plus LF without stderr. [Evidence](verification/native_20261105_batch_2e6673.json).
 
-Voce canonica `Forth`, tipo `programming`, language_id `114`.
+Canonical entry `Forth`, type `programming`, language_id `114`.
 
 Define the word Forth greet, write greetings with." and finish the interpreter.
 
@@ -33,16 +33,16 @@ Exit 0; exact greeting followed by newline.
 
 Artifact **created**; syntax **verified**; behavior **verified**.
 
-La parola viene realmente compilata nell’interprete Forth e poi eseguita; cr aggiunge newline e bye termina con successo.
+The word is actually compiled into the Forth interpreter and then executed; cr adds a newline and bye exits successfully.
 
 Remaining requirements:
 
 No residual requirement for the stated scope.
 
-Log reale: [native.json](verification/native.json), con comandi, versioni, exit code,
-stdout/stderr and SHA-256 of artifacts. `path_normalization` describes the sun
-sostituzioni dei percorsi locali; `<corpus>` identifica la collocazione finale dei
-sources verified in staging. The only available probe do not attest parsing
+Actual log: [native.json](verification/native.json), with commands, versions, exit codes,
+stdout/stderr and SHA-256 of artifacts. `path_normalization` describes the
+local path substitutions; `<corpus>` identifies the final location of the
+sources verified in staging. Tool availability checks alone do not establish parsing
 or execution. Dependencies and build outputs stay in the working directory.
 
 ## Primary sources

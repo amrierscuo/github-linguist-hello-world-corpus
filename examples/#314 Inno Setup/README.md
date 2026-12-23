@@ -19,7 +19,7 @@ Show Hello, World! when it initializes the wizard of an Inno Setup installer.
 
 ## Toolchain
 
-Inno Setup ISCC; versione da registrare
+Inno Setup ISCC; version to be recorded
 
 ## Commands and procedure
 

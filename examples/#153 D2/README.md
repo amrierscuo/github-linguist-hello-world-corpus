@@ -6,11 +6,11 @@ The canonical entry and order come from the corpus's `reference/languages.yml`. 
 
 Rendering a D2 node whose label is Hello, World!.
 
-Il sorgente dichiara un nodo rectangle con una label. Il compilatore/renderer originale D2 interpreta il file e genera SVG; la label è testo effettivo dell’output XML. L’SVG generato non è incluso nel corpus.
+The source declares a rectangle node with a label. The original D2 compiler/renderer interprets the file and generates SVG; the label is actual text in the XML output. The generated SVG is not included in the corpus.
 
 ## Toolchain and reproduction
 
-D2 0.9.0, distribuzione ufficiale Linux amd64
+D2 0.9.0, official Linux amd64 distribution
 
 Commands in the example folder with the toolchain available in PATH. Use a temporary copy: databases, objects, audio and other test outputs do not belong to the corpus.
 

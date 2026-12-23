@@ -15,7 +15,7 @@ Evaluate a Liquidsoap script that prints greeting without configuring streaming.
 
 ## Toolchain
 
-Liquidsoap; versione da registrare
+Liquidsoap; version to be recorded
 
 ## Commands and procedure
 
@@ -32,7 +32,7 @@ Syntax and behavioral verification pending.
 The sample is pure text and does not open sources, devices or streams. The evaluation command must be adattato/registrato according to the actual CLI; there is no generic parser OCaml.
 
 Remaining requirements:
-- Runtime Liquidsoap non predisposto; parsing/type check e valutazione pending.
+- Liquidsoap runtime not set up; parsing/type check and evaluation pending.
 
 ## Primary sources
 

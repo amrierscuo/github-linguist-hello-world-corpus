@@ -1,10 +1,10 @@
 # 0627: Ruby: `.thor`
 
-CLI Thor con subcommand hello.
+CLI Thor with subcommand hello.
 
 Provenience: original example written for the role of this suffix.
 
-Artefatto principale: `hello.thor`.
+Main artifact: `hello.thor`.
 
 Control provided, from the folder of the variant:
 

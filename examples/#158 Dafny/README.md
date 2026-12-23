@@ -6,7 +6,7 @@ The canonical entry and order come from the corpus's `reference/languages.yml`. 
 
 Demonstrate string and length of greeting in Dafny, fill in JavaScript and execute it.
 
-Le assert dimostrano valore e lunghezza 13. La prova SMT precede la compilazione/esecuzione del backend JavaScript. Il log distingue esito del verificatore e output runtime; il backend usa bignumber.js isolato tramite NODE_PATH. Il runner effettivo carica DafnyDriver.dll con dotnet.
+The assert statements prove value and length 13. The SMT proof precedes the compilation/execution of the JavaScript backend. The log distinguishes the verifier result from the runtime output; the backend uses bignumber.js isolated through NODE_PATH. The actual runner loads DafnyDriver.dll with dotnet.
 
 ## Toolchain and reproduction
 

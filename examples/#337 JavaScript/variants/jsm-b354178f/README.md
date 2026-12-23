@@ -1,6 +1,6 @@
 # 0337: JavaScript: `.jsm`
 
-Ruolo: Modulo Mozilla JSM legacy con export dichiarato; nessun console.log top-level.
+Role: Legacy Mozilla JSM module with a declared export; no top-level console.log.
 
 Origin: Original source written for the specific role of the variant, using the mentioned documentation.
 

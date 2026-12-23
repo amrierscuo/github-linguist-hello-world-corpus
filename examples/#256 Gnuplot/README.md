@@ -30,7 +30,7 @@ syntax and behavior verified.
 The script chooses the dumb terminal and defined dimensions; it does not require GUI or external fonts. The real Gnuplot runtime produces the graph in its stdout, preserved in the log.
 
 Actual verification of 2026-10-08T12:17:31.366225+00:00 on WSL Ubuntu 24.04.3 x86_64: [log](verification/result.json).
-The log retains SHA-256 of sorgenti/checker, versioni/comandi real, exit codes, stdout/stderr and test limits.
+The log keeps the SHA-256 of sources and checker, the actual versions and commands, exit codes, stdout/stderr and test limits.
 
 ## Primary sources
 

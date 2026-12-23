@@ -1,10 +1,10 @@
 # 0785: XML: `.vxml`
 
-VoiceXML con prompt originale.
+VoiceXML with original prompt.
 
 Provenience: original example written for the role of this suffix.
 
-Artefatto principale: `hello.vxml`.
+Main artifact: `hello.vxml`.
 
 Control provided, from the folder of the variant:
 

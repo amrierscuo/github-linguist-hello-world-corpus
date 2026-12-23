@@ -4,7 +4,7 @@ Role: Alias extension for the same text format as the main source.
 
 Origin: Byte-identical copy of the original corpus source: examples/#376 Lasso/hello.lasso9.
 
-Required toolchain: Lasso9 originale; versione da registrare. The exact toolchain version for this variant was not verified in this batch.
+Required toolchain: original Lasso9; version to be recorded. The exact toolchain version for this variant was not verified in this batch.
 
 Proposed verification procedure, not performed, by the directory of the variant:
 

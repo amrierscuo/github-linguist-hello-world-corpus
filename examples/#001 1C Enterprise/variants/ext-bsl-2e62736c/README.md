@@ -2,7 +2,7 @@
 
 Role: BSL 1C/OneScript source module: same instruction Сообщить of the .os model; reader/runtime is explicitly invoked on the BSL file.
 
-Tipo variante: **alias**. Copia byte-identica di examples/#001 1C Enterprise/hello.os
+Variant type: **alias**. Byte-identical copy of examples/#001 1C Enterprise/hello.os
 
 Byte-identical copy of the stated model: byte equality is not equivalent to a new toolchain test on the new suffix.
 
@@ -20,7 +20,7 @@ Expected result: Syntax check: exit 0, No errors; run: exit 0, exactly Hello, Wo
 
 ## Status
 
-Artefatto: **created**.
+Artifact: **created**.
 syntax: **not verified**. behavior: **not verified**.
 No positive flag is inherited from the main sample or another suffix.
 Checking only the bytes or metadata does not establish parsing or execution.

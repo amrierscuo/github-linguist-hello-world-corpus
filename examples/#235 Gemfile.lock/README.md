@@ -6,11 +6,11 @@ Voice and canonical order of the `reference/languages.yml` of the corpus.Sources
 
 Generate and use a real Gemfile.lock to solve Rake and print Hello, World!.
 
-Gemfile.lock è prodotto da una risoluzione autentica di Bundler, senza inventare checksum o versioni. Gemfile e Rakefile sono fixture originali. Il log registra l’installazione locale della gem ufficiale in work, lock/check ed esecuzione Bundler; Ruby viene invocato esplicitamente per evitare shebang di sistema.
+Gemfile.lock is produced by a genuine Bundler resolution, without inventing checksums or versions. Gemfile and Rakefile are original fixtures. The log records the local installation of the official gem in work, lock/check and Bundler execution; Ruby is invoked explicitly to avoid system shebangs.
 
 ## Toolchain and reproduction
 
-Ruby 3.2.3; RubyGems pacchetto 3.4.20; Bundler dichiara 2.4.19 (pacchetto Ubuntu 2.4.20-1); Rake 13.3.0
+Ruby 3.2.3; RubyGems package 3.4.20; Bundler reports 2.4.19 (Ubuntu package 2.4.20-1); Rake 13.3.0
 
 Commands in the example folder with the tools available in PATH. Use a temporary copy for build and output; test dependencies are isolated in work.
 
@@ -26,7 +26,7 @@ bundle exec rake
 
 ## Expected result and status
 
-Dipendenze soddisfatte e task Rake predefinito produce stdout Hello, World! seguito da newline.
+Dependencies satisfied and the default Rake task produces stdout Hello, World! followed by newline.
 
 Artifact created: yes. syntax verified: yes. behavior verified: yes.
 

@@ -8,7 +8,7 @@ less 4.9.1; Node 22.20.0; Chrome 154.0.8037.98
 
 ## Commands and procedure
 
-npm install; npx lessc hello.less build/hello.css; copiare hello.html in build e aprirlo con Chrome; controllare #result
+npm install; npx lessc hello.less build/hello.css; copy hello.html into build and open it with Chrome; check #result
 
 ## Expected result
 
@@ -21,7 +21,7 @@ syntax and behavior verified.
 The file uses Less variables, interpolation and nesting. The original compiler generates CSS; Chromium loads the CSS and controls stile/computed content real. hello.html is the consumer/checker; CSS compiled and browser profile are only in work.
 
 Actual verification of 2026-10-08T12:49:26.160251+00:00 on Windows x64: [log](verification/result.json).
-The log retains SHA-256 of sorgenti/checker, versioni/comandi real, exit codes, stdout/stderr and test limits.
+The log keeps the SHA-256 of sources and checker, the actual versions and commands, exit codes, stdout/stderr and test limits.
 
 ## Primary sources
 

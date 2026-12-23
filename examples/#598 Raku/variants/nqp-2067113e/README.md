@@ -4,7 +4,7 @@ NQP program, bootstrap language distinct from the full Raku.
 
 Provenience: original example written for the role of this suffix.
 
-Artefatto principale: `hello.nqp`.
+Main artifact: `hello.nqp`.
 
 Control provided, from the folder of the variant:
 

@@ -15,7 +15,7 @@ Run `edu.umass.cs.flux.Main -r <generated> -t hello.fx; g++ ...; ./hello`.
 <details>
 <summary>Earlier instructions and evidence</summary>
 
-Voce canonica `FLUX`, tipo `programming`, language_id `106`.
+Canonical entry `FLUX`, type `programming`, language_id `106`.
 
 Define in UMass FLUX a GetGreeting source and a PrintGreeting node connected by a stream; C++ implementations print the first event and end.
 
@@ -43,10 +43,10 @@ Remaining requirements:
 
 - Historical UMass Flux Java compiler and generated C++ runtime are not built; mImpl.cpp depends on generated mImpl.h.
 
-Log reale: [native.json](verification/native.json), con comandi, versioni, exit code,
-stdout/stderr and SHA-256 of artifacts. `path_normalization` describes the sun
-sostituzioni dei percorsi locali; `<corpus>` identifica la collocazione finale dei
-sources verified in staging. The only available probe do not attest parsing
+Actual log: [native.json](verification/native.json), with commands, versions, exit codes,
+stdout/stderr and SHA-256 of artifacts. `path_normalization` describes the
+local path substitutions; `<corpus>` identifies the final location of the
+sources verified in staging. Tool availability checks alone do not establish parsing
 or execution. Dependencies and build outputs stay in the working directory.
 
 ## Primary sources

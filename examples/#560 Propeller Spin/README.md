@@ -23,11 +23,11 @@ Canonical entry and order from reference/languages.yml. The source and fixtures 
 
 Fill Propeller Spin and make available the DAT Hello, World! string to main.
 
-DAT definisce13byte ASCII e il terminatore NUL; PUB main restituisce il puntatore alla stringa. Il compiler autentico genera un binario44byte. L’esecuzione del target e la lettura del dato non vengono attribuite alla sola compilazione.
+DAT defines 13byte ASCII and the NUL terminator; PUB main returns the pointer to the string. The authentic compiler generates a 44byte binary. Target execution and reading of the data are not attributed to compilation alone.
 
 ## Toolchain and reproduction
 
-OpenSpin1.00.81 originale Parallax; costruito con GCC/G++
+Original Parallax OpenSpin1.00.81; built with GCC/G++
 
 Commands from the example folder; use tools installed in PATH and a temporary copy for build/output. The test dependencies are isolated in work.
 

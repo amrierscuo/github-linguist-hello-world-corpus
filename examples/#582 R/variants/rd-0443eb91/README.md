@@ -8,7 +8,7 @@ Rd help document, not R script.
 
 Provenience: original example written for the role of this suffix.
 
-Artefatto principale: `hello.rd`.
+Main artifact: `hello.rd`.
 
 Control provided, from the folder of the variant:
 

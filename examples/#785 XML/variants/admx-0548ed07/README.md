@@ -1,10 +1,10 @@
 # 0785: XML: `.admx`
 
-Definizione ADMX originale con categoria e risorsa ADML companion; nessuna policy modificata.
+Original ADMX definition with category and companion ADML resource; no policy changed.
 
 Provenience: original example written for the role of this suffix.
 
-Artefatto principale: `hello.admx`.
+Main artifact: `hello.admx`.
 
 Control provided, from the folder of the variant:
 

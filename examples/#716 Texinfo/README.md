@@ -16,7 +16,7 @@ Texi2any/makeinfo original analyzes nodes and directives and generates simple te
 
 ## Toolchain and reproduction
 
-GNU Texinfo7.1 originale
+Original GNU Texinfo7.1
 
 Commands from the example folder; use tools installed in PATH and a temporary copy for build/output. The test dependencies are isolated in work.
 

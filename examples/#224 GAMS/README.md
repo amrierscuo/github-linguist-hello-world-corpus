@@ -21,7 +21,7 @@ The source uses a GAMS file, put and putclose. The result is a text file, not th
 
 ## Toolchain and reproduction
 
-GAMS, installazione e licenza adatte; versione effettiva da registrare
+GAMS, suitable installation and license; actual version to be recorded
 
 Commands in the example folder with the tools available in PATH. Use a temporary copy for build and output; test dependencies are isolated in work.
 
@@ -37,7 +37,7 @@ Artifact created: yes. syntax verified: no. behavior verified: no.
 
 Documented source; no native parser/compilatore/runtime performed for this item.
 
-Impedimenti: Runtime proprietario GAMS non preparato; parsing ed esecuzione put restano pendenti.
+Blockers: Proprietary GAMS runtime not set up; parsing and put execution remain pending.
 
 ## Primary sources
 

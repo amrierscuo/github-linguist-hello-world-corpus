@@ -1,10 +1,10 @@
 # 0785: XML: `.wxl`
 
-Localization WiX3 XML con stringa originale.
+WiX3 XML localization with original string.
 
 Provenience: original example written for the role of this suffix.
 
-Artefatto principale: `hello.wxl`.
+Main artifact: `hello.wxl`.
 
 Control provided, from the folder of the variant:
 

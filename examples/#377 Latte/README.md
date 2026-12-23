@@ -10,7 +10,7 @@ The original Latte\Engine and renderToString. The driver loads the original file
 
 ## Toolchain and reproduction
 
-Latte3.0.26, PHP8.3.6 con tokenizer
+Latte3.0.26, PHP8.3.6 with tokenizer
 
 Commands in the example folder with the tools available in PATH. Use a temporary copy for build and output; test dependencies are isolated in work.
 
@@ -20,7 +20,7 @@ php render.php
 
 ## Expected result and status
 
-stdout <p>Hello, World!</p> seguito da newline; exit0.
+stdout <p>Hello, World!</p> followed by a newline; exit0.
 
 Artifact created: yes. syntax verified: yes. behavior verified: yes.
 

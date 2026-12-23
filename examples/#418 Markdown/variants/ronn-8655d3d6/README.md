@@ -1,6 +1,6 @@
 # 0418: Markdown: `.ronn`
 
-Ruolo: Documento Ronn con intestazione name(section) e sezioni man.
+Role: Ronn document with name(section) header and man sections.
 
 Origin: Original source written for the specific role of the variant, using the mentioned documentation.
 

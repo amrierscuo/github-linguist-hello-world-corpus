@@ -2,7 +2,7 @@
 
 Role: Textual Alias of the same format and of the same programma/dataset of the original model.
 
-Tipo variante: **alias**. Copia byte-identica di examples/#135 Component Pascal/Hello.cp
+Variant type: **alias**. Byte-identical copy of examples/#135 Component Pascal/Hello.cp
 
 Byte-identical copy of the stated model: byte equality is not equivalent to a new toolchain test on the new suffix.
 
@@ -20,7 +20,7 @@ Expected result: Filled form; Hello.Say command available; log with Hello, World
 
 ## Status
 
-Artefatto: **created**.
+Artifact: **created**.
 syntax: **not verified**. behavior: **not verified**.
 No positive flag is inherited from the main sample or another suffix.
 Checking only the bytes or metadata does not establish parsing or execution.

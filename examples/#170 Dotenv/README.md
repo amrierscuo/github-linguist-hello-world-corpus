@@ -12,7 +12,7 @@ npm install; node check.cjs
 
 ## Expected result
 
-Oggetto esattamente {GREETING:"Hello, World!"}; saluto stampato e exit 0.
+Object exactly {GREETING:"Hello, World!"}; greeting printed and exit 0.
 
 ## Status
 

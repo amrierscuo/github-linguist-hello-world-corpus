@@ -9,7 +9,7 @@ Canonical entry and order from reference/languages.yml. The source and fixtures 
 
 ## Goal
 
-Eseguire Tcl e stampare Hello, World!.
+Run Tcl and print Hello, World!.
 
 Interpolation of the variable audience and puts of the authentic Tcl runtime.
 
@@ -25,7 +25,7 @@ tclsh hello.tcl
 
 ## Expected result and status
 
-Hello, World! su stdout.
+Hello, World! on stdout.
 
 Artifact created: yes. syntax verified: yes. behavior verified: yes.
 

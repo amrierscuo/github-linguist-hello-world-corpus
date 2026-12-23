@@ -13,7 +13,7 @@ Run `llvm-rs-cc -I <AOSP RS headers> -target-api 23 -o obj -d obj hello.rs; comp
 <details>
 <summary>Earlier instructions and evidence</summary>
 
-Voce canonica `RenderScript`, tipo `programming`, language_id `323`.
+Canonical entry `RenderScript`, type `programming`, language_id `323`.
 
 Write greetings via rsDebug in a kernel/script Android RenderScript.
 
@@ -35,14 +35,14 @@ Expected result: Hello, World! in output or compliant data, according to the sco
 
 Artifact **created**; syntax verification **pending**; behavioral verification **pending**.
 
-Sorgente originale con pragma version/java package e funzione hello. Toolchain storica e Android runtime non configurati.
+Original source with pragma version/java package and a hello function. Historical toolchain and Android runtime not configured.
 
 Remaining requirements:
 
 - Required llvm-rs-cc compiler/runtime and matching host resources are not available/configured.
 
-Log reale: [native.json](verification/native.json), con comandi, versioni, exit code,
-stdout/stderr and SHA-256 of artifacts. `path_normalization` describes the sun
+Actual log: [native.json](verification/native.json), with commands, versions, exit codes,
+stdout/stderr and SHA-256 of artifacts. `path_normalization` describes the
 local path substitutions; `<corpus>` identifies the final sources verified
 first in staging. Tool availability checks alone do not establish parsing or execution.
 Dependencies and build outputs stay in the working directory.

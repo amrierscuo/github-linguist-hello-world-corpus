@@ -10,7 +10,7 @@ Xmake interprets target, set_kind and add_files and invokes GCC. Cache/configura
 
 ## Toolchain and reproduction
 
-Xmake3.1.1+HEAD.3ba37a0 bundle originale e GCC Ubuntu
+Original Xmake3.1.1+HEAD.3ba37a0 bundle and Ubuntu GCC
 
 Commands from the example folder; use tools installed in PATH and a temporary copy for build/output. The test dependencies are isolated in work.
 

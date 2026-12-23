@@ -20,7 +20,7 @@ Recorded status: syntax verified; behavior verified. Toolchain: Elixir 1.14.0 + 
 
 Sources of linguaggio/formato and original implementations:
 
-- [Elixir — introduzione](https://elixir.hexdocs.pm/introduction.html)
+- [Elixir — introduction](https://elixir.hexdocs.pm/introduction.html)
 
 ## Extension coverage
 

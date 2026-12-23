@@ -17,7 +17,7 @@ Run `ti842py hello.txt from the inert .8xp.txt listing`.
 <details>
 <summary>Earlier instructions and evidence</summary>
 
-Voce canonica `TI Program`, tipo `programming`, language_id `422`.
+Canonical entry `TI Program`, type `programming`, language_id `422`.
 
 Show greeting with Disp in a TI program - BASIC exported as text.
 
@@ -45,8 +45,8 @@ Remaining requirements:
 
 - Required TI-Connect toolchain and matching execution/format resources are not configured.
 
-Log reale: [native.json](verification/native.json), con comandi, versioni, exit code,
-stdout/stderr and SHA-256 of artifacts. `path_normalization` describes the sun
+Actual log: [native.json](verification/native.json), with commands, versions, exit codes,
+stdout/stderr and SHA-256 of artifacts. `path_normalization` describes the
 local path substitutions; `<corpus>` identifies the final sources verified
 first in staging. Tool availability checks alone do not establish parsing or execution.
 Dependencies and build outputs stay in the working directory.

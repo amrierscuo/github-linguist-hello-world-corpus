@@ -6,7 +6,7 @@ Canonical entry and order from reference/languages.yml. The source and fixtures 
 
 Fill out and render Nunjucks with audience=World.
 
-The original Environment/FileSystemLoader engine analyzes hello.njk, interpola audience and produces the markup. The driver compares the exact HTML.
+The original Environment/FileSystemLoader engine analyzes hello.njk, interpolates audience and produces the markup. The driver compares the exact HTML.
 
 ## Toolchain and reproduction
 
@@ -20,7 +20,7 @@ node render.js
 
 ## Expected result and status
 
-stdout <p>Hello, World!</p> seguito da newline; exit0.
+stdout <p>Hello, World!</p> followed by a newline; exit0.
 
 Artifact created: yes. syntax verified: yes. behavior verified: yes.
 

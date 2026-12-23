@@ -8,7 +8,7 @@ Textual variation of the same format, with canon suffix .ical.
 
 Origin: copy of the original `examples/#818 iCalendar/hello.ics` file.
 
-Artefatto principale: `hello.ical`.
+Main artifact: `hello.ical`.
 
 Control provided, from the folder of the variant:
 

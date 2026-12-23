@@ -1,14 +1,14 @@
 # #772 Win32 Message File
 
-Voce canonica `Win32 Message File`, tipo `data`, language_id `950967261`.
+Canonical entry `Win32 Message File`, type `data`, language_id `950967261`.
 
-File messaggi Win32 originale: risorsa English 0x409, MessageId 1 e simbolo CORPUS_GREETING, contenente `Hello, World!`.
+Original Win32 message file: resource English 0x409, MessageId 1 and symbol CORPUS_GREETING, containing `Hello, World!`.
 
 ## Toolchain and reproduction
 
 GNU MinGW binutils / Windows FormatMessageW, GNU windmc ( GNU Binutils) 2.41.90.20240122. Test environment: **Windows x64, Ubuntu 24.04 WSL2 for Linux tools**.
 
-Le tre utility Linux sono x86_64-w64-mingw32-windmc, x86_64-w64-mingw32-windres e x86_64-w64-mingw32-ld di GNU binutils 2.41.90.20240122; nel comando abbreviato usare i loro percorsi assoluti. cpp è il preprocessore GNU locale. Prodotti compilati solo nella directory output esterna; la lettura finale richiede Windows x64.
+The three Linux utilities are x86_64-w64-mingw32-windmc, x86_64-w64-mingw32-windres and x86_64-w64-mingw32-ld from GNU binutils 2.41.90.20240122; in the abbreviated command use their absolute paths. cpp is the local GNU preprocessor. Compiled products only in the external output directory; the final read requires Windows x64.
 
 Comando/procedura from the directory of the example, unless explicit indications:
 
@@ -25,14 +25,14 @@ Expected result: Hello, World! bed from FormatMessageW and PASS.
 
 Artifact **created**; syntax **verified**; behavior **verified**.
 
-windmc compila il formato .mc, windres genera COFF e ld collega una DLL contenente solo risorse. Windows carica la DLL come dati e FormatMessageW legge il MessageId English: il risultato effettivo è confrontato con il saluto. La DLL non viene installata.
+windmc compiles the .mc format, windres generates COFF and ld links a DLL containing only resources. Windows loads the DLL as data and FormatMessageW reads the English MessageId: the actual result is compared with the greeting. The DLL is not installed.
 
 Remaining requirements:
 
 No residual requirement for the stated scope.
 
-Log reale: [native.json](verification/native.json), con comandi, versioni, exit code,
-stdout/stderr and SHA-256 of artifacts. `path_normalization` describes the sun
+Actual log: [native.json](verification/native.json), with commands, versions, exit codes,
+stdout/stderr and SHA-256 of artifacts. `path_normalization` describes the
 local path substitutions; `<corpus>` identifies the final sources verified
 first in staging. Tool availability checks alone do not establish parsing or execution.
 Dependencies and build outputs stay in the working directory.

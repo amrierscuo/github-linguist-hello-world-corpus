@@ -15,14 +15,14 @@ The textbook requested by the user, saved in `test.minid`. The file begins with 
 
 ## Status and reproduction
 
-Artefact created as **bozza fornita dall'utente**. syntax and behavior not verified: the historical MiniD runtime and its grammar have not been controlled. Croc is not used as a substitute for MiniD.
+Artefact created as **draft provided by the user**. syntax and behavior not verified: the historical MiniD runtime and its grammar have not been checked. Croc is not used as a substitute for MiniD.
 
 Procedure: with the appropriate MiniD 2 runtime, caricare/eseguire `test.minid` module and check the greeting. The exact command depends on the historical distribution and remains to be confirmed.
 
 ## Provenance
 
 - Snippet provided by the user in this chat.
-- Riferimento storico da recuperare: http://www.dsource.org/projects/minid/wiki/StdLib/BaseLib
+- Historical reference to be retrieved: http://www.dsource.org/projects/minid/wiki/StdLib/BaseLib
 
 ## Extension coverage
 

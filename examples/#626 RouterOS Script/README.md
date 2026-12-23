@@ -21,7 +21,7 @@ Script with local variable, concatenation and:put; requires a test RouterOS envi
 
 ## Toolchain and reproduction
 
-RouterOS Script, versione da registrare
+RouterOS Script, version to be recorded
 
 Commands from the example folder; use tools installed in PATH and a temporary copy for build/output. The test dependencies are isolated in work.
 

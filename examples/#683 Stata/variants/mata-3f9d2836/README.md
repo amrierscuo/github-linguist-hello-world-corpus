@@ -4,7 +4,7 @@ Mata program embedded in the frontend Stata.
 
 Provenience: original example written for the role of this suffix.
 
-Artefatto principale: `hello.mata`.
+Main artifact: `hello.mata`.
 
 Control provided, from the folder of the variant:
 

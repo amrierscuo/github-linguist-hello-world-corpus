@@ -8,7 +8,7 @@ Textual variation of the same format, with canon suffix .sparql.
 
 Origin: copy of the original `examples/#634 SPARQL/hello.rq` file.
 
-Artefatto principale: `hello.sparql`.
+Main artifact: `hello.sparql`.
 
 Control provided, from the folder of the variant:
 

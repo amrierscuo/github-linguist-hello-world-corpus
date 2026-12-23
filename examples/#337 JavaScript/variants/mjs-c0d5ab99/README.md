@@ -34,4 +34,4 @@ Node parsed and executed the original JavaScript via stdin. Stdout contained exa
 
 Log: `verification/native.json`. The proposed procedures above that were not run are distinct from the commands recorded in the log.
 
-Tool/versione osservata: v22.20.0
+Tool/version observed: v22.20.0

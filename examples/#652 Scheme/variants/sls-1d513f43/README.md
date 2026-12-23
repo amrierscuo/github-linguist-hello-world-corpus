@@ -1,10 +1,10 @@
 # 0652: Scheme: `.sls`
 
-Libreria Scheme R6RS.
+R6RS Scheme library.
 
 Provenience: original example written for the role of this suffix.
 
-Artefatto principale: `hello.sls`.
+Main artifact: `hello.sls`.
 
 Control provided, from the folder of the variant:
 

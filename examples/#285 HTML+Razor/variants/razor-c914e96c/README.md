@@ -8,7 +8,7 @@ Role: Component Razor Blazor with markup and field C#, distinct from page MVC .c
 
 Origin: Original source written for the specific role of the variant, using the mentioned documentation.
 
-Required toolchain: ASP.NET Core Razor con .NET SDK e applicazione host; versioni effettive da registrare. The exact toolchain version for this variant was not verified in this batch.
+Required toolchain: ASP.NET Core Razor with .NET SDK and host application; actual versions to be recorded. The exact toolchain version for this variant was not verified in this batch.
 
 Proposed verification procedure, not performed, by the directory of the variant:
 
@@ -16,7 +16,7 @@ Proposed verification procedure, not performed, by the directory of the variant:
 SDK .NET con Blazor: aggiungere Hello.razor a un progetto e renderizzare il componente
 ```
 
-Expected result: Element p con Hello, World!
+Expected result: Element p with Hello, World!
 
 Earlier status (before this check): Individual status: artifact created `true`, syntax verified `false`, behavior verified `false`. Greeting data or configuration alone does not establish execution.
 

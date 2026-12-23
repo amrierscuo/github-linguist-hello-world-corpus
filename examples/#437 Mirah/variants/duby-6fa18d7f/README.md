@@ -4,7 +4,7 @@ Role: Alias extension for the same text format as the main source.
 
 Origin: Byte-identical copy of the original corpus source: examples/#437 Mirah/hello.mirah.
 
-Required toolchain: Mirah compiler e JVM compatibili. The exact toolchain version for this variant was not verified in this batch.
+Required toolchain: compatible Mirah compiler and JVM. The exact toolchain version for this variant was not verified in this batch.
 
 Proposed verification procedure, not performed, by the directory of the variant:
 

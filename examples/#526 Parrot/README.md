@@ -13,7 +13,7 @@ Run `cp hello.parrot hello.pasm; parrot hello.pasm`.
 <details>
 <summary>Earlier instructions and evidence</summary>
 
-Voce canonica `Parrot`, tipo `programming`, language_id `278`.
+Canonical entry `Parrot`, type `programming`, language_id `278`.
 
 Provide an original input to the generic VM Parrot and print the greeting.
 
@@ -41,8 +41,8 @@ Remaining requirements:
 
 - Required parrot compiler/interpreter and matching host libraries are not configured.
 
-Log reale: [native.json](verification/native.json), con comandi, versioni, exit code,
-stdout/stderr and SHA-256 of artifacts. `path_normalization` describes the sun
+Actual log: [native.json](verification/native.json), with commands, versions, exit codes,
+stdout/stderr and SHA-256 of artifacts. `path_normalization` describes the
 local path substitutions; `<corpus>` identifies the final sources verified
 first in staging. Tool availability checks alone do not establish parsing or execution.
 Dependencies and build outputs stay in the working directory.

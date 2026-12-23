@@ -20,7 +20,7 @@ node verify.mjs
 
 ## Expected result and status
 
-Nessun lexer/parser error; AST Model con audience=World.
+No lexer/parser error; AST Model with audience=World.
 
 Artifact created: yes. syntax verified: yes. behavior verified: yes.
 

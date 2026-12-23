@@ -15,13 +15,13 @@ Voice and canonical order of the `reference/languages.yml` of the corpus.Sources
 
 ## Goal
 
-Interpretare KoLmafia ASH e stampare Hello, World!.
+Interpret KoLmafia ASH and print Hello, World!.
 
 The main input point chains a string variable with print. The test requires the parser/interprete ASH of the KoLmafia distribution.
 
 ## Toolchain and reproduction
 
-KoLmafia/ASH originale; versione da registrare
+Original KoLmafia/ASH; version to be recorded
 
 Commands in the example folder with the tools available in PATH. Use a temporary copy for build and output; test dependencies are isolated in work.
 

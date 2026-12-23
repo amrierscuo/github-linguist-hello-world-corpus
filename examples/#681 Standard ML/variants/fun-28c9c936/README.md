@@ -1,10 +1,10 @@
 # 0681: Standard ML: `.fun`
 
-Functor Standard ML con istanziazione e chiamante.
+Standard ML functor with instantiation and caller.
 
 Provenience: original example written for the role of this suffix.
 
-Artefatto principale: `hello.fun`.
+Main artifact: `hello.fun`.
 
 Control provided, from the folder of the variant:
 

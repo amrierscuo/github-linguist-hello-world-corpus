@@ -1,6 +1,6 @@
 # 0141 Csound: variant `.udo`
 
-Ruolo: User-defined opcode Csound incluso nell’orchestra companion.
+Role: Csound user-defined opcode included in the companion orchestra.
 
 Type: **adapted**. Starting model: examples/#141 Csound/hello.orc; adattato/originale content for this suffix.
 
@@ -20,7 +20,7 @@ Expected result: Hello, World!
 
 ## Status
 
-Artefatto: **created**.
+Artifact: **created**.
 syntax: **not verified**. behavior: **not verified**.
 No positive flag is inherited from the main sample or another suffix.
 Checking only the bytes or metadata does not establish parsing or execution.

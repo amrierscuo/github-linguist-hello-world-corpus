@@ -6,7 +6,7 @@ The canonical entry and order come from the corpus's `reference/languages.yml`. 
 
 Produce an authentic disassembly of an original D object associated with a Hello, World! program.
 
-hello.d-objdump è output testuale originale del vero objdump, non assembly scritto a mano. hello.d è la fixture da cui nasce l’oggetto. Il log conserva SHA-256 dell’oggetto e dei sorgenti, output del tool e esecuzione del programma. La semantica verificata è provenienza e associazione al programma; il dump non si esegue direttamente.
+hello.d-objdump is original textual output of the real objdump, not hand-written assembly. hello.d is the fixture from which the object is built. The log keeps the SHA-256 of the object and of the sources, tool output and program execution. The verified semantics is provenance and association with the program; the dump is not executed directly.
 
 ## Toolchain and reproduction
 

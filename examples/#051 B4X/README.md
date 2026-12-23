@@ -11,7 +11,7 @@ Run `B4JBuilder.exe -Task=Build -Project=Hello.b4j && java -jar Objects/Hello.ja
 <details>
 <summary>Earlier instructions and evidence</summary>
 
-Voce canonica: `B4X`, tipo `programming`, `language_id: 96642275`.
+Canonical entry `B4X`, type `programming`, `language_id: 96642275`.
 
 Print Hello, World! in the log of a B4J console application without a UI, a variant in the B4X family.
 
@@ -39,7 +39,7 @@ Remaining requirements:
 
 - B4J.exe toolchain not installed or not available in this isolated verification environment.
 
-Log reale: [native.json](verification/native.json), con comandi, exit code, stdout/stderr,
+Actual log: [native.json](verification/native.json), with commands, exit codes, stdout/stderr,
 toolchain and SHA-256 of artifacts. `path_normalization` describes the replacements of artifacts.
 machine paths; source bytes remain those identified by checksums.
 If the log only records the availability of the tools, no parsing or runtime is attested.

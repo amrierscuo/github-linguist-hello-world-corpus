@@ -1,10 +1,10 @@
 # 0785: XML: `.pluginspec`
 
-Fixture Qt Creator plugin descriptor originale; nessuna libreria/plugin binario inventato.
+Original Qt Creator plugin descriptor fixture; no invented library/binary plugin.
 
 Provenience: original example written for the role of this suffix.
 
-Artefatto principale: `hello.pluginspec`.
+Main artifact: `hello.pluginspec`.
 
 Control provided, from the folder of the variant:
 

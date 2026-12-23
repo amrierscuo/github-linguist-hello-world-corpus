@@ -4,7 +4,7 @@ Textual variation of the same format, with canon suffix .snakefile.
 
 Origin: copy of the original `examples/#673 Snakemake/Snakefile` file.
 
-Artefatto principale: `Snakefile.snakefile`.
+Main artifact: `Snakefile.snakefile`.
 
 Control provided, from the folder of the variant:
 

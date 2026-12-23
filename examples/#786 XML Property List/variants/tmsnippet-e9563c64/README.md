@@ -4,7 +4,7 @@ Property-list XML original for .tmSnippet: payload suitable for command/grammar/
 
 Provenience: original example written for the role of this suffix.
 
-Artefatto principale: `hello.tmSnippet`.
+Main artifact: `hello.tmSnippet`.
 
 Control provided, from the folder of the variant:
 

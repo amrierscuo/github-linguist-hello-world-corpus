@@ -6,7 +6,7 @@ Latest extension checks:
 - `.jsonnet`: The original Jsonnet C++ evaluator loaded and evaluated the exact source and its declared library import; emitted JSON contains the greeting value Hello, World!. [Evidence](verification/native_20261105_batch_2e6a736f6e6e6574.json).
 - `.libsonnet`: The original Jsonnet C++ evaluator loaded and evaluated the exact source and its declared library import; emitted JSON contains the greeting value Hello, World!. [Evidence](verification/native_20261105_batch_2e6c6962736f6e6e6574.json).
 
-Voce canonica `Jsonnet`, tipo `programming`, language_id `664885656`.
+Canonical entry `Jsonnet`, type `programming`, language_id `664885656`.
 
 Evaluate a Jsonnet object with local binding and chained string.
 
@@ -34,8 +34,8 @@ Remaining requirements:
 
 No residual requirement for the stated scope.
 
-Log reale: [native.json](verification/native.json), con comandi, versioni, exit code,
-stdout/stderr and SHA-256 of artifacts. `path_normalization` describes the sun
+Actual log: [native.json](verification/native.json), with commands, versions, exit codes,
+stdout/stderr and SHA-256 of artifacts. `path_normalization` describes the
 local path substitutions; `<corpus>` identifies the final sources verified
 first in staging. Tool availability checks alone do not establish parsing or execution.
 Dependencies and build outputs stay in the working directory.

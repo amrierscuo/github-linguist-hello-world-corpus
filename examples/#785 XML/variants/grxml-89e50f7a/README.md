@@ -4,7 +4,7 @@ Grammatic speech SRGS original; the companion retains the text with punctuation.
 
 Provenience: original example written for the role of this suffix.
 
-Artefatto principale: `hello.grxml`.
+Main artifact: `hello.grxml`.
 
 Control provided, from the folder of the variant:
 

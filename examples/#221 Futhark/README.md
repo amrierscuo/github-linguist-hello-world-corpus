@@ -6,11 +6,11 @@ Voice and canonical order of the `reference/languages.yml` of the corpus.Sources
 
 Fill Futhark and get the 13 byte UTF - 8 by Hello, World! from the main entry point.
 
-Futhark is a pure language: the strings are array u8. main concatena two strings and the CLI generated program returns the numerical array. The verification compares all the bytes of output with greeting; the runtime does not offer a textual print in the source.
+Futhark is a pure language: the strings are array u8. main concatenates two strings and the CLI generated program returns the numerical array. The verification compares all the bytes of output with greeting; the runtime does not offer a textual print in the source.
 
 ## Toolchain and reproduction
 
-Futhark 0.27.1, GHC 9.10.3 build ufficiale; GNU C 13.3.0 in WSL
+Futhark 0.27.1, official GHC 9.10.3 build; GNU C 13.3.0 in WSL
 
 Commands in the example folder with the tools available in PATH. Use a temporary copy for build and output; test dependencies are isolated in work.
 

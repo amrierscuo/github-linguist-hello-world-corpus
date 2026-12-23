@@ -20,7 +20,7 @@ bibtex driver
 
 ## Expected result and status
 
-driver.bbl esattamente Hello, World! seguito da newline; exit 0.
+driver.bbl exactly Hello, World! followed by newline; exit 0.
 
 Artifact created: yes. syntax verified: yes. behavior verified: yes.
 

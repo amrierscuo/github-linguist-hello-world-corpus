@@ -13,7 +13,7 @@ Run `swift hello.swift`.
 <details>
 <summary>Earlier instructions and evidence</summary>
 
-Voce canonica `Swift`, tipo `programming`, language_id `362`.
+Canonical entry `Swift`, type `programming`, language_id `362`.
 
 Run a Swift source with interpolation string and print.
 
@@ -35,14 +35,14 @@ Expected result: Hello, World! in the conformed result, according to the framewo
 
 Artifact **created**; syntax verification **pending**; behavioral verification **pending**.
 
-Sorgente originale; compiler/runtime unavailable.
+Original source; compiler/runtime unavailable.
 
 Remaining requirements:
 
 - Required swift toolchain and matching execution/format resources are not configured.
 
-Log reale: [native.json](verification/native.json), con comandi, versioni, exit code,
-stdout/stderr and SHA-256 of artifacts. `path_normalization` describes the sun
+Actual log: [native.json](verification/native.json), with commands, versions, exit codes,
+stdout/stderr and SHA-256 of artifacts. `path_normalization` describes the
 local path substitutions; `<corpus>` identifies the final sources verified
 first in staging. Tool availability checks alone do not establish parsing or execution.
 Dependencies and build outputs stay in the working directory.

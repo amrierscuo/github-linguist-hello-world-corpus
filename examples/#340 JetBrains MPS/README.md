@@ -13,13 +13,13 @@ Run `ant -noinput generate; javac -d classes <generated .java>; java -cp classes
 
 The `project/` project comes from the official JetBrains **The Simplest Language** sample, distributed under Apache-2.0. Stores `.mps` models, `.mpl` language definition and `.msd` solution descriptor, with the real concept logs and original references.
 
-La proprietà testuale del nodo sandbox è stata cambiata in `Hello, World!`. Cartelle e nomi dei descriptor sono stati accorciati, aggiornando i percorsi del progetto e conservando model roots, namespace, ID e registri, per evitare percorsi eccessivi su Windows. Il generatore ufficiale usa BaseLanguage per generare una classe Java con `main` e stampare quella proprietà. I sorgenti Java generati e le cache non sono inclusi: vanno rigenerati dall'IDE.
+The text property of the sandbox node was changed to `Hello, World!`. Folders and descriptor names were shortened, updating the project paths and keeping model roots, namespaces, IDs and registries, to avoid excessively long paths on Windows. The official generator uses BaseLanguage to generate a Java class with `main` and print that property. The generated Java sources and the caches are not included: they must be regenerated from the IDE.
 
 ## Reproduction
 
-Aprire `project/` in una versione compatibile di MPS, caricare linguaggio e soluzione, verificare i modelli, rigenerare tutti i moduli ed eseguire la classe sandbox `Hello`. Risultato atteso: `Hello, World!` su stdout.
+Open `project/` in a compatible version of MPS, load language and solution, check the models, rebuild all modules and run the sandbox class `Hello`. Expected result: `Hello, World!` on stdout.
 
-Artefatto creato da un progetto ufficiale adattato. **Sintassi MPS e semantica non verificate**: nessuna apertura, risoluzione dei concept o generazione nativa eseguita. Il parsing XML non sostituisce questi controlli.
+Artifact created from an adapted official project. **MPS syntax and semantics not verified**: no opening, concept resolution or native generation performed. XML parsing does not replace these checks.
 
 ## Provenance and license
 

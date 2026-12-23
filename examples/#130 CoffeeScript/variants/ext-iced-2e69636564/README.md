@@ -2,7 +2,7 @@
 
 Role: Common CoffeeScript subset without asynchronous extensions; the suffix selects the appropriate frontend Streamline/Iced.
 
-Tipo variante: **alias**. Copia byte-identica di examples/#130 CoffeeScript/hello.coffee
+Variant type: **alias**. Byte-identical copy of examples/#130 CoffeeScript/hello.coffee
 
 Byte-identical copy of the stated model: byte equality is not equivalent to a new toolchain test on the new suffix.
 
@@ -20,7 +20,7 @@ Expected result: Exit 0; runtime exit 0; Hello, World! followed by newline.
 
 ## Status
 
-Artefatto: **created**.
+Artifact: **created**.
 syntax: **not verified**. behavior: **not verified**.
 No positive flag is inherited from the main sample or another suffix.
 Checking only the bytes or metadata does not establish parsing or execution.

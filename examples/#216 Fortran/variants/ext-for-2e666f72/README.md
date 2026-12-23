@@ -6,7 +6,7 @@
 
 Role: Fortran fixed form; the role of .fpp includes preprocession but the model does not require macro.
 
-Tipo variante: **alias**. Copia byte-identica di examples/#216 Fortran/hello.f
+Variant type: **alias**. Byte-identical copy of examples/#216 Fortran/hello.f
 
 Byte-identical copy of the stated model: byte equality is not equivalent to a new toolchain test on the new suffix.
 
@@ -23,7 +23,7 @@ gfortran -x f77 -ffixed-form hello.for -o <output>/hello; <output>/hello
 Expected result: Compilazione/run exit 0; exact greeting followed by newline.
 
 ## Earlier status and evidence
-Artefatto: **created**.
+Artifact: **created**.
 syntax: **not verified**. behavior: **not verified**.
 No positive flag is inherited from the main sample or another suffix.
 Checking only the bytes or metadata does not establish parsing or execution.

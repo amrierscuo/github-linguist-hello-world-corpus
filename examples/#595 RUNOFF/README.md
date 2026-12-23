@@ -27,7 +27,7 @@ Expected result: formatted document with Hello, World!.
 
 A Markdown renderr does not verify the RUNOFF commands.
 
-Stato iniziale: creato; sintassi e semantica in attesa. Runtime RUNOFF storico non disponibile.
+Initial status: created; syntax and semantics pending. Historical RUNOFF runtime not available.
 
 Sources:
 

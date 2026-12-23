@@ -1,10 +1,10 @@
 # 0785: XML: `.ncl`
 
-Nested Context Language XML con media locale originale.
+Nested Context Language XML with original local media.
 
 Provenience: original example written for the role of this suffix.
 
-Artefatto principale: `hello.ncl`.
+Main artifact: `hello.ncl`.
 
 Control provided, from the folder of the variant:
 

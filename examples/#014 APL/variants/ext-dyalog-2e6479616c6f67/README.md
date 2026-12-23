@@ -2,7 +2,7 @@
 
 Role: Textual Source APL/Dyalog, not a DWS binary workspace.
 
-Tipo variante: **alias**. Copia byte-identica di examples/#014 APL/hello.apl
+Variant type: **alias**. Byte-identical copy of examples/#014 APL/hello.apl
 
 Byte-identical copy of the stated model: byte equality is not equivalent to a new toolchain test on the new suffix.
 
@@ -20,7 +20,7 @@ Exit 0; vacuum stderr; stdout exactly Hello, World! and a LF/CRLF terminator ( C
 
 ## Status
 
-Artefatto: **created**.
+Artifact: **created**.
 syntax: **not verified**. behavior: **not verified**.
 No positive flag is inherited from the main sample or another suffix.
 Checking only the bytes or metadata does not establish parsing or execution.

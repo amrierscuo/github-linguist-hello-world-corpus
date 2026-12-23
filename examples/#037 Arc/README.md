@@ -11,7 +11,7 @@ Anarki stable (commit 8421605f, a community fork of Arc 3.2) on Racket 8.18 load
 <details>
 <summary>Earlier instructions and evidence</summary>
 
-Stampare esattamente Hello, World! seguito da newline con prn in Arc.
+Print exactly Hello, World! followed by newline with prn in Arc.
 
 ## File
 
@@ -19,7 +19,7 @@ Stampare esattamente Hello, World! seguito da newline con prn in Arc.
 
 ## Toolchain and verification
 
-Anarki stable (Arc 3.2 con patch comunitarie), commit 8421605f4a75a0f7fc9a0bed83a87affa1137fab; Racket 8.18 [cs].
+Anarki stable (Arc 3.2 with community patches), commit 8421605f4a75a0f7fc9a0bed83a87affa1137fab; Racket 8.18 [cs].
 
 Install Racket 8.18 and get Anarki to the client used:
 
@@ -43,7 +43,7 @@ Runs the file and ends; it does not open the interactive cycle when receiving a 
 
 ## Expected result
 
-Exit 0; stdout esattamente Hello, World! seguito da newline; stderr vuoto.
+Exit 0; stdout is exactly Hello, World! followed by a newline; stderr empty.
 
 ## State of the test
 

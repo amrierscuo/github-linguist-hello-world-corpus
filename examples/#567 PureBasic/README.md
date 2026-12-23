@@ -32,7 +32,7 @@ Syntax and behavioral verification pending.
 
 
 Remaining requirements:
-- PureBasic compiler proprietario unavailable.
+- PureBasic proprietary compiler unavailable.
 
 ## Primary sources
 

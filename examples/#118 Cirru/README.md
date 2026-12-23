@@ -14,14 +14,14 @@ cirruscript hello.cirru
 
 Expected result: stdout `Hello, World!` followed by newline.
 
-Cirru è una grammatica utilizzabile da più linguaggi; questo esempio seleziona esplicitamente il dialetto CirruScript storico. Il parser della grammatica da solo non prova l’esecuzione del saluto.
+Cirru is a grammar usable by multiple languages; this example explicitly selects the historical CirruScript dialect. The grammar parser alone does not prove that the greeting is executed.
 
 Recorded status: syntax verified; behavior verified. Tried toolchain: Node.js 22.20.0 + cirru-script 0.6.2. See [log](verification/verification.log).
 
 Primary sources or original references of the project:
 
-- [CirruScript — compilatore originale](https://github.com/Cirru/cirru-script)
-- [Cirru — parser originale](https://github.com/Cirru/parser.coffee)
+- [CirruScript — original compiler](https://github.com/Cirru/cirru-script)
+- [Cirru — original parser](https://github.com/Cirru/parser.coffee)
 
 Automatic verification included: `node verify.cjs`.
 

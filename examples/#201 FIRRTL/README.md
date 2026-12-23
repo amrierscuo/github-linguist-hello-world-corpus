@@ -15,7 +15,7 @@ Run `firtool hello.fir -o hello.sv; iverilog -g2012 -s tb -o sim tb.sv hello.sv;
 <details>
 <summary>Earlier instructions and evidence</summary>
 
-Voce canonica `FIRRTL`, tipo `programming`, language_id `906694254`.
+Canonical entry `FIRRTL`, type `programming`, language_id `906694254`.
 
 Describe a FIRRTL circuit with thirteen ASCII outputs that form greeting and an active printf when reset is low.
 
@@ -43,10 +43,10 @@ Remaining requirements:
 
 - CIRCT firtool and RTL simulation are unavailable.
 
-Log reale: [native.json](verification/native.json), con comandi, versioni, exit code,
-stdout/stderr and SHA-256 of artifacts. `path_normalization` describes the sun
-sostituzioni dei percorsi locali; `<corpus>` identifica la collocazione finale dei
-sources verified in staging. The only available probe do not attest parsing
+Actual log: [native.json](verification/native.json), with commands, versions, exit codes,
+stdout/stderr and SHA-256 of artifacts. `path_normalization` describes the
+local path substitutions; `<corpus>` identifies the final location of the
+sources verified in staging. Tool availability checks alone do not establish parsing
 or execution. Dependencies and build outputs stay in the working directory.
 
 ## Primary sources

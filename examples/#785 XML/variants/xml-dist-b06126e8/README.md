@@ -4,7 +4,7 @@ Template/distribution XML static of the same format; no placeholder application.
 
 Origin: copy of the original `examples/#785 XML/hello.xml` file.
 
-Artefatto principale: `hello.xml.dist`.
+Main artifact: `hello.xml.dist`.
 
 Control provided, from the folder of the variant:
 

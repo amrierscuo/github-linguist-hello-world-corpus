@@ -1,6 +1,6 @@
 # #262 Godot Resource
 
-Voce canonica `Godot Resource`, tipo `data`, language_id `738107771`.
+Canonical entry `Godot Resource`, type `data`, language_id `738107771`.
 
 Upload a Godot text scene with a Label node and check its text after inscription.
 
@@ -28,8 +28,8 @@ Remaining requirements:
 
 No residual requirement for the stated scope.
 
-Log reale: [native.json](verification/native.json), con comandi, versioni, exit code,
-stdout/stderr and SHA-256 of artifacts. `path_normalization` describes the sun
+Actual log: [native.json](verification/native.json), with commands, versions, exit codes,
+stdout/stderr and SHA-256 of artifacts. `path_normalization` describes the
 local path substitutions; `<corpus>` identifies the final sources verified
 first in staging. Tool availability checks alone do not establish parsing or execution.
 Dependencies and build outputs stay in the working directory.

@@ -8,10 +8,10 @@ From the folder of the variant, with Python and GnuPG available in WSL Ubuntu:
 python generate.py /absolute/work/verify_replacement_asc_hello
 ```
 
-Il generatore scrive `hello.asc` nella directory di build, importa la chiave in un keyring pubblico indipendente e verifica l’UID letterale. Nessun invio a keyserver.
+The generator writes `hello.asc` to the build directory, imports the key into an independent public keyring and verifies the literal UID. Nothing is sent to a keyserver.
 
 Expected result: `Hello, World! <corpus@example.invalid>` and public key Ed25519 recognized.
 
 State: syntax and behavior verified. Toolchain observed: gpg (GnuPG) 2.4.4. Log `verification/result.json` with SHA-256 of each sorgente/helper, commands, environment, exit code and real output.
 
-Fonte primaria: [GnuPG OpenPGP Key Management](https://www.gnupg.org/documentation/manuals/gnupg/OpenPGP-Key-Management.html).
+Primary source: [GnuPG OpenPGP Key Management](https://www.gnupg.org/documentation/manuals/gnupg/OpenPGP-Key-Management.html).

@@ -4,7 +4,7 @@ Header RenderScript C-like with constant data, included by a companion kernel.
 
 Provenience: original example written for the role of this suffix.
 
-Artefatto principale: `hello.rsh`.
+Main artifact: `hello.rsh`.
 
 Control provided, from the folder of the variant:
 

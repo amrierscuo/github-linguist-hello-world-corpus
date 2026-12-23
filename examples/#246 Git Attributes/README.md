@@ -18,10 +18,10 @@ check-attr returns text=set, eol=lf, corpus-greeting=hello-world; Git index cont
 
 syntax and behavior verified.
 
-Il saluto è nel file hello.txt. L’attributo custom ha un valore senza spazi valido per il formato .gitattributes. La fixture crea un repository separato e disabilita lettura/modifica della configurazione globale.
+The greeting is in the hello.txt file. The custom attribute has a value without spaces that is valid for the .gitattributes format. The fixture creates a separate repository and disables reading/modifying the global configuration.
 
 Actual verification of 2026-10-08T12:15:29.811553+00:00 on Windows x64: [log](verification/result.json).
-The log retains SHA-256 of sorgenti/checker, versioni/comandi real, exit codes, stdout/stderr and test limits.
+The log keeps the SHA-256 of sources and checker, the actual versions and commands, exit codes, stdout/stderr and test limits.
 
 ## Primary sources
 

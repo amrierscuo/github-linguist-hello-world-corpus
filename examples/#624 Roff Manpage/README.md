@@ -33,7 +33,7 @@ The man page is distinct from the generic Roff; it uses TH, SH and PP. The ASCII
 
 ## Toolchain and reproduction
 
-GNU groff1.23.0 e macro man
+GNU groff1.23.0 and macro man
 
 Commands from the example folder; use tools installed in PATH and a temporary copy for build/output. The test dependencies are isolated in work.
 

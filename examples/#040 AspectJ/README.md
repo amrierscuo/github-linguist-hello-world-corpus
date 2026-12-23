@@ -30,7 +30,7 @@ It comes from the AspectJ advice in `Greeting.aj`. You don't need a runtime agen
 
 ## Expected result
 
-ajc exit 0; programma exit 0, stdout esattamente Hello, World! seguito da newline e stderr vuoto.
+ajc exit 0; program exit 0, stdout is exactly Hello, World! followed by a newline and stderr empty.
 
 ## State of the test
 

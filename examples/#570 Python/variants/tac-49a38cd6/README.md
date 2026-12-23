@@ -1,10 +1,10 @@
 # 0570: Python: `.tac`
 
-Descrittore Twisted application con endpoint limitato a loopback.
+Twisted application descriptor with an endpoint limited to loopback.
 
 Provenience: original example written for the role of this suffix.
 
-Artefatto principale: `hello.tac`.
+Main artifact: `hello.tac`.
 
 Control provided, from the folder of the variant:
 

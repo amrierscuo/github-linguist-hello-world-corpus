@@ -18,10 +18,10 @@ Graph module solved without errors; authenticated dependence; Hello, World! resu
 
 syntax and behavior verified.
 
-La direttiva module usa example.invalid, un namespace illustrativo. La versione di x/text è fissata; go.mod e go.sum finali sono quelli dei comandi reali. Nessun modulo viene pubblicato.
+The module directive uses example.invalid, an illustrative namespace. The x/text version is pinned; the final go.mod and go.sum are those from the real commands. No module is published.
 
 Actual verification of 2026-10-08T12:16:15.324157+00:00 on Windows x64: [log](verification/result.json).
-The log retains SHA-256 of sorgenti/checker, versioni/comandi real, exit codes, stdout/stderr and test limits.
+The log keeps the SHA-256 of sources and checker, the actual versions and commands, exit codes, stdout/stderr and test limits.
 
 ## Primary sources
 

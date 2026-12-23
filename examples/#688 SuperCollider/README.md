@@ -37,16 +37,16 @@ The compilation of the library includes `hello.sc`; the driver invokes `CorpusGr
 
 syntax and behavior verified separately for `.scd` and `.sc`.
 
-[Log nativo aggiornato](verification/resume_native.json) with real commands, timestamp UTC, stdout/stderr, configurations, versions and SHA256 of official sources and dependencies. In the extracted toolchain, a local `qt.conf` configures the process paths, resources and translations of Qt.
+[Updated native log](verification/resume_native.json) with real commands, timestamp UTC, stdout/stderr, configurations, versions and SHA256 of official sources and dependencies. In the extracted toolchain, a local `qt.conf` configures the process paths, resources and translations of Qt.
 
-I warning WSL sullo scheduling realtime e sui permessi della directory runtime XDG non impediscono l'uscita 0 dei programmi. La prova riguarda stringhe e metodi della classe; non certifica sintesi audio o accesso a dispositivi. I [precedenti probe](verification/native.json) sono mantenuti come evidenza storica.
+The WSL warnings about realtime scheduling and about the permissions of the XDG runtime directory do not prevent the programs from exiting with 0. The test covers strings and class methods; it does not certify audio synthesis or device access. The [previous probes](verification/native.json) are kept as historical evidence.
 
 ## Primary sources
 
 - [String in SuperCollider](https://doc.sccode.org/Classes/String.html)
-- [Scrivere classi](https://doc.sccode.org/Guides/WritingClasses.html)
+- [Writing classes](https://doc.sccode.org/Guides/WritingClasses.html)
 - [LanguageConfig](https://doc.sccode.org/Classes/LanguageConfig.html)
-- [Pacchetto ufficiale Ubuntu](https://packages.ubuntu.com/noble/supercollider-language)
+- [Official Ubuntu package](https://packages.ubuntu.com/noble/supercollider-language)
 - [Deployment QtWebEngine5.15](https://doc.qt.io/archives/qt-5.15/qtwebengine-deploying.html)
 
 ## Extension coverage

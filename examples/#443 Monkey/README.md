@@ -13,7 +13,7 @@ Run `transcc_linux -target=stdcpp -build -run hello.monkey`.
 <details>
 <summary>Earlier instructions and evidence</summary>
 
-Voce canonica `Monkey`, tipo `programming`, language_id `236`.
+Canonical entry `Monkey`, type `programming`, language_id `236`.
 
 Run Main with Print in the original Monkey X language.
 
@@ -41,8 +41,8 @@ Remaining requirements:
 
 - Monkey X transcc compiler/backend is not configured.
 
-Log reale: [native.json](verification/native.json), con comandi, versioni, exit code,
-stdout/stderr and SHA-256 of artifacts. `path_normalization` describes the sun
+Actual log: [native.json](verification/native.json), with commands, versions, exit codes,
+stdout/stderr and SHA-256 of artifacts. `path_normalization` describes the
 local path substitutions; `<corpus>` identifies the final sources verified
 first in staging. Tool availability checks alone do not establish parsing or execution.
 Dependencies and build outputs stay in the working directory.

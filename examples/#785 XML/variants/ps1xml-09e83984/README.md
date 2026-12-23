@@ -4,7 +4,7 @@ PowerShell formatting date for strings; companion produces greeting.
 
 Provenience: original example written for the role of this suffix.
 
-Artefatto principale: `hello.ps1xml`.
+Main artifact: `hello.ps1xml`.
 
 Control provided, from the folder of the variant:
 

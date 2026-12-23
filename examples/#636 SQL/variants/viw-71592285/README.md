@@ -4,11 +4,11 @@
 
 **Syntax and behavior verified** for `.viw`. Native SQLite engine through CPython sqlite3, using a new in-memory database; execute every SQL statement in the exact file and assert its only result set. [Recorded evidence](../../verification/native_20261104_followup_2e766977.json).
 
-Definizione SQL di vista.
+SQL view definition.
 
 Provenience: original example written for the role of this suffix.
 
-Artefatto principale: `hello.viw`.
+Main artifact: `hello.viw`.
 
 Control provided, from the folder of the variant:
 

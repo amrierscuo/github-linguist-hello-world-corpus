@@ -22,7 +22,7 @@ Recorded status: syntax verified; behavior verified. Toolchain: JFlex 1.9.1 + CU
 
 Sources:
 
-- [JFlex — manuale originale](https://jflex.de/manual.html)
+- [JFlex — original manual](https://jflex.de/manual.html)
 
 Classpath required: `jflex-1.9.1.jar`, `java-cup-runtime-11b-20160615-3.jar`. The original JAR are available from [Maven Central](https://repo.maven.apache.org/maven2/). Set the command classpath variable; `;` separator on Windows, `:` on Unix.
 

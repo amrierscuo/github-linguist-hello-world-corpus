@@ -21,7 +21,7 @@ The model declares global/init and a minimal GUI experiment. write uses GAML con
 
 ## Toolchain and reproduction
 
-GAMA Platform con runtime GAML; versione effettiva da registrare
+GAMA Platform with GAML runtime; actual version to be recorded
 
 Commands in the example folder with the tools available in PATH. Use a temporary copy for build and output; test dependencies are isolated in work.
 

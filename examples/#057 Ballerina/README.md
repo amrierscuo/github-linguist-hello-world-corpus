@@ -13,9 +13,9 @@ Run `bal run --offline hello.bal`.
 <details>
 <summary>Earlier instructions and evidence</summary>
 
-Voce canonica: `Ballerina`, tipo `programming`, `language_id: 720859680`.
+Canonical entry `Ballerina`, type `programming`, `language_id: 720859680`.
 
-Concatenare e stampare Hello, World! con io:println in Ballerina.
+Concatenate and print Hello, World! with io:println in Ballerina.
 
 ## Toolchain and reproduction
 
@@ -41,7 +41,7 @@ Remaining requirements:
 
 - bal toolchain not installed or not available in this isolated verification environment.
 
-Log reale: [native.json](verification/native.json), con comandi, exit code, stdout/stderr,
+Actual log: [native.json](verification/native.json), with commands, exit codes, stdout/stderr,
 toolchain and SHA-256 of artifacts. `path_normalization` describes the replacements of artifacts.
 machine paths; source bytes remain those identified by checksums.
 If the log only records the availability of the tools, no parsing or runtime is attested.

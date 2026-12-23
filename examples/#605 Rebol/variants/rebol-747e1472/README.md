@@ -8,7 +8,7 @@ Textual variation of the same format, with canon suffix .rebol.
 
 Origin: copy of the original `examples/#605 Rebol/hello.reb` file.
 
-Artefatto principale: `hello.rebol`.
+Main artifact: `hello.rebol`.
 
 Control provided, from the folder of the variant:
 

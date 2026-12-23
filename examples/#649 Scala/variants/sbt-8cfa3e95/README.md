@@ -1,10 +1,10 @@
 # 0649: Scala: `.sbt`
 
-Configurazione sbt con task hello.
+sbt configuration with a hello task.
 
 Provenience: original example written for the role of this suffix.
 
-Artefatto principale: `hello.sbt`.
+Main artifact: `hello.sbt`.
 
 Control provided, from the folder of the variant:
 

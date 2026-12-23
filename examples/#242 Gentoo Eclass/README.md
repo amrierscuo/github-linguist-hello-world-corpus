@@ -34,7 +34,7 @@ syntax verified; behavioral verification pending.
 The original eclass handles EAPI 8 and exports hello-world_src_install. Consumer is included to make future verification concrete. Bash -n verifies host language; inheritance, metadata and newbin require real portage and remain to be tried.
 
 Actual verification of 2026-10-08T12:15:43.041537+00:00 on WSL Ubuntu 24.04.3 x86_64: [log](verification/result.json).
-The log retains SHA-256 of sorgenti/checker, versioni/comandi real, exit codes, stdout/stderr and test limits.
+The log keeps the SHA-256 of sources and checker, the actual versions and commands, exit codes, stdout/stderr and test limits.
 
 Remaining requirements:
 - Gentoo Portage package environment not available: native install/inherit phases pending.

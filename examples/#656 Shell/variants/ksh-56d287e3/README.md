@@ -4,7 +4,7 @@ Textual variation of the same format, with canon suffix .ksh.
 
 Origin: copy of the original `examples/#656 Shell/hello.sh` file.
 
-Artefatto principale: `hello.ksh`.
+Main artifact: `hello.ksh`.
 
 Control provided, from the folder of the variant:
 

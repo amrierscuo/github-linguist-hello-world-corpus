@@ -18,10 +18,10 @@ Compiler/VM original accept print; stdout Hello, World! plus newline; exit 0.
 
 syntax and behavior verified.
 
-Lobster è il linguaggio di Wouter van Oortmerssen (aardappel); il log registra anche l’hash del vero engine. Non si tratta di altri prodotti omonimi.
+Lobster is the language by Wouter van Oortmerssen (aardappel); the log also records the hash of the real engine. These are not other products with the same name.
 
 Actual verification of 2026-10-08T12:49:26.320562+00:00 on Windows x64: [log](verification/result.json).
-The log retains SHA-256 of sorgenti/checker, versioni/comandi real, exit codes, stdout/stderr and test limits.
+The log keeps the SHA-256 of sources and checker, the actual versions and commands, exit codes, stdout/stderr and test limits.
 
 ## Primary sources
 

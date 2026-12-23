@@ -33,7 +33,7 @@ Initial state: created; syntax and behavioral verification pending. native toolc
 
 Sources of linguaggio/formato and original implementations:
 
-- [Ecere — progetto console originale](https://github.com/ecere/ecere-sdk/blob/master/samples/eC/HelloWorld/HelloWorld.epj)
+- [Ecere — original console project](https://github.com/ecere/ecere-sdk/blob/master/samples/eC/HelloWorld/HelloWorld.epj)
 - [Ecere SDK](https://github.com/ecere/ecere-sdk)
 
 ## Extension coverage

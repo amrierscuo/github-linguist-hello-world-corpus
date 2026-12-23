@@ -4,7 +4,7 @@ Role: Original Grammar Moose, not ordinary Mercury program: recognizes the hello
 
 Origin: Original source written for the specific role of the variant, using the mentioned documentation.
 
-Required toolchain: Mercury mmc e grade runtime installata. The exact toolchain version for this variant was not verified in this batch.
+Required toolchain: Mercury mmc and installed runtime grade. The exact toolchain version for this variant was not verified in this batch.
 
 Proposed verification procedure, not performed, by the directory of the variant:
 

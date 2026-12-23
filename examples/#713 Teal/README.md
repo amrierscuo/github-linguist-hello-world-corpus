@@ -1,8 +1,8 @@
 # #713 Teal
 
-Voce canonica `Teal`, tipo `programming`, language_id `719038619`.
+Canonical entry `Teal`, type `programming`, language_id `719038619`.
 
-Controllare i tipi Teal, generare Lua ed eseguire Hello, World!.
+Type-check Teal, generate Lua and run Hello, World!.
 
 ## Toolchain and reproduction
 

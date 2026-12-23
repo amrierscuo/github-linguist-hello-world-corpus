@@ -1,6 +1,6 @@
 # 0324: JSON: `.json.example`
 
-Ruolo: Configurazione JSON di esempio, non credenziali o file attivo.
+Role: Example JSON configuration, not credentials or an active file.
 
 Origin: Original source written for the specific role of the variant, using the mentioned documentation.
 
@@ -34,4 +34,4 @@ Parsing JSON/JSON Lines real of the canonical grammar alone; no progetto/configu
 
 Log: `verification/native.json`. The proposed procedures above that were not run are distinct from the commands recorded in the log.
 
-Tool/versione osservata: 3.13.9
+Tool/version observed: 3.13.9

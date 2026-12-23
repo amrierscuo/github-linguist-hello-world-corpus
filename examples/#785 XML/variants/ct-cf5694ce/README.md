@@ -1,10 +1,10 @@
 # 0785: XML: `.ct`
 
-Fixture Cheat Engine XML con soli commenti e nessuna lettura/scrittura di memoria.
+Cheat Engine XML fixture with only comments and no memory reading/writing.
 
 Provenience: original example written for the role of this suffix.
 
-Artefatto principale: `hello.ct`.
+Main artifact: `hello.ct`.
 
 Control provided, from the folder of the variant:
 

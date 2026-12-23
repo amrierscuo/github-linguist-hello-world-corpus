@@ -32,7 +32,7 @@ Syntax and behavioral verification pending.
 The goal is the string parameter of the scenario; no physical simulation is invented.
 
 Remaining requirements:
-- Scenic compiler/simulator non predisposti.
+- Scenic compiler/simulator not set up.
 
 ## Primary sources
 

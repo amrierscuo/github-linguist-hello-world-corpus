@@ -13,7 +13,7 @@ Run `surreal sql --endpoint memory --namespace corpus --database greeting --json
 <details>
 <summary>Earlier instructions and evidence</summary>
 
-Voce canonica `SurrealQL`, tipo `programming`, language_id `735141027`.
+Canonical entry `SurrealQL`, type `programming`, language_id `735141027`.
 
 Evaluate a RETURN SurrealQL with string concatenation.
 
@@ -41,8 +41,8 @@ Remaining requirements:
 
 - Required surreal toolchain and matching execution/format resources are not configured.
 
-Log reale: [native.json](verification/native.json), con comandi, versioni, exit code,
-stdout/stderr and SHA-256 of artifacts. `path_normalization` describes the sun
+Actual log: [native.json](verification/native.json), with commands, versions, exit codes,
+stdout/stderr and SHA-256 of artifacts. `path_normalization` describes the
 local path substitutions; `<corpus>` identifies the final sources verified
 first in staging. Tool availability checks alone do not establish parsing or execution.
 Dependencies and build outputs stay in the working directory.

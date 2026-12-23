@@ -4,7 +4,7 @@
 
 **Syntax and behavior verified** on November 4, 2026. Copy .jav byte-identically as Hello.java, compile and execute; run the original .jsh as JShell input with local execution engine. [Evidence](../../verification/native_20261104_333_variants_result.json).
 
-Ruolo: Script JShell con istruzione top-level, distinto da classe Java compilabile.
+Role: JShell script with a top-level statement, distinct from a compilable Java class.
 
 Origin: Original source written for the specific role of the variant, using the mentioned documentation.
 

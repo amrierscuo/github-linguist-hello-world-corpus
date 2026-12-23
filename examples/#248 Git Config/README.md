@@ -21,7 +21,7 @@ syntax and behavior verified.
 The corpus section is an illustrative metadata read by the original Git parser. The --file flag selects the file included; no overall configuration is changed.
 
 Actual verification of 2026-10-08T12:15:30.771284+00:00 on Windows x64: [log](verification/result.json).
-The log retains SHA-256 of sorgenti/checker, versioni/comandi real, exit codes, stdout/stderr and test limits.
+The log keeps the SHA-256 of sources and checker, the actual versions and commands, exit codes, stdout/stderr and test limits.
 
 ## Primary sources
 

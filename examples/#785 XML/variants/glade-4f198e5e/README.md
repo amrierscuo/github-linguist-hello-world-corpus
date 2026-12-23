@@ -1,10 +1,10 @@
 # 0785: XML: `.glade`
 
-GTK Builder/Glade UI con Label.
+GTK Builder/Glade UI with Label.
 
 Provenience: original example written for the role of this suffix.
 
-Artefatto principale: `hello.glade`.
+Main artifact: `hello.glade`.
 
 Control provided, from the folder of the variant:
 

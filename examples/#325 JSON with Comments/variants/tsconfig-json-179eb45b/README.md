@@ -1,6 +1,6 @@
 # 0325: JSON with Comments: `.tsconfig.json`
 
-Ruolo: Config TypeScript con fixture sorgente separato; non JSON generico.
+Role: TypeScript config with a separate source fixture; not generic JSON.
 
 Origin: Original source written for the specific role of the variant, using the mentioned documentation.
 
@@ -36,4 +36,4 @@ Microsoft jsonc-parser performed actual JSONC parsing; the VS Code and Sublime a
 
 Log: `verification/native.json`. The proposed procedures above that were not run are distinct from the commands recorded in the log.
 
-Tool/versione osservata: 3.3.1
+Tool/version observed: 3.3.1

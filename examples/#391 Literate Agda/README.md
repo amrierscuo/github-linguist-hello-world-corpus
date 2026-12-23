@@ -15,7 +15,7 @@ Fill out a literary Agda program that uses IO.Main to print your greeting.
 
 ## Toolchain
 
-Agda e agda-stdlib compatibili; versione da registrare
+Compatible Agda and agda-stdlib; version to be recorded
 
 ## Commands and procedure
 
@@ -29,7 +29,7 @@ Selected code blocks; type Main accepted; runtime press Hello, World!.
 
 Syntax and behavioral verification pending.
 
-File LaTeX letterato originale con blocco code; la libreria standard fornisce run/putStrLn e Main. Non basta un compilatore LaTeX per verificare Agda.
+Original literate LaTeX file with a code block; the standard library provides run/putStrLn and Main. A LaTeX compiler is not enough to verify Agda.
 
 Remaining requirements:
 - Agda/stdlib/backend GHC not available; type check and IO pending.

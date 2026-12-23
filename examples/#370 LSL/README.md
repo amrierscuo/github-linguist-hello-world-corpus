@@ -31,13 +31,13 @@ Voice and canonical order of the `reference/languages.yml` of the corpus.Sources
 
 ## Goal
 
-Al ricevimento di state_entry, comunicare Hello, World! al proprietario tramite LSL.
+On receiving state_entry, communicate Hello, World! to the owner via LSL.
 
 The default state contains a state_entry event and calls llOwnerSay; the greeting is executable code for the LSL runtime.
 
 ## Toolchain and reproduction
 
-Second Life/LSL o runtime compatibile; versione da registrare
+Second Life/LSL or a compatible runtime; version to be recorded
 
 Commands in the example folder with the tools available in PATH. Use a temporary copy for build and output; test dependencies are isolated in work.
 

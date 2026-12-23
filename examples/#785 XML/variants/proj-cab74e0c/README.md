@@ -4,7 +4,7 @@ Fixture MSBuild XML with PropertyGroup and Target; .proj extension retains the r
 
 Provenience: original example written for the role of this suffix.
 
-Artefatto principale: `hello.proj`.
+Main artifact: `hello.proj`.
 
 Control provided, from the folder of the variant:
 

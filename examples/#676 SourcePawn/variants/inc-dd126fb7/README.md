@@ -1,10 +1,10 @@
 # 0676: SourcePawn: `.inc`
 
-Include SourcePawn con include guard e funzione stock.
+SourcePawn include with an include guard and a stock function.
 
 Provenience: original example written for the role of this suffix.
 
-Artefatto principale: `hello.inc`.
+Main artifact: `hello.inc`.
 
 Control provided, from the folder of the variant:
 

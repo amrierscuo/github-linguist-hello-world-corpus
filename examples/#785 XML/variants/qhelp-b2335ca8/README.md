@@ -1,10 +1,10 @@
 # 0785: XML: `.qhelp`
 
-Fixtures of the XML language for suffix .qhelp associated with help descriptor. The payload is a well formed original XML; NON represents the proprietary scheme or an export that can be imported from that application.
+Fixtures of the XML language for suffix .qhelp associated with help descriptor. The payload is a well-formed original XML; it does NOT represent the proprietary scheme or an export that can be imported from that application.
 
 Provenience: original example written for the role of this suffix.
 
-Artefatto principale: `hello.qhelp`.
+Main artifact: `hello.qhelp`.
 
 Control provided, from the folder of the variant:
 

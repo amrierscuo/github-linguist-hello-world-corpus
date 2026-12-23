@@ -1,10 +1,10 @@
 # 0785: XML: `.hzp`
 
-Fixtures of the XML language for suffix .hzp associated with CrossWorks project. The payload is a well formed original XML; NON represents the proprietary scheme or an export that can be imported from that application.
+Fixtures of the XML language for suffix .hzp associated with CrossWorks project. The payload is a well-formed original XML; it does NOT represent the proprietary scheme or an export that can be imported from that application.
 
 Provenience: original example written for the role of this suffix.
 
-Artefatto principale: `hello.hzp`.
+Main artifact: `hello.hzp`.
 
 Control provided, from the folder of the variant:
 

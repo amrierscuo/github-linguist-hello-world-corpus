@@ -23,7 +23,7 @@ Sieve compiler/test engine
 
 ## Procedure
 
-sievec hello.sieve; sieve-test hello.sieve hello.eml; verificare fileinto INBOX.CorpusGreeting.
+sievec hello.sieve; sieve-test hello.sieve hello.eml; verify fileinto INBOX.CorpusGreeting.
 
 ## Expected result
 

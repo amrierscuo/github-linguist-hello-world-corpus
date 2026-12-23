@@ -4,7 +4,7 @@ Description CocoaPods original; URL illustration, not a project published.
 
 Provenience: original example written for the role of this suffix.
 
-Artefatto principale: `hello.podspec`.
+Main artifact: `hello.podspec`.
 
 Control provided, from the folder of the variant:
 

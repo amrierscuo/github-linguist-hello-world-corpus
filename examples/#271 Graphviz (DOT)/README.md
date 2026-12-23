@@ -5,7 +5,7 @@
 Latest extension checks:
 - `.gv`: Graphviz natively parsed and laid out the exact .gv file; the resulting SVG contains a text node exactly Hello, World!. Rendering stayed in files without a viewer. [Evidence](verification/native_20261105_batch_2e6776.json).
 
-Voce canonica `Graphviz (DOT)`, tipo `data`, language_id `140`.
+Canonical entry `Graphviz (DOT)`, type `data`, language_id `140`.
 
 Render a DOT node with the Hello, World! label in a SVG produced by Graphviz.
 
@@ -33,8 +33,8 @@ Remaining requirements:
 
 No residual requirement for the stated scope.
 
-Log reale: [native.json](verification/native.json), con comandi, versioni, exit code,
-stdout/stderr and SHA-256 of artifacts. `path_normalization` describes the sun
+Actual log: [native.json](verification/native.json), with commands, versions, exit codes,
+stdout/stderr and SHA-256 of artifacts. `path_normalization` describes the
 local path substitutions; `<corpus>` identifies the final sources verified
 first in staging. Tool availability checks alone do not establish parsing or execution.
 Dependencies and build outputs stay in the working directory.

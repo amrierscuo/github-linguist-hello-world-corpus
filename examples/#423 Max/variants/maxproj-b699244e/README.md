@@ -1,6 +1,6 @@
 # 0423: Max: `.maxproj`
 
-Role: Descriptor project Max authored textual with structure attested by a project published by his author: name greeting and local patcher. Dates fisse illustrative ( 2000-01-01 ); it does not declare export from a Max executed.
+Role: Textual authored Max project descriptor with structure attested by a project published by its author: name greeting and local patcher. Illustrative fixed dates ( 2000-01-01 ); it does not declare export from an executed Max.
 
 Origin: Original source written for the specific role of the variant, using the mentioned documentation.
 

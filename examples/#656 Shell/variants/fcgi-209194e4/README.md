@@ -4,7 +4,7 @@ Entrypoint shell FastCGI that initiates the original fcgiwrap adaptor; companion
 
 Provenience: original example written for the role of this suffix.
 
-Artefatto principale: `hello.fcgi`.
+Main artifact: `hello.fcgi`.
 
 Control provided, from the folder of the variant:
 

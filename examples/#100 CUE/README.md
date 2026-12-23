@@ -22,7 +22,7 @@ fail the evaluation. The text format only exports greetings.
 
 ## Expected result
 
-cue vet exit 0; export exit 0, stdout Hello, World! seguito da newline.
+cue vet exit 0; export exit 0, stdout Hello, World! followed by newline.
 
 ## Status
 

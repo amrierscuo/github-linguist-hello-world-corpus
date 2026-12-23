@@ -1,6 +1,6 @@
 # #723 Tolk
 
-Voce e ordine canonici di `reference/languages.yml`.
+Canonical entry and order from `reference/languages.yml`.
 
 Fill out the original source and return `Hello, World!` by using the bytecode in a local virtual machine.
 
@@ -21,7 +21,7 @@ Verification only uses a local VM and does not require accounts, funds or connec
 
 syntax and behavior verified `2026-10-08T23:31:23.792787+00:00`. Real result: `Hello, World!`.
 
-[Log della verifica](verification/runtime.json) with versions, commands, stdout, exit code and SHA-256 of sources and checker.
+[Verification log](verification/runtime.json) with versions, commands, stdout, exit code and SHA-256 of sources and checker.
 
 ## Primary sources
 

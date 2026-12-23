@@ -15,7 +15,7 @@ Run `pact < a REPL input containing (load "hello.pact")`.
 <details>
 <summary>Earlier instructions and evidence</summary>
 
-Voce canonica `Pact`, tipo `programming`, language_id `756774415`.
+Canonical entry `Pact`, type `programming`, language_id `756774415`.
 
 Evaluate a binding and format of the Pact Kadena language in the local REPL.
 
@@ -43,8 +43,8 @@ Remaining requirements:
 
 - Required pact compiler/interpreter and matching host libraries are not configured.
 
-Log reale: [native.json](verification/native.json), con comandi, versioni, exit code,
-stdout/stderr and SHA-256 of artifacts. `path_normalization` describes the sun
+Actual log: [native.json](verification/native.json), with commands, versions, exit codes,
+stdout/stderr and SHA-256 of artifacts. `path_normalization` describes the
 local path substitutions; `<corpus>` identifies the final sources verified
 first in staging. Tool availability checks alone do not establish parsing or execution.
 Dependencies and build outputs stay in the working directory.

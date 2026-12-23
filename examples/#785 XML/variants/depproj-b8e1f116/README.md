@@ -4,7 +4,7 @@ Fixture MSBuild XML with PropertyGroup and Target; .depproj extension retains th
 
 Provenience: original example written for the role of this suffix.
 
-Artefatto principale: `hello.depproj`.
+Main artifact: `hello.depproj`.
 
 Control provided, from the folder of the variant:
 

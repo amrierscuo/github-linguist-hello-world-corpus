@@ -20,7 +20,7 @@ Recorded status: syntax verified; behavior verified. Toolchain: GNU M4 extracted
 
 Sources:
 
-- [GNU M4 — manuale](https://www.gnu.org/software/m4/manual/m4.html)
+- [GNU M4 — manual](https://www.gnu.org/software/m4/manual/m4.html)
 
 ## Extension coverage
 

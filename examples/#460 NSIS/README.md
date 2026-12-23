@@ -17,7 +17,7 @@ Run `makensis hello.nsi && 7zz x -so HelloInstaller.exe '[NSIS].nsi'`.
 <details>
 <summary>Earlier instructions and evidence</summary>
 
-Voce canonica `NSIS`, tipo `programming`, language_id `242`.
+Canonical entry `NSIS`, type `programming`, language_id `242`.
 
 Fill out an original NSIS installer whose Section shows greeting and ends.
 
@@ -45,8 +45,8 @@ Remaining requirements:
 
 - Installer script compiled; installer execution is intentionally not performed in this verification scope.
 
-Log reale: [native.json](verification/native.json), con comandi, versioni, exit code,
-stdout/stderr and SHA-256 of artifacts. `path_normalization` describes the sun
+Actual log: [native.json](verification/native.json), with commands, versions, exit codes,
+stdout/stderr and SHA-256 of artifacts. `path_normalization` describes the
 local path substitutions; `<corpus>` identifies the final sources verified
 first in staging. Tool availability checks alone do not establish parsing or execution.
 Dependencies and build outputs stay in the working directory.

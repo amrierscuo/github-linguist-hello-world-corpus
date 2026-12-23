@@ -28,7 +28,7 @@ Recorded status: syntax verified; behavior verified. Toolchain: GNU Make on Ubun
 
 Sources:
 
-- [GNU Make — ricette](https://www.gnu.org/software/make/manual/html_node/Recipes.html)
+- [GNU Make — recipes](https://www.gnu.org/software/make/manual/html_node/Recipes.html)
 
 ## Extension coverage
 

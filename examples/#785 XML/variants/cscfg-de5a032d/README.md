@@ -1,10 +1,10 @@
 # 0785: XML: `.cscfg`
 
-Azure Cloud Services config fixture: ruolo e setting originali; nessun deploy.
+Azure Cloud Services config fixture: original role and setting; no deploy.
 
 Provenience: original example written for the role of this suffix.
 
-Artefatto principale: `hello.cscfg`.
+Main artifact: `hello.cscfg`.
 
 Control provided, from the folder of the variant:
 

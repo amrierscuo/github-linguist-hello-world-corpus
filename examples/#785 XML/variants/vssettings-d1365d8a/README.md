@@ -1,10 +1,10 @@
 # 0785: XML: `.vssettings`
 
-Fixtures of XML language for .vssettings suffix associated with Visual Studio settings. The payload is a well-format original XML; NON represents the proprietary scheme or an exportable from that application.
+Fixtures of XML language for .vssettings suffix associated with Visual Studio settings. The payload is a well-formed original XML; it does NOT represent the proprietary scheme or an exportable from that application.
 
 Provenience: original example written for the role of this suffix.
 
-Artefatto principale: `hello.vssettings`.
+Main artifact: `hello.vssettings`.
 
 Control provided, from the folder of the variant:
 

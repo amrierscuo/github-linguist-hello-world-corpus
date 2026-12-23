@@ -1,14 +1,14 @@
 # #619 RobotFramework
 
-Voce canonica `RobotFramework`, tipo `programming`, language_id `324`.
+Canonical entry `RobotFramework`, type `programming`, language_id `324`.
 
 Run an original Robot Framework test that builds and compares greetings.
 
 ## Toolchain and reproduction
 
-Official Robot Framework test parser and execution engine — Robot Framework 7.5 (Python 3.13.9 on win32). Ambiente della prova: **Windows x64, Ubuntu 24.04 WSL2 for Linux tools**.
+Official Robot Framework test parser and execution engine — Robot Framework 7.5 (Python 3.13.9 on win32). Test environment: **Windows x64, Ubuntu 24.04 WSL2 for Linux tools**.
 
-Robot Framework ufficiale 7.5 e Python 3.13.9.
+Official Robot Framework 7.5 and Python 3.13.9.
 
 Comando/procedura from the directory of the example, unless explicit indications:
 
@@ -28,8 +28,8 @@ Remaining requirements:
 
 No residual requirement for the stated scope.
 
-Log reale: [native.json](verification/native.json), con comandi, versioni, exit code,
-stdout/stderr and SHA-256 of artifacts. `path_normalization` describes the sun
+Actual log: [native.json](verification/native.json), with commands, versions, exit codes,
+stdout/stderr and SHA-256 of artifacts. `path_normalization` describes the
 local path substitutions; `<corpus>` identifies the final sources verified
 first in staging. Tool availability checks alone do not establish parsing or execution.
 Dependencies and build outputs stay in the working directory.

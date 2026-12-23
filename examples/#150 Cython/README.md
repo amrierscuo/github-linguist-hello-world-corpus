@@ -10,7 +10,7 @@ The parser/compiler Cython generates C from hello.pyx; a C compiler builds a rea
 
 ## Toolchain and reproduction
 
-Cython 3.3.0; GNU C 13.3.0; CPython 3.12.3 Ubuntu WSL (generazione C su Windows Python 3.13.9)
+Cython 3.3.0; GNU C 13.3.0; CPython 3.12.3 Ubuntu WSL (C generation on Windows Python 3.13.9)
 
 Commands in the example folder with the toolchain available in PATH. Use a temporary copy: databases, objects, audio and other test outputs do not belong to the corpus.
 
@@ -24,7 +24,7 @@ python -c "import hello"
 
 ## Expected result and status
 
-stdout esatto Hello, World! seguito da newline; exit 0.
+exact stdout Hello, World! followed by newline; exit 0.
 
 Artifact created: yes. syntax verified: yes. behavior verified: yes.
 

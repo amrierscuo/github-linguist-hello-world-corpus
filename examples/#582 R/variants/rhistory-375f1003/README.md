@@ -4,7 +4,7 @@ Textual R chronology containing the original command of greeting.
 
 Origin: copy of the original `examples/#582 R/hello.r` file.
 
-Artefatto principale: `hello.rhistory`.
+Main artifact: `hello.rhistory`.
 
 Control provided, from the folder of the variant:
 

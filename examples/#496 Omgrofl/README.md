@@ -18,7 +18,7 @@ Hello, World!
 
 syntax and behavior verified.
 
-Original program: a lol register is assigned to ASCII codes, rofl emette i byte. Interpreting authentic community, not parser built for this corpus.
+Original program: a lol register is assigned to ASCII codes, rofl emits the bytes. Interpreting authentic community, not parser built for this corpus.
 
 Real check 2026-10-08T13:10:45.310605+00:00: [log](verification/result.json).
 The log includes SHA-256 of sorgenti/checker, versions, commands, exit codes, stdout/stderr and verification field.

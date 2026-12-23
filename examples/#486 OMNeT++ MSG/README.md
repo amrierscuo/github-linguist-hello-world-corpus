@@ -15,7 +15,7 @@ Generate the message and start an OMNeT++ network that records greeting.
 
 ## Toolchain
 
-OMNeT++ 6.2 compatibile
+Compatible OMNeT++ 6.2
 
 ## Procedure
 

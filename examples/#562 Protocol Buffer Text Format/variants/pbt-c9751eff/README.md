@@ -4,7 +4,7 @@ Textual variation of the same format, with canon suffix .pbt.
 
 Origin: copy of the original `examples/#562 Protocol Buffer Text Format/hello.textproto` file.
 
-Artefatto principale: `hello.pbt`.
+Main artifact: `hello.pbt`.
 
 Control provided, from the folder of the variant:
 

@@ -4,7 +4,7 @@ Property-list XML original for .tmPreferences: payload suitable for command/gram
 
 Provenience: original example written for the role of this suffix.
 
-Artefatto principale: `hello.tmPreferences`.
+Main artifact: `hello.tmPreferences`.
 
 Control provided, from the folder of the variant:
 

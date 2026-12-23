@@ -4,7 +4,7 @@ TextAsset Unity textuale written to contain greeting; native import still hangin
 
 Provenience: original example written for the role of this suffix.
 
-Artefatto principale: `hello.asset`.
+Main artifact: `hello.asset`.
 
 Control provided, from the folder of the variant:
 

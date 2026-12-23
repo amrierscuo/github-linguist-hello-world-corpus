@@ -34,11 +34,11 @@ Expected result: caricato/compilato project; Hello, World! and newline press con
 
 It is a legacy .dsp format distinct from .vcxproj; the Visual C++ 6 environment remains to be prepared.
 
-Stato iniziale: creato; sintassi e semantica in attesa. Developer Studio/Visual C++ 6 non disponibile.
+Initial state: created; syntax and semantics pending. Developer Studio/Visual C++ 6 not available.
 
 Sources:
 
-- [Microsoft — migrazione progetti Visual C++](https://learn.microsoft.com/en-us/cpp/porting/overview-of-potential-upgrade-issues-visual-cpp)
+- [Microsoft — Visual C++ project migration](https://learn.microsoft.com/en-us/cpp/porting/overview-of-potential-upgrade-issues-visual-cpp)
 
 ## Extension coverage
 

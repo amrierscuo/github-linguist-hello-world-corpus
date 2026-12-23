@@ -4,7 +4,7 @@ The Twisted web server .rpy resource, not a Ren’Py script.
 
 Provenience: original example written for the role of this suffix.
 
-Artefatto principale: `hello.rpy`.
+Main artifact: `hello.rpy`.
 
 Control provided, from the folder of the variant:
 

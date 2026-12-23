@@ -18,10 +18,10 @@ Parser without errors; PNG reads Hello, World! with comma and exclamation point.
 
 syntax and behavior verified.
 
-I flash D03 usano un’apertura circolare di diametro 0.160 mm e coordinate millimetriche assolute 2.4. I glifi 5×7 in glyphs.json sono disegnati qui e trasformati in vettori originali; nessun font esterno. Parser e renderer PyGerber reali producono il PNG, ispezionato visivamente. L’immagine derivata rimane in work; non si dichiara un circuito o una fabbricazione PCB.
+The D03 flashes use a circular aperture of diameter 0.160 mm and absolute millimeter coordinates 2.4. The 5×7 glyphs in glyphs.json are drawn here and turned into original vectors; no external font. Real PyGerber parser and renderer produce the PNG, inspected visually. The derived image stays in work; no circuit or PCB fabrication is claimed.
 
 Actual verification of 2026-10-08T12:15:43.803158+00:00 on Windows x64: [log](verification/result.json).
-The log retains SHA-256 of sorgenti/checker, versioni/comandi real, exit codes, stdout/stderr and test limits.
+The log keeps the SHA-256 of sources and checker, the actual versions and commands, exit codes, stdout/stderr and test limits.
 
 ## Primary sources
 

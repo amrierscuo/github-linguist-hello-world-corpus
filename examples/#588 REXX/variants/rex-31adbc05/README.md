@@ -8,7 +8,7 @@ Textual variation of the same format, with canon suffix .rex.
 
 Origin: copy of the original `examples/#588 REXX/hello.rexx` file.
 
-Artefatto principale: `hello.rex`.
+Main artifact: `hello.rex`.
 
 Control provided, from the folder of the variant:
 

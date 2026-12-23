@@ -4,7 +4,7 @@ Fixture MSBuild XML with PropertyGroup and Target; .props extension retains the 
 
 Provenience: original example written for the role of this suffix.
 
-Artefatto principale: `hello.props`.
+Main artifact: `hello.props`.
 
 Control provided, from the folder of the variant:
 

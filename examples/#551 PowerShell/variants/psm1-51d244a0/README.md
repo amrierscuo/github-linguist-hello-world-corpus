@@ -1,10 +1,10 @@
 # 0551: PowerShell: `.psm1`
 
-Ruolo: Modulo PowerShell con funzione pubblica; Export-ModuleMember evita main top-level.
+Role: PowerShell module with a public function; Export-ModuleMember avoids a top-level main.
 
 Origin: Original source written for the specific role of the variant, using the mentioned documentation.
 
-Required toolchain: PowerShell7.6.5 originale Windows. The log records the version used for the check. Other application environments remain unverified.
+Required toolchain: original Windows PowerShell7.6.5. The log records the version used for the check. Other application environments remain unverified.
 
 Proposed verification procedure, not performed, by the directory of the variant:
 
@@ -35,4 +35,4 @@ Original PowerShell: module import; for .psd1 Test-ModuleManifest; exported func
 
 Log: `verification/native.json`. The proposed procedures above that were not run are distinct from the commands recorded in the log.
 
-Tool/versione osservata: 7.6.5
+Tool/version observed: 7.6.5

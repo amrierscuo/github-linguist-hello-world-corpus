@@ -13,7 +13,7 @@ Run `kompile hello.k --backend llvm --syntax-module HELLO; krun input.hello`.
 <details>
 <summary>Earlier instructions and evidence</summary>
 
-Voce canonica `KFramework`, tipo `programming`, language_id `9479532`.
+Canonical entry `KFramework`, type `programming`, language_id `9479532`.
 
 Define a small behavior K that rewrites the hello term in the greeting string value in the k cell.
 
@@ -41,8 +41,8 @@ Remaining requirements:
 
 - K Framework kompile/krun and backend are not configured.
 
-Log reale: [native.json](verification/native.json), con comandi, versioni, exit code,
-stdout/stderr and SHA-256 of artifacts. `path_normalization` describes the sun
+Actual log: [native.json](verification/native.json), with commands, versions, exit codes,
+stdout/stderr and SHA-256 of artifacts. `path_normalization` describes the
 local path substitutions; `<corpus>` identifies the final sources verified
 first in staging. Tool availability checks alone do not establish parsing or execution.
 Dependencies and build outputs stay in the working directory.

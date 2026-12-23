@@ -8,7 +8,7 @@ Latest extension checks:
 - `.mawk`: The native Awk implementation executed the exact suffix variant and emitted exactly Hello, World! plus LF without stderr. [Evidence](verification/native_20261105_batch_2e6d61776b.json).
 - `.nawk`: The native Awk implementation executed the exact suffix variant and emitted exactly Hello, World! plus LF without stderr. [Evidence](verification/native_20261105_batch_2e6e61776b.json).
 
-Voce canonica: `Awk`, tipo `programming`, `language_id: 28`.
+Canonical entry `Awk`, type `programming`, `language_id: 28`.
 
 Perform the BEGIN Awk block without input and print the concatenate greeting.
 
@@ -36,7 +36,7 @@ Remaining requirements:
 
 No residual requirement for the stated scope.
 
-Log reale: [native.json](verification/native.json), con comandi, exit code, stdout/stderr,
+Actual log: [native.json](verification/native.json), with commands, exit codes, stdout/stderr,
 toolchain and SHA-256 of artifacts. `path_normalization` describes the replacements of artifacts.
 machine paths; source bytes remain those identified by checksums.
 If the log only records the availability of the tools, no parsing or runtime is attested.

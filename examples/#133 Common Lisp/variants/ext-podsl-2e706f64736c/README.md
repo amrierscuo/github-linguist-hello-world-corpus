@@ -2,7 +2,7 @@
 
 The canonical reference includes .podsl in Common Lisp; here it covers only that language, without declaring a DSL PODSL or a historical verified frontend.
 
-Tipo variante: **alias**. Copia byte-identica di examples/#133 Common Lisp/hello.lisp
+Variant type: **alias**. Byte-identical copy of examples/#133 Common Lisp/hello.lisp
 
 Byte-identical copy of the stated model: byte equality is not equivalent to a new toolchain test on the new suffix.
 
@@ -20,7 +20,7 @@ Exit 0; stdout Hello, World! followed by newline.
 
 ## Status
 
-Artefatto: **created**.
+Artifact: **created**.
 syntax: **not verified**. behavior: **not verified**.
 No positive flag is inherited from the main sample or another suffix.
 Checking only the bytes or metadata does not establish parsing or execution.

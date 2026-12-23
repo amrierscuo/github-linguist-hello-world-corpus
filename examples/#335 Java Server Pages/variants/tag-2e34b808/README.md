@@ -1,6 +1,6 @@
 # 0335: Java Server Pages: `.tag`
 
-Ruolo: JSP tag file dichiarativo con body-content empty e corpo testuale.
+Role: Declarative JSP tag file with body-content empty and a textual body.
 
 Origin: Original source written for the specific role of the variant, using the mentioned documentation.
 

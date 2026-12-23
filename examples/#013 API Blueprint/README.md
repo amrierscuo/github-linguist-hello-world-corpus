@@ -34,9 +34,9 @@ origin, SHA-256 and executed command are recorded in `verification.log`.
 
 ## Primary sources
 
-- [API Blueprint: specifica](https://apiblueprint.org/documentation/specification.html)
-- [API Blueprint: strumenti di parsing](https://apiblueprint.org/developers.html)
-- [Repository ufficiale Drafter.js e API parseSync/validateSync](https://github.com/apiaryio/drafter.js)
+- [API Blueprint: specification](https://apiblueprint.org/documentation/specification.html)
+- [API Blueprint: parsing tools](https://apiblueprint.org/developers.html)
+- [Official Drafter.js repository and parseSync/validateSync API](https://github.com/apiaryio/drafter.js)
 
 ## Extension coverage
 

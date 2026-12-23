@@ -25,7 +25,7 @@ The GREETING process emits stdout from its Bash task; workflow connects the chan
 
 ## Toolchain and reproduction
 
-NextflowDSL2, Java21 e Bash; versioni effettive da registrare
+NextflowDSL2, Java21 and Bash; actual versions to be recorded
 
 Commands from the example folder; use tools installed in PATH and a temporary copy for build/output. The test dependencies are isolated in work.
 
@@ -35,13 +35,13 @@ nextflow run hello.nf
 
 ## Expected result and status
 
-Hello, World! seguito da newline; exit0.
+Hello, World! followed by a newline; exit0.
 
 Artifact created: yes. syntax verified: no. behavior verified: no.
 
 Documented source; no original parser/compiler/runtime performed for this item.
 
-Impedimenti: Runtime Nextflow e dipendenze Java non preparati; pipeline pendente.
+Blockers: Nextflow runtime and Java dependencies not set up; pipeline pending.
 
 ## Primary sources
 

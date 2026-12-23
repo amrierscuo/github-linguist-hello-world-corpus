@@ -1,6 +1,6 @@
 # #776 Wollok
 
-Voce canonica `Wollok`, tipo `programming`, language_id `632745969`.
+Canonical entry `Wollok`, type `programming`, language_id `632745969`.
 
 Subject Wollok original greeting with hello( method), imported from a program that sends the result to console.println.
 
@@ -28,8 +28,8 @@ Remaining requirements:
 
 No residual requirement for the stated scope.
 
-Log reale: [native.json](verification/native.json), con comandi, versioni, exit code,
-stdout/stderr and SHA-256 of artifacts. `path_normalization` describes the sun
+Actual log: [native.json](verification/native.json), with commands, versions, exit codes,
+stdout/stderr and SHA-256 of artifacts. `path_normalization` describes the
 local path substitutions; `<corpus>` identifies the final sources verified
 first in staging. Tool availability checks alone do not establish parsing or execution.
 Dependencies and build outputs stay in the working directory.

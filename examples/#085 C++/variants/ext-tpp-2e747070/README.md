@@ -4,7 +4,7 @@
 
 **Syntax and behavior verified** for `.tpp`. Variant only. Main language status and other suffixes unchanged. [Recorded evidence](../../verification/native_20261104_followup_2e747070.json).
 
-Ruolo: Implementazione di template C++ inclusa.
+Role: Included C++ template implementation.
 
 Type: **adapted**. Starting model: examples/#085 C++/hello.cpp; adattato/originale content for this suffix.
 
@@ -23,7 +23,7 @@ g++ -std=c++17 consumer.cpp -o <output>/hello; <output>/hello
 Expected result: Hello, World!
 
 ## Earlier status and evidence
-Artefatto: **created**.
+Artifact: **created**.
 syntax: **not verified**. behavior: **not verified**.
 No positive flag is inherited from the main sample or another suffix.
 Checking only the bytes or metadata does not establish parsing or execution.

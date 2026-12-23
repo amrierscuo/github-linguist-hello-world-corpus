@@ -21,7 +21,7 @@ syntax and behavior verified.
 The list contains the real ID object of the second repeatable fix commit; not a invented hash. verify.py recreates commits with identità/date deterministic and compares the recorded value. ID relates to this temporary repository and not the future history of the public corpus.
 
 Actual verification of 2026-10-08T12:15:32.429631+00:00 on Windows x64: [log](verification/result.json).
-The log retains SHA-256 of sorgenti/checker, versioni/comandi real, exit codes, stdout/stderr and test limits.
+The log keeps the SHA-256 of sources and checker, the actual versions and commands, exit codes, stdout/stderr and test limits.
 
 ## Primary sources
 

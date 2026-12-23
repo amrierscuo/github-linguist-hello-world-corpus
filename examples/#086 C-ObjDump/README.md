@@ -8,7 +8,7 @@ gcc (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0 / GNU objdump (GNU Binutils for Ubun
 
 ## Commands and procedure
 
-Rigenerazione con toolchain ELF x86_64 Linux/WSL:
+Regeneration with the ELF toolchain x86_64 Linux/WSL:
 
 ```sh
 mkdir -p build

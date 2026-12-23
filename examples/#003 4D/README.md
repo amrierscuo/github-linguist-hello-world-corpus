@@ -23,7 +23,7 @@ create the `HelloWorld` project method and insert the file content.
 The only `.4dm` is a source unit: this folder does not contain a project
 4D complete or a binary database.
 
-Comando reale di controllo nell'IDE: `Design > Compiler... > Check Syntax`.
+Actual check command in the IDE: `Design > Compiler... > Check Syntax`.
 Optional compilation, if licensed:
 `Design > Compiler... > Compile`. For behavior verification, run the method
 `HelloWorld` via the Explorer or the method execution command.
@@ -34,15 +34,15 @@ existing, the location of the methods is `Project/Sources/Methods/`.
 
 ## Status and limitations
 
-Artifact created; syntax and behavior **non ancora verificate**. The application
-4D is not available in this session. Filling instructions depend
-from the host project and, for native compilation, the license.
+Artifact created; syntax and behavior **not yet verified**. The 4D
+application is not available in this session. Filling instructions depend
+on the host project and, for native compilation, the license.
 
 ## Official sources
 
-- [4D, comando `ALERT`](https://developer.4d.com/docs/commands/alert).
-- [4D, architettura del progetto e metodi `.4dm`](https://developer.4d.com/docs/Project/architecture).
-- [4D, compilazione e `Check Syntax`](https://developer.4d.com/docs/Project/compiler).
+- [4D, `ALERT` command](https://developer.4d.com/docs/commands/alert).
+- [4D, project architecture and `.4dm` methods](https://developer.4d.com/docs/Project/architecture).
+- [4D, compilation and `Check Syntax`](https://developer.4d.com/docs/Project/compiler).
 
 ## Extension coverage
 

@@ -15,13 +15,13 @@ Expected result on stdout: one row `Hello, World!`, 0. output code
 
 ## Verification performed
 
-syntax and behavior verified su Windows con AMPL Version 20260809, proveniente
+syntax and behavior verified on Windows with AMPL Version 20260809, coming
 from the official package `ampl_module_base-20260809-py3-none-win_amd64.whl`.
 The distribution contains a demo license sufficient to execute this command;
-a personal license has not been activated. The code has been verified
+a personal license has not been activated. The code has been verified for
 output, absence of stderr and bytes of stdout: `b'Hello, World!\r\n'` on
 Windows. The checker admits only one LF or CRLF; it does not admit
-Additional text. See `verification.log`.
+additional text. See `verification.log`.
 
 To reproduce control with the interpreter installed or extracted locally:
 
@@ -35,9 +35,9 @@ of the distribution used; future availability of licenses follow AMPL.
 
 ## Primary sources
 
-- [AMPL: capitolo ufficiale sui comandi di output, sezione printf](https://ampl.com/wp-content/uploads/Chapter-12-Display-Commands-AMPL-Book.pdf)
-- [AMPL: integrazione Python e distribuzione moduli](https://dev.ampl.com/ampl/python/index.html)
-- [Indice ufficiale del modulo AMPL base](https://pypi.ampl.com/ampl-module-base/)
+- [AMPL: official chapter on output commands, printf section](https://ampl.com/wp-content/uploads/Chapter-12-Display-Commands-AMPL-Book.pdf)
+- [AMPL: Python integration and module distribution](https://dev.ampl.com/ampl/python/index.html)
+- [Official index of the AMPL base module](https://pypi.ampl.com/ampl-module-base/)
 
 ## Extension coverage
 

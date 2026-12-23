@@ -13,7 +13,7 @@ Run `kicad-cli sch export svg --output ${SCRATCH}/359-hjpy0a34/out/ hello.kicad_
 <details>
 <summary>Earlier instructions and evidence</summary>
 
-Voce canonica `KiCad Schematic`, tipo `data`, language_id `622447435`.
+Canonical entry `KiCad Schematic`, type `data`, language_id `622447435`.
 
 Describe a KiCad schema without circuits with a visible text object containing greeting.
 
@@ -41,8 +41,8 @@ Remaining requirements:
 
 - Native KiCad schematic loader/exporter is not available.
 
-Log reale: [native.json](verification/native.json), con comandi, versioni, exit code,
-stdout/stderr and SHA-256 of artifacts. `path_normalization` describes the sun
+Actual log: [native.json](verification/native.json), with commands, versions, exit codes,
+stdout/stderr and SHA-256 of artifacts. `path_normalization` describes the
 local path substitutions; `<corpus>` identifies the final sources verified
 first in staging. Tool availability checks alone do not establish parsing or execution.
 Dependencies and build outputs stay in the working directory.

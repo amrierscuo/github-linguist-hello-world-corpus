@@ -1,6 +1,6 @@
 # #263 Golo
 
-Voce canonica `Golo`, tipo `programming`, language_id `133`.
+Canonical entry `Golo`, type `programming`, language_id `133`.
 
 Fill in and execute a Golo module with main, local binding and concatenation.
 
@@ -28,8 +28,8 @@ Remaining requirements:
 
 No residual requirement for the stated scope.
 
-Log reale: [native.json](verification/native.json), con comandi, versioni, exit code,
-stdout/stderr and SHA-256 of artifacts. `path_normalization` describes the sun
+Actual log: [native.json](verification/native.json), with commands, versions, exit codes,
+stdout/stderr and SHA-256 of artifacts. `path_normalization` describes the
 local path substitutions; `<corpus>` identifies the final sources verified
 first in staging. Tool availability checks alone do not establish parsing or execution.
 Dependencies and build outputs stay in the working directory.

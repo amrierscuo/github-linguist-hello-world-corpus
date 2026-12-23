@@ -1,6 +1,6 @@
 # 0337: JavaScript: `.gs`
 
-Ruolo: Google Apps Script, routine esplicita hello e Logger.log.
+Role: Google Apps Script, explicit hello routine and Logger.log.
 
 Origin: Original source written for the specific role of the variant, using the mentioned documentation.
 

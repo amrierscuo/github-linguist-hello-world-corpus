@@ -10,7 +10,7 @@ The greeting string is designed in pixels, not in a comment. Pillow decoded the 
 
 ## Toolchain and reproduction
 
-Pillow12.3.0 decoder XPM originale
+Pillow12.3.0 original XPM decoder
 
 Commands from the example folder; use tools installed in PATH and a temporary copy for build/output. The test dependencies are isolated in work.
 

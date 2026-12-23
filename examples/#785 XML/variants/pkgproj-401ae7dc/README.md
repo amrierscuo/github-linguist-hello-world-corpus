@@ -1,10 +1,10 @@
 # 0785: XML: `.pkgproj`
 
-Fixtures of the XML language for suffix .pkgproj associated with macOS Packages project. The payload is a well formed original XML; NON represents the proprietary scheme or an export that can be imported from that application.
+Fixtures of the XML language for suffix .pkgproj associated with macOS Packages project. The payload is a well-formed original XML; it does NOT represent the proprietary scheme or an export that can be imported from that application.
 
 Provenience: original example written for the role of this suffix.
 
-Artefatto principale: `hello.pkgproj`.
+Main artifact: `hello.pkgproj`.
 
 Control provided, from the folder of the variant:
 

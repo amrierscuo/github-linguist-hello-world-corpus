@@ -8,7 +8,7 @@ Datum Racket serializable: hash that keeps greeting.
 
 Provenience: original example written for the role of this suffix.
 
-Artefatto principale: `hello.rktd`.
+Main artifact: `hello.rktd`.
 
 Control provided, from the folder of the variant:
 

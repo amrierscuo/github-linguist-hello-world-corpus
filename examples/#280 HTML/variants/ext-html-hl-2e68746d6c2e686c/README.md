@@ -2,7 +2,7 @@
 
 Role: Page in subset HTML common; .html.hl remains HTML/Hoplon format, not source ClojureScript .cljs.hl.
 
-Tipo variante: **alias**. Copia byte-identica di examples/#280 HTML/hello.html
+Variant type: **alias**. Byte-identical copy of examples/#280 HTML/hello.html
 
 Byte-identical copy of the stated model: byte equality is not equivalent to a new toolchain test on the new suffix.
 
@@ -20,7 +20,7 @@ Expected result: Zero errors parser; heading Hello, World!; PASS.
 
 ## Status
 
-Artefatto: **created**.
+Artifact: **created**.
 syntax: **not verified**. behavior: **not verified**.
 No positive flag is inherited from the main sample or another suffix.
 Checking only the bytes or metadata does not establish parsing or execution.

@@ -27,7 +27,7 @@ syntax and behavior verified.
 The stdlib parser is real and strict=True; the interpolation is disabled because it does not serve the file. verify.py also controls the name of the section.
 
 Actual verification of 2026-10-08T12:29:57.264907+00:00 on Windows x64: [log](verification/result.json).
-The log retains SHA-256 of sorgenti/checker, versioni/comandi real, exit codes, stdout/stderr and test limits.
+The log keeps the SHA-256 of sources and checker, the actual versions and commands, exit codes, stdout/stderr and test limits.
 
 ## Primary sources
 

@@ -4,7 +4,7 @@ Red/System program with FFI Linux libc, distinct from the Red standard library.
 
 Provenience: original example written for the role of this suffix.
 
-Artefatto principale: `hello.reds`.
+Main artifact: `hello.reds`.
 
 Control provided, from the folder of the variant:
 

@@ -19,13 +19,13 @@ Canonical entry and order from reference/languages.yml. The source and fixtures 
 
 ## Goal
 
-Precompilare Pro*C e stampare la variabile host greeting=Hello, World!.
+Precompile Pro*C and print the host variable greeting=Hello, World!.
 
 EXEC SQL BEGIN/END DECLARE SECTION gives greeting to a Pro*C host variable. The program does not require a query or an Oracle connection for greeting; the precompiler remains necessary to control the directives.
 
 ## Toolchain and reproduction
 
-Oracle Pro*C/C++ precompiler e compiler C; versioni da registrare
+Oracle Pro*C/C++ precompiler and C compiler; versions to be recorded
 
 Commands from the example folder; use tools installed in PATH and a temporary copy for build/output. The test dependencies are isolated in work.
 
@@ -39,7 +39,7 @@ proc iname=hello.pc; cc hello.c -o hello
 
 ## Expected result and status
 
-Hello, World! seguito da newline; exit0.
+Hello, World! followed by a newline; exit0.
 
 Artifact created: yes. syntax verified: no. behavior verified: no.
 

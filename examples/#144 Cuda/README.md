@@ -21,7 +21,7 @@ The greeting comes from the __global__ kernel, launched with << 1, 1 >>>> cudaGe
 
 ## Toolchain and reproduction
 
-NVIDIA CUDA Toolkit/nvcc e GPU CUDA compatibile; versioni effettive da registrare
+NVIDIA CUDA Toolkit/nvcc and a compatible CUDA GPU; actual versions to be recorded
 
 Commands in the example folder with the toolchain available in PATH. Use a temporary copy: databases, objects, audio and other test outputs do not belong to the corpus.
 

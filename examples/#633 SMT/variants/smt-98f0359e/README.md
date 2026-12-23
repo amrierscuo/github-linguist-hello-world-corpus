@@ -4,7 +4,7 @@ Textual variation of the same format, with canon suffix .smt.
 
 Origin: copy of the original `examples/#633 SMT/hello.smt2` file.
 
-Artefatto principale: `hello.smt`.
+Main artifact: `hello.smt`.
 
 Control provided, from the folder of the variant:
 
@@ -12,7 +12,7 @@ Control provided, from the folder of the variant:
 z3 -smt2 hello.smt
 ```
 
-Expected result: sat e (greeting "Hello, World!" )..
+Expected result: sat and (greeting "Hello, World!" )..
 
 Status: created; syntax and behavior not verified.
 

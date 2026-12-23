@@ -4,7 +4,7 @@ SRDF semantic robot fixtures for a local link; companion URDF keeps greeting in 
 
 Provenience: original example written for the role of this suffix.
 
-Artefatto principale: `hello.srdf`.
+Main artifact: `hello.srdf`.
 
 Control provided, from the folder of the variant:
 

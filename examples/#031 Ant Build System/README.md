@@ -13,12 +13,12 @@ The first command reads the project to Ant and confirms the default target. The 
 
 Toolchain: **Apache Ant 1.10.18; Microsoft OpenJDK 21.0.12.1; Windows x64**.
 
-Status: **Sintassi e semantica verificate.**
+Status: **Syntax and semantics verified.**
 
-Evidence: [log dei comandi e SHA-256 dei sorgenti](verification/toolchain.json). The log keeps exit code, stdout and stderr; the machine paths are normalized.
+Evidence: [log of commands and SHA-256 of the sources](verification/toolchain.json). The log keeps exit code, stdout and stderr; the machine paths are normalized.
 
 Primary sources:
 
-- [Documentazione / sorgente ufficiale 1](https://ant.apache.org/manual/Tasks/echo.html)
-- [Documentazione / sorgente ufficiale 2](https://ant.apache.org/manual/running.html)
-- [Documentazione / sorgente ufficiale 3](https://downloads.apache.org/ant/binaries/apache-ant-1.10.18-bin.zip.sha512)
+- [Official documentation / source 1](https://ant.apache.org/manual/Tasks/echo.html)
+- [Official documentation / source 2](https://ant.apache.org/manual/running.html)
+- [Official documentation / source 3](https://downloads.apache.org/ant/binaries/apache-ant-1.10.18-bin.zip.sha512)

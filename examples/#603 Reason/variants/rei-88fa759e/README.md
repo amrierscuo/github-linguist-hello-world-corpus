@@ -1,10 +1,10 @@
 # 0603: Reason: `.rei`
 
-Interfaccia Reason corrispondente al modulo Hello.
+Reason interface matching the Hello module.
 
 Provenience: original example written for the role of this suffix.
 
-Artefatto principale: `Hello.rei`.
+Main artifact: `Hello.rei`.
 
 Control provided, from the folder of the variant:
 

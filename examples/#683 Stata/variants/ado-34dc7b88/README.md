@@ -4,7 +4,7 @@ Stata ado program by corpusgreeting command.
 
 Provenience: original example written for the role of this suffix.
 
-Artefatto principale: `hello.ado`.
+Main artifact: `hello.ado`.
 
 Control provided, from the folder of the variant:
 

@@ -15,7 +15,7 @@ Represent a Hello, World! message in a log IRC WeeChat.
 
 ## Toolchain
 
-WeeChat logger/backlog; versione da registrare
+WeeChat logger/backlog; version to be recorded
 
 ## Commands and procedure
 

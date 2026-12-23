@@ -4,7 +4,7 @@ Textual variation of the same format, with canon suffix .ss.
 
 Origin: copy of the original `examples/#652 Scheme/hello.scm` file.
 
-Artefatto principale: `hello.ss`.
+Main artifact: `hello.ss`.
 
 Control provided, from the folder of the variant:
 

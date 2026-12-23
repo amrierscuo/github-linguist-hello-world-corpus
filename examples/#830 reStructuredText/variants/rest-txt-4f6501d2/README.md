@@ -8,7 +8,7 @@ Textual variation of the same format, with canon suffix .rest.txt.
 
 Origin: copy of the original `examples/#830 reStructuredText/hello.rst` file.
 
-Artefatto principale: `hello.rest.txt`.
+Main artifact: `hello.rest.txt`.
 
 Control provided, from the folder of the variant:
 

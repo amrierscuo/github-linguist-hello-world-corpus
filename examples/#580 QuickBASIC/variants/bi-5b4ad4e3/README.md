@@ -1,10 +1,10 @@
 # 0580: QuickBASIC: `.bi`
 
-Header QuickBASIC con dichiarazione e costante condivisa.
+QuickBASIC header with a declaration and a shared constant.
 
 Provenience: original example written for the role of this suffix.
 
-Artefatto principale: `hello.bi`.
+Main artifact: `hello.bi`.
 
 Control provided, from the folder of the variant:
 

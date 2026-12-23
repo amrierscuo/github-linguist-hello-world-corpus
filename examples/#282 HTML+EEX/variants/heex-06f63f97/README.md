@@ -1,10 +1,10 @@
 # 0282: HTML+EEX: `.heex`
 
-Ruolo: Template HTML-aware HEEx; usa assigns di Phoenix anziché variabili EEx locali.
+Role: HTML-aware HEEx template; uses Phoenix assigns instead of local EEx variables.
 
 Origin: Original source written for the specific role of the variant, using the mentioned documentation.
 
-Required toolchain: Elixir1.14.0, Erlang/OTP25 e ERTS13.2.2.5, pacchetti Ubuntu. The exact toolchain version for this variant was not verified in this batch.
+Required toolchain: Elixir1.14.0, Erlang/OTP25 and ERTS13.2.2.5, Ubuntu packages. The exact toolchain version for this variant was not verified in this batch.
 
 Proposed verification procedure, not performed, by the directory of the variant:
 

@@ -1,6 +1,6 @@
 # #683 Stata
 
-Voce canonica `Stata`, tipo `programming`, language_id `358`.
+Canonical entry `Stata`, type `programming`, language_id `358`.
 
 Run a Stata do-file with a local macro and `display`.
 

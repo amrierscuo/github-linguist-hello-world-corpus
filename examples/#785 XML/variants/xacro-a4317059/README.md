@@ -1,10 +1,10 @@
 # 0785: XML: `.xacro`
 
-Xacro URDF macro document originale.
+Original Xacro URDF macro document.
 
 Provenience: original example written for the role of this suffix.
 
-Artefatto principale: `hello.xacro`.
+Main artifact: `hello.xacro`.
 
 Control provided, from the folder of the variant:
 

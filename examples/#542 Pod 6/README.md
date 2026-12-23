@@ -1,6 +1,6 @@
 # #542 Pod 6
 
-Voce e ordine canonici di reference/languages.yml. Documento originale.
+Canonical entry and order of reference/languages.yml. Original document.
 
 ## Goal
 

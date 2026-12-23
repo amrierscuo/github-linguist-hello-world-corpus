@@ -36,7 +36,7 @@ Initial state: created; syntax and behavioral verification pending. Toolchain no
 Sources:
 
 - [OpenRA — MiniYaml](https://www.openra.net/book/modding/miniyaml/index.html)
-- [OpenRA — parser originale](https://github.com/OpenRA/OpenRA/blob/bleed/OpenRA.Game/MiniYaml.cs)
+- [OpenRA — original parser](https://github.com/OpenRA/OpenRA/blob/bleed/OpenRA.Game/MiniYaml.cs)
 
 ## Extension coverage
 

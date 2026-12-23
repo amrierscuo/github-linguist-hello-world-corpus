@@ -4,7 +4,7 @@ Windows Script File XML hosting original VBScript.
 
 Provenience: original example written for the role of this suffix.
 
-Artefatto principale: `hello.wsf`.
+Main artifact: `hello.wsf`.
 
 Control provided, from the folder of the variant:
 

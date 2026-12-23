@@ -15,7 +15,7 @@ Mapping 13 byte ASCII Hello, World! with an ImHex pattern.
 
 ## Toolchain
 
-ImHex / PatternLanguage ufficiale; versione da registrare
+Official ImHex / PatternLanguage; version to be recorded
 
 ## Commands and procedure
 

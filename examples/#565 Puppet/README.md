@@ -38,7 +38,7 @@ Syntax and behavioral verification pending.
 
 
 Remaining requirements:
-- Puppet parser/catalog/runtime Ruby non predisposti.
+- Puppet parser/catalog/Ruby runtime not set up.
 
 ## Primary sources
 

@@ -15,7 +15,7 @@ The native motor fills the rule and recognizes the greeting; the negative contro
 
 ## Toolchain and reproduction
 
-YARA/yara-python4.5.4 originali
+Original YARA/yara-python4.5.4
 
 Commands from the example folder; use tools installed in PATH and a temporary copy for build/output. The test dependencies are isolated in work.
 

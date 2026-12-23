@@ -21,7 +21,7 @@ The actor Main receives Env, creates audiences and writes with env.out.print.
 
 ## Toolchain and reproduction
 
-ponyc originale; versione da registrare
+Original ponyc; version to be recorded
 
 Commands from the example folder; use tools installed in PATH and a temporary copy for build/output. The test dependencies are isolated in work.
 
@@ -35,7 +35,7 @@ ponyc .
 
 ## Expected result and status
 
-Hello, World! seguito da newline; exit0.
+Hello, World! followed by a newline; exit0.
 
 Artifact created: yes. syntax verified: no. behavior verified: no.
 
