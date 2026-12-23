@@ -57,7 +57,8 @@
         "notes": "Reopened as pending on 2026-12-18 by the toolchain audit. Corpus policy counts only a language's official or reference toolchain as verification. The OneScript 2.2.0 run stays in the evidence log as reference but is not counted. The 1C:Enterprise 8 platform remains untested.",
         "verified_artifact_sha256": {
           "examples/#001 1C Enterprise/hello.os": "f3053f60f7efff41871593a995c39b6eff624af2df2a1858c071b90aff39dc5e"
-        }
+        },
+        "obstacle": "The free training version is offered through a login or registration form"
       }
     },
     {
@@ -219,7 +220,8 @@
         "notes": "Reopened as pending on 2026-12-18 by the toolchain audit. Corpus policy counts only a language's official or reference toolchain as verification. The the abaplint runtime 2.14.33 run stays in the evidence log as reference but is not counted. The SAP ABAP Platform remains untested.",
         "verified_artifact_sha256": {
           "examples/#004 ABAP/zhello_world.prog.abap": "6756f9863485fa7bfcce375a89fc4371742cf42aca08dcf5128a804cc3f27554"
-        }
+        },
+        "obstacle": "SAP withdrew the downloadable ABAP Platform trial; no SAP system is available"
       }
     },
     {
@@ -274,7 +276,8 @@
         "notes": "Reopened as pending on 2026-12-18 by the toolchain audit. Corpus policy counts only a language's official or reference toolchain as verification. The the abaplint transpiler 2.14.34 with SQLite run stays in the evidence log as reference but is not counted. The SAP ABAP Platform remains untested.",
         "verified_artifact_sha256": {
           "examples/#005 ABAP CDS/zi_hello_world.ddls.asddls": "f5b00f836607d70badcaf1a90590839aedacc9bd88725c082696fd4a8134fe37"
-        }
+        },
+        "obstacle": "SAP withdrew the downloadable ABAP Platform trial; no SAP system is available"
       }
     },
     {
@@ -1624,7 +1627,8 @@
           "examples/#028 Altium Designer/Hello.PrjPCB": "985e3c0a679fcac78d2fb13f77e6ede7a53e4eb08e20fa069ef4f0fe0eff0eff",
           "examples/#028 Altium Designer/Hello.SchDoc": "fa2ebf0455214ea1a9fdc73fe296f39a89368516fe81dcef3a6e2e6191de5dad",
           "examples/#028 Altium Designer/verify.mjs": "932ca09bd52c15846ce4fa705d91b3c1df3b11dbb896f4d0cf63efb728361aff"
-        }
+        },
+        "obstacle": "Commercial; the 30-day trial has not been requested"
       }
     },
     {
@@ -4398,7 +4402,8 @@
         "verified_artifact_sha256": {
           "examples/#078 BrighterScript/bsconfig.json": "7208ca35710fd8fe489a6890573599e7355391200d63cf8ccea2f63b69d112b1",
           "examples/#078 BrighterScript/source/main.bs": "d612e73e45a83c5ae1b2bc7b04032e62d0a7b046fdf030107eb6ebf8afba3efb"
-        }
+        },
+        "obstacle": "No Roku device is available"
       }
     },
     {
@@ -4450,7 +4455,8 @@
         "notes": "Reopened as pending on 2026-12-18 by the toolchain audit. Corpus policy counts only a language's official or reference toolchain as verification. The the brs 0.45.0 community interpreter run stays in the evidence log as reference but is not counted. A Roku device remains untested.",
         "verified_artifact_sha256": {
           "examples/#079 Brightscript/hello.brs": "3e6b2cad760cfb32176e4f8e46e0a53708e682c6e3b59547c65d50ece06b512c"
-        }
+        },
+        "obstacle": "No Roku device is available; Roku's own analysis tool did not detect syntax errors"
       }
     },
     {
@@ -10280,7 +10286,7 @@
         "ace_mode": "csharp"
       },
       "example": {
-        "semantic_goal": "Definire una classe EQ Greeting con metodo statico value che restituisce Hello, World!.",
+        "semantic_goal": "Define an EQ Greeting class with a static value method that returns Hello, World!.",
         "validation_mode": "jkop_eq_compile_and_host_method_call",
         "toolchain": "The Jkop project's EQ compiler, eqc from the Eqela EDK (official toolchain, not yet run)",
         "files": [
@@ -10288,8 +10294,8 @@
           "examples/#179 EQ/README.md"
         ],
         "build_command": null,
-        "run_or_check_command": "Integrare Greeting.eq in un progetto Jkop EQ e chiamare Greeting.value() nel suo harness; comando del compilatore da identificare",
-        "expected_result": "Metodo value restituisce esattamente Hello, World!.",
+        "run_or_check_command": "Add Greeting.eq to a Jkop EQ project, compile it with eqc from the Eqela EDK and call Greeting.value() from a small harness; the exact compiler command is not known",
+        "expected_result": "The value method returns exactly Hello, World!.",
         "sources": [
           "https://github.com/github-linguist/linguist/blob/main/samples/EQ/String.eq",
           "https://github.com/github-linguist/linguist/blob/main/samples/EQ/SEButtonEntity.eq"
@@ -10306,9 +10312,10 @@
         "verification_timestamp_utc": null,
         "verification_log": null,
         "blockers": [
-          "Compilatore/runtime EQ del progetto Jkop non individuato; nessuna verifica sintattica o chiamata di metodo."
+          "eqc, the EQ compiler from the Eqela EDK, is no longer distributed; no syntax check or method call was made."
         ],
-        "notes": "Identificazione basata sui campioni canonici Linguist: header Jkop/Job and Esther Technologies, public class e metodi public static con return(...). La sintassi somiglia a C#, ma non viene trattata come C# e non si inventa un entrypoint console. Il frammento è originale e la toolchain EQ resta da identificare prima di qualsiasi flag di verifica."
+        "notes": "Identification is based on Linguist's own samples: a Jkop/Job and Esther Technologies header, a public class and public static methods with return(...). The syntax resembles C#, but it is not treated as C# and no console entry point is invented. The fragment is original.",
+        "obstacle": "The Eqela EDK is no longer distributed ([details](#help-wanted-routes-for-five-entries))"
       }
     },
     {
@@ -13518,7 +13525,8 @@
         "notes": "Reopened as pending on 2026-12-18 by the second pass of the toolchain audit. Corpus policy counts only a language's official or reference toolchain as verification. The xensik GSC Tool 1.5.1.359 run stays in the evidence log as reference but is not counted. the Call of Duty engine's own GSC compiler and runtime remains untested.",
         "verified_artifact_sha256": {
           "examples/#233 GSC/hello.gsc": "5e9ac8a3cb1ea7b641fb0c97db83a8b3e931053546c93a702c7d1eed72aff3e2"
-        }
+        },
+        "obstacle": "No route with suitable license terms was found ([details](#routes-checked-without-an-account-two-more-entries))"
       }
     },
     {
@@ -13734,7 +13742,8 @@
         "notes": "Reopened as pending on 2026-12-18 by the toolchain audit. Corpus policy counts only a language's official or reference toolchain as verification. The Aubit4GL run stays in the evidence log as reference but is not counted. Four Js Genero remains untested.",
         "verified_artifact_sha256": {
           "examples/#237 Genero 4gl/hello.4gl": "88ad75cb81963c3544ded420c4b2caedbc64c1714683d2b6d4099c8142640d75"
-        }
+        },
+        "obstacle": "Commercial; the 30-day evaluation license needs a registration form"
       }
     },
     {
@@ -13788,7 +13797,8 @@
         "notes": "Reopened as pending on 2026-12-18 by the toolchain audit. Corpus policy counts only a language's official or reference toolchain as verification. The Aubit4GL fcompile run stays in the evidence log as reference but is not counted. Four Js Genero remains untested.",
         "verified_artifact_sha256": {
           "examples/#238 Genero per/hello.per": "0544d711b137130ad08b95879ce6b0ca477f472251c605e568ef1933d4caed89"
-        }
+        },
+        "obstacle": "Commercial; the 30-day evaluation license needs a registration form"
       }
     },
     {
@@ -14660,7 +14670,7 @@
         "ace_mode": "tcl"
       },
       "example": {
-        "semantic_goal": "Caricare PWI_Glyph 2 in Pointwise e scrivere Hello, World! nella finestra messaggi.",
+        "semantic_goal": "Load PWI_Glyph 2 in Pointwise and write Hello, World! in the Messages window.",
         "validation_mode": "pointwise_native_glyph_package_and_puts",
         "toolchain": "Cadence Fidelity Pointwise with PWI_Glyph 2 (official toolchain, not yet run)",
         "files": [
@@ -14668,8 +14678,8 @@
           "examples/#253 Glyph/hello.glf"
         ],
         "build_command": null,
-        "run_or_check_command": "Aprire hello.glf tramite Script > Execute in Pointwise; oppure usare il tclsh fornito da Pointwise per hello.glf",
-        "expected_result": "Package PWI_Glyph caricato; puts scrive il saluto più newline.",
+        "run_or_check_command": "Open hello.glf with Script > Execute in Pointwise, or run hello.glf with the tclsh supplied with Pointwise",
+        "expected_result": "The PWI_Glyph package loads; puts writes the greeting and a newline.",
         "sources": [
           "https://pointwise.github.io/",
           "https://www.cadence.com/doc/user-manual/getting-started/command-line-options.html",
@@ -14687,9 +14697,10 @@
         "verification_timestamp_utc": null,
         "verification_log": null,
         "blockers": [
-          "Cadence Pointwise/PWI_Glyph 2 runtime non disponibile; package load e puts non eseguiti."
+          "Cadence Fidelity Pointwise with PWI_Glyph 2 not run: the academic Cadence OnCloud subscription starts no application."
         ],
-        "notes": "Identificazione originale: Glyph è l’interfaccia Tcl del mesher Pointwise, come documentato dal vendor. package require PWI_Glyph 2 impedisce di confondere un tclsh generico con il runtime Glyph. Non viene contattato un server o consumata una licenza."
+        "notes": "Glyph is the Tcl interface of the Pointwise mesher, as documented by the vendor. package require PWI_Glyph 2 keeps a generic tclsh from being mistaken for the Glyph runtime. No server was contacted and no license was used.",
+        "obstacle": "The academic Cadence subscription starts no application ([details](#help-wanted-routes-for-five-entries))"
       }
     },
     {
@@ -17501,7 +17512,8 @@
         "notes": "Syntax verified on 2026-12-22 with NV5's IDL extension for VS Code 7.0.0 (parser). The parser found the procedure hello and no syntax error. Its one notice, NO_COMPILE_OPT, says that a compile_opt statement is missing; the parser's own text calls the statement \"not required\" and the extension lists the code among those that do not stop IDL from compiling. Copies without END and with an extra parenthesis were both reported as NOT_CLOSED. This is the parser NV5 ships in its editor extension, not the IDL compiler. The program was not run. The GDL 1.0.4 (GNU Data Language) run stays as reference and is not counted.",
         "verified_artifact_sha256": {
           "examples/#301 IDL/hello.pro": "a7da4b5c82f4291a8f14c4e35982bcfc98b4ab524a8ea87b3933a569711c773e"
-        }
+        },
+        "obstacle": "Commercial; no license is available to run the program"
       }
     },
     {
@@ -18687,7 +18699,8 @@
         "notes": "Reopened as pending on 2026-12-18 by the toolchain audit. Corpus policy counts only a language's official or reference toolchain as verification. The WurstScript 2.1.0 with an emulated debug callback run stays in the evidence log as reference but is not counted. Warcraft III remains untested.",
         "verified_artifact_sha256": {
           "examples/#321 JASS/hello.j": "27d38a337cf4f5e7cab1a12a9e33e8b2e85c8ceef20a937463c413d1618e2c9c"
-        }
+        },
+        "obstacle": "No copy of the game is available for this check"
       }
     },
     {
@@ -19404,7 +19417,8 @@
         "notes": "Reopened as pending on 2026-12-17. Corpus policy counts only a language's official or reference toolchain as verification. Jacket 0.46.1 (independent, unofficial) accepted the unchanged sample, ran it in its interpreter and built a native Windows executable that printed Hello, World!; that record stays in the evidence log but is not counted. Compatibility with Thekla's official compiler remains untested.",
         "verified_artifact_sha256": {
           "examples/#330 Jai/hello.jai": "6cb94314acaebba406846ca0442f613b9909a0d98a1a6285949efeb6937819cd"
-        }
+        },
+        "obstacle": "Invitation-only closed beta ([details](#help-wanted-routes-for-five-entries))"
       }
     },
     {
@@ -23370,7 +23384,8 @@
         "notes": "Reopened as pending on 2026-12-18 by the toolchain audit. Corpus policy counts only a language's official or reference toolchain as verification. The lkml 1.3.7 with SQLite run stays in the evidence log as reference but is not counted. Looker remains untested.",
         "verified_artifact_sha256": {
           "examples/#399 LookML/hello.view.lkml": "59870c7955ce0f2e9462e464fc8a32eeeadca43bd96782da82e1b38ce43d262e"
-        }
+        },
+        "obstacle": "Needs a Looker instance on Google Cloud, free only as a trial"
       }
     },
     {
@@ -25187,7 +25202,8 @@
         "verified_artifact_sha256": {
           "examples/#429 Microsoft Developer Studio Project/hello.dsp": "38bb7f4ee5cfe384a153bba647580a7880502ac1776dbc1d49296e90f02fc07a",
           "examples/#429 Microsoft Developer Studio Project/hello.c": "ed022c4313ef7444150bc047da163dd09eb5ae942093b1e6c97e1cf32dfbad7a"
-        }
+        },
+        "obstacle": "Withdrawn by Microsoft; no official download"
       }
     },
     {
@@ -27200,7 +27216,8 @@
         "notes": "The official AMX NetLinx compiler 2.5.2.300 (NetLinx Studio 3.5.960) compiled hello.axs with 0 errors and 0 warnings; a misspelled copy was rejected. PROGRAM_NAME and DEFINE_START define the program; SEND_STRING 0 sends the greeting to the diagnostic device.",
         "verified_artifact_sha256": {
           "examples/#465 NetLinx/hello.axs": "15301c39d67ffd79dc4f98490e07b56a710e75ee5ee63d842a4ce6c8a01dd08a"
-        }
+        },
+        "obstacle": "No controller is available ([details](#help-wanted-routes-for-five-entries))"
       }
     },
     {
@@ -29356,7 +29373,8 @@
         "notes": "Syntax verified on 2026-12-22 with Progress's CABL proparse 3.11.1. The parser accepted the unchanged file (11 tokens). It rejected a copy with the statement cut short and a copy with MESSAGE misspelled. This is the parser Progress publishes for its code analysis plugin, not the OpenEdge compiler. The program was not run. The Golden Code FWD 4.0.0 converter run stays as reference and is not counted.",
         "verified_artifact_sha256": {
           "examples/#503 OpenEdge ABL/hello.p": "901b755eec17ef02efe6b19935c80ae6f9f56026237aeb179c53fb3f6ea1093d"
-        }
+        },
+        "obstacle": "Commercial; the free classroom edition needs a Progress account"
       }
     },
     {
@@ -30683,7 +30701,8 @@
         "notes": "Reopened as pending on 2026-12-18 by the toolchain audit. Corpus policy counts only a language's official or reference toolchain as verification. The Caprica 0.3.0 run stays in the evidence log as reference but is not counted. The Papyrus compiler of Bethesda's Creation Kit remains untested.",
         "verified_artifact_sha256": {
           "examples/#525 Papyrus/CorpusGreeting.psc": "51b67909fee4edc05c14d85de8c8944073c62dbadb3474c32e16103056a4ee12"
-        }
+        },
+        "obstacle": "No copy of a Bethesda game with its Creation Kit is available for this check"
       }
     },
     {
@@ -33821,7 +33840,8 @@
         "verified_artifact_sha256": {
           "examples/#579 Quartus Simulation IP/hello.sip": "e1fa770a71a9f0264a111575fa10e6634613811421a4f3136dc289cfcde5be7f",
           "examples/#579 Quartus Simulation IP/hello_tb.v": "187e7bc57926bf4fd6b0b4d45e246c0b02ef386b838949afb7ee69dd8c6b8955"
-        }
+        },
+        "obstacle": "The download requires an Altera login; no official tool was confirmed to read a `.sip` file on its own"
       }
     },
     {
@@ -33883,7 +33903,8 @@
         "notes": "Reopened as pending on 2026-12-18 by the toolchain audit. Corpus policy counts only a language's official or reference toolchain as verification. The FreeBASIC 1.10.1 in QB mode run stays in the evidence log as reference but is not counted. Microsoft QuickBASIC remains untested.",
         "verified_artifact_sha256": {
           "examples/#580 QuickBASIC/hello.bas": "d3c87d5573d2813187ed9d1de3fb1e20e001f4dc79c845c0f7c24af26789dae7"
-        }
+        },
+        "obstacle": "Withdrawn by Microsoft; no official download"
       }
     },
     {
@@ -40208,7 +40229,8 @@
         "notes": "Reopened as pending on 2026-12-17. Corpus policy counts only a language's official or reference toolchain as verification. OpenStat 0.1.0 (independent, unofficial, experimental; Git commit 1efb719) ran the unchanged main do-file and the .doh companion and reported Hello, World! with exit code 0; that record stays in the evidence log but is not counted. StataCorp Stata remains untested.",
         "verified_artifact_sha256": {
           "examples/#683 Stata/hello.do": "0e70a3f1e00757f9ecc1ceb7469df8778b2d9dd28726624b7b2028eea427fc19"
-        }
+        },
+        "obstacle": "Commercial; an evaluation license needs approval ([details](#help-wanted-routes-for-five-entries))"
       }
     },
     {
@@ -40946,7 +40968,8 @@
         "notes": "Reopened as pending on 2026-12-18 by the toolchain audit. Corpus policy counts only a language's official or reference toolchain as verification. The ti842py run stays in the evidence log as reference but is not counted. TI's calculators or official TI software remains untested.",
         "verified_artifact_sha256": {
           "examples/#696 TI Program/hello.8xp.txt": "089d30f526f98733ae6aaddaac77d099c7746da1e927b4491eb28cb4c75fad17"
-        }
+        },
+        "obstacle": "No calculator is available and the software trial is unavailable ([details](#routes-checked-without-an-account-two-more-entries))"
       }
     },
     {
@@ -44450,7 +44473,8 @@
         "verified_artifact_sha256": {
           "examples/#756 Visual Basic 6.0/hello.bas": "53015c053cd136264fc139ea98886ebb3a353bf339cf18fa5b73c81432633c7f",
           "examples/#756 Visual Basic 6.0/hello.vbp": "bede8288dd5e858f9d829fa687d4278a6ea92aaf3f116949cf7ef594c3e16106"
-        }
+        },
+        "obstacle": "Withdrawn by Microsoft; no official download"
       }
     },
     {
@@ -45517,7 +45541,8 @@
         "notes": "Reopened as pending on 2026-12-18 by the toolchain audit. Corpus policy counts only a language's official or reference toolchain as verification. The a tree-sitter WitcherScript grammar with a probe run stays in the evidence log as reference but is not counted. The Witcher 3 script compiler (game or REDkit) remains untested.",
         "verified_artifact_sha256": {
           "examples/#774 Witcher Script/hello.ws": "0239a5afc875901724b403c428d0fd83883b2206ba8f1d82c5e1d838ddd03594"
-        }
+        },
+        "obstacle": "No copy of the game is available for this check"
       }
     },
     {
@@ -46678,7 +46703,8 @@
         "verified_artifact_sha256": {
           "examples/#787 XPages/Greeting.xsp": "325ae62884e289170bf2983bd7a6b2f02fcfc14b872886efe14d91776e5ee3ab",
           "examples/#787 XPages/Greeting.xsp-config": "71940e0cb569ed0c679caedb12f17eb115c89a07ec10c0274bfc5700993c8d9d"
-        }
+        },
+        "obstacle": "Commercial; no license or Domino server is available"
       }
     },
     {
@@ -49048,7 +49074,8 @@
         "notes": "Reopened as pending on 2026-12-18 by the toolchain audit. Corpus policy counts only a language's official or reference toolchain as verification. The PeachQ run stays in the evidence log as reference but is not counted. KX kdb+ remains untested.",
         "verified_artifact_sha256": {
           "examples/#829 q/hello.q": "e98e3f9f20fa2f8947e2e416c28ae17158dc997e5ab56d92232176a95f69105e"
-        }
+        },
+        "obstacle": "The community license bars disclosing test results without KX's written consent"
       }
     },
     {

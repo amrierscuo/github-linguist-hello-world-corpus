@@ -34,5 +34,11 @@ Personal account details were cropped out or masked.
    ![File Manager also stays blank](5-file-manager-blank.png)
 
 No OnCloud session started, so `hello.glf` could not be run. A request to the Cadence
-University Program has had no reply as of 2026-12-18. Progress is tracked in
+University Program had no reply as of 2026-12-18.
+
+On 2026-12-23 the Cadence support portal refused to open a case: "Premium Support is
+required to create case". University users are told to contact their Cadence university
+representative, so Cadence has been asked who that is. A
+[request to the Pointwise developers](https://github.com/pointwise/GlyphClientPython/issues/5)
+is also open. Progress is tracked in
 [issue 3](https://github.com/amrierscuo/github-linguist-hello-world-corpus/issues/3).

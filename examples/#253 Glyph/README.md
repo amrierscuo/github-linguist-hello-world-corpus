@@ -1,6 +1,6 @@
 # #253 Glyph
 
-Upload PWI_Glyph 2 in Pointwise and write Hello, World! in the Messages window.
+Load PWI_Glyph 2 in Pointwise and write Hello, World! in the Messages window.
 
 ## Toolchain
 
@@ -8,20 +8,20 @@ Cadence Fidelity Pointwise with PWI_Glyph 2; the runtime version and license wil
 
 ## Commands and procedure
 
-Open hello.glf via Script > Execute in Pointwise; or use the tclsh provided by Pointwise for hello.glf
+Open hello.glf with Script > Execute in Pointwise, or run it with the tclsh supplied with Pointwise.
 
 ## Expected result
 
-Package PWI_Glyph loaded; puts writes the newest greeting.
+The PWI_Glyph package loads; `puts` writes the greeting and a newline.
 
 ## Status
 
 Syntax and behavioral verification pending.
 
-Identificazione originale: Glyph è l’interfaccia Tcl del mesher Pointwise, come documentato dal vendor. package require PWI_Glyph 2 impedisce di confondere un tclsh generico con il runtime Glyph. Non viene contattato un server o consumata una licenza.
+Glyph is the Tcl interface of the Pointwise mesher, as documented by the vendor. `package require PWI_Glyph 2` keeps a generic `tclsh` from being mistaken for the Glyph runtime. No server was contacted and no license was used.
 
 Remaining requirements:
-- Cadence Pointwise/PWI_Glyph 2 runtime non disponibile; package load e puts non eseguiti.
+- A working Cadence Fidelity Pointwise with PWI_Glyph 2. An academic Cadence OnCloud subscription is active, but no application starts from it ([screenshots and details](../../docs/evidence/glyph-pointwise/README.md)).
 
 ## Primary sources
 

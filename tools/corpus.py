@@ -94,6 +94,8 @@ def load_and_audit() -> dict:
             require(ordinal == 750 and entry["name"] == "Verse" and
                     tracking["syntax_verified"] and not tracking["semantic_verified"] and not tracking["blockers"],
                     f"Invalid documentary closure: {label}")
+        require(tracking["semantic_verified"] != bool(tracking.get("obstacle")),
+                f"An obstacle is required while behavior is pending, and only then: {label}")
         example = entry["example"]
         if tracking["artifact_created"]:
             require(folder.is_dir(), f"Missing example folder: {label}")
@@ -189,14 +191,14 @@ def pending_section(tracker: dict) -> str:
         "`python tools/corpus.py refresh` rebuilds this table from the tracker, "
         "so a sample leaves it once both checks are recorded.",
         "",
-        "| Entry | Syntax | Behavior | Official toolchain needed |",
-        "| --- | --- | --- | --- |",
+        "| Entry | Syntax | Behavior | Official toolchain needed | Obstacle |",
+        "| --- | --- | --- | --- | --- |",
     ]
     for entry in pending:
         syntax = "Verified" if entry["tracking"]["syntax_verified"] else "Pending"
         link = quote(entry["folder"]) + "/README.md"
         lines.append(f"| #{entry['ordinal']:03d} [{cell(entry['name'])}]({link}) | {syntax} | Pending "
-                     f"| {cell(needed_toolchain(entry))} |")
+                     f"| {cell(needed_toolchain(entry))} | {cell(entry['tracking']['obstacle'])} |")
     return "\n".join(lines)
 
 

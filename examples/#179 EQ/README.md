@@ -1,6 +1,6 @@
 # #179 EQ
 
-Define a EQ Greeting class with static value method that returns Hello, World!.
+Define an EQ Greeting class with static value method that returns Hello, World!.
 
 ## Toolchain
 
@@ -12,7 +12,7 @@ Integrate Greeting.eq into a Jkop EQ project and call Greeting.value () in its h
 
 ## Expected result
 
-Metodo value restituisce esattamente Hello, World!.
+The `value` method returns exactly `Hello, World!`.
 
 ## Status
 
