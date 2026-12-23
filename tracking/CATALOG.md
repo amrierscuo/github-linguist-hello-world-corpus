@@ -157,7 +157,7 @@ This table reports the main sample's status. Variant states are tracked separate
 | #151 | [D](../examples/%23151%20D/README.md) | Yes | Yes | Yes | 2/2 | Evidence recorded |
 | #152 | [D-ObjDump](../examples/%23152%20D-ObjDump/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
 | #153 | [D2](../examples/%23153%20D2/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
-| #154 | [DIGITAL Command Language](../examples/%23154%20DIGITAL%20Command%20Language/README.md) | Yes | Pending | Pending | 1/1 | OpenVMS not run; unofficial the OpenVMX V0.7-15 clone run kept as reference only. |
+| #154 | [DIGITAL Command Language](../examples/%23154%20DIGITAL%20Command%20Language/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
 | #155 | [DM](../examples/%23155%20DM/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
 | #156 | [DNS Zone](../examples/%23156%20DNS%20Zone/README.md) | Yes | Yes | Yes | 2/2 | Evidence recorded |
 | #157 | [DTrace](../examples/%23157%20DTrace/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
@@ -444,7 +444,7 @@ This table reports the main sample's status. Variant states are tracked separate
 | #438 | [Modelica](../examples/%23438%20Modelica/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
 | #439 | [Modula-2](../examples/%23439%20Modula-2/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
 | #440 | [Modula-3](../examples/%23440%20Modula-3/README.md) | Yes | Yes | Yes | 4/4 | Evidence recorded |
-| #441 | [Module Management System](../examples/%23441%20Module%20Management%20System/README.md) | Yes | Pending | Pending | 2/2 | MMS on OpenVMS not run; unofficial OpenVMX with MadGoat MMK run kept as reference only. |
+| #441 | [Module Management System](../examples/%23441%20Module%20Management%20System/README.md) | Yes | Yes | Yes | 2/2 | Evidence recorded |
 | #442 | [Mojo](../examples/%23442%20Mojo/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |
 | #443 | [Monkey](../examples/%23443%20Monkey/README.md) | Yes | Yes | Yes | 2/2 | Evidence recorded |
 | #444 | [Monkey C](../examples/%23444%20Monkey%20C/README.md) | Yes | Yes | Yes | 1/1 | Evidence recorded |

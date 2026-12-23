@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "ordinal": 441,
+  "language": "Module Management System",
+  "timestamp_utc": "2026-12-23T13:29:39Z",
+  "platform": "VSI OpenVMS x86-64 V9.2-3 in QEMU 11.2.0 (WHPX) on Windows 11 x86_64",
+  "scope": "Main sample descrip.mms run unchanged on VSI OpenVMS, in a virtual machine started from the vendor's Community License Package.",
+  "toolchain": "VSI MMS V4.0-5 on VSI OpenVMS x86-64 V9.2-3 Community License Package",
+  "toolchain_detail": {
+    "source": "https://vmssoftware.com/community/community-license/",
+    "distribution": "community_2026.zip, disk image X86_V923-comm-2026",
+    "version_output": [
+      "OpenVMS V9.2-3  on node X86923",
+      "%MMS-I-IDENT, MMS V4.0-5 © 2024 VMS Software, Inc. and Hewlett-Packard Development, LP"
+    ],
+    "virtual_machine": "QEMU 11.2.0 for Windows, WHPX accelerator with hyperv=off, one CPU, 4 GB of memory, serial console",
+    "file_transfer": "The text was typed on the OpenVMS console with CREATE, then CONVERT stored it as a stream_LF file. The SHA-256 computed on OpenVMS equals that of the published file.",
+    "product": "VSI X86VMS MMS V4.0-5, preinstalled in the package"
+  },
+  "cases": [
+    {
+      "extension": ".mms",
+      "folder": ".",
+      "files": [
+        "descrip.mms"
+      ],
+      "sha256": {
+        "descrip.mms": "4451655170d79a5b7d4705ca6f969d0e27892409526cdfe2835bd5157bf43f98"
+      },
+      "commands": [
+        "MMS /DESCRIPTION=descrip.mms HELLO"
+      ],
+      "openvms_status": "%X10000001",
+      "stdout": "\nHello, World!\n",
+      "stdout_utf8_hex": "0a48656c6c6f2c20576f726c64210a",
+      "stderr": "",
+      "controls": {
+        "other text": "\nControl 42\n",
+        "colon removed": "\n\n\tHELLO\n%MMS-W-DRVPARSERR, Parser error: \"syntax error\" in file SYS$SYSDEVICE:[CORPUS]BADSEP.MMS;1, line 1.\n%MMS-F-DRVBADPARSE, Parser detected a fatal syntax error in the description file.\n",
+        "colon removed, status": "%X10EE8274",
+        "target HELLO missing": "%MMS-F-BADTARG, Specified target (HELLO) does not exist in the description file.\n",
+        "target HELLO missing, status": "%X10EE826C"
+      },
+      "expected": "MMS runs the action of target HELLO and prints Hello, World!.",
+      "result": "verified"
+    }
+  ],
+  "syntax_verified": true,
+  "semantic_verified": true,
+  "notes": "MMS prints an empty line before the output of the action. A copy without the colon was rejected as a syntax error, and a copy that defines another target was rejected because HELLO does not exist.",
+  "screenshot": "native_20261223_openvms.png"
+}

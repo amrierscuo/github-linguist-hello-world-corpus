@@ -2,7 +2,28 @@
 
 ## Verification status
 
-Syntax and behavior: **pending**. OpenVMS, the official toolchain, has not run this sample. Since 2026-12-17 the corpus counts only a language's official or reference toolchain as verification. The the OpenVMX V0.7-15 clone run recorded below used an independent, unofficial implementation, so it is kept as reference evidence and is not counted (reopened on 2026-12-18).
+Syntax and behavior: **verified** on December 23, 2026 with DCL on VSI OpenVMS x86-64 V9.2-3.
+
+## Official run on December 23, 2026
+
+VSI OpenVMS ran the unchanged file:
+
+```text
+$ @HELLO.COM
+Hello, World!
+$ SHOW SYMBOL $STATUS
+  $STATUS == "%X00000001"
+```
+
+It ran in a QEMU virtual machine started from the disk image of VSI's Community License Package. The SHA-256 computed on OpenVMS matches the published file.
+
+A copy with other text printed that text. DCL reported copies with a missing closing parenthesis, an undefined symbol and an unknown verb.
+
+Limit: after those warnings DCL went on to `EXIT 1`, so `$STATUS` does not reveal the errors. DCL also accepted a copy with a repeated `+` and an unclosed quote, and printed `0`.
+
+[Commands, output and SHA-256](verification/native_20261223_openvms.json).
+
+![DCL and MMS samples on the OpenVMS console](verification/native_20261223_openvms.png)
 
 ## Reference run on November 22, 2026 (unofficial, not counted)
 
@@ -54,6 +75,6 @@ Verification of the main sample and each variant is recorded separately.
 
 | Extension | File / status |
 | --- | --- |
-| `.com` | [hello.com](hello.com) created; verification pending (unofficial reference run only) |
+| `.com` | [hello.com](hello.com) created; syntax and behavior verified on OpenVMS |
 
 </details>

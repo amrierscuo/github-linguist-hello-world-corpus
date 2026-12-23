@@ -8871,15 +8871,16 @@
       "example": {
         "semantic_goal": "Eseguire una procedura OpenVMS DCL che concatena e scrive Hello, World!.",
         "validation_mode": "native_openvms_command_procedure",
-        "toolchain": "OpenVMS (official toolchain, not yet run); the OpenVMX V0.7-15 clone was run as an unofficial reference only",
+        "toolchain": "DCL on VSI OpenVMS x86-64 V9.2-3 Community License Package",
         "files": [
           "examples/#154 DIGITAL Command Language/README.md",
           "examples/#154 DIGITAL Command Language/hello.com",
-          "examples/#154 DIGITAL Command Language/verification/native_20261122_wave800_main.json"
+          "examples/#154 DIGITAL Command Language/verification/native_20261122_wave800_main.json",
+          "examples/#154 DIGITAL Command Language/verification/native_20261223_openvms.json"
         ],
         "build_command": null,
-        "run_or_check_command": "Check the unchanged sample with OpenVMS and confirm the expected result.",
-        "expected_result": "SYS$OUTPUT contiene Hello, World! e newline; EXIT 1 è lo status di successo OpenVMS.",
+        "run_or_check_command": "@HELLO.COM",
+        "expected_result": "SYS$OUTPUT shows Hello, World! and a newline; EXIT 1 is the OpenVMS success status.",
         "sources": [
           "https://docs.vmssoftware.com/vsi-openvms-dcl-dictionary-a-m/",
           "https://docs.vmssoftware.com/vsi-openvms-dcl-dictionary-n-z/"
@@ -8889,16 +8890,14 @@
         "implementation_status": "created",
         "existence_verified": true,
         "artifact_created": true,
-        "syntax_verified": false,
-        "semantic_verified": false,
-        "verification_status": "blocked",
-        "verification_platform": "Linux-6.6.87.2-microsoft-standard-WSL2-x86_64-with-glibc2.39",
-        "verification_timestamp_utc": "2026-11-22T17:16:50.126471+00:00",
-        "verification_log": "examples/#154 DIGITAL Command Language/verification/native_20261122_wave800_main.json",
-        "blockers": [
-          "OpenVMS not run. The recorded the OpenVMX V0.7-15 clone run used an independent, unofficial implementation and is kept as reference evidence only."
-        ],
-        "notes": "Reopened as pending on 2026-12-18 by the toolchain audit. Corpus policy counts only a language's official or reference toolchain as verification. The the OpenVMX V0.7-15 clone run stays in the evidence log as reference but is not counted. OpenVMS remains untested.",
+        "syntax_verified": true,
+        "semantic_verified": true,
+        "verification_status": "verified",
+        "verification_platform": "VSI OpenVMS x86-64 V9.2-3 in QEMU 11.2.0 (WHPX) on Windows 11 x86_64",
+        "verification_timestamp_utc": "2026-12-23T13:29:39Z",
+        "verification_log": "examples/#154 DIGITAL Command Language/verification/native_20261223_openvms.json",
+        "blockers": [],
+        "notes": "Verified on 2026-12-23 with DCL on VSI OpenVMS x86-64 V9.2-3 Community License Package: the unchanged hello.com printed Hello, World! and returned an OpenVMS success status. A copy with a missing closing parenthesis, one with an undefined symbol and one with an unknown verb were reported with DCL warnings. DCL then went on to EXIT 1, so $STATUS stays a success value for those copies. DCL also accepted a copy with a repeated + and an unclosed quote: it evaluated the line as a number and printed 0. The OpenVMX V0.7-15 clone run (2026-11-22) stays as reference.",
         "verified_artifact_sha256": {
           "examples/#154 DIGITAL Command Language/hello.com": "bda24ec6acbf86603985fd87a9f573d6aec81e151af20997828dbd3d951093e6"
         }
@@ -25847,18 +25846,19 @@
       "example": {
         "semantic_goal": "Invocare WRITE SYS$OUTPUT da un target del Module Management System OpenVMS.",
         "validation_mode": "native_openvms_mms_target",
-        "toolchain": "MMS on OpenVMS (official toolchain, not yet run); OpenVMX with MadGoat MMK was run as an unofficial reference only",
+        "toolchain": "VSI MMS V4.0-5 on VSI OpenVMS x86-64 V9.2-3 Community License Package",
         "files": [
           "examples/#441 Module Management System/descrip.mms",
           "examples/#441 Module Management System/README.md",
           "examples/#441 Module Management System/verification/native.json",
           "examples/#441 Module Management System/variants/mmk-3528f1de/hello.mmk",
           "examples/#441 Module Management System/variants/mmk-3528f1de/README.md",
-          "examples/#441 Module Management System/verification/native_20261122_wave800_main.json"
+          "examples/#441 Module Management System/verification/native_20261122_wave800_main.json",
+          "examples/#441 Module Management System/verification/native_20261223_openvms.json"
         ],
         "build_command": null,
-        "run_or_check_command": "Check the unchanged sample with MMS on OpenVMS and confirm the expected result.",
-        "expected_result": "Hello, World!",
+        "run_or_check_command": "MMS /DESCRIPTION=descrip.mms HELLO",
+        "expected_result": "MMS runs the action of target HELLO and prints Hello, World!.",
         "sources": [
           "https://docs.vmssoftware.com/docs/vsi-decset-for-openvms-guide-to-the-module-management-system.pdf"
         ]
@@ -25867,16 +25867,14 @@
         "implementation_status": "created",
         "existence_verified": true,
         "artifact_created": true,
-        "syntax_verified": false,
-        "semantic_verified": false,
-        "verification_status": "blocked",
-        "verification_platform": "Linux-6.6.87.2-microsoft-standard-WSL2-x86_64-with-glibc2.39",
-        "verification_timestamp_utc": "2026-11-22T20:47:15.726379+00:00",
-        "verification_log": "examples/#441 Module Management System/verification/native_20261122_wave800_main.json",
-        "blockers": [
-          "MMS on OpenVMS not run. The recorded OpenVMX with MadGoat MMK run used an independent, unofficial implementation and is kept as reference evidence only."
-        ],
-        "notes": "Reopened as pending on 2026-12-18 by the toolchain audit. Corpus policy counts only a language's official or reference toolchain as verification. The OpenVMX with MadGoat MMK run stays in the evidence log as reference but is not counted. MMS on OpenVMS remains untested.",
+        "syntax_verified": true,
+        "semantic_verified": true,
+        "verification_status": "verified",
+        "verification_platform": "VSI OpenVMS x86-64 V9.2-3 in QEMU 11.2.0 (WHPX) on Windows 11 x86_64",
+        "verification_timestamp_utc": "2026-12-23T13:29:39Z",
+        "verification_log": "examples/#441 Module Management System/verification/native_20261223_openvms.json",
+        "blockers": [],
+        "notes": "Verified on 2026-12-23 with VSI MMS V4.0-5 on VSI OpenVMS x86-64 V9.2-3 Community License Package: the unchanged descrip.mms printed Hello, World! and returned an OpenVMS success status. MMS prints an empty line before the output of the action. A copy without the colon was rejected as a syntax error, and a copy that defines another target was rejected because HELLO does not exist. The OpenVMX with MadGoat MMK run (2026-11-22) stays as reference.",
         "verified_artifact_sha256": {
           "examples/#441 Module Management System/descrip.mms": "4451655170d79a5b7d4705ca6f969d0e27892409526cdfe2835bd5157bf43f98"
         }

@@ -2,7 +2,29 @@
 
 ## Verification status
 
-Syntax and behavior: **pending**. MMS on OpenVMS, the official toolchain, has not run this sample. Since 2026-12-17 the corpus counts only a language's official or reference toolchain as verification. The OpenVMX with MadGoat MMK run recorded below used an independent, unofficial implementation, so it is kept as reference evidence and is not counted (reopened on 2026-12-18).
+Syntax and behavior: **verified** on December 23, 2026 with VSI MMS V4.0-5 on OpenVMS x86-64 V9.2-3.
+
+## Official run on December 23, 2026
+
+VSI MMS ran the target of the unchanged file:
+
+```text
+$ MMS /DESCRIPTION=descrip.mms HELLO
+
+Hello, World!
+$ SHOW SYMBOL $STATUS
+  $STATUS == "%X10000001"
+```
+
+It ran in a QEMU virtual machine started from the disk image of VSI's Community License Package. The SHA-256 computed on OpenVMS matches the published file.
+
+A copy with other text printed that text. MMS rejected a copy without the colon as a syntax error, and a copy without the `HELLO` target.
+
+The `.mmk` variant was not run and stays pending.
+
+[Commands, output and SHA-256](verification/native_20261223_openvms.json).
+
+![DCL and MMS samples on the OpenVMS console](verification/native_20261223_openvms.png)
 
 ## Reference run on November 22, 2026 (unofficial, not counted)
 
@@ -61,7 +83,7 @@ Verification of the main sample and each variant is recorded separately.
 
 | Extension | File / status |
 | --- | --- |
-| `.mms` | [descrip.mms](descrip.mms) created; verification pending (unofficial reference run only) |
+| `.mms` | [descrip.mms](descrip.mms) created; syntax and behavior verified with VSI MMS on OpenVMS |
 | `.mmk` | [hello.mmk](variants/mmk-3528f1de/hello.mmk) created; verification pending |
 
 </details>

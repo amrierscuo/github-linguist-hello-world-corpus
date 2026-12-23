@@ -1,0 +1,50 @@
+{
+  "schema_version": 1,
+  "ordinal": 154,
+  "language": "DIGITAL Command Language",
+  "timestamp_utc": "2026-12-23T13:29:39Z",
+  "platform": "VSI OpenVMS x86-64 V9.2-3 in QEMU 11.2.0 (WHPX) on Windows 11 x86_64",
+  "scope": "Main sample hello.com run unchanged on VSI OpenVMS, in a virtual machine started from the vendor's Community License Package.",
+  "toolchain": "DCL on VSI OpenVMS x86-64 V9.2-3 Community License Package",
+  "toolchain_detail": {
+    "source": "https://vmssoftware.com/community/community-license/",
+    "distribution": "community_2026.zip, disk image X86_V923-comm-2026",
+    "version_output": [
+      "OpenVMS V9.2-3  on node X86923"
+    ],
+    "virtual_machine": "QEMU 11.2.0 for Windows, WHPX accelerator with hyperv=off, one CPU, 4 GB of memory, serial console",
+    "file_transfer": "The text was typed on the OpenVMS console with CREATE, then CONVERT stored it as a stream_LF file. The SHA-256 computed on OpenVMS equals that of the published file."
+  },
+  "cases": [
+    {
+      "extension": ".com",
+      "folder": ".",
+      "files": [
+        "hello.com"
+      ],
+      "sha256": {
+        "hello.com": "bda24ec6acbf86603985fd87a9f573d6aec81e151af20997828dbd3d951093e6"
+      },
+      "commands": [
+        "@HELLO.COM"
+      ],
+      "openvms_status": "%X00000001",
+      "stdout": "Hello, World!\n",
+      "stdout_utf8_hex": "48656c6c6f2c20576f726c64210a",
+      "stderr": "",
+      "controls": {
+        "other text": "Control 42, World!\n",
+        "parenthesis left open": "%DCL-W-EXPSYN, invalid expression syntax - check operators and operands\n%DCL-W-UNDSYM, undefined symbol - check validity and spelling\n \\GREETING\\\n",
+        "undefined symbol": "%DCL-W-UNDSYM, undefined symbol - check validity and spelling\n \\GREETINX\\\n",
+        "unknown verb": "%DCL-W-IVVERB, unrecognized command verb - check validity and spelling\n \\WRXTE\\\n",
+        "repeated operator and unclosed quote (accepted)": "0\n"
+      },
+      "expected": "SYS$OUTPUT shows Hello, World! and a newline; EXIT 1 is the OpenVMS success status.",
+      "result": "verified"
+    }
+  ],
+  "syntax_verified": true,
+  "semantic_verified": true,
+  "notes": "A copy with a missing closing parenthesis, one with an undefined symbol and one with an unknown verb were reported with DCL warnings. DCL then went on to EXIT 1, so $STATUS stays a success value for those copies. DCL also accepted a copy with a repeated + and an unclosed quote: it evaluated the line as a number and printed 0.",
+  "screenshot": "native_20261223_openvms.png"
+}

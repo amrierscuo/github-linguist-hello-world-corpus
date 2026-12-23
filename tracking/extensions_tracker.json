@@ -8017,23 +8017,23 @@
       ],
       "creation_status": "existing",
       "artifact_created": true,
-      "syntax_verified": false,
-      "semantic_verified": false,
-      "verification_log": "examples/#154 DIGITAL Command Language/verification/native_20261122_wave800_main.json",
-      "verified_artifact_sha256": {},
+      "syntax_verified": true,
+      "semantic_verified": true,
+      "verification_log": "examples/#154 DIGITAL Command Language/verification/native_20261223_openvms.json",
+      "verified_artifact_sha256": {
+        "examples/#154 DIGITAL Command Language/hello.com": "bda24ec6acbf86603985fd87a9f573d6aec81e151af20997828dbd3d951093e6"
+      },
       "based_on": null,
       "documentation": "examples/#154 DIGITAL Command Language/README.md",
       "supporting_files": [],
       "validation_command": "@HELLO.COM",
-      "expected_result": "SYS$OUTPUT contiene Hello, World! e newline; EXIT 1 è lo status di successo OpenVMS.",
+      "expected_result": "SYS$OUTPUT shows Hello, World! and a newline; EXIT 1 is the OpenVMS success status.",
       "sources": [
         "https://docs.vmssoftware.com/vsi-openvms-dcl-dictionary-a-m/",
         "https://docs.vmssoftware.com/vsi-openvms-dcl-dictionary-n-z/"
       ],
-      "blockers": [
-        "OpenVMS not run. Only an unofficial the OpenVMX V0.7-15 clone run is recorded; it is reference evidence, not verification."
-      ],
-      "notes": "Pending: only an unofficial the OpenVMX V0.7-15 clone run is recorded; it is reference evidence, not verification."
+      "blockers": [],
+      "notes": "Verified on 2026-12-23 with DCL on VSI OpenVMS x86-64 V9.2-3 Community License Package: the unchanged hello.com printed Hello, World! and returned an OpenVMS success status. A copy with a missing closing parenthesis, one with an undefined symbol and one with an unknown verb were reported with DCL warnings. DCL then went on to EXIT 1, so $STATUS stays a success value for those copies. DCL also accepted a copy with a repeated + and an unclosed quote: it evaluated the line as a number and printed 0. The OpenVMX V0.7-15 clone run (2026-11-22) stays as reference."
     },
     {
       "language_ordinal": 155,
@@ -24768,22 +24768,22 @@
       ],
       "creation_status": "existing",
       "artifact_created": true,
-      "syntax_verified": false,
-      "semantic_verified": false,
-      "verification_log": "examples/#441 Module Management System/verification/native_20261122_wave800_main.json",
-      "verified_artifact_sha256": {},
+      "syntax_verified": true,
+      "semantic_verified": true,
+      "verification_log": "examples/#441 Module Management System/verification/native_20261223_openvms.json",
+      "verified_artifact_sha256": {
+        "examples/#441 Module Management System/descrip.mms": "4451655170d79a5b7d4705ca6f969d0e27892409526cdfe2835bd5157bf43f98"
+      },
       "based_on": null,
       "documentation": "examples/#441 Module Management System/README.md",
       "supporting_files": [],
       "validation_command": "MMS /DESCRIPTION=descrip.mms HELLO",
-      "expected_result": "Hello, World!",
+      "expected_result": "MMS runs the action of target HELLO and prints Hello, World!.",
       "sources": [
         "https://docs.vmssoftware.com/docs/vsi-decset-for-openvms-guide-to-the-module-management-system.pdf"
       ],
-      "blockers": [
-        "MMS on OpenVMS not run. Only an unofficial OpenVMX with MadGoat MMK run is recorded; it is reference evidence, not verification."
-      ],
-      "notes": "Pending: only an unofficial OpenVMX with MadGoat MMK run is recorded; it is reference evidence, not verification."
+      "blockers": [],
+      "notes": "Verified on 2026-12-23 with VSI MMS V4.0-5 on VSI OpenVMS x86-64 V9.2-3 Community License Package: the unchanged descrip.mms printed Hello, World! and returned an OpenVMS success status. MMS prints an empty line before the output of the action. A copy without the colon was rejected as a syntax error, and a copy that defines another target was rejected because HELLO does not exist. The OpenVMX with MadGoat MMK run (2026-11-22) stays as reference."
     },
     {
       "language_ordinal": 441,
