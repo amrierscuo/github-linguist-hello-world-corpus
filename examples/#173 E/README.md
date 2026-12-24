@@ -23,16 +23,16 @@ rune hello.e
 
 ## Expected result
 
-Interpreter E exit 0, stdout Hello, World! plus newline.
+E interpreter exit 0, stdout Hello, World! plus newline.
 
 ## Status
 
-Syntax and behavioral verification pending.
+Syntax and behavior verification pending.
 
-The voice is the E language of ERights. println is a function of its standard environment; it is not assumed that a .e compiler of other language is compatible.
+This entry is the E language of ERights. println is a function of its standard environment; it is not assumed that a .e compiler of another language is compatible.
 
 Remaining requirements:
-- Runtime E-on-Java/rune compatible not predisposed; interpreter E not executed.
+- Compatible E-on-Java/rune runtime not set up; E interpreter not run.
 
 ## Primary sources and format reference
 

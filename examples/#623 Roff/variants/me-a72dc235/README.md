@@ -6,17 +6,17 @@
 
 Document for the macro me package.
 
-Provenience: original example written for the role of this suffix.
+Origin: original example written for the role of this suffix.
 
 Main artifact: `hello.me`.
 
-Control provided, from the folder of the variant:
+Planned check, from the variant folder:
 
 ```text
 groff -Tascii -me hello.me
 ```
 
-Expected result: formatted text containing Hello, World!.
+Expected result: formatted text containing Hello, World!
 
 Status: created; syntax and behavior not verified.
 

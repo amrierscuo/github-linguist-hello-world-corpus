@@ -5,7 +5,7 @@
 Latest extension checks:
 - `.ical`: icalendar: parse and serialize/reparse an event, preserve its summary and validate date ordering. [Evidence](verification/native_20261104_followup_2e6963616c.json).
 
-Analyze an original iCalendar event and keep your greeting in roundtrip.
+Parse an original iCalendar event and preserve the greeting in the roundtrip.
 
 ## Toolchain
 
@@ -26,7 +26,7 @@ syntax and behavior verified.
 UID uses example.invalid; no event is imported into real calendars. The parser decodes the comma escaping and preserves Summary/date.
 
 Real check 2026-10-08T13:38:35.257218+00:00: [log](verification/result.json).
-The log includes SHA-256 of sources/checker, versions, commands, exit codes, stdout/stderr and verification field.
+The log includes SHA-256 of sources/checker, versions, commands, exit codes, stdout/stderr and the scope of the check.
 
 ## Primary sources
 

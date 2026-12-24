@@ -13,24 +13,24 @@ Run `tool4d --project Project/Hello.4DProject --dataless --skip-onstartup --star
 <details>
 <summary>Earlier instructions and evidence</summary>
 
-`HelloWorld.4dm` is the source of a project method 4D. The method recalls
-`ALERT` and display `Hello, World!` in a window with OK button.
+`HelloWorld.4dm` is the source of a 4D project method. The method calls
+`ALERT` and displays `Hello, World!` in a window with an OK button.
 
 ## Toolchain and commands
 
 We need the **4D** application in development mode. Create an empty project,
 create the `HelloWorld` project method and insert the file content.
-The only `.4dm` is a source unit: this folder does not contain a project
-4D complete or a binary database.
+The only `.4dm` is a source unit: this folder does not contain a complete 4D
+project or a binary database.
 
 Actual check command in the IDE: `Design > Compiler... > Check Syntax`.
 Optional compilation, if licensed:
-`Design > Compiler... > Compile`. For behavior verification, run the method
+`Design > Compiler... > Compile`. To verify the behavior, run the method
 `HelloWorld` via the Explorer or the method execution command.
 
-Expected result: no error from syntax control and a window with
-exact text `Hello, World!`. To integrate the disk file into a project already
-existing, the location of the methods is `Project/Sources/Methods/`.
+Expected result: no error from the syntax check and a window with the
+exact text `Hello, World!`. To integrate the file on disk into an existing
+project, the location of the methods is `Project/Sources/Methods/`.
 
 ## Status and limitations
 

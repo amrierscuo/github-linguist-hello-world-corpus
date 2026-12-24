@@ -15,11 +15,11 @@ Run `javac JassCheck.java; java -cp <WurstScript jar>:. JassCheck`.
 <details>
 <summary>Earlier instructions and evidence</summary>
 
-Show Hello, World! to players of a map Warcraft III via BJDebugMsg.
+Show Hello, World! to players of a Warcraft III map via BJDebugMsg.
 
 Canonical type `programming`, language_id `504860504`.
 
-Suggested toolchain: pjass for control; Warcraft III with common.j and Blizzard.j to perform.
+Suggested toolchain: pjass for checking; Warcraft III with common.j and Blizzard.j to run.
 
 From the example directory:
 
@@ -27,7 +27,7 @@ From the example directory:
 pjass common.j Blizzard.j hello.j
 ```
 
-Expected result: accepted script; Hello, World! message visible in the test map.
+Expected result: script accepted; message Hello, World! visible in the test map.
 
 common.j and Blizzard.j belong to the game toolchain and are not invented or redistributed here. The semantics require the map and the Warcraft III runtime.
 

@@ -1,10 +1,10 @@
 # #375 Lark
 
-Voice and canonical order of the `reference/languages.yml` of the corpus.Sources and fixtures are original.
+Entry and canonical order of the corpus's `reference/languages.yml`. Sources and fixtures are original.
 
 ## Goal
 
-Build a parser LALR Lark and recognize Hello, World!.
+Build a Lark LALR parser and recognize Hello, World!.
 
 The original Lark engine interprets hello.lark and builds the LALR parser. The tree tokens are compared with the Python fixture; the driver does not implement a replacement parser.
 

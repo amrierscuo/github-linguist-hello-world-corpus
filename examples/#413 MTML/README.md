@@ -11,7 +11,7 @@ Run `perl render.pl with Movable Type Perl libraries`.
 <details>
 <summary>Earlier instructions and evidence</summary>
 
-Assign a MTML variable and make Hello, World!.
+Assign an MTML variable and render Hello, World!.
 
 Canonical type `markup`, language_id `218`.
 
@@ -23,11 +23,11 @@ From the example directory:
 Render hello.mtml with the local Movable Type template engine.
 ```
 
-Expected result: Hello, World! output and newline.
+Expected result: output Hello, World! and a newline.
 
 The Var assignment with value does not produce output. Reading without value produces the name; it is not enough to interpret the document as HTML.
 
-Initial state: created; syntax and behavioral verification pending. Toolchain not yet performed: syntax and behavior remain pending.
+Initial state: created; syntax and behavioral verification pending. Toolchain not yet run: syntax and behavior remain pending.
 
 Sources:
 

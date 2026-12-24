@@ -17,7 +17,7 @@ Canonical entry and order from reference/languages.yml. The source and fixtures 
 
 ## Goal
 
-Perform the greet procedure of a NetLogo model and print Hello, World!.
+Run the greet procedure of a NetLogo model and print Hello, World!.
 
 The procedure uses word and print; the .nlogo sections include code, info, version and an original BehaviorSpace experiment. The goal is the output of the procedure, not the informational text of the model.
 
@@ -37,7 +37,7 @@ Model console contains Hello, World!.
 
 Artifact created: yes. syntax verified: no. behavior verified: no.
 
-Documented source; no original parser/compiler/runtime performed for this item.
+Documented source; no original parser/compiler/runtime was run for this item.
 
 Blockers: NetLogo loader/compiler/runtime not set up; model not opened.
 

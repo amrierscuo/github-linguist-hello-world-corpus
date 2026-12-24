@@ -1,12 +1,12 @@
 # 0324: JSON: `.har`
 
-Role: Fixture HTTP Archive 1.2 with body greeting response; date and URL illustrative, no request made.
+Role: HTTP Archive 1.2 fixture with the greeting response body; illustrative date and URL, no request made.
 
-Origin: Original source written for the specific role of the variant, using the mentioned documentation.
+Origin: Original source written for the specific role of the variant, using the cited documentation.
 
 Required toolchain: Python 3.13.9 json standard library. The log records the version used for the check. Other application environments remain unverified.
 
-Proposed verification procedure, not performed, by the directory of the variant:
+Proposed verification procedure, not performed, from the variant directory:
 
 ```text
 HAR 1.2 validator and reading of log.entries[0].response.content.text
@@ -29,9 +29,9 @@ Primary sources:
 - https://w3c.github.io/web-performance/specs/HAR/Overview.html
 - https://www.rfc-editor.org/rfc/rfc8259
 
-Additive test actually performed:
+Additional test actually performed:
 
-Parsing JSON/JSON Lines real of the canonical grammar alone; no project/application configuration schema has been validated.
+Real JSON/JSON Lines parsing of the canonical grammar only; no project/application configuration schema has been validated.
 
 Log: `verification/native.json`. The proposed procedures above that were not run are distinct from the commands recorded in the log.
 

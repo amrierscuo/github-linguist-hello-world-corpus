@@ -11,13 +11,13 @@ Run `lambdapi check hello.lp (in the recorded minimal package)`.
 <details>
 <summary>Earlier instructions and evidence</summary>
 
-Voice and canonical order of the `reference/languages.yml` of the corpus.Sources and fixtures are original.
+Entry and canonical order of the corpus's `reference/languages.yml`. Sources and fixtures are original.
 
 ## Goal
 
 Define in Lambdapi a list of13natural numbers coding ASCII Hello, World!.
 
-Nat, zero, succ and List are declared in the file, without implied libraries. n32 etc. define unary numbers; greeting concatenates the cons/nil. type and compute values require the original processing engine.
+Nat, zero, succ and List are declared in the file, without implicit libraries. n32 etc. define unary numbers; greeting concatenates them with cons/nil. type and compute require the original processing engine.
 
 ## Toolchain and reproduction
 
@@ -39,7 +39,7 @@ greeting is well typed; compute normalizes the 13naturals72,101,108,108,111,44,3
 
 Artifact created: yes. syntax verified: no. behavior verified: no.
 
-Documented source; no native parser/compiler/runtime performed for this item.
+Documented source; no native parser/compiler/runtime was run for this item.
 
 Blockers: Lambdapi/OCaml environment not set up; type check and normalization pending.
 

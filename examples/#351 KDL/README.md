@@ -2,7 +2,7 @@
 
 Canonical entry `KDL`, type `data`, language_id `931123626`.
 
-Represent greeting as a value of a node in the KDL Document Language and verify its data and properties.
+Represent the greeting as the value of a node in the KDL Document Language and verify its data and properties.
 
 ## Toolchain and reproduction
 
@@ -10,13 +10,13 @@ Existing KDL - JS document parser, kdljs 0.3.0. Test environment: **Windows x64,
 
 KDL - JS 0.3.0 on Node.js 22.20.0. The document uses a compatible form of the node language: greeting, string value and language=en property.
 
-Command/procedure from the directory of the example, unless explicit indications:
+Command/procedure from the directory of the example, unless explicitly indicated otherwise:
 
 ```text
 npm install --prefix .tools kdljs@0.3.0; node verify.cjs .tools
 ```
 
-Expected result: One greeting node, Hello, World! value, language=en; PASS.
+Expected result: A single greeting node, value Hello, World!, language=en; PASS.
 
 ## Status and evidence
 

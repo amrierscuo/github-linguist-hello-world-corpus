@@ -2,15 +2,15 @@
 
 Canonical entry `KCL`, type `programming`, language_id `1052003890`.
 
-Define a KCL scheme with typified attributes and evaluate a configuration that interpolates name.
+Define a KCL schema with typed attributes and evaluate a configuration that interpolates name.
 
 ## Toolchain and reproduction
 
 Official KCL configuration language compiler/evaluator, kcl version 0.13.0-windows-amd64. Test environment: **Windows x64, Ubuntu 24.04 WSL2 for Linux tools**.
 
-CLI KCL official 0.13.0 portable Windows x64 from kcl-lang/cli. repository This is KCL of kcl-lang, CNCF configuration language.
+Official KCL CLI 0.13.0 portable Windows x64 from the kcl-lang/cli repository. This is KCL of kcl-lang, the CNCF configuration language.
 
-Command/procedure from the directory of the example, unless explicit indications:
+Command/procedure from the directory of the example, unless explicitly indicated otherwise:
 
 ```text
 kcl run hello.k
@@ -22,7 +22,7 @@ Expected result: Configuration evaluated with the two exact attributes; exit 0.
 
 Artifact **created**; syntax **verified**; behavior **verified**.
 
-The authentic compiler controls diagram and types and produces YAML with greeting.name =World and greeting.message = Hello, World!. An existing YAML reader only serves to compare the product of true KCL execution.
+The authentic compiler checks schema and types and produces YAML with greeting.name =World and greeting.message = Hello, World!. An existing YAML reader only serves to compare the product of the true KCL execution.
 
 Remaining requirements:
 

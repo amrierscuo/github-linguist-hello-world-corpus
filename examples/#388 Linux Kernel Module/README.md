@@ -15,7 +15,7 @@ Native Kbuild compiled the original external module, regenerated the canonical .
 <details>
 <summary>Original instructions and earlier status</summary>
 
-Associate metadata .mod and Kbuild to the original form that contains the greeting.
+Associate .mod and Kbuild metadata with the original module that contains the greeting.
 
 ## Toolchain
 
@@ -23,20 +23,20 @@ Compatible Linux kernel headers/Kbuild toolchain; version to be recorded
 
 ## Commands and procedure
 
-Copy Kbuild/hello.c in build; make -C <kernel-headers> M=< path-absolute-build> modules; compare hello.mod by normalizing the prefix of the object folder
+Copy Kbuild/hello.c into build; make -C <kernel-headers> M=< path-absolute-build> modules; compare hello.mod by normalizing the prefix of the object folder
 
 ## Expected result
 
-Kbuild generates hello.mod reported to hello.o; offline build accepted; module contains message and MODULE_DESCRIPTION of greeting.
+Kbuild generates hello.mod referring to hello.o; offline build accepted; the module contains the greeting message and MODULE_DESCRIPTION.
 
 ## Status
 
-Syntax and behavioral verification pending.
+Syntax and behavior verification pending.
 
-Linux Kernel Module in the baseline is a .mod. hello.mod data format is the textual sample of the object list, with its illustrative path; Kbuild and hello.c provide the real context. It is not a .ko binary and cannot be loaded directly. The future predicted verification is offline compilation/metadata; init/runtime kernel is not certified
+Linux Kernel Module in the baseline is a .mod. The hello.mod data format is the textual sample of the object list, with its illustrative path; Kbuild and hello.c provide the real context. It is not a .ko binary and cannot be loaded directly. The expected future verification is offline compilation/metadata; kernel init/runtime is not certified
 
 Remaining requirements:
-- Header/build tree kbuild kernel not prepared; offline compilation and .mod pending regeneration.
+- Kernel header/Kbuild build tree not set up; offline compilation and .mod regeneration pending.
 
 ## Primary sources
 

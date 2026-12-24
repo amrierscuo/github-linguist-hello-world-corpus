@@ -15,27 +15,27 @@ Run `kicad-cli sch export svg --output ${SCRATCH}/359-hjpy0a34/out/ hello.kicad_
 
 Canonical entry `KiCad Schematic`, type `data`, language_id `622447435`.
 
-Describe a KiCad schema without circuits with a visible text object containing greeting.
+Describe a KiCad schematic without circuits with a visible text object containing the greeting.
 
 ## Toolchain and reproduction
 
 Required genuine toolchain not available/configured, unavailable / not verified. Test environment: **Windows x64, Ubuntu 24.04 WSL2 for Linux tools**.
 
-native format .kicad_sch 20230121 compatible with KiCad 7. The document contains original UUID, A4 sheet, empty lib_symbols and a text object.
+Native .kicad_sch 20230121 format compatible with KiCad 7. The document contains an original UUID, an A4 sheet, empty lib_symbols and a text object.
 
-Command/procedure from the directory of the example, unless explicit indications:
+Command/procedure from the directory of the example, unless explicitly indicated otherwise:
 
 ```text
 kicad-cli sch export svg --output build/ hello.kicad_sch; open in Schematic Editor and check the text
 ```
 
-Expected result: Charged diagram; SVG shows Hello, World!.
+Expected result: Schematic loaded; SVG shows Hello, World!.
 
 ## Status and evidence
 
 Artifact **created**; syntax verification **pending**; behavioral verification **pending**.
 
-The objective is the text of the scheme, not ERC of a circuit. Without loader/exporter KiCad, positive flags are not attributed to a generic S-expression parsing.
+The objective is the text of the schematic, not the ERC of a circuit. Without the KiCad loader/exporter, positive flags are not attributed to a generic S-expression parsing.
 
 Remaining requirements:
 

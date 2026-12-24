@@ -4,13 +4,13 @@
 
 **Syntax and behavior verified** for `.mk`. GNU Make parsed the exact variant and executed its hello recipe, emitting exactly Hello, World! plus LF. [Recorded evidence](../../verification/native_20261105_batch_2e6d6b.json).
 
-Role: Alias extension for the same text format as the main source.
+Role: extension alias for the same text format as the main source.
 
 Origin: Byte-identical copy of the original corpus source: examples/#416 Makefile/Makefile.
 
 Required toolchain: GNU Make on Ubuntu 24.04. The exact toolchain version for this variant was not verified in this batch.
 
-Proposed verification procedure, not performed, by the directory of the variant:
+Proposed verification procedure, not performed, from the variant directory:
 
 ```text
 Use the toolchain from the main README on the file hello.mk; any generated files and renames required by the compiler go in a working directory.
@@ -22,7 +22,7 @@ Status before this check: artifact created `true`, syntax verified `false`, beha
 
 Blockers:
 
-- The variant has not been subject to a new test of the original parser/compiler/runtime; the verifications of the main source are not inherited.
+- The variant has not been tested again with the original parser/compiler/runtime; the verifications of the main source are not inherited.
 
 SHA-256 of variant files:
 

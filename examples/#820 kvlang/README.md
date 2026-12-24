@@ -1,6 +1,6 @@
 # #820 kvlang
 
-Analyze kvlang and show a Label with greeting.
+Parse kvlang and show a Label with the greeting.
 
 ## Real Verification
 

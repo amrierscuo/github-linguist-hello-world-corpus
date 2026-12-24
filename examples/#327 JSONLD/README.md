@@ -1,6 +1,6 @@
 # #327 JSONLD
 
-Expand JSON - LD and associate Hello, World! to IRI greeting of the local context.
+Expand JSON-LD and associate Hello, World! with the greeting IRI of the local context.
 
 Canonical type `data`, language_id `176`.
 
@@ -12,7 +12,7 @@ From the example directory:
 python verify.py
 ```
 
-Expected result: RDF expanded Hello, World! with expected IRI; stdout greeting and LF.
+Expected result: expanded RDF value Hello, World! with expected IRI; stdout greeting and LF.
 
 The context is embedded: no network requests are needed. example.invalid is used only as an identifier.
 

@@ -2,17 +2,17 @@
 
 Natvis original visualizer for a demonstration type; no real process inspected.
 
-Provenience: original example written for the role of this suffix.
+Origin: original example written for the role of this suffix.
 
 Main artifact: `hello.natvis`.
 
-Control provided, from the folder of the variant:
+Planned check, from the variant folder:
 
 ```text
 Visual Studio isolated debugger: load Natvis alongside a matching sample type
 ```
 
-Expected result: well-formed XML that preserves the greeting; application schema and import have not been verified.
+Expected result: well-formed XML that preserves the greeting; schema/application import not verified
 
 Status: created; syntax and behavior not verified.
 

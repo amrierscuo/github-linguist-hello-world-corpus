@@ -6,7 +6,7 @@ Canonical entry and order from reference/languages.yml. The source and fixtures 
 
 Evaluate a Terraform Template with audience = World.
 
-templatefile really interprets .tftpl file and variable. The test does not use provider, infrastructure, init, remote status or network.
+templatefile really interprets the .tftpl file and the variable. The test does not use a provider, infrastructure, init, remote state or network.
 
 ## Toolchain and reproduction
 
@@ -20,7 +20,7 @@ terraform console < evaluate.txt
 
 ## Expected result and status
 
-String value Hello, World! followed by newline; console can use heredoc notation.
+The string value Hello, World! followed by a newline; the console can use heredoc notation.
 
 Artifact created: yes. syntax verified: yes. behavior verified: yes.
 

@@ -2,13 +2,13 @@
 
 Canonical entry `Cpp-ObjDump`, type `data`, `language_id: 70`.
 
-Produce an authentic dump GNU objdump of an executable C++ Hello World, keeping disassembly main and byte sections.
+Produce an authentic GNU objdump dump of a C++ Hello World executable, keeping the main disassembly and the section bytes.
 
 ## Toolchain and reproduction
 
 GNU G++ and GNU objdump genuine C++ ELF disassembly, GNU objdump ( GNU Binutils for Ubuntu) 2.42. Test environment: **Ubuntu 24.04 WSL2/Linux x86_64**.
 
-GNU G++ 13.3.0 and Binutils objdump/strings 2.42 on Ubuntu 24.04 x86_64. hello.cpp is the source source source; hello.cppobjdump is the real output of the tool and is the canonical data entry. Run from the build directory with a relative short track name to avoid personal paths
+GNU G++ 13.3.0 and Binutils objdump/strings 2.42 on Ubuntu 24.04 x86_64. hello.cpp is the source; hello.cppobjdump is the real output of the tool and is the canonical data entry. Run from the build directory with a short relative path name to avoid personal paths
 
 Command/procedure from the example directory, except the build directory explicitly indicated:
 
@@ -16,7 +16,7 @@ Command/procedure from the example directory, except the build directory explici
 In an isolated build directory: g++ -std=c++17 -O0 <example>/hello.cpp -o hello; objdump -drwC -s hello > hello.cppobjdump; strings -a hello; ./hello
 ```
 
-Expected result: Dump ELF x86_64 with <main>: and .rodata section; strings identifies Hello, World!; the executable ends 0 with greeting.
+Expected result: x86_64 ELF dump with <main>: and .rodata section; strings finds Hello, World!; the executable exits 0 with the greeting.
 
 ## Status and evidence
 
@@ -30,11 +30,11 @@ No residual requirement for the stated scope.
 
 Actual log: [native.json](verification/native.json), with commands, exit codes, stdout/stderr,
 toolchain versions and SHA-256 values for the artifacts. The `path_normalization` property documents
-local route replacements. `<corpus>` identifies the relative files included in
+local path replacements. `<corpus>` identifies the related files included in the
 final corpus, which were first verified in the staging directory.
-sources remain those identified by checksums. The only offspring of availability
-instruments do not attest parsing or execution.
-in the work directory and are not included in the corpus.
+The sources remain those identified by checksums. Availability checks of the
+tools alone do not attest parsing or execution.
+Dependencies and products stay in the work directory and are not included in the corpus.
 
 ## Primary sources
 

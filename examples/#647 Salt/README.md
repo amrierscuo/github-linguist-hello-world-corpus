@@ -11,7 +11,7 @@ Run `salt-call --local --config-dir <isolated-config> --skip-grains --no-return-
 <details>
 <summary>Earlier instructions and evidence</summary>
 
-Evaluate a state Salt showing a local notification.
+Evaluate a Salt state that shows a local notification.
 
 ## Toolchain
 
@@ -27,12 +27,12 @@ Hello, World!
 
 ## Status
 
-Syntax and behavioral verification pending.
+Syntax and behavior verification pending.
 
 
 
 Remaining requirements:
-- Salt renderer/state runtime unavailable; YAML generic does not prove the state.
+- Salt renderer/state runtime unavailable; generic YAML does not prove the state.
 
 ## Primary sources
 

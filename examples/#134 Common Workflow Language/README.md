@@ -1,6 +1,6 @@
 # #134 Common Workflow Language
 
-Describe in CWL 1.2 an echo command with default string input Hello, World! and capture stdout in an output File hello.txt.
+Describe in CWL 1.2 an echo command with default input string Hello, World! and capture stdout in an output File hello.txt.
 
 ## Reproduction
 
@@ -12,13 +12,13 @@ cwltool --no-container --outdir results hello.cwl job.yml
 Verify that results/hello.txt is exactly Hello, World! followed by a newline.
 ```
 
-Expected result: Successful validation; job exit 0; output File hello.txt with exact Hello, World! content followed by newline.
+Expected result: Validation successful; job exit 0; output File hello.txt with content exactly Hello, World! followed by a newline.
 
 ## Verification
 
-syntax and behavior verified 2026-10-08T23:34:15.412306+00:00. The variants have separate evidence in the log when consumed.
+syntax and behavior verified 2026-10-08T23:34:15.412306+00:00. The variants have separate evidence in the log when used.
 
-[Native check](verification/finish_native.json) contains versions, real commands, exit code, output and SHA-256. The local routes are replaced by placeholders.
+[Native check](verification/finish_native.json) contains versions, real commands, exit code, output and SHA-256. The local paths are replaced by placeholders.
 
 ## Primary sources
 

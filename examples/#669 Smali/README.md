@@ -15,7 +15,7 @@ Run `smali assemble Hello.smali -o hello.dex; d2j-dex2jar hello.dex -o hello.jar
 <details>
 <summary>Earlier instructions and evidence</summary>
 
-Assemble Smali in DEX with a main method that prints greeting.
+Assemble Smali into DEX with a main method that prints the greeting.
 
 Canonical type `programming`, language_id `351`.
 
@@ -27,11 +27,11 @@ From the example directory:
 smali assemble Hello.smali -o build/hello.dex
 ```
 
-Expected result: DEX valid; main Hello, World! print on the Android runtime.
+Expected result: valid DEX; main prints Hello, World! on the Android runtime.
 
-Assembling the DEX does not prove the ART execution; this remains distinct.
+Assembling the DEX does not prove ART execution; that remains a separate matter.
 
-Initial state: created; syntax and behavioral verification pending. Toolchain not yet performed: syntax and behavior remain pending.
+Initial state: created; syntax and behavioral verification pending. Toolchain not yet run: syntax and behavior remain pending.
 
 Sources:
 

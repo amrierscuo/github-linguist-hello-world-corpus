@@ -6,11 +6,11 @@ Canonical entry and order from reference/languages.yml. The source and fixtures 
 
 Read the greeting as UTF8 text.
 
-The text canonical entry is prose: the verification consists of decoding UTF8 and comparing the content, without declaring a compiler.
+The canonical Text entry is prose: the verification consists of decoding UTF8 and comparing the content, without claiming a compiler.
 
 ## Toolchain and reproduction
 
-Codec UTF8 and original file reader of the standard Python library
+UTF8 codec and original file reader of the Python standard library
 
 Commands from the example folder; use tools installed in PATH and a temporary copy for build/output. The test dependencies are isolated in work.
 

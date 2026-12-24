@@ -2,17 +2,17 @@
 
 Signature Standard ML; not implementation.
 
-Provenience: original example written for the role of this suffix.
+Origin: original example written for the role of this suffix.
 
 Main artifact: `hello.sig`.
 
-Control provided, from the folder of the variant:
+Planned check, from the variant folder:
 
 ```text
 poly --script main.sml
 ```
 
-Expected result: signature and accepted structure, stdout Hello, World!.
+Expected result: signature and structure accepted, stdout Hello, World!.
 
 Status: created; syntax and behavior not verified.
 

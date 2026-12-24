@@ -2,17 +2,17 @@
 
 VB6 class module with file attributes and Message function.
 
-Provenience: original example written for the role of this suffix.
+Origin: original example written for the role of this suffix.
 
 Main artifact: `hello.cls`.
 
-Control provided, from the folder of the variant:
+Planned check, from the variant folder:
 
 ```text
 VB6 IDE isolated project: import hello.cls; instantiate CorpusGreeting and inspect Message
 ```
 
-Expected result: Hello, World! return function.
+Expected result: function returns Hello, World!
 
 Status: created; syntax and behavior not verified.
 

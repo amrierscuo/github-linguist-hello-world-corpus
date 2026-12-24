@@ -19,7 +19,7 @@ Canonical entry and order from reference/languages.yml. The source and fixtures 
 
 ## Goal
 
-Perform a local workflow Nextflow that produces Hello, World!.
+Run a local Nextflow workflow that produces Hello, World!.
 
 The GREETING process emits stdout from its Bash task; workflow connects the channel to view. The source is a DSL2 pipeline, distinct from the script of the single task.
 
@@ -39,7 +39,7 @@ Hello, World! followed by a newline; exit0.
 
 Artifact created: yes. syntax verified: no. behavior verified: no.
 
-Documented source; no original parser/compiler/runtime performed for this item.
+Documented source; no original parser/compiler/runtime was run for this item.
 
 Blockers: Nextflow runtime and Java dependencies not set up; pipeline pending.
 

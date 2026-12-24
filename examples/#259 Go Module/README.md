@@ -1,6 +1,6 @@
 # #259 Go Module
 
-Define an original Go module that requires x/text and performs the conversion as a greeting.
+Define an original Go module that requires x/text and performs its title conversion of the greeting.
 
 ## Toolchain
 
@@ -12,7 +12,7 @@ go mod tidy; go mod verify; go run .
 
 ## Expected result
 
-Graph module solved without errors; authenticated dependence; Hello, World! result.
+Module graph resolved without errors; dependency authenticated; Hello, World! result.
 
 ## Status
 

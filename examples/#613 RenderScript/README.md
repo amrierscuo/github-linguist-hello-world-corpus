@@ -15,27 +15,27 @@ Run `llvm-rs-cc -I <AOSP RS headers> -target-api 23 -o obj -d obj hello.rs; comp
 
 Canonical entry `RenderScript`, type `programming`, language_id `323`.
 
-Write greetings via rsDebug in a kernel/script Android RenderScript.
+Write the greeting via rsDebug in an Android RenderScript kernel/script.
 
 ## Toolchain and reproduction
 
 Required genuine llvm-rs-cc compiler/runtime, unavailable / not verified. Test environment: **Windows x64, Ubuntu 24.04 WSL2 for Linux tools**.
 
-Requires historical toolchain Android RenderScript and rs_debug.rsh, Java package org.corpus.greeting.
+Requires the historical Android RenderScript toolchain and rs_debug.rsh, Java package org.corpus.greeting.
 
-Command/procedure from the directory of the example, unless explicit indications:
+Command/procedure from the directory of the example, unless explicitly indicated otherwise:
 
 ```text
 llvm-rs-cc -I /path/to/renderscript/include -o build hello.rs; load the corresponding ScriptC_hello and run invoke_hello in a compatible Android project.
 ```
 
-Expected result: Hello, World! in output or compliant data, according to the scope described.
+Expected result: Hello, World! in the output or in the conforming data, according to the described scope.
 
 ## Status and evidence
 
 Artifact **created**; syntax verification **pending**; behavioral verification **pending**.
 
-Original source with pragma version/java package and a hello function. Historical toolchain and Android runtime not configured.
+Original source with pragma version/Java package and a hello function. Historical toolchain and Android runtime not configured.
 
 Remaining requirements:
 

@@ -4,7 +4,7 @@ Canonical entry and order from reference/languages.yml. The source and fixtures 
 
 ## Goal
 
-Generate a Yacc parser and recognize the greeting of the fixture.
+Generate a Yacc parser and recognize the fixture greeting.
 
 Bison generates the parser from the .y grammar; Flex generates the complementary original lexer. The compiled parser reads input.txt and runs the action only after recognition.
 

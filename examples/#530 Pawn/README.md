@@ -15,7 +15,7 @@ Run `pawncc -C:64 -i<console includes> hello.pwn; pawnrun hello64.amx`.
 
 Canonical entry `Pawn`, type `programming`, language_id `271`.
 
-Print your greeting through the host console of the original Pawn distribution.
+Print the greeting through the console host of the original Pawn distribution.
 
 ## Toolchain and reproduction
 
@@ -23,13 +23,13 @@ Required genuine compiler/runtime, unavailable / not verified. Test environment:
 
 Requires CompuPhase Pawn, console.inc and the host runner with the native consoles recorded.
 
-Command/procedure from the directory of the example, unless explicit indications:
+Command/procedure from the directory of the example, unless explicitly indicated otherwise:
 
 ```text
 pawncc hello.pwn -obuild/hello.amx; pawnrun build/hello.amx
 ```
 
-Expected result: The conformed result contains Hello, World!, according to the framework described.
+Expected result: The conforming result contains Hello, World!, according to the described scope.
 
 ## Status and evidence
 

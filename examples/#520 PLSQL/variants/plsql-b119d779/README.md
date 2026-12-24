@@ -4,25 +4,25 @@
 
 **Syntax and behavior verified** for `.plsql`. Oracle AI Database 26ai Free 23.26.4 ran @hello.plsql in an empty schema and printed exactly Hello, World!, with no compilation errors. [Recorded evidence](../../verification/native_20261213_oracle_free_plsql.json).
 
-Role: Anonymous block PL/SQL without SET client directives; same SQL procedural language.
+Role: anonymous PL/SQL block without client SET directives; same SQL procedural language.
 
-Origin: Original source written for the specific role of the variant, using the mentioned documentation.
+Origin: Original source written for the specific role of the variant, using the cited documentation.
 
 Required toolchain: Oracle Database and SQL*Plus. The exact toolchain version for this variant was not verified in this batch.
 
-Proposed verification procedure, not performed, by the directory of the variant:
+Proposed verification procedure, not performed, from the variant directory:
 
 ```text
 Test SQL*Plus: SET SERVEROUTPUT ON; @hello.plsql
 ```
 
-Expected result: Hello, World!
+Expected result: Hello, World! with no compilation errors.
 
 Individual status: artifact created `true`, syntax verified `false`, behavior verified `false`. Greeting data or configuration alone does not establish execution.
 
 Blockers:
 
-- The variant has not been subject to a new test of the original parser/compiler/runtime; the verifications of the main source are not inherited.
+- The variant has not been tested again with the original parser/compiler/runtime; the verifications of the main source are not inherited.
 
 SHA-256 of variant files:
 

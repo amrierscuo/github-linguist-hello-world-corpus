@@ -11,7 +11,7 @@ Run `uno build dotnet --build-only Hello.unoproj && build\dotnet\debug\Hello.exe
 <details>
 <summary>Earlier instructions and evidence</summary>
 
-Build an application One and record greeting from the manufacturer.
+Build an Uno application and log the greeting from the constructor.
 
 ## Toolchain
 
@@ -19,7 +19,7 @@ One compiler/runtime
 
 ## Procedure
 
-Create Project One with Hello.uno as Application; a build for the test target and start.
+Create an Uno project with Hello.uno as Application; build for the test target and start.
 
 ## Expected result
 
@@ -27,7 +27,7 @@ Hello, World!
 
 ## Status
 
-Syntax and behavioral verification pending.
+Syntax and behavior verification pending.
 
 
 

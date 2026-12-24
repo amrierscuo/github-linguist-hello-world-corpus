@@ -25,7 +25,7 @@ Canonical entry and order from reference/languages.yml. The source and fixtures 
 
 Turn a token sequence into a TXL greeting string.
 
-Grammatic program as repeat token and main rewriting function; the stringlit output represents greeting.
+Grammar with program as repeat token and a main rewrite function; the stringlit output represents the greeting.
 
 ## Toolchain and reproduction
 
@@ -43,9 +43,9 @@ Token stringlit "Hello, World!" in output.
 
 Artifact created: yes. syntax verified: no. behavior verified: no.
 
-Documented source; no original parser/compiler/runtime performed for this item.
+Documented source; no original parser/compiler/runtime was run for this item.
 
-Commitments: Interpreting TXL unavailable; hanging parser and transformation.
+Blockers: TXL interpreter unavailable; parser and transformation pending.
 
 ## Primary sources
 

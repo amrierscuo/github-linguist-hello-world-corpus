@@ -4,23 +4,23 @@
 
 **Syntax and behavior verified** on November 4, 2026. FXC compiled the compute shader and all three include consumers. Direct3D 11 WARP dispatched each shader and read back the expected greeting. The separate Direct3D 10 Effects check rendered the original effect and decoded the same greeting from its pixels. [Evidence](../../verification/native_20261104_hlsl_result.json).
 
-Role: Includes HLSL with shared data and function, without entry point.
+Role: HLSL include with shared data and function, without entry point.
 
 Type: **adapted**. Starting model: examples/#278 HLSL/hello.hlsl; adapted/original content for this suffix.
 
-Original variable adapted to the role of the suffix; the existing main files are not modified. No verification is inherited from the model.
+Original variant adapted to the role of the suffix; the existing main files are not modified. No verification is inherited from the model.
 
 ## Verification command or procedure
 
-From the directory of the variant, except for explicit references to the model. `<output>`
-indicates an external temporary directory; dependencies and compiled products do not
+From the variant directory, except for explicit references to the model. `<output>`
+indicates an external temporary directory; dependencies and compiled products are not
 part of the deliverable.
 
 ```text
 dxc -T cs_6_0 -E main -I . consumer.hlsl -Fo <output>/hello.dxil; run the compute in a GPU harness.
 ```
 
-Expected result: Includes compiled in the consumer; buffer of 13 code point Hello, World!.
+Expected result: Include compiled into the consumer; buffer of the 13 code points Hello, World!.
 
 ## Earlier status
 Artifact: **created**.

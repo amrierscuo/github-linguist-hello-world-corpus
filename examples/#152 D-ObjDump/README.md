@@ -12,7 +12,7 @@ hello.d-objdump is original textual output of the real objdump, not hand-written
 
 LDC 1.43.0 BetterC; GNU objdump/Binutils 2.42; Linux ELF x86_64
 
-Commands in the example folder with the toolchain available in PATH. Use a temporary copy: databases, objects, audio and other test outputs do not belong to the corpus.
+Commands in the example folder with the toolchain available in PATH. Use a temporary copy: databases, objects, audio and other test outputs do not belong in the corpus.
 
 ```text
 ldc2 -betterC -c hello.d -of=hello.o
@@ -27,7 +27,7 @@ Compare the regenerated dump with hello.d-objdump.
 
 ## Expected result and status
 
-Item ELF x86_64 real, sections and symbol greeting D present, literal Hello, World! in data; associated program issues greeting.
+Real ELF x86_64 object, sections and D greeting symbol present, literal Hello, World! in the data; the associated program prints the greeting.
 
 Artifact created: yes. syntax verified: yes. behavior verified: yes.
 

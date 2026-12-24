@@ -11,7 +11,7 @@ Run `xvfb-run -a node check.mjs; tesseract frame.png stdout --psm 11`.
 <details>
 <summary>Earlier instructions and evidence</summary>
 
-Fill out a Slint component with Message and Text properties connected to greeting.
+Compile a Slint component with Message and Text properties bound to the greeting.
 
 Canonical type `markup`, language_id `119900149`.
 
@@ -23,11 +23,11 @@ From the example directory:
 slint-viewer hello.slint
 ```
 
-Expected result: accepted component and greeting display.
+Expected result: component accepted and display of the greeting.
 
-For visual behavior, the UI backend is used. The corpus does not open windows during a syntax control.
+For visual behavior, the UI backend is used. The corpus does not open windows during a syntax check.
 
-Initial state: created; syntax and behavioral verification pending. Toolchain not yet performed: syntax and behavior remain pending.
+Initial state: created; syntax and behavioral verification pending. Toolchain not yet run: syntax and behavior remain pending.
 
 Sources:
 

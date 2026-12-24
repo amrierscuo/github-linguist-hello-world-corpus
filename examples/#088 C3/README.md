@@ -8,7 +8,7 @@ C3 0.8.4 / LLVM 22.1.8 (Windows)
 
 ## Commands and procedure
 
-With official C3 0.8.4 distribution, from the example folder:
+With the official C3 0.8.4 distribution, from the example folder:
 
 ```text
 c3c --version
@@ -16,22 +16,22 @@ c3c compile hello.c3 -o hello
 hello.exe
 ```
 
-On Linux/macOS the last command is `./hello`. To keep separate derivatives,
-the test compiled a copy of the source in a work folder and has
-recorded the hash of the original source delivered.
+On Linux/macOS the last command is `./hello`. To keep derived files separate,
+the test compiled a copy of the source in a work folder and
+recorded the hash of the delivered original source.
 
 ## Expected result
 
-Filler and linker exit 0; executable exit 0 and stdout Hello, World! more newline.
+Compiler and linker exit 0; executable exit 0 and stdout Hello, World! plus newline.
 
 ## Status
 
 syntax and behavior verified.
 
-Compilation, linking and execution really performed with the official compiler C3 portable Windows.
+Compilation, linking and execution actually performed with the official portable Windows C3 compiler.
 
 Actual verification of 2026-10-08T11:34:07.737503+00:00 on Windows x64: [log](verification/result.json).
-The log includes hash SHA-256 of the source and the checkers, versions, commands, exit codes, stdout, stderr and test limits.
+The log includes the SHA-256 hashes of the source and the checkers, versions, commands, exit codes, stdout, stderr and test limits.
 
 ## Primary sources
 

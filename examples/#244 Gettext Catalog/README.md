@@ -5,7 +5,7 @@
 Latest extension checks:
 - `.pot`: GNU gettext accepted and compiled the exact POT template; msgattrib returned its untranslated Hello, World! entry. GNUTranslations loaded the compiled catalog and preserved untranslated and unknown keys. This checks template behavior, not a supplied translation. [Evidence](verification/native_20261105_batch_2e706f74.json).
 
-Fill out a Gettext catalog that translates the greeting key in Hello, World!.
+Compile a Gettext catalog that translates the key greeting into Hello, World!.
 
 ## Toolchain
 
@@ -17,7 +17,7 @@ msgfmt --check --check-header -o build/hello.mo hello.po; python verify.py build
 
 ## Expected result
 
-Accepted catalog; lookup greeting returns greeting; unknown key keeps your text.
+Catalog accepted; lookup of greeting returns the greeting; an unknown key keeps its text.
 
 ## Status
 

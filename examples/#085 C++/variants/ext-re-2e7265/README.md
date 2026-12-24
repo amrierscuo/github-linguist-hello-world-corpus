@@ -4,16 +4,16 @@
 
 **Verification pending** for `.re`. The genuine re2c generator accepted the original .re source, but the generated C++ failed to compile because YYLIMIT and YYFILL were not defined. This variant remains unverified and needs a source correction. [Attempt evidence](../../verification/native_20261105_batch_blocked_2e7265.json).
 
-Role: Re2c source embedded in C++; not a simple alias .cpp.
+Role: Re2c source embedded in C++; not a simple .cpp alias.
 
 Type: **adapted**. Starting model: examples/#085 C++/hello.cpp; adapted/original content for this suffix.
 
-Original variable adapted to the role of the suffix; the existing main files are not modified. No verification is inherited from the model.
+Original variant adapted to the role of the suffix; the existing main files are not modified. No verification is inherited from the model.
 
 ## Verification command or procedure
 
-From the directory of the variant, except for explicit references to the model. `<output>`
-indicates an external temporary directory; dependencies and compiled products do not
+From the variant directory, except for explicit references to the model. `<output>`
+indicates an external temporary directory; dependencies and compiled products are not
 part of the deliverable.
 
 ```text

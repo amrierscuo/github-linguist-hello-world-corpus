@@ -13,9 +13,9 @@ Check: In the VBA editor: File > Import HelloForm.frm (with HelloForm.frx), then
 
 Canon suffix .frm of VBA language.
 
-Provenience: original example written for the role of this suffix.
+Origin: original example written for the role of this suffix.
 
-Control provided, from the folder of the variant:
+Planned check, from the variant folder:
 
 ```text
 No command executed; the generator/importer described in the sources is needed.

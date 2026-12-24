@@ -6,7 +6,7 @@ Canonical entry and order from reference/languages.yml. The source and fixtures 
 
 Run Tcsh and print Hello, World!.
 
-The script uses set and expansion of the variable; -f disables personal boot files.
+The script uses set and variable expansion; -f disables personal startup files.
 
 ## Toolchain and reproduction
 

@@ -15,7 +15,7 @@ Run `kompile hello.k --backend llvm --syntax-module HELLO; krun input.hello`.
 
 Canonical entry `KFramework`, type `programming`, language_id `9479532`.
 
-Define a small behavior K that rewrites the hello term in the greeting string value in the k cell.
+Define a small K behavior that rewrites the hello term into the greeting string value in the k cell.
 
 ## Toolchain and reproduction
 
@@ -23,19 +23,19 @@ Required genuine toolchain not available/configured, unavailable / not verified.
 
 Requires K Framework with configured backend and builtin STRING modules.
 
-Command/procedure from the directory of the example, unless explicit indications:
+Command/procedure from the directory of the example, unless explicitly indicated otherwise:
 
 ```text
 kompile hello.k --main-module HELLO --syntax-module HELLO; krun input.hello
 ```
 
-Expected result: Filled definition; final k cell contains "Hello, World!".
+Expected result: Definition compiled; final k cell contains "Hello, World!".
 
 ## Status and evidence
 
 Artifact **created**; syntax verification **pending**; behavioral verification **pending**.
 
-The rule is a real behavior K rewrite; missing toolchain kompile/krun. No rules are interpreted with a homemade simulator.
+The rule is a real K behavior rewrite; missing toolchain kompile/krun. No rules are interpreted with a homemade simulator.
 
 Remaining requirements:
 

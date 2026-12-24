@@ -4,9 +4,9 @@ Canonical entry from the corpus's `reference/languages.yml`. The reference and i
 
 ## Goal
 
-Run an original Brainfuck program that issues Hello, World! and newline.
+Run an original Brainfuck program that emits Hello, World! and a newline.
 
-The program uses a cell and arithmetic variations between the ASCII codes later. The verification uses the native parser and interpreter of the upstream project; it does not use a written interpreter for this corpus.
+The program uses one cell and arithmetic changes between successive ASCII codes. The verification uses the native parser and interpreter of the upstream project; it does not use an interpreter written for this corpus.
 
 ## Toolchain and reproduction
 
@@ -28,7 +28,7 @@ exact stdout Hello, World! followed by newline; exit 0.
 
 Artifact created: yes. syntax verified: yes. behavior verified: yes.
 
-The `verification/toolchain.json` log records actual commands, versions/origin of the toolchain, output codes, stdout/stderr and SHA-256 of the proven sources.
+The `verification/toolchain.json` log records actual commands, versions/origin of the toolchain, exit codes, stdout/stderr and SHA-256 of the tested sources.
 
 ## Primary sources
 

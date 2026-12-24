@@ -2,17 +2,17 @@
 
 ReScript interface that describes the binding name of the original implementation.
 
-Provenience: original example written for the role of this suffix.
+Origin: original example written for the role of this suffix.
 
 Main artifact: `Hello.resi`.
 
-Control provided, from the folder of the variant:
+Planned check, from the variant folder:
 
 ```text
 rescript build in an isolated copy of this variant project
 ```
 
-Expected result: interface/implementation accepted and main produces Hello, World!.
+Expected result: interface/implementation accepted and main produces Hello, World!
 
 Status: created; syntax and behavior not verified.
 

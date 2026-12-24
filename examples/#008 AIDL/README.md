@@ -16,14 +16,14 @@ Native AOSP compiler generated the intended Binder constant, method signature, S
 <summary>Original instructions and earlier status</summary>
 
 `corpus/hello/IHello.aidl` declares an Android Binder contract: a constant
-`GREETING` with `Hello, World!` value and a method that returns a string.
-A AIDL contract does not implement the service and does not print a message alone.
+`GREETING` with the value `Hello, World!` and a method that returns a string.
+An AIDL contract does not implement the service and does not print a message by itself.
 The semantic goal of this example is to generate the Binder interface with
-That constant and that signature.
+that constant and that signature.
 
 ## Toolchain and command
 
-It serves the official `aidl` compiler of Android SDK Build Tools.
+It requires the official `aidl` compiler of Android SDK Build Tools. From the
 example folder, with `aidl` in PATH:
 
 ```powershell
@@ -31,9 +31,9 @@ New-Item -ItemType Directory -Force -Path .build | Out-Null
 aidl --lang=java -I. -o .build corpus/hello/IHello.aidl
 ```
 
-Expected result: `.build/corpus/hello/IHello.java`, without errors; class
-generated must contain `GREETING` and `getGreeting()` together with `Stub` / `Proxy`.
-For IPC behavior, it also needs to implement `IHello.Stub`, return
+Expected result: `.build/corpus/hello/IHello.java`, without errors; the generated
+class must contain `GREETING` and `getGreeting()` together with `Stub` / `Proxy`.
+For IPC behavior, you also need to implement `IHello.Stub`, return
 `GREETING`, expose it from a service and call it from an Android client.
 
 ## Status

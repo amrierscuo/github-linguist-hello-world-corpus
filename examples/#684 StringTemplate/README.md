@@ -8,13 +8,13 @@ Compile/render a StringTemplate template with a name parameter.
 
 Official StringTemplate Java compiler/renderer ST4 4.3.4 / ANTLR runtime 3.5.3.
 
-Java 21, ST4 4.3.4 and ANTLR runtime 3.5.3. The classpath separator shown is the Windows test; on Linux use the two points. The Verify.java driver reads hello.st from the current directory.
+Java 21, ST4 4.3.4 and ANTLR runtime 3.5.3. The classpath separator shown is the Windows one; on Linux use the colon. The Verify.java driver reads hello.st from the current directory.
 
 ```text
 java -cp "/path/ST4-4.3.4.jar;/path/antlr-runtime-3.5.3.jar" Verify.java
 ```
 
-Expected result: Driver ST4 exit 0; rendering World and Reader conforms. The comparison ignores only the space at the edges.
+Expected result: ST4 driver exit 0; rendering World and Reader conforming. The comparison ignores only the whitespace at the edges.
 
 ## Status and evidence
 

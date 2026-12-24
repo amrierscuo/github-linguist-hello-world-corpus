@@ -1,6 +1,6 @@
 # #510 Org
 
-Analyze an Org document and recover the title of the first node.
+Parse an Org document and retrieve the title of the first node.
 
 Canonical type `prose`, language_id `267`.
 
@@ -12,7 +12,7 @@ From the example directory:
 python verify.py
 ```
 
-Expected result: a heading with Hello, World! text.
+Expected result: a heading with text Hello, World!.
 
 The verification certifies the parsing of the Org structure, without declaring an Emacs export.
 

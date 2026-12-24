@@ -15,7 +15,7 @@ Run `mcfun (REPL: load pack, run corpus:hello, storage, stats)`.
 <details>
 <summary>Earlier instructions and evidence</summary>
 
-Write greetings in storage of a Minecraft Java datapack.
+Write the greeting to the storage of a Minecraft Java datapack.
 
 ## Toolchain
 
@@ -23,7 +23,7 @@ Minecraft Java command parser/runtime
 
 ## Procedure
 
-Insert hello.mcfunction into a compatible datapack; perform /function corpus:hello and /data get storage corpus:hello greeting.
+Insert hello.mcfunction into a compatible datapack; run /function corpus:hello and /data get storage corpus:hello greeting.
 
 ## Expected result
 
@@ -31,12 +31,12 @@ Hello, World!
 
 ## Status
 
-Syntax and behavioral verification pending.
+Syntax and behavior verification pending.
 
 The goal is a local string in the storage of the test world, without chat messages or external connections.
 
 Remaining requirements:
-- Minecraft Java runtime/datapack trial unavailable.
+- Minecraft Java runtime/datapack test unavailable.
 
 ## Primary sources
 

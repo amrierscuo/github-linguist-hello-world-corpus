@@ -1,6 +1,6 @@
 # 0138 Cpp-ObjDump: variant `.cxx-objdump`
 
-Role: Disassembly objdump authentic textual of the C++ program already present: only alias of the format, not code C+++ compiled.
+Role: Authentic textual objdump disassembly of the already present C++ program: only an alias of the format, not compilable C++ code.
 
 Variant type: **alias**. Byte-identical copy of examples/#138 Cpp-ObjDump/hello.cppobjdump
 
@@ -8,15 +8,15 @@ Byte-identical copy of the stated model: byte equality is not equivalent to a ne
 
 ## Verification command or procedure
 
-From the directory of the variant, except for explicit references to the model. `<output>`
-indicates an external temporary directory; dependencies and compiled products do not
+From the variant directory, except for explicit references to the model. `<output>`
+indicates an external temporary directory; dependencies and compiled products are not
 part of the deliverable.
 
 ```text
 Regenerate the disassembly with objdump -d -C on the original C++ binary in an external output and compare with hello.cxx-objdump.
 ```
 
-Expected result: Dump ELF x86_64 with <main>: and .rodata section; strings identifies Hello, World!; the executable ends 0 with greeting.
+Expected result: x86_64 ELF dump with <main>: and .rodata section; strings finds Hello, World!; the executable exits 0 with the greeting.
 
 ## Status
 

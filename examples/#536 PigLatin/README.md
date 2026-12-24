@@ -15,21 +15,21 @@ Run `pig -x local hello.pig`.
 
 Canonical entry `PigLatin`, type `programming`, language_id `286`.
 
-Upload a local TSV and turn World into a PigLatin record with greeting.
+Load a local TSV and turn World into a PigLatin record with the greeting.
 
 ## Toolchain and reproduction
 
 Required genuine compiler/runtime, unavailable / not verified. Test environment: **Windows x64, Ubuntu 24.04 WSL2 for Linux tools**.
 
-Requires Apache Pig 0.17.0 and runtime Java/Hadoop compatible for execution local.
+Requires Apache Pig 0.17.0 and a compatible Java/Hadoop runtime for local execution.
 
-Command/procedure from the directory of the example, unless explicit indications:
+Command/procedure from the directory of the example, unless explicitly indicated otherwise:
 
 ```text
 pig -x local hello.pig
 ```
 
-Expected result: The conformed result contains Hello, World!, according to the framework described.
+Expected result: The conforming result contains Hello, World!, according to the described scope.
 
 ## Status and evidence
 

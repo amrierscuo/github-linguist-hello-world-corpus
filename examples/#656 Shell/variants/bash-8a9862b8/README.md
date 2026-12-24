@@ -10,14 +10,14 @@ Origin: copy of the original `examples/#656 Shell/hello.sh` file.
 
 Main artifact: `hello.bash`.
 
-Control provided, from the folder of the variant:
+Planned check, from the variant folder:
 
 ```text
 sh -n hello.bash
 sh hello.bash
 ```
 
-Expected result: Hello, World!.
+Expected result: Hello, World!
 
 Status: created; syntax and behavior not verified.
 

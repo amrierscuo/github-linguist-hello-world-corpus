@@ -6,13 +6,13 @@ Origin: copy of the original `examples/#582 R/hello.r` file.
 
 Main artifact: `hello.rhistory`.
 
-Control provided, from the folder of the variant:
+Planned check, from the variant folder:
 
 ```text
 R --vanilla: loadhistory("hello.rhistory"); inspect saved commands
 ```
 
-Expected result: stdout Hello, World! and newline..
+Expected result: stdout Hello, World! and newline.
 
 Status: created; syntax and behavior not verified.
 

@@ -11,7 +11,7 @@ Run `metaeditor64.exe /portable /compile:<hello.mq5> /log:<compile.log> followed
 <details>
 <summary>Earlier instructions and evidence</summary>
 
-Run a MQL5 script that writes greeting in the local registry.
+Run an MQL5 script that writes the greeting to the local log.
 
 Canonical type `programming`, language_id `427`.
 
@@ -23,7 +23,7 @@ From the example directory:
 Compile hello.mq5 in MetaEditor; run the script in the test terminal.
 ```
 
-Expected result: compilation without errors; Experts register contains Hello, World!.
+Expected result: compilation without errors; the Experts log contains Hello, World!.
 
 Example distinct from MQL4. No trading or communication functions.
 

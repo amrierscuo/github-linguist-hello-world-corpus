@@ -1,6 +1,6 @@
 # #671 Smarty
 
-Fill and make Smarty with a target parameter.
+Compile and render Smarty with a target parameter.
 
 Canonical type `programming`, language_id `353`.
 
@@ -12,9 +12,9 @@ From the example directory:
 php verify.php
 ```
 
-Expected result: exact rendering template Hello, World! and newline.
+Expected result: exact rendered template Hello, World! and a newline.
 
-SMARTY_HOME indicates the original installation and SMARTY_BUILD an external cache directory to the corpus.
+SMARTY_HOME points to the original installation and SMARTY_BUILD to a cache directory outside the corpus.
 
 Recorded status: syntax verified; behavior verified. Toolchain: PHP 8.3.6 + Smarty 4.5.4 original engine. [Log](verification/result.json).
 

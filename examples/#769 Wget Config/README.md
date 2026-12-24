@@ -2,27 +2,27 @@
 
 Canonical entry `Wget Config`, type `data`, language_id `668457123`.
 
-Configuration GNU Original Wget setting User-Agent on `Hello, World!`, with timeout and limited number of attempts; a local resource returns the same greeting.
+Original GNU Wget configuration that sets User-Agent to `Hello, World!`, with limited timeout and number of attempts; a local resource returns the same greeting.
 
 ## Toolchain and reproduction
 
 GNU Wget, GNU Wget 1.21.4 built on linux-gnu.. Test environment: **Windows x64, Ubuntu 24.04 WSL2 for Linux tools**.
 
-Linux: GNU Wget 1.21.4 and Python 3.12; start the command in the directory of the example.The driver sets WGETRC on the local .wgetrc, opens a temporary loopback port and closes the server at the end of the test.
+Linux: GNU Wget 1.21.4 and Python 3.12; start the command in the example directory. The driver sets WGETRC to the local .wgetrc, opens a temporary loopback port and closes the server at the end of the test.
 
-Command/procedure from the directory of the example, unless explicit indications:
+Command/procedure from the directory of the example, unless explicitly indicated otherwise:
 
 ```text
 python3 verify.py
 ```
 
-Expected result: Hello, World! response, User-Agent observed Hello, World! and PASS.
+Expected result: Response Hello, World!, observed User-Agent Hello, World! and PASS.
 
 ## Status and evidence
 
 Artifact **created**; syntax **verified**; behavior **verified**.
 
-The real wget command reads the config and sends the HTTP request. The server observes the User-Agent value, while the driver also controls the received body. No request to an external host is required.
+The real wget command reads the config and sends the HTTP request. The server observes the User-Agent value, while the driver also checks the received body. No request to an external host is required.
 
 Remaining requirements:
 

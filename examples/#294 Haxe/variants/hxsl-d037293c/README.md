@@ -1,12 +1,12 @@
 # 0294: Haxe: `.hxsl`
 
-Role: Haxe class with shader HXSL Heaps real in SRC and constant greeting side host. The constant contains greeting; shader produces uniform color and does not draw letters.
+Role: Haxe class with a real Heaps HXSL shader in SRC and a host-side greeting constant. The constant contains the greeting; the shader produces a uniform color and does not draw letters.
 
-Origin: Original source written for the specific role of the variant, using the mentioned documentation.
+Origin: Original source written for the specific role of the variant, using the cited documentation.
 
 Required toolchain: Haxe4.3.3, Ubuntu package4.3.3-1build2. The exact toolchain version for this variant was not verified in this batch.
 
-Proposed verification procedure, not performed, by the directory of the variant:
+Proposed verification procedure, not performed, from the variant directory:
 
 ```text
 In a working directory copy GreetingShader.hxsl as GreetingShader.hx; with Haxe + Heaps: haxe -lib heaps -main Main --interp. The native importer for the suffix and GPU rendering remain to be verified.
@@ -18,7 +18,7 @@ Individual status: artifact created `true`, syntax verified `false`, behavior ve
 
 Blockers:
 
-- The variant has not been subject to a new test of the original parser/compiler/runtime; the verifications of the main source are not inherited.
+- The variant has not been tested again with the original parser/compiler/runtime; the verifications of the main source are not inherited.
 - Heaps/HXSL not prepared with compatible version; macro compilation not performed.The historical frontend for the suffix .hxsl and the rendering GPU were not tested.
 
 SHA-256 of variant files:

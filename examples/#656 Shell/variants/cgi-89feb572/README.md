@@ -6,17 +6,17 @@
 
 POSIX shell CGI with header and body.
 
-Provenience: original example written for the role of this suffix.
+Origin: original example written for the role of this suffix.
 
 Main artifact: `hello.cgi`.
 
-Control provided, from the folder of the variant:
+Planned check, from the variant folder:
 
 ```text
 sh hello.cgi
 ```
 
-Expected result: header Content-Type and body Hello, World!.
+Expected result: header Content-Type and body Hello, World!
 
 Status: created; syntax and behavior not verified.
 

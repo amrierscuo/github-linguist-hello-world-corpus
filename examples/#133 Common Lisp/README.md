@@ -32,7 +32,7 @@ Exit 0; stdout Hello, World! followed by newline.
 
 Artifact **created**; syntax **verified**; behavior **verified**.
 
-The authentic SBCL reader and compiler perform the original form. concatenate uses the string result type; the ~A format directive writes the content and ~% adds newline.
+The authentic SBCL reader and compiler execute the original form. concatenate uses the string result type; the ~A format directive writes the content and ~% adds a newline.
 
 Remaining requirements:
 
@@ -40,11 +40,11 @@ No residual requirement for the stated scope.
 
 Actual log: [native.json](verification/native.json), with commands, exit codes, stdout/stderr,
 toolchain versions and SHA-256 values for the artifacts. The `path_normalization` property documents
-local route replacements. `<corpus>` identifies the relative files included in
+local path replacements. `<corpus>` identifies the related files included in the
 final corpus, which were first verified in the staging directory.
-sources remain those identified by checksums. The only offspring of availability
-instruments do not attest parsing or execution.
-in the work directory and are not included in the corpus.
+The sources remain those identified by checksums. Availability checks of the
+tools alone do not attest parsing or execution.
+Dependencies and products stay in the work directory and are not included in the corpus.
 
 ## Primary sources
 

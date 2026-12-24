@@ -2,17 +2,17 @@
 
 Type stub Python: describes the function, does not perform the body.
 
-Provenience: original example written for the role of this suffix.
+Origin: original example written for the role of this suffix.
 
 Main artifact: `hello.pyi`.
 
-Control provided, from the folder of the variant:
+Planned check, from the variant folder:
 
 ```text
 mypy main.py --strict
 ```
 
-Expected result: accepted interface and implementation returns greeting.
+Expected result: interface accepted and implementation returns the greeting
 
 Status: created; syntax and behavior not verified.
 

@@ -10,7 +10,7 @@ Official Nette NEON PHP decoder source snapshot — nette/neon 3.5-dev snapshot;
 
 Original source nette/neon branch 3.5-dev, PHP CLI 8.3.6; snapshot and SHA of the decoder in the log.
 
-Command/procedure from the directory of the example, unless explicit indications:
+Command/procedure from the directory of the example, unless explicitly indicated otherwise:
 
 ```text
 php -n verify.php /path/to/nette-neon hello.neon
@@ -22,7 +22,7 @@ Expected result: Hello, World! and PASS of the exact map.
 
 Artifact **created**; syntax **verified**; behavior **verified**.
 
-The authentic Nette decoder produces the waiting map; the helper compares data and prints greeting.
+The genuine Nette decoder produces the expected map; the helper compares the data and prints the greeting.
 
 Remaining requirements:
 

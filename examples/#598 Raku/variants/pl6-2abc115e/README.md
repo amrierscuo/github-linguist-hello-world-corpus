@@ -6,13 +6,13 @@ Origin: copy of the original `examples/#598 Raku/hello.raku` file.
 
 Main artifact: `hello.pl6`.
 
-Control provided, from the folder of the variant:
+Planned check, from the variant folder:
 
 ```text
 raku hello.pl6
 ```
 
-Expected result: stdout Hello, World! and newline..
+Expected result: stdout Hello, World! and newline.
 
 Status: created; syntax and behavior not verified.
 

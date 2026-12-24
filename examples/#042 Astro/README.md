@@ -2,7 +2,7 @@
 
 Original canonical entry and order from reference/languages.yml.
 
-Calculate greeting in the frontmatter Astro and render a HTML document with h1 Hello, World!.
+Compute the greeting in the Astro frontmatter and render an HTML document with h1 Hello, World!.
 
 ## Toolchain and reproduction
 
@@ -19,9 +19,9 @@ node verify.mjs .tools src/pages/index.astro
 
 Artifact created; syntax verified; behavior verified.
 
-The official Astro builder compiles and renders the original source. The frontmatter calculates the greeting and the HTML product file contains the expected h1 title. The old incompatible container is replaced with the normal static build.
+The official Astro builder compiles and renders the original source. The frontmatter calculates the greeting and the produced HTML file contains the expected h1 title. The old incompatible container is replaced with the normal static build.
 
-Expected result: Hello, World!; for Astro is the content of a h1 in the HTML document.
+Expected result: HTML containing <h1>Hello, World!</h1>.
 
 Real log: [verification/native.json](verification/native.json) with commands, versions, exit code, stdout/stderr and SHA-256. No access to cloud services or remote databases.
 

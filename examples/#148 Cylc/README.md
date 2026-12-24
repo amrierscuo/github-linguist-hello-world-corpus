@@ -17,15 +17,15 @@ The canonical entry and order come from the corpus's `reference/languages.yml`. 
 
 ## Goal
 
-Define a Cylc workflow to a cycle with a task that prints Hello, World!.
+Define a one-cycle Cylc workflow with a task that prints Hello, World!.
 
-flow.cylc uses cycling mode integer and graph R1, with explicit task runtime. The test is for the original configuration and graph validator. In order to verify the behavior of scheduling, you need to run install/play and check the job log; you do not count a simple manual execution of the shell script.
+flow.cylc uses integer cycling mode and an R1 graph, with an explicit task runtime. The test covers the original configuration and graph validator. To verify the scheduling behavior, you need to run install/play and check the job log; a simple manual execution of the shell script does not count.
 
 ## Toolchain and reproduction
 
 Cylc Flow 8.6.6; Python 3.12.3 on Ubuntu WSL
 
-Commands in the example folder with the toolchain available in PATH. Use a temporary copy: databases, objects, audio and other test outputs do not belong to the corpus.
+Commands in the example folder with the toolchain available in PATH. Use a temporary copy: databases, objects, audio and other test outputs do not belong in the corpus.
 
 ```text
 cylc validate .
@@ -38,13 +38,13 @@ cylc play corpus-greeting
 
 ## Expected result and status
 
-Workflow valid; the greeting/1 job produces Hello, World! and the workflow concludes the only cycle.
+Workflow valid; the greeting/1 job produces Hello, World! and the workflow completes its only cycle.
 
 Artifact created: yes. syntax verified: no. behavior verified: no.
 
 The `verification/toolchain.json` log records versions and provenance, SHA-256 of the source, actual commands, exit, stdout and stderr normalized.
 
-Commitments: Cylc 8.6.6 properly starts CLI, but validated does not end within 90 seconds in WSL. The attempt is recorded and the related process has been arrested; scheduler and task have not been initiated.
+Blockers: Cylc 8.6.6 starts the CLI correctly, but validate does not finish within 90 seconds in WSL. The attempt is recorded and the related process was stopped; scheduler and task were not started.
 
 ## Primary sources
 

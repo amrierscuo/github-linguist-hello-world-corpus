@@ -4,9 +4,9 @@ Canonical entry from the corpus's `reference/languages.yml`. The reference and i
 
 ## Goal
 
-Fill and execute a concatenation of strings in the VM Berry.
+Compile and run a string concatenation in the Berry VM.
 
-The build of the original interpreter only omits the optional readline dependence for the interactive console.The parser and VM of file execution are those of the upstream project.
+The build of the original interpreter omits only the optional readline dependency for the interactive console. The parser and file execution VM are those of the upstream project.
 
 ## Toolchain and reproduction
 
@@ -28,7 +28,7 @@ exact stdout: Hello, World! followed by newline; exit 0.
 
 Artifact created: yes. syntax verified: yes. behavior verified: yes.
 
-The `verification/toolchain.json` log records actual commands, versions/origin of the toolchain, output codes, stdout/stderr and SHA-256 of the proven sources.
+The `verification/toolchain.json` log records actual commands, versions/origin of the toolchain, exit codes, stdout/stderr and SHA-256 of the tested sources.
 
 ## Primary sources
 

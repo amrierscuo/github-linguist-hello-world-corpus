@@ -2,17 +2,17 @@
 
 biblatex citation style with a greetingcite command.
 
-Provenience: original example written for the role of this suffix.
+Origin: original example written for the role of this suffix.
 
 Main artifact: `hello.cbx`.
 
-Control provided, from the folder of the variant:
+Planned check, from the variant folder:
 
 ```text
 LaTeX/biber local document using citestyle=hello; invoke greetingcite
 ```
 
-Expected result: quote Hello, World!.
+Expected result: citation Hello, World!
 
 Status: created; syntax and behavior not verified.
 

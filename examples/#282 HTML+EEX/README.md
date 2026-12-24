@@ -1,12 +1,12 @@
 # #282 HTML+EEX
 
-Voice and canonical order of the `reference/languages.yml` of the corpus.Sources and fixtures are original.
+Entry and canonical order of the corpus's `reference/languages.yml`. Sources and fixtures are original.
 
 ## Goal
 
 Render HTML+EEx and replace audience with World.
 
-EEx.eval_file analyzes the template and performs the expression with binding audience. The maker is original EEx. The test launcher sets ROOTDIR/BINDIR for the isolated ERTS and then performs original erlexec; it does not replace parser or maker.
+EEx.eval_file analyzes the template and executes the expression with the audience binding. The renderer is the original EEx. The test launcher sets ROOTDIR/BINDIR for the isolated ERTS and then runs the original erlexec; it does not replace the parser or renderer.
 
 ## Toolchain and reproduction
 

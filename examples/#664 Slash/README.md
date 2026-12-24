@@ -11,11 +11,11 @@ Run `slash hello.sl`.
 <details>
 <summary>Earlier instructions and evidence</summary>
 
-Evaluate a Slash template and make greetings.
+Evaluate a Slash template and render the greeting.
 
 Canonical type `programming`, language_id `349`.
 
-Suggested toolchain: Slash CLI SAPI original.
+Suggested toolchain: original Slash CLI SAPI.
 
 From the example directory:
 
@@ -23,11 +23,11 @@ From the example directory:
 slash-cli hello.sl
 ```
 
-Expected result: stdout Hello, World! and newline.
+Expected result: stdout Hello, World! and a newline.
 
 The template uses the output expression of Slash; Ruby ERB does not verify its engine.
 
-Initial state: created; syntax and behavioral verification pending. Toolchain not yet performed: syntax and behavior remain pending.
+Initial state: created; syntax and behavioral verification pending. Toolchain not yet run: syntax and behavior remain pending.
 
 Sources:
 

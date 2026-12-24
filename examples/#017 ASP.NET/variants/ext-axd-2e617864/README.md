@@ -1,22 +1,22 @@
 # 0017 ASP.NET: variant `.axd`
 
-Role: Fixture text resource AXD served by an IHttpHandler ASP.NET explicitly recorded in Web.config. The AXD file contains the actual payload of the endpoint; this context does not define a standard ASP.NET source.
+Role: AXD textual resource fixture served by an ASP.NET IHttpHandler explicitly registered in Web.config. The AXD file contains the actual payload of the endpoint; this context does not define a standard ASP.NET source.
 
 Type: **adapted**. Starting model: examples/#017 ASP.NET/hello.aspx; adapted/original content for this suffix.
 
-Original variable adapted to the role of the suffix; the existing main files are not modified. No verification is inherited from the model.
+Original variant adapted to the role of the suffix; the existing main files are not modified. No verification is inherited from the model.
 
 ## Verification command or procedure
 
-From the directory of the variant, except for explicit references to the model. `<output>`
-indicates an external temporary directory; dependencies and compiled products do not
+From the variant directory, except for explicit references to the model. `<output>`
+indicates an external temporary directory; dependencies and compiled products are not
 part of the deliverable.
 
 ```text
 Copy all the variant files to a temporary ASP.NET Framework 4.x site; IISExpress.exe /path:<absolute-copy> /port:18717 /clr:v4.0; from another terminal Invoke-WebRequest http://127.0.0.1:18717/hello.axd -UseBasicParsing; compare Content with Hello, World! plus LF.
 ```
 
-Expected result: GET / hello.axd answers 200 text/plain UTF - 8 with the content of Hello, World! fixtures followed by LF.
+Expected result: GET /hello.axd responds 200 text/plain UTF-8 with the content of the fixture Hello, World! followed by LF.
 
 ## Status
 

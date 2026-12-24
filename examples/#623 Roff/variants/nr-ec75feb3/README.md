@@ -10,13 +10,13 @@ Origin: copy of the original `examples/#623 Roff/hello.roff` file.
 
 Main artifact: `hello.nr`.
 
-Control provided, from the folder of the variant:
+Planned check, from the variant folder:
 
 ```text
 groff -Tascii hello.nr
 ```
 
-Expected result: Text output contains Hello, World!..
+Expected result: Text output contains Hello, World!.
 
 Status: created; syntax and behavior not verified.
 

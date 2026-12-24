@@ -1,6 +1,6 @@
 # #231 GLSL OpenGL rendering
 
-The original fragment shader GLSL 450 is compiled and executed in an OpenGL 4.5 pipeline. The framebuffer 13x1 RGB8 contains the `Hello, World!` greeting, a ASCII byte per pixel and the same value in all three RGB channels.
+The original GLSL 450 fragment shader is compiled and executed in an OpenGL 4.5 pipeline. The 13x1 RGB8 framebuffer contains the `Hello, World!` greeting, an ASCII byte per pixel and the same value in all three RGB channels.
 
 Canonical type `programming`, language_id `124`.
 
@@ -21,7 +21,7 @@ From the folder of this example:
 LIBGL_ALWAYS_SOFTWARE=1 /tmp/corpus-glsl-venv/bin/python verification/render_opengl.py --stage frag hello.frag
 ```
 
-The driver uploads the original file without modifying the text, connects it to a fixture shader vertex, draws a triangle covering the target and reads all 39 byte RGB by framebuffer.
+The driver loads the original file without modifying the text, links it to a fixture vertex shader, draws a triangle covering the target and reads all 39 RGB bytes from the framebuffer.
 
 For an original geometry variant, the driver records transform feedback and a native query on the primitive number, for example:
 
@@ -29,9 +29,9 @@ For an original geometry variant, the driver records transform feedback and a na
 LIBGL_ALWAYS_SOFTWARE=1 /tmp/corpus-glsl-venv/bin/python verification/render_opengl.py --stage geom variants/ext-geo-2e67656f/hello.geo
 ```
 
-This produces 13 float, reads the actual buffer of the pipeline and verifies primitive emitted 13, i13byte ASCII recovered and a numerical error less than 1e-6.
+This produces 13 floats, reads the actual buffer of the pipeline and verifies 13 primitives emitted, 13 ASCII bytes recovered and a numerical error less than 1e-6.
 
-The SPIR -V compilation remains reproducible with a temporary output directory:
+The SPIR-V compilation remains reproducible with a temporary output directory:
 
 ```sh
 glslangValidator -V --target-env vulkan1.2 -S frag hello.frag -o /tmp/corpus-hello.spv
@@ -42,7 +42,7 @@ spirv-val --target-env vulkan1.2 /tmp/corpus-hello.spv
 
 Syntax and semantics of the main sample verified. All 23 shaders of the corpus were compiled separately with the explicit stage and their SPIR-V was validated. The 9 fragment and the 4 geometry variants were loaded and run individually in the OpenGL pipeline.
 
-The 6 variants vertex, 2 tessellation and 2 ray-tracing have only syntax verified; their execution remains pending.
+The 6 vertex, 2 tessellation and 2 ray-tracing variants have only syntax verified; their execution remains pending.
 
 The [native log](verification/opengl_native.json) keeps the actual commands, versions, UTC timestamps, exit/stdout/stderr, SHA256 and measurements. The RGB8 readback is exact; the 13 code points are `72,101,108,108,111,44,32,87,111,114,108,100,33`.
 

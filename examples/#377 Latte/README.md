@@ -1,16 +1,16 @@
 # #377 Latte
 
-Voice and canonical order of the `reference/languages.yml` of the corpus.Sources and fixtures are original.
+Entry and canonical order of the corpus's `reference/languages.yml`. Sources and fixtures are original.
 
 ## Goal
 
-Fill out and make a Latte template with audience=World.
+Compile and render a Latte template with audience=World.
 
-The original Latte\Engine and renderToString. The driver loads the original files via PSR4 autoload; the template is analyzed and compiled by the Milk engine, not replaced manually.
+The original Latte\Engine and renderToString. The driver loads the original files via PSR4 autoload; the template is parsed and compiled by the Latte engine, not replaced manually.
 
 ## Toolchain and reproduction
 
-Latte3.0.26, PHP8.3.6 with tokenizer
+Latte 3.0.26, PHP 8.3.6 with tokenizer
 
 Commands in the example folder with the tools available in PATH. Use a temporary copy for build and output; test dependencies are isolated in work.
 

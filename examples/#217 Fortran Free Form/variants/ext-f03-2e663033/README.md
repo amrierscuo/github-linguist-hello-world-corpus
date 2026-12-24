@@ -4,7 +4,7 @@
 
 **Syntax and behavior verified** for `.f03`. Compiled and ran the exact variant with the declared fixed or free source form; .fpp also used the compiler preprocessor. [Recorded evidence](../../verification/native_20261104_followup_2e663033.json).
 
-Role: Fortran free form source, distinguished by the heading Fortran fixed form.
+Role: free-form Fortran source, distinct from the fixed-form Fortran entry.
 
 Variant type: **alias**. Byte-identical copy of examples/#217 Fortran Free Form/hello.f90
 
@@ -12,15 +12,15 @@ Byte-identical copy of the stated model: byte equality is not equivalent to a ne
 
 ## Verification command or procedure
 
-From the directory of the variant, except for explicit references to the model. `<output>`
-indicates an external temporary directory; dependencies and compiled products do not
+From the variant directory, except for explicit references to the model. `<output>`
+indicates an external temporary directory; dependencies and compiled products are not
 part of the deliverable.
 
 ```text
 gfortran -x f95 -ffree-form hello.f03 -o <output>/hello; <output>/hello
 ```
 
-Expected result: Compilation/run exit 0; exact greeting followed by newline.
+Expected result: Compile/run exit 0; exact greeting followed by a newline.
 
 ## Earlier status and evidence
 Artifact: **created**.

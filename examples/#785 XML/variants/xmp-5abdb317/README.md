@@ -2,17 +2,17 @@
 
 Original XMP RDF metadata packet.
 
-Provenience: original example written for the role of this suffix.
+Origin: original example written for the role of this suffix.
 
 Main artifact: `hello.xmp`.
 
-Control provided, from the folder of the variant:
+Planned check, from the variant folder:
 
 ```text
 XMP/RDF parser local packet
 ```
 
-Expected result: dc:description Hello, World!.
+Expected result: dc:description Hello, World!
 
 Status: created; syntax and behavior not verified.
 

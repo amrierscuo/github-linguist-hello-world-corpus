@@ -15,13 +15,13 @@ Canonical entry and order from reference/languages.yml. The source and fixtures 
 
 ## Goal
 
-Perform an XProc3 pipeline that produces a greeting document.
+Run an XProc3 pipeline that produces a greeting document.
 
 The identity pipeline uses an original inline input and result port. A generic XML parser does not verify the pipeline language.
 
 ## Toolchain and reproduction
 
-Processor XProc3 as XML Calabash3, version to be recorded
+XProc3 processor such as XML Calabash3, version to be recorded
 
 Commands from the example folder; use tools installed in PATH and a temporary copy for build/output. The test dependencies are isolated in work.
 
@@ -35,7 +35,7 @@ Document <greeting>Hello, World!</greeting>.
 
 Artifact created: yes. syntax verified: no. behavior verified: no.
 
-Documented source; no original parser/compiler/runtime performed for this item.
+Documented source; no original parser/compiler/runtime was run for this item.
 
 Blockers: XProc3 processor not set up; validation and pipeline pending.
 

@@ -2,17 +2,17 @@
 
 VoiceXML with original prompt.
 
-Provenience: original example written for the role of this suffix.
+Origin: original example written for the role of this suffix.
 
 Main artifact: `hello.vxml`.
 
-Control provided, from the folder of the variant:
+Planned check, from the variant folder:
 
 ```text
 VoiceXML engine local document
 ```
 
-Expected result: Hello, World! prompt.
+Expected result: prompt Hello, World!
 
 Status: created; syntax and behavior not verified.
 

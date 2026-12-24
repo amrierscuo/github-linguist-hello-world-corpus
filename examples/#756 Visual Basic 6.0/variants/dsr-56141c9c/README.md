@@ -12,13 +12,13 @@ Supporting files:
 - `LICENSE-Apache-OpenOffice-Apache-2.0.txt`: full Apache License 2.0 text.
 - `source_provenance.json`: upstream commit, license and SHA-256 of both files.
 
-Control provided, from the folder of the variant:
+Planned check, from the variant folder:
 
 ```text
 VB6 IDE: add Wizard.Dsr to an Add-In project (it also needs Wizard.frm and Wizard.bas from the upstream folder) and compile
 ```
 
-Expected result: the IDE loads the AnalysisWizard Add-In designer without errors.
+Expected result: the IDE loads the AnalysisWizard Add-In designer without errors
 
 Status: genuine third-party artifact; syntax and behavior not verified.
 

@@ -35,9 +35,9 @@ Hello, World! followed by a newline; exit0.
 
 Artifact created: yes. syntax verified: no. behavior verified: no.
 
-Documented source; no original parser/compiler/runtime performed for this item.
+Documented source; no original parser/compiler/runtime was run for this item.
 
-Commitments: Compiler/runtime Portugol Studio not prepared.
+Blockers: Portugol Studio compiler/runtime not set up.
 
 ## Primary sources
 

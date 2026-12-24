@@ -17,7 +17,7 @@ Run `pact < a REPL input containing (load "hello.pact")`.
 
 Canonical entry `Pact`, type `programming`, language_id `756774415`.
 
-Evaluate a binding and format of the Pact Kadena language in the local REPL.
+Evaluate a binding and format of the Kadena Pact language in the local REPL.
 
 ## Toolchain and reproduction
 
@@ -25,19 +25,19 @@ Required genuine compiler/runtime, unavailable / not verified. Test environment:
 
 It requires the Pact interpreter of kadena-io/pact, with the REPL print function.
 
-Command/procedure from the directory of the example, unless explicit indications:
+Command/procedure from the directory of the example, unless explicitly indicated otherwise:
 
 ```text
 pact; (load "hello.pact")
 ```
 
-Expected result: The conformed result contains Hello, World!, according to the framework described.
+Expected result: The conforming result contains Hello, World!, according to the described scope.
 
 ## Status and evidence
 
 Artifact **created**; syntax verification **pending**; behavioral verification **pending**.
 
-Original Pact Source; toolchain absent. This entry indicates the Kadena smart contract language. No deployments or accounts needed.
+Original Pact source; toolchain absent. This entry refers to the Kadena smart contract language. No deployments or accounts needed.
 
 Remaining requirements:
 

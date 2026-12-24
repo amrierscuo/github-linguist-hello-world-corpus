@@ -12,9 +12,9 @@ m68k-linux-gnu-as -m68000 -o <output>/hello.o hello.x68; m68k-linux-gnu-ld -o <o
 
 Artifact **created**; syntax **verified**; behavior **verified**.
 
-The original toolchain has controlled this specific variant.The BitBake task or the executable m68k produces Hello, World! and ends with exit 0. Exit does not come only from equality with the main sample.
+The original toolchain checked this specific variant. The BitBake task or the m68k executable produces Hello, World! and ends with exit 0. The result does not come only from equality with the main sample.
 
-Try: [finish_variants.json](../../verification/finish_variants.json), with commands, UTC, versions, exit code, output and hash.
+Test: [finish_variants.json](../../verification/finish_variants.json), with commands, UTC, versions, exit code, output and hash.
 
 ## Verified Sources
 

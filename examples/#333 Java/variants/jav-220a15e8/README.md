@@ -4,25 +4,25 @@
 
 **Syntax and behavior verified** on November 4, 2026. Copy .jav byte-identically as Hello.java, compile and execute; run the original .jsh as JShell input with local execution engine. [Evidence](../../verification/native_20261104_333_variants_result.json).
 
-Role: historical Alias of Java source; javac requires the name hello.java for the public class.
+Role: historical alias of Java source; javac requires the name hello.java for the public class.
 
 Origin: Byte-identical copy of the original corpus source: examples/#333 Java/hello.java.
 
 Required toolchain: OpenJDK 21.0.12. The exact toolchain version for this variant was not verified in this batch.
 
-Proposed verification procedure, not performed, by the directory of the variant:
+Proposed verification procedure, not performed, from the variant directory:
 
 ```text
 Copy hello.jav into a build directory as hello.java; javac hello.java; java Hello
 ```
 
-Expected result: stdout Hello, World! and LF, 0. output
+Expected result: stdout Hello, World! and LF, exit 0.
 
 Earlier status (before this check): Individual status: artifact created `true`, syntax verified `false`, behavior verified `false`. Greeting data or configuration alone does not establish execution.
 
 Blockers:
 
-- The variant has not been subject to a new test of the original parser/compiler/runtime; the verifications of the main source are not inherited.
+- The variant has not been tested again with the original parser/compiler/runtime; the verifications of the main source are not inherited.
 
 SHA-256 of variant files:
 

@@ -12,15 +12,15 @@ Byte-identical copy of the stated model: byte equality is not equivalent to a ne
 
 ## Verification command or procedure
 
-From the directory of the variant, except for explicit references to the model. `<output>`
-indicates an external temporary directory; dependencies and compiled products do not
+From the variant directory, except for explicit references to the model. `<output>`
+indicates an external temporary directory; dependencies and compiled products are not
 part of the deliverable.
 
 ```text
 original EJS: ejs.renderFile("hello.jst", {greeting:"Hello, World!"}); check h1.
 ```
 
-Expected result: HTML exactly <h1> Hello, World! </h1> more newline; <world> is escaped correctly.
+Expected result: HTML exactly <h1>Hello, World!</h1> plus newline; <world> is escaped correctly.
 
 ## Earlier status
 Artifact: **created**.

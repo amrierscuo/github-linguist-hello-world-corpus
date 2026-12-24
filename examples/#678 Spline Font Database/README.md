@@ -27,11 +27,11 @@ From the example directory:
 fontforge -lang=ff -c 'Open($1); Print($fullname);' hello.sfd
 ```
 
-Expected result: FontForge accepts font and FullName Hello, World! law.
+Expected result: FontForge accepts the font and reads FullName Hello, World!.
 
-The font contains metadata and no glyph: the goal is the font name, not the rendering of greeting.
+The font contains metadata and no glyph: the goal is the font name, not the rendering of the greeting.
 
-Initial state: created; syntax and behavioral verification pending. Toolchain not yet performed: syntax and behavior remain pending.
+Initial state: created; syntax and behavioral verification pending. Toolchain not yet run: syntax and behavior remain pending.
 
 Sources:
 

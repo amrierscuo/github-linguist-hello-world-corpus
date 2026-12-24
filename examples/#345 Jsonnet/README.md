@@ -8,27 +8,27 @@ Latest extension checks:
 
 Canonical entry `Jsonnet`, type `programming`, language_id `664885656`.
 
-Evaluate a Jsonnet object with local binding and chained string.
+Evaluate a Jsonnet object with local binding and concatenated string.
 
 ## Toolchain and reproduction
 
 Official Jsonnet C++ compiler/evaluator, Jsonnet commandline interpreter v0.20.0. Test environment: **Windows x64, Ubuntu 24.04 WSL2 for Linux tools**.
 
-Jsonnet C++ 0.20.0 official from the Ubuntu package, extracted under work without global installation.
+Official Jsonnet C++ 0.20.0 from the Ubuntu package, extracted under work without global installation.
 
-Command/procedure from the directory of the example, unless explicit indications:
+Command/procedure from the directory of the example, unless explicitly indicated otherwise:
 
 ```text
 jsonnet hello.jsonnet
 ```
 
-Expected result: JSON exact { "message": "Hello, World!" }; exit 0.
+Expected result: Exact JSON {"message":"Hello, World!"}; exit 0.
 
 ## Status and evidence
 
 Artifact **created**; syntax **verified**; behavior **verified**.
 
-The true assessor produces JSON; the verification reads that product and compares exactly the message field.
+The true evaluator produces JSON; the verification reads that product and compares exactly the message field.
 
 Remaining requirements:
 

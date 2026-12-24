@@ -1,6 +1,6 @@
 # #245 Gherkin
 
-Execute a Gherkin scenario that composes greeting to the World recipient.
+Run a Gherkin scenario that composes the greeting for the recipient World.
 
 ## Toolchain
 
@@ -12,13 +12,13 @@ npm install; npx cucumber-js --require steps.cjs hello.feature
 
 ## Expected result
 
-A scenario and three step passed; Then compares exactly Hello, World!.
+One scenario and three steps passed; Then compares exactly Hello, World!.
 
 ## Status
 
 syntax and behavior verified.
 
-steps.cjs is the glue required for behavior Gherkin. The original Cucumber runner interprets Given/When/Then and the JSON real report attestes three step passed; no custom parser.
+steps.cjs is the glue required by Gherkin semantics. The original Cucumber runner interprets Given/When/Then and the real JSON report attests three passed steps; no custom parser.
 
 Actual verification of 2026-10-08T12:17:26.464731+00:00 on Windows x64: [log](verification/result.json).
 The log keeps the SHA-256 of sources and checker, the actual versions and commands, exit codes, stdout/stderr and test limits.

@@ -4,13 +4,13 @@ Canonical entry and order from reference/languages.yml. The source and fixtures 
 
 ## Goal
 
-Analyze a Property List XML and read Hello, World!.
+Parse an XML Property List and read Hello, World!.
 
-Document plist1.0 with a dictionary and a string. The plistlib decoder reads the value without downloading the external DTD.
+plist1.0 document with a dictionary and a string. The plistlib decoder reads the value without downloading the external DTD.
 
 ## Toolchain and reproduction
 
-original plistlib of the standard Python library; version in the log
+Original plistlib of the Python standard library; version in the log
 
 Commands from the example folder; use tools installed in PATH and a temporary copy for build/output. The test dependencies are isolated in work.
 

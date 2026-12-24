@@ -1,6 +1,6 @@
 # #590 RON
 
-Deserialize Rusty Object Notation in a struct Rust and read greeting.
+Deserialize Rusty Object Notation into a Rust struct and read greeting.
 
 Canonical type `data`, language_id `587855233`.
 
@@ -12,9 +12,9 @@ From the example directory:
 cargo run --quiet
 ```
 
-Expected result: struct with Hello, World! string and stdout greeting.
+Expected result: struct with string Hello, World! and greeting stdout.
 
-It is the Rusty Object Notation format of ron-rs, distinguished by Replicated Object Notation.
+It is the Rusty Object Notation format of ron-rs, distinct from Replicated Object Notation.
 
 Recorded status: syntax verified; behavior verified. Toolchain: Rust/Cargo 1.90.0 native official components + ron 0.12 + serde 1. [Log](verification/result.json).
 

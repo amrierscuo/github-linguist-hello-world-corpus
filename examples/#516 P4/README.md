@@ -13,11 +13,11 @@ Run `p4c-bm2-ss -o hello.json hello.p4 && python3 run_switch.py`.
 <details>
 <summary>Earlier instructions and evidence</summary>
 
-Create a P4 header of 104 bit with payload ASCII of greeting and send it to test port 1.
+Create a 104-bit P4 header with the ASCII payload of the greeting and send it to test port 1.
 
 Canonical type `programming`, language_id `348895984`.
 
-Provided Toolchain: p4c bmv2 backend and BMv2 simple_switch in test network.
+Expected toolchain: p4c bmv2 backend and BMv2 simple_switch in a test network.
 
 From the example directory:
 
@@ -25,11 +25,11 @@ From the example directory:
 p4c --target bmv2 --arch v1model hello.p4
 ```
 
-Expected result: successful compilation; issued package contains Hello, World!.
+Expected result: compilation successful; emitted packet contains Hello, World!.
 
 Do not configure switches or real interfaces; behavior requires an isolated BMv2 harness.
 
-Initial state: created; syntax and behavioral verification pending. Toolchain not yet performed: syntax and behavior remain pending.
+Initial state: created; syntax and behavioral verification pending. Toolchain not yet run: syntax and behavior remain pending.
 
 Sources:
 

@@ -9,21 +9,21 @@ Latest extension checks:
 
 Canonical entry `Fortran Free Form`, type `programming`, language_id `761352333`.
 
-Fill out a Fortran 2008 program in free form and print a parametric concatenation.
+Compile a free-form Fortran 2008 program and print a parametric concatenation.
 
 ## Toolchain and reproduction
 
 GNU Fortran compiler extracted locally from Ubuntu, GNU Fortran (Ubuntu 13.3.0-6ubuntu2 ~ 24.04.1 ) 13.3.0. Test environment: **Ubuntu 24.04 WSL2/Linux x86_64**.
 
-GNU Fortran 13.3.0 on Ubuntu 24.04. implied none, character parameter and free form lines distinguish this source from the fixed-shaped voice.
+GNU Fortran 13.3.0 on Ubuntu 24.04. implicit none, character parameter and free-form lines distinguish this source from the fixed-form entry.
 
-Command/procedure from the directory of the example, unless explicit indications:
+Command/procedure from the directory of the example, unless explicitly indicated otherwise:
 
 ```text
 gfortran -std=f2008 -ffree-form hello.f90 -o build/hello; ./build/hello
 ```
 
-Expected result: Compilation/run exit 0; exact greeting followed by newline.
+Expected result: Compile/run exit 0; exact greeting followed by a newline.
 
 ## Status and evidence
 

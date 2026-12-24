@@ -11,7 +11,7 @@ Run `liquidsoap --check hello.liq`.
 <details>
 <summary>Earlier instructions and evidence</summary>
 
-Evaluate a Liquidsoap script that prints greeting without configuring streaming.
+Evaluate a Liquidsoap script that prints the greeting without configuring streaming.
 
 ## Toolchain
 
@@ -19,17 +19,17 @@ Liquidsoap; version to be recorded
 
 ## Commands and procedure
 
-liquidsoap --check hello.liq; liquidsoap --check-and-evaluate hello.liq (check availability option in the selected version)
+liquidsoap --check hello.liq; liquidsoap --check-and-evaluate hello.liq (check the availability of the option in the selected version)
 
 ## Expected result
 
-Type of accepted print; evaluation writes Hello, World!.
+The print type is accepted; evaluation writes Hello, World!.
 
 ## Status
 
-Syntax and behavioral verification pending.
+Syntax and behavior verification pending.
 
-The sample is pure text and does not open sources, devices or streams. The evaluation command must be adapted/recorded according to the actual CLI; there is no generic parser OCaml.
+The sample is pure text and does not open sources, devices or streams. The evaluation command must be adapted/recorded according to the actual CLI; there is no generic OCaml parser.
 
 Remaining requirements:
 - Liquidsoap runtime not set up; parsing/type check and evaluation pending.

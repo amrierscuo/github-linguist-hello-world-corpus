@@ -2,17 +2,17 @@
 
 Chargeable Starlark module that returns greeting.
 
-Provenience: original example written for the role of this suffix.
+Origin: original example written for the role of this suffix.
 
 Main artifact: `hello.bzl`.
 
-Control provided, from the folder of the variant:
+Planned check, from the variant folder:
 
 ```text
 Bazel/Starlark load("//:hello.bzl", "greeting"); print(greeting())
 ```
 
-Expected result: Hello, World! value.
+Expected result: value Hello, World!
 
 Status: created; syntax and behavior not verified.
 

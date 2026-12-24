@@ -21,7 +21,7 @@ Run `eagle-viewer --sch hello.sch --json-only --no-open > design.json && python3
 <details>
 <summary>Earlier instructions and evidence</summary>
 
-Open a schematic EAGLE minimum original with Hello, World! text on the Info 97. layer
+Open a minimal original EAGLE schematic with Hello, World! text on the Info layer 97.
 
 ## Toolchain
 
@@ -42,7 +42,7 @@ syntax and behavior verified on 2026-12-21 (see the top of this page).
 The schematic is an EAGLE XML artifact with drawing/settings/grid/layers/schematic/sheets/plain/text, without invented circuits or components. The vendor's original DTD is retrieved from a third-party mirror and is kept only in work with its hash in the log. The checker uses that complete DTD, not a custom validation.
 
 Actual verification of 2026-10-08T12:01:47.817528+00:00 on Windows x64: [log](verification/result.json).
-Hash of sources/checker, real versions and commands, output codes, stdout/stderr and test limits are in the log.
+Hashes of sources/checker, actual versions and commands, exit codes, stdout/stderr and test limits are in the log.
 
 ## Primary sources and format reference
 

@@ -20,11 +20,11 @@ VK_ICD_FILENAMES=/usr/share/vulkan/icd.d/lvp_icd.json WGPU_BACKEND_TYPE=Vulkan p
 
 `verify_compute.py` requests a fallback adapter and checks that the type is `CPU` and the backend `Vulkan`. It compiles a pipeline from the WGSL file, zero-initializes a storage buffer of 52 bytes, runs one dispatch of one workgroup of 13 invocations, submits the commands and reads the buffer with `queue.read_buffer`. It verifies the thirteen `u32` values and prints the adapter report followed by the greeting.
 
-The previous static test with Naga 27.0.3 is preserved. It can be repeated with Rust 1.90.0 using `cargo run --locked --manifest-path Cargo.toml -- hello.wgsl`; hold `CARGO_HOME` and `CARGO_TARGET_DIR` out of the corpus.
+The previous static test with Naga 27.0.3 is preserved. It can be repeated with Rust 1.90.0 using `cargo run --locked --manifest-path Cargo.toml -- hello.wgsl`; keep `CARGO_HOME` and `CARGO_TARGET_DIR` out of the corpus.
 
 ## Expected result and status
 
-The values read by the buffer are:
+The values read from the buffer are:
 
 ```text
 72 101 108 108 111 44 32 87 111 114 108 100 33

@@ -6,13 +6,13 @@ Origin: copy of the original `examples/#788 XProc/hello.xpl` file.
 
 Main artifact: `hello.xproc`.
 
-Control provided, from the folder of the variant:
+Planned check, from the variant folder:
 
 ```text
 xmlcalabash hello.xproc
 ```
 
-Expected result: Document <greeting> Hello, World! </greeting>.
+Expected result: Document <greeting>Hello, World!</greeting>.
 
 Status: created; syntax and behavior not verified.
 

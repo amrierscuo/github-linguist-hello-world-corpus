@@ -1,6 +1,6 @@
 # #195 EmberScript
 
-Fill out an EmberScript source with the original compiler and run the JavaScript to print Hello, World!.
+Compile an EmberScript source with the original compiler and run the JavaScript to print Hello, World!.
 
 Canonical type `programming`, language_id `103`.
 
@@ -12,9 +12,9 @@ From the example directory:
 node verify.cjs
 ```
 
-Expected result: stdout `Hello, World!\n`, 0. output
+Expected result: stdout `Hello, World!\n`, exit 0.
 
-Greetings use a call to the console that does not depend on Ember classes. It remains an EmberScript source; it is compiled by its compiler, not by pure CoffeeScript.
+The greeting uses a console call that does not depend on Ember classes. It remains an EmberScript source; it is compiled by its own compiler, not by pure CoffeeScript.
 
 Recorded status: syntax verified; behavior verified. Toolchain: Node.js 22.20.0 + ember-script 0.0.14. See [log](verification/verification.log).
 

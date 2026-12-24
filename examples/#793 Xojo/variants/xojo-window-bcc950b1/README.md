@@ -2,17 +2,17 @@
 
 Original draft of the Window component in the format tagged text REALbasic/Xojo. Sintassi/layout/import IDE unchecked; no export of the IDE or identification of the existing project declared.
 
-Provenience: original example written for the role of this suffix.
+Origin: original example written for the role of this suffix.
 
 Main artifact: `hello.xojo_window`.
 
-Control provided, from the folder of the variant:
+Planned check, from the variant folder:
 
 ```text
 Compatible REALbasic/Xojo IDE: import the component into an isolated text project
 ```
 
-Expected result: the component or function properties preserve the greeting Hello, World! Import into the host application remains pending.
+Expected result: properties of the Greeting component/function preserve Hello, World!; host import pending
 
 Status: created; syntax and behavior not verified.
 

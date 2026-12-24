@@ -11,11 +11,11 @@ Run `bash gama-headless.sh input.xml outputs`.
 <details>
 <summary>Earlier instructions and evidence</summary>
 
-Voice and canonical order of the `reference/languages.yml` of the corpus.Sources and fixtures are original.
+Entry and canonical order of the corpus's `reference/languages.yml`. Sources and fixtures are original.
 
 ## Goal
 
-Start a GAMA model and write Hello, World! in the console.
+Initialize a GAMA model and write Hello, World! to the console.
 
 The model declares global/init and a minimal GUI experiment. write uses GAML concatenation; it is not a Java program or a generic configuration file.
 
@@ -35,9 +35,9 @@ The global/init section writes Hello, World! once.
 
 Artifact created: yes. syntax verified: no. behavior verified: no.
 
-Documented source; no native parser/compiler/runtime performed for this item.
+Documented source; no native parser/compiler/runtime was run for this item.
 
-Commitments: GAMA/Eclipse and runtime GAML unprepared; no parser or GAMA experiment was executed.
+Blockers: GAMA/Eclipse and GAML runtime not set up; no parser or GAMA experiment was run.
 
 ## Primary sources
 

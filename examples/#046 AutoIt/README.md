@@ -2,7 +2,7 @@
 
 Canonical entry `AutoIt`, type `programming`, `language_id: 27`.
 
-Write the greeting concatenate on stdout AutoIt and end with code 0.
+Write the concatenated greeting to AutoIt stdout and terminate with code 0.
 
 ## Toolchain and reproduction
 
@@ -16,13 +16,13 @@ Command/procedure from the example directory:
 Au3Check.exe hello.au3; AutoIt3_x64.exe /ErrorStdOut hello.au3
 ```
 
-Expected result: Au3Check: 0 errors and 0 warning; runtime exit 0; stdout Hello, World! followed by CRLF.
+Expected result: Au3Check: 0 errors and 0 warnings; runtime exit 0; stdout Hello, World! followed by CRLF.
 
 ## Status and evidence
 
 Artifact **created**; syntax **verified**; behavior **verified**.
 
-ConsoleWrite produces the stream stdout; a GUI interpreter does not guarantee its display in the prompt without acquisition. The test really captures that stream and normalizes CRLF through text mode.
+ConsoleWrite produces the stdout stream; a GUI interpreter does not guarantee its display in the prompt without capture. The test actually captures that stream and normalizes CRLF through text mode.
 
 Remaining requirements:
 

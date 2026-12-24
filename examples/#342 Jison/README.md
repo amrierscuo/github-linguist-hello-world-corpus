@@ -2,15 +2,15 @@
 
 Canonical entry `Jison`, type `programming`, language_id `284531423`.
 
-Generate a Jison parser for a small greeting grammar and try it on valid and invalid inputs.
+Generate a Jison parser for a small greeting grammar and test it on valid and invalid inputs.
 
 ## Toolchain and reproduction
 
 Official Jison grammar compiler/parser generator, jison 0.4.18. Test environment: **Windows x64, Ubuntu 24.04 WSL2 for Linux tools**.
 
-Jison 0.4.18 and Node.js 22.20.0. hello.jison includes scanners, start symbol and behavior action; the generated JavaScript remains in build.
+Jison 0.4.18 and Node.js 22.20.0. hello.jison includes scanner, start symbol and behavior action; the generated JavaScript remains in build.
 
-Command/procedure from the directory of the example, unless explicit indications:
+Command/procedure from the directory of the example, unless explicitly indicated otherwise:
 
 ```text
 npm install --prefix .tools jison@0.4.18; node verify.cjs .tools build
@@ -22,7 +22,7 @@ Expected result: Parser generated; inputs accepted/rejected as expected; result 
 
 Artifact **created**; syntax **verified**; behavior **verified**.
 
-The authentic generator compiles the grammar and the parser really generated Hello, World! law, a variant with spaces and refuses Reader.
+The authentic generator compiles the grammar and the actually generated parser reads Hello, World!, a variant with spaces and rejects Reader.
 
 Remaining requirements:
 

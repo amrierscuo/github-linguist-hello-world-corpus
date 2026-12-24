@@ -2,7 +2,7 @@
 
 Stata do-file header loaded with include.
 
-Provenience: original example written for the role of this suffix.
+Origin: original example written for the role of this suffix.
 
 Main artifact: `hello.doh`.
 

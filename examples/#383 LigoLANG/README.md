@@ -11,7 +11,7 @@ Run `ligo run interpret greeting --init-file hello.ligo --syntax pascaligo --dep
 <details>
 <summary>Earlier instructions and evidence</summary>
 
-Evaluate a constant greeting string in syntax Baseline PascaLIGO .ligo.
+Evaluate a greeting string constant in the PascaLIGO syntax of the .ligo baseline.
 
 ## Toolchain
 
@@ -27,7 +27,7 @@ The value of greeting is the Hello, World! string.
 
 ## Status
 
-Syntax and behavioral verification pending.
+Syntax and behavior verification pending.
 
 The .ligo canonical extension identifies historical PascaLIGO. The file is not renamed as JsLIGO: recent compilers require a migration path.
 

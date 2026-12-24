@@ -1,12 +1,12 @@
 # 0283: HTML+ERB: `.erb.deface`
 
-Role: Override Deface with insertion directive and ERB body, in app/overrides. hierarchy
+Role: Deface override with insertion directive and ERB body, in the app/overrides hierarchy.
 
-Origin: Original source written for the specific role of the variant, using the mentioned documentation.
+Origin: Original source written for the specific role of the variant, using the cited documentation.
 
 Required toolchain: Ruby3.2.3, ERB from the standard library. The exact toolchain version for this variant was not verified in this batch.
 
-Proposed verification procedure, not performed, by the directory of the variant:
+Proposed verification procedure, not performed, from the variant directory:
 
 ```text
 Deface: place hello.html.erb.deface under app/overrides/posts/show/ and render the view fixture
@@ -18,7 +18,7 @@ Individual status: artifact created `true`, syntax verified `false`, behavior ve
 
 Blockers:
 
-- The variant has not been subject to a new test of the original parser/compiler/runtime; the verifications of the main source are not inherited.
+- The variant has not been tested again with the original parser/compiler/runtime; the verifications of the main source are not inherited.
 
 SHA-256 of variant files:
 

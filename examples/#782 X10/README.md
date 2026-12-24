@@ -15,7 +15,7 @@ Canonical entry and order from reference/languages.yml. The source and fixtures 
 
 ## Goal
 
-Fill in X10 and print Hello, World!.
+Compile X10 and print Hello, World!.
 
 X10 program with main(Rail[String]) and x10.io.Console; the ordinary Java toolchain does not replace X10.
 
@@ -35,9 +35,9 @@ Hello, World! on stdout.
 
 Artifact created: yes. syntax verified: no. behavior verified: no.
 
-Documented source; no original parser/compiler/runtime performed for this item.
+Documented source; no original parser/compiler/runtime was run for this item.
 
-Commitments: Filler X10 unavailable; parser and hanging execution.
+Blockers: X10 compiler unavailable; parser and execution pending.
 
 ## Primary sources
 

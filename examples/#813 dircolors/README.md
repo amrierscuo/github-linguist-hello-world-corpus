@@ -1,6 +1,6 @@
 # #813 dircolors
 
-Apply dircolors and color the name of the fixture of the greeting.
+Apply dircolors and color the name of the greeting fixture.
 
 ## Toolchain
 
@@ -12,16 +12,16 @@ TERM=xterm; eval "$(dircolors -b hello.dircolors)"; ls --color=always -- "Hello,
 
 ## Expected result
 
-The name Hello, World! .hello is preceded by the code ANSI bold-blue 01; 34.
+The name Hello, World!.hello is preceded by the ANSI bold-blue code 01;34.
 
 ## Status
 
 syntax and behavior verified.
 
-dircolors really generates LS_COLORS and ls consumes code for .hello. EXEC 00 disables the color of executables to make reproducible the test also on Windows filesystems mounted in WSL.
+dircolors really generates LS_COLORS and ls consumes the code for .hello. EXEC 00 disables the color of executables to make the test reproducible also on Windows filesystems mounted in WSL.
 
 Real check 2026-10-08T13:39:24.271672+00:00: [log](verification/result.json).
-The log includes SHA-256 of sources/checker, versions, commands, exit codes, stdout/stderr and verification field.
+The log includes SHA-256 of sources/checker, versions, commands, exit codes, stdout/stderr and the scope of the check.
 
 ## Primary sources
 

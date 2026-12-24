@@ -15,27 +15,27 @@ Run `xvfb-run -a renpy.sh <scratch project>`.
 
 Canonical entry `Ren'Py`, type `programming`, language_id `322`.
 
-Show greeting as a dialogue at the start point of an original Ren’Py project.
+Show the greeting as dialogue at the start point of an original Ren’Py project.
 
 ## Toolchain and reproduction
 
 Required genuine renpy compiler/runtime, unavailable / not verified. Test environment: **Windows x64, Ubuntu 24.04 WSL2 for Linux tools**.
 
-Requires Ren’Py SDK compatible and project in current directory with game/script.rpy.
+Requires a compatible Ren’Py SDK and the project in the current directory with game/script.rpy.
 
-Command/procedure from the directory of the example, unless explicit indications:
+Command/procedure from the directory of the example, unless explicitly indicated otherwise:
 
 ```text
 renpy . lint; renpy .
 ```
 
-Expected result: Hello, World! in output or compliant data, according to the scope described.
+Expected result: Hello, World! in the output or in the conforming data, according to the described scope.
 
 ## Status and evidence
 
 Artifact **created**; syntax verification **pending**; behavioral verification **pending**.
 
-Source original label start and statement dialog, no comment. SDK/lint/display unconfigured.
+Original source with a start label and a dialogue statement, no comments. SDK/lint/display not configured.
 
 Remaining requirements:
 

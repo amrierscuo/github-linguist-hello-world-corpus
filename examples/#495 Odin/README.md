@@ -1,6 +1,6 @@
 # #495 Odin
 
-Fill in and execute Odin with fmt.println.
+Compile and execute Odin with fmt.println.
 
 ## Toolchain
 
@@ -21,7 +21,7 @@ syntax and behavior verified.
 
 
 Real check 2026-10-08T13:12:09.149453+00:00: [log](verification/result.json).
-The log includes SHA-256 of sources/checker, versions, commands, exit codes, stdout/stderr and verification field.
+The log includes SHA-256 of sources/checker, versions, commands, exit codes, stdout/stderr and the scope of the check.
 
 ## Primary sources
 

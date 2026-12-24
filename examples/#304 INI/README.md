@@ -6,7 +6,7 @@ Latest extension checks:
 - `.cfg`: Unchanged suffix variant; main example status unchanged. [Evidence](verification/native_20261104_followup_2e636667.json).
 - `.properties`: Unchanged suffix variant; main example status unchanged. [Evidence](verification/native_20261104_followup_2e70726f70657274696573.json).
 
-Read message in a INI greeting section and recover greeting.
+Read message in an INI greeting section and retrieve the greeting.
 
 ## Toolchain
 
@@ -18,13 +18,13 @@ python --version; python verify.py
 
 ## Expected result
 
-Post greeting and correct message value; stdout Hello, World! plus newline.
+Section greeting and value message correct; stdout Hello, World! plus newline.
 
 ## Status
 
 syntax and behavior verified.
 
-The stdlib parser is real and strict=True; the interpolation is disabled because it does not serve the file. verify.py also controls the name of the section.
+The stdlib parser is real and strict=True; interpolation is disabled because the file does not need it. verify.py also checks the name of the section.
 
 Actual verification of 2026-10-08T12:29:57.264907+00:00 on Windows x64: [log](verification/result.json).
 The log keeps the SHA-256 of sources and checker, the actual versions and commands, exit codes, stdout/stderr and test limits.

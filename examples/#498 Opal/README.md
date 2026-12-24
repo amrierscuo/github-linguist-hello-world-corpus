@@ -11,7 +11,7 @@ Run `opal -I . -r browser_bridge --compile hello.opal > greeting.js; node check.
 <details>
 <summary>Earlier instructions and evidence</summary>
 
-Show greeting with alert in the .opal dialect of the baseline.
+Show the greeting with alert in the .opal dialect of the baseline.
 
 ## Toolchain
 
@@ -19,7 +19,7 @@ Opal runtime compatible with StoneCypher/DeepakChopra_Opal
 
 ## Procedure
 
-Charge hello.opal in the runtime compatible with the upstream sample; record compiler and actual procedure.
+Load hello.opal in the runtime compatible with the upstream sample; record the compiler and actual procedure.
 
 ## Expected result
 
@@ -27,12 +27,12 @@ Alert window with Hello, World!.
 
 ## Status
 
-Syntax and behavioral verification pending.
+Syntax and behavior verification pending.
 
-The choice of alerts and comments -- follows the Linguist/upstream sample; it is not replaced with the Ruby Opal language or with the distinct OPAL algebric.
+The choice of alert and -- comments follows the Linguist/upstream sample; it is not replaced with the Ruby Opal language or with the distinct algebraic OPAL.
 
 Remaining requirements:
-- The runtime/compiler historical dialect .opal has not been identified and prepared.
+- The historical runtime/compiler for the .opal dialect has not been identified and set up.
 
 ## Primary sources
 

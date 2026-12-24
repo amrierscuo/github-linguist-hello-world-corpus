@@ -15,7 +15,7 @@ Run `pd -nogui -noaudio -stderr -batch -open max-to-pd.pd after translating the 
 <details>
 <summary>Earlier instructions and evidence</summary>
 
-Open a Max patch and send greeting to print object by clicking the message box.
+Open a Max patch and send the greeting to a print object by clicking the message box.
 
 Canonical type `programming`, language_id `227`.
 
@@ -29,7 +29,7 @@ Open hello.maxpat, click the message box and read the Max Console.
 
 Expected result: patch accepted; console greeting: Hello, World!.
 
-It does not produce audio: it is a message patch with a connection. A generic parser JSON does not validate the namespace or Max execution.
+It does not produce audio: it is a message patch with a connection. A generic JSON parser does not validate the namespace or Max execution.
 
 Sources:
 

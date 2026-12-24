@@ -1,10 +1,10 @@
 # #230 GEDCOM
 
-Voice and canonical order of the `reference/languages.yml` of the corpus.Sources and fixtures are original.
+Entry and canonical order of the corpus's `reference/languages.yml`. Sources and fixtures are original.
 
 ## Goal
 
-Analyze a GEDCOM 5.5.1 and recover a NOTE with Hello, World! value.
+Parse a GEDCOM 5.5.1 and retrieve a NOTE with the value Hello, World!.
 
 HEAD declares version, format and UTF-8; the top-level NOTE has an identifier and TRLR ends the document. The verification uses Parser.parse_file(strict=True) from the original library and checks the resulting NOTE. It is not a complete validation of all the genealogical rules of the standard.
 

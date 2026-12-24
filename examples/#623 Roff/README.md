@@ -38,7 +38,7 @@ Canonical entry and order from reference/languages.yml. The source and fixtures 
 
 Render the Hello, World! paragraph in Roff.
 
-Original roff document without macro package; the test uses formatter and postprocessor GNU groff.
+Original roff document without a macro package; the test uses the GNU groff formatter and postprocessor.
 
 ## Toolchain and reproduction
 

@@ -4,7 +4,7 @@
 
 **Syntax and behavior verified** on November 5, 2026.
 
-Agda typechecked the unchanged main : IO declaration; its GHC backend compiled the FFI putLine implementation and the resulting executable printed exactly Hello, World!.
+Compile main : IO ⊤ with the Agda GHC backend and print exactly Hello, World! through the FFI postulate putLine.
 
 [Native commands, versions, outputs and SHA-256](verification/native_20261105_batch_main.json). [Earlier evidence](verification/environment.json).
 
@@ -37,8 +37,8 @@ agda --compile Hello.agda
 ```
 
 On Unix systems the generated executable is invoked as `./Hello`.
-Expected result: typecheck and compilation without errors; execution with 0 code and
-a row exactly `Hello, World!`.
+Expected result: typecheck and compilation without errors; execution with code 0 and
+a line exactly `Hello, World!`.
 
 ## Status and evidence
 
@@ -48,8 +48,8 @@ of the tested environment. Reviewing the structure against the documentation
 does not count as type checking. The postulate is an FFI boundary: only GHC
 compilation checks the Haskell connection; Agda typecheck alone does not prove the I/O effect.
 
-Log: [environment.json](verification/environment.json), which registers only
-the availability of tools and SHA-256 of the source.
+Log: [environment.json](verification/environment.json), which records only
+the availability of tools and SHA-256 of the source. Paths
 are normalized according to `path_normalization`; no language execution
 is declared.
 

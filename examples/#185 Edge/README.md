@@ -1,6 +1,6 @@
 # #185 Edge
 
-Render a Edge template by replacing targets with World and get Hello, World!.
+Render an Edge template replacing target with World and obtain Hello, World!.
 
 Canonical type `markup`, language_id `460509620`.
 
@@ -12,7 +12,7 @@ From the example directory:
 node verify.cjs
 ```
 
-Expected result: exact stdout `Hello, World!\n`, 0. output
+Expected result: exact stdout `Hello, World!\n`, exit code 0.
 
 The data passed to the renderer is local and constant. No web server is started.
 

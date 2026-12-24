@@ -12,7 +12,7 @@ From the example directory:
 lua hello.lua
 ```
 
-Expected result: stdout Hello, World! and LF, 0. output
+Expected result: stdout Hello, World! and LF, exit 0.
 
 A standard Lua program without external libraries.
 

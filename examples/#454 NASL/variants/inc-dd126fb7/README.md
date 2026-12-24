@@ -6,11 +6,11 @@
 
 Role: NASL include with greeting function and separate caller.
 
-Origin: Original source written for the specific role of the variant, using the mentioned documentation.
+Origin: Original source written for the specific role of the variant, using the cited documentation.
 
 Required toolchain: Authentic Greenbone OpenVAS NASL interpreter, openvas-nasl 22.7.9; ; Copyright (C) 2002 - 2004 Tenable Network Security; Copyright (C) 2022 Greenbone Networks GmbH. The exact toolchain version for this variant was not verified in this batch.
 
-Proposed verification procedure, not performed, by the directory of the variant:
+Proposed verification procedure, not performed, from the variant directory:
 
 ```text
 Original NASL: load driver.nasl with no network target
@@ -22,7 +22,7 @@ Status before this check: artifact created `true`, syntax verified `false`, beha
 
 Blockers:
 
-- The variant has not been subject to a new test of the original parser/compiler/runtime; the verifications of the main source are not inherited.
+- The variant has not been tested again with the original parser/compiler/runtime; the verifications of the main source are not inherited.
 
 SHA-256 of variant files:
 

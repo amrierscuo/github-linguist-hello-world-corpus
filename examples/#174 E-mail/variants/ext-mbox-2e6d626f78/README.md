@@ -1,15 +1,15 @@
 # 0174 E-mail: variant `.mbox`
 
-Role: Mailbox mbox with From_ separator and a RFC 5322 original message, not only a EML file renamed.
+Role: mbox mailbox with a From_ separator and an original RFC 5322 message, not just a renamed EML file.
 
 Type: **adapted**. Starting model: examples/#174 E-mail/hello.eml; adapted/original content for this suffix.
 
-Original variable adapted to the role of the suffix; the existing main files are not modified. No verification is inherited from the model.
+Original variant adapted to the role of the suffix; the existing main files are not modified. No verification is inherited from the model.
 
 ## Verification command or procedure
 
-From the directory of the variant, except for explicit references to the model. `<output>`
-indicates an external temporary directory; dependencies and compiled products do not
+From the variant directory, except for explicit references to the model. `<output>`
+indicates an external temporary directory; dependencies and compiled products are not
 part of the deliverable.
 
 ```text

@@ -1,6 +1,6 @@
 # #395 LiveScript
 
-Fill out LiveScript in JavaScript and run console.log.
+Compile LiveScript to JavaScript and run console.log.
 
 ## Toolchain
 
@@ -12,13 +12,13 @@ npm install; npx lsc hello.ls
 
 ## Expected result
 
-Exit 0; Hello, World! more newline.
+Exit 0; Hello, World! plus newline.
 
 ## Status
 
 syntax and behavior verified.
 
-You use the original LiveScript compiler and the Node runtime. .ls is kept in the specific folder, separated from the LoomScript file with the same extension.
+The original LiveScript compiler and the Node runtime are used. .ls is kept in the specific folder, separated from the LoomScript file with the same extension.
 
 Actual verification of 2026-10-08T12:48:18.107237+00:00 on Windows x64: [log](verification/result.json).
 The log keeps the SHA-256 of sources and checker, the actual versions and commands, exit codes, stdout/stderr and test limits.

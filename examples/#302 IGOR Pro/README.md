@@ -11,7 +11,7 @@ Run `With the original hello.ipf and CaptureCorpusHistory.ipf in the Igor Proced
 <details>
 <summary>Earlier instructions and evidence</summary>
 
-Run HelloWorld in Igor Pro and write greeting in History.
+Run HelloWorld in Igor Pro and write the greeting to the History.
 
 ## Toolchain
 
@@ -19,7 +19,7 @@ WaveMetrics Igor Pro; version to be recorded
 
 ## Commands and procedure
 
-Upload hello.ipf in the Procedures window; Complete; in the Igor command: HelloWorld()
+Load hello.ipf in the Procedures window; Compile; in the Igor command line: HelloWorld()
 
 ## Expected result
 
@@ -27,7 +27,7 @@ History contains Hello, World!.
 
 ## Status
 
-Syntax and behavioral verification pending.
+Syntax and behavior verification pending.
 
 The original function uses Print; rtGlobals=3 selects strict modern access to variables. No window/graph is needed for the result.
 

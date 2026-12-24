@@ -1,6 +1,6 @@
 # 0041 Assembly: variant `.i`
 
-Role: GNU assembly source already free of pre-processor macros; .i indicates here the pre-processed text input.
+Role: GNU assembly source already free of preprocessor macros; .i here indicates the preprocessed textual input.
 
 Variant type: **alias**. Byte-identical copy of examples/#041 Assembly/hello.s
 
@@ -8,8 +8,8 @@ Byte-identical copy of the stated model: byte equality is not equivalent to a ne
 
 ## Verification command or procedure
 
-From the directory of the variant, except for explicit references to the model. `<output>`
-indicates an external temporary directory; dependencies and compiled products do not
+From the variant directory, except for explicit references to the model. `<output>`
+indicates an external temporary directory; dependencies and compiled products are not
 part of the deliverable.
 
 ```text

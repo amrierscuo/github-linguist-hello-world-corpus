@@ -1,12 +1,12 @@
 # 0485: OCaml: `.mly`
 
-Role: Grammar ocamlyacc with token HELLO and function that returns greeting.
+Role: ocamlyacc grammar with HELLO token and a function that returns the greeting.
 
-Origin: Original source written for the specific role of the variant, using the mentioned documentation.
+Origin: Original source written for the specific role of the variant, using the cited documentation.
 
 Required toolchain: OCaml 4.14.1. The exact toolchain version for this variant was not verified in this batch.
 
-Proposed verification procedure, not performed, by the directory of the variant:
+Proposed verification procedure, not performed, from the variant directory:
 
 ```text
 ocamlyacc hello.mly; ocamlc -c hello.mli; ocamlc -c hello.ml; ocamlc -o driver hello.cmo driver.ml; ./driver
@@ -18,7 +18,7 @@ Individual status: artifact created `true`, syntax verified `false`, behavior ve
 
 Blockers:
 
-- The variant has not been subject to a new test of the original parser/compiler/runtime; the verifications of the main source are not inherited.
+- The variant has not been tested again with the original parser/compiler/runtime; the verifications of the main source are not inherited.
 
 SHA-256 of variant files:
 

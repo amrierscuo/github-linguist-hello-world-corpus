@@ -1,6 +1,6 @@
 # #169 Dogescript
 
-Fill out Dogescript in JavaScript and print Hello, World! with console.loge.
+Compile Dogescript to JavaScript and print Hello, World! with console.loge.
 
 ## Toolchain
 
@@ -12,7 +12,7 @@ npm install; node check.cjs
 
 ## Expected result
 
-Filler generates valid JavaScript; execution produces exactly a greeting.
+Compiler generates valid JavaScript; execution produces exactly one greeting.
 
 ## Status
 
@@ -21,7 +21,7 @@ syntax and behavior verified.
 check.cjs calls the original Dogescript compiler, compiles the result with Node's vm.Script and runs its code while capturing console.log. The checker does not translate the language.
 
 Actual verification of 2026-10-08T11:56:12.746770+00:00 on Windows x64: [log](verification/result.json).
-Hash of sources/checker, real versions and commands, output codes, stdout/stderr and test limits are in the log.
+Hashes of sources/checker, actual versions and commands, exit codes, stdout/stderr and test limits are in the log.
 
 ## Primary sources and format reference
 

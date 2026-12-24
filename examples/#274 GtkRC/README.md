@@ -15,27 +15,27 @@ Run `gcc check.c -o check $(pkg-config --cflags --libs gtk+-2.0); xvfb-run -a ./
 
 Canonical entry `GtkRC`, type `data`, language_id `876401352`.
 
-Define a GtkRC style called Hello, World! and apply the color to the widget greeting of a GTK 2. test
+Define a GtkRC style called Hello, World! and apply the color to the greeting widget of a GTK 2 test.
 
 ## Toolchain and reproduction
 
 Required genuine toolchain not available/configured, unavailable / not verified. Test environment: **Windows x64, Ubuntu 24.04 WSL2 for Linux tools**.
 
-Requires GTK 2.24, development header and local display or Xvfb. The runtime library has been extracted under work, but the widget test requirements are not configured.
+Requires GTK 2.24, development headers and local display or Xvfb. The runtime library has been extracted under work, but the widget test requirements are not configured.
 
-Command/procedure from the directory of the example, unless explicit indications:
+Command/procedure from the directory of the example, unless explicitly indicated otherwise:
 
 ```text
 cc check.c -o build/check $(pkg-config --cflags --libs gtk+-2.0); xvfb-run build/check hello.gtkrc
 ```
 
-Expected result: Parsing and style lookup successful; correct color and greeting issued by the widget.
+Expected result: Parsing and style lookup succeeded; correct color and greeting emitted by the widget.
 
 ## Status and evidence
 
 Artifact **created**; syntax verification **pending**; behavioral verification **pending**.
 
-Greeting is an effective GtkRC style identifier, not a comment. check.c creates a GtkLabel with that text and must check RGB 0x2020/0x3030/0x4040 values of the solved color.
+Greeting is an effective GtkRC style identifier, not a comment. check.c creates a GtkLabel with that text and must check RGB 0x2020/0x3030/0x4040 values of the resolved color.
 
 Remaining requirements:
 

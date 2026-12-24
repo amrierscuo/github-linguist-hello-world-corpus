@@ -1,24 +1,24 @@
 # 0337: JavaScript: `.jsb`
 
-Role: Textual JavaScript source of canon language; integration of loader/framework and any proprietary build scheme not verified.
+Role: Textual JavaScript source of the canonical language; loader/framework integration and any proprietary build schema not verified.
 
 Origin: Byte-identical copy of the original corpus source: examples/#337 JavaScript/hello.js.
 
 Required toolchain: Node.js 22.20.0. The log records the version used for the check. Other application environments remain unverified.
 
-Proposed verification procedure, not performed, by the directory of the variant:
+Proposed verification procedure, not performed, from the variant directory:
 
 ```text
 node --check < hello.jsb; node < hello.jsb
 ```
 
-Expected result: stdout Hello, World! and LF, 0. output
+Expected result: stdout Hello, World! and LF, exit 0.
 
 Individual status: artifact created `true`, syntax verified `true`, behavior verified `true`. Greeting data or configuration alone does not establish execution.
 
 Blockers:
 
-- Try limited to Node via stdin: loader/framework owner of suffix not verified.
+- Test limited to Node via stdin: the loader/framework that owns the suffix is not verified.
 - Any test done via stdin concerns JavaScript; no compatibility of .bones loader / .jsb or application build scheme is established.
 
 SHA-256 of variant files:
@@ -31,7 +31,7 @@ Primary sources:
 - https://github.com/github-linguist/linguist/tree/main/samples/JavaScript
 - https://nodejs.org/api/console.html#consolelogdata-args
 
-Additive test actually performed:
+Additional test actually performed:
 
 Node parsed and executed the original JavaScript via stdin. Stdout contained exactly Hello, World! followed by LF. This does not verify proprietary loaders for the suffix.
 

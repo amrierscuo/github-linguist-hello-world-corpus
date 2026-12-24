@@ -11,7 +11,7 @@ Run `gst -I <GNU image> -q hello.st`.
 <details>
 <summary>Earlier instructions and evidence</summary>
 
-Run Smalltalk and write greetings on the Transcript.
+Run Smalltalk and write the greeting to the Transcript.
 
 Canonical type `programming`, language_id `352`.
 
@@ -23,11 +23,11 @@ From the example directory:
 gst hello.st
 ```
 
-Expected result: Transcript receives Hello, World! followed by newline.
+Expected result: Transcript receives Hello, World! followed by a newline.
 
-The chosen dialect is GNU Smalltalk and playback requires that runtime.
+The chosen dialect is GNU Smalltalk and running it requires that runtime.
 
-Initial state: created; syntax and behavioral verification pending. Toolchain not yet performed: syntax and behavior remain pending.
+Initial state: created; syntax and behavioral verification pending. Toolchain not yet run: syntax and behavior remain pending.
 
 Sources:
 

@@ -2,17 +2,17 @@
 
 Qt Designer UI XML with original QLabel.
 
-Provenience: original example written for the role of this suffix.
+Origin: original example written for the role of this suffix.
 
 Main artifact: `hello.ui`.
 
-Control provided, from the folder of the variant:
+Planned check, from the variant folder:
 
 ```text
 uic hello.ui -o work/ui_greeting.h
 ```
 
-Expected result: UI generated with Hello, World! text.
+Expected result: UI generated with text Hello, World!
 
 Status: created; syntax and behavior not verified.
 

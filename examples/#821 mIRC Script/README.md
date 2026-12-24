@@ -15,7 +15,7 @@ Run `cargo build --offline --release --bin run_greeting; run_greeting hello.mrc`
 <details>
 <summary>Earlier instructions and evidence</summary>
 
-Upload an alias mIRC that writes greeting in the local window.
+Load a mIRC alias that writes the greeting in the local window.
 
 ## Toolchain
 
@@ -31,7 +31,7 @@ Hello, World!
 
 ## Status
 
-Syntax and behavioral verification pending.
+Syntax and behavior verification pending.
 
 echo -a produces local output; the sample does not send messages or start connections.
 

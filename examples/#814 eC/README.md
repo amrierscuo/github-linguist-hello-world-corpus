@@ -11,7 +11,7 @@ Run `epj2make hello.epj; mingw32-make -f hello.Makefile; run the generated Windo
 <details>
 <summary>Earlier instructions and evidence</summary>
 
-Fill eC Ecere and run Main.
+Compile Ecere eC and run Main.
 
 ## Toolchain
 
@@ -19,7 +19,7 @@ Ecere SDK eC compiler
 
 ## Procedure
 
-Fill hello.ec in an Ecere console project; record ecc/ecp/linker and start the result.
+Compile hello.ec in an Ecere console project; record ecc/ecp/linker and start the result.
 
 ## Expected result
 
@@ -27,7 +27,7 @@ Hello, World!
 
 ## Status
 
-Syntax and behavioral verification pending.
+Syntax and behavior verification pending.
 
 
 

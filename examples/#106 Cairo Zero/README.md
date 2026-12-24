@@ -11,7 +11,7 @@ Run `cairo-compile hello.cairo --output program.json; cairo-run --program=progra
 <details>
 <summary>Earlier instructions and evidence</summary>
 
-Write in the Cairo Zero output a felt that encodes in ASCII big-endian Hello, World!.
+Write to the Cairo Zero output a felt that encodes Hello, World! in big-endian ASCII.
 
 Canonical type: `programming`; `language_id`: `891399890`.
 
@@ -25,11 +25,11 @@ cairo-compile hello.cairo --output=build/hello.json
 cairo-run --program=build/hello.json --layout=plain --print_output
 ```
 
-Expected result: `5735816763073854918203775149089` numerical output, which decoded as byte big-endian gives `Hello, World!`.
+Expected result: numeric output `5735816763073854918203775149089`, which decoded as big-endian bytes gives `Hello, World!`.
 
-The runtime Zero exposes field cells, not a text console. The short string of 13 byte falls into a felt. This lens is about output and decoding, without cryptographic test generation.
+The Zero runtime exposes field cells, not a text console. The short 13 byte string fits into one felt. This test is about output and decoding, without cryptographic proof generation.
 
-Initial state: artifact created, syntax and behavioral verification pending. Specific toolchain not yet performed on this example; syntax and behavior remain to be checked.
+Initial state: artifact created, syntax and behavioral verification pending. Specific toolchain not yet run on this example; syntax and behavior remain to be checked.
 
 Primary sources or original references of the project:
 

@@ -33,12 +33,12 @@ Hello, World!
 
 ## Status
 
-Syntax and behavioral verification pending.
+Syntax and behavior verification pending.
 
 
 
 Remaining requirements:
-- Runtime Toit not predisposed; CLI syntax/version to check.
+- Toit runtime not set up; CLI syntax/version to check.
 
 ## Primary sources
 

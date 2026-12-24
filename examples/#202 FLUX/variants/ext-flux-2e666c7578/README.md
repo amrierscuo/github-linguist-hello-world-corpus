@@ -1,6 +1,6 @@
 # 0202 FLUX: variant `.flux`
 
-Role: Source FLUX UMass in the same .fx format; not InfluxDB Flux language.
+Role: FLUX UMass source in the same .fx format; not the InfluxDB Flux language.
 
 Variant type: **alias**. Byte-identical copy of examples/#202 FLUX/hello.fx
 
@@ -8,15 +8,15 @@ Byte-identical copy of the stated model: byte equality is not equivalent to a ne
 
 ## Verification command or procedure
 
-From the directory of the variant, except for explicit references to the model. `<output>`
-indicates an external temporary directory; dependencies and compiled products do not
+From the variant directory, except for explicit references to the model. `<output>`
+indicates an external temporary directory; dependencies and compiled products are not
 part of the deliverable.
 
 ```text
 FLUX UMass compiler: generate the C++ from hello.flux and link the model's mImpl.cpp implementation in a temporary project.
 ```
 
-Expected result: Generation/compilation successful; the server outputs one Hello, World! line and exits 0.
+Expected result: Generation/compilation successful; server emits one line Hello, World! and exits 0.
 
 ## Status
 

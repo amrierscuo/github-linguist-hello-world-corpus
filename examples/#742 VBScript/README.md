@@ -1,6 +1,6 @@
 # #742 VBScript
 
-Run VBScript with the Windows host script console.
+Run VBScript with the Windows console script host.
 
 Canonical type `programming`, language_id `408016005`.
 
@@ -12,7 +12,7 @@ From the example directory:
 cscript //nologo hello.vbs
 ```
 
-Expected result: stdout Hello, World! and newline.
+Expected result: stdout Hello, World! and a newline.
 
 cscript is used in console mode, without dialogues.
 

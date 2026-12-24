@@ -1,12 +1,12 @@
 # 0416: Makefile: `.d`
 
-Role: Make dependency fragment: hello.o relationship: hello.c, includes from the Support Makefile.
+Role: Make dependency fragment: relation hello.o: hello.c, include from the support Makefile.
 
-Origin: Original source written for the specific role of the variant, using the mentioned documentation.
+Origin: Original source written for the specific role of the variant, using the cited documentation.
 
 Required toolchain: GNU Make on Ubuntu 24.04. The log records the version used for the check. Other application environments remain unverified.
 
-Proposed verification procedure, not performed, by the directory of the variant:
+Proposed verification procedure, not performed, from the variant directory:
 
 ```text
 make -f Makefile; ./hello
@@ -18,7 +18,7 @@ Individual status: artifact created `true`, syntax verified `true`, behavior ver
 
 Blockers:
 
-- No impediment for the scope actually verified.
+- No blocker for the scope actually verified.
 
 SHA-256 of variant files:
 
@@ -31,7 +31,7 @@ Primary sources:
 - https://www.gnu.org/software/make/manual/html_node/Automatic-Prerequisites.html
 - https://www.gnu.org/software/make/manual/html_node/Recipes.html
 
-Additive test actually performed:
+Additional test actually performed:
 
 Original make includes fragment dependencies .d; GCC compiles the fixtures; binary executed in the work, exact stdout Hello, World! and LF.
 

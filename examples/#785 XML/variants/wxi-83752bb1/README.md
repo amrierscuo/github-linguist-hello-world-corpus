@@ -2,17 +2,17 @@
 
 WiX3 include with original preprocessor definition.
 
-Provenience: original example written for the role of this suffix.
+Origin: original example written for the role of this suffix.
 
 Main artifact: `hello.wxi`.
 
-Control provided, from the folder of the variant:
+Planned check, from the variant folder:
 
 ```text
 WiX3 candle consumer: include hello.wxi in a local source
 ```
 
-Expected result: preprocessor Greeting == Hello, World!.
+Expected result: preprocessor Greeting == Hello, World!
 
 Status: created; syntax and behavior not verified.
 

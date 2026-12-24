@@ -4,9 +4,9 @@ Canonical entry from the corpus's `reference/languages.yml`. The reference and i
 
 ## Goal
 
-Solve a Browserslist configuration in two explicit and deterministic targets.
+Resolve a Browserslist configuration into two explicit and deterministic targets.
 
-Browserslist is a target configuration format, so the relevant result is browser selection. .browserslistrc is read and solved by the authentic Browserslist library; verify.cjs only controls the product list.Explicit versions avoid queries dependent on the date.
+Browserslist is a target configuration format, so the relevant result is the browser selection. .browserslistrc is read and resolved by the authentic Browserslist library; verify.cjs only checks the produced list. Explicit versions avoid date-dependent queries.
 
 ## Toolchain and reproduction
 
@@ -26,7 +26,7 @@ PASS: expected explicit browser targets
 
 Artifact created: yes. syntax verified: yes. behavior verified: yes.
 
-The `verification/toolchain.json` log records actual commands, versions/origin of the toolchain, output codes, stdout/stderr and SHA-256 of the proven sources.
+The `verification/toolchain.json` log records actual commands, versions/origin of the toolchain, exit codes, stdout/stderr and SHA-256 of the tested sources.
 
 ## Primary sources
 

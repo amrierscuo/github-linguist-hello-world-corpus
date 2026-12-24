@@ -1,6 +1,6 @@
 # #810 cURL Config
 
-Read .curlrc and consume header greeting via HTTP loopback.
+Read .curlrc and consume the greeting of the header via loopback HTTP.
 
 ## Toolchain
 
@@ -18,10 +18,10 @@ Hello, World!
 
 syntax and behavior verified.
 
-The server response comes from the received header: actual proof of configuration options. Ephemeral loopback port, no external request.
+The server response comes from the received header: an actual test of the configuration options. Ephemeral loopback port, no external request.
 
 Real check 2026-10-08T13:38:35.028326+00:00: [log](verification/result.json).
-The log includes SHA-256 of sources/checker, versions, commands, exit codes, stdout/stderr and verification field.
+The log includes SHA-256 of sources/checker, versions, commands, exit codes, stdout/stderr and the scope of the check.
 
 ## Primary sources
 

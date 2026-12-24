@@ -24,7 +24,7 @@ Artifact created, syntax verified, behavior verified on Windows x64.
 
 The test sends first `corpus:unrelated`, which does not generate directives, and then `corpus:hello`. The actual result contains only one `greeting` directive with `options.message` equal to `Hello, World!`. The ruleset is uninstalled and the database closed at the end.
 
-Real log: [runtime.json](verification/runtime.json), with timestamp UTC, versions, commands, exit code, output, hash of sources and checker. The previous test of only parsing remains in [native.json](verification/native.json). Dependences and AST generated remain external to the corpus.
+Real log: [runtime.json](verification/runtime.json), with UTC timestamp, versions, commands, exit code, output, hashes of sources and checker. The previous parsing-only test remains in [native.json](verification/native.json). Dependencies and the generated AST remain outside the corpus.
 
 ## Primary sources
 

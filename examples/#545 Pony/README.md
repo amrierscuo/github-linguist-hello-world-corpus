@@ -15,9 +15,9 @@ Canonical entry and order from reference/languages.yml. The source and fixtures 
 
 ## Goal
 
-Fill out Pony and print Hello, World!.
+Compile Pony and print Hello, World!.
 
-The actor Main receives Env, creates audiences and writes with env.out.print.
+The Main actor receives Env, creates audience and writes with env.out.print.
 
 ## Toolchain and reproduction
 
@@ -39,9 +39,9 @@ Hello, World! followed by a newline; exit0.
 
 Artifact created: yes. syntax verified: no. behavior verified: no.
 
-Documented source; no original parser/compiler/runtime performed for this item.
+Documented source; no original parser/compiler/runtime was run for this item.
 
-Commitments: Compiler/runtime Pony not prepared.
+Blockers: Pony compiler/runtime not set up.
 
 ## Primary sources
 

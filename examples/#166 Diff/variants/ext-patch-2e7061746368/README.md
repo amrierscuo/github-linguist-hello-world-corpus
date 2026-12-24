@@ -4,7 +4,7 @@
 
 **Syntax and behavior verified** for `.patch`. GNU patch accepted the exact variant in a dry run, then applied it only to the copied original before fixture. The result is byte-identical to the original after fixture, exactly Hello, World! plus LF. [Recorded evidence](../../verification/native_20261105_batch_2e7061746368.json).
 
-Role: Textual Alias of the same format and of the same program/dataset of the original model.
+Role: textual alias of the same format and the same program/dataset as the original model.
 
 Variant type: **alias**. Byte-identical copy of examples/#166 Diff/hello.diff
 
@@ -12,8 +12,8 @@ Byte-identical copy of the stated model: byte equality is not equivalent to a ne
 
 ## Verification command or procedure
 
-From the directory of the variant, except for explicit references to the model. `<output>`
-indicates an external temporary directory; dependencies and compiled products do not
+From the variant directory, except for explicit references to the model. `<output>`
+indicates an external temporary directory; dependencies and compiled products are not
 part of the deliverable.
 
 ```text

@@ -10,7 +10,7 @@ Latest extension checks:
 - `.vht`: Exact file analyzed, elaborated and simulated by GHDL. The .vho testbench also asserts the greeting signal value. [Evidence](verification/native_20261104_followup_2e766874.json).
 - `.vhw`: Exact file analyzed, elaborated and simulated by GHDL. The .vho testbench also asserts the greeting signal value. [Evidence](verification/native_20261104_followup_2e766877.json).
 
-Simulate VHDL and produce a report known with greeting.
+Simulate VHDL and produce a report note with the greeting.
 
 Canonical type `programming`, language_id `385`.
 
@@ -35,7 +35,7 @@ Sources:
 
 - [GHDL simulation](https://ghdl.github.io/ghdl/using/InvokingGHDL.html)
 
-The real verification uses original Ubuntu packages extracted under `work/tools_741_760/ubuntu` and build directories separated under `work/tools_741_760`; compiled artifacts are not part of the corpus.
+The real verification uses original Ubuntu packages extracted under `work/tools_741_760/ubuntu` and separate build directories under `work/tools_741_760`; compiled artifacts are not part of the corpus.
 
 ## Extension coverage
 

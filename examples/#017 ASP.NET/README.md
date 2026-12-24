@@ -11,16 +11,16 @@ From the example directory:
 powershell -NoProfile -File .\verify.ps1 -BuildDirectory C:\temp\aspnet-check
 ```
 
-The build folder must be new. The script copies the page there, fill in
-`VerifyHost.cs` support and use the ASP.NET compiler of the Framework:
+The build folder must be new. The script copies the page there, compiles the
+`VerifyHost.cs` support file and uses the ASP.NET compiler of the Framework:
 
 ```powershell
 aspnet_compiler -v / -p C:\temp\aspnet-check\site C:\temp\aspnet-check\precompiled
 ```
 
-Then `VerifyHost.exe` creates a domain ASP.NET by `ApplicationHost`, send
-a request to `hello.aspx` using `HttpRuntime` and compares the complete answer
-(took the initial/final spaces) with `Hello World`. Expected result:
+Then `VerifyHost.exe` creates an ASP.NET domain with `ApplicationHost`, sends
+a request to `hello.aspx` using `HttpRuntime` and compares the complete response
+(with initial/final spaces removed) with `Hello World`. Expected result:
 
 ```text
 Rendered: Hello World

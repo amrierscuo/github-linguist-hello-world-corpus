@@ -13,11 +13,11 @@ Run `Boot the isolated Turnkey 5 guest using the recorded Hercules script, submi
 <details>
 <summary>Earlier instructions and evidence</summary>
 
-Copy a Hello, World! line from in-stream data to spool SYSOUT with IEBGENER.
+Copy a Hello, World! line from in-stream data to the SYSOUT spool with IEBGENER.
 
 Canonical type `programming`, language_id `316620079`.
 
-Suggested toolchain: IBM z/OS JES and IEBGENER utilities.
+Suggested toolchain: IBM z/OS JES and IEBGENER utility.
 
 From the example directory:
 
@@ -27,7 +27,7 @@ Submit hello.jcl to JES in a test queue and read SYSUT2.
 
 Expected result: step COPY with RC 0; SYSUT2 contains Hello, World!.
 
-The JOB card is illustrated: ACCT, CLASS and MSGCLASS depend on the installation. No job has been performed on a mainframe.
+The JOB card is illustrative: ACCT, CLASS and MSGCLASS depend on the installation. No job has been run on a mainframe.
 
 Initial status: created; syntax and semantics pending. IBM z/OS JES environment not available.
 

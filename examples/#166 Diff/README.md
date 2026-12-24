@@ -5,11 +5,11 @@
 Latest extension checks:
 - `.patch`: GNU patch accepted the exact variant in a dry run, then applied it only to the copied original before fixture. The result is byte-identical to the original after fixture, exactly Hello, World! plus LF. [Evidence](verification/native_20261105_batch_2e7061746368.json).
 
-Apply a unified patch diff that turns Hello into Hello, World!.
+Apply a unified diff patch that turns Hello into Hello, World!.
 
 ## Toolchain
 
-GNU GNU patch 2.7.6; diff (GNU diffutils) 3.10
+GNU patch 2.7.6; diff (GNU diffutils) 3.10
 
 ## Commands and procedure
 
@@ -23,10 +23,10 @@ diff exit 1 because there are differences; patch exit 0; resulting file equal to
 
 syntax and behavior verified.
 
-The patch included is compared bytes per bytes with GNU diff. patch applies it in a temporary directory; greeting in the resulting file is verified. Exit 1 da diff is the correct code for different files.
+The included patch is compared byte for byte with GNU diff. patch applies it in a temporary directory; the greeting in the resulting file is verified. Exit 1 from diff is the correct code for differing files.
 
 Actual verification of 2026-10-08T11:56:12.780978+00:00 on WSL Ubuntu 24.04.3 x86_64: [log](verification/result.json).
-Hash of sources/checker, real versions and commands, output codes, stdout/stderr and test limits are in the log.
+Hashes of sources/checker, actual versions and commands, exit codes, stdout/stderr and test limits are in the log.
 
 ## Primary sources and format reference
 

@@ -4,9 +4,9 @@ Canonical entry and order from reference/languages.yml. The source and fixtures 
 
 ## Goal
 
-Solve a string bond and read Hello, World! from the SMT model.
+Solve a string constraint and read Hello, World! from the SMT model.
 
-SMT - LIB2 uses string theory and str.++; Z3 produces sats and the value of the greeting variable.
+SMT-LIB2 uses string theory and str.++; Z3 produces sat and the value of the greeting variable.
 
 ## Toolchain and reproduction
 

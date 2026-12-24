@@ -11,7 +11,7 @@ Run `javac -cp <ZenScript dependencies> -d classes @upstream-sources.txt ZenChec
 <details>
 <summary>Earlier instructions and evidence</summary>
 
-Load the ZenScript greeting script to CraftTweaker.
+Load the ZenScript greeting script into CraftTweaker.
 
 ## Toolchain
 
@@ -27,9 +27,9 @@ Hello, World!
 
 ## Status
 
-Syntax and behavioral verification pending.
+Syntax and behavior verification pending.
 
-The sample chooses ZenScript CraftTweaker1.12 with println; no recipe or external content is modified.
+The sample chooses CraftTweaker1.12 ZenScript with println; no recipe or external content is modified.
 
 Remaining requirements:
 - CraftTweaker/Minecraft runtime unavailable; ZenScript version to be recorded.

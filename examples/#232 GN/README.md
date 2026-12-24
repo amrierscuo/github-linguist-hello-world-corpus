@@ -1,10 +1,10 @@
 # #232 GN
 
-Voice and canonical order of the `reference/languages.yml` of the corpus.Sources and fixtures are original.
+Entry and canonical order of the corpus's `reference/languages.yml`. Sources and fixtures are original.
 
 ## Goal
 
-Evaluate a GN build and produce greeting.txt to a true Ninja action.
+Evaluate a GN build and have greeting.txt produced by a real Ninja action.
 
 .gn selects the original buildconfig and the Python interpreter for actions. BUILD.gn defines a minimal toolchain with stamp and one action. hello.py is a fixture that writes the required output. The verification goes through GN and Ninja, it does not run the fixture on its own.
 

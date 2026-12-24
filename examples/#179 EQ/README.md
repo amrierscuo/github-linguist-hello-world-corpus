@@ -1,6 +1,6 @@
 # #179 EQ
 
-Define an EQ Greeting class with static value method that returns Hello, World!.
+Define an EQ Greeting class with a static value method that returns Hello, World!.
 
 ## Toolchain
 
@@ -8,7 +8,7 @@ EQ from the Jkop project. The native compiler is `eqc`, shipped in the Eqela EDK
 
 ## Commands and procedure
 
-Integrate Greeting.eq into a Jkop EQ project and call Greeting.value () in its harness; compiler command to identify
+Integrate Greeting.eq into a Jkop EQ project and call Greeting.value() in its harness; compiler command to be identified
 
 ## Expected result
 
@@ -16,12 +16,12 @@ The `value` method returns exactly `Hello, World!`.
 
 ## Status
 
-Syntax and behavioral verification pending.
+Syntax and behavior verification pending.
 
-Linguist: header Jkop/Job and Esther Technologies, public class and public static methods with return(...). The syntax resembles C#, but is not treated as C# and does not invent a console entrypoint. The fragment is original and the EQ toolchain remains to be identified before any verification flag.
+Linguist: Jkop/Job and Esther Technologies header, public class and public static methods with return(...). The syntax resembles C#, but is not treated as C# and does not invent a console entry point. The fragment is original and the EQ toolchain remains to be identified before any verification flag.
 
 Remaining requirements:
-- `eqc` (Eqela EDK) is no longer distributed; no syntactic verification or method call.
+- `eqc` (Eqela EDK) is no longer distributed; no syntax verification or method call.
 
 ## Documentary evidence (not a verification flag)
 

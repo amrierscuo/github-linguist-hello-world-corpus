@@ -2,17 +2,17 @@
 
 VB6 UserControl containing a native Label; no resource .frx invented.
 
-Provenience: original example written for the role of this suffix.
+Origin: original example written for the role of this suffix.
 
 Main artifact: `hello.ctl`.
 
-Control provided, from the folder of the variant:
+Planned check, from the variant folder:
 
 ```text
 VB6 ActiveX control project: import hello.ctl; instantiate locally
 ```
 
-Expected result: Hello, World! label.
+Expected result: label Hello, World!
 
 Status: created; syntax and behavior not verified.
 

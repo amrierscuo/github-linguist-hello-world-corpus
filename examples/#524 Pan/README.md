@@ -2,27 +2,27 @@
 
 Canonical entry `Pan`, type `programming`, language_id `276`.
 
-Fill out an object template Pan and get a JSON configuration with message.
+Compile a Pan object template and obtain a JSON configuration with message.
 
 ## Toolchain and reproduction
 
 Official Quattor Pan compiler, pan compiler version: 10.8. Test environment: **Windows x64, Ubuntu 24.04 WSL2 for Linux tools**.
 
-Quattor Pan 10.8 official. The fat JAR has Main-Class Compiler which only prints the version; the true CLI is pan_compiler, used in the test.
+Official Quattor Pan 10.8. The fat JAR has Main-Class Compiler, which only prints the version; the real CLI is pan_compiler, used in the test.
 
-Command/procedure from the directory of the example, unless explicit indications:
+Command/procedure from the directory of the example, unless explicitly indicated otherwise:
 
 ```text
 java -cp /path/to/panc-10.8.jar org.quattor.pan.pan_compiler --formats json --output-dir build greeting.pan
 ```
 
-Expected result: The conformed result contains Hello, World!, according to the framework described.
+Expected result: The conforming result contains Hello, World!, according to the described scope.
 
 ## Status and evidence
 
 Artifact **created**; syntax **verified**; behavior **verified**.
 
-The authentic compiler generates greeting.json with exact message Hello, World!.
+The authentic compiler generates greeting.json with the exact message Hello, World!.
 
 Remaining requirements:
 

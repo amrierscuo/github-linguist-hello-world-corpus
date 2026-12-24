@@ -11,11 +11,11 @@ Run `java -Drascal.path=src -jar rascal-0.43.0.jar Hello`.
 <details>
 <summary>Earlier instructions and evidence</summary>
 
-Perform an entry point Rascal calling IO.println.
+Run a Rascal entry point calling IO.println.
 
 Canonical type `programming`, language_id `173616037`.
 
-Suggested toolchain: Rascal interpreter JVM.
+Suggested toolchain: Rascal JVM interpreter.
 
 From the example directory:
 
@@ -23,11 +23,11 @@ From the example directory:
 java -jar rascal-shell.jar Hello.rsc
 ```
 
-Expected result: stdout Hello, World! and newline.
+Expected result: stdout Hello, World! and a newline.
 
 The name of the module corresponds to the name of the file; it requires the Rascal engine.
 
-Initial state: created; syntax and behavioral verification pending. Toolchain not yet performed: syntax and behavior remain pending.
+Initial state: created; syntax and behavioral verification pending. Toolchain not yet run: syntax and behavior remain pending.
 
 Sources:
 

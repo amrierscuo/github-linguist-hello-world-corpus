@@ -2,17 +2,17 @@
 
 WiX3 product XML fixture with original GUID; no installation or simulated MSI.
 
-Provenience: original example written for the role of this suffix.
+Origin: original example written for the role of this suffix.
 
 Main artifact: `hello.wxs`.
 
-Control provided, from the folder of the variant:
+Planned check, from the variant folder:
 
 ```text
 WiX3 candle/light local build only; native schema/feature checks pending
 ```
 
-Expected result: well-formed XML that preserves the greeting; application schema and import have not been verified.
+Expected result: well-formed XML that preserves the greeting; schema/application import not verified
 
 Status: created; syntax and behavior not verified.
 

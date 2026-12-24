@@ -11,11 +11,11 @@ Run `Open CorpusConsoleProof587.xojo_project (App.xojo_code + original Greeting.
 <details>
 <summary>Earlier instructions and evidence</summary>
 
-Import an exported REALbasic module that returns greeting from Message.
+Import an exported REALbasic module that returns the greeting from Message.
 
 Canonical type `programming`, language_id `310`.
 
-Suggested toolchain: REALbasic/Xojo with import text project.
+Suggested toolchain: REALbasic/Xojo with text project import.
 
 From the example directory:
 
@@ -23,11 +23,11 @@ From the example directory:
 Import Greeting.rbbas and call Greeting.Message in a test console project.
 ```
 
-Expected result: filling out the form; Message returns Hello, World!.
+Expected result: the form compiles; Message returns Hello, World!.
 
 The file is an exported form; the host application and the compiler are still open requirements.
 
-Initial state: created; syntax and behavioral verification pending. Compiler REALbasic/Xojo and host project not available.
+Initial state: created; syntax and behavioral verification pending. REALbasic/Xojo compiler and host project not available.
 
 Sources:
 

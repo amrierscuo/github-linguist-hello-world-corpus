@@ -1,6 +1,6 @@
 # #257 Go
 
-Fill out a Go program that prints Hello, World!.
+Compile a Go program that prints Hello, World!.
 
 ## Toolchain
 
@@ -12,13 +12,13 @@ go version; go build -o build/hello.exe hello.go; build/hello.exe
 
 ## Expected result
 
-Build and runtime exit 0; stdout greeting more newline.
+Build and runtime exit 0; stdout greeting plus newline.
 
 ## Status
 
 syntax and behavior verified.
 
-Official go is downloaded as portable archive and SHA-256 is verified vs go.dev.
+Official Go is downloaded as a portable archive and the SHA-256 is verified against go.dev.
 
 Actual verification of 2026-10-08T12:16:15.084445+00:00 on Windows x64: [log](verification/result.json).
 The log keeps the SHA-256 of sources and checker, the actual versions and commands, exit codes, stdout/stderr and test limits.

@@ -2,18 +2,18 @@
 
 Authentic Vimball produced by the original Vimball plugin; .vmb and .vba are supported suffixes of the same textual serialization.
 
-Origin: producer/serializer original executed, as recorded in the log.
+Origin: original producer/serializer executed, as recorded in the log.
 
 Main artifact: `hello.vba`.
 
-Control provided:
+Planned check:
 
 ```text
 vim --version
 vim -Nu NONE -i NONE -n -es -S make.vim
 ```
 
-Expected result: Vimball generated with original payload; later isolated extraction and CorpusGreeting must return Hello, World!.
+Expected result: Generated Vimball with original payload; subsequent isolated extraction and CorpusGreeting must return Hello, World!
 
 State: created; syntax not verified; behavior not verified.
 

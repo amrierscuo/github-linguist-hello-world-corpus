@@ -2,7 +2,7 @@
 
 Canonical entry `Reason`, type `programming`, language_id `869538413`.
 
-Fill Reason and invoke print_endline from the original program.
+Compile Reason and invoke print_endline from the original program.
 
 ## Toolchain and reproduction
 
@@ -10,19 +10,19 @@ Original BuckleScript ReScript/Reason compiler with standard library, BuckleScri
 
 Reason frontend of authentic BuckleScript 9.0.2.
 
-Command/procedure from the directory of the example, unless explicit indications:
+Command/procedure from the directory of the example, unless explicitly indicated otherwise:
 
 ```text
 bsc -I /path/to/bs-platform/lib/ocaml -bs-package-name corpus-greeting -bs-package-output commonjs:. -o Hello.cmj Hello.re; node Hello.js
 ```
 
-Expected result: Hello, World! in output or compliant data, according to the scope described.
+Expected result: Hello, World! in the output or in the conforming data, according to the described scope.
 
 ## Status and evidence
 
 Artifact **created**; syntax **verified**; behavior **verified**.
 
-The frontend .re distinct law syntax Reason with terminators and compile to JS; Node performs the result and prints the exact greeting.
+The distinct .re frontend reads Reason syntax with terminators and compiles to JS; Node runs the result and prints the exact greeting.
 
 Remaining requirements:
 

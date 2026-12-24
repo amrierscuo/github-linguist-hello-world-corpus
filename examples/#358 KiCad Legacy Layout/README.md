@@ -15,7 +15,7 @@ Run `kicad-cli pcb export svg --layers F.Silkscreen,Edge.Cuts -o rendered.svg he
 
 Canonical entry `KiCad Legacy Layout`, type `data`, language_id `140848857`.
 
-Describe in the legacy format KiCad .brd a text of Hello, World! silkscreen.
+Describe a Hello, World! silkscreen text in the legacy KiCad .brd format.
 
 ## Toolchain and reproduction
 
@@ -23,19 +23,19 @@ Required genuine toolchain not available/configured, unavailable / not verified.
 
 Format PCBNEW - BOARD Version 1, coordinates in 1/10000 inch. The text is a $ TEXTPCB object on the 21 legacy layer; the file ends with $EndBOARD.
 
-Command/procedure from the directory of the example, unless explicit indications:
+Command/procedure from the directory of the example, unless explicitly indicated otherwise:
 
 ```text
 KiCad PCB Editor: open/import hello.brd in a working copy, save as .kicad_pcb and export SVG of the front silkscreen
 ```
 
-Expected result: Successful native import; frontal serigraphy shows Hello, World!.
+Expected result: Native import succeeded; front silkscreen shows Hello, World!.
 
 ## Status and evidence
 
 Artifact **created**; syntax verification **pending**; behavioral verification **pending**.
 
-This is the legacy format, distinct from the modern S-expression artifact. The greeting is the Te field of the true textual object. Importatore/renderer KiCad absents; the flags remain false.
+This is the legacy format, distinct from the modern S-expression artifact. The greeting is the Te field of the actual text object. The KiCad importer/renderer is lacking; the flags remain false.
 
 Remaining requirements:
 

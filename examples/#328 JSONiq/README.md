@@ -11,7 +11,7 @@ Run `java -jar rumbledb-1.20.0-standalone.jar run --query-path hello.jq --output
 <details>
 <summary>Earlier instructions and evidence</summary>
 
-Evaluate an expression JSONiq that returns a greeting string.
+Evaluate a JSONiq expression that returns a greeting string.
 
 Canonical type `programming`, language_id `177`.
 
@@ -23,11 +23,11 @@ From the example directory:
 rumble --query-path hello.jq
 ```
 
-Expected result: JSONiq sequence with only one item string Hello, World!.
+Expected result: JSONiq sequence with a single string item Hello, World!.
 
 A literal is a valid query: verification requires the JSONiq engine; loading the file with json.loads does not prove this language.
 
-Initial state: created; syntax and behavioral verification pending. Toolchain not yet performed: syntax and behavior remain pending.
+Initial state: created; syntax and behavioral verification pending. Toolchain not yet run: syntax and behavior remain pending.
 
 Sources:
 

@@ -2,17 +2,17 @@
 
 VHDL instance template to be inserted in the storage system; not autonomous VHDL drive.
 
-Provenience: original example written for the role of this suffix.
+Origin: original example written for the role of this suffix.
 
 Main artifact: `hello.vhi`.
 
-Control provided, from the folder of the variant:
+Planned check, from the variant folder:
 
 ```text
 ghdl: analyze greeting.vhdl and expanded main.vhdl; simulate main
 ```
 
-Expected result: signal message assumes Hello, World! and known report of the caller.
+Expected result: signal message takes Hello, World! and report note from the caller
 
 Status: created; syntax and behavior not verified.
 

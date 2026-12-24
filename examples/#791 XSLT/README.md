@@ -11,7 +11,7 @@ Canonical entry and order from reference/languages.yml. The source and fixtures 
 
 Apply XSLT1.0 to XML and produce Hello, World!.
 
-The XSLT processor compiles the sheet and evaluates concat on the content /audience of the original fixture.
+The XSLT processor compiles the stylesheet and evaluates concat on the /audience content of the original fixture.
 
 ## Toolchain and reproduction
 
@@ -25,7 +25,7 @@ python verify.py
 
 ## Expected result and status
 
-Hello, World! as a textual result of transformation.
+Hello, World! as the text result of the transformation.
 
 Artifact created: yes. syntax verified: yes. behavior verified: yes.
 

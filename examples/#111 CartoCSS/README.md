@@ -1,6 +1,6 @@
 # #111 CartoCSS
 
-Fill out a CartoCSS style in a TextSymbolizer Mapnik containing the Hello, World! label.
+Compile a CartoCSS style into a Mapnik TextSymbolizer containing the label Hello, World!.
 
 Canonical type: `programming`; `language_id`: `53`.
 
@@ -12,9 +12,9 @@ From the example folder, depending on the PATH:
 node verify.cjs
 ```
 
-Expected result: XML Mapnik accepted by the CartoCSS compiler with TextSymbolizer, greeting and expected fonts.
+Expected result: Mapnik XML accepted by the CartoCSS compiler with TextSymbolizer, expected greeting and font.
 
-The control concerns the translation of the style in XML and the presence of the text; rendering of a map and the actual availability of the font in Mapnik are additional verifications.
+The check concerns the translation of the style into XML and the presence of the text; rendering a map and the actual availability of the font in Mapnik are additional verifications.
 
 Recorded status: syntax verified; behavior verified. Tried toolchain: Node.js 22.20.0 + 1.2.0 cart. See [log](verification/verification.log).
 
@@ -23,7 +23,7 @@ Primary sources or original references of the project:
 - [CartoCSS — original implementation](https://github.com/mapbox/carto)
 - [CARTO — text properties](https://cartodb.github.io/developers/styling/cartocss/)
 
-Reproducible dependencies in a dedicated workbook:
+Reproducible dependencies in a dedicated work folder:
 
 ```sh
 npm install --ignore-scripts --no-audit --no-fund carto@1.2.0

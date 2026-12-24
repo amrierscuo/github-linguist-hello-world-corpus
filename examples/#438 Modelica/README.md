@@ -11,11 +11,11 @@ Run `MODELICAPATH=<Modelica libraries> omc run.mos`.
 <details>
 <summary>Earlier instructions and evidence</summary>
 
-Simulate a Model model that prints greeting in the initial algorithm.
+Simulate a Modelica model that prints the greeting in the initial algorithm.
 
 Canonical type `programming`, language_id `233`.
 
-Suggested toolchain: OpenModelica omc and Standard Library Model.
+Suggested toolchain: OpenModelica omc and Modelica Standard Library.
 
 From the example directory:
 
@@ -23,11 +23,11 @@ From the example directory:
 omc run.mos
 ```
 
-Expected result: loaded and simulated model; stdout/log contains Hello, World!.
+Expected result: model loaded and simulated; stdout/log contains Hello, World!.
 
 Streams.print is performed during initialization. The model does not change external devices.
 
-Initial state: created; syntax and behavioral verification pending. Toolchain not yet performed: syntax and behavior remain pending.
+Initial state: created; syntax and behavioral verification pending. Toolchain not yet run: syntax and behavior remain pending.
 
 Sources:
 

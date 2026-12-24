@@ -9,9 +9,9 @@ Canonical entry and order from reference/languages.yml. The source and fixtures 
 
 ## Goal
 
-Fill in YARA and recognize the Hello, World! fixture.
+Compile YARA and recognize the Hello, World! fixture.
 
-The native motor fills the rule and recognizes the greeting; the negative control Hello, Moon! must not correspond.
+The native engine compiles the rule and recognizes the greeting; the negative control Hello, Moon! must not match.
 
 ## Toolchain and reproduction
 
@@ -25,7 +25,7 @@ python verify.py
 
 ## Expected result and status
 
-A correspondence CorpusGreeting for Hello, World!, none for Hello, Moon!.
+A CorpusGreeting match for Hello, World!, none for Hello, Moon!.
 
 Artifact created: yes. syntax verified: yes. behavior verified: yes.
 

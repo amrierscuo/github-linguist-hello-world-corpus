@@ -7,7 +7,7 @@ Latest extension checks:
 
 Canonical entry `Regular Expression`, type `data`, language_id `363378884`.
 
-Fill out a Python regex that recognizes World greeting and captures.
+Compile a Python regex that recognizes the greeting and captures World.
 
 ## Toolchain and reproduction
 
@@ -15,19 +15,19 @@ Python standard-library re regular expression engine, 3.13.9. Test environment: 
 
 Python 3.13.9 native re; declared dialect with a named group (?P<name>...).
 
-Command/procedure from the directory of the example, unless explicit indications:
+Command/procedure from the directory of the example, unless explicitly indicated otherwise:
 
 ```text
 python verify.py
 ```
 
-Expected result: Hello, World! in output or compliant data, according to the scope described.
+Expected result: Hello, World! in the output or in the conforming data, according to the described scope.
 
 ## Status and evidence
 
 Artifact **created**; syntax **verified**; behavior **verified**.
 
-Fullmatch valid and Reader/extra punctuation controls rejected by the real engine.
+Valid fullmatch, and Reader/extra punctuation checks rejected by the real engine.
 
 Remaining requirements:
 

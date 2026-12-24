@@ -1,16 +1,16 @@
 # #378 Lean
 
-Voice and canonical order of the `reference/languages.yml` of the corpus.Sources and fixtures are original.
+Entry and canonical order of the corpus's `reference/languages.yml`. Sources and fixtures are original.
 
 ## Goal
 
-Check the type and length of greeting in Lean3, then print Hello, World!.
+Verify the type and length of the greeting in Lean3, then print Hello, World!.
 
-Import system.io, use string and i API unit Lean3. The rfl test and the program are processed by the original Lean3 compiler/kernel before execution.
+Import system.io, use string and the io unit API of Lean3. The rfl proof and the program are processed by the original Lean3 compiler/kernel before execution.
 
 ## Toolchain and reproduction
 
-Lean3.51.1 official community Windows
+Lean 3.51.1 official community Windows
 
 Commands in the example folder with the tools available in PATH. Use a temporary copy for build and output; test dependencies are isolated in work.
 

@@ -6,17 +6,17 @@
 
 Scilab test with a real assertion.
 
-Provenience: original example written for the role of this suffix.
+Origin: original example written for the role of this suffix.
 
 Main artifact: `hello.tst`.
 
-Control provided, from the folder of the variant:
+Planned check, from the variant folder:
 
 ```text
 scilab-cli -nb -f hello.tst
 ```
 
-Expected result: assertion passes and Hello, World! console.
+Expected result: assertion passes and console Hello, World!
 
 Status: created; syntax and behavior not verified.
 

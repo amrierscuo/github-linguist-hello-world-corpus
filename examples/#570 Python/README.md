@@ -8,7 +8,7 @@ Latest extension checks:
 - `.pyw`: CPython console interpreter executes this exact Python variant and captures the greeting. The .pyw check explicitly uses python.exe and does not test Windows GUI file association. [Evidence](verification/native_20261104_followup_2e707977.json).
 - `.wsgi`: Standard-library WSGI validator and wsgiref reference handler execute the exact module, asserting its HTTP status, Content-Type, Content-Length and response bytes; in-memory transport. [Evidence](verification/native_20261104_followup_2e77736769.json).
 
-Perform a Python function that builds greeting.
+Run a Python function that builds the greeting.
 
 ## Toolchain
 
@@ -29,7 +29,7 @@ syntax and behavior verified.
 
 
 Real check 2026-10-08T13:16:51.063653+00:00: [log](verification/result.json).
-The log includes SHA-256 of sources/checker, versions, commands, exit codes, stdout/stderr and verification field.
+The log includes SHA-256 of sources/checker, versions, commands, exit codes, stdout/stderr and the scope of the check.
 
 ## Primary sources
 

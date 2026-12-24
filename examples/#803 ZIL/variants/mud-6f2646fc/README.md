@@ -6,7 +6,7 @@ Origin: copy of the original `examples/#803 ZIL/hello.zil` file.
 
 Main artifact: `hello.mud`.
 
-Control provided, from the folder of the variant:
+Planned check, from the variant folder:
 
 ```text
 zilf hello.mud
@@ -14,7 +14,7 @@ zapf generated.zap work/hello.z3
 frotz work/hello.z3
 ```
 
-Expected result: Hello, World!.
+Expected result: Hello, World!
 
 Status: created; syntax and behavior not verified.
 

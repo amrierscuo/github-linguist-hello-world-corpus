@@ -1,15 +1,15 @@
 # 0176 ECL: variant `.eclxml`
 
-Role: Archives ECLXML minimum hand-drawn according to the official consumer EclCC::processXmlFile, which reads Query and Query/@originalFilename. Do not declare an export executed by the compiler; the eclcc test is still pending.
+Role: Minimal ECLXML archive written by hand according to the official consumer EclCC::processXmlFile, which reads Query and Query/@originalFilename. No export performed by the compiler is claimed; the eclcc test is still pending.
 
 Type: **adapted**. Starting model: examples/#176 ECL/hello.ecl; adapted/original content for this suffix.
 
-Original variable adapted to the role of the suffix; the existing main files are not modified. No verification is inherited from the model.
+Original variant adapted to the role of the suffix; the existing main files are not modified. No verification is inherited from the model.
 
 ## Verification command or procedure
 
-From the directory of the variant, except for explicit references to the model. `<output>`
-indicates an external temporary directory; dependencies and compiled products do not
+From the variant directory, except for explicit references to the model. `<output>`
+indicates an external temporary directory; dependencies and compiled products are not
 part of the deliverable.
 
 ```text

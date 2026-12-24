@@ -15,7 +15,7 @@ Run `monkeyc -f monkey.jungle -d fenix7 -g -o greeting.prg -y <ephemeral DER key
 
 Canonical entry `Monkey C`, type `programming`, language_id `231751931`.
 
-Launch a Garmin Connect IQ application and write greetings on the simulator console.
+Launch a Garmin Connect IQ application and write the greeting to the simulator console.
 
 ## Toolchain and reproduction
 
@@ -23,7 +23,7 @@ Required genuine toolchain not available/configured, unavailable / not verified.
 
 Requires the Garmin Connect IQ SDK, a fenix7 device and a local developer key. The manifest and the PNG/XML resources are original.
 
-Command/procedure from the directory of the example, unless explicit indications:
+Command/procedure from the directory of the example, unless explicitly indicated otherwise:
 
 ```text
 monkeyc -f monkey.jungle -d fenix7 -y developer_key.der -o build/greeting.prg; connectiq; monkeydo build/greeting.prg fenix7
@@ -35,7 +35,7 @@ Expected result: Hello, World!
 
 Artifact **created**; syntax verification **pending**; behavioral verification **pending**.
 
-Greeting is a System.println call in the getInitialView path; SDK/simulatore unconfigured. No verification deducted from the only XML.
+The greeting is a System.println call in the getInitialView path; SDK/simulator not configured. No verification is inferred from the XML alone.
 
 Remaining requirements:
 

@@ -23,7 +23,7 @@ Qt 5 QtScript; C++
 
 ## Procedure
 
-Fill in main.cpp by connecting Qt5Core and Qt5Script; run in the hello.qs folder.
+Compile main.cpp by linking Qt5Core and Qt5Script; run in the hello.qs folder.
 
 ## Expected result
 
@@ -31,9 +31,9 @@ Hello, World!
 
 ## Status
 
-Syntax and behavioral verification pending.
+Syntax and behavior verification pending.
 
-The script returns a string as a final value; the consumer C++ uses evaluate and controls native exceptions.
+The script returns a string as a final value; the C++ consumer uses evaluate and checks native exceptions.
 
 Remaining requirements:
 - Qt5Script/Qt Core compiler and libraries not set up.

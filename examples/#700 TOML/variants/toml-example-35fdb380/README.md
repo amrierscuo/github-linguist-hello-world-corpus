@@ -10,13 +10,13 @@ Origin: copy of the original `examples/#700 TOML/hello.toml` file.
 
 Main artifact: `hello.toml.example`.
 
-Control provided, from the folder of the variant:
+Planned check, from the variant folder:
 
 ```text
 Python tomllib: parse hello.toml.example, assert greeting == "Hello, World!"
 ```
 
-Expected result: Hello, World! in the compliant result, according to the framework described..
+Expected result: Hello, World! in the conforming result, according to the described scope.
 
 Status: created; syntax and behavior not verified.
 

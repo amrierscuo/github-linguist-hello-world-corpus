@@ -4,15 +4,15 @@ The canonical entry and order come from the corpus's `reference/languages.yml`. 
 
 ## Goal
 
-Run a full Csound document that includes options, orchestra and score.
+Run a complete Csound document that includes options, orchestra and score.
 
-hello.csd is the unified format with CsOptions, CsInstruments and CsScore. The runtime compiles the document and activates the tool. The -n -d -m0 options do not require audio or devices; the Csound message is registered on stderr. The warning directory plugin covers optional plugins.
+hello.csd is the unified format with CsOptions, CsInstruments and CsScore. The runtime compiles the document and activates the instrument. The -n -d -m0 options do not require audio or devices; the Csound message is recorded on stderr. The plugin directory warning concerns optional plugins.
 
 ## Toolchain and reproduction
 
 Csound 6.18, Ubuntu package 6.18.1+dfsg-1ubuntu4 x86_64
 
-Commands in the example folder with the toolchain available in PATH. Use a temporary copy: databases, objects, audio and other test outputs do not belong to the corpus.
+Commands in the example folder with the toolchain available in PATH. Use a temporary copy: databases, objects, audio and other test outputs do not belong in the corpus.
 
 ```text
 csound hello.csd

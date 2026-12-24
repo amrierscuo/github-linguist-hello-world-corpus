@@ -19,13 +19,13 @@ Run `gpcp StdLog.cp; gpcp Hello.cp; javac Check.java; java Check`.
 
 Canonical entry `Component Pascal`, type `programming`, `language_id: 67`.
 
-Export the Hello.Say command to Component Pascal and write Hello, World! in the BlackBox log.
+Export the Hello.Say command in Component Pascal and write Hello, World! to the BlackBox log.
 
 ## Toolchain and reproduction
 
 Required native toolchain unavailable or not configured, unavailable version / not verified. Test environment: **Windows x64**.
 
-This module explicitly chooses that Component Pascal runtime; GPCP console is a different library and is not supposed.
+This module explicitly chooses that Component Pascal runtime; GPCP console is a different library and is not assumed.
 
 Command/procedure from the example directory, except the build directory explicitly indicated:
 
@@ -33,25 +33,25 @@ Command/procedure from the example directory, except the build directory explici
 BlackBox Component Builder: open Hello.cp as a module of a working copy; compile the module; invoke the Hello.Say command and check the log.
 ```
 
-Expected result: Filled form; Hello.Say command available; log with Hello, World! and newline.
+Expected result: Module compiled; command Hello.Say available; log with Hello, World! and a newline.
 
 ## Status and evidence
 
 Artifact **created**; syntax verification **pending**; behavioral verification **pending**.
 
-Say* is a procedure exported without arguments, which can be used as BlackBox command. StdLog.String and StdLog.Ln are output operations.
+Say* is an exported procedure without arguments, which can be used as a BlackBox command. StdLog.String and StdLog.Ln are output operations.
 
 Remaining requirements:
 
-- BlackBox Component Builder with StdLog library is unavailable; module compilation/invocation is pending.
+- BlackBox Component Builder with the StdLog library is unavailable; module compilation/invocation is pending.
 
 Actual log: [native.json](verification/native.json), with commands, exit codes, stdout/stderr,
 toolchain versions and SHA-256 values for the artifacts. The `path_normalization` property documents
-local route replacements. `<corpus>` identifies the relative files included in
+local path replacements. `<corpus>` identifies the related files included in the
 final corpus, which were first verified in the staging directory.
-sources remain those identified by checksums. The only offspring of availability
-instruments do not attest parsing or execution.
-in the work directory and are not included in the corpus.
+The sources remain those identified by checksums. Availability checks of the
+tools alone do not attest parsing or execution.
+Dependencies and products stay in the work directory and are not included in the corpus.
 
 ## Primary sources
 

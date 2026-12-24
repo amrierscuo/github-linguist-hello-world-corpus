@@ -1,6 +1,6 @@
 # #396 Lobster
 
-Fill out and execute Lobster to print your greeting.
+Compile and run Lobster to print the greeting.
 
 ## Toolchain
 
@@ -12,7 +12,7 @@ lobster --help; lobster --no-crash-dialog hello.lobster
 
 ## Expected result
 
-Compiler/VM original accept print; stdout Hello, World! plus newline; exit 0.
+The original compiler/VM accepts print; stdout Hello, World! plus newline; exit 0.
 
 ## Status
 

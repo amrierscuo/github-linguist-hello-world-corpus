@@ -1,6 +1,6 @@
 # #325 JSON with Comments
 
-Analyze JSONC with a comment and read the greeting value.
+Parse JSONC with a comment and read the greeting value.
 
 Canonical type `data`, language_id `423`.
 
@@ -12,7 +12,7 @@ From the example directory:
 node verify.cjs
 ```
 
-Expected result: Hello, World! and LF; no parsing error.
+Expected result: Hello, World! and LF; no parsing errors.
 
 The real parser handles the comment: it is not deleted by a filter written for the corpus.
 

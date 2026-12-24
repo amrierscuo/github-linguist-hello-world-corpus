@@ -2,17 +2,17 @@
 
 Command ClassData for Python Cinema 4D plugins; no ID plugin invented.
 
-Provenience: original example written for the role of this suffix.
+Origin: original example written for the role of this suffix.
 
 Main artifact: `hello.pyp`.
 
-Control provided, from the folder of the variant:
+Planned check, from the variant folder:
 
 ```text
 Cinema 4D: instantiate CorpusGreeting in an isolated script and call Execute(doc)
 ```
 
-Expected result: Hello, World! console.
+Expected result: console Hello, World!
 
 Status: created; syntax and behavior not verified.
 

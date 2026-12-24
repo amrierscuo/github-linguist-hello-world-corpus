@@ -1,24 +1,24 @@
 # 0530: Pawn: `.sma`
 
-Role: Plugin AMX Mod X Pawn: includes amxmodx and callback plugin_init, not main console.
+Role: AMX Mod X Pawn plugin: amxmodx include and plugin_init callback, not a console main.
 
-Origin: Original source written for the specific role of the variant, using the mentioned documentation.
+Origin: Original source written for the specific role of the variant, using the cited documentation.
 
 Required toolchain: Required genuine compiler/runtime, unavailable / not verified. The exact toolchain version for this variant was not verified in this batch.
 
-Proposed verification procedure, not performed, by the directory of the variant:
+Proposed verification procedure, not performed, from the variant directory:
 
 ```text
 AMX Mod X compiler: amxxpc hello.sma; load only on a local test server
 ```
 
-Expected result: Hello, World! in the log server
+Expected result: Hello, World! in the server log
 
 Individual status: artifact created `true`, syntax verified `false`, behavior verified `false`. Greeting data or configuration alone does not establish execution.
 
 Blockers:
 
-- The variant has not been subject to a new test of the original parser/compiler/runtime; the verifications of the main source are not inherited.
+- The variant has not been tested again with the original parser/compiler/runtime; the verifications of the main source are not inherited.
 
 SHA-256 of variant files:
 

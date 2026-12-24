@@ -11,13 +11,13 @@ Supporting files:
 - `LICENSE-ParseSocket-MIT.md`: the upstream MIT license.
 - `source_provenance.json`: upstream commit, license and SHA-256.
 
-Control provided, from the folder of the variant:
+Planned check, from the variant folder:
 
 ```text
 Real Studio: open ParseSocket.rbvcp from the upstream project with this file next to it
 ```
 
-Expected result: Real Studio opens ParseSocket.rbvcp and uses this resource file without errors.
+Expected result: Real Studio opens ParseSocket.rbvcp and uses this resource file without errors
 
 Status: genuine third-party artifact; syntax and behavior not verified.
 

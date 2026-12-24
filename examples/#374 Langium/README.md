@@ -1,6 +1,6 @@
 # #374 Langium
 
-Voice and canonical order of the `reference/languages.yml` of the corpus.Sources and fixtures are original.
+Entry and canonical order of the corpus's `reference/languages.yml`. Sources and fixtures are original.
 
 ## Goal
 
@@ -10,7 +10,7 @@ The grammar defines entry Model, ID and hidden whitespace. createServicesForGram
 
 ## Toolchain and reproduction
 
-Langium4.4.0 /Chevrotain, Node22.20; actual version in the log
+Langium 4.4.0 /Chevrotain, Node 22.20; actual version in the log
 
 Commands in the example folder with the tools available in PATH. Use a temporary copy for build and output; test dependencies are isolated in work.
 

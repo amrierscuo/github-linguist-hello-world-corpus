@@ -4,7 +4,7 @@ The canonical entry and order come from the corpus's `reference/languages.yml`. 
 
 ## Goal
 
-Rendering a D2 node whose label is Hello, World!.
+Render a D2 node whose label is Hello, World!.
 
 The source declares a rectangle node with a label. The original D2 compiler/renderer interprets the file and generates SVG; the label is actual text in the XML output. The generated SVG is not included in the corpus.
 
@@ -12,7 +12,7 @@ The source declares a rectangle node with a label. The original D2 compiler/rend
 
 D2 0.9.0, official Linux amd64 distribution
 
-Commands in the example folder with the toolchain available in PATH. Use a temporary copy: databases, objects, audio and other test outputs do not belong to the corpus.
+Commands in the example folder with the toolchain available in PATH. Use a temporary copy: databases, objects, audio and other test outputs do not belong in the corpus.
 
 ```text
 d2 hello.d2 hello.svg
@@ -24,7 +24,7 @@ Check the label in the generated SVG.
 
 ## Expected result and status
 
-The maker ends exit 0 and SVG contains the Hello, World! text.
+The renderer exits 0 and the SVG contains the Hello, World! text.
 
 Artifact created: yes. syntax verified: yes. behavior verified: yes.
 

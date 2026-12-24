@@ -4,9 +4,9 @@ Canonical entry and order from reference/languages.yml. The source and fixtures 
 
 ## Goal
 
-Fill in Rust and print Hello, World!.
+Compile Rust and print Hello, World!.
 
-Native program compiled with official rustc; interpolation of the audience variable in println!. No external waxes.
+Native program compiled with official rustc; interpolation of the audience variable in println!. No external crates.
 
 ## Toolchain and reproduction
 

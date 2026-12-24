@@ -4,13 +4,13 @@
 
 **Syntax and behavior verified** for `.libsonnet`. The original Jsonnet C++ evaluator loaded and evaluated the exact source and its declared library import; emitted JSON contains the greeting value Hello, World!. [Recorded evidence](../../verification/native_20261105_batch_2e6c6962736f6e6e6574.json).
 
-Role: Jsonnet Library that exports a string; fixtures import the library.
+Role: Jsonnet library that exports a string; the fixture imports the library.
 
-Origin: Original source written for the specific role of the variant, using the mentioned documentation.
+Origin: Original source written for the specific role of the variant, using the cited documentation.
 
 Required toolchain: Official Jsonnet C++ compiler/evaluator, Jsonnet commandline interpreter v0.20.0. The exact toolchain version for this variant was not verified in this batch.
 
-Proposed verification procedure, not performed, by the directory of the variant:
+Proposed verification procedure, not performed, from the variant directory:
 
 ```text
 jsonnet driver.jsonnet
@@ -22,7 +22,7 @@ Status before this check: artifact created `true`, syntax verified `false`, beha
 
 Blockers:
 
-- The variant has not been subject to a new test of the original parser/compiler/runtime; the verifications of the main source are not inherited.
+- The variant has not been tested again with the original parser/compiler/runtime; the verifications of the main source are not inherited.
 
 SHA-256 of variant files:
 

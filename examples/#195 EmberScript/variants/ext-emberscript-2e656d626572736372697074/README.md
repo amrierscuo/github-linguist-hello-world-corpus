@@ -1,6 +1,6 @@
 # 0195 EmberScript: variant `.emberscript`
 
-Role: Textual Alias of the same format and of the same program/dataset of the original model.
+Role: Textual alias of the same format and the same program/dataset as the original model.
 
 Variant type: **alias**. Byte-identical copy of examples/#195 EmberScript/hello.em
 
@@ -8,15 +8,15 @@ Byte-identical copy of the stated model: byte equality is not equivalent to a ne
 
 ## Verification command or procedure
 
-From the directory of the variant, except for explicit references to the model. `<output>`
-indicates an external temporary directory; dependencies and compiled products do not
+From the variant directory, except for explicit references to the model. `<output>`
+indicates an external temporary directory; dependencies and compiled products are not
 part of the deliverable.
 
 ```text
 original EmberScript compiler: compile hello.emberscript and launch the generated JavaScript.
 ```
 
-Expected result: stdout `Hello, World!\n`, 0. output
+Expected result: stdout `Hello, World!\n`, exit 0.
 
 ## Status
 

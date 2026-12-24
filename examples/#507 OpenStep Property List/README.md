@@ -1,6 +1,6 @@
 # #507 OpenStep Property List
 
-Analyze a property list OpenStep ASCII and read greeting.
+Parse an ASCII OpenStep property list and read greeting.
 
 Canonical type `data`, language_id `598917541`.
 
@@ -12,9 +12,9 @@ From the example directory:
 python verify.py
 ```
 
-Expected result: dictionary with Hello, World! value.
+Expected result: dictionary with value Hello, World!.
 
-The format with brackets and cradle and comma is distinguished by XML and binary plist.
+The format with braces and semicolons is distinct from XML and binary plist.
 
 Recorded status: syntax verified; behavior verified. Toolchain: Python 3.13.9 + openstep-parser 2.0.3. [Log](verification/result.json).
 

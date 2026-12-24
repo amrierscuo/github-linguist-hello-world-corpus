@@ -1,6 +1,6 @@
 # #089 CAP CDS
 
-Define in CAP CDS an entity Greeting with field message type String( 13 ), default value Hello, World! and greeting note equal to greeting; fill in CSN and SQL.
+Define in CAP CDS a Greeting entity with a message field of type String(13), default value Hello, World! and a greeting annotation equal to the greeting; compile CSN and SQL.
 
 ## Toolchain
 
@@ -15,13 +15,13 @@ npm install
 node check.cjs
 ```
 
-The checker uses compileSync of SAP compiler, reads CSN typed
-obtained and generates SQL SQLite with compiler.to.sql.
-type/length/default of the field and annotation, then the default in SQL.
+The checker uses the SAP compiler's compileSync, reads the typed CSN
+obtained and generates SQLite SQL with compiler.to.sql. It checks
+type/length/default of the field and the annotation, then the default in SQL.
 
 ## Expected result
 
-Exit 0; CSN solves cds.String, = length 13, default.val = Hello, World!; SQL SQLite contains DEFAULT Hello, World!.
+Exit 0; CSN resolves cds.String, length = 13, default.val = Hello, World!; SQLite SQL contains DEFAULT Hello, World!.
 
 ## Status
 
@@ -30,7 +30,7 @@ syntax and behavior verified.
 The verified semantics cover the compiled model and SQL generation. No CAP deployment or database execution is claimed.
 
 Actual verification of 2026-10-08T11:33:47.627864+00:00 on Windows x64: [log](verification/result.json).
-The log includes hash SHA-256 of the source and the checkers, versions, commands, exit codes, stdout, stderr and test limits.
+The log includes the SHA-256 hashes of the source and the checkers, versions, commands, exit codes, stdout, stderr and test limits.
 
 ## Primary sources
 

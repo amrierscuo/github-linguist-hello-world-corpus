@@ -27,7 +27,7 @@ Windows .reg import parser in disposable Windows registry hive, unavailable / no
 
 The structure follows the REGEDIT5 format documented by Microsoft. The file only uses ASCII characters. For native verification, a disposable Windows environment or an isolated hive supported by the tool is required.
 
-Command/procedure from the directory of the example, unless explicit indications:
+Command/procedure from the directory of the example, unless explicitly indicated otherwise:
 
 ```text
 Only in a disposable Windows VM: reg import hello.reg; reg query HKCU\Software\CorpusGreeting /v Message
@@ -39,7 +39,7 @@ Expected result: Successful import and Message value equal to Hello, World! in t
 
 Artifact **created**; syntax verification **pending**; behavioral verification **pending**.
 
-The log contains only the probe reg /?; this command does not interpret the source and does not attest syntax or behavior. Import has not been performed on the current register.
+The log contains only the probe reg /?; this command does not interpret the source and does not attest syntax or behavior. Import has not been performed on the current registry.
 
 Remaining requirements:
 

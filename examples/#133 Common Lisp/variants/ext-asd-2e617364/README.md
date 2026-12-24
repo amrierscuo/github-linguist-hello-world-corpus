@@ -4,16 +4,16 @@
 
 **Syntax and behavior verified** for `.asd`. SBCL natively read and executed the exact Lisp variant; when declared, ASDF loaded the original system definition and companion source. The actual script/load output includes Hello, World!. No editor or historical plugin host is implied. [Recorded evidence](../../verification/native_20261105_batch_2e617364.json).
 
-Role: Description ASDF system with Lisp component that emits greeting.
+Role: ASDF system description with a Lisp component that emits the greeting.
 
 Version type: **adapted**. Start model: examples/#133 Common Lisp/hello.lisp; adapted/original content for this suffix.
 
-Original variable adapted to the role of the suffix; the existing main files are not modified. No verification is inherited from the model.
+Original variant adapted to the role of the suffix; the existing main files are not modified. No verification is inherited from the model.
 
 ## Verification command or procedure
 
-From the directory of the variant, except for explicit references to the model. `<output>`
-indicates an external temporary directory; dependencies and compiled products do not
+From the variant directory, except for explicit references to the model. `<output>`
+indicates an external temporary directory; dependencies and compiled products are not
 part of the deliverable.
 
 ```text

@@ -6,7 +6,7 @@ Origin: copy of the original `examples/#800 Yacc/hello.y` file.
 
 Main artifact: `hello.yy`.
 
-Control provided, from the folder of the variant:
+Planned check, from the variant folder:
 
 ```text
 bison -d -o work/hello.tab.c hello.yy
@@ -15,7 +15,7 @@ gcc work/hello.tab.c work/lex.yy.c -o work/hello
 work/hello < input.txt
 ```
 
-Expected result: Recognized fixtures, exit0 and Hello, World! on stdout..
+Expected result: Fixture recognized, exit0 and Hello, World! on stdout.
 
 Status: created; syntax and behavior not verified.
 

@@ -2,23 +2,23 @@
 
 Role: Perl CGI script with Content-Type header; no server started.
 
-Origin: Original source written for the specific role of the variant, using the mentioned documentation.
+Origin: Original source written for the specific role of the variant, using the cited documentation.
 
 Required toolchain: Authentic Perl interpreter, This is perl 5, version 38, subversion 2 (v5.38.2) built for x86_64-linux-gnu-thread-multi. The log records the version used for the check. Other application environments remain unverified.
 
-Proposed verification procedure, not performed, by the directory of the variant:
+Proposed verification procedure, not performed, from the variant directory:
 
 ```text
 perl -c hello.cgi; perl hello.cgi
 ```
 
-Expected result: Header CGI and body Hello, World!
+Expected result: CGI header and body Hello, World!
 
 Individual status: artifact created `true`, syntax verified `true`, behavior verified `true`. Greeting data or configuration alone does not establish execution.
 
 Blockers:
 
-- No impediment for the scope actually verified.
+- No blocker for the scope actually verified.
 
 SHA-256 of variant files:
 
@@ -29,9 +29,9 @@ Primary sources:
 - https://perldoc.perl.org/perlrun
 - https://perldoc.perl.org/perlintro
 
-Additive test actually performed:
+Additional test actually performed:
 
-Perl original: compile check; execution of the driver or TAP with tests. The .al only has syntax verified because AutoLoader is not exercised.
+Original Perl: compile check; execution of the driver or TAP with prove. The .al has only verified syntax because AutoLoader is not exercised.
 
 Log: `verification/native.json`. The proposed procedures above that were not run are distinct from the commands recorded in the log.
 

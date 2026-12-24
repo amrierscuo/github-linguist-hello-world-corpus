@@ -1,12 +1,12 @@
 # #299 Hy
 
-Voice and canonical order of the `reference/languages.yml` of the corpus.Sources and fixtures are original.
+Entry and canonical order of the corpus's `reference/languages.yml`. Sources and fixtures are original.
 
 ## Goal
 
-Fill in and run Hy to print Hello, World!.
+Compile and run Hy to print Hello, World!.
 
-The form setv alloy greeting to the result of the prefixed concatenation; print uses the builtin Python from the Hy language. Verification passes through the authentic CLI/compiler Hy and the resulting VM Python.
+The setv form binds greeting to the result of the prefix concatenation; print uses the Python builtin from the Hy language. Verification passes through the authentic Hy CLI/compiler and the resulting Python VM.
 
 ## Toolchain and reproduction
 

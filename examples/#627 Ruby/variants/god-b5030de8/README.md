@@ -2,17 +2,17 @@
 
 Local Ruby Process Configuration, written for the original DSL; not loaded by the monitor.
 
-Provenience: original example written for the role of this suffix.
+Origin: original example written for the role of this suffix.
 
 Main artifact: `hello.god`.
 
-Control provided, from the folder of the variant:
+Planned check, from the variant folder:
 
 ```text
 god -c hello.god (isolated foreground monitor only)
 ```
 
-Expected result: greeting/test/metadata according to the role; DSL host not yet verified.
+Expected result: greeting/test/metadata according to the role; DSL host not yet verified
 
 Status: created; syntax and behavior not verified.
 

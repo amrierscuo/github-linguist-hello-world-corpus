@@ -4,15 +4,15 @@ The canonical entry and order come from the corpus's `reference/languages.yml`. 
 
 ## Goal
 
-Perform a Csound orchestra that prints Hello, World! at the initialization of instr 1.
+Run a Csound orchestra that prints Hello, World! at the initialization of instr 1.
 
-hello.orc contains the orchestra program; schedule.sco activates the tool. Greeting comes from the built-in opacode prints. -n disabled audio output; no audio device or audio file is used.
+hello.orc contains the orchestra program; schedule.sco activates the instrument. The greeting comes from the built-in prints opcode. -n disables audio output; no audio device or audio file is used.
 
 ## Toolchain and reproduction
 
 Csound 6.18, Ubuntu package 6.18.1+dfsg-1ubuntu4 x86_64
 
-Commands in the example folder with the toolchain available in PATH. Use a temporary copy: databases, objects, audio and other test outputs do not belong to the corpus.
+Commands in the example folder with the toolchain available in PATH. Use a temporary copy: databases, objects, audio and other test outputs do not belong in the corpus.
 
 ```text
 csound -n -d -m0 hello.orc schedule.sco

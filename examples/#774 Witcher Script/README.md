@@ -19,27 +19,27 @@ Run `cargo run --quiet (recorded exact upstream parser dependency)`.
 
 Canonical entry `Witcher Script`, type `programming`, language_id `686821385`.
 
-Original WitcherScript Global Function CorpusGreeting() that returns `Hello, World!` as string.
+Original WitcherScript global function CorpusGreeting() that returns `Hello, World!` as a string.
 
 ## Toolchain and reproduction
 
 CD Projekt RED WitcherScript compiler / REDkit, unavailable / not verified. Test environment: **Windows x64, Ubuntu 24.04 WSL2 for Linux tools**.
 
-You need the WitcherScript compiler of the game or REDkit, with compatible version.The manufacturer guide describes global functions, types and compile environment.
+You need the WitcherScript compiler of the game or REDkit, with a compatible version. The manufacturer's guide describes global functions, types and compile environment.
 
-Command/procedure from the directory of the example, unless explicit indications:
+Command/procedure from the directory of the example, unless explicitly indicated otherwise:
 
 ```text
 In REDkit / The Witcher 3: add hello.ws to a test mod under content/scripts; compile the scripts; invoke CorpusGreeting() from a debug harness and compare the result.
 ```
 
-Expected result: Successful Compilation and CorpusGreeting() equal to Hello, World!.
+Expected result: Compilation successful and CorpusGreeting() equal to Hello, World!.
 
 ## Status and evidence
 
 Artifact **created**; syntax verification **pending**; behavioral verification **pending**.
 
-Owner environment absent: the function is created, but no generic parser or read-only is used to mark positive verifications.
+Proprietary environment absent: the function is created, but no generic or read-only parser is used to mark positive verifications.
 
 Remaining requirements:
 

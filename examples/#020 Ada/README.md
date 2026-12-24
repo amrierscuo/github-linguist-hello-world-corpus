@@ -1,6 +1,6 @@
 # #020 Ada
 
-Write Hello World followed by a boss using Ada.Text_IO.Put_Line.
+Write Hello World followed by a newline using Ada.Text_IO.Put_Line.
 
 ## Reproduction
 
@@ -13,13 +13,13 @@ For .ada: gcc -c -x ada hello.ada -o hello.o; gnatbind hello.ali; gnatlink hello
 For .ads: gnatmake consumer.adb; ./consumer from the corresponding variants directory.
 ```
 
-Expected result: stdout: Hello World followed by a boss; exit 0.
+Expected result: stdout: Hello World followed by a newline; exit 0.
 
 ## Verification
 
-syntax and behavior verified 2026-10-08T23:32:27.334394+00:00. The variants have separate evidence in the log when consumed.
+syntax and behavior verified 2026-10-08T23:32:27.334394+00:00. Variants that were run have separate evidence in the log.
 
-[Native check](verification/finish_native.json) contains versions, real commands, exit code, output and SHA-256. The local routes are replaced by placeholders.
+[Native check](verification/finish_native.json) contains versions, real commands, exit code, output and SHA-256. The local paths are replaced by placeholders.
 
 ## Primary sources
 

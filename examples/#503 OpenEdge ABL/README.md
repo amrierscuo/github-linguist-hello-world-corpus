@@ -25,7 +25,7 @@ Run `ant ant-compile && ant convert.list, then compile Hello.java and inspect co
 <details>
 <summary>Earlier instructions and evidence</summary>
 
-Show greeting in an informative window ABL.
+Show the greeting in an ABL information window.
 
 Canonical type `programming`, language_id `264`.
 

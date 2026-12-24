@@ -15,9 +15,9 @@ Canonical entry and order from reference/languages.yml. The source and fixtures 
 
 ## Goal
 
-Fill out JIT a Terra function and print Hello, World!.
+JIT-compile a Terra function and print Hello, World!.
 
-The host Lua program declares a ground function, imports stunt and invokes it; Lua without Earth does not perform this language.
+The host Lua program declares a Terra function, imports puts and invokes it; Lua without Terra does not run this language.
 
 ## Toolchain and reproduction
 
@@ -35,7 +35,7 @@ Hello, World! on stdout.
 
 Artifact created: yes. syntax verified: no. behavior verified: no.
 
-Documented source; no original parser/compiler/runtime performed for this item.
+Documented source; no original parser/compiler/runtime was run for this item.
 
 Blockers: Terra runtime not set up; JIT verification and C call pending.
 

@@ -11,9 +11,9 @@ File: [Greeting.xsp.metadata](Greeting.xsp.metadata). Sources: [HCL domino_9_0_1
 
 .xsp.metadata canon suffix of the XPages language.
 
-Provenience: original example written for the role of this suffix.
+Origin: original example written for the role of this suffix.
 
-Control provided, from the folder of the variant:
+Planned check, from the variant folder:
 
 ```text
 No command executed; the generator/importer described in the sources is needed.

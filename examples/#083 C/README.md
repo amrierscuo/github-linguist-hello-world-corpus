@@ -12,7 +12,7 @@ Latest extension checks:
 - `.cats`: Variant only. Main language status and other suffixes unchanged. [Evidence](verification/native_20261104_followup_2e63617473.json).
 - `.h`: Variant only. Main language status and other suffixes unchanged. [Evidence](verification/native_20261104_followup_2e68.json).
 
-Print exactly Hello, World! followed by newline from a C11 program.
+Print exactly Hello, World! followed by a newline from a C11 program.
 
 ## Toolchain
 
@@ -30,11 +30,11 @@ gcc -std=c11 -Wall -Wextra -Werror -o build/hello hello.c
 ```
 
 The delivered corpus contains the source and the log; the test executable remains
-in a workbook outside the artifacts to be published.
+in a work folder outside the artifacts to be published.
 
 ## Expected result
 
-Exit 0; exit program 0 and stdout Hello, World! plus newline.
+Exit 0; program exit 0 and stdout Hello, World! plus newline.
 
 ## Status
 
@@ -43,7 +43,7 @@ syntax and behavior verified.
 Real compilation and execution with GCC; puts adds the newline character.
 
 Actual verification of 2026-10-08T11:33:31.686254+00:00 on WSL Ubuntu 24.04.3 x86_64: [log](verification/result.json).
-The log includes hash SHA-256 of the source and the checkers, versions, commands, exit codes, stdout, stderr and test limits.
+The log includes the SHA-256 hashes of the source and the checkers, versions, commands, exit codes, stdout, stderr and test limits.
 
 ## Primary sources
 

@@ -4,7 +4,7 @@ Represent an Elvish Transcript session with an echo command and its expected res
 
 Canonical type `programming`, language_id `452025714`.
 
-Suggested toolchain: Parser original Go src.elv.sh / pkg/transcript and runtime Elvish 0.21.0.
+Suggested toolchain: original Go parser src.elv.sh / pkg/transcript and Elvish 0.21.0 runtime.
 
 From the example directory:
 
@@ -13,7 +13,7 @@ go mod tidy
 go run verify.go [path to the elvish binary]
 ```
 
-Expected result: an interaction, echo code of greeting and `Hello, World!` output followed by LF.
+Expected result: one interaction, echo code for the greeting and output `Hello, World!` followed by LF.
 
 The canonical reference does not list extensions for this item; .elvts is the extension of the format in the original manuals. A transcript should not be passed directly to the interpreter as if it were a normal .elv.
 

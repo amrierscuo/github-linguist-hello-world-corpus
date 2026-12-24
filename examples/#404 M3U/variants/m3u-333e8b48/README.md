@@ -1,24 +1,24 @@
 # 0404: M3U: `.m3u`
 
-Role: Alias extension for the same text format as the main source.
+Role: Extension alias for the same text format as the main source.
 
 Origin: Byte-identical copy of the original corpus source: examples/#404 M3U/hello.m3u8.
 
 Required toolchain: Python 3.13.9 + m3u8 6.0.0. The exact toolchain version for this variant was not verified in this batch.
 
-Proposed verification procedure, not performed, by the directory of the variant:
+Proposed verification procedure, not performed, from the variant directory:
 
 ```text
 Use the toolchain from the main README on the file hello.m3u; any generated files and renames required by the compiler go in a working directory.
 ```
 
-Expected result: a segment of 1s with title and URI expected; stdout greeting and LF.
+Expected result: one 1s segment with the expected title and URI; stdout greeting and LF.
 
 Individual status: artifact created `true`, syntax verified `false`, behavior verified `false`. Greeting data or configuration alone does not establish execution.
 
 Blockers:
 
-- The variant has not been subject to a new test of the original parser/compiler/runtime; the verifications of the main source are not inherited.
+- The variant has not been tested again with the original parser/compiler/runtime; the verifications of the main source are not inherited.
 
 SHA-256 of variant files:
 

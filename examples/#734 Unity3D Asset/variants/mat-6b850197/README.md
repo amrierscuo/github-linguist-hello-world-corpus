@@ -8,7 +8,7 @@ Intended toolchain: Unity Editor; version declared by the upstream project `6000
 
 Provisional verification procedure: In compatible separate Unity project, import hello.mat; check in the Inspector the Material type and name == "Hello, World!".
 
-Expected result: a `Material` object called `Hello, World!`. Dependencies to solve in the environment Unity: Shadingr is the built-in Unity fileID 10782, GUID 0000000000000000f000000000000000; resolution to check in the library of the original Editor.
+Expected result: a `Material` object called `Hello, World!`. Dependencies to resolve in the Unity environment: Shader is the built-in Unity fileID 10782, GUID 0000000000000000f000000000000000; resolution to be checked in the library of the original Editor.
 
 License: `Apache-2.0`. `LICENSE_UPSTREAM.md` without modification retains the copyright and license text published by the repository. The full text Apache-2.0 is included in LICENSE-APACHE-2.0.txt.
 

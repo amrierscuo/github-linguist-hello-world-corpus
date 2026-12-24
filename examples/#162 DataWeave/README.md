@@ -18,10 +18,10 @@ Engine without errors; JSON result exactly {"greeting":"Hello, World!"}.
 
 syntax and behavior verified.
 
-verify.py uses the official binding Python of the MuleSoft native engine. Greeting comes from the targeting DataWeave concatenation, not from Python.
+verify.py uses the official Python binding of the MuleSoft native engine. The greeting comes from the DataWeave concatenation of target, not from Python.
 
 Actual verification of 2026-10-08T11:56:15.339726+00:00 on Windows x64: [log](verification/result.json).
-Hash of sources/checker, real versions and commands, output codes, stdout/stderr and test limits are in the log.
+Hashes of sources/checker, actual versions and commands, exit codes, stdout/stderr and test limits are in the log.
 
 ## Primary sources and format reference
 

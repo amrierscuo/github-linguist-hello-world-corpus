@@ -4,7 +4,7 @@ Canonical entry and order from reference/languages.yml. The source and fixtures 
 
 ## Goal
 
-Fill out and render Nunjucks with audience=World.
+Compile and render Nunjucks with audience=World.
 
 The original Environment/FileSystemLoader engine analyzes hello.njk, interpolates audience and produces the markup. The driver compares the exact HTML.
 

@@ -13,7 +13,7 @@ Latest extension checks:
 
 Canonical entry `Forth`, type `programming`, language_id `114`.
 
-Define the word Forth greet, write greetings with." and finish the interpreter.
+Define the Forth word greet, write the greeting with ." and terminate the interpreter.
 
 ## Toolchain and reproduction
 
@@ -21,7 +21,7 @@ Gforth native interpreter and original gforth.fi image, gforth 0.7.3. Test envir
 
 Gforth 0.7.3, with the original engine and gforth.fi image of the Ubuntu distribution.
 
-Command/procedure from the directory of the example, unless explicit indications:
+Command/procedure from the directory of the example, unless explicitly indicated otherwise:
 
 ```text
 gforth hello.fth

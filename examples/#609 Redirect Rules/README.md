@@ -2,7 +2,7 @@
 
 Canonical entry `Redirect Rules`, type `data`, language_id `1020148948`.
 
-Read a Netlify rule that rewrites the hello path on a local file with greeting.
+Read a Netlify rule that rewrites the hello path to a local file with the greeting.
 
 ## Toolchain and reproduction
 
@@ -10,19 +10,19 @@ Official Netlify Redirect Parser, 16.1.1. Test environment: **Windows x64, Ubunt
 
 Official Netlify parser 16.1.1, Node 22.20.0.
 
-Command/procedure from the directory of the example, unless explicit indications:
+Command/procedure from the directory of the example, unless explicitly indicated otherwise:
 
 ```text
 npm install --prefix .tools @netlify/redirect-parser@16.1.1; node verify.cjs .tools
 ```
 
-Expected result: Hello, World! in output or compliant data, according to the scope described.
+Expected result: Hello, World! in the output or in the conforming data, according to the described scope.
 
 ## Status and evidence
 
 Artifact **created**; syntax **verified**; behavior **verified**.
 
-parseAllRedirects is valid and normalizes _redirects; the helper controls from/to/status and the target data. Scope: parsing and local resolution, without deploy or serving HTTP.
+parseAllRedirects validates and normalizes _redirects; the helper checks from/to/status and the target data. Scope: parsing and local resolution, without deploy or HTTP serving.
 
 Remaining requirements:
 

@@ -11,7 +11,7 @@ Run `opp_makemake -f --deep -o hello; make MODE=release; ./hello -u Cmdenv -f om
 <details>
 <summary>Earlier instructions and evidence</summary>
 
-Generate the message and start an OMNeT++ network that records greeting.
+Generate the message and start an OMNeT++ network that logs the greeting.
 
 ## Toolchain
 
@@ -27,7 +27,7 @@ Hello, World!
 
 ## Status
 
-Syntax and behavioral verification pending.
+Syntax and behavior verification pending.
 
 The package includes MSG/NED, C++ module and original configuration; the goal uses the generated field of the message.
 

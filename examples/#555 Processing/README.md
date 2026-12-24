@@ -15,9 +15,9 @@ Canonical entry and order from reference/languages.yml. The source and fixtures 
 
 ## Goal
 
-Perform an original sketch Processing and print Hello, World!.
+Run an original Processing sketch and print Hello, World!.
 
-The Hello directory contains Hello.pde. setup declares a String variable, calls println and concludes the sketch with exit; preprocessing Processing is distinguished by javac on a generic C/Java file.
+The Hello directory contains Hello.pde. setup declares a String variable, calls println and ends the sketch with exit; Processing preprocessing is distinct from javac on a generic C/Java file.
 
 ## Toolchain and reproduction
 
@@ -35,7 +35,7 @@ Hello, World! followed by a newline; exit0.
 
 Artifact created: yes. syntax verified: no. behavior verified: no.
 
-Documented source; no original parser/compiler/runtime performed for this item.
+Documented source; no original parser/compiler/runtime was run for this item.
 
 Blockers: Processing/Java-mode preprocessor and host not prepared.
 

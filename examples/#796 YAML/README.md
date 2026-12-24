@@ -11,7 +11,7 @@ Canonical entry and order from reference/languages.yml. The source and fixtures 
 
 Parse YAML and read the string Hello, World!.
 
-The safe loader interprets an original YAML mapping; the driver controls the scalar value.
+The safe loader interprets an original YAML mapping; the driver checks the scalar value.
 
 ## Toolchain and reproduction
 

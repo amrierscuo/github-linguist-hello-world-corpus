@@ -27,16 +27,16 @@ Load/run hello.mu in MuPAD and record the string representation.
 
 ## Expected result
 
-MuPAD print shows the Hello, World! string value, possibly bound by quotes.
+MuPAD print shows the Hello, World! string value, possibly enclosed in quotes.
 
 ## Status
 
-Syntax and behavioral verification pending.
+Syntax and behavior verification pending.
 
 
 
 Remaining requirements:
-- MuPAD legacy runtime unavailable; compatibility of the version to record.
+- MuPAD legacy runtime unavailable; compatibility of the version to be recorded.
 
 ## Primary sources
 

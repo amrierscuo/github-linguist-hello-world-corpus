@@ -1,6 +1,6 @@
 # #835 wisp
 
-Play Wisp as syntax indented Scheme.
+Interpret Wisp as indented Scheme syntax.
 
 ## Toolchain
 
@@ -18,10 +18,10 @@ Hello, World!
 
 syntax and behavior verified.
 
-Two original expressions equal to (display...) and (newline); it serves the authentic Wisp reader.
+Two original expressions equivalent to (display...) and (newline); the authentic Wisp reader is required.
 
 Real check 2026-10-08T13:50:50.760897+00:00: [log](verification/result.json).
-The log includes SHA-256 of sources/checker, versions, commands, exit codes, stdout/stderr and verification field.
+The log includes SHA-256 of sources/checker, versions, commands, exit codes, stdout/stderr and the scope of the check.
 
 ## Primary sources
 

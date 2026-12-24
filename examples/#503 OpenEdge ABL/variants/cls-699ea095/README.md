@@ -1,12 +1,12 @@
 # 0503: OpenEdge ABL: `.cls`
 
-Role: ABL class with static Greeting method, distinct from the .p. procedure
+Role: ABL class with static method Greeting, distinct from the .p procedure.
 
-Origin: Original source written for the specific role of the variant, using the mentioned documentation.
+Origin: Original source written for the specific role of the variant, using the cited documentation.
 
 Required toolchain: Progress OpenEdge ABL. The exact toolchain version for this variant was not verified in this batch.
 
-Proposed verification procedure, not performed, by the directory of the variant:
+Proposed verification procedure, not performed, from the variant directory:
 
 ```text
 OpenEdge: compile CorpusGreeting.cls and driver.p; run driver in a test session
@@ -18,7 +18,7 @@ Individual status: artifact created `true`, syntax verified `false`, behavior ve
 
 Blockers:
 
-- The variant has not been subject to a new test of the original parser/compiler/runtime; the verifications of the main source are not inherited.
+- The variant has not been tested again with the original parser/compiler/runtime; the verifications of the main source are not inherited.
 
 SHA-256 of variant files:
 

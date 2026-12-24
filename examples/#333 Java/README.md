@@ -1,6 +1,6 @@
 # #333 Java
 
-Fill and run a Java class with main method.
+Compile and run a Java class with a main method.
 
 Canonical type `programming`, language_id `181`.
 
@@ -13,9 +13,9 @@ javac -d build Hello.java
 java -cp build Hello
 ```
 
-Expected result: stdout Hello, World! and LF, 0. output
+Expected result: stdout Hello, World! and LF, exit 0.
 
-The control executes the bytecode compiled with javac.
+The check executes the bytecode compiled with javac.
 
 Recorded status: syntax verified; behavior verified. Toolchain: OpenJDK 21.0.12. [Log](verification/result.json).
 

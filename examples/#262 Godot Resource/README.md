@@ -2,7 +2,7 @@
 
 Canonical entry `Godot Resource`, type `data`, language_id `738107771`.
 
-Upload a Godot text scene with a Label node and check its text after inscription.
+Load a Godot text scene with a Label node and verify its text after instantiation.
 
 ## Toolchain and reproduction
 
@@ -10,7 +10,7 @@ Official Godot PackedScene loader and engine, 4.7.2.stable.official.ed1daf0bf. T
 
 Official 4.7.2 stable Windows x64 Godot. Run in a work copy with project.godot, hello.tscn and verify.gd: Godot can create .godot cache and metadata next to the project.
 
-Command/procedure from the directory of the example, unless explicit indications:
+Command/procedure from the directory of the example, unless explicitly indicated otherwise:
 
 ```text
 godot --headless --path . --script verify.gd
@@ -22,7 +22,7 @@ Expected result: Hello, World! and PASS: genuine PackedScene loader and Label.te
 
 Artifact **created**; syntax **verified**; behavior **verified**.
 
-The test uses the true PackedScene loader and compares Label.text with greeting. The semantic scope is the loading of the scene and the value of the widget allocated; no visual verification of the pixels is declared.
+The test uses the true PackedScene loader and compares Label.text with greeting. The semantic scope is the loading of the scene and the value of the instantiated widget; no visual verification of the pixels is claimed.
 
 Remaining requirements:
 

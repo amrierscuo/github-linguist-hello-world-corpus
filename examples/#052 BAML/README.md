@@ -15,13 +15,13 @@ Run `python local_baml.py`.
 
 Canonical entry `BAML`, type `programming`, `language_id: 502521509`.
 
-Define in BAML a Hello function with structured response whose field message is bound to the literal Hello, World!.
+Define in BAML a Hello function with a structured response whose message field is constrained to the literal Hello, World!.
 
 ## Toolchain and reproduction
 
 Official BoundaryML BAML CLI, 0.226.2. Test environment: **Windows x64**.
 
-Install locally @boundaryml/baml@0.226.2. generators.baml fixes the version and output TypeScript; the verification has generated 14 file in an isolated copy under work.
+Install @boundaryml/baml@0.226.2 locally. generators.baml fixes the version and TypeScript output; the verification generated 14 files in an isolated copy under work.
 
 Command/procedure from the example directory:
 
@@ -29,7 +29,7 @@ Command/procedure from the example directory:
 npx baml-cli generate --from baml_src; BAML playground: run GreetingForWorld with a configured client.
 ```
 
-Expected result: Successful TypeScript client generation; waiting model call with message exactly Hello, World! (not performed).
+Expected result: TypeScript client generation succeeded; expected model call with message exactly Hello, World! (not run).
 
 ## Status and evidence
 

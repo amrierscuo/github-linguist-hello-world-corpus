@@ -1,6 +1,6 @@
 # #430 Microsoft Visual Studio Solution
 
-Interpret a Visual Studio solution with MSBuild and fill out the referencing console project.
+Interpret a Visual Studio solution with MSBuild and compile the referenced console project.
 
 Canonical type `data`, language_id `849523096`.
 
@@ -13,9 +13,9 @@ MSBuild.exe Hello.sln /t:Build /p:Configuration=Debug
 build/Hello.exe
 ```
 
-Expected result: solution build successful; stdout Hello, World! and newline.
+Expected result: solution build successful; stdout Hello, World! and a newline.
 
-The format is a minimal solution compatible with MSBuild legacy. The GUID are original fixture identifiers.
+The format is a minimal solution compatible with legacy MSBuild. The GUIDs are original fixture identifiers.
 
 Recorded status: syntax verified; behavior verified. Toolchain: MSBuild .NET Framework 4.8 native compiler. [Log](verification/result.json).
 

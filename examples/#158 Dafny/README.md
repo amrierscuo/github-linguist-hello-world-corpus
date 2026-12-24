@@ -4,7 +4,7 @@ The canonical entry and order come from the corpus's `reference/languages.yml`. 
 
 ## Goal
 
-Demonstrate string and length of greeting in Dafny, fill in JavaScript and execute it.
+Prove the greeting string and its length in Dafny, compile to JavaScript and run it.
 
 The assert statements prove value and length 13. The SMT proof precedes the compilation/execution of the JavaScript backend. The log distinguishes the verifier result from the runtime output; the backend uses bignumber.js isolated through NODE_PATH. The actual runner loads DafnyDriver.dll with dotnet.
 
@@ -12,7 +12,7 @@ The assert statements prove value and length 13. The SMT proof precedes the comp
 
 Dafny 3.13.1.50302; .NET 6.0.36; Z3 5.1.0; Node.js 22.20.0; bignumber.js
 
-Commands in the example folder with the toolchain available in PATH. Use a temporary copy: databases, objects, audio and other test outputs do not belong to the corpus.
+Commands in the example folder with the toolchain available in PATH. Use a temporary copy: databases, objects, audio and other test outputs do not belong in the corpus.
 
 ```text
 dafny /compile:0 /proverOpt:PROVER_PATH=<z3> hello.dfy

@@ -15,9 +15,9 @@ Canonical entry and order from reference/languages.yml. The source and fixtures 
 
 ## Goal
 
-Rendering a Tea template with audience = World parameter.
+Rendering a Tea template with the audience = World parameter.
 
-Tea Template in the Java TeaTrove system: the text region and the audience expression produce greetings.
+Tea Template in the Java TeaTrove system: the text region and the audience expression produce the greeting.
 
 ## Toolchain and reproduction
 
@@ -35,9 +35,9 @@ Hello, World! with a final newline.
 
 Artifact created: yes. syntax verified: no. behavior verified: no.
 
-Documented source; no original parser/compiler/runtime performed for this item.
+Documented source; no original parser/compiler/runtime was run for this item.
 
-Commitments: TeaTrove compiler/runtime not available; parser and pendent rendering.
+Blockers: TeaTrove compiler/runtime not available; parser and rendering pending.
 
 ## Primary sources
 

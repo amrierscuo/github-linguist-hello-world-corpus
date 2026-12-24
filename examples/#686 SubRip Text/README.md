@@ -2,7 +2,7 @@
 
 Canonical entry `SubRip Text`, type `data`, language_id `360`.
 
-Decode a SubRip subtitling with greeting and interval of two seconds.
+Decode a SubRip subtitle with a greeting and a two-second interval.
 
 ## Toolchain and reproduction
 
@@ -10,19 +10,19 @@ Existing PySRT format parser, 1.1.2. Test environment: **Windows x64, Ubuntu 24.
 
 Existing pysrt 1.1.2 parser.
 
-Command/procedure from the directory of the example, unless explicit indications:
+Command/procedure from the directory of the example, unless explicitly indicated otherwise:
 
 ```text
 python verify.py
 ```
 
-Expected result: Hello, World! in the conformed result, according to the framework described.
+Expected result: Hello, World! in the conforming result, according to the described scope.
 
 ## Status and evidence
 
 Artifact **created**; syntax **verified**; behavior **verified**.
 
-The real decoder valid index, start/end and text; the goal is the subtitle model, without video-player.
+The real decoder validates index, start/end and text; the goal is the subtitle model, without a video player.
 
 Remaining requirements:
 

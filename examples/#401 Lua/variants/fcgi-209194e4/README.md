@@ -1,12 +1,12 @@
 # 0401: Lua: `.fcgi`
 
-Role: Script Lua FastCGI for binding Lua MSYS documented: a request on socket FD 0 inherited, response and finish.
+Role: Lua FastCGI script for the documented Lua MSYS binding: one request on inherited FD 0 socket, response and finish.
 
-Origin: Original source written for the specific role of the variant, using the mentioned documentation.
+Origin: Original source written for the specific role of the variant, using the cited documentation.
 
 Required toolchain: Lua 5.4.8 native Linux build from original sources. The exact toolchain version for this variant was not verified in this batch.
 
-Proposed verification procedure, not performed, by the directory of the variant:
+Proposed verification procedure, not performed, from the variant directory:
 
 ```text
 Lua MSYS FastCGI host: FD 0 socket inherited from a test process; a single test request and cleanup
@@ -18,7 +18,7 @@ Individual status: artifact created `true`, syntax verified `false`, behavior ve
 
 Blockers:
 
-- The variant has not been subject to a new test of the original parser/compiler/runtime; the verifications of the main source are not inherited.
+- The variant has not been tested again with the original parser/compiler/runtime; the verifications of the main source are not inherited.
 - Binding fcgi Lua MSYS unprepared; no socket is created in this preparation.
 
 SHA-256 of variant files:

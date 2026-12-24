@@ -1,18 +1,18 @@
 # 0734: Unity3D Asset: `.asset`
 
-TextAsset Unity textuale written to contain greeting; native import still hanging.
+Textual Unity TextAsset written to contain the greeting; native import still pending.
 
-Provenience: original example written for the role of this suffix.
+Origin: original example written for the role of this suffix.
 
 Main artifact: `hello.asset`.
 
-Control provided, from the folder of the variant:
+Planned check, from the variant folder:
 
 ```text
 Unity Editor isolated project: import hello.asset; inspect TextAsset.text
 ```
 
-Expected result: TextAsset.text == Hello, World!.
+Expected result: TextAsset.text == Hello, World!
 
 Status: created; syntax and behavior not verified.
 

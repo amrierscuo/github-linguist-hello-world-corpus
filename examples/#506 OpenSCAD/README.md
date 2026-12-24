@@ -23,11 +23,11 @@ From the example directory:
 openscad -o hello.stl hello.scad
 ```
 
-Expected result: successful geometric compilation and extruded text Hello, World!.
+Expected result: geometry compilation successful and extruded text Hello, World!.
 
 The goal requires the geometric engine, not only to recognize the string in the source.
 
-Initial state: created; syntax and behavioral verification pending. Toolchain not yet performed: syntax and behavior remain pending.
+Initial state: created; syntax and behavioral verification pending. Toolchain not yet run: syntax and behavior remain pending.
 
 Sources:
 

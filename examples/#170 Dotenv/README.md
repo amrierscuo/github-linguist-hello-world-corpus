@@ -1,6 +1,6 @@
 # #170 Dotenv
 
-Read GREETING from Dotenv format and populate it in an isolated object.
+Read GREETING from the Dotenv format and populate it into an isolated object.
 
 ## Toolchain
 
@@ -21,7 +21,7 @@ syntax and behavior verified.
 The .env.example file contains only an illustrative greeting, without credentials. dotenv.parse interprets quotes; populate uses a separate object and does not change the environment of the machine.
 
 Actual verification of 2026-10-08T11:56:13.144812+00:00 on Windows x64: [log](verification/result.json).
-Hash of sources/checker, real versions and commands, output codes, stdout/stderr and test limits are in the log.
+Hashes of sources/checker, actual versions and commands, exit codes, stdout/stderr and test limits are in the log.
 
 ## Primary sources and format reference
 

@@ -2,7 +2,7 @@
 
 Canonical entry `X BitMap`, type `data`, language_id `782911107`.
 
-Original XBM image from 104 × 1 pixels: the bits of the row codify the 13 byte ASCII of `Hello, World!`, in the LSB order provided by the bitmap X format.
+Original 104×1 pixel XBM image: the bits of the row encode the 13 ASCII bytes of `Hello, World!`, in the LSB order required by the X bitmap format.
 
 ## Toolchain and reproduction
 
@@ -10,19 +10,19 @@ Pillow / Python 3.13.9, 12.0.0. Test environment: **Windows x64, Ubuntu 24.04 WS
 
 Python 3.13.9 and Pillow 12.0.0 in an isolated environment.
 
-Command/procedure from the directory of the example, unless explicit indications:
+Command/procedure from the directory of the example, unless explicitly indicated otherwise:
 
 ```text
 python verify.py
 ```
 
-Expected result: Image XBM 104 × 1 uploaded, payload Hello, World! and PASS.
+Expected result: 104×1 XBM image loaded, payload Hello, World! and PASS.
 
 ## Status and evidence
 
 Artifact **created**; syntax **verified**; behavior **verified**.
 
-Pillow really plays XBM and uploads the image. The driver reassembles the bytes from the uploaded pixels and controls the payload. The goal is a binary encoding in pixels, not the graphic rendering of visible letters.
+Pillow really interprets XBM and loads the image. The driver reassembles the bytes from the loaded pixels and checks the payload. The goal is a binary encoding in pixels, not the graphic rendering of visible letters.
 
 Remaining requirements:
 

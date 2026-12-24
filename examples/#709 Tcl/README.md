@@ -11,7 +11,7 @@ Canonical entry and order from reference/languages.yml. The source and fixtures 
 
 Run Tcl and print Hello, World!.
 
-Interpolation of the variable audience and puts of the authentic Tcl runtime.
+Interpolation of the audience variable and puts of the authentic Tcl runtime.
 
 ## Toolchain and reproduction
 

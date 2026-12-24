@@ -4,7 +4,7 @@ Canonical entry and order from reference/languages.yml. The source and fixtures 
 
 ## Goal
 
-Run a Praat script and write Hello, World! in the Info/stdout batch window.
+Execute a Praat script and write Hello, World! in the Info window/batch stdout.
 
 audience$ is a Praat string. writeInfoLine uses the native command; the batch runtime returns UTF16LE output, decoded in the log and compared with the greeting. No audio is recorded or played.
 

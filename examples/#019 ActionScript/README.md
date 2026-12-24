@@ -15,9 +15,9 @@ Run `mxmlc -output=hello.swf HelloWorld.as; xvfb-run -a ruffle hello.swf; OCR th
 <details>
 <summary>Earlier instructions and evidence</summary>
 
-`HelloWorld.as` is a **ActionScript 3** document class derived from `Sprite`.
-The manufacturer creates a `TextField`, assigns `Hello World` and adds it to the
-View list. Greetings appear on stage, not in the console.
+`HelloWorld.as` is an **ActionScript 3** document class derived from `Sprite`.
+The constructor creates a `TextField`, assigns `Hello World` and adds it to the
+display list. The greeting appears on the stage, not in the console.
 
 Required toolchain: `mxmlc` compiler (Apache Flex SDK with the appropriate
 `playerglobal.swc` library) and a SWF compatible runtime. From the directory
@@ -28,11 +28,11 @@ and checks the ActionScript syntax:
 mxmlc -strict=true -output=HelloWorld.swf HelloWorld.as
 ```
 
-Expected result of syntactic control: zero output code and creation
-of `HelloWorld.swf` without errors. This command is recorded as both build
-both as a voice verification command; it does not verify the rendering alone.
+Expected result of the syntax check: exit code zero and creation
+of `HelloWorld.swf` without errors. This command is recorded as both the build
+and the verification command entry; it does not verify the rendering by itself.
 
-To control the behavior you need to open the file generated in a SWF runtime
+To check the behavior you need to open the generated file in a SWF runtime
 compatible with ActionScript 3 and observe the `Hello World` text on the stage.
 With the AIR SDK, `adl` runs the SWF from an application descriptor.
 

@@ -2,27 +2,27 @@
 
 Canonical entry `POV-Ray SDL`, type `programming`, language_id `275`.
 
-Evaluate a SDL string and make a small POV -Ray original scene.
+Evaluate an SDL string and render a small original POV-Ray scene.
 
 ## Toolchain and reproduction
 
-Original POV -Ray SDL parser and maker, POV -Ray 3.7.0.10 Ubuntu 3build4. Test environment: **Windows x64, Ubuntu 24.04 WSL2 for Linux tools**.
+Original POV-Ray SDL parser and renderer, POV-Ray 3.7.0.10 Ubuntu 3build4. Test environment: **Windows x64, Ubuntu 24.04 WSL2 for Linux tools**.
 
 Official POV-Ray 3.7.0.10, local SDL/runtime libraries.
 
-Command/procedure from the directory of the example, unless explicit indications:
+Command/procedure from the directory of the example, unless explicitly indicated otherwise:
 
 ```text
 povray +Ihello.pov +Obuild/hello.png +W16 +H16 -D +FN
 ```
 
-Expected result: The conformed result contains Hello, World!, according to the framework described.
+Expected result: The conforming result contains Hello, World!, according to the described scope.
 
 ## Status and evidence
 
 Artifact **created**; syntax **verified**; behavior **verified**.
 
-Greeting is a truly rated #debug directive, in addition to the sphere/camera/light scene; it is not a comment.
+The greeting is an actually evaluated #debug directive, in addition to the sphere/camera/light scene; it is not a comment.
 
 Remaining requirements:
 

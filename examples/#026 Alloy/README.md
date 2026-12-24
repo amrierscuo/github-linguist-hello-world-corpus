@@ -7,8 +7,8 @@ with `check GreetingIsHelloWorld`, both within scope 3.
 
 ## Toolchain and reproduction
 
-verified on Windows x64 with **Alloy 6.2.0**, included **SAT4J** solver and
-**Microsoft OpenJDK 21.0.12.1**. You need a JDK for the launch of the Java source.
+verified on Windows x64 with **Alloy 6.2.0**, including the **SAT4J** solver, and
+**Microsoft OpenJDK 21.0.12.1**. You need a JDK to launch the Java source.
 Download the official JAR from Maven Central into the local `.tools` directory, then:
 
 ```powershell
@@ -24,9 +24,9 @@ locally `alloy-6.2.0.jar` for the commands above. SHA-256 verified in the log:
 `6037cbeee0e8423c1c468447ed10f5fcf2f2743a2ffc39cb1c81f2905c0fdb9d`.
 
 `AlloyCheck.java` is an original harness: it delegates parsing, typecheck, translation
-and solution to the official Alloy API. Expected result: `showGreeting: SAT` with
-a single string atom `"Hello, World!"`, `GreetingIsHelloWorld: UNSAT counterexample,
-broom 3 `, e ` PASS ` for all assertions. It includes a negative control of the
+and solving to the official Alloy API. Expected result: `showGreeting: SAT` with
+a single string atom `"Hello, World!"`, `GreetingIsHelloWorld: UNSAT counterexample`,
+scope 3, and `PASS` for all assertions. It includes a negative control with a
 malformed signature rejected by the real parser.
 
 ## Status and evidence
@@ -39,8 +39,8 @@ the only 0 code of that command was not used as behavior test.
 No residual requirement for verification within broom 3.
 
 Log: [alloy.json](verification/alloy.json), with commands, API output,
-version and SHA-256 of artifacts. `path_normalization` documents the routes
-normalized; the sources and results of the solver remain unchanged.
+version and SHA-256 of artifacts. `path_normalization` documents the normalized
+paths; the sources and results of the solver remain unchanged.
 
 ## Official sources
 

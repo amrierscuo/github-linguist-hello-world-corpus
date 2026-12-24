@@ -2,17 +2,17 @@
 
 Robot Framework resource file with a reusable keyword.
 
-Provenience: original example written for the role of this suffix.
+Origin: original example written for the role of this suffix.
 
 Main artifact: `hello.resource`.
 
-Control provided, from the folder of the variant:
+Planned check, from the variant folder:
 
 ```text
 robot --outputdir work main.robot
 ```
 
-Expected result: Hello, World! test and console.
+Expected result: test passes and console Hello, World!
 
 Status: created; syntax and behavior not verified.
 

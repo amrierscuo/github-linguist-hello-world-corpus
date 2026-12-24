@@ -6,13 +6,13 @@ Origin: copy of the original `examples/#710 Tcsh/hello.tcsh` file.
 
 Main artifact: `hello.csh`.
 
-Control provided, from the folder of the variant:
+Planned check, from the variant folder:
 
 ```text
 tcsh hello.csh
 ```
 
-Expected result: Hello, World! on stdout..
+Expected result: Hello, World! on stdout.
 
 Status: created; syntax and behavior not verified.
 

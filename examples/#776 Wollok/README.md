@@ -2,15 +2,15 @@
 
 Canonical entry `Wollok`, type `programming`, language_id `632745969`.
 
-Subject Wollok original greeting with hello( method), imported from a program that sends the result to console.println.
+Original Wollok object greeting with a hello() method, imported by a program that sends the result to console.println.
 
 ## Toolchain and reproduction
 
 wollok-ts / Node.js 22.20.0, 4.3.0. Test environment: **Windows x64, Ubuntu 24.04 WSL2 for Linux tools**.
 
-Node.js 22.20.0 and wollok-ts 4.3.0 of the Uqbar project. Install the package in an external prefix and set NODE_PATH on its node_modules.
+Node.js 22.20.0 and wollok-ts 4.3.0 of the Uqbar project. Install the package in an external prefix and set NODE_PATH to its node_modules.
 
-Command/procedure from the directory of the example, unless explicit indications:
+Command/procedure from the directory of the example, unless explicitly indicated otherwise:
 
 ```text
 node verify.cjs
@@ -22,7 +22,7 @@ Expected result: Hello, World! produced by the program and PASS.
 
 Artifact **created**; syntax **verified**; behavior **verified**.
 
-The original parser analyzes both sources, buildEnvironment connects them with WRE and the original interpreter performs the program.
+The original parser analyzes both sources, buildEnvironment links them with WRE and the original interpreter runs the program.
 
 Remaining requirements:
 

@@ -1,24 +1,24 @@
 # 0548: PostScript: `.epsi`
 
-Role: EPS with section preview ASCII 1-bit conform EPSI; minimum white illustrative preview, greeting in vector content.
+Role: EPS with an EPSI-compliant 1-bit ASCII preview section; minimal illustrative white preview, greeting in the vector content.
 
-Origin: Original source written for the specific role of the variant, using the mentioned documentation.
+Origin: Original source written for the specific role of the variant, using the cited documentation.
 
 Required toolchain: official Ubuntu Ghostscript10.02.1. The exact toolchain version for this variant was not verified in this batch.
 
-Proposed verification procedure, not performed, by the directory of the variant:
+Proposed verification procedure, not performed, from the variant directory:
 
 ```text
 Ghostscript: render hello.epsi; original EPSI tool to read BeginPreview
 ```
 
-Expected result: Text Hello, World! in vector rendering; white preview of 8x1 pixel
+Expected result: Text Hello, World! in the vector rendering; white preview of 8x1 pixel
 
 Individual status: artifact created `true`, syntax verified `false`, behavior verified `false`. Greeting data or configuration alone does not establish execution.
 
 Blockers:
 
-- The variant has not been subject to a new test of the original parser/compiler/runtime; the verifications of the main source are not inherited.
+- The variant has not been tested again with the original parser/compiler/runtime; the verifications of the main source are not inherited.
 
 SHA-256 of variant files:
 

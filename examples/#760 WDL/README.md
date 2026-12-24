@@ -2,13 +2,13 @@
 
 Canonical entry `WDL`, type `programming`, language_id `374521672`.
 
-The workflow performs the `hello` task, which writes the greeting on its stdout. `read_string(stdout())` reads the file and the workflow exposes `greeting.message` equal to `Hello, World!`.
+The workflow runs the `hello` task, which writes the greeting to its stdout. `read_string(stdout())` reads the file and the workflow exposes `greeting.message` equal to `Hello, World!`.
 
 ## Toolchain and reproduction
 
-miniwdl 1.15.0 original, Python 3.12.3 official backend udocker 1.3.17 with englib 1.2.11 and official image `ubuntu:20.04`. Try on Ubuntu 24.04 WSL2 x86_64, with ordinary Linux user.
+Original miniwdl 1.15.0, Python 3.12.3, official udocker 1.3.17 backend with englib 1.2.11 and official image `ubuntu:20.04`. Test on Ubuntu 24.04 WSL2 x86_64, with an ordinary Linux user.
 
-Install the packages in a dedicated Python environment outside the corpus. Set `UDOCKER_DIR` and `UDOCKER_TMP` on dedicated workbooks.
+Install the packages in a dedicated Python environment outside the corpus. Set `UDOCKER_DIR` and `UDOCKER_TMP` to dedicated working folders.
 
 ```sh
 python3 -m venv /path/to/wdl-env

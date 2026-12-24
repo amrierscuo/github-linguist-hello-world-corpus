@@ -15,13 +15,13 @@ Canonical entry and order from reference/languages.yml. The source and fixtures 
 
 ## Goal
 
-Play Nasal in the runtime FlightGear and print Hello, World!.
+Interpret Nasal in the FlightGear runtime and print Hello, World!.
 
-The audience variable passed to print as a distinct subject; the builtin FlightGear concatenates the arguments and writes a line.
+The audience variable is passed to print as a separate argument; the FlightGear builtin concatenates the arguments and writes a line.
 
 ## Toolchain and reproduction
 
-Original Nasal with print function of the FlightGear context; version to record
+Original Nasal with the print function of the FlightGear context; version to be recorded
 
 Commands from the example folder; use tools installed in PATH and a temporary copy for build/output. The test dependencies are isolated in work.
 
@@ -35,7 +35,7 @@ Hello, World! followed by a newline; exit0.
 
 Artifact created: yes. syntax verified: no. behavior verified: no.
 
-Documented source; no original parser/compiler/runtime performed for this item.
+Documented source; no original parser/compiler/runtime was run for this item.
 
 Blockers: Nasal/FlightGear not set up; runtime pending.
 

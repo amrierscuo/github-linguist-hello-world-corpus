@@ -1,12 +1,12 @@
 # #298 Hurl
 
-Voice and canonical order of the `reference/languages.yml` of the corpus.Sources and fixtures are original.
+Entry and canonical order of the corpus's `reference/languages.yml`. Sources and fixtures are original.
 
 ## Goal
 
 Run a Hurl file that asserts HTTP200 and body Hello, World! on a loopback server.
 
-hello.hurl contains GET request, expected status and body assertion. The original fixture starts an HTTPServer only su127.0.0.1 with ephemeral port; it invokes the real Hurl with --test and --variable port, disables proxy and concludes servers, sockets and threads in finally.
+hello.hurl contains a GET request, expected status and body assertion. The original fixture starts an HTTPServer only on 127.0.0.1 with an ephemeral port; it invokes the real Hurl with --test and --variable port, disables proxies and shuts down server, socket and thread in finally.
 
 ## Toolchain and reproduction
 

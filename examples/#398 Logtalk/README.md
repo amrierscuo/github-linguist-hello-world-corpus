@@ -1,6 +1,6 @@
 # #398 Logtalk
 
-Send the message to a Logtalk object and print the greeting.
+Send the greet message to a Logtalk object and print the greeting.
 
 ## Toolchain
 
@@ -12,7 +12,7 @@ Set local LOGTALKHOME/LOGTALKUSER and SWI_HOME_DIR; swipl -q -f <logtalk>/integr
 
 ## Expected result
 
-Object/public preached compiled; message send emits Hello, World! more newline, exit 0.
+Object/public predicate compiled; message send emits Hello, World! plus newline, exit 0.
 
 ## Status
 

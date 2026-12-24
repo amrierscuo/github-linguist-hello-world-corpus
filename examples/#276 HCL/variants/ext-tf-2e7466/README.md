@@ -1,15 +1,15 @@
 # 0276 HCL: variant `.tf`
 
-Role: Configuration Terraform HCL with locals and output without provider or external resources.
+Role: Terraform HCL configuration with locals and output, without providers or external resources.
 
 Type: **adapted**. Starting model: examples/#276 HCL/hello.hcl; adapted/original content for this suffix.
 
-Original variable adapted to the role of the suffix; the existing main files are not modified. No verification is inherited from the model.
+Original variant adapted to the role of the suffix; the existing main files are not modified. No verification is inherited from the model.
 
 ## Verification command or procedure
 
-From the directory of the variant, except for explicit references to the model. `<output>`
-indicates an external temporary directory; dependencies and compiled products do not
+From the variant directory, except for explicit references to the model. `<output>`
+indicates an external temporary directory; dependencies and compiled products are not
 part of the deliverable.
 
 ```text

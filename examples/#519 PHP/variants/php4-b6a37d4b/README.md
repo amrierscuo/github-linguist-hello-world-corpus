@@ -1,12 +1,12 @@
 # 0519: PHP: `.php4`
 
-Role: Alias extension for the same text format as the main source.
+Role: Extension alias for the same text format as the main source.
 
 Origin: Byte-identical copy of the original corpus source: examples/#519 PHP/hello.php.
 
 Required toolchain: PHP 8.3.6 native Ubuntu CLI. The exact toolchain version for this variant was not verified in this batch.
 
-Proposed verification procedure, not performed, by the directory of the variant:
+Proposed verification procedure, not performed, from the variant directory:
 
 ```text
 Use the toolchain from the main README on the file hello.php4; any generated files and renames required by the compiler go in a working directory.
@@ -18,7 +18,7 @@ Individual status: artifact created `true`, syntax verified `false`, behavior ve
 
 Blockers:
 
-- The variant has not been subject to a new test of the original parser/compiler/runtime; the verifications of the main source are not inherited.
+- The variant has not been tested again with the original parser/compiler/runtime; the verifications of the main source are not inherited.
 
 SHA-256 of variant files:
 

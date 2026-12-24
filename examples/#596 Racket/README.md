@@ -1,6 +1,6 @@
 # #596 Racket
 
-Run a Racket form and print your greeting.
+Run a Racket module and print the greeting.
 
 Canonical type `programming`, language_id `316`.
 
@@ -12,7 +12,7 @@ From the example directory:
 racket hello.rkt
 ```
 
-Expected result: stdout Hello, World! and newline.
+Expected result: stdout Hello, World! and a newline.
 
 Basic module without external dependencies.
 

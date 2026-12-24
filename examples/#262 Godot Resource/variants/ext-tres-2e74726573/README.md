@@ -1,15 +1,15 @@
 # 0262 Godot Resource: variant `.tres`
 
-Role: Godot Resource 4 with property exported from the Resource script, not PackedScene tscn renamed.
+Role: Godot 4 resource with a property exported by the Resource script, not a renamed PackedScene tscn.
 
 Version type: **adapted**. Starting model: examples/#262 Godot Resource/hello.tscn; adapted/original content for this suffix.
 
-Original variable adapted to the role of the suffix; the existing main files are not modified. No verification is inherited from the model.
+Original variant adapted to the role of the suffix; the existing main files are not modified. No verification is inherited from the model.
 
 ## Verification command or procedure
 
-From the directory of the variant, except for explicit references to the model. `<output>`
-indicates an external temporary directory; dependencies and compiled products do not
+From the variant directory, except for explicit references to the model. `<output>`
+indicates an external temporary directory; dependencies and compiled products are not
 part of the deliverable.
 
 ```text

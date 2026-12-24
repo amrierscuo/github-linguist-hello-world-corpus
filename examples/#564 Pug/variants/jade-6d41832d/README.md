@@ -10,13 +10,13 @@ Origin: copy of the original `examples/#564 Pug/hello.pug` file.
 
 Main artifact: `hello.jade`.
 
-Control provided, from the folder of the variant:
+Planned check, from the variant folder:
 
 ```text
 pug hello.jade
 ```
 
-Expected result: Hello, World!.
+Expected result: Hello, World!
 
 Status: created; syntax and behavior not verified.
 

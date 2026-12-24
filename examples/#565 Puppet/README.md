@@ -17,7 +17,7 @@ Run `puppet parser validate hello.pp; puppet apply --no-report --logdest console
 
 **Native verification remains pending.** The prepared Puppet command line timed out during initialization, including the bounded extended attempt; the original manifest was not verified. [Attempt evidence](verification/native_20261105_batch_blocked_main.json).
 
-Apply a notify Puppet resource.
+Apply a Puppet notify resource.
 
 ## Toolchain
 
@@ -33,7 +33,7 @@ Hello, World!
 
 ## Status
 
-Syntax and behavioral verification pending.
+Syntax and behavior verification pending.
 
 
 

@@ -2,27 +2,27 @@
 
 Canonical entry `WebAssembly`, type `programming`, language_id `956556503`.
 
-WebAssembly module in text format WAT, with memory containing greetings and exported functions that return its position and length.
+WebAssembly module in WAT text format, with memory containing the greeting and exported functions that return its position and length.
 
 ## Toolchain and reproduction
 
 wabt / Node.js 22.20.0, 1.0.39. Test environment: **Windows x64, Ubuntu 24.04 WSL2 for Linux tools**.
 
-Node.js 22.20.0 and package npm wabt, version in the log. `<prefisso-npm>/node_modules/wabt` must exist; the second argument is an external directory already created, where to write hello.wasm.
+Node.js 22.20.0 and the npm package wabt, version in the log. `<prefisso-npm>/node_modules/wabt` must exist; the second argument is an already created external directory, where hello.wasm is to be written.
 
-Command/procedure from the directory of the example, unless explicit indications:
+Command/procedure from the directory of the example, unless explicitly indicated otherwise:
 
 ```text
 node verify.cjs <prefisso-npm> <directory-output-esterna>
 ```
 
-Expected result: Hello, World! and PASS after compilation, instigation and reading of memory.
+Expected result: Hello, World! and PASS after compilation, instantiation and memory read.
 
 ## Status and evidence
 
 Artifact **created**; syntax **verified**; behavior **verified**.
 
-WABT performs parseWat, resolveNames, validated and compiled. Node's native WebAssembly engine instigates bytecode; the driver invokes export and actually reads the memory to get the greeting.
+WABT performs parseWat, resolveNames, validate and compilation. Node's native WebAssembly engine instantiates the bytecode; the driver invokes the exports and actually reads the memory to get the greeting.
 
 Remaining requirements:
 

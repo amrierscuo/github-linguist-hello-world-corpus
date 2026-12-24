@@ -1,6 +1,6 @@
 # #586 RDoc
 
-Render a RDoc title with the original HTML form.
+Render an RDoc heading with the original HTML formatter.
 
 Canonical type `prose`, language_id `309`.
 
@@ -12,9 +12,9 @@ From the example directory:
 ruby verify.rb
 ```
 
-Expected result: HTML with heading h1 containing Hello, World!.
+Expected result: HTML with an h1 heading containing Hello, World!.
 
-The result is obtained from the parser and the form of the Ruby library.
+The result is obtained from the parser and the formatter of the Ruby library.
 
 Recorded status: syntax verified; behavior verified. Toolchain: Ruby 3.2.3 + RDoc markup formatter. [Log](verification/result.json).
 

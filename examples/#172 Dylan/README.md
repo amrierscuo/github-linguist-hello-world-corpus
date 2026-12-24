@@ -11,11 +11,11 @@ Run `dylan-compiler -build hello.lid; ./_build/bin/hello`.
 <details>
 <summary>Earlier instructions and evidence</summary>
 
-Fill out an executable Dylan library and write Hello, World! with format-out.
+Compile an executable Dylan library and write Hello, World! with format-out.
 
 ## Toolchain
 
-Open Dylan with common-dylan/io libraries; concrete version to be recorded
+Open Dylan with common-dylan/io libraries; actual version to be recorded
 
 ## Commands and procedure
 
@@ -23,13 +23,13 @@ dylan-compiler -build hello.lid; _build/bin/hello
 
 ## Expected result
 
-Filling and linking exit 0; executable print the greeting more newline.
+Compilation and linking exit 0; the executable prints the greeting plus newline.
 
 ## Status
 
-Syntax and behavioral verification pending.
+Syntax and behavior verification pending.
 
-library.dylan declares library and module, hello.lid first lists the statement and then the program. The program uses the format-out module console format. Dylan toolchain has not been replaced with a generic parser.
+library.dylan declares library and module, hello.lid lists the declarations first and then the program. The program uses the console format of the format-out module. The Dylan toolchain has not been replaced with a generic parser.
 
 Remaining requirements:
 - Open Dylan toolchain and libraries not set up; compilation/linking/execution pending.

@@ -2,7 +2,7 @@
 
 Canonical entry `BBCode`, type `markup`, `language_id: 206921123`.
 
-Rendering the greeting BBCode as a bold text, obtaining HTML strong with Hello, World!.
+Render the BBCode greeting as bold text, obtaining HTML strong with Hello, World!.
 
 ## Toolchain and reproduction
 
@@ -16,13 +16,13 @@ Command/procedure from the example directory:
 python -m pip install bbcode==1.1.0; python verify.py hello.bbcode
 ```
 
-Exit 0; <strong> Hello, World! </strong>; PASS of bold greeting and italic control.
+Exit 0; <strong> Hello, World! </strong>; PASS of the bold greeting and italic check.
 
 ## Status and evidence
 
 Artifact **created**; syntax **verified**; behavior **verified**.
 
-BBCode does not have a unique universal grammar. The positive state concerns the acceptance and surrender of b/i tags by this existing library, which is permissive; it is not a strict validator for all forums.
+BBCode does not have a single universal grammar. The positive status concerns the acceptance and rendering of the b/i tags by this existing library, which is permissive; it is not a strict validator for all forums.
 
 Remaining requirements:
 

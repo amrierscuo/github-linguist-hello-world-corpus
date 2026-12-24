@@ -1,6 +1,6 @@
 # #420 Mask
 
-Analyze Mask and make an interpolation of the target model.
+Parse Mask and render an interpolation of the target model.
 
 Canonical type `markup`, language_id `223`.
 
@@ -12,7 +12,7 @@ From the example directory:
 node verify.cjs
 ```
 
-Expected result: HTML <p> Hello, World! </p>; stdout greeting and LF.
+Expected result: HTML <p>Hello, World!</p>; stdout greeting and LF.
 
 The string is interpolated by the MaskJS engine; it is not replaced by a helper that imitates the format.
 
@@ -22,7 +22,7 @@ Sources:
 
 - [MaskJS — original engine](https://github.com/atmajs/MaskJS)
 
-Fixed dependence: `npm install --ignore-scripts --no-audit --no-fund maskjs@0.73.3`. The build Node exposes render, used by the checker.
+Pinned dependency: `npm install --ignore-scripts --no-audit --no-fund maskjs@0.73.3`. The Node build exposes render, used by the checker.
 
 ## Extension coverage
 

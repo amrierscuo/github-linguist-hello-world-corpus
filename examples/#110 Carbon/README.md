@@ -11,7 +11,7 @@ Run `carbon compile hello.carbon -o hello.o; carbon link hello.o -o hello; ./hel
 <details>
 <summary>Earlier instructions and evidence</summary>
 
-Define the Run input function of the current Carbon toolchain to print Hello, World!.
+Define the Run entry function of the current Carbon toolchain to print Hello, World!.
 
 Canonical type: `programming`; `language_id`: `55627273`.
 
@@ -23,11 +23,11 @@ From the example folder, depending on the PATH:
 carbon compile --phase=check hello.carbon
 ```
 
-Expected result: control of accepted types; with the pipeline execution of the same toolchain, `Hello, World!\n` printing.
+Expected result: type check accepted; with the execution pipeline of the same toolchain, prints `Hello, World!\n`.
 
-The syntax Carbon is experimental and is fixed to the specified commit. The documented command controls the types: it is not exchanged for an execution test; linking and execution remain to be tried.
+The Carbon syntax is experimental and is pinned to the specified commit. The documented command checks the types: it is not to be mistaken for an execution test; linking and execution remain to be tried.
 
-Initial state: artifact created, syntax and behavioral verification pending. Specific toolchain not yet performed on this example; syntax and behavior remain to be checked.
+Initial state: artifact created, syntax and behavioral verification pending. Specific toolchain not yet run on this example; syntax and behavior remain to be checked.
 
 Primary sources or original references of the project:
 

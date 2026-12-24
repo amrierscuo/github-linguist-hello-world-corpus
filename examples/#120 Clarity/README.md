@@ -1,6 +1,6 @@
 # #120 Clarity
 
-Analyze a Clarity contract and call locally greeting, getting the string ASCII Hello, World!.
+Parse a Clarity contract and call greeting locally, obtaining the ASCII string Hello, World!.
 
 Canonical type: `programming`; `language_id`: `91493841`.
 
@@ -12,7 +12,7 @@ From the example folder, depending on the PATH:
 node verify.cjs
 ```
 
-Expected result: Clarity value (string-ascii 13) equal to `Hello, World!`, without state modifications.
+Expected result: Clarity value (string-ascii 13) equal to `Hello, World!`, with no state changes.
 
 The contract exposes a read-only function; the verification uses only a local simulator and does not publish a contract on Stacks.
 
@@ -25,7 +25,7 @@ Primary sources or original references of the project:
 
 Automatic verification included: `node verify.cjs`.
 
-Reproducible dependencies in a dedicated workbook:
+Reproducible dependencies in a dedicated work folder:
 
 ```sh
 npm install --ignore-scripts --no-audit --no-fund @stacks/clarinet-sdk@3.24.1 @stacks/transactions@7.6.0

@@ -1,12 +1,12 @@
 # #379 Lean 4
 
-Voice and canonical order of the `reference/languages.yml` of the corpus.Sources and fixtures are original.
+Entry and canonical order of the corpus's `reference/languages.yml`. Sources and fixtures are original.
 
 ## Goal
 
-Check the greeting_length theorem in Lean4 and print Hello, World!.
+Verify the greeting_length theorem in Lean4 and print Hello, World!.
 
-Use String, IO Unit and the tactic decides of Lean4. The distribuzione4.0.0 is held separate from the compiler3.51.1; the theorem and main are verified by the respective original environment.
+Use String, IO Unit and the Lean4 decide tactic. The 4.0.0 distribution is kept separate from compiler 3.51.1; the theorem and main are verified by their respective original environments.
 
 ## Toolchain and reproduction
 

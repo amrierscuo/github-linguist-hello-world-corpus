@@ -15,11 +15,11 @@ GNU Modula-2 compiled the exact PIM module and its native executable printed the
 <details>
 <summary>Original instructions and earlier status</summary>
 
-Fill out Modula- 2 with PIM InOut library and print your greeting.
+Compile Modula-2 with the PIM InOut library and print the greeting.
 
 Canonical type `programming`, language_id `234`.
 
-Suggested toolchain: GNU Modula- 2 gm2 with PIM libraries.
+Suggested toolchain: GNU Modula-2 gm2 with PIM libraries.
 
 From the example directory:
 
@@ -28,11 +28,11 @@ gm2 -fpim Hello.mod -o hello
 ./hello
 ```
 
-Expected result: stdout Hello, World! and newline.
+Expected result: stdout Hello, World! and a newline.
 
 The InOut library is of the PIM family; the toolchain must use the corresponding dialect.
 
-Initial state: created; syntax and behavioral verification pending. Toolchain not yet performed: syntax and behavior remain pending.
+Initial state: created; syntax and behavioral verification pending. Toolchain not yet run: syntax and behavior remain pending.
 
 Sources:
 

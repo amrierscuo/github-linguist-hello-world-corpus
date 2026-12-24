@@ -4,15 +4,15 @@ The canonical entry and order come from the corpus's `reference/languages.yml`. 
 
 ## Goal
 
-Fill D in BetterC mode and print the greeting via ABI C.
+Compile D in BetterC mode and print the greeting through the C ABI.
 
-Source D declares greeting with const(char)*, @nogc and nothrow. main and puts use extern(C). BetterC mode excludes dependencies from GC and the full D runtime; the greeting function retains the D mangling. This is a verification of the explicitly stated BetterC subset.
+The D source declares greeting with const(char)*, @nogc and nothrow. main and puts use extern(C). BetterC mode excludes dependencies on the GC and the full D runtime; the greeting function retains D mangling. This is a verification of the explicitly stated BetterC subset.
 
 ## Toolchain and reproduction
 
 LDC 1.43.0, official Linux x86_64; GNU linker on Ubuntu WSL
 
-Commands in the example folder with the toolchain available in PATH. Use a temporary copy: databases, objects, audio and other test outputs do not belong to the corpus.
+Commands in the example folder with the toolchain available in PATH. Use a temporary copy: databases, objects, audio and other test outputs do not belong in the corpus.
 
 ```text
 ldc2 -betterC hello.d -of=hello

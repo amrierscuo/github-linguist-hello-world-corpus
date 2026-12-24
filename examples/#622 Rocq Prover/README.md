@@ -4,13 +4,13 @@ Canonical entry and order from reference/languages.yml. The source and fixtures 
 
 ## Goal
 
-Define your greeting and check for a proof of equality, then evaluate it with Compute.
+Define the greeting and verify an equality proof, then evaluate it with Compute.
 
-Native processing and Coq kernel control greeting_value; Compute evaluates concatenation. Coq8.18 is the actually executed version, not a Rocq9 runtime.
+Native processing and the Coq kernel check greeting_value; Compute evaluates the concatenation. Coq8.18 is the version actually executed, not a Rocq9 runtime.
 
 ## Toolchain and reproduction
 
-Coq8.18.0 original (language today called Rocq Prover)
+Original Coq8.18.0 (the language now called Rocq Prover)
 
 Commands from the example folder; use tools installed in PATH and a temporary copy for build/output. The test dependencies are isolated in work.
 
@@ -20,7 +20,7 @@ coqc hello.v
 
 ## Expected result and status
 
-Compute produces "Hello, World!": string and test compile.
+Compute produces "Hello, World!": the string and the test compile.
 
 Artifact created: yes. syntax verified: yes. behavior verified: yes.
 

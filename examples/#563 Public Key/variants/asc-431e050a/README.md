@@ -10,7 +10,7 @@ python generate.py /absolute/work/verify_replacement_asc_hello
 
 The generator writes `hello.asc` to the build directory, imports the key into an independent public keyring and verifies the literal UID. Nothing is sent to a keyserver.
 
-Expected result: `Hello, World! <corpus@example.invalid>` and public key Ed25519 recognized.
+Expected result: GnuPG recognizes the Ed25519 public key and the independent public keyring shows UID Hello, World! <corpus@example.invalid>.
 
 State: syntax and behavior verified. Toolchain observed: gpg (GnuPG) 2.4.4. Log `verification/result.json` with SHA-256 of each source/helper, commands, environment, exit code and real output.
 

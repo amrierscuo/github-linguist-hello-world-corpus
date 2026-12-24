@@ -1,6 +1,6 @@
 # #197 Euphoria
 
-Perform an Euphoria program that prints Hello, World! followed by LF.
+Run a Euphoria program that prints Hello, World! followed by LF.
 
 Canonical type `programming`, language_id `880693982`.
 
@@ -12,9 +12,9 @@ From the example directory:
 eui hello.ex
 ```
 
-Expected result: exact stdout `Hello, World!\n`, 0. output
+Expected result: exact stdout `Hello, World!\n`, exit code 0.
 
-The 1 descriptor is the default Euphoria stdout. The program does not require additional libraries or included.
+Descriptor 1 is the predefined Euphoria stdout. The program does not require additional libraries or includes.
 
 Recorded status: syntax verified; behavior verified. Toolchain: OpenEuphoria 4.1.0 Linux x64. See [log](verification/verification.log).
 

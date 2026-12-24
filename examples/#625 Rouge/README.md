@@ -6,7 +6,7 @@ Canonical entry and order from reference/languages.yml. The source and fixtures 
 
 Run Rouge and print Hello, World!.
 
-It is the Clojure language on Ruby identified by the canonical entry .rg. The driver calls Rouge.repl and the parser/evaluator authentic currency puts and str.
+It is the Clojure language on Ruby identified by the canonical entry .rg. The driver calls Rouge.repl and the authentic parser/evaluator evaluates puts and str.
 
 ## Toolchain and reproduction
 

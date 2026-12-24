@@ -1,22 +1,22 @@
 # 0205 Fancy: variant `.fancypack`
 
-Role: Descriptor Fancy Package Specification with include_files and metadata, adapted to the original implementation of the package manager; no dependency to install.
+Role: Fancy Package Specification descriptor with include_files and metadata, adapted from the package manager's original implementation; no dependencies to install.
 
 Type: **adapted**. Starting model: examples/#205 Fancy/hello.fy; adapted/original content for this suffix.
 
-Original variable adapted to the role of the suffix; the existing main files are not modified. No verification is inherited from the model.
+Original variant adapted to the role of the suffix; the existing main files are not modified. No verification is inherited from the model.
 
 ## Verification command or procedure
 
-From the directory of the variant, except for explicit references to the model. `<output>`
-indicates an external temporary directory; dependencies and compiled products do not
+From the variant directory, except for explicit references to the model. `<output>`
+indicates an external temporary directory; dependencies and compiled products are not
 part of the deliverable.
 
 ```text
 original Fancy: File eval: "hello.fancypack"; compare description and include_files of the Specification; run greeting.fy separately.
 ```
 
-Expected result: Descriptor returns a Specification with Hello, World! description and includes_files greeting.fy; companion print greeting.
+Expected result: Descriptor returns a Specification with description Hello, World! and include_files greeting.fy; companion prints the greeting.
 
 ## Status
 

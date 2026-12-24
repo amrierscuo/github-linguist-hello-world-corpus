@@ -1,6 +1,6 @@
 # #644 SWIG
 
-Generate a binding SWIG C/Python and invoke greeting.
+Generate a SWIG C/Python binding and invoke greeting.
 
 ## Toolchain
 
@@ -27,7 +27,7 @@ syntax and behavior verified.
 
 
 Real check 2026-10-08T13:23:07.256159+00:00: [log](verification/result.json).
-The log includes SHA-256 of sources/checker, versions, commands, exit codes, stdout/stderr and verification field.
+The log includes SHA-256 of sources/checker, versions, commands, exit codes, stdout/stderr and the scope of the check.
 
 ## Primary sources
 

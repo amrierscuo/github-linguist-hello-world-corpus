@@ -2,7 +2,7 @@
 
 `httpd.conf` configures a server limited to `127.0.0.1:18033` and makes `www/hello.txt` accessible. Configuration requires DSO event MPM, unixd and authz_core and a user/group local `apache`.
 
-Before you run the commands, set `CORPUS_ROOT` to the absolute path of this folder, `CORPUS_RUN` to a temporary folder already written created and `APACHE_MODULE_DIR` to the module directory of the same build of Apache. If the distribution uses different names per user and group, adapt them and repeat the tests; registered results refer to the bytes delivered here.
+Before you run the commands, set `CORPUS_ROOT` to the absolute path of this folder, `CORPUS_RUN` to an already created temporary folder and `APACHE_MODULE_DIR` to the module directory of the same build of Apache. If the distribution uses different names for user and group, adapt them and repeat the tests; recorded results refer to the bytes delivered here.
 
 Example for Alpine, started from the example folder with the root user **in the isolated rootfs only**:
 
@@ -17,7 +17,7 @@ curl --fail --silent --show-error http://127.0.0.1:18033/hello.txt
 httpd -f "$CORPUS_ROOT/httpd.conf" -k stop
 ```
 
-The expected result is `Syntax OK` and a HTTP body of exactly `Hello, World!` with newline. In local control the body is written in the temporary folder and compared bytes by `www/hello.txt`; the server is arrested at the end.
+The expected result is `Syntax OK` and an HTTP body of exactly `Hello, World!` with newline. In the local check the body is written to the temporary folder and compared byte by byte with `www/hello.txt`; the server is stopped at the end.
 
 Toolchain: **Apache HTTP Server 2.4.69 in Alpine Linux 3.23.6 x86_64; curl; mod_mpm_event, mod_unixd, mod_authz_core**.
 
@@ -25,7 +25,7 @@ Status: **Syntax and semantics verified.**
 
 Evidence: [log of commands and SHA-256 of the sources](verification/toolchain.json). The log keeps exit code, stdout and stderr; the machine paths are normalized.
 
-Control detail: the Apache parser, the successful HTTP request and the exact comparison of the body have passed.The external wrapper then ended with exit 32 because the `/dev` temporary binding mount was still occupied at the time of disassembly.This cleaning error is kept in the log and is distinguished from the completed functional tests; the Apache stop had already been required by the control trap.
+Check detail: the Apache parser, the successful HTTP request and the exact comparison of the body have passed. The external wrapper then ended with exit 32 because the `/dev` temporary bind mount was still busy at the time of unmounting. This cleanup error is kept in the log and is distinguished from the completed functional tests; the Apache stop had already been requested by the check trap.
 
 Final cleanup was verified with exit code 0. No Apache processes belonging to this rootfs and configuration remain, and the temporary `/dev` bind mount is no longer active. The check inspected only paths and processes for the corpus rootfs and did not touch unrelated services or mounts.
 

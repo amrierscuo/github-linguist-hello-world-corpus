@@ -27,12 +27,12 @@ Hello, World!
 
 ## Status
 
-Syntax and behavioral verification pending.
+Syntax and behavior verification pending.
 
-Original say generator structure: external gate produces %say and inner gate returns a %noun cord.
+Original say generator structure: the outer gate produces %say and the inner gate returns a %noun cord.
 
 Remaining requirements:
-- Urbit pier/compiler Hoon unavailable; type check of the generator and result pending.
+- Urbit pier/Hoon compiler unavailable; type check of the generator and result pending.
 
 ## Primary sources
 

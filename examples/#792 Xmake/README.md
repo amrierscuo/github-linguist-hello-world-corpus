@@ -4,7 +4,7 @@ Canonical entry and order from reference/languages.yml. The source and fixtures 
 
 ## Goal
 
-Play xmake.lua, fill in the fixture C and execute Hello, World!.
+Interpret xmake.lua, compile the C fixture and run Hello, World!.
 
 Xmake interprets target, set_kind and add_files and invokes GCC. Cache/configuration and build of the test are isolated in work.
 
@@ -20,7 +20,7 @@ xmake f -y -p linux --toolchain=gcc -o build; xmake -y; ./build/linux/x86_64/rel
 
 ## Expected result and status
 
-Build exit0 and compiled Hello, World! print program.
+Build exit0 and the compiled program prints Hello, World!.
 
 Artifact created: yes. syntax verified: yes. behavior verified: yes.
 

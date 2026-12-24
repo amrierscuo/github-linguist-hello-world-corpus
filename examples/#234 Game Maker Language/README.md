@@ -21,11 +21,11 @@ Run `cargo run --quiet (compiled OpenGMK grammar and recorded evaluator)`.
 <details>
 <summary>Earlier instructions and evidence</summary>
 
-Voice and canonical order of the `reference/languages.yml` of the corpus.Sources and fixtures are original.
+Entry and canonical order of the corpus's `reference/languages.yml`. Sources and fixtures are original.
 
 ## Goal
 
-Run GML code in a Create event and show Hello, World! in GameMaker log.
+Run GML code in a Create event and show Hello, World! in the GameMaker log.
 
 The artifact is Game Maker Language code for the context of an event, with a local variable and show_debug_message. The file is not declared to be a complete GameMaker project.
 

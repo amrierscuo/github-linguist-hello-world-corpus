@@ -4,7 +4,7 @@ Canonical entry and order from reference/languages.yml. The source and fixtures 
 
 ## Goal
 
-Play PostScript and print Hello, World! without opening a display.
+Interpret PostScript and print Hello, World! without opening a display.
 
 def binds greeting to a string; print uses the stack and native PostScript I/O. The file is a PostScript program, with no shell invocations.
 

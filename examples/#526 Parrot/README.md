@@ -15,27 +15,27 @@ Run `cp hello.parrot hello.pasm; parrot hello.pasm`.
 
 Canonical entry `Parrot`, type `programming`, language_id `278`.
 
-Provide an original input to the generic VM Parrot and print the greeting.
+Provide an original input to the generic Parrot VM and print the greeting.
 
 ## Toolchain and reproduction
 
 Required genuine compiler/runtime, unavailable / not verified. Test environment: **Windows x64, Ubuntu 24.04 WSL2 for Linux tools**.
 
-Parrot and frontend PASM. The .parrot file is source text in assembly format, explicitly selected with -a; it is not invented bytecode.
+Parrot and the PASM frontend. The .parrot file is source text in assembly format, explicitly selected with -a; it is not invented bytecode.
 
-Command/procedure from the directory of the example, unless explicit indications:
+Command/procedure from the directory of the example, unless explicitly indicated otherwise:
 
 ```text
 parrot -a hello.parrot
 ```
 
-Expected result: The conformed result contains Hello, World!, according to the framework described.
+Expected result: The conforming result contains Hello, World!, according to the described scope.
 
 ## Status and evidence
 
 Artifact **created**; syntax verification **pending**; behavioral verification **pending**.
 
-Parrot is the VM common to PASM and PIR voices; this generic voice uses its canonical extension with a selection of the frontend. Toolchain absent, both flag pending.
+Parrot is the VM common to the PASM and PIR entries; this generic entry uses its canonical extension with a selection of the frontend. Toolchain absent, both flags pending.
 
 Remaining requirements:
 

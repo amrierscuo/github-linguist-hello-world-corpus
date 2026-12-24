@@ -9,9 +9,9 @@ Canonical entry and order from reference/languages.yml. The source and fixtures 
 
 ## Goal
 
-Evaluate a SPARQL query that chain Hello, and World!.
+Evaluate a SPARQL query that concatenates Hello, and World!.
 
-Query SPARQL1.1 on blank graph; the driver uses parser/evaluator RDFlib and controls a single solution.
+SPARQL1.1 query on an empty graph; the driver uses the RDFlib parser/evaluator and checks for a single solution.
 
 ## Toolchain and reproduction
 

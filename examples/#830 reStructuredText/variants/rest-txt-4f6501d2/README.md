@@ -10,13 +10,13 @@ Origin: copy of the original `examples/#830 reStructuredText/hello.rst` file.
 
 Main artifact: `hello.rest.txt`.
 
-Control provided, from the folder of the variant:
+Planned check, from the variant folder:
 
 ```text
 docutils: render hello.rest.txt and assert the greeting paragraph
 ```
 
-Expected result: Hello, World!.
+Expected result: Hello, World!
 
 Status: created; syntax and behavior not verified.
 

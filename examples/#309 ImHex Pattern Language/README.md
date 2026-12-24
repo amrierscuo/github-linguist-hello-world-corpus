@@ -11,7 +11,7 @@ Run `plcli format -p hello.hexpat -i hello.txt -o result.json -f json; URL-decod
 <details>
 <summary>Earlier instructions and evidence</summary>
 
-Mapping 13 byte ASCII Hello, World! with an ImHex pattern.
+Map 13 ASCII bytes of Hello, World! with an ImHex pattern.
 
 ## Toolchain
 
@@ -19,7 +19,7 @@ Official ImHex / PatternLanguage; version to be recorded
 
 ## Commands and procedure
 
-In ImHex open hello.txt as data, upload hello.hexpat and Evaluate; inspect greeting
+In ImHex open hello.txt as data, load hello.hexpat and Evaluate; inspect greeting
 
 ## Expected result
 
@@ -27,12 +27,12 @@ Pattern greeting[ 13 ] at 0 contains exactly Hello, World!.
 
 ## Status
 
-Syntax and behavioral verification pending.
+Syntax and behavior verification pending.
 
-hello.txt is a ASCII fixture without newline, long 13 byte. The original pattern describes a view of data and non-print. Only official evaluator can validate syntax and mapping.
+hello.txt is an ASCII fixture without newline, 13 bytes long. The original pattern describes a view of the data and does not print. Only the official evaluator can validate syntax and mapping.
 
 Remaining requirements:
-- ImHex/PatternLanguage assessor unavailable; no custom parser is counted as verification.
+- ImHex/PatternLanguage evaluator unavailable; no custom parser is counted as verification.
 
 ## Primary sources
 

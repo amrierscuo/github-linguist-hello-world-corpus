@@ -2,7 +2,7 @@
 
 Canonical entry `Web Ontology Language`, type `data`, language_id `394`.
 
-Ontology OWL original serialized in RDF/XML, with a Greeting class and the English label `Hello, World!`.
+Original OWL ontology serialized in RDF/XML, with a Greeting class and the English label `Hello, World!`.
 
 ## Toolchain and reproduction
 
@@ -10,19 +10,19 @@ rdflib / Python 3.13.9, 7.6.0. Test environment: **Windows x64, Ubuntu 24.04 WSL
 
 Python 3.13.9 and RDFLib 7.6.0 in an isolated environment.
 
-Command/procedure from the directory of the example, unless explicit indications:
+Command/procedure from the directory of the example, unless explicitly indicated otherwise:
 
 ```text
 python verify.py
 ```
 
-Expected result: Hello, World! and PASS for class and label in RDF graph.
+Expected result: Hello, World! and PASS for class and label in the RDF graph.
 
 ## Status and evidence
 
 Artifact **created**; syntax **verified**; behavior **verified**.
 
-RDFLib reads serialization and assertions control triple OWL.Class and rdfs:label with language tag en. The consistency of an ontology by reasoner is not attested: the goal is this small graph and its label.
+RDFLib reads the serialization and the assertions check the OWL.Class and rdfs:label triples with language tag en. The consistency of an ontology is not attested by means of a reasoner: the goal is this small graph and its label.
 
 Remaining requirements:
 

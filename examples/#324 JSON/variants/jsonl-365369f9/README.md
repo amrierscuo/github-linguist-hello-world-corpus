@@ -4,19 +4,19 @@
 
 **Syntax and behavior verified** for `.jsonl`. Unchanged suffix variant; main example status unchanged. [Recorded evidence](../../verification/native_20261104_followup_2e6a736f6e6c.json).
 
-Role: JSON Lines: independent JSON record per line.
+Role: JSON Lines: one independent JSON record per line.
 
-Origin: Original source written for the specific role of the variant, using the mentioned documentation.
+Origin: Original source written for the specific role of the variant, using the cited documentation.
 
 Required toolchain: Python 3.13.9 json standard library. The log records the version used for the check. Other application environments remain unverified.
 
-Proposed verification procedure, not performed, by the directory of the variant:
+Proposed verification procedure, not performed, from the variant directory:
 
 ```text
 JSON Lines reader: decode each line as JSON and read greeting
 ```
 
-Expected result: A record with greeting Hello, World!
+Expected result: One record with greeting Hello, World!
 
 Status before this check: artifact created `true`, syntax verified `true`, behavior verified `false`. Greeting data or configuration alone does not establish execution.
 
@@ -33,9 +33,9 @@ Primary sources:
 - https://jsonlines.org/
 - https://www.rfc-editor.org/rfc/rfc8259
 
-Additive test actually performed:
+Additional test actually performed:
 
-Parsing JSON/JSON Lines real of the canonical grammar alone; no project/application configuration schema has been validated.
+Real JSON/JSON Lines parsing of the canonical grammar only; no project/application configuration schema has been validated.
 
 Log: `verification/native.json`. The proposed procedures above that were not run are distinct from the commands recorded in the log.
 

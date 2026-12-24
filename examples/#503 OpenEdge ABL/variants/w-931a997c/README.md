@@ -1,12 +1,12 @@
 # 0503: OpenEdge ABL: `.w`
 
-Role: Window procedures ABL: creates a local widget window with greeting title, destroyed at the end of the test.
+Role: ABL window procedure: creates a local window widget with the greeting as title, destroyed at the end of the test.
 
-Origin: Original source written for the specific role of the variant, using the mentioned documentation.
+Origin: Original source written for the specific role of the variant, using the cited documentation.
 
 Required toolchain: Progress OpenEdge ABL. The exact toolchain version for this variant was not verified in this batch.
 
-Proposed verification procedure, not performed, by the directory of the variant:
+Proposed verification procedure, not performed, from the variant directory:
 
 ```text
 OpenEdge GUI: RUN hello.w in a local test session; close the window
@@ -18,7 +18,7 @@ Individual status: artifact created `true`, syntax verified `false`, behavior ve
 
 Blockers:
 
-- The variant has not been subject to a new test of the original parser/compiler/runtime; the verifications of the main source are not inherited.
+- The variant has not been tested again with the original parser/compiler/runtime; the verifications of the main source are not inherited.
 
 SHA-256 of variant files:
 

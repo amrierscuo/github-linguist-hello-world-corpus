@@ -15,7 +15,7 @@ Run `llvm-rs-cc -I <AOSP RS headers> -target-api 23 -o obj -d obj hello.fs; comp
 
 Canonical entry `Filterscript`, type `programming`, language_id `112`.
 
-Describe an Android FilterScript kernel that writes the ASCII character corresponding to each U8 allocation index of thirteen items.
+Describe an Android FilterScript kernel that writes the ASCII character corresponding to each index of a U8 allocation of thirteen items.
 
 ## Toolchain and reproduction
 
@@ -23,19 +23,19 @@ Required authentic toolchain not available/configured, unavailable / not verifie
 
 Requires a historical Android toolchain with llvm-rs-cc and a compatible RenderScript/FilterScript runtime. RenderScript is deprecated; the current toolchain here is not configured.
 
-Command/procedure from the directory of the example, unless explicit indications:
+Command/procedure from the directory of the example, unless explicitly indicated otherwise:
 
 ```text
 Android project with historical SDK/Build Tools that support FilterScript: compile hello.fs; invoke ScriptC_hello.forEach_root on a U8 allocation of length 13 and copy its bytes on the Java side
 ```
 
-Expected result: Kernel compiled; allocation equal to Hello, World!.
+Expected result: Kernel compiled; reconstructed allocation equal to Hello, World!.
 
 ## Status and evidence
 
 Artifact **created**; syntax verification **pending**; behavioral verification **pending**.
 
-The root kernel returns real ASCII values for x= 0..12. It is not compiled as a simple C to attest FilterScript; that control would ignore language restrictions and runtime.
+The root kernel returns real ASCII values for x=0..12. It is not compiled as plain C to attest FilterScript; that check would ignore language restrictions and runtime.
 
 Remaining requirements:
 

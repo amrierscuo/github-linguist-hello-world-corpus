@@ -1,12 +1,12 @@
 # 0359: KiCad Schematic: `.sch`
 
-Role: Schematic KiCad legacy v4 text with Text Notes, distinct from the modern s-expression.
+Role: Textual legacy KiCad v4 schematic with Text Notes, distinct from the modern s-expression.
 
-Origin: Original source written for the specific role of the variant, using the mentioned documentation.
+Origin: Original source written for the specific role of the variant, using the cited documentation.
 
 Required toolchain: Required genuine toolchain not available/configured, unavailable / not verified. The exact toolchain version for this variant was not verified in this batch.
 
-Proposed verification procedure, not performed, by the directory of the variant:
+Proposed verification procedure, not performed, from the variant directory:
 
 ```text
 KiCad: open hello.sch and check the text before any conversion
@@ -18,7 +18,7 @@ Individual status: artifact created `true`, syntax verified `false`, behavior ve
 
 Blockers:
 
-- The variant has not been subject to a new test of the original parser/compiler/runtime; the verifications of the main source are not inherited.
+- The variant has not been tested again with the original parser/compiler/runtime; the verifications of the main source are not inherited.
 
 SHA-256 of variant files:
 

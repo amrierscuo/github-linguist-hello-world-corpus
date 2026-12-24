@@ -4,7 +4,7 @@ Canonical entry and order from reference/languages.yml. The source and fixtures 
 
 ## Goal
 
-Apply ProGuard rules to a real Java fixture and keep the Hello, World! greeting.
+Apply ProGuard rules to a real Java fixture and keep the greeting Hello, World!.
 
 hello.pro is the main configuration file. The driver compiles Hello.java and an original jar, invokes ProGuard with the keep rules and then executes the processed jar. Optimization/obfuscation are disabled to make explicit the goal of the keep rule; binaries remain in work.
 

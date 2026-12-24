@@ -19,7 +19,7 @@ Return the string Hello, World! from the AppleScript script and have osascript s
 
 ## Toolchain and verification
 
-macOS with AppleScript, osacompile and osascript system; version to be recorded during macOS test.
+macOS with the system AppleScript, osacompile and osascript tools; version to be recorded during the macOS test.
 
 Run on macOS from the example folder:
 
@@ -40,7 +40,7 @@ Compilation exit 0. osascript: exit 0 and stdout is exactly Hello, World! follow
 
 ## State of the test
 
-Syntax and behavioral verification pending.
+Syntax and behavior verification pending.
 
 Source compared with Apple documentation. Manual consultation is not a syntax or runtime verification.
 

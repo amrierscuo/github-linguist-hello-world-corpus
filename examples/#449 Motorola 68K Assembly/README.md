@@ -2,13 +2,13 @@
 
 Canonical entry `Motorola 68K Assembly`, type `programming`, language_id `477582706`.
 
-Assemble a Motorola 68000 program that uses Linux write and exit syscalls.
+Assemble a Motorola 68000 program that uses the Linux write and exit syscalls.
 
 ## Toolchain and reproduction
 
 GNU Binutils m68k 2.42; QEMU user 8.2.2 (extracted Ubuntu packages).
 
-GNU Binutils m68k and qemu-m68k. .i / .inc files are included GNU as with a .s. driver .asm suffix / .x68 explicitly use the GNU dialect as, not other assemblies
+GNU Binutils m68k and qemu-m68k. The .i / .inc files are included by GNU as through a .s driver. The .asm suffix / .x68 explicitly use the GNU as dialect, not other assemblers
 
 Commands from the directory of the example; `<output>` indicates a temporary directory external to the corpus.
 
@@ -17,7 +17,7 @@ m68k-linux-gnu-as -m68000 -o <output>/hello.o hello.s; m68k-linux-gnu-ld -o <out
 qemu-m68k <output>/hello
 ```
 
-Expected result: ELF m68k executed with exit 0; stdout exactly Hello, World! followed by newline.
+Expected result: m68k ELF executed with exit 0; stdout exactly Hello, World! followed by a newline.
 
 ## Status and evidence
 

@@ -6,13 +6,13 @@ Origin: copy of the original `examples/#754 Vim script/hello.vim` file.
 
 Main artifact: `hello.vimrc`.
 
-Control provided, from the folder of the variant:
+Planned check, from the variant folder:
 
 ```text
 vim -Nu hello.vimrc -i NONE -n -es
 ```
 
-Expected result: actual message Hello, World!..
+Expected result: actual message Hello, World!.
 
 Status: created; syntax and behavior not verified.
 

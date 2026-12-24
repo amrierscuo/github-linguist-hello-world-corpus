@@ -2,17 +2,17 @@
 
 Original Metalink4 with hash of the actual companion bytes; illustrative reserved URL, no download.
 
-Provenience: original example written for the role of this suffix.
+Origin: original example written for the role of this suffix.
 
 Main artifact: `hello.meta4`.
 
-Control provided, from the folder of the variant:
+Planned check, from the variant folder:
 
 ```text
 Metalink parser; compare local greeting.txt size/hash
 ```
 
-Expected result: well-formed XML that preserves the greeting; application schema and import have not been verified.
+Expected result: well-formed XML that preserves the greeting; schema/application import not verified
 
 Status: created; syntax and behavior not verified.
 

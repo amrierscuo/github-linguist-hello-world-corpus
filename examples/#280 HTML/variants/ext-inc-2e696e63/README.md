@@ -1,15 +1,15 @@
 # 0280 HTML: variant `.inc`
 
-Role: Fragment HTML inc, to be included on the host page; no duplicated standalone document.
+Role: HTML inc fragment, to be included in the host page; not a duplicated standalone document.
 
 Type: **adapted**. Starting model: examples/#280 HTML/hello.html; adapted/original content for this suffix.
 
-Original variable adapted to the role of the suffix; the existing main files are not modified. No verification is inherited from the model.
+Original variant adapted to the role of the suffix; the existing main files are not modified. No verification is inherited from the model.
 
 ## Verification command or procedure
 
-From the directory of the variant, except for explicit references to the model. `<output>`
-indicates an external temporary directory; dependencies and compiled products do not
+From the variant directory, except for explicit references to the model. `<output>`
+indicates an external temporary directory; dependencies and compiled products are not
 part of the deliverable.
 
 ```text

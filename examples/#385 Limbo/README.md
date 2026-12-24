@@ -15,7 +15,7 @@ Run `limbo -I <inferno module dir> -o hello.dis hello.b && emu -r <tree> -c1 /di
 <details>
 <summary>Earlier instructions and evidence</summary>
 
-Fill out a Limbo module for Inferno that uses Sys->print.
+Compile a Limbo module for Inferno that uses Sys->print.
 
 ## Toolchain
 
@@ -23,20 +23,20 @@ Inferno/Limbo; version to be recorded
 
 ## Commands and procedure
 
-In the runtime Inferno: limbo -o hello.dis hello.b;./ hello.dis
+In the Inferno runtime: limbo -o hello.dis hello.b;./ hello.dis
 
 ## Expected result
 
-Sys charging module and writes Hello, World! more newline.
+Loads the Sys module and writes Hello, World! plus newline.
 
 ## Status
 
-Syntax and behavioral verification pending.
+Syntax and behavior verification pending.
 
-init exposes the Inferno shell interface and loads the authentic Sys module. Sys/Draw interfaces come from the runtime; they are not stub included in the corpus.
+init exposes the Inferno shell interface and loads the genuine Sys module. Sys/Draw interfaces come from the runtime; they are not stubs included in the corpus.
 
 Remaining requirements:
-- Filler Limbo and VM Dis Inferno not available; import Sys/Draw and runtime pending.
+- Limbo compiler and Inferno Dis VM not available; Sys/Draw import and runtime pending.
 
 ## Primary sources
 

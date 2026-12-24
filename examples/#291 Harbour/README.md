@@ -17,7 +17,7 @@ Current native command or procedure: `hbmk2 hello.hb (native Harbour script mode
 <details>
 <summary>Original instructions and earlier status</summary>
 
-Voice and canonical order of the `reference/languages.yml` of the corpus.Sources and fixtures are original.
+Entry and canonical order of the corpus's `reference/languages.yml`. Sources and fixtures are original.
 
 ## Goal
 
@@ -45,7 +45,7 @@ stdout Hello, World! followed by the eol of the platform.
 
 Artifact created: yes. syntax verified: no. behavior verified: no.
 
-Documented source; no native parser/compiler/runtime performed for this item.
+Documented source; no native parser/compiler/runtime was run for this item.
 
 Blockers: Harbour compiler/runtime not set up; parsing and execution pending.
 

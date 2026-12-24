@@ -4,7 +4,7 @@ Canonical entry and order from reference/languages.yml. The source and fixtures 
 
 ## Goal
 
-Analyze XML and read the text Hello, World!.
+Parse XML and read the text Hello, World!.
 
 The XML parser disables networking and entity expansion. The driver reads the element, attribute, and content.
 

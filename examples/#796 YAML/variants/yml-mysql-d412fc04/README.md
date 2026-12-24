@@ -6,13 +6,13 @@ Origin: copy of the original `examples/#796 YAML/hello.yml` file.
 
 Main artifact: `hello.yml.mysql`.
 
-Control provided, from the folder of the variant:
+Planned check, from the variant folder:
 
 ```text
 Python yaml.safe_load: parse hello.yml.mysql; assert greeting == "Hello, World!"
 ```
 
-Expected result: Mapping with greeting = Hello, World!..
+Expected result: Mapping with greeting = Hello, World!.
 
 Status: created; syntax and behavior not verified.
 

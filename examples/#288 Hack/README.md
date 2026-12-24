@@ -11,7 +11,7 @@ Run `hhvm -m cli hello.hack in the digest-pinned publisher image`.
 <details>
 <summary>Earlier instructions and evidence</summary>
 
-Voice and canonical order of the `reference/languages.yml` of the corpus.Sources and fixtures are original.
+Entry and canonical order of the corpus's `reference/languages.yml`. Sources and fixtures are original.
 
 ## Goal
 
@@ -39,9 +39,9 @@ stdout Hello, World! followed by newline.
 
 Artifact created: yes. syntax verified: no. behavior verified: no.
 
-Documented source; no native parser/compiler/runtime performed for this item.
+Documented source; no native parser/compiler/runtime was run for this item.
 
-Commitments: HHVM/Hack and typechecker not available; verification pending.
+Blockers: HHVM/Hack and typechecker not available; verification pending.
 
 ## Primary sources
 

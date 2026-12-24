@@ -4,13 +4,13 @@
 
 **Syntax and behavior verified** for `.oxh`. Ox Console 9.30 ran the variant's hello.ox, which includes hello.oxh for the extern declaration of Greeting, and printed exactly Hello, World!, exit 0. Without hello.oxh the run failed with include file not found; with the semicolon removed from the header it failed with ';' expected. [Recorded evidence](../../verification/native_20261213_oxconsole_oxo.json).
 
-Role: Header Ox with external statement of the Greeting function; separate implementation.
+Role: Ox header with external declaration of the Greeting function; separate implementation.
 
-Origin: Original source written for the specific role of the variant, using the mentioned documentation.
+Origin: Original source written for the specific role of the variant, using the cited documentation.
 
 Required toolchain: Ox Console/OxMetrics and oxstd. The exact toolchain version for this variant was not verified in this batch.
 
-Proposed verification procedure, not performed, by the directory of the variant:
+Proposed verification procedure, not performed, from the variant directory:
 
 ```text
 Ox Console: compile hello.ox, which includes hello.oxh
@@ -22,7 +22,7 @@ Individual status: artifact created `true`, syntax verified `false`, behavior ve
 
 Blockers:
 
-- The variant has not been subject to a new test of the original parser/compiler/runtime; the verifications of the main source are not inherited.
+- The variant has not been tested again with the original parser/compiler/runtime; the verifications of the main source are not inherited.
 
 SHA-256 of variant files:
 

@@ -15,27 +15,27 @@ Run `configure; make; fancy hello.fy`.
 
 Canonical entry `Fancy`, type `programming`, language_id `109`.
 
-Send println to a Fancy string containing greeting.
+Send println to a Fancy string containing the greeting.
 
 ## Toolchain and reproduction
 
 Required authentic toolchain not available/configured, unavailable / not verified. Test environment: **Windows x64**.
 
-Requires the original compiler/runtime Fancy and the compatible VM Rubinius. No manual translation in Ruby is used as proof.
+Requires the original Fancy compiler/runtime and the compatible Rubinius VM. No manual translation into Ruby is used as proof.
 
-Command/procedure from the directory of the example, unless explicit indications:
+Command/procedure from the directory of the example, unless explicitly indicated otherwise:
 
 ```text
 fancy hello.fy
 ```
 
-Expected result: A Hello, World! line.
+Expected result: One line Hello, World!.
 
 ## Status and evidence
 
 Artifact **created**; syntax verification **pending**; behavioral verification **pending**.
 
-The syntax sending messages follows the bakkdoor/fancy. project The runtime is not available.
+The message-sending syntax follows the bakkdoor/fancy project. The runtime is not available.
 
 Remaining requirements:
 

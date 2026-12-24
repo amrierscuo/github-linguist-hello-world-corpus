@@ -13,9 +13,9 @@ meson setup build
 meson compile -C build hello
 ```
 
-Expected result: target hello successfully executed; stdout contains a Hello, World! line.
+Expected result: target hello executed successfully; stdout contains one line Hello, World!.
 
-The project does not require a C compiler: Meson interprets the recipe and Ninja performs the Python target.
+The project does not require a C compiler: Meson interprets the recipe and Ninja runs the Python target.
 
 Recorded status: syntax verified; behavior verified. Toolchain: Python 3.13.9 + Meson 1.12.1 + Ninja 1.13.2. [Log](verification/result.json).
 

@@ -18,10 +18,10 @@ Hello, World!
 
 syntax and behavior verified.
 
-The original parser valid and derefens the document; Ajv validates the scheme and rejects a different greeting. HTTP loopback consumes the example of the contract. example.invalid is only metadata; no external service is contacted.
+The original parser validates and dereferences the document; Ajv validates the schema and rejects a different greeting. The HTTP loopback consumes the contract example. example.invalid is only metadata; no external service is contacted.
 
 Real check 2026-10-08T13:10:39.706810+00:00: [log](verification/result.json).
-The log includes SHA-256 of sources/checker, versions, commands, exit codes, stdout/stderr and verification field.
+The log includes SHA-256 of sources/checker, versions, commands, exit codes, stdout/stderr and the scope of the check.
 
 ## Primary sources
 

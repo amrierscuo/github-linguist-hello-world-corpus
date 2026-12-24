@@ -1,6 +1,6 @@
 # #725 Tree-sitter Query
 
-Fill a Tree-sitter query and capture the greeting string from the real AST Python.
+Compile a Tree-sitter query and capture the greeting string from the real Python AST.
 
 ## Toolchain
 
@@ -18,10 +18,10 @@ Hello, World!
 
 syntax and behavior verified.
 
-Parser and QueryCursor engine are the original ones; they control catching the caller and string.
+The parser and the QueryCursor engine are the original ones; the capture of the caller and of the string is checked.
 
 Real check 2026-10-08T13:30:04.904502+00:00: [log](verification/result.json).
-The log includes SHA-256 of sources/checker, versions, commands, exit codes, stdout/stderr and verification field.
+The log includes SHA-256 of sources/checker, versions, commands, exit codes, stdout/stderr and the scope of the check.
 
 ## Primary sources
 

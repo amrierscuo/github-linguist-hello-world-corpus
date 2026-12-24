@@ -9,13 +9,13 @@ Canonical entry and order from reference/languages.yml. The source and fixtures 
 
 ## Goal
 
-Analyze PostCSS and solve a custom property in the content= Hello, World! value.
+Parse PostCSS and resolve a custom property into the content=Hello, World! value.
 
-The .pcss source defines --greeting and uses it in content. The original parser and plugin transform the CSS; the driver reads the content value of the resulting AST. The test checks the transformation, without attributing a rendering browser.
+The .pcss source defines --greeting and uses it in content. The original parser and plugin transform the CSS; the driver reads the content value of the resulting AST. The test checks the transformation, without claiming a browser rendering.
 
 ## Toolchain and reproduction
 
-PostCSS8 and postcss-custom-properties original; actual versions in the log
+Original PostCSS8 and postcss-custom-properties; actual versions in the log
 
 Commands from the example folder; use tools installed in PATH and a temporary copy for build/output. The test dependencies are isolated in work.
 
@@ -25,7 +25,7 @@ node verify.js
 
 ## Expected result and status
 
-CSS transformer contains content: "Hello, World!".
+The transformed CSS contains content: "Hello, World!".
 
 Artifact created: yes. syntax verified: yes. behavior verified: yes.
 

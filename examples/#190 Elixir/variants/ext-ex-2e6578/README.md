@@ -1,6 +1,6 @@
 # 0190 Elixir: variant `.ex`
 
-Role: Fillable Source Elixir .ex; top-level body uses the same .exs. language
+Role: Compilable Elixir .ex source; the top-level body uses the same language as .exs.
 
 Variant type: **alias**. Byte-identical copy of examples/#190 Elixir/hello.exs
 
@@ -8,15 +8,15 @@ Byte-identical copy of the stated model: byte equality is not equivalent to a ne
 
 ## Verification command or procedure
 
-From the directory of the variant, except for explicit references to the model. `<output>`
-indicates an external temporary directory; dependencies and compiled products do not
+From the variant directory, except for explicit references to the model. `<output>`
+indicates an external temporary directory; dependencies and compiled products are not
 part of the deliverable.
 
 ```text
 elixirc -o <output> hello.ex; verify the stdout of the evaluation of the Elixir unit body.
 ```
 
-Expected result: exact stdout `Hello, World!\n`, 0. output
+Expected result: exact stdout `Hello, World!\n`, exit code 0.
 
 ## Status
 

@@ -21,7 +21,7 @@ Canonical entry and order from reference/languages.yml. The source and fixtures 
 
 Run NWScript main and send Hello, World! to the log via PrintString.
 
-main concatenate a string and call PrintString. Requires builtin statements and VM of the game; GCC is not a NWScript compiler.
+main concatenates a string and calls PrintString. It requires the builtin declarations and the game VM; GCC is not a NWScript compiler.
 
 ## Toolchain and reproduction
 

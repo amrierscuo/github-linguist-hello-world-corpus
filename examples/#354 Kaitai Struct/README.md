@@ -2,21 +2,21 @@
 
 Canonical entry `Kaitai Struct`, type `programming`, language_id `818804755`.
 
-Fill in a specific Kaitai Struct and read an original binary fixture with magic, length and string UTF - 8.
+Compile a Kaitai Struct specification and read an original binary fixture with magic, length and UTF-8 string.
 
 ## Toolchain and reproduction
 
 Official Kaitai Struct Scala compiler JavaScript build and Python runtime, compiler 0.11.0; kaitaistruct 0.11. Test environment: **Windows x64, Ubuntu 24.04 WSL2 for Linux tools**.
 
-Compiler Kaitai Struct official 0.11.0, build JavaScript of the compiler Original scale, and runtime Python kaitaistruct 0.11. greeting.bin contains the original bytes HW, 0x0d and thirteen greeting characters.
+Official Kaitai Struct compiler 0.11.0, JavaScript build of the original Scala compiler, and kaitaistruct 0.11 Python runtime. greeting.bin contains the original bytes HW, 0x0d and thirteen greeting characters.
 
-Command/procedure from the directory of the example, unless explicit indications:
+Command/procedure from the directory of the example, unless explicitly indicated otherwise:
 
 ```text
 npm install --prefix .tools kaitai-struct-compiler@0.11.0 js-yaml@4.1.0; python -m pip install kaitaistruct==0.11; node compile.cjs .tools build; python verify.py build greeting.bin
 ```
 
-Expected result: Magic HW, length= 13, message= Hello, World!, stream consumed; negative control and PASS.
+Expected result: Magic HW, length=13, message=Hello, World!, stream consumed; negative control and PASS.
 
 ## Status and evidence
 

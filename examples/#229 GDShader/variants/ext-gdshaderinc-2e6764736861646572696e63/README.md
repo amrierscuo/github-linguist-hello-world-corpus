@@ -1,15 +1,15 @@
 # 0229 GDShader: variant `.gdshaderinc`
 
-Role: Includes GDShader Godot 4 with constants and function, without shader_type or entry point.
+Role: Godot 4 GDShader include with constants and function, without shader_type or entry point.
 
 Type: **adapted**. Starting model: examples/#229 GDShader/hello.gdshader; adapted/original content for this suffix.
 
-Original variable adapted to the role of the suffix; the existing main files are not modified. No verification is inherited from the model.
+Original variant adapted to the role of the suffix; the existing main files are not modified. No verification is inherited from the model.
 
 ## Verification command or procedure
 
-From the directory of the variant, except for explicit references to the model. `<output>`
-indicates an external temporary directory; dependencies and compiled products do not
+From the variant directory, except for explicit references to the model. `<output>`
+indicates an external temporary directory; dependencies and compiled products are not
 part of the deliverable.
 
 ```text

@@ -2,18 +2,18 @@
 
 Original handwritten TeX auxiliary control: defines a persistent macro for the companion document. Not declared as output of a previous LaTeX compilation.
 
-Provenience: original example written for the role of this suffix.
+Origin: original example written for the role of this suffix.
 
 Main artifact: `hello.aux`.
 
-Control provided, from the folder of the variant:
+Planned check, from the variant folder:
 
 ```text
 ${WORKSPACE_WSL}/work/tools_701_720/ubuntu/usr/bin/tex --version
 ${WORKSPACE_WSL}/work/tools_701_720/ubuntu/usr/bin/tex --ini --interaction=nonstopmode --halt-on-error generate.tex
 ```
 
-Expected result: law document hello.aux and display Hello, World!.
+Expected result: the document reads hello.aux and displays Hello, World!.
 
 Status: created; syntax verified; behavior verified.
 

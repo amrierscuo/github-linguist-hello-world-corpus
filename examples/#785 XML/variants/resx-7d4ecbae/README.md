@@ -2,17 +2,17 @@
 
 Textual .NET RESX resource, distinct from binary .resources output.
 
-Provenience: original example written for the role of this suffix.
+Origin: original example written for the role of this suffix.
 
 Main artifact: `hello.resx`.
 
-Control provided, from the folder of the variant:
+Planned check, from the variant folder:
 
 ```text
 resgen hello.resx work/hello.resources or ResXResourceReader
 ```
 
-Expected result: resource Greeting == Hello, World!.
+Expected result: resource Greeting == Hello, World!
 
 Status: created; syntax and behavior not verified.
 

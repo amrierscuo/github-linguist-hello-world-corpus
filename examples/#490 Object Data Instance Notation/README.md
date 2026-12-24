@@ -15,11 +15,11 @@ Decode the greeting ODIN attribute of openEHR.
 
 ## Toolchain
 
-Parser ODIN openEHR conforme
+Conformant openEHR ODIN parser
 
 ## Procedure
 
-Upload hello.odin with a parser ODIN openEHR and read greeting; record API/version/result.
+Load hello.odin with an openEHR ODIN parser and read greeting; record API/version/result.
 
 ## Expected result
 
@@ -27,12 +27,12 @@ Hello, World!
 
 ## Status
 
-Syntax and behavioral verification pending.
+Syntax and behavior verification pending.
 
 ODIN is Object Data Instance Notation of openEHR; the primitive string value is enclosed in < >. It does not contain patient data.
 
 Remaining requirements:
-- Parser ODIN openEHR not predisposed.
+- openEHR ODIN parser not set up.
 
 ## Primary sources
 

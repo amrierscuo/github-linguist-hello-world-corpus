@@ -2,17 +2,17 @@
 
 Includes PureBasic that defines a procedure; the caller program opens the console.
 
-Provenience: original example written for the role of this suffix.
+Origin: original example written for the role of this suffix.
 
 Main artifact: `hello.pbi`.
 
-Control provided, from the folder of the variant:
+Planned check, from the variant folder:
 
 ```text
 pbcompiler main.pb -e work/hello
 ```
 
-Expected result: Hello, World! and newline.
+Expected result: Hello, World! and newline
 
 Status: created; syntax and behavior not verified.
 

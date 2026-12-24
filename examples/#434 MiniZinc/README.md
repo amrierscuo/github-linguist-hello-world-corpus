@@ -1,6 +1,6 @@
 # #434 MiniZinc
 
-Solve a MiniZinc model without constraints and produce greeting in output.
+Solve a MiniZinc model without constraints and produce the greeting in the output.
 
 Canonical type `programming`, language_id `238874535`.
 
@@ -12,9 +12,9 @@ From the example directory:
 minizinc --solver gecode hello.mzn
 ```
 
-Expected result: satisfactory solution with Hello, World! line in output.
+Expected result: satisfiable solution with a Hello, World! line in the output.
 
-The solve item and item output are interpreted by the real MiniZinc compiler.
+The solve item and output item are interpreted by the real MiniZinc compiler.
 
 Recorded status: syntax verified; behavior verified. Toolchain: MiniZinc 2.10.1 official Linux bundle + Gecode. [Log](verification/result.json).
 

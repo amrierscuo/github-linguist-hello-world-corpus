@@ -1,6 +1,6 @@
 # #749 Verilog
 
-Simulate a Verilog module that performs display and finish.
+Simulate a Verilog module that executes display and finish.
 
 Canonical type `programming`, language_id `387`.
 
@@ -13,7 +13,7 @@ iverilog -o build/hello.vvp hello.v
 vvp build/hello.vvp
 ```
 
-Expected result: The simulation prints a Hello, World! line and the normal diagnostic $finish called at 0; exit0.
+Expected result: The simulation prints one line Hello, World! and the normal diagnostic $finish called at 0; exit0.
 
 The program does not describe an external device: it is a simulation testbench.
 

@@ -17,11 +17,11 @@ Run `eb HelloWorld-1.0.eb --installpath=<scratch>; run installed hello-world`.
 
 **Native verification remains pending.** Native EasyBuild toolchain preparation timed out before the easyconfig could be executed; syntax and behavior remain pending. [Attempt evidence](verification/native_20261105_batch_blocked_main.json).
 
-Describe an EasyBuild recipe that installs a hello-world local script and performs its minimal control.
+Describe an EasyBuild recipe that installs a local hello-world script and runs its minimal check.
 
 Canonical type `data`, language_id `342840477`.
 
-Suggested toolchain: EasyBuild 5.x in Linux, tools for environmental modules.
+Suggested toolchain: EasyBuild 5.x on Linux, tools for environment modules.
 
 From the example directory:
 
@@ -29,11 +29,11 @@ From the example directory:
 eb HelloWorld-1.0.eb --prefix ./build/easybuild
 ```
 
-Expected result: accepted recipe; bin/hello-world script installed in the dedicated prefix; `Hello, World!\n` print execution.
+Expected result: recipe accepted; script bin/hello-world installed in the dedicated prefix; execution prints `Hello, World!\n`.
 
-Bundle does not compile libraries: postinstall instructions produce an original script. example.invalid is an illustration URL; it is not used to download sources.
+Bundle does not compile libraries: postinstall instructions produce an original script. example.invalid is an illustrative URL; it is not used to download sources.
 
-Initial state: created; syntax and behavioral verification pending. native toolchain not yet performed: syntax and behavior verifications remain pending.
+Initial state: created; syntax and behavioral verification pending. Native toolchain not yet run: syntax and behavior verifications remain pending.
 
 Sources for the language/format and original implementations:
 

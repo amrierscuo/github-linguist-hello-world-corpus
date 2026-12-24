@@ -2,13 +2,13 @@
 
 Canonical entry `Clojure`, type `programming`, `language_id: 62`.
 
-Concatenate the two parts of the greeting in a binding let Clojure and print them with println.
+Concatenate the two parts of the greeting in a Clojure let binding and print them with println.
 
 ## Toolchain and reproduction
 
 Official Clojure JVM runtime, 1.12.0. Test environment: **Windows x64**.
 
-Put in .tools official JAR chlojure 1.12.0, spec.alpha 0.5.238 and core.specs.alpha 0.4.74 from Maven Central. The wildcard classpath works with java on Windows and Linux. Try with Microsoft OpenJDK 21.0.12.1.
+Put in .tools the official JARs clojure 1.12.0, spec.alpha 0.5.238 and core.specs.alpha 0.4.74 from Maven Central. The wildcard classpath works with java on Windows and Linux. Tried with Microsoft OpenJDK 21.0.12.1.
 
 Command/procedure from the example directory, except the build directory explicitly indicated:
 
@@ -22,7 +22,7 @@ Exit 0; stdout exactly Hello, World! followed by newline.
 
 Artifact **created**; syntax **verified**; behavior **verified**.
 
-The authentic Clojure runtime reads and compiles the forms of the original file before executing them; the log binds the three JAR with SHA-256. Do not need a Leiningen project or a global installation of the CLI.
+The authentic Clojure runtime reads and compiles the forms of the original file before executing them; the log ties the three JARs with SHA-256. No Leiningen project or global CLI installation is needed.
 
 Remaining requirements:
 
@@ -30,11 +30,11 @@ No residual requirement for the stated scope.
 
 Actual log: [native.json](verification/native.json), with commands, exit codes, stdout/stderr,
 toolchain versions and SHA-256 values for the artifacts. The `path_normalization` property documents
-local route replacements. `<corpus>` identifies the relative files included in
+local path replacements. `<corpus>` identifies the related files included in the
 final corpus, which were first verified in the staging directory.
-sources remain those identified by checksums. The only offspring of availability
-instruments do not attest parsing or execution.
-in the work directory and are not included in the corpus.
+The sources remain those identified by checksums. Availability checks of the
+tools alone do not attest parsing or execution.
+Dependencies and products stay in the work directory and are not included in the corpus.
 
 ## Primary sources
 

@@ -11,7 +11,7 @@ Run: In the MAXScript Listener of 3ds Max: fileIn "hello.ms". For the macro: In 
 <details>
 <summary>Earlier instructions and evidence</summary>
 
-Write greetings in the MAXScript Listener.
+Write the greeting in the MAXScript Listener.
 
 Canonical type `programming`, language_id `217`.
 
@@ -23,7 +23,7 @@ From the example directory:
 Run fileIn "hello.ms" in the MAXScript Listener of a test scene.
 ```
 
-Expected result: Listener shows Hello, World! and newline.
+Expected result: The Listener shows exactly Hello, World! and a newline.
 
 No operation on the scene; verification requires the MAXScript owner runtime.
 

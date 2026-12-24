@@ -35,9 +35,9 @@ exact stdout <p>Hello, World!</p> followed by newline; exit 0.
 
 Artifact created: yes. syntax verified: no. behavior verified: no.
 
-The source is documented; no native parser or runtime has been performed for this item.
+The source is documented; no native parser or runtime has been run for this item.
 
-Commitments: PHP and a complete Laravel application are not prepared in this environment; the Blade engine has not been executed.
+Blockers: PHP and a complete Laravel application are not set up in this environment; the Blade engine has not been executed.
 
 ## Primary sources
 

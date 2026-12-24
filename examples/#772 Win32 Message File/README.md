@@ -10,7 +10,7 @@ GNU MinGW binutils / Windows FormatMessageW, GNU windmc ( GNU Binutils) 2.41.90.
 
 The three Linux utilities are x86_64-w64-mingw32-windmc, x86_64-w64-mingw32-windres and x86_64-w64-mingw32-ld from GNU binutils 2.41.90.20240122; in the abbreviated command use their absolute paths. cpp is the local GNU preprocessor. Compiled products only in the external output directory; the final read requires Windows x64.
 
-Command/procedure from the directory of the example, unless explicit indications:
+Command/procedure from the directory of the example, unless explicitly indicated otherwise:
 
 ```text
 Linux, from the external output directory: windmc -h . -r . <example>/hello.mc
@@ -19,7 +19,7 @@ ld --dll --entry=0 --output messages.dll messages.o
 Windows: powershell -NoProfile -File verify.ps1 -LibraryPath <output>/messages.dll
 ```
 
-Expected result: Hello, World! bed from FormatMessageW and PASS.
+Expected result: Hello, World! read by FormatMessageW and PASS.
 
 ## Status and evidence
 

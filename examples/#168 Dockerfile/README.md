@@ -29,16 +29,16 @@ npm install; node check.cjs; docker build -t linguist-hello-dockerfile .; docker
 
 ## Expected result
 
-Parser: FROM alpine: 3.22.2 and CMD exec-form correct; runtime predicted stdout Hello, World! more newline, exit 0.
+Parser: FROM alpine: 3.22.2 and exec-form CMD correct; runtime expected stdout Hello, World! plus newline, exit 0.
 
 ## Status
 
 syntax verified; behavioral verification pending.
 
-Local parsing of the Dockerfile with community library and parsing JSON native CMD. The Daemon Docker is not active: no container has been built or executed. The base version is explicit; a future build will require access to the Alpine image. No publication planned.
+Local parsing of the Dockerfile with a community library and parsing of the native JSON CMD. The Docker daemon is not active: no container has been built or executed. The base version is explicit; a future build will require access to the Alpine image. No publication planned.
 
 Actual verification of 2026-10-08T12:00:44.301455+00:00 on Windows x64: [log](verification/result.json).
-Hash of sources/checker, real versions and commands, output codes, stdout/stderr and test limits are in the log.
+Hashes of sources/checker, actual versions and commands, exit codes, stdout/stderr and test limits are in the log.
 
 Remaining requirements:
 - Docker Engine not running: named pipe dockerDesktopLinuxEngine absent; build/run pending.

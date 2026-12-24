@@ -2,17 +2,17 @@
 
 Scribble document; not a Racket file to be renamed.
 
-Provenience: original example written for the role of this suffix.
+Origin: original example written for the role of this suffix.
 
 Main artifact: `hello.scrbl`.
 
-Control provided, from the folder of the variant:
+Planned check, from the variant folder:
 
 ```text
 scribble --html --dest work hello.scrbl
 ```
 
-Expected result: HTML with Hello, World! paragraph.
+Expected result: HTML with paragraph Hello, World!
 
 Status: created; syntax and behavior not verified.
 

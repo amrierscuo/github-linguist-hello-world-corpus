@@ -19,10 +19,10 @@ they belong to different categories.
 
 ## Toolchain and commands
 
-Need Microsoft AL Language extension for Visual Studio Code, its
+You need the Microsoft AL Language extension for Visual Studio Code, its
 `alc.exe` compiler, Business Central 25 symbols and a compatible sandbox.
-Open this folder in VS Code, configure sandbox in `.vscode/launch.json`
-and use **AL: Download Symbols**. Filling from the example folder,
+Open this folder in VS Code, configure the sandbox in `.vscode/launch.json`
+and use **AL: Download Symbols**. Compile from the example folder,
 with `alc.exe` in PATH:
 
 ```powershell
@@ -30,9 +30,9 @@ alc.exe /project:. /packagecachepath:.alpackages /out:hello.app
 ```
 
 To publish only in your sandbox, use **AL: Publish without debugging**.
-Open the **Corpus Hello** page from search for Business Central client,
+Open the **Corpus Hello** page from the search of the Business Central client,
 or from the sandbox URL by adding `?page=50100` (or `&page=50100` if
-the URL already contains parameters). The expected result is the `Hello, World!` dialogue.
+the URL already contains parameters). The expected result is the `Hello, World!` dialog.
 
 ## Status
 

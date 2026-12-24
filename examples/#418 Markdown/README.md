@@ -10,7 +10,7 @@ Latest extension checks:
 - `.mkdn`: Unchanged suffix variant; main example status unchanged. [Evidence](verification/native_20261104_followup_2e6d6b646e.json).
 - `.mkdown`: Unchanged suffix variant; main example status unchanged. [Evidence](verification/native_20261104_followup_2e6d6b646f776e.json).
 
-Analyze Markdown CommonMark and make greetings as HTML title.
+Parse CommonMark Markdown and render the greeting as an HTML heading.
 
 Canonical type `prose`, language_id `222`.
 
@@ -22,7 +22,7 @@ From the example directory:
 python verify.py
 ```
 
-Expected result: HTML <h1> Hello, World! </h1> and LF; stdout greeting and LF.
+Expected result: HTML <h1>Hello, World!</h1> and LF; stdout greeting and LF.
 
 The README is documentation; hello.md is the separate primary Markdown artifact.
 

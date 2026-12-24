@@ -25,21 +25,21 @@ Define a GF grammar with an abstract Hello tree and linearize it in the concrete
 
 Required genuine toolchain not available/configured, unavailable / not verified. Test environment: **Windows x64, Ubuntu 24.04 WSL2 for Linux tools**.
 
-Requires Grammatical Framework. Greeting.gf declares category Message and manufacturer Hello; GreetingEng.gf uses lincat Str without depending on RGL.
+Requires Grammatical Framework. Greeting.gf declares category Message and constructor Hello; GreetingEng.gf uses lincat Str without depending on RGL.
 
-Command/procedure from the directory of the example, unless explicit indications:
+Command/procedure from the directory of the example, unless explicitly indicated otherwise:
 
 ```text
 gf -make GreetingEng.gf; gf GreetingEng.gf; in the GF shell: l Hello
 ```
 
-Expected result: Complete Grammar; Hello returns Hello, World!.
+Expected result: Grammar compiled; l Hello returns Hello, World!.
 
 ## Status and evidence
 
 Artifact **created**; syntax verification **pending**; behavioral verification **pending**.
 
-The semantic goal is the linearization of the tree, not a general console program.The GF toolchain is absent.
+The semantic goal is the linearization of the tree, not a general console program. The GF toolchain is absent.
 
 Remaining requirements:
 

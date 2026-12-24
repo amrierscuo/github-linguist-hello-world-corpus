@@ -1,15 +1,15 @@
 # 0150 Cython: variant `.pxd`
 
-Role: Declaration Cython pxd file with cdef function implemented in the eponymous module.
+Role: Cython pxd declaration file with a cdef function implemented in the module of the same name.
 
 Type: **adapted**. Starting model: examples/#150 Cython/hello.pyx; adapted/original content for this suffix.
 
-Original variable adapted to the role of the suffix; the existing main files are not modified. No verification is inherited from the model.
+Original variant adapted to the role of the suffix; the existing main files are not modified. No verification is inherited from the model.
 
 ## Verification command or procedure
 
-From the directory of the variant, except for explicit references to the model. `<output>`
-indicates an external temporary directory; dependencies and compiled products do not
+From the variant directory, except for explicit references to the model. `<output>`
+indicates an external temporary directory; dependencies and compiled products are not
 part of the deliverable.
 
 ```text

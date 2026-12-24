@@ -1,6 +1,6 @@
 # #313 Ink
 
-Fill out an Ink story that emits Hello, World! and reaches END.
+Compile an Ink story that emits Hello, World! and reaches END.
 
 ## Toolchain
 
@@ -12,13 +12,13 @@ inklecate -o build/hello.json hello.ink; inklecate -p hello.ink
 
 ## Expected result
 
-JSON of the story valid for Ink runtime; Play issues greeting and ends, exit 0.
+Story JSON valid for the Ink runtime; Play emits the greeting and ends, exit 0.
 
 ## Status
 
 syntax and behavior verified.
 
-Both phases use the original inklecate tool; the compiler and runtime of Play are real. JSON compiled only in work.
+Both phases use the original inklecate tool; the compiler and Play runtime are real. Compiled JSON only in work.
 
 Actual verification of 2026-10-08T12:29:57.976554+00:00 on Windows x64: [log](verification/result.json).
 The log keeps the SHA-256 of sources and checker, the actual versions and commands, exit codes, stdout/stderr and test limits.

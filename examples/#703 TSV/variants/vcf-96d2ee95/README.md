@@ -2,17 +2,17 @@
 
 Variant Call Format: Synthetic data in TSV columns with VCF header and GREETING field; not a vCard.
 
-Provenience: original example written for the role of this suffix.
+Origin: original example written for the role of this suffix.
 
 Main artifact: `hello.vcf`.
 
-Control provided, from the folder of the variant:
+Planned check, from the variant folder:
 
 ```text
 bcftools view hello.vcf -Ov -o work/parsed.vcf
 ```
 
-Expected result: VCF accepted and INFO.GREETING decoding Hello, World!.
+Expected result: VCF accepted and INFO.GREETING decodes Hello, World!
 
 Status: created; syntax and behavior not verified.
 

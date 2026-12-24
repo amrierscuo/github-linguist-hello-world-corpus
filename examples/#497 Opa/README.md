@@ -11,15 +11,15 @@ Run `opa -o corpus-greeting.js hello.opa; node corpus-greeting.js --port 8080; G
 <details>
 <summary>Earlier instructions and evidence</summary>
 
-Serve an Opa page containing greeting.
+Serve an Opa page containing the greeting.
 
 ## Toolchain
 
-Opa web compiler, syntax JS -like
+Opa web compiler, JS-like syntax
 
 ## Procedure
 
-opa --parser js-like hello.opa --; read the local HTTP page of the actual port
+opa --parser js-like hello.opa --; read the local HTTP page on the actual port
 
 ## Expected result
 
@@ -27,12 +27,12 @@ Hello, World!
 
 ## Status
 
-Syntax and behavioral verification pending.
+Syntax and behavior verification pending.
 
-Server.start and syntax page:function are conform to the canonical sample; check the option of the compiler chosen before the test.
+Server.start and the page:function syntax conform to the canonical sample; check the option of the chosen compiler before the test.
 
 Remaining requirements:
-- Filler Opa web historical and runtime Node required not predisposed.
+- Required historical Opa web compiler and Node runtime not set up.
 
 ## Primary sources
 

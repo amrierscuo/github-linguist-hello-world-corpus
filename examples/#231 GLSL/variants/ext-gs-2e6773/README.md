@@ -4,7 +4,7 @@ Original stage `geom`. File: `hello.gs`.
 
 Status: syntax and behavior verified in OpenGL.
 
-From this folder, with the installed tools and a temporary output out of the corpus:
+From this folder, with the tools installed and a temporary output outside the corpus:
 
 ```sh
 glslangValidator -V --target-env vulkan1.2 -S geom hello.gs -o <output>/hello.spv

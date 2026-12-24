@@ -2,7 +2,7 @@
 
 Original canonical entry and order from reference/languages.yml.
 
-Fill and invoke an original Objective-J method.
+Compile and invoke an original Objective-J method.
 
 ## Toolchain and reproduction
 
@@ -19,9 +19,9 @@ node verify.cjs .tools hello.j
 
 Artifact created; syntax verified; behavior verified.
 
-The original compiler produces JavaScript, evaluated with the class functions and dispatches of the original Objective-J runtime.The checker invokes main and controls the issued message.This procedure only prevents the runtime Windows loader file, keeping compiler and native dispatcher.
+The original compiler produces JavaScript, evaluated with the class and dispatch functions of the original Objective-J runtime. The checker invokes main and checks the emitted message. This procedure avoids only the runtime's Windows file loader, keeping the native compiler and dispatcher.
 
-Expected result: Hello, World!.
+Expected result: Hello, World!
 
 Real log: [verification/result.json](verification/result.json) with commands, versions, exit code, stdout/stderr and SHA-256. No access to cloud services or remote databases.
 

@@ -1,6 +1,6 @@
 # #369 LOLCODE
 
-Voice and canonical order of the `reference/languages.yml` of the corpus.Sources and fixtures are original.
+Entry and canonical order of the corpus's `reference/languages.yml`. Sources and fixtures are original.
 
 ## Goal
 
@@ -10,7 +10,7 @@ The program declares two variables, uses SMOOSH for concatenation and VISIBLE fo
 
 ## Toolchain and reproduction
 
-Original justinmeza lci0.11.2, future branch; GCC and readline/ncurses libraries
+Original justinmeza lci 0.11.2, future branch; GCC and readline/ncurses libraries
 
 Commands in the example folder with the tools available in PATH. Use a temporary copy for build and output; test dependencies are isolated in work.
 

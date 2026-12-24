@@ -2,27 +2,27 @@
 
 Canonical entry `Starlark`, type `programming`, language_id `960266174`.
 
-Evaluate a parametric Starlark function and control print and Reader.
+Evaluate a parametric Starlark function and check print and Reader.
 
 ## Toolchain and reproduction
 
-Authentic Google Starlark Go Evaluationor, go.starlark.net v0.0.0-20261005163335-bcb1a1a55bf9; go version go1.27.1 windows/amd64. Test environment: **Windows x64, Ubuntu 24.04 WSL2 for Linux tools**.
+Authentic Google Starlark Go Evaluator, go.starlark.net v0.0.0-20261005163335-bcb1a1a55bf9; go version go1.27.1 windows/amd64. Test environment: **Windows x64, Ubuntu 24.04 WSL2 for Linux tools**.
 
-Google Starlark Go implementation original, exact version in go.mod / go.sum; official go 1.27.1.
+Original Google Starlark Go implementation, exact version in go.mod / go.sum; official go 1.27.1.
 
-Command/procedure from the directory of the example, unless explicit indications:
+Command/procedure from the directory of the example, unless explicitly indicated otherwise:
 
 ```text
 go run verify.go hello.star
 ```
 
-Expected result: Hello, World! in the conformed result, according to the framework described.
+Expected result: Hello, World! in the conforming result, according to the described scope.
 
 ## Status and evidence
 
 Artifact **created**; syntax **verified**; behavior **verified**.
 
-ExecFile compiles/runs the real file; starlark.Call invokes greet with Reader and verify the value. Cache/build are in work.
+ExecFile compiles/runs the real file; starlark.Call invokes greet with Reader and verifies the value. Cache/build are in work.
 
 Remaining requirements:
 

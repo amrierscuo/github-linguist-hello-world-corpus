@@ -15,7 +15,7 @@ Run `node oxrun_worker_runner.cjs oxrun_assets.json hello.ox with the files and 
 <details>
 <summary>Earlier instructions and evidence</summary>
 
-Run main Ox and print your greeting.
+Run Ox main and print the greeting.
 
 Canonical type `programming`, language_id `268`.
 
@@ -31,7 +31,7 @@ Expected result: stdout Hello, World! followed by newline.
 
 Ox is the econometric language of Jurgen Doornik; it is not replaced with a C compiler.
 
-Initial state: created; syntax and behavioral verification pending. Runtime Ox unavailable.
+Initial state: created; syntax and behavioral verification pending. Ox runtime unavailable.
 
 Sources:
 

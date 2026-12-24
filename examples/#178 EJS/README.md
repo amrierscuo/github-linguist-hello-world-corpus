@@ -1,6 +1,6 @@
 # #178 EJS
 
-Fill out a EJS template and get a HTML Hello, World! title via interpolation escaped.
+Compile an EJS template and obtain an HTML heading Hello, World! via escaped interpolation.
 
 ## Toolchain
 
@@ -18,10 +18,10 @@ HTML exactly <h1>Hello, World!</h1> plus newline; <world> is escaped correctly.
 
 syntax and behavior verified.
 
-locals.json provides the data; the template uses <% greeting= %> > The test verifies the EJS engine and escaping, without requiring a surrender in the browser.
+locals.json provides the data; the template uses <%= greeting %>. The test verifies the EJS engine and escaping, without claiming a rendering in the browser.
 
 Actual verification of 2026-10-08T11:56:13.767905+00:00 on Windows x64: [log](verification/result.json).
-Hash of sources/checker, real versions and commands, output codes, stdout/stderr and test limits are in the log.
+Hashes of sources/checker, actual versions and commands, exit codes, stdout/stderr and test limits are in the log.
 
 ## Primary sources and format reference
 

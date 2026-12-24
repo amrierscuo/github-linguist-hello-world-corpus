@@ -17,7 +17,7 @@ Run `Select CFG and SOURCE from hello.dsp, compile with its mapped debug defines
 <details>
 <summary>Earlier instructions and evidence</summary>
 
-Describe a Microsoft Developer Studio 6 console project with a greeting source C.
+Describe a Microsoft Developer Studio 6 console project with a greeting C source.
 
 Canonical type `data`, language_id `800983837`.
 
@@ -30,7 +30,7 @@ msdev hello.dsp /MAKE "Hello - Win32 Debug"
 Debug/Hello.exe
 ```
 
-Expected result: project loaded/compiled; the console program prints Hello, World! and a newline.
+Expected result: project loaded/compiled; console program prints Hello, World! and newline.
 
 It is a legacy .dsp format distinct from .vcxproj; the Visual C++ 6 environment remains to be prepared.
 

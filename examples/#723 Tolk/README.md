@@ -2,7 +2,7 @@
 
 Canonical entry and order from `reference/languages.yml`.
 
-Fill out the original source and return `Hello, World!` by using the bytecode in a local virtual machine.
+Compile the original source and return `Hello, World!` by running the bytecode in a local virtual machine.
 
 ## Toolchain and reproduction
 
@@ -13,7 +13,7 @@ npm install --no-audit --no-fund --save-exact @ton/tolk-js@1.4.2 @ton/sandbox@0.
 node verify.cjs
 ```
 
-The checker compiles with Tolk and loads code and blank data cell in the TON Sandbox. Executes the getter greeting in the TVM and controls exit code 0 and returns string.
+The checker compiles with Tolk and loads the code and an empty data cell into the TON Sandbox. It executes the greeting getter in the TVM and checks exit code 0 and the returned string.
 
 Verification only uses a local VM and does not require accounts, funds or connection to a blockchain.
 

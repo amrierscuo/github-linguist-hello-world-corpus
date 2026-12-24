@@ -2,7 +2,7 @@
 
 Canonical entry `BitBake`, type `programming`, language_id `32`.
 
-Perform an original BitBake recipe with a Python do_build task that issues Hello, World!.
+Run an original BitBake recipe with a Python do_build task that emits Hello, World!.
 
 ## Toolchain and reproduction
 
@@ -17,7 +17,7 @@ From build/: BBPATH="$PWD" bitbake -p
 From build/: BBPATH="$PWD" bitbake hello
 ```
 
-Expected result: 1 analyzed recipe, 0 errors; task do_build successful and row Hello, World! in the log.
+Expected result: 1 recipe parsed, 0 errors; do_build task succeeded and line Hello, World! in the log.
 
 ## Status and evidence
 

@@ -15,7 +15,7 @@ Run `probcli HelloWorld.mch -init -i; select hello`.
 
 Canonical entry `B (Formal Method)`, type `programming`, `language_id: 993355937`.
 
-Define a Classical B machine with constant greeting equal to Hello, World! and hello operation that returns the constant one.
+Define a Classical B machine with a constant greeting equal to Hello, World! and a hello operation that returns that constant.
 
 ## Toolchain and reproduction
 
@@ -29,13 +29,13 @@ Command/procedure from the example directory:
 ProB2 UI: open HelloWorld.mch, execute setup of the constants and the hello operation, check result = "Hello, World!".
 ```
 
-Expected result: Charged and typed machine; hello enabled operation and result output exactly Hello, World!.
+Expected result: Machine loaded and typed; operation hello enabled and output result exactly Hello, World!.
 
 ## Status and evidence
 
 Artifact **created**; syntax verification **pending**; behavioral verification **pending**.
 
-This canonical entry is the formal method B. The non-printing machine: the greeting is the symbolic value and the result of the operation. No parser/animator B was executed in this test.
+This canonical entry is the B formal method. The machine does not print: the greeting is the symbolic value and the result of the operation. No B parser/animator was executed in this test.
 
 Remaining requirements:
 

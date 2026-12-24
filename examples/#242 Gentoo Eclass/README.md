@@ -13,7 +13,7 @@ Run `ebuild hello-world-1.0.ebuild install (isolated overlay); run its image/usr
 <details>
 <summary>Earlier instructions and evidence</summary>
 
-Export src_install from an eclass EAPI 8 and install the hello-world script in its ebuild consumer.
+Export src_install from an EAPI 8 eclass and install the hello-world script in its consumer ebuild.
 
 ## Toolchain
 
@@ -25,13 +25,13 @@ bash -n hello-world.eclass; bash -n hello-world-1.0.ebuild; insert the eclass in
 
 ## Expected result
 
-Portage solves inherit hello-world and EXPORT_FUNCTIONS; image contains hello-world printing greeting.
+Portage resolves inherit hello-world and EXPORT_FUNCTIONS; image contains hello-world printing the greeting.
 
 ## Status
 
 syntax verified; behavioral verification pending.
 
-The original eclass handles EAPI 8 and exports hello-world_src_install. Consumer is included to make future verification concrete. Bash -n verifies host language; inheritance, metadata and newbin require real portage and remain to be tried.
+The original eclass handles EAPI 8 and exports hello-world_src_install. A consumer is included to make future verification concrete. Bash -n verifies the host language; inheritance, metadata and newbin require real Portage and remain to be tried.
 
 Actual verification of 2026-10-08T12:15:43.041537+00:00 on WSL Ubuntu 24.04.3 x86_64: [log](verification/result.json).
 The log keeps the SHA-256 of sources and checker, the actual versions and commands, exit codes, stdout/stderr and test limits.

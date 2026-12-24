@@ -1,8 +1,8 @@
 # 0465: NetLinx: `.axi`
 
-Role: Includes NetLinx with Greeting function, .axs driver distinct from the main program.
+Role: NetLinx include with greeting function, .axs driver distinct from the main program.
 
-Origin: Original source written for the specific role of the variant, using the mentioned documentation.
+Origin: Original source written for the specific role of the variant, using the cited documentation.
 
 Toolchain: AMX NetLinx Studio 3.5 build 960, command-line compiler `nlrc.exe` 2.5.2.300.
 

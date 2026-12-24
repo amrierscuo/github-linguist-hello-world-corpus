@@ -2,23 +2,23 @@
 
 Role: Data in the canonical OpenStep Property List language; Glyphs project schema and complete font not verified.
 
-Origin: Original source written for the specific role of the variant, using the mentioned documentation.
+Origin: Original source written for the specific role of the variant, using the cited documentation.
 
 Required toolchain: Python 3.13.9 + openstep-parser 2.0.3. The exact toolchain version for this variant was not verified in this batch.
 
-Proposed verification procedure, not performed, by the directory of the variant:
+Proposed verification procedure, not performed, from the variant directory:
 
 ```text
 Original OpenStep Property List parser: read hello.glyphs
 ```
 
-Expected result: OpenStep Dictionary with greeting Hello, World!; no valid Glyphs font promise.
+Expected result: OpenStep dictionary with greeting Hello, World!; no promise of a valid Glyphs font.
 
 Individual status: artifact created `true`, syntax verified `false`, behavior verified `false`. Greeting data or configuration alone does not establish execution.
 
 Blockers:
 
-- The variant has not been subject to a new test of the original parser/compiler/runtime; the verifications of the main source are not inherited.
+- The variant has not been tested again with the original parser/compiler/runtime; the verifications of the main source are not inherited.
 - The Glyphs project/font schema remains not verified; do not import the fixture as a full font.
 
 SHA-256 of variant files:

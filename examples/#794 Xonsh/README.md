@@ -6,7 +6,7 @@ Canonical entry and order from reference/languages.yml. The source and fixtures 
 
 Run Xonsh and print Hello, World!.
 
-The authentic parser/runtime Xonsh scripts. The log also keeps the notice of the absence of readline for interactive use; the greeting is the final line and the test does not use an interactive shell.
+The authentic Xonsh parser/runtime runs the script. The log also keeps the notice about the absence of readline for interactive use; the greeting is the final line and the test does not use an interactive shell.
 
 ## Toolchain and reproduction
 

@@ -1,24 +1,24 @@
 # 0301: IDL: `.dlm`
 
-Role: Descriptor IDL Dynamically Loadable Module: name, version and declaration of routine; not .pro. code
+Role: IDL Dynamically Loadable Module descriptor: name, version and routine declaration; not .pro code.
 
-Origin: Original source written for the specific role of the variant, using the mentioned documentation.
+Origin: Original source written for the specific role of the variant, using the cited documentation.
 
 Required toolchain: Proprietary NV5 Geospatial IDL; version to be recorded. The exact toolchain version for this variant was not verified in this batch.
 
-Proposed verification procedure, not performed, by the directory of the variant:
+Proposed verification procedure, not performed, from the variant directory:
 
 ```text
 IDL with SDK: compile a library that exports IDL_Load and CORPUS_HELLO; set !DLM_PATH and DLM_LOAD, "corpus_hello"
 ```
 
-Expected result: IDL records the module described; a future native press routine Hello, World!
+Expected result: IDL registers the described module; a future native routine prints Hello, World!
 
 Individual status: artifact created `true`, syntax verified `false`, behavior verified `false`. Greeting data or configuration alone does not establish execution.
 
 Blockers:
 
-- The variant has not been subject to a new test of the original parser/compiler/runtime; the verifications of the main source are not inherited.
+- The variant has not been tested again with the original parser/compiler/runtime; the verifications of the main source are not inherited.
 - The shared library and the owner SDK IDL are not available; the descriptor only does not implement the routine.
 
 SHA-256 of variant files:

@@ -1,12 +1,12 @@
 # #236 Gemini
 
-Voice and canonical order of the `reference/languages.yml` of the corpus.Sources and fixtures are original.
+Entry and canonical order of the corpus's `reference/languages.yml`. Sources and fixtures are original.
 
 ## Goal
 
-Analyze a Gemini document and get the Hello, World! paragraph.
+Parse a Gemini document and obtain the paragraph Hello, World!.
 
-The original Gemtext library returns Heading/Paragraph types; verify.py compares the analyzed strings. No Gemini server or network request is required.
+The original Gemtext library returns Heading/Paragraph types; verify.py compares the parsed strings. No Gemini server or network request is required.
 
 ## Toolchain and reproduction
 

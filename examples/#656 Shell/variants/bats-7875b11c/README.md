@@ -2,17 +2,17 @@
 
 Bats test with function and assertion of the framework.
 
-Provenience: original example written for the role of this suffix.
+Origin: original example written for the role of this suffix.
 
 Main artifact: `hello.bats`.
 
-Control provided, from the folder of the variant:
+Planned check, from the variant folder:
 
 ```text
 bats hello.bats
 ```
 
-Expected result: TAP test successful.
+Expected result: successful TAP test
 
 Status: created; syntax and behavior not verified.
 

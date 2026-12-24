@@ -1,16 +1,16 @@
 # #364 Kotlin
 
-Voice and canonical order of the `reference/languages.yml` of the corpus.Sources and fixtures are original.
+Entry and canonical order of the corpus's `reference/languages.yml`. Sources and fixtures are original.
 
 ## Goal
 
-Fill in Kotlin/JVM and print Hello, World!.
+Compile Kotlin/JVM and print Hello, World!.
 
-The main function uses a string valley and interpolation. The test invokes the official JVM compiler and JVM, with jar generated only in work.
+The main function uses a string val and interpolation. The test invokes the official JVM compiler and JVM, with the jar generated only in work.
 
 ## Toolchain and reproduction
 
-Kotlin2.4.21, OpenJDK21 Microsoft
+Kotlin 2.4.21, OpenJDK 21 Microsoft
 
 Commands in the example folder with the tools available in PATH. Use a temporary copy for build and output; test dependencies are isolated in work.
 

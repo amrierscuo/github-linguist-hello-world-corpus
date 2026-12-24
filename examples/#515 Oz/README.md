@@ -11,11 +11,11 @@ Run `ozc -x check.oz -o hello-oz; ozengine hello-oz`.
 <details>
 <summary>Earlier instructions and evidence</summary>
 
-Show greeting in Mozart Oz's browser.
+Show the greeting in Mozart Oz's Browser.
 
 Canonical type `programming`, language_id `270`.
 
-Provided Toolchain: Mozart Oz runtime and Browser.
+Expected toolchain: Mozart Oz runtime and Browser.
 
 From the example directory:
 
@@ -23,7 +23,7 @@ From the example directory:
 ozengine hello.oz
 ```
 
-Expected result: Browser shows the Hello, World! string.
+Expected result: Browser shows the string Hello, World!.
 
 Browse is a view in the runtime, not a guaranteed stdout print.
 

@@ -11,7 +11,7 @@ Run `weechat-headless --no-connect --no-plugin --run <load logger, Python and th
 <details>
 <summary>Earlier instructions and evidence</summary>
 
-Represent a Hello, World! message in a log IRC WeeChat.
+Represent a Hello, World! message in a WeeChat IRC log.
 
 ## Toolchain
 
@@ -23,16 +23,16 @@ Open hello.weechatlog in the reader/backlog of WeeChat; check timestamps, prefix
 
 ## Expected result
 
-A line: data/ora, prefix and greeting, separated by TAB.
+One line: date/time, prefix and greeting, separated by TAB.
 
 ## Status
 
-Syntax and behavioral verification pending.
+Syntax and behavior verification pending.
 
-Original text fixtures with data and illustrative nickname; it does not come from a real conversation and does not contain messages sent to users. The format follows the WeeChat logger; it is not an executable source.
+Original text fixtures with an illustrative date and nickname; it does not come from a real conversation and does not contain messages sent to users. The format follows the WeeChat logger; it is not an executable source.
 
 Remaining requirements:
-- Logger/backlog WeeChat real not executed; verification of the format with native tool pending.
+- Real WeeChat logger/backlog not executed; verification of the format with native tool pending.
 
 ## Primary sources
 

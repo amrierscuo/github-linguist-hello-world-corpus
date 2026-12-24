@@ -19,13 +19,13 @@ Run the Lucee Express server on a private loopback port, then fetch `/check.cfm`
 
 Canonical entry `ColdFusion CFC`, type `programming`, `language_id: 65`.
 
-Define the CFML Greeting component and call hello() from the control template, also checking a different recipient.
+Define the CFML Greeting component and call hello() from the check template, also checking a different recipient.
 
 ## Toolchain and reproduction
 
 Required native toolchain unavailable or not configured, unavailable version / not verified. Test environment: **Windows x64**.
 
-Requires a CFML engine with syntax script component/function. The CFC file defines a public method with string and default argument; check.cfm uses new Greeting and launches an exception for unexpected results.
+Requires a CFML engine with script component/function syntax. The CFC file defines a public method with a string and default argument; check.cfm uses new Greeting and throws an exception for unexpected results.
 
 Command/procedure from the example directory, except the build directory explicitly indicated:
 
@@ -33,13 +33,13 @@ Command/procedure from the example directory, except the build directory explici
 Local Lucee/Adobe ColdFusion server: serve check.cfm with Greeting.cfc in the same directory; curl http://localhost:<port>/check.cfm
 ```
 
-Expected result: Component loaded; hello() returns Hello, World!; hello( "Reader" ) returns Hello, Reader!; HTTP answer with greeting.
+Expected result: Component loaded; hello() returns Hello, World!; hello("Reader") returns Hello, Reader!; HTTP response with the greeting.
 
 ## Status and evidence
 
 Artifact **created**; syntax verification **pending**; behavioral verification **pending**.
 
-The canonical CFC entry is separate from the ColdFusion template. The greeting is the actual result of a method, and the check uses a second argument. No invocation of the component is attested as long as the engine is missing.
+The canonical CFC entry is separate from the ColdFusion template. The greeting is the actual result of a method, and the check uses a second argument. No invocation of the component is verified as long as the engine is missing.
 
 Remaining requirements:
 
@@ -47,11 +47,11 @@ Remaining requirements:
 
 Actual log: [native.json](verification/native.json), with commands, exit codes, stdout/stderr,
 toolchain versions and SHA-256 values for the artifacts. The `path_normalization` property documents
-local route replacements. `<corpus>` identifies the relative files included in
+local path replacements. `<corpus>` identifies the related files included in the
 final corpus, which were first verified in the staging directory.
-sources remain those identified by checksums. The only offspring of availability
-instruments do not attest parsing or execution.
-in the work directory and are not included in the corpus.
+The sources remain those identified by checksums. Availability checks of the
+tools alone do not attest parsing or execution.
+Dependencies and products stay in the work directory and are not included in the corpus.
 
 ## Primary sources
 

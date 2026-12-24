@@ -2,7 +2,7 @@
 
 Canonical entry `BASIC`, type `programming`, language_id `28923963`.
 
-Print Hello, World! in a BASIC program by choosing the Yabasic dialect.
+Print Hello, World! in a BASIC program choosing the Yabasic dialect.
 
 ## Toolchain and reproduction
 
@@ -20,7 +20,7 @@ Exit 0, stdout exactly Hello, World! followed by newline.
 
 Artifact **created**; syntax **verified**; behavior **verified**.
 
-Yabasic program with 10 line numbers and 20; the original runtime accepts and prints exactly greeting. The explicit numbering makes BASIC sample recognizable according to the upstream .bas. rule The test is about the Yabasic dialect, not all historical BASIC.
+Yabasic program with line numbers 10 and 20; the original runtime accepts them and prints exactly the greeting. The explicit numbering makes the BASIC sample recognizable according to the upstream .bas rule. The test is about the Yabasic dialect, not all historical BASICs.
 
 Current evidence: [recognition.json](verification/recognition.json), with a UTC timestamp, native commands, exit codes, stdout/stderr, toolchain details and SHA-256 values for modified sources and drivers. Earlier evidence is retained as history. Expected Linguist classification is distinct from the statistics actually observed on GitHub. This batch applies no language override.
 

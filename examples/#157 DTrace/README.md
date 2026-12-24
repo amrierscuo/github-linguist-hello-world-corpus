@@ -15,15 +15,15 @@ The canonical entry and order come from the corpus's `reference/languages.yml`. 
 
 ## Goal
 
-Perform a DTrace BEGIN clause that prints Hello, World! and ends immediately.
+Run a DTrace BEGIN clause that prints Hello, World! and ends immediately.
 
-The .d extension here contains the D language of DTrace, distinct from the D-general language. The only probe is:: BEGIN is performed at startup; no events or data are collected from other processes.
+The .d extension here contains the D language of DTrace, distinct from the D general-purpose language. The only probe is BEGIN, which fires at startup; no events or data are collected from other processes.
 
 ## Toolchain and reproduction
 
 Original DTrace on a supported system; actual version to be recorded
 
-Commands in the example folder with the toolchain available in PATH. Use a temporary copy: databases, objects, audio and other test outputs do not belong to the corpus.
+Commands in the example folder with the toolchain available in PATH. Use a temporary copy: databases, objects, audio and other test outputs do not belong in the corpus.
 
 ```text
 dtrace -e -s hello.d
@@ -35,13 +35,13 @@ dtrace -s hello.d
 
 ## Expected result and status
 
-stdout Hello, World! followed by newline; exit( 0) closes the DTrace program.
+stdout Hello, World! followed by a newline; exit(0) closes the DTrace program.
 
 Artifact created: yes. syntax verified: no. behavior verified: no.
 
-The source is documented; native parser/compiler/runtime has not been performed for this item.
+The source is documented; no native parser/compiler/runtime has been run for this item.
 
-Commitments: Runtime DTrace and kernel support not prepared in this environment; compilation and BEGIN probe remain pending.
+Blockers: DTrace runtime and kernel support are not set up in this environment; compilation and the BEGIN probe remain pending.
 
 ## Primary sources
 

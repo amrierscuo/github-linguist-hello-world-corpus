@@ -4,7 +4,7 @@ Canonical entry and order from reference/languages.yml. The source and fixtures 
 
 ## Goal
 
-Analyze POD and render greeting Hello, World! as documentation.
+Parse POD and render the greeting Hello, World! as documentation.
 
 hello.pod contains POD directives and an original paragraph. The driver uses the original parser/render of the Perl library.
 
@@ -20,7 +20,7 @@ perl render.pl
 
 ## Expected result and status
 
-Text rendered contains Hello, World!.
+The rendered text contains Hello, World!.
 
 Artifact created: yes. syntax verified: yes. behavior verified: yes.
 

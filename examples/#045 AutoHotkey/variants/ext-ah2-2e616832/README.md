@@ -1,6 +1,6 @@
 # 0045 AutoHotkey: variant `.ah2`
 
-Role: Script AutoHotkey v2 with #Requires explicit; suffix .ah2 of the source.
+Role: AutoHotkey v2 script with explicit #Requires; .ah2 source suffix.
 
 Variant type: **alias**. Byte-identical copy of examples/#045 AutoHotkey/hello.ahk
 
@@ -8,8 +8,8 @@ Byte-identical copy of the stated model: byte equality is not equivalent to a ne
 
 ## Verification command or procedure
 
-From the directory of the variant, except for explicit references to the model. `<output>`
-indicates an external temporary directory; dependencies and compiled products do not
+From the variant directory, except for explicit references to the model. `<output>`
+indicates an external temporary directory; dependencies and compiled products are not
 part of the deliverable.
 
 ```text

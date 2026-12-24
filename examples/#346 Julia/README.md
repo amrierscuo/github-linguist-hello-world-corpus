@@ -2,7 +2,7 @@
 
 Canonical entry `Julia`, type `programming`, language_id `184`.
 
-Perform a Julia source that concatenates greeting through the topics of println.
+Run a Julia source that concatenates the greeting through the println arguments.
 
 ## Toolchain and reproduction
 
@@ -10,7 +10,7 @@ Official Julia native runtime, julia version 1.13.1. Test environment: **Windows
 
 Official portable Julia 1.13.1 Windows x64. The archive is verified against the SHA-256 from the official versions.json. JULIA_DEPOT_PATH is isolated in the working directory.
 
-Command/procedure from the directory of the example, unless explicit indications:
+Command/procedure from the directory of the example, unless explicitly indicated otherwise:
 
 ```text
 julia --startup-file=no --history-file=no hello.jl

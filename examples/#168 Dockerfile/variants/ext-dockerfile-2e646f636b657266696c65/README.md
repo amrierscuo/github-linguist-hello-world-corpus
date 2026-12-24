@@ -1,6 +1,6 @@
 # 0168 Dockerfile: variant `.dockerfile`
 
-Role: Build file in the Dockerfile language; suffix does not indicate YAML/Quadlet .container.
+Role: Build file in the Dockerfile language; the suffix does not indicate YAML/Quadlet .container.
 
 Variant type: **alias**. Byte-identical copy of examples/#168 Dockerfile/Dockerfile
 
@@ -8,15 +8,15 @@ Byte-identical copy of the stated model: byte equality is not equivalent to a ne
 
 ## Verification command or procedure
 
-From the directory of the variant, except for explicit references to the model. `<output>`
-indicates an external temporary directory; dependencies and compiled products do not
+From the variant directory, except for explicit references to the model. `<output>`
+indicates an external temporary directory; dependencies and compiled products are not
 part of the deliverable.
 
 ```text
 docker build -f hello.dockerfile -t corpus-greeting <contesto-temporaneo>; docker run --rm corpus-greeting
 ```
 
-Expected result: Parser: FROM alpine: 3.22.2 and CMD exec-form correct; runtime predicted stdout Hello, World! more newline, exit 0.
+Expected result: Parser: FROM alpine:3.22.2 and exec-form CMD correct; expected runtime stdout Hello, World! plus newline, exit 0.
 
 ## Status
 

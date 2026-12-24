@@ -6,13 +6,13 @@ Origin: copy of the original `examples/#644 SWIG/hello.i` file.
 
 Main artifact: `hello.swig`.
 
-Control provided, from the folder of the variant:
+Planned check, from the variant folder:
 
 ```text
 swig -python -outdir work -o work/hello_wrap.c hello.swig
 ```
 
-Expected result: Hello, World!.
+Expected result: Hello, World!
 
 Status: created; syntax and behavior not verified.
 

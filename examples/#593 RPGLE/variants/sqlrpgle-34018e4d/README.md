@@ -2,17 +2,17 @@
 
 Free-form RPG with embedded SQL; requires the IBM i SQL precompiler.
 
-Provenience: original example written for the role of this suffix.
+Origin: original example written for the role of this suffix.
 
 Main artifact: `hello.sqlrpgle`.
 
-Control provided, from the folder of the variant:
+Planned check, from the variant folder:
 
 ```text
 IBM i CRTSQLRPGI OBJ(TESTLIB/HELLO) SRCSTMF(hello.sqlrpgle); CALL TESTLIB/HELLO
 ```
 
-Expected result: Hello, World! display.
+Expected result: display Hello, World!
 
 Status: created; syntax and behavior not verified.
 

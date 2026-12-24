@@ -1,10 +1,10 @@
 # #281 HTML+ECR
 
-Voice and canonical order of the `reference/languages.yml` of the corpus.Sources and fixtures are original.
+Entry and canonical order of the corpus's `reference/languages.yml`. Sources and fixtures are original.
 
 ## Goal
 
-Render a HTML + ECR template with World audience and produce the Hello, World! paragraph.
+Render an HTML+ECR template with audience World and produce the paragraph Hello, World!.
 
 ECR.render incorporates the template into the Crystal program during compilation. audience is a value of the Crystal context interpolated in the HTML.
 

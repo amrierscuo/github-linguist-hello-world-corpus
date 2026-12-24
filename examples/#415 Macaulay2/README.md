@@ -27,7 +27,7 @@ Expected result: stdout Hello, World! and LF.
 
 The print form does not require you to build rings or install additional packages.
 
-Initial state: created; syntax and behavioral verification pending. Toolchain not yet performed: syntax and behavior remain pending.
+Initial state: created; syntax and behavioral verification pending. Toolchain not yet run: syntax and behavior remain pending.
 
 Sources:
 

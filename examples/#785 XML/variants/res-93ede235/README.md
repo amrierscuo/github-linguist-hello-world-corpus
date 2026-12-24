@@ -2,17 +2,17 @@
 
 IEC61499 ResourceType XML fixture with empty network; no PLC execution declared.
 
-Provenience: original example written for the role of this suffix.
+Origin: original example written for the role of this suffix.
 
 Main artifact: `hello.res`.
 
-Control provided, from the folder of the variant:
+Planned check, from the variant folder:
 
 ```text
 XML parsing only; IEC61499 library schema/host pending
 ```
 
-Expected result: well-formed XML that preserves the greeting; application schema and import have not been verified.
+Expected result: well-formed XML that preserves the greeting; schema/application import not verified
 
 Status: created; syntax and behavior not verified.
 

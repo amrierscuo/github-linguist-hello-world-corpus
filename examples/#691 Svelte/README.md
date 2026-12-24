@@ -2,21 +2,21 @@
 
 Canonical entry `Svelte`, type `markup`, language_id `928734530`.
 
-Fill and render a Svelte5 component with name parameter.
+Compile and render a Svelte5 component with a name parameter.
 
 ## Toolchain and reproduction
 
-Official svelte compiler/parser and server renderr, 5.57.2. Test environment: **Windows x64, Ubuntu 24.04 WSL2 for Linux tools**.
+Official svelte compiler/parser and server renderer, 5.57.2. Test environment: **Windows x64, Ubuntu 24.04 WSL2 for Linux tools**.
 
-Compiler and server maker original Svelte, precise version in the log.
+Original Svelte compiler and server renderer, precise version in the log.
 
-Command/procedure from the directory of the example, unless explicit indications:
+Command/procedure from the directory of the example, unless explicitly indicated otherwise:
 
 ```text
 npm install --prefix .tools svelte; node verify.cjs .tools build
 ```
 
-Expected result: Hello, World! in the conformed result, according to the framework described.
+Expected result: Hello, World! in the conforming result, according to the described scope.
 
 ## Status and evidence
 

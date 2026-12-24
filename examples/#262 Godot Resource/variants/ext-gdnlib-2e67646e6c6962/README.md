@@ -1,22 +1,22 @@
 # 0262 Godot Resource: variant `.gdnlib`
 
-Role: Godot 3 GDNative ConfigFile descriptor of the native library whose file name contains the greeting; it does not include the gd_resource header of .tres files.
+Role: Godot 3 GDNative ConfigFile descriptor of the native library whose file name contains the greeting; does not include the gd_resource header of .tres files.
 
 Version type: **adapted**. Starting model: examples/#262 Godot Resource/hello.tscn; adapted/original content for this suffix.
 
-Original variable adapted to the role of the suffix; the existing main files are not modified. No verification is inherited from the model.
+Original variant adapted to the role of the suffix; the existing main files are not modified. No verification is inherited from the model.
 
 ## Verification command or procedure
 
-From the directory of the variant, except for explicit references to the model. `<output>`
-indicates an external temporary directory; dependencies and compiled products do not
+From the variant directory, except for explicit references to the model. `<output>`
+indicates an external temporary directory; dependencies and compiled products are not
 part of the deliverable.
 
 ```text
 Godot 3.5: import the descriptor; read get_current_library_path() and compare the file name Hello, World!. To invoke the class compile a real external GDNative Greeting library. Godot 4 is not the reader of this format.
 ```
 
-Expected result: Importable Descriptor with library path containing Hello, World!; compiled library and Greeting method still to be supplied.
+Expected result: Importable descriptor with library path containing Hello, World!; compiled library and Greeting method still to be provided.
 
 ## Status
 

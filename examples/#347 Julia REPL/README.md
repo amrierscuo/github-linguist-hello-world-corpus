@@ -2,7 +2,7 @@
 
 Canonical entry `Julia REPL`, type `programming`, language_id `220689142`.
 
-Record a real Julia REPL session with prompt, assignment value, greeting and exit printing.
+Record a real Julia REPL session with prompt, assignment value, greeting printout and exit.
 
 ## Toolchain and reproduction
 
@@ -10,13 +10,13 @@ Official Julia native runtime and actual terminal REPL, julia version 1.13.1. Te
 
 Official Julia 1.13.1 and pywinpty already present on Windows. The helper uses a ConPTY terminal with no visible window, TERM=dumb and an isolated depot. repl-input.txt contains the original commands; replay.jl is an auxiliary batch form of the same greeting.
 
-Command/procedure from the directory of the example, unless explicit indications:
+Command/procedure from the directory of the example, unless explicitly indicated otherwise:
 
 ```text
 python verify_repl.py <julia.exe> build; or julia --startup-file=no --history-file=no --color=no --banner=no and type the lines of repl-input.txt
 ```
 
-Expected result: Prompt julia>, "World", Hello, World!, prompt exit(); PASS of the true session.
+Expected result: julia> prompt, value "World", Hello, World!, exit() prompt; PASS of the real session.
 
 ## Status and evidence
 

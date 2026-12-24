@@ -1,12 +1,12 @@
 # #228 GDScript
 
-Voice and canonical order of the `reference/languages.yml` of the corpus.Sources and fixtures are original.
+Entry and canonical order of the corpus's `reference/languages.yml`. Sources and fixtures are original.
 
 ## Goal
 
-Run a SceneTree GDScript that builds and prints Hello, World!, then ends.
+Run a GDScript SceneTree that builds and prints Hello, World!, then terminates.
 
-_initialize is the entry point of SceneTree. The native parser controls the file; the same engine performs the concatenation, print and quit. Headless tests do not require windows or graphical assets.
+_initialize is the entry point of the SceneTree. The native parser checks the file; the same engine performs the concatenation, print and quit. Headless tests do not require windows or graphical assets.
 
 ## Toolchain and reproduction
 

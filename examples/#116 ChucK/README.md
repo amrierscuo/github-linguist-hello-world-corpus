@@ -1,6 +1,6 @@
 # #116 ChucK
 
-Print greetings through the ChucK diagnostic output operator.
+Print the greeting through the ChucK diagnostic output operator.
 
 ## Reproduction
 
@@ -10,13 +10,13 @@ Toolchain: ChucK 1.5.2.1, silent mode. Test environment: Ubuntu 24.04 WSL2 x86_6
 chuck --silent hello.ck
 ```
 
-Expected result: diagnostic output containing `Hello, World!` string, any quotes and string type annotation according to the version.
+Expected result: diagnostic output containing the string `Hello, World!`, possibly with quotes and string type annotation depending on the version.
 
 ## Verification
 
-syntax and behavior verified 2026-10-08T23:32:27.751792+00:00. The variants have separate evidence in the log when consumed.
+syntax and behavior verified 2026-10-08T23:32:27.751792+00:00. The variants have separate evidence in the log when used.
 
-[Native check](verification/finish_native.json) contains versions, real commands, exit code, output and SHA-256. The local routes are replaced by placeholders.
+[Native check](verification/finish_native.json) contains versions, real commands, exit code, output and SHA-256. The local paths are replaced by placeholders.
 
 ## Primary sources
 

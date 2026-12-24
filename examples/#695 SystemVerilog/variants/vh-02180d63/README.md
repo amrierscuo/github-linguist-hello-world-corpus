@@ -2,17 +2,17 @@
 
 SystemVerilog header with macro and guard.
 
-Provenience: original example written for the role of this suffix.
+Origin: original example written for the role of this suffix.
 
 Main artifact: `hello.vh`.
 
-Control provided, from the folder of the variant:
+Planned check, from the variant folder:
 
 ```text
 iverilog -g2012 -I . -o work/hello.vvp main.sv; vvp work/hello.vvp
 ```
 
-Expected result: Hello, World!.
+Expected result: Hello, World!
 
 Status: created; syntax and behavior not verified.
 

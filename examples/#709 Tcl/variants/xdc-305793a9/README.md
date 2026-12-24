@@ -2,17 +2,17 @@
 
 Constraint Tcl for Xilinx XDC timing; requires a design with clk port.
 
-Provenience: original example written for the role of this suffix.
+Origin: original example written for the role of this suffix.
 
 Main artifact: `hello.xdc`.
 
-Control provided, from the folder of the variant:
+Planned check, from the variant folder:
 
 ```text
 native FPGA/STA tool: load RTL main.v and read XDC hello.xdc
 ```
 
-Expected result: clock corpus_greeting with period 10 ns; RTL simulation produces Hello, World!.
+Expected result: clock corpus_greeting with 10 ns period; simulation RTL produces Hello, World!
 
 Status: created; syntax and behavior not verified.
 

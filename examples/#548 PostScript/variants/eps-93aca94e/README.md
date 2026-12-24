@@ -1,12 +1,12 @@
 # 0548: PostScript: `.eps`
 
-Role: Encapsulated PostScript with BoundingBox and greeting design, distinct from print on stdout.
+Role: Encapsulated PostScript with BoundingBox and drawing of the greeting, distinct from print to stdout.
 
-Origin: Original source written for the specific role of the variant, using the mentioned documentation.
+Origin: Original source written for the specific role of the variant, using the cited documentation.
 
 Required toolchain: official Ubuntu Ghostscript10.02.1. The exact toolchain version for this variant was not verified in this batch.
 
-Proposed verification procedure, not performed, by the directory of the variant:
+Proposed verification procedure, not performed, from the variant directory:
 
 ```text
 gs -dSAFER -dBATCH -dNOPAUSE -sDEVICE=pngalpha -sOutputFile=hello.png hello.eps
@@ -18,7 +18,7 @@ Individual status: artifact created `true`, syntax verified `false`, behavior ve
 
 Blockers:
 
-- The variant has not been subject to a new test of the original parser/compiler/runtime; the verifications of the main source are not inherited.
+- The variant has not been tested again with the original parser/compiler/runtime; the verifications of the main source are not inherited.
 
 SHA-256 of variant files:
 

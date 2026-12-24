@@ -2,17 +2,17 @@
 
 Module DTD XML original; not an autonomous XML document.
 
-Provenience: original example written for the role of this suffix.
+Origin: original example written for the role of this suffix.
 
 Main artifact: `hello.mod`.
 
-Control provided, from the folder of the variant:
+Planned check, from the variant folder:
 
 ```text
 lxml.etree: parse greeting.xml with DTD validation
 ```
 
-Expected result: DTD accepted and document contains Hello, World!.
+Expected result: DTD accepted and document contains Hello, World!
 
 Status: created; syntax and behavior not verified.
 

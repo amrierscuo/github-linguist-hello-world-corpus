@@ -1,6 +1,6 @@
 # #419 Marko
 
-Fill Marko and make HTML with input.target equal to World.
+Compile Marko and render HTML with input.target equal to World.
 
 Canonical type `markup`, language_id `932782397`.
 
@@ -12,9 +12,9 @@ From the example directory:
 node verify.cjs
 ```
 
-Expected result: HTML <p> Hello, World! </p> with only possible external whitespace; stdout greeting and LF.
+Expected result: HTML <p>Hello, World!</p> with only optional external whitespace; stdout greeting and LF.
 
-The generated JavaScript is loaded into memory using the Marko real runtime; no compiled files included in the corpus.
+The generated JavaScript is loaded into memory using the real Marko runtime; no compiled files included in the corpus.
 
 Recorded status: syntax verified; behavior verified. Toolchain: Node.js 22.20.0 + Marko 5.39.45 + @marko/compiler 5.42.10 + he 1.2.0. [Log](verification/result.json).
 

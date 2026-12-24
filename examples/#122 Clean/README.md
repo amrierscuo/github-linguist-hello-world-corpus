@@ -2,7 +2,7 @@
 
 Canonical entry `Clean`, type `programming`, `language_id: 60`.
 
-Open the stream console through the world unique Clean, concatenate greeting, write it and close the stream.
+Open the console stream through the unique Clean world, concatenate the greeting, write it and close the stream.
 
 ## Toolchain and reproduction
 
@@ -22,7 +22,7 @@ Expected result: Successful compilation; stdout exactly Hello, World! followed b
 
 Artifact **created**; syntax **verified**; behavior **verified**.
 
-Start passes the *World value to stdio and fclose, respecting the discipline of uniqueness. -nr disables the automatic print of the world final value by the runtime; -nt disables timing.
+Start passes the *World value to stdio and fclose, respecting the uniqueness discipline. -nr disables the runtime's automatic printing of the final world value; -nt disables timing.
 
 Remaining requirements:
 
@@ -30,11 +30,11 @@ No residual requirement for the stated scope.
 
 Actual log: [native.json](verification/native.json), with commands, exit codes, stdout/stderr,
 toolchain versions and SHA-256 values for the artifacts. The `path_normalization` property documents
-local route replacements. `<corpus>` identifies the relative files included in
+local path replacements. `<corpus>` identifies the related files included in the
 final corpus, which were first verified in the staging directory.
-sources remain those identified by checksums. The only offspring of availability
-instruments do not attest parsing or execution.
-in the work directory and are not included in the corpus.
+The sources remain those identified by checksums. Availability checks of the
+tools alone do not attest parsing or execution.
+Dependencies and products stay in the work directory and are not included in the corpus.
 
 ## Primary sources
 

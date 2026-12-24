@@ -2,17 +2,17 @@
 
 The Twisted web server .rpy resource, not a Ren’Py script.
 
-Provenience: original example written for the role of this suffix.
+Origin: original example written for the role of this suffix.
 
 Main artifact: `hello.rpy`.
 
-Control provided, from the folder of the variant:
+Planned check, from the variant folder:
 
 ```text
 twistd web --path .; GET /hello.rpy from localhost
 ```
 
-Expected result: HTTP body Hello, World!.
+Expected result: HTTP body Hello, World!
 
 Status: created; syntax and behavior not verified.
 

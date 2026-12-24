@@ -25,19 +25,19 @@ Required genuine forc compiler/runtime, unavailable / not verified. Test environ
 
 Requires Fuel Sway compiler/forc and a compatible local runner, without sending transactions.
 
-Command/procedure from the directory of the example, unless explicit indications:
+Command/procedure from the directory of the example, unless explicitly indicated otherwise:
 
 ```text
 forc build; forc run --dry-run
 ```
 
-Expected result: Hello, World! in the conformed result, according to the framework described.
+Expected result: Hello, World! in the conforming result, according to the described scope.
 
 ## Status and evidence
 
 Artifact **created**; syntax verification **pending**; behavioral verification **pending**.
 
-Sway indicates the language Fuel, with str[ 13 ]; the program is not a configuration of the window manager of the same name. Toolchain absent.
+Sway here means the Fuel language, with str[ 13 ]; the program is not a configuration of the window manager of the same name. Toolchain absent.
 
 Remaining requirements:
 

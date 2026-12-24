@@ -17,7 +17,7 @@ Canonical entry and order from reference/languages.yml. The source and fixtures 
 
 ## Goal
 
-Describe a terminal recording with echo Hello, World! in the language Tape of VHS.
+Describe a terminal recording with echo Hello, World! in the VHS Tape language.
 
 Tape .tape is the VHS recording language in the canonical entry. The original parser validates the file without starting a recording.
 
@@ -33,13 +33,13 @@ vhs validate hello.tape; vhs hello.tape
 
 ## Expected result and status
 
-valid tape; waiting recording shows the command and Hello, World!.
+valid tape; the expected recording shows the command and Hello, World!.
 
 Artifact created: yes. syntax verified: yes. behavior verified: no.
 
 The verification/toolchain.json log records SHA-256 of the sources, provenance and versions, actual commands, exit/stdout/stderr and test scope.
 
-Commitments: Recording/checking of the video not executed; requires ttyd, ffmpeg and compatible browser.
+Blockers: Recording/checking of the video not executed; requires ttyd, ffmpeg and a compatible browser.
 
 ## Primary sources
 

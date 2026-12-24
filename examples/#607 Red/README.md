@@ -15,21 +15,21 @@ Run `red-cli-066 then do %hello.red and quit 0`.
 
 Canonical entry `Red`, type `programming`, language_id `320`.
 
-Run a Red program with compote string and print.
+Run a Red program with a composed string and print.
 
 ## Toolchain and reproduction
 
 Required genuine red compiler/runtime, unavailable / not verified. Test environment: **Windows x64, Ubuntu 24.04 WSL2 for Linux tools**.
 
-Requires official Red distribution with console/runtime compatible.
+Requires the official Red distribution with a compatible console/runtime.
 
-Command/procedure from the directory of the example, unless explicit indications:
+Command/procedure from the directory of the example, unless explicitly indicated otherwise:
 
 ```text
 red hello.red
 ```
 
-Expected result: Hello, World! in output or compliant data, according to the scope described.
+Expected result: Hello, World! in the output or in the conforming data, according to the described scope.
 
 ## Status and evidence
 

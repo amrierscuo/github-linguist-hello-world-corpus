@@ -19,7 +19,7 @@ Run `inspect_shader hello.shader; glslangValidator -D -V -S frag -e frag bound.f
 <details>
 <summary>Earlier instructions and evidence</summary>
 
-Load a ShaderLab shader with greeting property in the material inspector.
+Load a ShaderLab shader with a greeting property in the material inspector.
 
 ## Toolchain
 
@@ -27,7 +27,7 @@ Unity ShaderLab compiler/editor
 
 ## Procedure
 
-Import hello.shader into a Unity project compatible with shader fixed-function; create a material and control the property.
+Import hello.shader into a Unity project compatible with fixed-function shaders; create a material and check the property.
 
 ## Expected result
 

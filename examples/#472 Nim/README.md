@@ -4,7 +4,7 @@ Canonical entry and order from reference/languages.yml. The source and fixtures 
 
 ## Goal
 
-Fill in Nim and print Hello, World!.
+Compile Nim and print Hello, World!.
 
 let binds a string, & concatenates and echo performs the IO. The original compiler runs parsing/typecheck and produces the C program compiled by GCC; binary and cache stay in work.
 

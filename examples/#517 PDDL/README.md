@@ -12,9 +12,9 @@ From the example directory:
 python verify.py
 ```
 
-Expected result: plan of a hello-world greet action reaches the goal.
+Expected result: a plan of one greet hello-world action reaches the goal.
 
-PDDL does not print strings: the semantic goal is the valid plan. The adaptor prints the greeting only after comparing the planner.
+PDDL does not print strings: the semantic goal is the valid plan. The adapter prints the greeting only after comparing the planner's plan.
 
 Recorded status: syntax verified; behavior verified. Toolchain: Python 3.13.9 + pyperplan 2.1. [Log](verification/result.json).
 

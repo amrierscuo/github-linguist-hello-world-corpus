@@ -11,7 +11,7 @@ Run `UDK.com make -unattended -nopause && UDK.com server "ExampleMap?game=Corpus
 <details>
 <summary>Earlier instructions and evidence</summary>
 
-Fill out an Actor UnrealScript and register your greeting at the start.
+Compile an UnrealScript Actor and log its greeting at startup.
 
 ## Toolchain
 
@@ -27,12 +27,12 @@ Hello, World!
 
 ## Status
 
-Syntax and behavioral verification pending.
+Syntax and behavior verification pending.
 
 
 
 Remaining requirements:
-- UDK/compiler UnrealScript and runtime map not available.
+- UDK/UnrealScript compiler and runtime map not available.
 
 ## Primary sources
 

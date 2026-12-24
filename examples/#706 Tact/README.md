@@ -2,7 +2,7 @@
 
 Canonical entry and order from `reference/languages.yml`.
 
-Fill out the original source and return `Hello, World!` by using the bytecode in a local virtual machine.
+Compile the original source and return `Hello, World!` by running the bytecode in a local virtual machine.
 
 ## Toolchain and reproduction
 
@@ -13,7 +13,7 @@ npm install --no-audit --no-fund --save-exact @tact-lang/compiler@1.6.13 @ton/sa
 node verify.cjs
 ```
 
-The checker compiles Tact in a local temporary folder. Use the StateInit of the TypeScript wrapper produced by the compiler, performs the getter greeting in the TVM and controls both the stack and the official wrapper result.
+The checker compiles Tact in a local temporary folder. It uses the StateInit of the TypeScript wrapper produced by the compiler, performs the getter greeting in the TVM and checks both the stack and the official wrapper result.
 
 Verification only uses a local VM and does not require accounts, funds or connection to a blockchain.
 

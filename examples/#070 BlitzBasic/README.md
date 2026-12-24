@@ -17,11 +17,11 @@ Canonical entry from the corpus's `reference/languages.yml`. The reference and i
 
 Run Print in BlitzBasic and display Hello, World!.
 
-The .bb extension is shared with BitBake, but this file uses the syntax BASIC of Blitz3D. The source does not require graphics, media or external resources.
+The .bb extension is shared with BitBake, but this file uses Blitz3D's BASIC syntax. The source does not require graphics, media or external resources.
 
 ## Toolchain and reproduction
 
-Blitz3D/BlitzBasic official for Windows; actual version to record
+Official Blitz3D/BlitzBasic for Windows; actual version to be recorded
 
 Command from the example folder, with the toolchain indicated available in the PATH. Run the build in a temporary copy to keep the generated files out of the corpus.
 
@@ -35,13 +35,13 @@ Run the program from the same IDE operation.
 
 ## Expected result and status
 
-The output window shows Hello, World!; finished program with End.
+The output window shows Hello, World!; the program finishes with End.
 
 Artifact created: yes. syntax verified: no. behavior verified: no.
 
-The source is documented; no native parser or runtime has been performed for this item.
+The source is documented; no native parser or runtime has been run for this item.
 
-Commitments: Compilatore/IDE Blitz3D unavailable; build and visual output remain to be verified in the original software.
+Blockers: Blitz3D compiler/IDE unavailable; build and visual output remain to be verified in the original software.
 
 ## Primary sources
 

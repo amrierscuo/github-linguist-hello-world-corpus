@@ -15,10 +15,10 @@ npm --prefix .tools install --no-audit --no-fund --save-exact adblockpluscore@0.
 node verify.cjs .tools/node_modules hello.txt
 ```
 
-The first command prepares a local dependence; `verify.cjs` imports the parser and
-the engine matcher. It does not replace the grammar with a parser of the corpus.
-Expected result: five correct decisions, blocked banner image, image
-allowed greeting, scripts and requests outside path/domain without correspondence —
+The first command prepares a local dependency; `verify.cjs` imports the parser and
+the matching engine. It does not replace the grammar with a parser of the corpus.
+Expected result: five correct decisions, banner image blocked, greeting image
+allowed, scripts and requests outside path/domain with no match —
 and `PASS: 2 active filters; 5 engine decisions; invalid-option rejected`.
 
 ## Status and evidence
@@ -30,7 +30,7 @@ The test is about the local matcher; it does not charge a site or install an ext
 No residual requirement for declared verification.
 
 Log: [adblockpluscore.json](verification/adblockpluscore.json), with commands, output,
-versions and SHA-256 of artifacts.
+versions and SHA-256 of artifacts. Paths are
 normalized according to `path_normalization`; sources and results remain unchanged.
 
 ## Official sources

@@ -21,9 +21,9 @@ Build a module in the original Move language and test the function that returns 
 
 Required genuine toolchain not available/configured, unavailable / not verified. Test environment: **Windows x64, Ubuntu 24.04 WSL2 for Linux tools**.
 
-Requires compiler/test runner move-language/move and the MoveStdlib indicated in Move.toml, with compatible version.
+Requires the move-language/move compiler/test runner and the MoveStdlib indicated in Move.toml, with a compatible version.
 
-Command/procedure from the directory of the example, unless explicit indications:
+Command/procedure from the directory of the example, unless explicitly indicated otherwise:
 
 ```text
 move build; move test
@@ -35,7 +35,7 @@ Expected result: Hello, World!
 
 Artifact **created**; syntax verification **pending**; behavioral verification **pending**.
 
-Module and original tests; toolchain Move unavailable. No account or blockchain deployment is required.
+Original module and tests; Move toolchain unavailable. No account or blockchain deployment is required.
 
 Remaining requirements:
 

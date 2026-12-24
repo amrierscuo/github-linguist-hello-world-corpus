@@ -16,11 +16,11 @@ The original R Markdown chunk executed with knitr; Pandoc rendered HTML containi
 <details>
 <summary>Original instructions and earlier status</summary>
 
-Run a chunk R Markdown and make greetings in HTML.
+Run an R Markdown chunk and render the greeting to HTML.
 
 Canonical type `prose`, language_id `313`.
 
-Arranged toolchain: R, rmarkdown, knitr and Pandoc.
+Expected toolchain: R, rmarkdown, knitr and Pandoc.
 
 From the example directory:
 
@@ -28,11 +28,11 @@ From the example directory:
 Rscript -e "rmarkdown::render('hello.rmd')"
 ```
 
-Expected result: HTML document with greeting produced by chunk R.
+Expected result: HTML document with greeting produced by the R chunk.
 
-A Markdown parser alone does not prove the performance of the chunk.
+A Markdown parser alone does not prove the execution of the chunk.
 
-Initial state: created; syntax and behavioral verification pending. Toolchain not yet performed: syntax and behavior remain pending.
+Initial state: created; syntax and behavioral verification pending. Toolchain not yet run: syntax and behavior remain pending.
 
 Sources:
 

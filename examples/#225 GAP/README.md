@@ -1,12 +1,12 @@
 # #225 GAP
 
-Voice and canonical order of the `reference/languages.yml` of the corpus.Sources and fixtures are original.
+Entry and canonical order of the corpus's `reference/languages.yml`. Sources and fixtures are original.
 
 ## Goal
 
-Evaluate a GAP expression, print it and finish successfully.
+Evaluate a GAP expression, print it and terminate successfully.
 
-Concatenation builds greeting, Print produces greeting and QUIT_GAP (0) concludes the process. The verification executes the authentic GAP track with the isolated basic library and without optional package.
+Concatenation builds greeting, Print produces the greeting and QUIT_GAP(0) ends the process. The check runs the authentic GAP binary with the isolated base library and without optional packages.
 
 ## Toolchain and reproduction
 

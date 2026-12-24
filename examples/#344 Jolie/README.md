@@ -15,27 +15,27 @@ Run `jolie -i <stdlib> -l <extension directories> hello.ol`.
 
 Canonical entry `Jolie`, type `programming`, language_id `998078858`.
 
-Call the Console Jolie library to print the greeting from the main block.
+Call the Jolie Console library to print the greeting from the main block.
 
 ## Toolchain and reproduction
 
 Required genuine toolchain not available/configured, unavailable / not verified. Test environment: **Windows x64, Ubuntu 24.04 WSL2 for Linux tools**.
 
-It requires the Jolie and console.iol interpreter of the same distribution, with JVM compatible. The program invokes println@Console according to the library protocol.
+It requires the Jolie interpreter and console.iol of the same distribution, with a compatible JVM. The program invokes println@Console according to the library protocol.
 
-Command/procedure from the directory of the example, unless explicit indications:
+Command/procedure from the directory of the example, unless explicitly indicated otherwise:
 
 ```text
 jolie hello.ol
 ```
 
-Expected result: Jolie accepts and executes the program; Hello, World!.
+Expected result: Jolie accepts and runs the program; Hello, World!.
 
 ## Status and evidence
 
 Artifact **created**; syntax verification **pending**; behavioral verification **pending**.
 
-The interpreter and the library are not configured; it does not deduce validity from the similarity with other languages.
+The interpreter and the library are not configured; validity is not inferred from the similarity with other languages.
 
 Remaining requirements:
 

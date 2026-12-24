@@ -15,7 +15,7 @@ Canonical entry from the corpus's `reference/languages.yml`. The reference and i
 
 ## Goal
 
-Fill out a BlitzMax console application with BRL.StandardIO and print Hello, World!.
+Compile a BlitzMax console application with BRL.StandardIO and print Hello, World!.
 
 SuperStrict enables strict checking. Framework BRL.StandardIO provides console output. No graphics dependencies are required.
 
@@ -39,7 +39,7 @@ stdout Hello, World! followed by newline; exit 0.
 
 Artifact created: yes. syntax verified: no. behavior verified: no.
 
-The source is documented; no native parser or runtime has been performed for this item.
+The source is documented; no native parser or runtime has been run for this item.
 
 Blockers: BlitzMax NG/bmk unavailable; compilation and execution remain to be verified.
 

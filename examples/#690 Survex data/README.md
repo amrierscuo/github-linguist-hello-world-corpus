@@ -2,21 +2,21 @@
 
 Canonical entry `Survex data`, type `data`, language_id `24470517`.
 
-Process an original Survex measurement and read titles and stations from its 3d. model
+Process an original Survex measurement and read title and stations from its 3d model.
 
 ## Toolchain and reproduction
 
 Official Survex Cavern survey processor and dump3d reader, <workspace>/ work/tools_681_700/linux/usr/bin/cavern - Survex 1.4.4. Test environment: **Windows x64, Ubuntu 24.04 WSL2 for Linux tools**.
 
-Survex 1.4.4 authentic and PROJ9.4 local. PRoot5.1.0 map only in the view of the process the message files extracted under / usr/share/survex, without installation or global writing.
+Authentic Survex 1.4.4 and local PROJ9.4. PRoot5.1.0 maps, only in the view of the process, the message files extracted under /usr/share/survex, without installation or global writing.
 
-Command/procedure from the directory of the example, unless explicit indications:
+Command/procedure from the directory of the example, unless explicitly indicated otherwise:
 
 ```text
 cavern -o build/hello.3d hello.svx; dump3d build/hello.3d
 ```
 
-Expected result: Hello, World! in the conformed result, according to the framework described.
+Expected result: Hello, World! in the conforming result, according to the described scope.
 
 ## Status and evidence
 

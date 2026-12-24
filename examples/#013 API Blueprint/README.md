@@ -1,21 +1,21 @@
 # #013 API Blueprint
 
-`hello.apib` describes a `GET /hello` resource with HTTP 200 response, type
-`text/plain` and `Hello, World!` body followed by a return to the head.
-of contract API; does not start a HTTP server.
+`hello.apib` describes a `GET /hello` resource with an HTTP 200 response, type
+`text/plain` and body `Hello, World!` followed by a line break.
+It is an API contract; it does not start an HTTP server.
 
 ## Toolchain and command
 
-It serves Node.js and the official parser Drafter.js 3.2.0, the JavaScript version
-compiled by the parser C++ of API Blueprint. You can install it locally:
+It requires Node.js and the official parser Drafter.js 3.2.0, the JavaScript version
+compiled from the C++ parser of API Blueprint. You can install it locally:
 
 ```powershell
 npm install --prefix .tools --ignore-scripts --no-audit --no-fund drafter.js@3.2.0
 node verify.cjs .tools/node_modules/drafter.js
 ```
 
-`verify.cjs` asks first to Drafter to validate the document without diagnostics,
-then verify in its AST method, path, state, type and body of the answer.
+`verify.cjs` first asks Drafter to validate the document without diagnostics,
+then verifies in its AST the method, path, status, type and body of the response.
 It does not implement a parser of the format.
 
 ## Verification performed
@@ -28,8 +28,8 @@ Drafter: valid, no warnings
 AST: GET /hello -> 200 text/plain; body = Hello, World! + LF
 ```
 
-Control does not prove a server's behavior: this example does not
-contains one. Parser files are in a workbook external to the corpus;
+This check does not prove the behavior of a server: this example does not
+contain one. Parser files are in a working directory external to the corpus;
 origin, SHA-256 and executed command are recorded in `verification.log`.
 
 ## Primary sources

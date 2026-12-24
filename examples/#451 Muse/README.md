@@ -2,7 +2,7 @@
 
 ## Verified on November 18, 2026
 
-The original Emacs Muse publishing engine rendered the unchanged document to HTML with the greeting inside a paragraph.
+Publish an original Emacs Muse document to HTML with the greeting in the body.
 
 Run `emacs --batch -Q -L <muse-library> --eval (progn (require (quote muse-html)) (muse-publish-file "hello.muse" "html" "out"))`.
 
@@ -15,15 +15,15 @@ Run `emacs --batch -Q -L <muse-library> --eval (progn (require (quote muse-html)
 
 Canonical entry `Muse`, type `prose`, language_id `474864066`.
 
-Publish an original Emacs Muse document in HTML with greeting in the body.
+Publish an original Emacs Muse document to HTML with the greeting in the body.
 
 ## Toolchain and reproduction
 
 Required genuine toolchain not available/configured, unavailable / not verified. Test environment: **Windows x64, Ubuntu 24.04 WSL2 for Linux tools**.
 
-Requires Emacs Muse and muse-html/muse-publish. libraries The documented procedure publishes in the current directory.
+Requires the Emacs Muse and muse-html/muse-publish libraries. The documented procedure publishes in the current directory.
 
-Command/procedure from the directory of the example, unless explicit indications:
+Command/procedure from the directory of the example, unless explicitly indicated otherwise:
 
 ```text
 Open hello.muse in Emacs with Muse active; M-x muse-project-publish-this-file; select the html style.
@@ -35,7 +35,7 @@ Expected result: Hello, World!
 
 Artifact **created**; syntax verification **pending**; behavioral verification **pending**.
 
-Motor Emacs Muse absent; title and paragraph are original Muse source.
+Emacs Muse engine absent; title and paragraph are original Muse source.
 
 Remaining requirements:
 

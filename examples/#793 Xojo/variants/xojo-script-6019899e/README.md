@@ -2,17 +2,17 @@
 
 Automation script Xojo IDE, distinguished by the #tag module exported.
 
-Provenience: original example written for the role of this suffix.
+Origin: original example written for the role of this suffix.
 
 Main artifact: `hello.xojo_script`.
 
-Control provided, from the folder of the variant:
+Planned check, from the variant folder:
 
 ```text
 Xojo IDE: execute hello.xojo_script in Script menu
 ```
 
-Expected result: IDE Hello, World! output.
+Expected result: output IDE Hello, World!
 
 Status: created; syntax and behavior not verified.
 

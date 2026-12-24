@@ -2,17 +2,17 @@
 
 ISO Schematron with assertion on the original document.
 
-Provenience: original example written for the role of this suffix.
+Origin: original example written for the role of this suffix.
 
 Main artifact: `hello.sch`.
 
-Control provided, from the folder of the variant:
+Planned check, from the variant folder:
 
 ```text
 lxml.isoschematron.Schematron: validate greeting.xml
 ```
 
-Expected result: accepted scheme and valid assertion.
+Expected result: schema accepted and assertion valid
 
 Status: created; syntax and behavior not verified.
 

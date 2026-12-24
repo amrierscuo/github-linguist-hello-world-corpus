@@ -1,6 +1,6 @@
 # #724 Tor Config
 
-Validate a minimal torrc with disabled network.
+Validate a minimal torrc with networking disabled.
 
 ## Toolchain
 
@@ -21,10 +21,10 @@ Configuration was valid; no listener/network started.
 
 syntax and behavior verified.
 
-The goal of configuration is a valid parsing of the SocksPort/DisableNetwork directives; the greeting is a documentary comment, without starting Tor.
+The configuration goal is valid parsing of the SocksPort/DisableNetwork directives; the greeting is a documentary comment, without starting Tor.
 
 Real check 2026-10-08T13:30:09.923658+00:00: [log](verification/result.json).
-The log includes SHA-256 of sources/checker, versions, commands, exit codes, stdout/stderr and verification field.
+The log includes SHA-256 of sources/checker, versions, commands, exit codes, stdout/stderr and the scope of the check.
 
 ## Primary sources
 

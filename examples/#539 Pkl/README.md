@@ -2,27 +2,27 @@
 
 Canonical entry `Pkl`, type `programming`, language_id `288822799`.
 
-Evaluate a Pkl configuration with interpolation string and serialize it in JSON.
+Evaluate a Pkl configuration with string interpolation and serialize it to JSON.
 
 ## Toolchain and reproduction
 
-Official Pkl Javascriptor, Pkl 0.32.1 (Windows 10.0, Java 21.0.12.1 ). Test environment: **Windows x64, Ubuntu 24.04 WSL2 for Linux tools**.
+Official Pkl Java evaluator, Pkl 0.32.1 (Windows 10.0, Java 21.0.12.1 ). Test environment: **Windows x64, Ubuntu 24.04 WSL2 for Linux tools**.
 
-Pkl Java CLI 0.32.1 official, checksum corresponding to the jpkl axis of the Apple release.
+Official Pkl Java CLI 0.32.1, checksum corresponding to the jpkl asset of the Apple release.
 
-Command/procedure from the directory of the example, unless explicit indications:
+Command/procedure from the directory of the example, unless explicitly indicated otherwise:
 
 ```text
 java -jar /path/to/pkl-0.32.1.jar eval --format json hello.pkl
 ```
 
-Expected result: The conformed result contains Hello, World!, according to the framework described.
+Expected result: The conforming result contains Hello, World!, according to the described scope.
 
 ## Status and evidence
 
 Artifact **created**; syntax **verified**; behavior **verified**.
 
-The real evaluator reads Pkl and produces name/message with exact values. The Pickle format of the 0534 voice is distinct even if the extension coincides.
+The real evaluator reads Pkl and produces name/message with exact values. The Pickle format of the 0534 entry is distinct even though the extension is the same.
 
 Remaining requirements:
 

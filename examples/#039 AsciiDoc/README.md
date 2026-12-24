@@ -1,6 +1,6 @@
 # #039 AsciiDoc
 
-Convert the AsciiDoc document under the title Greeting and a Hello, World! paragraph into HTML while keeping the text of the paragraph.
+Convert the AsciiDoc document with title Greeting and a paragraph Hello, World! to HTML keeping the paragraph text.
 
 ## File
 
@@ -19,14 +19,14 @@ npm install
 node check.cjs
 ```
 
-`package.json` fixes `@asciidoctor/core` to 4.1.1. The checker uses `await`
-for parsing and conversion, as required by API v4.
+`package.json` pins `@asciidoctor/core` to 4.1.1. The checker uses `await`
+for parsing and conversion, as required by API v4. It checks the structure
 of the document and the HTML result; `MemoryLogger` captures diagnostics.
-The HTML is controlled in memory and is not saved as an additional artifact.
+The HTML is checked in memory and is not saved as an additional artifact.
 
 ## Expected result
 
-Title Greeting, exactly a paragraph Hello, World!, HTML contains <p> Hello, World! </p>, zero diagnostics and exit 0.
+Title Greeting, exactly one paragraph Hello, World!, HTML contains <p> Hello, World! </p>, zero diagnostics and exit 0.
 
 ## State of the test
 
@@ -35,7 +35,7 @@ syntax verified. behavior verified.
 Parsing and HTML conversion actually executed with the v4 asynchronous API. Derived HTML checked in memory; no .build file delivered.
 
 Actual Windows x64 test of 2026-10-08T11:01:56.068379+00:00: [log](verification/result.json).
-The log includes hash SHA-256 of the source, observed versions, commands, exit codes, stdout and stderr.
+The log includes the SHA-256 hash of the source, observed versions, commands, exit codes, stdout and stderr.
 
 ## Primary sources
 

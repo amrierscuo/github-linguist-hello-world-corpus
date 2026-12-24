@@ -2,27 +2,27 @@
 
 Canonical entry `FreeMarker`, type `programming`, language_id `115`.
 
-Upload an Apache FreeMarker template, interpolate name and verify rendering for World and Reader.
+Load an Apache FreeMarker template, interpolate name and verify the rendering for World and Reader.
 
 ## Toolchain and reproduction
 
 Official Apache FreeMarker template parser and engine, 2.3.34. Test environment: **Windows x64**.
 
-Apache FreeMarker 2.3.34 official from Maven Central and JDK 21. Place the JAR in .tools out of deliverable; the Java helper uses the official API Configuration and Templates.
+Official Apache FreeMarker 2.3.34 from Maven Central and JDK 21. Place the JAR in .tools, outside the deliverable; the Java helper uses the official Configuration and Template APIs.
 
-Command/procedure from the directory of the example, unless explicit indications:
+Command/procedure from the directory of the example, unless explicitly indicated otherwise:
 
 ```text
 java --class-path .tools/freemarker-2.3.34.jar FreeMarkerCheck.java .
 ```
 
-Expected result: Hello, World! and PASS of parametric control.
+Expected result: Hello, World! and PASS of the parametric check.
 
 ## Status and evidence
 
 Artifact **created**; syntax **verified**; behavior **verified**.
 
-This .ftl is a FreeMarker template. The comparison controls the exact and newline content for two values, after the true parsing of the engine.
+This .ftl is a FreeMarker template. The comparison checks the exact content and newline for two values, after real parsing by the engine.
 
 Remaining requirements:
 

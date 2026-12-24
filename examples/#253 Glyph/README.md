@@ -16,7 +16,7 @@ The PWI_Glyph package loads; `puts` writes the greeting and a newline.
 
 ## Status
 
-Syntax and behavioral verification pending.
+Syntax and behavior verification pending.
 
 Glyph is the Tcl interface of the Pointwise mesher, as documented by the vendor. `package require PWI_Glyph 2` keeps a generic `tclsh` from being mistaken for the Glyph runtime. No server was contacted and no license was used.
 

@@ -1,6 +1,6 @@
 # #014 APL
 
-`hello.apl`, encoded UTF - 8, assigns the string to the `⎕` output quad
+`hello.apl`, encoded in UTF-8, assigns to the `⎕` output quad the string
 `Hello, World!`. The result is a line on the terminal.
 
 ## Verified on December 18, 2026 with GNU APL 2.0
@@ -10,9 +10,9 @@ GNU APL 2.0 (SVN 3506M), the native Windows build from ftp.gnu.org, ran the unch
 ## Earlier run with dzaima/APL (unofficial, superseded)
 
 The reference run uses the APL interpreter **dzaima/APL**, implemented in Java,
-to commit `5eb0a4205e27afa6122096a25008474eec562dc0`. It is a dialect APL;
+at commit `5eb0a4205e27afa6122096a25008474eec562dc0`. It is an APL dialect;
 the result does not imply complete compatibility with other interpreters.
-They serve Git, JDK and Python for the Verifier.
+It requires Git, JDK and Python for the verifier. In
 PowerShell, from the example folder:
 
 ```powershell
@@ -32,7 +32,7 @@ the build carried out with OpenJDK 21 has succeeded.
 
 ## Result of the earlier dzaima/APL run
 
-syntax and behavior checked on Windows (unofficial reference run, not counted) through the compiled interpreter
+syntax and behavior checked on Windows (unofficial reference run, not counted) through the compiled interpreter.
 The check observed code 0, empty stderr and stdout
 exactly `b'Hello, World!\r\n'` on Windows. The checker accepts only one
 LF or CRLF terminator. `verify.py` starts Java and

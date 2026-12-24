@@ -6,13 +6,13 @@ Origin: copy of the original `examples/#775 Wolfram Language/hello.wl` file.
 
 Main artifact: `hello.wls`.
 
-Control provided, from the folder of the variant:
+Planned check, from the variant folder:
 
 ```text
 wolframscript -file hello.wls
 ```
 
-Expected result: Hello, World! from the output Print and PASS..
+Expected result: Hello, World! from the Print output and PASS.
 
 Status: created; syntax and behavior not verified.
 

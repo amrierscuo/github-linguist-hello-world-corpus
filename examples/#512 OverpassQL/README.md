@@ -11,7 +11,7 @@ Run `osm3s_query --db-dir=<isolated test database> < hello.overpassql`.
 <details>
 <summary>Earlier instructions and evidence</summary>
 
-Produce a derived Overpass element with tag equal to greeting.
+Produce a derived Overpass element with a tag equal to the greeting.
 
 Canonical type `programming`, language_id `689079655`.
 
@@ -23,7 +23,7 @@ From the example directory:
 Run the file with a local Overpass engine or Overpass Turbo.
 ```
 
-Expected result: JSON with derived element greeting and tag message Hello, World!.
+Expected result: JSON with derived element greeting and message tag Hello, World!.
 
 make creates a local element and does not require a geographical query; the engine remains necessary.
 

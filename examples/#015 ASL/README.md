@@ -1,7 +1,7 @@
 # #015 ASL
 
-This entry indicates **ACPI Source Language**. `hello.asl` defines a SSDT table
-with the `HWLD` method, which writes `Hello World` in the Debug object and returns the
+This entry indicates **ACPI Source Language**. `hello.asl` defines an SSDT table
+with the `HWLD` method, which writes `Hello World` to the Debug object and returns the same string.
 The test uses the ACPICA interpreter in user space.
 
 Toolchain verified: ACPICA `iasl` and `acpiexec`, version **20250807**, Windows x64.

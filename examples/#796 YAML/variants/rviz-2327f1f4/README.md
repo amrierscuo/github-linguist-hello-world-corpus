@@ -2,17 +2,17 @@
 
 Original RViz2 configuration without subscription/robot; root view name keeps greeting.
 
-Provenience: original example written for the role of this suffix.
+Origin: original example written for the role of this suffix.
 
 Main artifact: `hello.rviz`.
 
-Control provided, from the folder of the variant:
+Planned check, from the variant folder:
 
 ```text
 rviz2 -d hello.rviz in an isolated local profile
 ```
 
-Expected result: config uploaded; root name Hello, World!.
+Expected result: config loaded; root Name Hello, World!
 
 Status: created; syntax and behavior not verified.
 

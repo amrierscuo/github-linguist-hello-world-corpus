@@ -2,17 +2,17 @@
 
 Configuration Reek YAML; greeting is in companion Ruby analyzed.
 
-Provenience: original example written for the role of this suffix.
+Origin: original example written for the role of this suffix.
 
 Main artifact: `hello.reek`.
 
-Control provided, from the folder of the variant:
+Planned check, from the variant folder:
 
 ```text
 reek --config hello.reek greeting.rb
 ```
 
-Expected result: analysis configured on the original Ruby source.
+Expected result: analysis configured on the original Ruby source
 
 Status: created; syntax and behavior not verified.
 

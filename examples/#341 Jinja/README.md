@@ -2,27 +2,27 @@
 
 Canonical entry `Jinja`, type `markup`, language_id `147`.
 
-Fill out a parametric Jinja template and check the greeting for World, Reader and missing parameter.
+Compile a parametric Jinja template and verify the greeting for World, Reader and a missing parameter.
 
 ## Toolchain and reproduction
 
 Official Jinja compiler/runtime, jinja2 3.1.6. Test environment: **Windows x64, Ubuntu 24.04 WSL2 for Linux tools**.
 
-Jinja 3.1.6 official already present on Python 3.13.9. Environment uses StrictUndefined and keep_trailing_newline=True.
+Official Jinja 3.1.6 already present on Python 3.13.9. Environment uses StrictUndefined and keep_trailing_newline=True.
 
-Command/procedure from the directory of the example, unless explicit indications:
+Command/procedure from the directory of the example, unless explicitly indicated otherwise:
 
 ```text
 python verify.py hello.jinja
 ```
 
-Expected result: Hello, World! and PASS of parametric controls.
+Expected result: Hello, World! and PASS of the parametric checks.
 
 ## Status and evidence
 
 Artifact **created**; syntax **verified**; behavior **verified**.
 
-The real engine compiles the template and makes two exact values. The absence of the parameter must lift UndefinedError. No alternative template engine is used.
+The real engine compiles the template and renders two exact values. The absence of the parameter must raise UndefinedError. No alternative template engine is used.
 
 Remaining requirements:
 

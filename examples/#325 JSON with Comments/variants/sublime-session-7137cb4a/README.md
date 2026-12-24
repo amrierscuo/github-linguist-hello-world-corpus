@@ -1,18 +1,18 @@
 # 0325: JSON with Comments: `.sublime_session`
 
-Role: JSONC data of the canon language; not a serialization of original Sublime state/session.
+Role: JSONC data of the canonical language; not an original Sublime state/session serialization.
 
-Origin: Original source written for the specific role of the variant, using the mentioned documentation.
+Origin: Original source written for the specific role of the variant, using the cited documentation.
 
 Required toolchain: Node.js 22.20.0 + jsonc-parser 3.3.1. The log records the version used for the check. Other application environments remain unverified.
 
-Proposed verification procedure, not performed, by the directory of the variant:
+Proposed verification procedure, not performed, from the variant directory:
 
 ```text
 Original JSONC parser on the file hello.sublime_session
 ```
 
-Expected result: Given greeting Hello, World!; application scheme Sublime not verified.
+Expected result: Data greeting Hello, World!; Sublime application schema not verified.
 
 Individual status: artifact created `true`, syntax verified `true`, behavior verified `false`. Greeting data or configuration alone does not establish execution.
 
@@ -30,7 +30,7 @@ Primary sources:
 - https://github.com/microsoft/node-jsonc-parser
 - https://www.sublimetext.com/docs/projects.html
 
-Additive test actually performed:
+Additional test actually performed:
 
 Microsoft jsonc-parser performed actual JSONC parsing; the VS Code and Sublime application structures were not loaded.
 

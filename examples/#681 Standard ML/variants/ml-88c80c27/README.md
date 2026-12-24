@@ -6,13 +6,13 @@ Origin: copy of the original `examples/#681 Standard ML/hello.sml` file.
 
 Main artifact: `hello.ml`.
 
-Control provided, from the folder of the variant:
+Planned check, from the variant folder:
 
 ```text
 poly --script hello.ml
 ```
 
-Expected result: Hello, World! in the compliant result, according to the framework described..
+Expected result: Hello, World! in the conforming result, according to the described scope.
 
 Status: created; syntax and behavior not verified.
 

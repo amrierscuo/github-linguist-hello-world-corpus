@@ -6,13 +6,13 @@ Origin: copy of the original `examples/#717 Text/hello.txt` file.
 
 Main artifact: `hello.nb`.
 
-Control provided, from the folder of the variant:
+Planned check, from the variant folder:
 
 ```text
 Read hello.nb as UTF-8; assert exact Hello, World! followed by LF
 ```
 
-Expected result: Hello, World! with LF final..
+Expected result: Hello, World! with a final LF.
 
 Status: created; syntax and behavior not verified.
 

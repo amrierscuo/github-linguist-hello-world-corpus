@@ -1,6 +1,6 @@
 # #247 Git Commit
 
-Use an original Git commit message with subject Hello, World! and verify it in the commit created.
+Use an original Git commit message with subject Hello, World! and verify it in the created commit.
 
 ## Toolchain
 
@@ -12,13 +12,13 @@ python verify.py 247 /path/to/new-temporary-repo git
 
 ## Expected result
 
-Local comit created; git log returns the subject Hello, World!; cat-file preserves the body of .gitmessage.
+Local commit created; git log returns the subject Hello, World!; cat-file preserves the body of .gitmessage.
 
 ## Status
 
 syntax and behavior verified.
 
-verify.py uses commit -F and --cleanup=verbatim in the temporary repository.Identity and dates are deterministic illustrative fixtures, without personal data. No commit comes created in the corpus.
+verify.py uses commit -F and --cleanup=verbatim in the temporary repository. Identity and dates are deterministic illustrative fixtures, without personal data. No commit is created in the corpus.
 
 Actual verification of 2026-10-08T12:15:30.149179+00:00 on Windows x64: [log](verification/result.json).
 The log keeps the SHA-256 of sources and checker, the actual versions and commands, exit codes, stdout/stderr and test limits.

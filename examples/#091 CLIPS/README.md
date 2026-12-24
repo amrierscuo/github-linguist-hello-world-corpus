@@ -1,6 +1,6 @@
 # #091 CLIPS
 
-Enter a greeting fact and take exactly a CLIPS rule that prints Hello, World! and withdraws the fact.
+Insert a greeting fact and fire exactly one CLIPS rule that prints Hello, World! and retracts the fact.
 
 ## Toolchain
 
@@ -15,22 +15,22 @@ python -m pip install -r requirements.txt
 python verify.py
 ```
 
-The hello.clp source contains only CLIPS constructs. verify.py loads i
-constructs, adds a stdout router, resets and runs and compares the number
-of rules executed and the text obtained from the engine.
+The hello.clp source contains only CLIPS constructs. verify.py loads the
+constructs, adds a stdout router, resets and runs, and compares the number
+of rules fired and the text obtained from the engine.
 
 ## Expected result
 
-The hello.clp charging engine, reset inserts the fact, run runs a rule; router receives Hello, World! more newline.
+The engine loads hello.clp, reset inserts the fact, run fires one rule; the router receives Hello, World! plus newline.
 
 ## Status
 
 syntax and behavior verified.
 
-verify.py uses API of CLIPS engine and a router to capture its stdout; it does not reimplement the interpreter. Wrapper clipspy and version are recorded in the log.
+verify.py uses the CLIPS engine APIs and a router to capture its stdout; it does not reimplement the interpreter. The clipspy wrapper and version are recorded in the log.
 
 Actual verification of 2026-10-08T11:33:18.759353+00:00 on Windows x64: [log](verification/result.json).
-The log includes hash SHA-256 of the source and the checkers, versions, commands, exit codes, stdout, stderr and test limits.
+The log includes the SHA-256 hashes of the source and the checkers, versions, commands, exit codes, stdout, stderr and test limits.
 
 ## Primary sources
 

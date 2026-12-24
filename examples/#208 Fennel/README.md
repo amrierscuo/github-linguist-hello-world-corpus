@@ -8,21 +8,21 @@ Compile a Fennel program to Lua and concatenate/print the recipient.
 
 Official Fennel compiler/interpreter CLI with Lua 5.4 — Fennel 1.6.0; Lua 5.4.6  Copyright (C) 1994-2023 Lua.org, PUC-Rio. Test environment: **Ubuntu 24.04 WSL2/Linux x86_64**.
 
-Compiler/CLI Fennel official 1.6.0 and Lua 5.4.6. fennel-1.6.0 is the original compiler script, placed in an instrument directory external to the corpus.
+Official Fennel 1.6.0 compiler/CLI and Lua 5.4.6. fennel-1.6.0 is the original compiler script, placed in a tool directory external to the corpus.
 
-Command/procedure from the directory of the example, unless explicit indications:
+Command/procedure from the directory of the example, unless explicitly indicated otherwise:
 
 ```text
 lua5.4 fennel-1.6.0 --compile hello.fnl; lua5.4 fennel-1.6.0 hello.fnl
 ```
 
-Expected result: Successful Compilation; execution exit 0 and exact greeting.
+Expected result: Compilation successful; execution exit 0 and exact greeting.
 
 ## Status and evidence
 
 Artifact **created**; syntax **verified**; behavior **verified**.
 
-The first invocation produces the real Lua compiled; the second one performs the same source with the authentic runtime.
+The first invocation produces the real compiled Lua; the second one runs the same source with the authentic runtime.
 
 Remaining requirements:
 

@@ -11,7 +11,7 @@ Run `xcrun -sdk macosx metal -c hello.metal -o hello.air && xcrun -sdk macosx me
 <details>
 <summary>Earlier instructions and evidence</summary>
 
-Fill in a Metal kernel that writes the 13 bytes of greeting in a buffer.
+Compile a Metal kernel that writes the 13 bytes of the greeting into a buffer.
 
 Canonical type `programming`, language_id `230`.
 
@@ -23,11 +23,11 @@ From the example directory:
 xcrun -sdk macosx metal -c hello.metal -o build/hello.air
 ```
 
-Expected result: compiled kernel; dispatch of 13 thread produces bytes ASCII Hello, World!.
+Expected result: compiled kernel; dispatch of 13 threads produces the ASCII bytes of Hello, World!.
 
 The behavior also requires a Metal host with buffer and dispatch; the compilation alone is not counted as execution.
 
-Initial state: created; syntax and behavioral verification pending. Xcode and runtime Metal not available on Windows.
+Initial state: created; syntax and behavioral verification pending. Xcode and Metal runtime not available on Windows.
 
 Sources:
 

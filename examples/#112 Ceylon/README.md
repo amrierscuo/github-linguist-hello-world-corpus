@@ -11,7 +11,7 @@ Run `ceylon compile --src source default; ceylon run --run hello default`.
 <details>
 <summary>Earlier instructions and evidence</summary>
 
-Fill out and perform a public function Ceylon printing Hello, World!.
+Compile and run a public Ceylon function that prints Hello, World!.
 
 Canonical type: `programming`; `language_id`: `54`.
 
@@ -24,11 +24,11 @@ ceylon compile source/hello.ceylon
 ceylon run --run hello default
 ```
 
-Expected result: stdout `Hello, World!` followed by newline.
+Expected result: stdout `Hello, World!` followed by a newline.
 
 The function is in the default module and the source folder follows the distribution convention. A modern JDK alone does not provide the Ceylon compiler.
 
-Initial state: artifact created, syntax and behavioral verification pending. Specific toolchain not yet performed on this example; syntax and behavior remain to be checked.
+Initial state: artifact created, syntax and behavioral verification pending. Specific toolchain not yet run on this example; syntax and behavior remain to be checked.
 
 Primary sources or original references of the project:
 

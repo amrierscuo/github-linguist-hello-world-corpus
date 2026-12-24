@@ -25,11 +25,11 @@ From the example directory:
 fstar.exe Hello.fst
 ```
 
-Expected result: module accepted by typechecker; calling main of the extract module, stdout `Hello, World!\n`.
+Expected result: module accepted by the typechecker; calling main of the extracted module, stdout `Hello, World!\n`.
 
 The documented command verifies the types, but does not run main. OCaml extraction, runtime linking and main call remain a separate test; they are not replaced by a simple search of the string in the file.
 
-Initial state: created; syntax and behavioral verification pending. native toolchain not yet performed: syntax and behavior verifications remain pending.
+Initial state: created; syntax and behavioral verification pending. Native toolchain not yet run: syntax and behavior verifications remain pending.
 
 Sources for the language/format and original implementations:
 

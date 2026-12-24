@@ -11,7 +11,7 @@ Run `Use scenic.syntax.translator.scenarioFromFile("hello.scenic"), generate a s
 <details>
 <summary>Earlier instructions and evidence</summary>
 
-Fill out a Scenic scenario that exposes a parameter of greeting.
+Compile a Scenic scenario that exposes a greeting parameter.
 
 ## Toolchain
 
@@ -27,7 +27,7 @@ Hello, World!
 
 ## Status
 
-Syntax and behavioral verification pending.
+Syntax and behavior verification pending.
 
 The goal is the string parameter of the scenario; no physical simulation is invented.
 

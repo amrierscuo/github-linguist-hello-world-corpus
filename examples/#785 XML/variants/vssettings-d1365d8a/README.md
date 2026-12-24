@@ -2,17 +2,17 @@
 
 Fixtures of XML language for .vssettings suffix associated with Visual Studio settings. The payload is a well-formed original XML; it does NOT represent the proprietary scheme or an exportable from that application.
 
-Provenience: original example written for the role of this suffix.
+Origin: original example written for the role of this suffix.
 
 Main artifact: `hello.vssettings`.
 
-Control provided, from the folder of the variant:
+Planned check, from the variant folder:
 
 ```text
 XML parser: parse hello.vssettings and assert fixture/greeting text; native application schema NOT checked
 ```
 
-Expected result: a readable XML payload with the greeting Hello, World!; application compatibility is not claimed.
+Expected result: readable XML payload and greeting Hello, World!; application compatibility not declared
 
 Status: created; syntax and behavior not verified.
 

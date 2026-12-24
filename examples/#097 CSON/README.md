@@ -1,6 +1,6 @@
 # #097 CSON
 
-Decode the CSON file in an object that contains only greeting= Hello, World!.
+Decode the CSON file into an object that contains only greeting=Hello, World!.
 
 ## Toolchain
 
@@ -15,7 +15,7 @@ npm install
 node check.cjs
 ```
 
-package.json fixes the version of the parser; check.cjs compares the whole
+package.json pins the version of the parser; check.cjs compares the whole
 returned object, including the absence of additional fields.
 
 ## Expected result
@@ -26,10 +26,10 @@ Parser returns exactly {greeting: "Hello, World!"}; exit 0 and greeting on stdou
 
 syntax and behavior verified.
 
-CSON uses CoffeeScript data representation. Checker calls cson-parser and compares the real object; it does not use regex to read values.
+CSON uses the CoffeeScript data representation. The checker calls cson-parser and compares the real object; it does not use regex to read the values.
 
 Actual verification of 2026-10-08T11:33:44.249893+00:00 on Windows x64: [log](verification/result.json).
-The log includes hash SHA-256 of the source and the checkers, versions, commands, exit codes, stdout, stderr and test limits.
+The log includes the SHA-256 hashes of the source and the checkers, versions, commands, exit codes, stdout, stderr and test limits.
 
 ## Primary sources
 

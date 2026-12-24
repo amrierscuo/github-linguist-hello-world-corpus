@@ -2,27 +2,27 @@
 
 Canonical entry `Golo`, type `programming`, language_id `133`.
 
-Fill in and execute a Golo module with main, local binding and concatenation.
+Compile and run a Golo module with main, local binding and concatenation.
 
 ## Toolchain and reproduction
 
 Official Eclipse Golo compiler and JVM runtime, 3.4.0. Test environment: **Windows x64, Ubuntu 24.04 WSL2 for Linux tools**.
 
-Eclipse Golo 3.4.0 portable and JDK 21. The test recalls org.eclipse.golo.cli.Main with the classpath of JAR of the original distribution.
+Eclipse Golo 3.4.0 portable and JDK 21. The test invokes org.eclipse.golo.cli.Main with the classpath of JARs of the original distribution.
 
-Command/procedure from the directory of the example, unless explicit indications:
+Command/procedure from the directory of the example, unless explicitly indicated otherwise:
 
 ```text
 golo check --files hello.golo; golo golo --files hello.golo
 ```
 
-Expected result: Both exit 0 commands; print out the exact greeting.
+Expected result: Both commands exit 0; execution prints the exact greeting.
 
 ## Status and evidence
 
 Artifact **created**; syntax **verified**; behavior **verified**.
 
-Check and fill in the flight are executed by the original Eclipse compiler. The file ends with newline, significant for the syntax Golo.
+Check and on-the-fly compilation are performed by the original Eclipse compiler. The file ends with a newline, significant for Golo syntax.
 
 Remaining requirements:
 

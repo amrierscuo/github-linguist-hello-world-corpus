@@ -6,13 +6,13 @@ Origin: copy of the original `examples/#673 Snakemake/Snakefile` file.
 
 Main artifact: `Snakefile.snakefile`.
 
-Control provided, from the folder of the variant:
+Planned check, from the variant folder:
 
 ```text
 snakemake --snakefile Snakefile.snakefile --cores 1 hello
 ```
 
-Expected result: successful workflow and Hello, World! line..
+Expected result: workflow executed successfully and line Hello, World!.
 
 Status: created; syntax and behavior not verified.
 

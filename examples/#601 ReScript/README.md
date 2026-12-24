@@ -2,7 +2,7 @@
 
 Canonical entry `ReScript`, type `programming`, language_id `501875647`.
 
-Fill ReScript with local binding and Js.log, then run the genuine JavaScript.
+Compile ReScript with a local binding and Js.log, then run the genuine JavaScript.
 
 ## Toolchain and reproduction
 
@@ -10,13 +10,13 @@ Original BuckleScript ReScript/Reason compiler with standard library, BuckleScri
 
 Authentic BuckleScript/ReScript 9.0.2 with the OCaml library from the same distribution. Original bsconfig.json project.
 
-Command/procedure from the directory of the example, unless explicit indications:
+Command/procedure from the directory of the example, unless explicitly indicated otherwise:
 
 ```text
 bsc -I /path/to/bs-platform/lib/ocaml -bs-package-name corpus-greeting -bs-package-output commonjs:. -o Hello.cmj Hello.res; node Hello.js
 ```
 
-Expected result: Hello, World! in output or compliant data, according to the scope described.
+Expected result: Hello, World! in the output or in the conforming data, according to the described scope.
 
 ## Status and evidence
 

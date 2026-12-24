@@ -11,7 +11,7 @@ Run `isabelle build -v -D . Hello; isabelle build_log -v Hello`.
 <details>
 <summary>Earlier instructions and evidence</summary>
 
-Define greeting in Isabelle/HOL, demonstrate its value and evaluate it.
+Define greeting in Isabelle/HOL, prove its value and evaluate it.
 
 ## Toolchain
 
@@ -27,7 +27,7 @@ Theory accepted, lemma greeting_correct proved; value returns the string Hello, 
 
 ## Status
 
-Syntax and behavioral verification pending.
+Syntax and behavior verification pending.
 
 The original example uses a HOL string, definition, test with simp and value command; the goal is an evaluation/proof, not console output of a generic program. ROOT provides context.
 

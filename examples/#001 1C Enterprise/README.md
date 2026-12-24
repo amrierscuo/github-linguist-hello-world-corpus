@@ -8,8 +8,8 @@ Syntax and behavior: **pending**. The 1C:Enterprise 8 platform, the official too
 
 ## Toolchain and commands
 
-OneScript **2.2.0**, official Windows x64 portable archive. Extract runtime
-in a separate folder and make `oscript.exe` available. From the example directory:
+OneScript **2.2.0**, official Windows x64 portable archive. Extract the runtime
+into a separate folder and make `oscript.exe` available. From the example directory:
 
 ```powershell
 oscript -check hello.os
@@ -17,7 +17,7 @@ oscript hello.os
 ```
 
 You do not need a separate compilation. The first command must end with code
-0 and `No errors.`; the second with 0 code and a single `Hello, World!` line.
+0 and `No errors.`; the second with code 0 and a single `Hello, World!` line.
 
 ## Status and limitations
 

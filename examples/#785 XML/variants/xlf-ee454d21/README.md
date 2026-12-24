@@ -2,17 +2,17 @@
 
 Original XLIFF1.2 translation unit.
 
-Provenience: original example written for the role of this suffix.
+Origin: original example written for the role of this suffix.
 
 Main artifact: `hello.xlf`.
 
-Control provided, from the folder of the variant:
+Planned check, from the variant folder:
 
 ```text
 XLIFF schema parser local document
 ```
 
-Expected result: well-formed XML that preserves the greeting; application schema and import have not been verified.
+Expected result: well-formed XML that preserves the greeting; schema/application import not verified
 
 Status: created; syntax and behavior not verified.
 

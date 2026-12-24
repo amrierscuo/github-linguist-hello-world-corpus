@@ -17,21 +17,21 @@ The official Minigrace compiler parsed and compiled the unchanged Grace source w
 
 Canonical entry `Grace`, type `programming`, language_id `135`.
 
-Interpolate an unchangeable binding in Grace and print the result with the standard dialect.
+Interpolate an immutable binding in Grace and print the result with the standard dialect.
 
 ## Toolchain and reproduction
 
 Required genuine toolchain not available/configured, unavailable / not verified. Test environment: **Windows x64, Ubuntu 24.04 WSL2 for Linux tools**.
 
-The self-hosted compiler generates JavaScript; fill in a work copy to store the clean source.
+The self-hosted compiler generates JavaScript; compile in a work copy to keep the source clean.
 
-Command/procedure from the directory of the example, unless explicit indications:
+Command/procedure from the directory of the example, unless explicitly indicated otherwise:
 
 ```text
 minigrace-js hello.grace
 ```
 
-Expected result: Filling and running the source produce Hello, World!.
+Expected result: Compilation and execution of the source produce Hello, World!.
 
 ## Status and evidence
 

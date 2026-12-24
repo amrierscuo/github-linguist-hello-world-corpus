@@ -4,7 +4,7 @@
 
 **Syntax and behavior verified** for `.mawk`. The native Awk implementation executed the exact suffix variant and emitted exactly Hello, World! plus LF without stderr. [Recorded evidence](../../verification/native_20261105_batch_2e6d61776b.json).
 
-Role: Source AWK in subset POSIX common: concatenation of strings and print in BEGIN.
+Role: AWK source in the common POSIX subset: string concatenation and print in BEGIN.
 
 Variant type: **alias**. Byte-identical copy of examples/#048 Awk/hello.awk
 
@@ -12,8 +12,8 @@ Byte-identical copy of the stated model: byte equality is not equivalent to a ne
 
 ## Verification command or procedure
 
-From the directory of the variant, except for explicit references to the model. `<output>`
-indicates an external temporary directory; dependencies and compiled products do not
+From the variant directory, except for explicit references to the model. `<output>`
+indicates an external temporary directory; dependencies and compiled products are not
 part of the deliverable.
 
 ```text

@@ -2,17 +2,17 @@
 
 Visual Studio solution XML fixture with original folder; no external project.
 
-Provenience: original example written for the role of this suffix.
+Origin: original example written for the role of this suffix.
 
 Main artifact: `hello.slnx`.
 
-Control provided, from the folder of the variant:
+Planned check, from the variant folder:
 
 ```text
 dotnet sln hello.slnx list in an isolated folder
 ```
 
-Expected result: well-formed XML that preserves the greeting; application schema and import have not been verified.
+Expected result: well-formed XML that preserves the greeting; schema/application import not verified
 
 Status: created; syntax and behavior not verified.
 

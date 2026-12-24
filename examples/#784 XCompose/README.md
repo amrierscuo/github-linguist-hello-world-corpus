@@ -4,13 +4,13 @@ Canonical entry and order from reference/languages.yml. The source and fixtures 
 
 ## Goal
 
-Analyze XCompose and produce Hello, World! from the Multi_key,h,w sequence.
+Parse XCompose and produce Hello, World! from the sequence Multi_key,h,w.
 
 The native XCompose parser reads a buffer fixture and the state machine receives three keysyms. No X server, physical keyboard or system configuration file is changed.
 
 ## Toolchain and reproduction
 
-Libxkbcommon originale1.6.0, Python ctypes
+Original Libxkbcommon1.6.0, Python ctypes
 
 Commands from the example folder; use tools installed in PATH and a temporary copy for build/output. The test dependencies are isolated in work.
 
@@ -20,7 +20,7 @@ python3 verify.py /path/to/libxkbcommon.so.0
 
 ## Expected result and status
 
-State COMPOSED and string UTF8 Hello, World!.
+COMPOSED state and UTF8 string Hello, World!.
 
 Artifact created: yes. syntax verified: yes. behavior verified: yes.
 

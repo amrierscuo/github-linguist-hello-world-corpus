@@ -17,7 +17,7 @@ The native Asymptote interpreter loaded its matching standard modules and concat
 
 Canonical entry `Asymptote`, type `programming`, `language_id: 591605007`.
 
-Concatenate Hello, and World! and write greetings on stdout Asymptote.
+Concatenate Hello, and World! and write the greeting to Asymptote stdout.
 
 ## Toolchain and reproduction
 
@@ -37,7 +37,7 @@ Exit 0; stdout Hello, World! followed by newline.
 
 Artifact **created**; syntax verification **pending**; behavioral verification **pending**.
 
-The local MiKTeX interpreter has actually been executed, but it does not charge the plain module: the log shows errors on the standard modules before the source is executed. A consistent toolchain is needed; syntax and behavior remain false.
+The local MiKTeX interpreter has actually been executed, but it does not load the plain module: the log shows errors in the standard modules before the source is executed. A consistent toolchain is needed; syntax and behavior remain false.
 
 Remaining requirements:
 

@@ -15,11 +15,11 @@ Run `cargo run --quiet with the recorded reader fixture`.
 <details>
 <summary>Earlier instructions and evidence</summary>
 
-Read a MiniYaml OpenRA tree with Greeting knot and Text properties.
+Read an OpenRA MiniYaml tree with a Greeting node and Text properties.
 
 Canonical type `data`, language_id `4896465`.
 
-Suggested toolchain: OpenRA MiniYaml parser original.
+Suggested toolchain: original OpenRA MiniYaml parser.
 
 From the example directory:
 
@@ -27,11 +27,11 @@ From the example directory:
 Load hello.yaml with OpenRA.MiniYaml.FromFile and compare Greeting/Text.
 ```
 
-Expected result: a Greeting node, son Text equal to Hello, World!.
+Expected result: one Greeting node, Text child equal to Hello, World!.
 
 MiniYaml is not standard YAML: the tab per level is provided by the format. A generic YAML parser is not counted as verification.
 
-Initial state: created; syntax and behavioral verification pending. Toolchain not yet performed: syntax and behavior remain pending.
+Initial state: created; syntax and behavioral verification pending. Toolchain not yet run: syntax and behavior remain pending.
 
 Sources:
 

@@ -1,15 +1,15 @@
 # 0045 AutoHotkey: variant `.ah1`
 
-Role: Script AutoHotkey v1; syntax command, does not function v2.
+Role: AutoHotkey v1 script; command syntax, not v2 functions.
 
 Type: **adapted**. Starting model: examples/#045 AutoHotkey/hello.ahk; adapted/original content for this suffix.
 
-Original variable adapted to the role of the suffix; the existing main files are not modified. No verification is inherited from the model.
+Original variant adapted to the role of the suffix; the existing main files are not modified. No verification is inherited from the model.
 
 ## Verification command or procedure
 
-From the directory of the variant, except for explicit references to the model. `<output>`
-indicates an external temporary directory; dependencies and compiled products do not
+From the variant directory, except for explicit references to the model. `<output>`
+indicates an external temporary directory; dependencies and compiled products are not
 part of the deliverable.
 
 ```text

@@ -4,9 +4,9 @@ Canonical entry and order from reference/languages.yml. The source and fixtures 
 
 ## Goal
 
-Run a NumPy source and convert an uint8 array into the Hello, World! greeting.
+Execute a NumPy source and convert a uint8 array into the greeting Hello, World!.
 
-The .numpy extension is canonical in Linguist. The program creates a real ndarray of13byte uint8, controls the shape and uses tobytes/decode; the test performs operations of the original NumPy library.
+The .numpy extension is canonical in Linguist. The program creates a real ndarray of13byte uint8, checks the shape and uses tobytes/decode; the test performs operations of the original NumPy library.
 
 ## Toolchain and reproduction
 

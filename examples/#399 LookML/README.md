@@ -17,7 +17,7 @@ Run `python evaluate_view.py hello.view.lkml`.
 <details>
 <summary>Earlier instructions and evidence</summary>
 
-Describe a derived LookML table that returns greeting as a string size.
+Describe a LookML derived table that returns the greeting as a string dimension.
 
 ## Toolchain
 
@@ -25,11 +25,11 @@ Community lkml 1.3.7 LookML parser (unofficial); SQLite 3.51.0; Python 3.13.9
 
 ## Commands and procedure
 
-python -m pip install -r requirements.txt; python verify.py; load view in the Looker test project and queries of the greeting dimension
+python -m pip install -r requirements.txt; python verify.py; load the view in the Looker test project and query the greeting dimension
 
 ## Expected result
 
-Parser accepts view/derived_table/dimension; SQL returns greeting; Looker must validate and question the size.
+Parser accepts view/derived_table/dimension; SQL returns the greeting; Looker must validate and query the dimension.
 
 ## Status
 

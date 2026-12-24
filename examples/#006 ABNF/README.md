@@ -16,12 +16,12 @@ python -m venv .venv
 .venv/Scripts/python.exe verify.py
 ```
 
-`verify.py` uploads the file to the library parser; does not implement a parser
-of its own for ABNF. It accepts the exact greeting and checks that three
-counterexamples: a capital changed, the absent comma and a final space.
-The construction phase of the parser takes place in the verification.
+`verify.py` loads the file into the library parser; it does not implement an ABNF
+parser of its own. It accepts the exact greeting and checks that it rejects three
+counterexamples: a changed capital, the missing comma and a final space.
+The construction phase of the parser is part of the verification.
 
-Expected result: 0 code, confirmation of grammar loading,
+Expected result: code 0, confirmation of grammar loading,
 `ACCEPT: Hello, World!`, three `REJECT` lines and
 `PASS: syntax and exact greeting semantics`.
 

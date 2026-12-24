@@ -10,13 +10,13 @@ Origin: copy of the original `examples/#789 XQuery/hello.xq` file.
 
 Main artifact: `hello.xquery`.
 
-Control provided, from the folder of the variant:
+Planned check, from the variant folder:
 
 ```text
 basex hello.xquery
 ```
 
-Expected result: Hello, World! serialized as text..
+Expected result: Hello, World! serialized as text.
 
 Status: created; syntax and behavior not verified.
 

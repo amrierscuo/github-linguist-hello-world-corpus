@@ -6,7 +6,7 @@ Origin: copy of the original `examples/#562 Protocol Buffer Text Format/hello.te
 
 Main artifact: `hello.pbt`.
 
-Control provided, from the folder of the variant:
+Planned check, from the variant folder:
 
 ```text
 Prerequisites: compatible protoc and Python google.protobuf runtime, available in an isolated toolchain.
@@ -15,7 +15,7 @@ protoc --proto_path=. --python_out=/absolute/work/protobuf-build hello.proto
 python verify.py /absolute/work/protobuf-build
 ```
 
-Expected result: Hello, World!.
+Expected result: Hello, World!
 
 Status: created; syntax and behavior not verified.
 

@@ -10,13 +10,13 @@ Origin: copy of the original `examples/#771 Wikitext/hello.mediawiki` file.
 
 Main artifact: `hello.wikitext`.
 
-Control provided, from the folder of the variant:
+Planned check, from the variant folder:
 
 ```text
 MediaWiki parser: render hello.wikitext
 ```
 
-Expected result: Title Greeting, text Hello, World! and PASS..
+Expected result: Title Greeting, text Hello, World! and PASS.
 
 Status: created; syntax and behavior not verified.
 

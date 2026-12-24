@@ -15,13 +15,13 @@ Run `aiwnios -b && aiwnios -c T:/HelloCorpus.HC (copy hello.hc to HelloCorpus.HC
 <details>
 <summary>Earlier instructions and evidence</summary>
 
-Voice and canonical order of the `reference/languages.yml` of the corpus.Sources and fixtures are original.
+Entry and canonical order of the corpus's `reference/languages.yml`. Sources and fixtures are original.
 
 ## Goal
 
 Load HolyC code in TempleOS and print Hello, World! with Print.
 
-The top-level code calls Greeting(), as predicted by HolyC; does not use a main C. The %s format is interpreted by the native TempleOS Print.
+The top-level code calls Greeting(), as HolyC expects; it does not use a C main. The %s format is interpreted by the native TempleOS Print.
 
 ## Toolchain and reproduction
 
@@ -39,9 +39,9 @@ Print emits Hello, World! followed by newline.
 
 Artifact created: yes. syntax verified: no. behavior verified: no.
 
-Documented source; no native parser/compiler/runtime performed for this item.
+Documented source; no native parser/compiler/runtime was run for this item.
 
-Commitments: TempleOS and compiler/runtime HolyC not available; no verification with GCC replacement.
+Blockers: TempleOS and HolyC compiler/runtime not available; no verification with a GCC replacement.
 
 ## Primary sources
 

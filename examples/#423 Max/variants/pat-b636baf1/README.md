@@ -1,24 +1,24 @@
 # 0423: Max: `.pat`
 
-Role: Patcher Max legacy textual max v2/#N/#P, with list of 13 codes ASCII greeting codes -> itoa -> print. It is not the maxb binary format; the numerical message does not use comma separators.
+Role: Textual legacy Max patcher max v2/#N/#P, with list of the 13 ASCII codes of the greeting -> itoa -> print. It is not the binary maxb format; the numeric message does not use comma separators.
 
-Origin: Original source written for the specific role of the variant, using the mentioned documentation.
+Origin: Original source written for the specific role of the variant, using the cited documentation.
 
 Required toolchain: Cycling ’74 Max 8+. The exact toolchain version for this variant was not verified in this batch.
 
-Proposed verification procedure, not performed, by the directory of the variant:
+Proposed verification procedure, not performed, from the variant directory:
 
 ```text
 Compatible original Max: open hello.pat as a textual patcher (or import from the clipboard) and read the console; verify the legacy reader and the loadbang/message/itoa/print connection.
 ```
 
-Expected result: Console with Hello, World! symbol (prefix print corpus allowed).
+Expected result: Console with symbol Hello, World! (corpus print prefix allowed).
 
 Individual status: artifact created `true`, syntax verified `false`, behavior verified `false`. Greeting data or configuration alone does not establish execution.
 
 Blockers:
 
-- The variant has not been subject to a new test of the original parser/compiler/runtime; the verifications of the main source are not inherited.
+- The variant has not been tested again with the original parser/compiler/runtime; the verifications of the main source are not inherited.
 - Reader Max legacy not executed; express greeting as ASCII codes and converted from itoa, avoiding ambiguity of the serialization of the subparagraph.
 
 SHA-256 of variant files:

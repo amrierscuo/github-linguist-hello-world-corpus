@@ -2,17 +2,17 @@
 
 ASCII Wolfram Notebook expression fixtures for .cdf; original static document. Compatibility/deployment frontend of this extension NOT verified and no Player signature invented.
 
-Provenience: original example written for the role of this suffix.
+Origin: original example written for the role of this suffix.
 
 Main artifact: `hello.cdf`.
 
-Control provided, from the folder of the variant:
+Planned check, from the variant folder:
 
 ```text
 Wolfram Language parser: read Notebook expression; native frontend format import pending
 ```
 
-Expected result: a valid Wolfram expression with a Hello, World! cell. Deployment and frontend behavior are not claimed.
+Expected result: valid Wolfram expression with cell Hello, World!; deployment/frontend not declared
 
 Status: created; syntax and behavior not verified.
 

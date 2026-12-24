@@ -21,7 +21,7 @@ Canonical entry and order from reference/languages.yml. The source and fixtures 
 
 Precompile Pro*C and print the host variable greeting=Hello, World!.
 
-EXEC SQL BEGIN/END DECLARE SECTION gives greeting to a Pro*C host variable. The program does not require a query or an Oracle connection for greeting; the precompiler remains necessary to control the directives.
+EXEC SQL BEGIN/END DECLARE SECTION declares greeting as a Pro*C host variable. The program does not require a query or an Oracle connection for greeting; the precompiler remains necessary to check the directives.
 
 ## Toolchain and reproduction
 
@@ -43,9 +43,9 @@ Hello, World! followed by a newline; exit0.
 
 Artifact created: yes. syntax verified: no. behavior verified: no.
 
-Documented source; no original parser/compiler/runtime performed for this item.
+Documented source; no original parser/compiler/runtime was run for this item.
 
-Commitments: Precompiler Oracle Pro*C unavailable; GCC on the C alone does not verify the EXEC SQL directives.
+Blockers: Oracle Pro*C precompiler unavailable; GCC on the C alone does not verify the EXEC SQL directives.
 
 ## Primary sources
 

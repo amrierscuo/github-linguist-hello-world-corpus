@@ -9,13 +9,13 @@ Canonical entry and order from reference/languages.yml. The source and fixtures 
 
 ## Goal
 
-Fill in a Nearley grammar and recognize Hello, World!.
+Compile a Nearley grammar and recognize Hello, World!.
 
-The nearleyc compiler generates the parser from the original grammar; the driver feeds the Nearley parser with greeting and compares the only result. hello.js is generated only in the copy in work.
+The nearleyc compiler generates the parser from the original grammar; the driver feeds the greeting to the Nearley parser and compares the single result. hello.js is generated only in the copy in work.
 
 ## Toolchain and reproduction
 
-Nearley2.20.1, Node22.20.0
+Nearley 2.20.1, Node 22.20.0
 
 Commands from the example folder; use tools installed in PATH and a temporary copy for build/output. The test dependencies are isolated in work.
 

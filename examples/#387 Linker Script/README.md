@@ -1,6 +1,6 @@
 # #387 Linker Script
 
-Place the Hello, World! string in a ELF section via an original script linker.
+Place the Hello, World! string in an ELF section through an original linker script.
 
 ## Toolchain
 
@@ -12,7 +12,7 @@ gcc main.c -Wl,-T,hello.ld -o build/hello; readelf -p .greeting build/hello; bui
 
 ## Expected result
 
-Section .greeting contains the text; boundary symbols enclose 14 byte; runtime print greeting.
+Section .greeting contains the text; boundary symbols enclose 14 bytes; the runtime prints the greeting.
 
 ## Status
 

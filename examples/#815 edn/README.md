@@ -1,6 +1,6 @@
 # #815 edn
 
-Read a EDN map with keyword and greeting string.
+Read an EDN map with a keyword and a greeting string.
 
 ## Toolchain
 
@@ -18,10 +18,10 @@ Hello, World!
 
 syntax and behavior verified.
 
-Parser community authentic EDN; the checker reads real keywords and does not use a parser written for the corpus.
+Authentic community EDN parser; the checker reads real keywords and does not use a parser written for the corpus.
 
 Real check 2026-10-08T13:38:34.791457+00:00: [log](verification/result.json).
-The log includes SHA-256 of sources/checker, versions, commands, exit codes, stdout/stderr and verification field.
+The log includes SHA-256 of sources/checker, versions, commands, exit codes, stdout/stderr and the scope of the check.
 
 ## Primary sources
 

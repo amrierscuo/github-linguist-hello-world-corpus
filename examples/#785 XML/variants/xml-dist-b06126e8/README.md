@@ -6,13 +6,13 @@ Origin: copy of the original `examples/#785 XML/hello.xml` file.
 
 Main artifact: `hello.xml.dist`.
 
-Control provided, from the folder of the variant:
+Planned check, from the variant folder:
 
 ```text
 XML parser: read hello.xml.dist, assert greeting text
 ```
 
-Expected result: Greeting element, World audience, Hello, World! content..
+Expected result: Element greeting, audience World, content Hello, World!.
 
 Status: created; syntax and behavior not verified.
 

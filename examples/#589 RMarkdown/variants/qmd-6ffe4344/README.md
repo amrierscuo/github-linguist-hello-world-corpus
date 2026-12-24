@@ -6,17 +6,17 @@
 
 Document Fourth with cell R, distinct from the frontend RMarkdown.
 
-Provenience: original example written for the role of this suffix.
+Origin: original example written for the role of this suffix.
 
 Main artifact: `hello.qmd`.
 
-Control provided, from the folder of the variant:
+Planned check, from the variant folder:
 
 ```text
 quarto render hello.qmd --output-dir work
 ```
 
-Expected result: HTML with Hello, World! output.
+Expected result: HTML with output Hello, World!
 
 Status: created; syntax and behavior not verified.
 

@@ -10,13 +10,13 @@ Origin: copy of the original `examples/#605 Rebol/hello.reb` file.
 
 Main artifact: `hello.r3`.
 
-Control provided, from the folder of the variant:
+Planned check, from the variant folder:
 
 ```text
 rebol3 hello.r3
 ```
 
-Expected result: Hello, World! in output or compliant data, according to the scope described..
+Expected result: Hello, World! in the output or in the conforming data, according to the described scope.
 
 Status: created; syntax and behavior not verified.
 

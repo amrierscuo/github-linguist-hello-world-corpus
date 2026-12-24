@@ -2,7 +2,7 @@
 
 Canonical entry `Stylus`, type `markup`, language_id `359`.
 
-Fill Stylus in a CSS content rule that contains greeting.
+Compile Stylus into a CSS content rule that contains the greeting.
 
 ## Toolchain and reproduction
 
@@ -10,19 +10,19 @@ Official stylus compiler/parser, 0.64.0. Test environment: **Windows x64, Ubuntu
 
 Authentic Stylus 0.64.0 compiler.
 
-Command/procedure from the directory of the example, unless explicit indications:
+Command/procedure from the directory of the example, unless explicitly indicated otherwise:
 
 ```text
 npm install --prefix .tools stylus@0.64.0; node verify.cjs .tools build
 ```
 
-Expected result: Hello, World! in the conformed result, according to the framework described.
+Expected result: Hello, World! in the conforming result, according to the described scope.
 
 ## Status and evidence
 
 Artifact **created**; syntax **verified**; behavior **verified**.
 
-The generated CSS contains correct selector and content. Semantic ambition: CSS generation, not browser display.
+The generated CSS contains the correct selector and content. Semantic scope: CSS generation, not browser display.
 
 Remaining requirements:
 

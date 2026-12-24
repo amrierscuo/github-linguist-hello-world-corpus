@@ -25,7 +25,7 @@ Run `gdl -quiet check.gdl (.compile hello.pro, hello, exit)`.
 <details>
 <summary>Earlier instructions and evidence</summary>
 
-Print Hello, World! with PRINT in a IDL procedure.
+Print Hello, World! with PRINT in an IDL procedure.
 
 ## Toolchain
 

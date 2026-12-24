@@ -1,10 +1,10 @@
 # #583 RAML
 
-Validate a RAML contract with text/plain response and an example of greeting.
+Validate a RAML contract with a text/plain response and a greeting example.
 
 Canonical type `markup`, language_id `308`.
 
-Suggested toolchain: Node.js and raml- 1-parser.
+Suggested toolchain: Node.js and raml-1-parser.
 
 From the example directory:
 
@@ -12,9 +12,9 @@ From the example directory:
 node verify.cjs
 ```
 
-Expected result: no RAML error and example answer equal to greeting.
+Expected result: no RAML errors and response example equal to the greeting.
 
-The contract does not start a service; the value is read through the parser RAML.
+The contract does not start a service; the value is read through the RAML parser.
 
 Recorded status: syntax verified; behavior verified. Toolchain: Node.js 22.20.0 + raml-1-parser. [Log](verification/result.json).
 

@@ -11,7 +11,7 @@ Run `battery config /path/to/Volta /path/to/Watt . && battery -j 4 build && ./co
 <details>
 <summary>Earlier instructions and evidence</summary>
 
-Fill out a Volt program with the watt.io module and print your greeting.
+Compile a Volt program with the watt.io module and print the greeting.
 
 Canonical type `programming`, language_id `390`.
 
@@ -26,7 +26,7 @@ volta hello.volt -o hello
 
 Expected result: stdout Hello, World! and newline.
 
-Volt is the D-like language of the VoltLang project, distinguished by V and Phalcon Volt templates.
+Volt is the D-like language of the VoltLang project, distinct from V and Phalcon Volt templates.
 
 Initial state: created; syntax and behavioral verification pending. Volta compiler and Watt library not available.
 

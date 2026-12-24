@@ -4,9 +4,9 @@ Canonical entry and order from reference/languages.yml. The source and fixtures 
 
 ## Goal
 
-Analyze a STAR block and read the Hello, World! data.
+Parse a STAR block and read the data Hello, World!.
 
-This example STAR uses only the subset scalar compatible with CIF. Gemmi reads the block and decodes the string; it does not declare verification of all STAR constructs.
+This STAR example uses only the CIF-compatible scalar subset. Gemmi reads the block and decodes the string; verification of all STAR constructs is not claimed.
 
 ## Toolchain and reproduction
 

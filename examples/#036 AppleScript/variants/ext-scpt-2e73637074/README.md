@@ -1,6 +1,6 @@
 # 0036 AppleScript: variant `.scpt`
 
-Role: AppleScript text source readable by osascript; the suffix .scpt does not declare here a compiled OSA track.
+Role: Textual AppleScript source readable by osascript; the .scpt suffix does not declare a compiled OSA binary here.
 
 Variant type: **alias**. Byte-identical copy of examples/#036 AppleScript/hello.applescript
 
@@ -8,15 +8,15 @@ Byte-identical copy of the stated model: byte equality is not equivalent to a ne
 
 ## Verification command or procedure
 
-From the directory of the variant, except for explicit references to the model. `<output>`
-indicates an external temporary directory; dependencies and compiled products do not
+From the variant directory, except for explicit references to the model. `<output>`
+indicates an external temporary directory; dependencies and compiled products are not
 part of the deliverable.
 
 ```text
 macOS: osascript hello.scpt
 ```
 
-Expected result: Exit 0. osascript: exit 0 and stdout exactly Hello, World! followed by newline.
+Expected result: Compilation exit 0. osascript: exit 0 and stdout exactly Hello, World! followed by a newline.
 
 ## Status
 

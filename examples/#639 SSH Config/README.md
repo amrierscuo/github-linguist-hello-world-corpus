@@ -4,7 +4,7 @@ Canonical entry and order from reference/languages.yml. The source and fixtures 
 
 ## Goal
 
-Analyze SSH Config and evaluate the GREETING = Hello, World! option.
+Parse SSH Config and evaluate the option GREETING=Hello, World!.
 
 -G prints the actual configuration without opening connections. The file remains a local fixture; the illustrative host name uses example.invalid.
 

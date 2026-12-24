@@ -1,6 +1,6 @@
 # #748 Vento
 
-Render Wind with a target value.
+Render Vento with a target value.
 
 Canonical type `markup`, language_id `757053899`.
 
@@ -14,7 +14,7 @@ node verify.cjs
 
 Expected result: template produces Hello, World! and newline.
 
-The double scratches are processed by the original engine.
+The double braces are processed by the original engine.
 
 Recorded status: syntax verified; behavior verified. Toolchain: Node.js22 + Vento original template engine. [Log](verification/result.json).
 

@@ -1,10 +1,10 @@
 # #284 HTML+PHP
 
-Voice and canonical order of the `reference/languages.yml` of the corpus.Sources and fixtures are original.
+Entry and canonical order of the corpus's `reference/languages.yml`. Sources and fixtures are original.
 
 ## Goal
 
-Run a HTML template + PHP and get the Hello, World! paragraph.
+Run an HTML+PHP template and obtain the paragraph Hello, World!.
 
 The template defines audience in PHP and uses the <?= form to interpolate htmlspecialchars. The native lint verification precedes the CLI execution; the markup outside the PHP tags is preserved by the runtime.
 

@@ -1,6 +1,6 @@
 # #098 CSS
 
-Generate Hello, World! in the pseudo-element CSS: .hello before and apply the color # 123456 in the support page.
+Generate Hello, World! in the CSS ::before pseudo-element of .hello and apply the color #123456 in the support page.
 
 ## Toolchain
 
@@ -16,23 +16,23 @@ node check.cjs
 ```
 
 Open hello.html in the browser. The page script reads the styles
-calculated by:before and makes them inspectable in the data-* attributes of the body.
-In the Chrome test it was started in headless mode with temporary profile;
-the final DOM test the content value and the calculated color.
-generated must come from the CSS rule, not from the text of the HTML paragraph.
+computed by ::before and makes them inspectable in the data-* attributes of the body.
+In the test, Chrome was started in headless mode with a temporary profile;
+the final DOM shows the content value and the computed color. The
+generated text must come from the CSS rule, not from the text of the HTML paragraph.
 
 ## Expected result
 
-Parser without errors and valid declarations; browser solves content= "Hello, World!" and color=rgb( 18, 52, 86 ).
+Parser without errors and valid declarations; the browser resolves content= "Hello, World!" and color=rgb( 18, 52, 86 ).
 
 ## Status
 
 syntax and behavior verified.
 
-hello.html uploads CSS and records the actual browser values in data-generated-content and data-generated-color. The verification uses real Chrome with temporary profile, as well as the parser CSS Tree; it does not declare a screenshot comparison.
+hello.html loads the CSS and records the actual browser values in data-generated-content and data-generated-color. The verification uses real Chrome with a temporary profile, in addition to the CSS Tree parser; it does not claim a screenshot comparison.
 
 Actual verification of 2026-10-08T11:33:51.391848+00:00 on Windows x64: [log](verification/result.json).
-The log includes hash SHA-256 of the source and the checkers, versions, commands, exit codes, stdout, stderr and test limits.
+The log includes the SHA-256 hashes of the source and the checkers, versions, commands, exit codes, stdout, stderr and test limits.
 
 ## Primary sources
 

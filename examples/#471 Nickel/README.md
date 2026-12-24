@@ -4,7 +4,7 @@ Canonical entry and order from reference/languages.yml. The source and fixtures 
 
 ## Goal
 
-Evaluate Nickel and get the field greeting= Hello, World!.
+Evaluate Nickel and obtain the field greeting=Hello, World!.
 
 the original evaluator exports the JSON record, compared with the expected value.
 

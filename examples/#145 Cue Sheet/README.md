@@ -4,15 +4,15 @@ The canonical entry and order come from the corpus's `reference/languages.yml`. 
 
 ## Goal
 
-Analyze a Cue Sheet and recover the Hello, World! title of audio track 01.
+Parse a Cue Sheet and retrieve the title Hello, World! of audio track 01.
 
-hello.cue uses FILE, TRACK, TITLE and INDEX in CDRWIN/CUE sheet format. It is not a program in CUE language. The original fixture generates a second silence PCM only in the temporary copy; cueprint verification parser and metadata, without mastering
+hello.cue uses FILE, TRACK, TITLE and INDEX in the CDRWIN/CUE sheet format. It is not a program in the CUE language. The original fixture generates one second of PCM silence only in the temporary copy; cueprint verifies parser and metadata, without disc burning
 
 ## Toolchain and reproduction
 
 cuetools package 1.4.1-0.2; cueprint declares 1.4.0; Python 3.13.9 for fixtures
 
-Commands in the example folder with the toolchain available in PATH. Use a temporary copy: databases, objects, audio and other test outputs do not belong to the corpus.
+Commands in the example folder with the toolchain available in PATH. Use a temporary copy: databases, objects, audio and other test outputs do not belong in the corpus.
 
 ```text
 python make_fixture.py

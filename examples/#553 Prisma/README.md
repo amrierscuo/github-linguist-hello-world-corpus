@@ -21,7 +21,7 @@ Artifact created; syntax verified; behavior verified.
 
 Prisma validates the original schema and generates the SQL migration with migrate diff. SQLite runs the SQL and inserts a row omitting text: the value read must be Hello, World!. Config and database are temporary local ones. No Prisma Client test is claimed.
 
-Expected result: Hello, World!.
+Expected result: Hello, World!
 
 Real log: [verification/toolchain.json](verification/toolchain.json) with commands, versions, exit code, stdout/stderr and SHA-256. No access to cloud services or remote databases.
 

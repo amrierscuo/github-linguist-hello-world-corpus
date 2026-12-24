@@ -4,9 +4,9 @@ Canonical entry and order from reference/languages.yml. The source and fixtures 
 
 ## Goal
 
-Fill in TSX and make a React component with Hello, World!.
+Compile TSX and render a React component with Hello, World!.
 
-The typechecker TSX compiles the type component; React server maker evaluates the audience prop and produces static markup.
+The TSX typechecker compiles the typed component; the React server renderer evaluates the audience prop and produces static markup.
 
 ## Toolchain and reproduction
 

@@ -1,6 +1,6 @@
 # #246 Git Attributes
 
-Apply Git attributes to Hello, World! file: text with newline LF and metadata corpus-greeting=hello-world.
+Apply Git attributes to the Hello, World! file: text with LF newline and metadata corpus-greeting=hello-world.
 
 ## Toolchain
 

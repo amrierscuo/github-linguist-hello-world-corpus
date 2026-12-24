@@ -1,6 +1,6 @@
 # #386 Linear Programming
 
-Solve an original LP whose excellent Hello, World! encoding in ASCII.
+Solve an original LP whose optimum encodes Hello, World! in ASCII.
 
 ## Toolchain
 

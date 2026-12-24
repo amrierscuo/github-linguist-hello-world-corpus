@@ -1,12 +1,12 @@
 # #283 HTML+ERB
 
-Voice and canonical order of the `reference/languages.yml` of the corpus.Sources and fixtures are original.
+Entry and canonical order of the corpus's `reference/languages.yml`. Sources and fixtures are original.
 
 ## Goal
 
-Render HTML + ERB with a Ruby binding that provides audience=World.
+Render HTML+ERB with a Ruby binding that provides audience=World.
 
-ERB.new reads the template, result(binding) evaluates the Ruby interpolation. The original driver compares the document produced by the ERB engine; does not build the HTML by manual replacements.
+ERB.new reads the template, result(binding) evaluates the Ruby interpolation. The original driver compares the document produced by the ERB engine; it does not build the HTML by manual replacements.
 
 ## Toolchain and reproduction
 

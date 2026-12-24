@@ -2,17 +2,17 @@
 
 SRDF semantic robot fixtures for a local link; companion URDF keeps greeting in the name.
 
-Provenience: original example written for the role of this suffix.
+Origin: original example written for the role of this suffix.
 
 Main artifact: `hello.srdf`.
 
-Control provided, from the folder of the variant:
+Planned check, from the variant folder:
 
 ```text
 SRDF parser with greeting.urdf; no robot connection
 ```
 
-Expected result: well-formed XML that preserves the greeting; application schema and import have not been verified.
+Expected result: well-formed XML that preserves the greeting; schema/application import not verified
 
 Status: created; syntax and behavior not verified.
 

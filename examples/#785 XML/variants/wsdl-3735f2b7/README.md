@@ -2,17 +2,17 @@
 
 Description WSDL1.1 original without binding/endpoint remote.
 
-Provenience: original example written for the role of this suffix.
+Origin: original example written for the role of this suffix.
 
 Main artifact: `hello.wsdl`.
 
-Control provided, from the folder of the variant:
+Planned check, from the variant folder:
 
 ```text
 WSDL parser local metadata validation
 ```
 
-Expected result: operation/documentation greeting present; no call SOAP.
+Expected result: greeting operation/documentation present; no SOAP call
 
 Status: created; syntax and behavior not verified.
 

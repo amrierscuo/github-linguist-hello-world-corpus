@@ -2,17 +2,17 @@
 
 Local process Eye configuration, auto_start disabled; no daemon started.
 
-Provenience: original example written for the role of this suffix.
+Origin: original example written for the role of this suffix.
 
 Main artifact: `hello.eye`.
 
-Control provided, from the folder of the variant:
+Planned check, from the variant folder:
 
 ```text
 eye check hello.eye
 ```
 
-Expected result: greeting/test/metadata according to the role; DSL host not yet verified.
+Expected result: greeting/test/metadata according to the role; DSL host not yet verified
 
 Status: created; syntax and behavior not verified.
 

@@ -2,27 +2,27 @@
 
 Canonical entry `Pascal`, type `programming`, language_id `281`.
 
-Fill in and run a Pascal program with WriteLn.
+Compile and run a Pascal program with WriteLn.
 
 ## Toolchain and reproduction
 
 Genuine Free Pascal compiler, 3.2.2. Test environment: **Windows x64, Ubuntu 24.04 WSL2 for Linux tools**.
 
-Free Pascal 3.2.2 official; compiler and units RTL extracted under work.
+Official Free Pascal 3.2.2; compiler and RTL units extracted under work.
 
-Command/procedure from the directory of the example, unless explicit indications:
+Command/procedure from the directory of the example, unless explicitly indicated otherwise:
 
 ```text
 fpc -FEbuild -FUbuild hello.pas; build/hello
 ```
 
-Expected result: The conformed result contains Hello, World!, according to the framework described.
+Expected result: The conforming result contains Hello, World!, according to the described scope.
 
 ## Status and evidence
 
 Artifact **created**; syntax **verified**; behavior **verified**.
 
-Genuine Compiler generates a native program that prints exactly the greeting.
+The genuine compiler generates a native program that prints exactly the greeting.
 
 Remaining requirements:
 

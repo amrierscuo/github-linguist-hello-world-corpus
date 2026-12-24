@@ -6,13 +6,13 @@ Origin: copy of the original `examples/#741 VBA/hello.bas` file.
 
 Main artifact: `hello.vba`.
 
-Control provided, from the folder of the variant:
+Planned check, from the variant folder:
 
 ```text
 Office VBA: import hello.vba; invoke HelloWorld and inspect Immediate Window
 ```
 
-Expected result: Hello, World! in the immediate window..
+Expected result: Hello, World! in the immediate window.
 
 Status: created; syntax and behavior not verified.
 

@@ -2,17 +2,17 @@
 
 Sketch Processing Python Mode: defines setup and uses API host.
 
-Provenience: original example written for the role of this suffix.
+Origin: original example written for the role of this suffix.
 
 Main artifact: `hello.pyde`.
 
-Control provided, from the folder of the variant:
+Planned check, from the variant folder:
 
 ```text
 Processing Python Mode: open sketch hello.pyde and Run
 ```
 
-Expected result: Hello, World! console.
+Expected result: console Hello, World!
 
 Status: created; syntax and behavior not verified.
 

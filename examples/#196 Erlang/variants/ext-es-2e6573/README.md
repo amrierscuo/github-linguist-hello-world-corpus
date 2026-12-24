@@ -1,15 +1,15 @@
 # 0196 Erlang: variant `.es`
 
-Role: Escript Erlang with main/1 runner, distinguished by .erl module with main/0.
+Role: Erlang escript with the runner's main/1, distinct from the .erl module with main/0.
 
 Type: **adapted**. Starting model: examples/#196 Erlang/hello.erl; adapted/original content for this suffix.
 
-Original variable adapted to the role of the suffix; the existing main files are not modified. No verification is inherited from the model.
+Original variant adapted to the role of the suffix; the existing main files are not modified. No verification is inherited from the model.
 
 ## Verification command or procedure
 
-From the directory of the variant, except for explicit references to the model. `<output>`
-indicates an external temporary directory; dependencies and compiled products do not
+From the variant directory, except for explicit references to the model. `<output>`
+indicates an external temporary directory; dependencies and compiled products are not
 part of the deliverable.
 
 ```text

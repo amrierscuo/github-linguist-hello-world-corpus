@@ -1,6 +1,6 @@
 # #310 ImageJ Macro
 
-Run an original macro ImageJ in batch and print greetings.
+Run an original ImageJ macro in batch mode and print the greeting.
 
 ## Toolchain
 
@@ -18,7 +18,7 @@ Runtime exit 0; stdout Hello, World! plus newline.
 
 syntax and behavior verified.
 
-The macro uses print, without GUI operations or images. ImageJVersion.java consults the real runtime to record ij.IJ.getVersion (); it does not implement the macro interpreter.
+The macro uses print, without GUI operations or images. ImageJVersion.java queries the real runtime to record ij.IJ.getVersion (); it does not implement the macro interpreter.
 
 Actual verification of 2026-10-08T12:29:58.567762+00:00 on Windows x64: [log](verification/result.json).
 The log keeps the SHA-256 of sources and checker, the actual versions and commands, exit codes, stdout/stderr and test limits.

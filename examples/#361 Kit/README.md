@@ -15,13 +15,13 @@ Run `grunt codekit`.
 <details>
 <summary>Earlier instructions and evidence</summary>
 
-Voice and canonical order of the `reference/languages.yml` of the corpus.Sources and fixtures are original.
+Entry and canonical order of the corpus's `reference/languages.yml`. Sources and fixtures are original.
 
 ## Goal
 
-Render a Kit template with variable audience and get the Hello, World! paragraph.
+Render a Kit template with an audience variable and get the Hello, World! paragraph.
 
-The directives are special comments Kit: assigning $audience and replacing the variable. Greeting does not depend on ordinary comments ignored by HTML.
+The directives are special Kit comments: assigning $audience and replacing the variable. The greeting does not depend on ordinary comments ignored by HTML.
 
 ## Toolchain and reproduction
 
@@ -35,7 +35,7 @@ codekit-cli process hello.kit
 
 ## Expected result and status
 
-HTML contains <p> Hello, World! </p>.
+The HTML contains <p> Hello, World! </p>.
 
 Artifact created: yes. syntax verified: yes. behavior verified: yes.
 

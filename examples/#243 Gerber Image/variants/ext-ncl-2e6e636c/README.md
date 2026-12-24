@@ -1,6 +1,6 @@
 # 0243 Gerber Image: variant `.ncl`
 
-Role: Alias conventional Gerber RS - 274X: same vector image, not Excellon/NC. The suffix is not used to declare functions or completeness of a PCB card; the Linguist .ncl sample contains the same grammar RS - 274X.
+Role: Conventional Gerber RS-274X alias: same vector image, not Excellon/NC. The suffix is not used to claim functions or completeness of a PCB board; the Linguist .ncl sample contains the same RS-274X grammar.
 
 Variant type: **alias**. Byte-identical copy of examples/#243 Gerber Image/hello.gbr
 
@@ -8,15 +8,15 @@ Byte-identical copy of the stated model: byte equality is not equivalent to a ne
 
 ## Verification command or procedure
 
-From the directory of the variant, except for explicit references to the model. `<output>`
-indicates an external temporary directory; dependencies and compiled products do not
+From the variant directory, except for explicit references to the model. `<output>`
+indicates an external temporary directory; dependencies and compiled products are not
 part of the deliverable.
 
 ```text
 original PyGerber: load hello.ncl as Gerber RS-274X, render and visually verify Hello, World!.
 ```
 
-Expected result: Parser without errors; PNG law Hello, World! with comma and exclamation point.
+Expected result: Parser with no errors; the PNG reads Hello, World! with comma and exclamation mark.
 
 ## Status
 

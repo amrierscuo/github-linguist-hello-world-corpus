@@ -6,7 +6,7 @@ Latest extension checks:
 - `.pprx`: Regina REXX parsed and executed the exact suffix variant, printing exactly Hello, World! plus LF without stderr. [Evidence](verification/native_20261105_batch_2e70707278.json).
 - `.rex`: Regina REXX parsed and executed the exact suffix variant, printing exactly Hello, World! plus LF without stderr. [Evidence](verification/native_20261105_batch_2e726578.json).
 
-Run REXX and print your greeting.
+Run REXX and print the greeting.
 
 Canonical type `programming`, language_id `311`.
 
@@ -18,7 +18,7 @@ From the example directory:
 regina hello.rexx
 ```
 
-Expected result: stdout Hello, World! and newline.
+Expected result: stdout Hello, World! and a newline.
 
 Say is a standard REXX instruction.
 

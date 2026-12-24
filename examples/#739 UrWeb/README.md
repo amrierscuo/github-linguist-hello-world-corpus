@@ -11,7 +11,7 @@ Run `urweb hello; ./hello.exe -a 127.0.0.1 -p <isolated port>; curl /Hello/main`
 <details>
 <summary>Earlier instructions and evidence</summary>
 
-Fill out a UrWeb page and read it via local HTTP.
+Compile an UrWeb page and read it via local HTTP.
 
 ## Toolchain
 
@@ -19,7 +19,7 @@ UrWeb compiler/runtime
 
 ## Procedure
 
-urweb hello;./ hello.exe; read the main page from the local port indicated.
+urweb hello; ./hello.exe; read the main page from the indicated local port.
 
 ## Expected result
 
@@ -27,7 +27,7 @@ Hello, World!
 
 ## Status
 
-Syntax and behavioral verification pending.
+Syntax and behavior verification pending.
 
 
 

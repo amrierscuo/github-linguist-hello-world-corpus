@@ -1,24 +1,24 @@
 # 0548: PostScript: `.pfa`
 
-Role: Minimal ASCII PostScript Type 1 font: FullName of the greeting and only the .notdef glyph with hsbw/endchar; lenIV -1 disables charstring encryption. It contains no glyphs for the letters of the greeting.
+Role: Minimal ASCII PostScript Type 1 font: FullName of the greeting and only the .notdef glyph with hsbw/endchar; lenIV -1 disables charstring encryption. It does not contain glyphs for the letters of the greeting.
 
-Origin: Original source written for the specific role of the variant, using the mentioned documentation.
+Origin: Original source written for the specific role of the variant, using the cited documentation.
 
 Required toolchain: official Ubuntu Ghostscript10.02.1. The log records the version used for the check. Other application environments remain unverified.
 
-Proposed verification procedure, not performed, by the directory of the variant:
+Proposed verification procedure, not performed, from the variant directory:
 
 ```text
 gs -dSAFER -dBATCH -dNOPAUSE -dNODISPLAY hello.pfa verify.ps
 ```
 
-Expected result: Defined font and FontInfo.FullName = Hello, World!; empty .notdef renderable.
+Expected result: Font defined and FontInfo.FullName = Hello, World!; empty .notdef is renderable.
 
 Individual status: artifact created `true`, syntax verified `true`, behavior verified `true`. Greeting data or configuration alone does not establish execution.
 
 Blockers:
 
-- No impediment for the scope actually verified.
+- No blocker for the scope actually verified.
 
 SHA-256 of variant files:
 
@@ -31,7 +31,7 @@ Primary sources:
 - https://ghostscript.readthedocs.io/en/latest/Use.html
 - https://www.adobe.com/jp/print/postscript/pdfs/PLRM.pdf
 
-Additive test actually performed:
+Additional test actually performed:
 
 Ghostscript defines type1 font, fullName exact Hello, World! and plays show of glyph .notdef; does not claim to glyph textual greetings.
 

@@ -2,7 +2,7 @@
 
 Canonical entry `Record Jar`, type `data`, language_id `865765202`.
 
-Read an original Record Jar in the registry format of language subtags.
+Read an original Record Jar in the format of the language subtags registry.
 
 ## Toolchain and reproduction
 
@@ -10,19 +10,19 @@ Existing language_data authentic format parser, 1.4.0. Test environment: **Windo
 
 language-data 1.4.0 and its existing registry_parser.parse_file.
 
-Command/procedure from the directory of the example, unless explicit indications:
+Command/procedure from the directory of the example, unless explicitly indicated otherwise:
 
 ```text
 python verify.py
 ```
 
-Expected result: Hello, World! in output or compliant data, according to the scope described.
+Expected result: Hello, World! in the output or in the conforming data, according to the described scope.
 
 ## Status and evidence
 
 Artifact **created**; syntax **verified**; behavior **verified**.
 
-An original private-use qaaa fixture contains Description Hello, World!. It does not appear as an authoritative copy IANA. The real parser decodifies header, separator and record, compared to the helper.
+An original private-use qaa fixture contains Description Hello, World!. It is not presented as an authoritative IANA copy. The real parser decodes header, separator and record, compared by the helper.
 
 Remaining requirements:
 

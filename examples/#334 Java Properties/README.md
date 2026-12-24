@@ -1,6 +1,6 @@
 # #334 Java Properties
 
-Upload a Java Properties file and read greeting with java.util.Properties.
+Load a Java Properties file and read greeting with java.util.Properties.
 
 Canonical type `data`, language_id `519377561`.
 
@@ -12,9 +12,9 @@ From the example directory:
 java Verify.java
 ```
 
-Expected result: stdout Hello, World! and LF; correct property.
+Expected result: stdout Hello, World! and LF; property correct.
 
-The file uses ASCII; no ambiguity with the historical coding of Properties.
+The file uses ASCII; no ambiguity with the historical encoding of Properties.
 
 Recorded status: syntax verified; behavior verified. Toolchain: OpenJDK 21.0.12 Properties. [Log](verification/result.json).
 

@@ -15,21 +15,21 @@ Run `surreal sql --endpoint memory --namespace corpus --database greeting --json
 
 Canonical entry `SurrealQL`, type `programming`, language_id `735141027`.
 
-Evaluate a RETURN SurrealQL with string concatenation.
+Evaluate a SurrealQL RETURN with string concatenation.
 
 ## Toolchain and reproduction
 
 Required genuine surreal compiler/runtime, unavailable / not verified. Test environment: **Windows x64, Ubuntu 24.04 WSL2 for Linux tools**.
 
-Requires SurrealDB CLI/engine original with endpoint memory compatible.
+Requires the original SurrealDB CLI/engine compatible with the memory endpoint.
 
-Command/procedure from the directory of the example, unless explicit indications:
+Command/procedure from the directory of the example, unless explicitly indicated otherwise:
 
 ```text
 surreal sql --endpoint memory --namespace corpus --database greeting < hello.surql
 ```
 
-Expected result: Hello, World! in the conformed result, according to the framework described.
+Expected result: Hello, World! in the conforming result, according to the described scope.
 
 ## Status and evidence
 

@@ -15,11 +15,11 @@ The genuine ZeroC Slice compiler accepted the exact original definition, generat
 <details>
 <summary>Original instructions and earlier status</summary>
 
-Fill out a Slice Ice definition with constant string message.
+Compile a Slice Ice definition with a string constant message.
 
 Canonical type `programming`, language_id `894641667`.
 
-Suggested toolchain: ZeroC Ice slice2cpp and SDK Ice.
+Suggested toolchain: ZeroC Ice slice2cpp and Ice SDK.
 
 From the example directory:
 
@@ -27,11 +27,11 @@ From the example directory:
 slice2cpp --output-dir build hello.ice
 ```
 
-Expected result: accepted and constant definition Greeting::message equal to greeting.
+Expected result: definition accepted and constant Greeting::message equal to the greeting.
 
 The file defines a constant, no server, proxy or network communications.
 
-Initial state: created; syntax and behavioral verification pending. Toolchain not yet performed: syntax and behavior remain pending.
+Initial state: created; syntax and behavioral verification pending. Toolchain not yet run: syntax and behavior remain pending.
 
 Sources:
 

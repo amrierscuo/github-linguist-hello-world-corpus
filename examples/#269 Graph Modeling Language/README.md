@@ -2,27 +2,27 @@
 
 Canonical entry `Graph Modeling Language`, type `data`, language_id `138`.
 
-Represent a direct GML graph with a knot labeled by greeting.
+Represent a GML directed graph with a node labeled with the greeting.
 
 ## Toolchain and reproduction
 
 NetworkX native GML reader, 3.5. Test environment: **Windows x64, Ubuntu 24.04 WSL2 for Linux tools**.
 
-NetworkX 3.5 on Python 3.13.9. read_gml(label=None) retains the numerical id and label law as an attribute.
+NetworkX 3.5 on Python 3.13.9. read_gml(label=None) retains the numerical id and reads label as an attribute.
 
-Command/procedure from the directory of the example, unless explicit indications:
+Command/procedure from the directory of the example, unless explicitly indicated otherwise:
 
 ```text
 python -m pip install networkx==3.5; python verify.py hello.gml
 ```
 
-Expected result: Hello, World! and PASS of graph fields.
+Expected result: Hello, World! and PASS of the graph fields.
 
 ## Status and evidence
 
 Artifact **created**; syntax **verified**; behavior **verified**.
 
-The existing reader analyzes the format and control checks only one 0 node, direct graph, zero strings and exact label. No GML parser homemade is used.
+The existing reader analyzes the format and the check verifies only one 0 node, directed graph, zero edges and exact label. No homemade GML parser is used.
 
 Remaining requirements:
 

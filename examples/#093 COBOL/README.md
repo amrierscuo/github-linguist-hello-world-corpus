@@ -1,6 +1,6 @@
 # #093 COBOL
 
-Print exactly Hello, World! followed by newline from a COBOL program in free format.
+Print exactly Hello, World! followed by a newline from a free-format COBOL program.
 
 ## Toolchain
 
@@ -23,7 +23,7 @@ paths. In a normal installation these paths are already configured.
 
 ## Expected result
 
-Filling and linking exit 0; exit program 0, stdout Hello, World! plus newline.
+Compilation and linking exit 0; program exit 0, stdout Hello, World! plus newline.
 
 ## Status
 
@@ -32,7 +32,7 @@ syntax and behavior verified.
 Toolchain GnuCOBOL obtained from locally extracted Ubuntu packages; no global installation. The C backend compiler issued a _FORTIFY_SOURCE redefinition warning, kept in the log; successfully executed program.
 
 Actual verification of 2026-10-08T11:33:57.576818+00:00 on WSL Ubuntu 24.04.3 x86_64: [log](verification/result.json).
-The log includes hash SHA-256 of the source and the checkers, versions, commands, exit codes, stdout, stderr and test limits.
+The log includes the SHA-256 hashes of the source and the checkers, versions, commands, exit codes, stdout, stderr and test limits.
 
 ## Primary sources
 

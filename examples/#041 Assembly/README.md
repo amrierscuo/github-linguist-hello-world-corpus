@@ -2,13 +2,13 @@
 
 Canonical entry `Assembly`, type `programming`, `language_id: 24`.
 
-Print exactly Hello, World! with syscall Linux x86_64 write, then finish with 0. status
+Print exactly Hello, World! with the Linux x86_64 write syscall, then terminate with status 0.
 
 ## Toolchain and reproduction
 
 GNU GAS and ld, Linux x86_64 syscall ABI, GNU assembler ( GNU Binutils for Ubuntu) 2.42. Test environment: **Ubuntu 24.04 WSL2/Linux x86_64**.
 
-Run in Linux x86_64 with GNU Binutils. In Windows use Ubuntu WSL2; this source uses GAS in syntax Intel and ABI Linux, not the PE Windows format.
+Run in Linux x86_64 with GNU Binutils. On Windows use Ubuntu WSL2; this source uses GAS with Intel syntax and the Linux ABI, not the Windows PE format.
 
 Command/procedure from the example directory:
 

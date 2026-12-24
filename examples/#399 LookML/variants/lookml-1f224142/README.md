@@ -1,24 +1,24 @@
 # 0399: LookML: `.lookml`
 
-Role: Alias extension for the same text format as the main source.
+Role: Extension alias for the same text format as the main source.
 
 Origin: Byte-identical copy of the original corpus source: examples/#399 LookML/hello.view.lkml.
 
 Required toolchain: Community lkml 1.3.7 genuine LookML parser; SQLite 3.51.0; Python 3.13.9. The exact toolchain version for this variant was not verified in this batch.
 
-Proposed verification procedure, not performed, by the directory of the variant:
+Proposed verification procedure, not performed, from the variant directory:
 
 ```text
 Use the toolchain from the main README on the file hello.lookml; any generated files and renames required by the compiler go in a working directory.
 ```
 
-Expected result: Parser accepts view/derived_table/dimension; SQL returns greeting; Looker must validate and question the size.
+Expected result: Parser accepts view/derived_table/dimension; SQL returns the greeting; Looker must validate and query the dimension.
 
 Individual status: artifact created `true`, syntax verified `false`, behavior verified `false`. Greeting data or configuration alone does not establish execution.
 
 Blockers:
 
-- The variant has not been subject to a new test of the original parser/compiler/runtime; the verifications of the main source are not inherited.
+- The variant has not been tested again with the original parser/compiler/runtime; the verifications of the main source are not inherited.
 
 SHA-256 of variant files:
 

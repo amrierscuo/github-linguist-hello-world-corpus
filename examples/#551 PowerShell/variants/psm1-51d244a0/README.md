@@ -2,11 +2,11 @@
 
 Role: PowerShell module with a public function; Export-ModuleMember avoids a top-level main.
 
-Origin: Original source written for the specific role of the variant, using the mentioned documentation.
+Origin: Original source written for the specific role of the variant, using the cited documentation.
 
 Required toolchain: original Windows PowerShell7.6.5. The log records the version used for the check. Other application environments remain unverified.
 
-Proposed verification procedure, not performed, by the directory of the variant:
+Proposed verification procedure, not performed, from the variant directory:
 
 ```text
 pwsh -NoProfile -Command "Import-Module ./hello.psm1; Get-CorpusGreeting"
@@ -18,7 +18,7 @@ Individual status: artifact created `true`, syntax verified `true`, behavior ver
 
 Blockers:
 
-- No impediment for the scope actually verified.
+- No blocker for the scope actually verified.
 
 SHA-256 of variant files:
 
@@ -29,7 +29,7 @@ Primary sources:
 - https://learn.microsoft.com/en-us/powershell/scripting/developer/module/how-to-write-a-powershell-script-module
 - https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.utility/write-output
 
-Additive test actually performed:
+Additional test actually performed:
 
 Original PowerShell: module import; for .psd1 Test-ModuleManifest; exported function performed and exact stdout.
 

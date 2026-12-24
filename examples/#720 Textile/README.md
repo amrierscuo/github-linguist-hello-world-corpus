@@ -4,9 +4,9 @@ Canonical entry and order from reference/languages.yml. The source and fixtures 
 
 ## Goal
 
-Render Textile and read Hello, World! from markup HTML.
+Render Textile and read Hello, World! from the HTML markup.
 
-The authentic Textile maker evaluates the paragraph and the bold. HTMLParser reads the text from the result; it does not replace the Textile parser.
+The authentic Textile renderer evaluates the paragraph and the bold text. HTMLParser reads the text from the result; it does not replace the Textile parser.
 
 ## Toolchain and reproduction
 

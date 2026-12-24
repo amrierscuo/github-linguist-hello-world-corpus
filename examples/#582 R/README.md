@@ -1,6 +1,6 @@
 # #582 R
 
-Run R and print your greeting.
+Execute R and print the greeting.
 
 Canonical type `programming`, language_id `307`.
 
@@ -12,9 +12,9 @@ From the example directory:
 Rscript --vanilla hello.r
 ```
 
-Expected result: stdout Hello, World! and newline.
+Expected result: stdout Hello, World! and a newline.
 
-cat writes without prefix [ 1 ] and without quotes.
+cat writes without the [1] prefix and without quotes.
 
 Recorded status: syntax verified; behavior verified. Toolchain: GNU R 4.3.3 native Ubuntu runtime. [Log](verification/result.json).
 

@@ -8,20 +8,20 @@ Load a local nanorc and color the greeting in the test buffer.
 
 ## Procedure
 
-nano --rcfile hello.nanorc greeting.hello; exit without rescue with Ctrl-X.
+nano --rcfile hello.nanorc greeting.hello; exit without saving with Ctrl-X.
 
 ## Expected result
 
-Nano accepts nanorc, shows row numbers and color Hello, World! in bright blue.
+Nano accepts nanorc, shows line numbers and colors Hello, World! in bright blue.
 
 ## Status
 
 syntax and behavior verified.
 
---rcfile avoids utente/globali. configurations The buffer and highlight rule are original; PTY test must confirm parsing and text color sequence.
+--rcfile avoids user/global configurations. The buffer and highlight rule are original; the PTY test must confirm parsing and the text color sequence.
 
 Real check 2026-10-08T13:50:49.777443+00:00: [log](verification/result.json).
-The log includes SHA-256 of sources/checker, versions, commands, exit codes, stdout/stderr and verification field.
+The log includes SHA-256 of sources/checker, versions, commands, exit codes, stdout/stderr and the scope of the check.
 
 ## Primary sources
 

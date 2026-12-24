@@ -15,27 +15,27 @@ Run `asem8 hello.pep && pep8 (stdin: l, hello, x, q)`.
 
 Canonical entry `Pep8`, type `programming`, language_id `840372442`.
 
-Print a string finished from scratch in the educational simulator Pep/8.
+Print a zero-terminated string in the Pep/8 educational simulator.
 
 ## Toolchain and reproduction
 
 Required genuine compiler/runtime, unavailable / not verified. Test environment: **Windows x64, Ubuntu 24.04 WSL2 for Linux tools**.
 
-It requires the assembler/simulator Pep/8 and its OS, not Pep/9 or a different CPU.
+It requires the Pep/8 assembler/simulator and its OS, not Pep/9 or a different CPU.
 
-Command/procedure from the directory of the example, unless explicit indications:
+Command/procedure from the directory of the example, unless explicitly indicated otherwise:
 
 ```text
 Open hello.pep in the official Pep/8 software, Assemble, then Run with its standard OS.
 ```
 
-Expected result: The conformed result contains Hello, World!, according to the framework described.
+Expected result: The conforming result contains Hello, World!, according to the described scope.
 
 ## Status and evidence
 
 Artifact **created**; syntax verification **pending**; behavioral verification **pending**.
 
-Original source STRO direct, STOP and ASCII data after code; tools not available.
+Original source with direct STRO, STOP and ASCII data after the code; tools not available.
 
 Remaining requirements:
 

@@ -15,7 +15,7 @@ Run `ligo interpret result --init-file hello.religo --syntax reasonligo`.
 
 Canonical entry `ReasonLIGO`, type `programming`, language_id `319002153`.
 
-Define and evaluate a string function in the historical dialect ReasonLIGO.
+Define and evaluate a string function in the historical ReasonLIGO dialect.
 
 ## Toolchain and reproduction
 
@@ -23,13 +23,13 @@ Required genuine ligo compiler/runtime, unavailable / not verified. Test environ
 
 Requires a LIGO release that supports ReasonLIGO; modern releases may have removed the frontend.
 
-Command/procedure from the directory of the example, unless explicit indications:
+Command/procedure from the directory of the example, unless explicitly indicated otherwise:
 
 ```text
 ligo interpret result --init-file hello.religo --syntax reasonligo
 ```
 
-Expected result: Hello, World! in output or compliant data, according to the scope described.
+Expected result: Hello, World! in the output or in the conforming data, according to the described scope.
 
 ## Status and evidence
 

@@ -4,9 +4,9 @@ Canonical entry and order from reference/languages.yml. The source and fixtures 
 
 ## Goal
 
-Run a Ninja graph that generates a file with Hello, World!.
+Execute a Ninja graph that generates a file with Hello, World!.
 
-The .ninja file defines rule, explicit dependence and default target. Original Ninja interprets the graph and starts the Python fixture; the content of the product file is compared exactly.
+The .ninja file defines rule, explicit dependency and default target. Original Ninja interprets the graph and starts the Python fixture; the content of the produced file is compared exactly.
 
 ## Toolchain and reproduction
 
@@ -20,7 +20,7 @@ ninja -f hello.ninja
 
 ## Expected result and status
 
-greeting.txt contains i13byte Hello, World!; exit0.
+greeting.txt contains the 13byte Hello, World!; exit0.
 
 Artifact created: yes. syntax verified: yes. behavior verified: yes.
 

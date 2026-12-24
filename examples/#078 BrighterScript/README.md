@@ -8,9 +8,9 @@ Syntax: **verified** with BrighterScript 0.73.5 (bsc) ([evidence](verification/t
 
 ## Goal
 
-Validate and transpire a BrighterScript namespace, then run the generated BrightScript.
+Validate and transpile a BrighterScript namespace, then run the generated BrightScript.
 
-Corpus.greeting returns the string; main printing. bsconfig.json configures the local staging and disables the creation of a package. behavior was verified with brs out of a Roku device.
+Corpus.greeting returns the string; main prints it. bsconfig.json configures the local staging and disables package creation. Behavior was verified with brs outside a Roku device.
 
 ## Toolchain and reproduction
 
@@ -32,7 +32,7 @@ Validation without errors; exact stdout Hello, World! followed by newline; exit 
 
 Artifact created: yes. syntax verified: yes. behavior verified: yes.
 
-The `verification/toolchain.json` log records actual commands, versions/origin of the toolchain, output codes, stdout/stderr and SHA-256 of the proven sources.
+The `verification/toolchain.json` log records actual commands, versions/origin of the toolchain, exit codes, stdout/stderr and SHA-256 of the tested sources.
 
 ## Primary sources
 

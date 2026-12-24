@@ -1,16 +1,16 @@
 # #363 Koka
 
-Voice and canonical order of the `reference/languages.yml` of the corpus.Sources and fixtures are original.
+Entry and canonical order of the corpus's `reference/languages.yml`. Sources and fixtures are original.
 
 ## Goal
 
-Fill in Koka and print Hello, World!.
+Compile Koka and print Hello, World!.
 
 main uses val and the ++ concatenation operator. The original compiler parses and checks types, then compiles and links the C output. The binary runs only in the work directory.
 
 ## Toolchain and reproduction
 
-Koka3.2.9, backend C and GCC
+Koka 3.2.9, C backend and GCC
 
 Commands in the example folder with the tools available in PATH. Use a temporary copy for build and output; test dependencies are isolated in work.
 

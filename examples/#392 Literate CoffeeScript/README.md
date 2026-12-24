@@ -1,6 +1,6 @@
 # #392 Literate CoffeeScript
 
-Fill in indented code in a Literate CoffeeScript document and print your greeting.
+Compile indented code in a Literate CoffeeScript document and print the greeting.
 
 ## Toolchain
 
@@ -12,7 +12,7 @@ npm install; npx coffee hello.litcoffee
 
 ## Expected result
 
-Excess ignored, indented code compiled; stdout Hello, World! plus newline.
+Extra text ignored, indented code compiled; stdout Hello, World! plus newline.
 
 ## Status
 

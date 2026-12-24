@@ -1,6 +1,6 @@
 # 0227 GDB: variant `.gdbinit`
 
-Role: GDB commands that can be loaded as an explicit initialization file; no global init change.
+Role: GDB commands loadable as an explicit initialization file; no global init change.
 
 Variant type: **alias**. Byte-identical copy of examples/#227 GDB/hello.gdb
 
@@ -8,15 +8,15 @@ Byte-identical copy of the stated model: byte equality is not equivalent to a ne
 
 ## Verification command or procedure
 
-From the directory of the variant, except for explicit references to the model. `<output>`
-indicates an external temporary directory; dependencies and compiled products do not
+From the variant directory, except for explicit references to the model. `<output>`
+indicates an external temporary directory; dependencies and compiled products are not
 part of the deliverable.
 
 ```text
 gdb -q -nx -batch -x hello.gdbinit
 ```
 
-Expected result: stdout exactly Hello, World! followed by newline; exit 0.
+Expected result: stdout is exactly Hello, World! followed by a newline; exit 0.
 
 ## Status
 

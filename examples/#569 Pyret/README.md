@@ -19,7 +19,7 @@ Pyret compiler/runtime
 
 ## Procedure
 
-Open hello.arr in code.pyret.org and press Run; or use official CLI of the registered version.
+Open hello.arr in code.pyret.org and press Run; or use the official CLI of the recorded version.
 
 ## Expected result
 
@@ -27,7 +27,7 @@ Hello, World!
 
 ## Status
 
-Syntax and behavioral verification pending.
+Syntax and behavior verification pending.
 
 
 

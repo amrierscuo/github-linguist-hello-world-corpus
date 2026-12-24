@@ -4,7 +4,7 @@
 
 **Syntax and behavior verified** on November 4, 2026. Parse and execute original templates with Go html/template; assert the greeting and HTML escaping. [Evidence](../../verification/native_20261104_260_variants_result.json).
 
-Role: Template Go with define/template and interpolation; conventional suffix of the view, no template engine of other languages.
+Role: Go template with define/template and interpolation; conventional view suffix, not a template engine of another language.
 
 Variant type: **alias**. Byte-identical copy of examples/#260 Go Template/hello.gotmpl
 
@@ -12,15 +12,15 @@ Byte-identical copy of the stated model: byte equality is not equivalent to a ne
 
 ## Verification command or procedure
 
-From the directory of the variant, except for explicit references to the model. `<output>`
-indicates an external temporary directory; dependencies and compiled products do not
+From the variant directory, except for explicit references to the model. `<output>`
+indicates an external temporary directory; dependencies and compiled products are not
 part of the deliverable.
 
 ```text
 Go html/template: ParseFiles("hello.gohtml"); Execute with Recipient="World"; compare Hello, World!.
 ```
 
-Expected result: World produces Hello, World! more newline; <world> produces Hello, &lt;world&gt;! more newline.
+Expected result: World produces Hello, World! plus a newline; <world> produces Hello, &lt;world&gt;! plus a newline.
 
 ## Earlier status
 Artifact: **created**.

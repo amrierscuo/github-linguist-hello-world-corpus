@@ -2,17 +2,17 @@
 
 Full LaTeX document, distinct from the plain TeX source.
 
-Provenience: original example written for the role of this suffix.
+Origin: original example written for the role of this suffix.
 
 Main artifact: `hello.ltx`.
 
-Control provided, from the folder of the variant:
+Planned check, from the variant folder:
 
 ```text
 pdflatex -output-directory=work hello.ltx
 ```
 
-Expected result: document with Hello, World!.
+Expected result: document with Hello, World!
 
 Status: created; syntax and behavior not verified.
 

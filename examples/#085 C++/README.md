@@ -45,7 +45,7 @@ g++ -std=c++17 -Wall -Wextra -Werror -o build/hello hello.cpp
 
 ## Expected result
 
-Exit 0; exit program 0, stdout Hello, World! plus newline.
+Exit 0; program exit 0, stdout Hello, World! plus newline.
 
 ## Status
 
@@ -54,7 +54,7 @@ syntax and behavior verified.
 C++ compiler and program actually executed; no substitute interpreter.
 
 Actual verification of 2026-10-08T11:33:37.086545+00:00 on WSL Ubuntu 24.04.3 x86_64: [log](verification/result.json).
-The log includes hash SHA-256 of the source and the checkers, versions, commands, exit codes, stdout, stderr and test limits.
+The log includes the SHA-256 hashes of the source and the checkers, versions, commands, exit codes, stdout, stderr and test limits.
 
 ## Primary sources
 

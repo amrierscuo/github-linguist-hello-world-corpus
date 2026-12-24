@@ -1,12 +1,12 @@
 # 0478: NumPy: `.numsc`
 
-Role: Python/NumPy lexical alias: the CAST producer lists .numsc among the Python inputs and NumPyLexer inherits PythonLexer. No compiled format nor compatibility with historical loaders is claimed.
+Role: Python/NumPy lexical alias: the CAST producer lists .numsc among Python inputs and NumPyLexer inherits PythonLexer. No compiled format or compatibility with historical loaders is asserted.
 
 Origin: Byte-identical copy of the original corpus source: examples/#478 NumPy/hello.numpy.
 
 Required toolchain: NumPy2.5.3, CPython3.13.9. The exact toolchain version for this variant was not verified in this batch.
 
-Proposed verification procedure, not performed, by the directory of the variant:
+Proposed verification procedure, not performed, from the variant directory:
 
 ```text
 Python with NumPy: python hello.numsc. The Python parser can analyze the bytes read from the file; no historical consumer of the suffix is validated.
@@ -18,7 +18,7 @@ Individual status: artifact created `true`, syntax verified `false`, behavior ve
 
 Blockers:
 
-- The variant has not been subject to a new test of the original parser/compiler/runtime; the verifications of the main source are not inherited.
+- The variant has not been tested again with the original parser/compiler/runtime; the verifications of the main source are not inherited.
 - The specific historical consumer of .numsc has not been exercised; the proposed verification concerns Python grammar and NumPy operations.
 
 SHA-256 of variant files:

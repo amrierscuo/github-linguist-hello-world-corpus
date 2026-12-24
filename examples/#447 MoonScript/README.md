@@ -2,15 +2,15 @@
 
 Canonical entry `MoonScript`, type `programming`, language_id `238`.
 
-Fill out a MoonScript source with interpolation and then execute the generated Lua.
+Compile a MoonScript source with interpolation and then run the generated Lua.
 
 ## Toolchain and reproduction
 
 Official MoonScript compiler with LPeg and genuine Lua, MoonScript 0.5.0; Lua 5.4.6 Copyright (C) 1994-2023 Lua.org, PUC -Rio. Test environment: **Windows x64, Ubuntu 24.04 WSL2 for Linux tools**.
 
-MoonScript 0.5.0 original, LPeg and Lua 5.4.6. The two env values containing; they must be passed as single/quoted arguments in the shell.
+Original MoonScript 0.5.0, LPeg and Lua 5.4.6. The two env values contain ; so they must be passed as single/quoted arguments in the shell.
 
-Command/procedure from the directory of the example, unless explicit indications:
+Command/procedure from the directory of the example, unless explicitly indicated otherwise:
 
 ```text
 LUA_PATH=/path/to/moonscript/?.lua;/path/to/moonscript/?/init.lua;; LUA_CPATH=/path/to/lpeg/?.so;; lua5.4 verify.lua hello.moon build/hello.lua

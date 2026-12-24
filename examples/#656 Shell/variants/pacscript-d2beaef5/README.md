@@ -2,17 +2,17 @@
 
 Original Pacstall recipe without download, dependencies or checksum invented; package writes its script in isolated pkgdir, does not install in the system.
 
-Provenience: original example written for the role of this suffix.
+Origin: original example written for the role of this suffix.
 
 Main artifact: `hello.pacscript`.
 
-Control provided, from the folder of the variant:
+Planned check, from the variant folder:
 
 ```text
 bash -n hello.pacscript; Pacstall packaging-only sandbox with pkgdir under /absolute/work (no installation)
 ```
 
-Expected result: test package contains original script printing Hello, World!.
+Expected result: test package contains original script that prints Hello, World!
 
 Status: created; syntax and behavior not verified.
 

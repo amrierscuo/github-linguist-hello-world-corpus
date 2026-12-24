@@ -11,13 +11,13 @@ Run `java -cp <KoLmafia JAR> RunAsh.java`.
 <details>
 <summary>Earlier instructions and evidence</summary>
 
-Voice and canonical order of the `reference/languages.yml` of the corpus.Sources and fixtures are original.
+Entry and canonical order of the corpus's `reference/languages.yml`. Sources and fixtures are original.
 
 ## Goal
 
 Interpret KoLmafia ASH and print Hello, World!.
 
-The main input point chains a string variable with print. The test requires the parser/interpreter ASH of the KoLmafia distribution.
+The main entry point concatenates a string variable with print. The test requires the ASH parser/interpreter of the KoLmafia distribution.
 
 ## Toolchain and reproduction
 
@@ -35,9 +35,9 @@ Console contains Hello, World!.
 
 Artifact created: yes. syntax verified: no. behavior verified: no.
 
-Documented source; no native parser/compiler/runtime performed for this item.
+Documented source; no native parser/compiler/runtime was run for this item.
 
-Commitments: KoLmafia not prepared; no connection to the game performed.
+Blockers: KoLmafia not set up; no connection to the game performed.
 
 ## Primary sources
 

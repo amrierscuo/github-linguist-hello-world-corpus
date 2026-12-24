@@ -15,9 +15,9 @@ Canonical entry and order from reference/languages.yml. The source and fixtures 
 
 ## Goal
 
-Import an Xojo module that returns Hello, World!.
+Import a Xojo module that returns Hello, World!.
 
-Textual module source file with Greeting method and Xojo format tag. The module returns the value; the host project performs the print.
+Textual module source file with a Greeting method and the Xojo format tag. The module returns the value; the host project performs the print.
 
 ## Toolchain and reproduction
 
@@ -35,9 +35,9 @@ CorpusGreeting.Greeting() = Hello, World!.
 
 Artifact created: yes. syntax verified: no. behavior verified: no.
 
-Documented source; no original parser/compiler/runtime performed for this item.
+Documented source; no original parser/compiler/runtime was run for this item.
 
-Commitments: Xojo IDE/compiler unavailable; import and call hangings.
+Blockers: Xojo IDE/compiler unavailable; import and call pending.
 
 ## Primary sources
 

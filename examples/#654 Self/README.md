@@ -19,7 +19,7 @@ Self VM and standard world
 
 ## Procedure
 
-In the standard world Self evaluate hello.self via fileIn; record VM/world and output.
+In the standard world, Self evaluates hello.self via fileIn; record VM/world and output.
 
 ## Expected result
 
@@ -27,7 +27,7 @@ Hello, World!
 
 ## Status
 
-Syntax and behavioral verification pending.
+Syntax and behavior verification pending.
 
 
 

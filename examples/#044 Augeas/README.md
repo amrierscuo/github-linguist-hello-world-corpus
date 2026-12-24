@@ -2,13 +2,13 @@
 
 Canonical entry `Augeas`, type `programming`, `language_id: 25`.
 
-Map Hello, World! followed by newline in the Augeas greeting node, then check the round trip get/put.
+Map Hello, World! followed by a newline into the Augeas greeting node, then verify the get/put round trip.
 
 ## Toolchain and reproduction
 
 augparse / libaugeas Ubuntu package extracted locally, augparse 1.14.1 < http://augeas.net/ >. Test environment: **Ubuntu 24.04 WSL2/Linux x86_64**.
 
-Requires Augeas augparse and standard modules of the same version. The test uses Ubuntu 1.14.1 packages extracted in local work and LD_LIBRARY_PATH, without system installation.
+Requires Augeas augparse and standard modules of the same version. The test uses Ubuntu 1.14.1 packages extracted into the local work directory and LD_LIBRARY_PATH, without system installation.
 
 Command/procedure from the example directory:
 
@@ -22,7 +22,7 @@ Exit 0; test get produces { Hello, World! }; put test reconstructs Hello, World!
 
 Artifact **created**; syntax **verified**; behavior **verified**.
 
-The source contains an original lens and two native tests. augparse tests types and tests; the regex of greeting does not replace the parser of the language, is part of the lens itself.
+The source contains an original lens and two native tests. augparse checks types and tests; the greeting regex does not replace the parser of the language, it is part of the lens itself.
 
 Remaining requirements:
 

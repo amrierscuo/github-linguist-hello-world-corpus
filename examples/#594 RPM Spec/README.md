@@ -15,7 +15,7 @@ The native RPM parser accepted the spec and rpmbuild ran %prep, printing the exa
 <details>
 <summary>Original instructions and earlier status</summary>
 
-Analyze a RPM spec and perform the prep phase to print the greeting.
+Parse an RPM spec and run the prep stage to print the greeting.
 
 Canonical type `data`, language_id `314`.
 
@@ -27,9 +27,9 @@ From the example directory:
 rpmbuild -bp --nodeps --define "_topdir /percorso/work/rpm" hello.spec
 ```
 
-Expected result: accepted spec and prep phase produces Hello, World!.
+Expected result: spec accepted and prep stage produces Hello, World!.
 
-The fixture does not install files or packages in the system; the target is prep and not the distribution of a RPM.
+The fixture does not install files or packages in the system; the target is prep and not the distribution of an RPM.
 
 Registered state: syntax and behavioral verification pending. Toolchain: RPM4.18.2 original rpmbuild native prep. [Log](verification/result.json). exit 127: ${WORKSPACE_WSL}/work/tools_581_600/ubuntu/usr/bin/rpmbuild: error while loading shared libraries: librpm.so.9: cannot open shared object file: No such file or directory
 

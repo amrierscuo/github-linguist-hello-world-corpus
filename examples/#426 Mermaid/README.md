@@ -1,6 +1,6 @@
 # #426 Mermaid
 
-Analyze a Mermaid diagram and read the node greeting label from the parser database.
+Parse a Mermaid diagram and read the label of the greeting node from the parser database.
 
 Canonical type `markup`, language_id `385992043`.
 
@@ -12,7 +12,7 @@ From the example directory:
 node verify.cjs
 ```
 
-Expected result: a greeting node with Hello, World! text; stdout greeting and LF.
+Expected result: one greeting node with text Hello, World!; stdout greeting and LF.
 
 The goal is to interpret the graph and label with the original engine. It does not certify SVG geometry or rendering of a browser.
 

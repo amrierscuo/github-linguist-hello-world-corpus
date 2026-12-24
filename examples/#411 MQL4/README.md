@@ -11,7 +11,7 @@ Run `metaeditor.exe /portable /compile:<absolute Windows path to hello.mq4> /log
 <details>
 <summary>Earlier instructions and evidence</summary>
 
-Run a MQL4 script that writes greeting in the local registry.
+Run an MQL4 script that writes the greeting to the local log.
 
 Canonical type `programming`, language_id `426`.
 
@@ -23,9 +23,9 @@ From the example directory:
 Compile hello.mq4 in MetaEditor; run the script in the test terminal.
 ```
 
-Expected result: compilation without errors; Experts register contains Hello, World!.
+Expected result: compilation without errors; the Experts log contains Hello, World!.
 
-It does not open orders, does not read accounts and does not use network. It is a local script, not an expert advisor operating.
+It does not open orders, does not read accounts and does not use the network. It is a local script, not an operating expert advisor.
 
 Initial state: created; syntax and behavioral verification pending. Toolchain MetaTrader 4 unavailable.
 

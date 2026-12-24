@@ -17,13 +17,13 @@ Run `A4GL_PACKER=XML fcompile hello.per`.
 <details>
 <summary>Earlier instructions and evidence</summary>
 
-Voice and canonical order of the `reference/languages.yml` of the corpus.Sources and fixtures are original.
+Entry and canonical order of the corpus's `reference/languages.yml`. Sources and fixtures are original.
 
 ## Goal
 
-Fill out a Genero form with LABEL static Hello, World!.
+Compile a Genero form with a static LABEL Hello, World!.
 
-hello.per declares a GRID and a static LABEL by item tag, identifier and TEXT. The goal is the content of the form; the file is not a 4GL. program The verification requires compiler form and front-end original.
+hello.per declares a GRID and a static LABEL by item tag, identifier and TEXT. The goal is the content of the form; the file is not a 4GL program. Verification requires the original form compiler and front-end.
 
 ## Toolchain and reproduction
 
@@ -41,13 +41,13 @@ Open hello.42f with OPEN WINDOW ... WITH FORM in a Genero BDL program.
 
 ## Expected result and status
 
-The form shows the LABEL greeting_label with Hello, World! text.
+The form shows the LABEL greeting_label with the Hello, World! text.
 
 Artifact created: yes. syntax verified: no. behavior verified: no.
 
-Documented source; no native parser/compiler/runtime performed for this item.
+Documented source; no native parser/compiler/runtime was run for this item.
 
-Commitments: Toolchain owner Genero form and front-end not prepared; compilation/rendering pendants.
+Blockers: Proprietary Genero form toolchain and front-end not set up; compilation/rendering pending.
 
 ## Primary sources
 

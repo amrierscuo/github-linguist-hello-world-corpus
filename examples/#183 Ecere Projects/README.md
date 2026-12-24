@@ -11,7 +11,7 @@ Run `epj2make greeting.epj; mingw32-make -f greeting.Makefile; run the generated
 <details>
 <summary>Earlier instructions and evidence</summary>
 
-Describe a project Ecere console with an eC source that prints Hello, World!.
+Describe an Ecere console project with an eC source that prints Hello, World!.
 
 Canonical type `data`, language_id `98`.
 
@@ -25,11 +25,11 @@ make
 ./greeting
 ```
 
-Expected result: accepted project and console program that print `Hello, World!` followed by newline.
+Expected result: project accepted and console program that prints `Hello, World!` followed by a newline.
 
-The .epj retains the documented structure of the 0.2 version; the support source is eC. The read-only JSON does not test the project format or linking Ecere.
+The .epj retains the documented structure of version 0.2; the support source is eC. A read-only JSON check does not test the project format or Ecere linking.
 
-Initial state: created; syntax and behavioral verification pending. native toolchain not yet performed: syntax and behavior verifications remain pending.
+Initial state: created; syntax and behavioral verification pending. Native toolchain not yet run: syntax and behavior verifications remain pending.
 
 Sources for the language/format and original implementations:
 

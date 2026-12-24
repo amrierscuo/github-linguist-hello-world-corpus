@@ -14,7 +14,7 @@ Expected output exact:
 Hello, World!
 ```
 
-The test performed includes filling in bytecode of the source by the engine and calling `main()` in VM. Invoke `asrun` without print file version and use with exit 255: that code belongs to the information command, while the execution of the example ends with exit 0.
+The test performed includes compilation of the source to bytecode by the engine and the call of `main()` in the VM. Invoking `asrun` without a file prints version and usage with exit 255: that code belongs to the information command, while the execution of the example ends with exit 0.
 
 Toolchain: **AngelScript SDK 2.38.0; official asrun runner compiled with GNU C++ on Ubuntu WSL x86_64**.
 

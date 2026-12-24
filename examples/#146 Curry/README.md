@@ -15,15 +15,15 @@ The canonical entry and order come from the corpus's `reference/languages.yml`. 
 
 ## Goal
 
-Perform the IO main action of Curry and print Hello, World!.
+Run the main IO action of Curry and print Hello, World!.
 
-Hello.curry declares a module and the main action:: IO (). ++ concatenate strings, putStrLn performs IO. Verification requires an authentic Curry compiler, with Prolog/Haskell runtimes provided for its implementation.
+Hello.curry declares a module and the action main :: IO (). ++ concatenates strings, putStrLn performs IO. Verification requires an authentic Curry compiler, with the Prolog/Haskell runtimes required by its implementation.
 
 ## Toolchain and reproduction
 
 PAKCS or another Curry implementation; actual version to be recorded
 
-Commands in the example folder with the toolchain available in PATH. Use a temporary copy: databases, objects, audio and other test outputs do not belong to the corpus.
+Commands in the example folder with the toolchain available in PATH. Use a temporary copy: databases, objects, audio and other test outputs do not belong in the corpus.
 
 ```text
 In the PAKCS REPL: :load Hello
@@ -37,9 +37,9 @@ stdout Hello, World! followed by newline.
 
 Artifact created: yes. syntax verified: no. behavior verified: no.
 
-The source is documented; native parser/compiler/runtime has not been performed for this item.
+The source is documented; no native parser/compiler/runtime has been run for this item.
 
-Commitments: PAKCS/KiCS2 and its runtime not available; no Curry parser has been executed.
+Blockers: PAKCS/KiCS2 and its runtime not available; no Curry parser has been executed.
 
 ## Primary sources
 

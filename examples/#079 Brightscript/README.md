@@ -8,13 +8,13 @@ Syntax and behavior: **pending**. A Roku device, the official toolchain, has not
 
 ## Goal
 
-Perform sub main and print Hello, World! in BrightScript language.
+Run sub main and print Hello, World! in the BrightScript language.
 
-The Linguist canonical entry is Brightscript. The code uses the Roku BrightScript language; the actual test takes place through brs in Node, without hardware or API of a Roku device.
+The Linguist canonical entry is Brightscript. The code uses the Roku BrightScript language; the actual test runs through brs in Node, without Roku device hardware or APIs.
 
 ## Toolchain and reproduction
 
-brs 0.45.0, interpreter BrightScript of the original community; Node.js 22.20.0
+brs 0.45.0, original community BrightScript interpreter; Node.js 22.20.0
 
 Command from the example folder, with the toolchain indicated available in the PATH. Run the build in a temporary copy to keep the generated files out of the corpus.
 
@@ -28,7 +28,7 @@ exact stdout Hello, World! followed by newline; exit 0.
 
 Artifact created: yes. syntax verified: no. behavior verified: no (only an unofficial brs reference run).
 
-The `verification/toolchain.json` log records actual commands, versions/origin of the toolchain, output codes, stdout/stderr and SHA-256 of the proven sources.
+The `verification/toolchain.json` log records actual commands, versions/origin of the toolchain, exit codes, stdout/stderr and SHA-256 of the tested sources.
 
 ## Primary sources
 

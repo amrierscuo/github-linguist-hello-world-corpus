@@ -2,17 +2,17 @@
 
 Wolfram file of unit test, not Print script.
 
-Provenience: original example written for the role of this suffix.
+Origin: original example written for the role of this suffix.
 
 Main artifact: `hello.wlt`.
 
-Control provided, from the folder of the variant:
+Planned check, from the variant folder:
 
 ```text
 Wolfram Language: TestReport["hello.wlt"]
 ```
 
-Expected result: a successful VerificationTest.
+Expected result: a successful VerificationTest
 
 Status: created; syntax and behavior not verified.
 

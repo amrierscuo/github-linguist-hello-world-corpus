@@ -2,7 +2,7 @@
 
 Canonical entry `Go Workspace`, type `data`, language_id `934546256`.
 
-Define a workspace Go with two local modules: app import greeting and print the result.
+Define a Go workspace with two local modules: app imports greeting and prints its result.
 
 ## Toolchain and reproduction
 
@@ -10,19 +10,19 @@ Official Go toolchain workspace loader and compiler, go version go1.27.1 windows
 
 Go 1.27.1 portable Windows x64. go.work lists app and greeting; app requires example.org/corpus/greeting v0.0.0. The workspace resolves that dependency to the local directory. The test uses GOPROXY=off, GOSUMDB=off, GOTOOLCHAIN=local and caches under work.
 
-Command/procedure from the directory of the example, unless explicit indications:
+Command/procedure from the directory of the example, unless explicitly indicated otherwise:
 
 ```text
 go work edit -json; go run ./app
 ```
 
-Expected result: Workspace with two Uses; exit program 0 and exact stdout Hello, World!.
+Expected result: Workspace with two Use; program exit 0 and exact stdout Hello, World!.
 
 ## Status and evidence
 
 Artifact **created**; syntax **verified**; behavior **verified**.
 
-The true loader Go analyzes go.work and the compiler builds both modules before the execution. No replace or downloaded module is necessary.
+The true Go loader analyzes go.work and the compiler builds both modules before execution. No replace or downloaded module is necessary.
 
 Remaining requirements:
 

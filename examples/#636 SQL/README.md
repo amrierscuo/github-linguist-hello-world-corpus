@@ -12,13 +12,13 @@ Canonical entry and order from reference/languages.yml. The source and fixtures 
 
 ## Goal
 
-Execute SQL and return greeting Hello, World!.
+Run SQL and return the greeting Hello, World!.
 
 Declared SQLite dialect; SELECT is actually parsed and executed on an in-memory database.
 
 ## Toolchain and reproduction
 
-Original SQLite3 via standard Python library sqlite3; log version
+Original SQLite3 via the standard Python library sqlite3; version in the log
 
 Commands from the example folder; use tools installed in PATH and a temporary copy for build/output. The test dependencies are isolated in work.
 

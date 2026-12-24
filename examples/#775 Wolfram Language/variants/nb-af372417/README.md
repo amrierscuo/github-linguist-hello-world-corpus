@@ -2,17 +2,17 @@
 
 Notebook Wolfram textual with cell Text and cell Input; not a renamed script.
 
-Provenience: original example written for the role of this suffix.
+Origin: original example written for the role of this suffix.
 
 Main artifact: `hello.nb`.
 
-Control provided, from the folder of the variant:
+Planned check, from the variant folder:
 
 ```text
 Wolfram Notebook frontend: open hello.nb, evaluate Input cell
 ```
 
-Expected result: notebook displays/prints Hello, World!.
+Expected result: notebook visualizza/stampa Hello, World!
 
 Status: created; syntax and behavior not verified.
 

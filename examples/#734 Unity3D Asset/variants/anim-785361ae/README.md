@@ -8,7 +8,7 @@ Expected toolchain: Unity Editor; version declared by the upstream project `6000
 
 Provisional verification procedure: In compatible separate Unity project, import hello.anim; check in the inspector the type AnimationClip and name == "Hello, World!".
 
-Expected result: a `AnimationClip` object called `Hello, World!`. Dependencies to solve in the environment Unity: Sprite maker and original atlas with GUID 195d2ebbbf668124ab3fa9932a849bcb: the original graphics are not included in this example.
+Expected result: an `AnimationClip` object called `Hello, World!`. Dependencies to resolve in the Unity environment: Sprite maker and original atlas with GUID 195d2ebbbf668124ab3fa9932a849bcb: the original graphics are not included in this example.
 
 License: `MIT`. `LICENSE_UPSTREAM.md` retains without modification the copyright and license text published by the repository. The notice MIT remains included with this adapted copy.
 

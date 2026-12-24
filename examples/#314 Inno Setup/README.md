@@ -15,7 +15,7 @@ Run `ISCC /Qp hello.iss and the recorded compiled IFPS reader`.
 <details>
 <summary>Earlier instructions and evidence</summary>
 
-Show Hello, World! when it initializes the wizard of an Inno Setup installer.
+Show Hello, World! when the wizard of an Inno Setup installer initializes.
 
 ## Toolchain
 
@@ -23,20 +23,20 @@ Inno Setup ISCC; version to be recorded
 
 ## Commands and procedure
 
-ISCC /O "build" hello.iss; start build/hello-world-setup.exe in test environment and check the MsgBox
+ISCC /O "build" hello.iss; start build/hello-world-setup.exe in a test environment and check the MsgBox
 
 ## Expected result
 
-Accepted compilation; MsgBox of InitializeWizard contains greetings.
+Compilation accepted; MsgBox of InitializeWizard contains the greeting.
 
 ## Status
 
-Syntax and behavioral verification pending.
+Syntax and behavior verification pending.
 
 The Pascal procedure is an original callback of Inno Setup. There are no files to install; the GUI test remains to be done in a dedicated environment. No installer has been launched.
 
 Remaining requirements:
-- ISCC not present; compilation script and callback wizard not executed.
+- ISCC not present; script compilation and wizard callback not executed.
 
 ## Primary sources
 

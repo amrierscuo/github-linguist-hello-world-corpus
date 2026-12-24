@@ -2,17 +2,17 @@
 
 Documented DocStrip source with original driver and package.
 
-Provenience: original example written for the role of this suffix.
+Origin: original example written for the role of this suffix.
 
 Main artifact: `hello.dtx`.
 
-Control provided, from the folder of the variant:
+Planned check, from the variant folder:
 
 ```text
 pdflatex -output-directory=work hello.dtx
 ```
 
-Expected result: original documentation and macro greeting.
+Expected result: original documentation and greeting macro
 
 Status: created; syntax and behavior not verified.
 

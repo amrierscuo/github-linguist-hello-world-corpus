@@ -1,6 +1,6 @@
 # #673 Snakemake
 
-Perform a Snakemake rule that prints greeting.
+Run a Snakemake rule that prints the greeting.
 
 Canonical type `programming`, language_id `151241392`.
 
@@ -12,7 +12,7 @@ From the example directory:
 snakemake --cores 1 hello
 ```
 
-Expected result: successful workflow and Hello, World! line.
+Expected result: workflow executed successfully and line Hello, World!.
 
 The rule does not create output files; the engine runs the Python run block.
 

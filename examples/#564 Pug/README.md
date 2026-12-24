@@ -23,10 +23,10 @@ Hello, World!
 
 syntax and behavior verified.
 
-The original Pug compiler produces HTML and the checker controls the greeting node and the excavating of the name.
+The original Pug compiler produces HTML and the checker checks the greeting node and the escaping of the name.
 
 Real check 2026-10-08T13:16:51.001660+00:00: [log](verification/result.json).
-The log includes SHA-256 of sources/checker, versions, commands, exit codes, stdout/stderr and verification field.
+The log includes SHA-256 of sources/checker, versions, commands, exit codes, stdout/stderr and the scope of the check.
 
 ## Primary sources
 

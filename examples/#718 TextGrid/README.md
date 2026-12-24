@@ -4,9 +4,9 @@ Canonical entry and order from reference/languages.yml. The source and fixtures 
 
 ## Goal
 
-Analyze TextGrid and read the greeting from the label of the first interval.
+Parse TextGrid and read the greeting from the label of the first interval.
 
-Original TextGrid with an IntervalTier from0 to1 second. Praat reads the format and the driver questions the label: it does not need an audio file.
+Original TextGrid with an IntervalTier from0 to1 second. Praat reads the format and the driver queries the label: it does not need an audio file.
 
 ## Toolchain and reproduction
 

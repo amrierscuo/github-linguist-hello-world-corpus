@@ -1,24 +1,24 @@
 # 0540: PlantUML: `.iuml`
 
-Role: Includes PlantUML with greeting variable definition, separate diagram driver.
+Role: PlantUML include with a greeting variable definition, separate diagram driver.
 
-Origin: Original source written for the specific role of the variant, using the mentioned documentation.
+Origin: Original source written for the specific role of the variant, using the cited documentation.
 
 Required toolchain: Official PlantUML MIT Light sequence-diagram parser/renderer, PlantUML version 1.2026.8 / 149874a [2026-09-05 15:59:17 UTC]. The exact toolchain version for this variant was not verified in this batch.
 
-Proposed verification procedure, not performed, by the directory of the variant:
+Proposed verification procedure, not performed, from the variant directory:
 
 ```text
 java -jar plantuml.jar -tsvg driver.puml
 ```
 
-Expected result: Label Hello, World! in SVG
+Expected result: Label Hello, World! in the SVG
 
 Individual status: artifact created `true`, syntax verified `false`, behavior verified `false`. Greeting data or configuration alone does not establish execution.
 
 Blockers:
 
-- The variant has not been subject to a new test of the original parser/compiler/runtime; the verifications of the main source are not inherited.
+- The variant has not been tested again with the original parser/compiler/runtime; the verifications of the main source are not inherited.
 
 SHA-256 of variant files:
 

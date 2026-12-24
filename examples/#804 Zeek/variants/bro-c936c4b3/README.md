@@ -6,13 +6,13 @@ Origin: copy of the original `examples/#804 Zeek/hello.zeek` file.
 
 Main artifact: `hello.bro`.
 
-Control provided, from the folder of the variant:
+Planned check, from the variant folder:
 
 ```text
 zeek hello.bro
 ```
 
-Expected result: Hello, World!.
+Expected result: Hello, World!
 
 Status: created; syntax and behavior not verified.
 

@@ -1,6 +1,6 @@
 # #816 fish
 
-Play fish and expand the wave variable.
+Interpret fish and expand the greeting variable.
 
 ## Toolchain
 
@@ -21,7 +21,7 @@ syntax and behavior verified.
 
 
 Real check 2026-10-08T13:38:35.831384+00:00: [log](verification/result.json).
-The log includes SHA-256 of sources/checker, versions, commands, exit codes, stdout/stderr and verification field.
+The log includes SHA-256 of sources/checker, versions, commands, exit codes, stdout/stderr and the scope of the check.
 
 ## Primary sources
 

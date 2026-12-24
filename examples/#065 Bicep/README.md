@@ -4,9 +4,9 @@ Canonical entry from the corpus's `reference/languages.yml`. The reference and i
 
 ## Goal
 
-Fill out an output Bicep constant greeting = Hello, World!.
+Compile a constant Bicep output greeting = Hello, World!.
 
-The verification runs the compiler and controls the output ARM generated. It does not require Azure credentials or resource distribution.
+The verification runs the compiler and checks the generated ARM output. It does not require Azure credentials or resource deployment.
 
 ## Toolchain and reproduction
 
@@ -24,11 +24,11 @@ Check hello.json: outputs.greeting == {"type":"string","value":"Hello, World!"}.
 
 ## Expected result and status
 
-Exit 0 and output ARM JSON exactly the same as the constant request.
+Exit 0 and output ARM JSON exactly matching the requested constant.
 
 Artifact created: yes. syntax verified: yes. behavior verified: yes.
 
-The `verification/toolchain.json` log records actual commands, versions/origin of the toolchain, output codes, stdout/stderr and SHA-256 of the proven sources.
+The `verification/toolchain.json` log records actual commands, versions/origin of the toolchain, exit codes, stdout/stderr and SHA-256 of the tested sources.
 
 ## Primary sources
 

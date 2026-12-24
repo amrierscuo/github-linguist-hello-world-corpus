@@ -1,6 +1,6 @@
 # #165 Dhall
 
-Evaluate an interpolated Text Dhall value and get Hello, World! without newline.
+Evaluate an interpolated Dhall Text value and obtain Hello, World! without a newline.
 
 ## Toolchain
 
@@ -18,10 +18,10 @@ Type Text; export text returns exactly Hello, World!, exit 0.
 
 syntax and behavior verified.
 
-The type checker and the official normalizer solve targets: Text and interpolation. Source does not matter network resources.
+The official type checker and normalizer resolve target : Text and the interpolation. The source does not import network resources.
 
 Actual verification of 2026-10-08T11:56:10.980886+00:00 on Windows x64: [log](verification/result.json).
-Hash of sources/checker, real versions and commands, output codes, stdout/stderr and test limits are in the log.
+Hashes of sources/checker, actual versions and commands, exit codes, stdout/stderr and test limits are in the log.
 
 ## Primary sources and format reference
 

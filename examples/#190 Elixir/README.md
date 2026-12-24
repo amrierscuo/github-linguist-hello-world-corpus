@@ -1,10 +1,10 @@
 # #190 Elixir
 
-Run an Elixir script that prints Hello, World! followed by newline.
+Run an Elixir script that prints Hello, World! followed by a newline.
 
 Canonical type `programming`, language_id `100`.
 
-Suggested toolchain: Elixir 1.x with Erlang/OTP compatible.
+Suggested toolchain: Elixir 1.x with compatible Erlang/OTP.
 
 From the example directory:
 
@@ -12,7 +12,7 @@ From the example directory:
 elixir hello.exs
 ```
 
-Expected result: exact stdout `Hello, World!\n`, 0. output
+Expected result: exact stdout `Hello, World!\n`, exit code 0.
 
 The script does not start network applications. The command also requires the Erlang runtime of the distribution.
 

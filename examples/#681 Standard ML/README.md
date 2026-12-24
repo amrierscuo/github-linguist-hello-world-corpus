@@ -2,7 +2,7 @@
 
 Canonical entry `Standard ML`, type `programming`, language_id `357`.
 
-Fill and execute a standard ML source with concatenation and print.
+Compile and run a Standard ML source with concatenation and print.
 
 ## Toolchain and reproduction
 
@@ -10,13 +10,13 @@ Original Poly/ML Standard ML compiler/interpreter, Poly/ML 5.7.1 Release. Test e
 
 Authentic Ubuntu Poly/ML 5.7.1, extracted under work.
 
-Command/procedure from the directory of the example, unless explicit indications:
+Command/procedure from the directory of the example, unless explicitly indicated otherwise:
 
 ```text
 poly --script hello.sml
 ```
 
-Expected result: Hello, World! in the conformed result, according to the framework described.
+Expected result: Hello, World! in the conforming result, according to the described scope.
 
 ## Status and evidence
 

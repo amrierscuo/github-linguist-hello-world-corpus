@@ -19,7 +19,7 @@ Run `python evaluate_measure.py`.
 
 Canonical entry `TMDL`, type `data`, language_id `769162295`.
 
-Describe a tabular TMDL model with an original DAX size that returns greeting.
+Describe a TMDL tabular model with an original DAX measure that returns the greeting.
 
 ## Toolchain and reproduction
 
@@ -27,19 +27,19 @@ Required genuine Microsoft.AnalysisServices.Tabular TmdlSerializer compiler/runt
 
 Requires Microsoft.AnalysisServices.Tabular TOM/TmdlSerializer and tabular engine for DAX.
 
-Command/procedure from the directory of the example, unless explicit indications:
+Command/procedure from the directory of the example, unless explicitly indicated otherwise:
 
 ```text
 TmdlSerializer.DeserializeModelFromFolder(directory); in a compatible tabular engine evaluate the measure Greeting[Hello].
 ```
 
-Expected result: Hello, World! in the conformed result, according to the framework described.
+Expected result: Hello, World! in the compliant result, according to the framework described.
 
 ## Status and evidence
 
 Artifact **created**; syntax verification **pending**; behavioral verification **pending**.
 
-Model and table original sources; parser/engine not available. No Power BI service or remote account required for future local verification.
+Original model and table sources; parser/engine not available. No Power BI service or remote account required for future local verification.
 
 Remaining requirements:
 

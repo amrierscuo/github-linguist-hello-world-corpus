@@ -2,18 +2,18 @@
 
 TI program - 84 Plus tokenized and container/checksum products really from the original library tivars; source Disp original and generator included. No calculator/emulator execution declared.
 
-Origin: producer/serializer original executed, as recorded in the log.
+Origin: original producer/serializer executed, as recorded in the log.
 
 Main artifact: `hello.8xp`.
 
-Control provided:
+Planned check:
 
 ```text
 python --version
 python generate.py
 ```
 
-Expected result: tivars reinterprets identical "Hello, World!"; execution on TI - 84 Plus still hanging.
+Expected result: tivars reads back Disp "Hello, World!" identically; execution on TI-84 Plus still pending
 
 State: created; syntax verified; behavior not verified.
 
@@ -23,7 +23,7 @@ Actual scope: Native serialization/tokenization and roundtrip with tivars. The p
 
 Log: `verification/result.json`; SHA-256 of each source/support file of the variant, commands, exit code and actual output. Build/cache remain under `work/verify_extensions_561_836`.
 
-Blocks: Execution of the program on calculator/emulator TI - 84 Plus still hanging.
+Blockers: execution of the program on a TI-84 Plus calculator/emulator is still pending.
 
 Primary sources:
 

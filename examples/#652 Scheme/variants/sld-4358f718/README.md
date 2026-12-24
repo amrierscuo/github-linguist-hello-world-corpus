@@ -2,17 +2,17 @@
 
 Bookcase Scheme R7RS-small, distinct from a R5RS program.
 
-Provenience: original example written for the role of this suffix.
+Origin: original example written for the role of this suffix.
 
 Main artifact: `hello.sld`.
 
-Control provided, from the folder of the variant:
+Planned check, from the variant folder:
 
 ```text
 R7RS runtime: import (corpus greeting), display (greeting)
 ```
 
-Expected result: greeting function returns Hello, World!.
+Expected result: greeting function returns Hello, World!
 
 Status: created; syntax and behavior not verified.
 

@@ -11,7 +11,7 @@ Run `isabelle build -v -D . Hello; isabelle build_log -v Hello`.
 <details>
 <summary>Earlier instructions and evidence</summary>
 
-Define a Isabelle ROOT session that compiles the original greeting theory.
+Define an Isabelle ROOT session that compiles the original greeting theory.
 
 ## Toolchain
 
@@ -27,9 +27,9 @@ Hello session based on HOL resolved; imported Hello theory and lemma/value of gr
 
 ## Status
 
-Syntax and behavioral verification pending.
+Syntax and behavior verification pending.
 
-ROOT is the canonical file of the session. Hello.thy is included as a consumer to make the build result verifiable; it does not declare the format verification by a parser made here.
+ROOT is the canonical file of the session. Hello.thy is included as a consumer to make the build result verifiable; it does not declare format verification by a parser made here.
 
 Remaining requirements:
 - Isabelle session build unavailable; ROOT and consumer remain pending.

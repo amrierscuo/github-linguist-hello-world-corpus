@@ -1,6 +1,6 @@
 # #731 TypeSpec
 
-Fill out a TypeSpec model with literal string of greeting.
+Compile a TypeSpec model with a string literal of the greeting.
 
 ## Toolchain
 
@@ -18,10 +18,10 @@ Hello, World!
 
 syntax and behavior verified.
 
-It is used compile/NodeHost of the original compiler and reads the actual type of property; the model describes a constraint of the contract.
+compile/NodeHost of the original compiler is used and the actual type of the property is read; the model describes a constraint of the contract.
 
 Real check 2026-10-08T13:30:14.870000+00:00: [log](verification/result.json).
-The log includes SHA-256 of sources/checker, versions, commands, exit codes, stdout/stderr and verification field.
+The log includes SHA-256 of sources/checker, versions, commands, exit codes, stdout/stderr and the scope of the check.
 
 ## Primary sources
 

@@ -2,16 +2,16 @@
 
 Original stage `rchit`. File: `hello.rchit`.
 
-Status: syntax verified, behavior pendant.
+Status: syntax verified, behavior pending.
 
-From this folder, with the installed tools and a temporary output out of the corpus:
+From this folder, with the tools installed and a temporary output outside the corpus:
 
 ```sh
 glslangValidator -V --target-env vulkan1.2 -S rchit hello.rchit -o <output>/hello.spv
 spirv-val --target-env vulkan1.2 <output>/hello.spv
 ```
 
-Execution of the Vulkan pipeline of the still pending rchit stage; compilation and validation SPIR -V managed for this file.
+Execution of the rchit stage in the Vulkan pipeline is still pending; SPIR-V compilation and validation succeeded for this file.
 
 [Actual log](../../verification/opengl_native.json) records versions, UTC timestamp, commands, exit codes, stdout/stderr, source SHA256 and per-file results. The shader bytes are unchanged. [Main procedure](../../README.md).
 

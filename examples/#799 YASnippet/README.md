@@ -2,7 +2,7 @@
 
 Canonical entry and order from `reference/languages.yml`.
 
-Expand a YASnippet with the default World.
+Expand a YASnippet snippet with the default World.
 
 ## Toolchain and reproduction
 
@@ -12,7 +12,7 @@ GNU Emacs 29.3 + original YASnippet 0.14.0. Run from the example folder:
 emacs -Q --batch --load <YASnippet-0.14.0>/yasnippet.el --load verify.el
 ```
 
-Install YASnippet original 0.14.0 and replace the path between angular brackets.The checker uses the original parser for metadata, records the snippet in text-mode, expands the trigger greeting and verification full text and placeholder 1 World still active.
+Install the original YASnippet 0.14.0 and replace the path between angle brackets. The checker uses the original parser for metadata, registers the snippet in text-mode, expands the greeting trigger and verifies the full text and that placeholder 1 World is still active.
 
 `-Q` disables the personal configuration of Emacs.
 

@@ -11,7 +11,7 @@ Run `chpl hello.chpl -o greeting; ./greeting`.
 <details>
 <summary>Earlier instructions and evidence</summary>
 
-Fill out a Chapel program that prints Hello, World! followed by LF.
+Compile a Chapel program that prints Hello, World! followed by LF.
 
 Canonical type: `programming`; `language_id`: `55`.
 
@@ -24,11 +24,11 @@ chpl hello.chpl -o hello
 ./hello
 ```
 
-Expected result: exact stdout `Hello, World!\n`, 0. output
+Expected result: exact stdout `Hello, World!\n`, exit code 0.
 
 Chapel allows a module level instruction sequence; writeln is available without explicit import.
 
-Initial state: artifact created, syntax and behavioral verification pending. Specific toolchain not yet performed on this example; syntax and behavior remain to be checked.
+Initial state: artifact created, syntax and behavioral verification pending. Specific toolchain not yet run on this example; syntax and behavior remain to be checked.
 
 Primary sources or original references of the project:
 

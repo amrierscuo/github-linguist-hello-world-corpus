@@ -15,15 +15,15 @@ Run `hello `.
 
 Canonical entry `HIP`, type `programming`, language_id `674379998`.
 
-Run a HIP kernel that writes thirteen byte ASCII on GPU, copy them to the host side and compare the greeting.
+Run a HIP kernel that writes thirteen ASCII bytes on the GPU, copy them to the host side and compare the greeting.
 
 ## Toolchain and reproduction
 
 Required genuine toolchain not available/configured, unavailable / not verified. Test environment: **Windows x64, Ubuntu 24.04 WSL2 for Linux tools**.
 
-Requires HIP/ROCm or compatible NVIDIA backend, hipcc and GPU/runtime available. The code controls allocation, launch, synchronization, copy and release errors.
+Requires HIP/ROCm or compatible NVIDIA backend, hipcc and GPU/runtime available. The code checks allocation, launch, synchronization, copy and release errors.
 
-Command/procedure from the directory of the example, unless explicit indications:
+Command/procedure from the directory of the example, unless explicitly indicated otherwise:
 
 ```text
 hipcc hello.hip -o build/hello; ./build/hello
@@ -35,7 +35,7 @@ Expected result: Kernel executed; exact readback Hello, World!; exit 0.
 
 Artifact **created**; syntax verification **pending**; behavioral verification **pending**.
 
-The greeting comes from bytes written by the kernel. The compilation as normal C++ would ignore semantics/device HIP and is not presented as a verification. Hardware/toolchain absent.
+The greeting comes from bytes written by the kernel. Compilation as normal C++ would ignore HIP semantics/device and is not presented as a verification. Hardware/toolchain absent.
 
 Remaining requirements:
 

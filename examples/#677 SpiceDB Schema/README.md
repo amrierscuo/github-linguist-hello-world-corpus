@@ -11,7 +11,7 @@ Run `zed schema write hello.zed; create the caveated fixture relationship; zed p
 <details>
 <summary>Earlier instructions and evidence</summary>
 
-Validate a SpiceDB scheme and a caveat that allows reading message is greeting.
+Validate a SpiceDB schema and a caveat that allows reading when message is the greeting.
 
 Canonical type `data`, language_id `864005057`.
 
@@ -23,18 +23,18 @@ From the example directory:
 zed validate hello.zed; evaluate the greeting caveat in an isolated SpiceDB backend with message="Hello, World!".
 ```
 
-Expected result: accepted scheme; caveat greeting true only for Hello, World!.
+Expected result: schema accepted; caveat greeting true only for Hello, World!.
 
 The example does not change a permission database. The exact command depends on the zed version.
 
-Initial state: created; syntax and behavioral verification pending. Toolchain not yet performed: syntax and behavior remain pending.
+Initial state: created; syntax and behavioral verification pending. Toolchain not yet run: syntax and behavior remain pending.
 
 Sources:
 
 - [SpiceDB schema](https://authzed.com/docs/spicedb/concepts/schema)
 - [SpiceDB caveats](https://authzed.com/docs/spicedb/concepts/caveats)
 
-zed validated also accepts raw .zed files; the control of the caveat in a backend remains a distinct requirement. [Original CLI](https://github.com/authzed/zed/blob/main/internal/cmd/validate.go).
+zed validate also accepts raw .zed files; checking the caveat in a backend remains a distinct requirement. [Original CLI](https://github.com/authzed/zed/blob/main/internal/cmd/validate.go).
 
 ## Extension coverage
 

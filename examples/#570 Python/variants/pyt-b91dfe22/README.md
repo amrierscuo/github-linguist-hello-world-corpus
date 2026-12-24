@@ -2,17 +2,17 @@
 
 Python Toolbox ArcGIS with Toolbox class and a tool without dataset.
 
-Provenience: original example written for the role of this suffix.
+Origin: original example written for the role of this suffix.
 
 Main artifact: `hello.pyt`.
 
-Control provided, from the folder of the variant:
+Planned check, from the variant folder:
 
 ```text
 ArcGIS Pro: load hello.pyt, execute Greeting
 ```
 
-Expected result: Hello, World! message.
+Expected result: message Hello, World!
 
 Status: created; syntax and behavior not verified.
 

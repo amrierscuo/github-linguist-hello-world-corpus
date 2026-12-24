@@ -18,10 +18,10 @@ Exit 0; stdout exactly Hello, World! plus newline.
 
 syntax and behavior verified.
 
-The syntax gen2 uses braces and [export] for main. print does not add newline: the source specifies it. The official bundle contains interpreters and modules; it is used its track directly.
+The gen2 syntax uses braces and [export] for main. print does not add a newline: the source specifies it. The official bundle contains the interpreter and modules; its binary is used directly.
 
 Actual verification of 2026-10-08T11:56:15.636441+00:00 on Windows x64: [log](verification/result.json).
-Hash of sources/checker, real versions and commands, output codes, stdout/stderr and test limits are in the log.
+Hashes of sources/checker, actual versions and commands, exit codes, stdout/stderr and test limits are in the log.
 
 ## Primary sources and format reference
 

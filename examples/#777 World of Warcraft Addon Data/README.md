@@ -35,27 +35,27 @@ Run `npm ci --ignore-scripts; node build.cjs; node check.cjs`.
 
 Canonical entry `World of Warcraft Addon Data`, type `data`, language_id `396`.
 
-Addon World of Warcraft original: TOC Greeting.toc declares title and version and charge Greeting.lua, which prints `Hello, World!`.
+Original World of Warcraft addon: the TOC Greeting.toc declares title and version and loads Greeting.lua, which prints `Hello, World!`.
 
 ## Toolchain and reproduction
 
 World of Warcraft native addon loader, unavailable / not verified. Test environment: **Windows x64, Ubuntu 24.04 WSL2 for Linux tools**.
 
-The Interface 110200 field declares a 11.2.0 retail target, not a pretext for compatibility with any future version. For other clients, please explicitly update that target and check with the client loader. Source: Blizzard original UI sources distributed in the mirror indicated.
+The Interface 110200 field declares an 11.2.0 retail target, not a claim of compatibility with any future version. For other clients, please explicitly update that target and check with the client loader. Source: original Blizzard UI sources distributed in the indicated mirror.
 
-Command/procedure from the directory of the example, unless explicit indications:
+Command/procedure from the directory of the example, unless explicitly indicated otherwise:
 
 ```text
 In the compatible client, place Greeting.toc and Greeting.lua in Interface/AddOns/Greeting; enable the addon; reload the interface and watch the greeting in the chat.
 ```
 
-Expected result: Loader accepts Greeting.toc, charge Greeting.lua and appears Hello, World! in the chat.
+Expected result: The client accepts Greeting.toc, loads Greeting.lua and shows Hello, World! in the chat window.
 
 ## Status and evidence
 
 Artifact **created**; syntax verification **pending**; behavioral verification **pending**.
 
-The TOC title and the script have a real purpose, but only one Lua test would not wait for the TOC loading: both flags remain false.
+The TOC title and the script have a real purpose, but a Lua test alone would not attest the TOC loading: both flags remain false.
 
 Remaining requirements:
 

@@ -27,7 +27,7 @@ Command/procedure from the example directory:
 B4J IDE: File > New > Non-UI Project; replace the Main module with Main.bas; Run in Release; check the log.
 ```
 
-Expected result: Successful Build and a Hello, World! row in the application log.
+Expected result: Build succeeded and one line Hello, World! in the application log.
 
 ## Status and evidence
 

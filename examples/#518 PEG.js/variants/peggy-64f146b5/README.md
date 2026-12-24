@@ -4,25 +4,25 @@
 
 **Syntax and behavior verified** for `.peggy`. Peggy builds the parser and verifies exact greeting acceptance and rejection of a different input. [Recorded evidence](../../verification/native_20261104_followup_2e7065676779.json).
 
-Role: Alias extension for the same text format as the main source.
+Role: extension alias for the same text format as the main source.
 
 Origin: Byte-identical copy of the original corpus source: examples/#518 PEG.js / hello.pegjs.
 
 Required toolchain: Node.js 22.20.0 + Peggy. The exact toolchain version for this variant was not verified in this batch.
 
-Proposed verification procedure, not performed, by the directory of the variant:
+Proposed verification procedure, not performed, from the variant directory:
 
 ```text
 Use the toolchain from the main README on the file hello.peggy; any generated files and renames required by the compiler go in a working directory.
 ```
 
-Expected result: recognized greeting, wrong input refused.
+Expected result: greeting recognized, wrong input rejected.
 
 Status before this check: artifact created `true`, syntax verified `false`, behavior verified `false`. Greeting data or configuration alone does not establish execution.
 
 Blockers:
 
-- The variant has not been subject to a new test of the original parser/compiler/runtime; the verifications of the main source are not inherited.
+- The variant has not been tested again with the original parser/compiler/runtime; the verifications of the main source are not inherited.
 
 SHA-256 of variant files:
 

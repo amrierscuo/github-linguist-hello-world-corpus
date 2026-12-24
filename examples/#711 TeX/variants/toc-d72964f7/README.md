@@ -2,17 +2,17 @@
 
 Fragment LaTeX handwritten summary in contentline format; not declared as a compilation output.
 
-Provenience: original example written for the role of this suffix.
+Origin: original example written for the role of this suffix.
 
 Main artifact: `hello.toc`.
 
-Control provided, from the folder of the variant:
+Planned check, from the variant folder:
 
 ```text
 LaTeX: read this fragment in an isolated document using tableofcontents
 ```
 
-Expected result: summary includes Hello, World!.
+Expected result: table of contents includes Hello, World!
 
 Status: created; syntax and behavior not verified.
 

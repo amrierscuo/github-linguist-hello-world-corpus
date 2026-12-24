@@ -14,7 +14,7 @@ cc -std=c11 -Wall -Wextra hello.c -o hello
 ./hello
 ```
 
-Expected result: exact stdout `Hello, World!\n`, 0. output
+Expected result: exact stdout `Hello, World!\n`, exit code 0.
 
 The ctangle check covers the .w source; C compilation checks the extracted code. Typesetting with cweave/TeX is a separate step.
 

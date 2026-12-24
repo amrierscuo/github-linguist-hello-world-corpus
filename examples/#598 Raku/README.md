@@ -1,6 +1,6 @@
 # #598 Raku
 
-Run Raku and print your greeting.
+Run Raku and print the greeting.
 
 Canonical type `programming`, language_id `283`.
 
@@ -12,7 +12,7 @@ From the example directory:
 raku hello.raku
 ```
 
-Expected result: stdout Hello, World! and newline.
+Expected result: stdout Hello, World! and a newline.
 
 The source requires Raku; Perl5 does not verify its language.
 

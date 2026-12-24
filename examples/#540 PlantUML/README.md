@@ -2,27 +2,27 @@
 
 Canonical entry `PlantUML`, type `data`, language_id `833504686`.
 
-Render a PlantUML sequence diagram with greeting on the message.
+Render a PlantUML sequence diagram with the greeting on the message.
 
 ## Toolchain and reproduction
 
 Official PlantUML MIT Light sequence-diagram parser/renderer — PlantUML version 1.2026.8 / 149874a [2026-09-05 15:59:17 UTC]. Test environment: **Windows x64, Ubuntu 24.04 WSL2 for Linux tools**.
 
-PlantUML 1.2026.8 MIT Official Light and Java 21; sequence does not require Graphviz for rendering.
+Official PlantUML 1.2026.8 MIT Light and Java 21; sequence diagrams do not require Graphviz for rendering.
 
-Command/procedure from the directory of the example, unless explicit indications:
+Command/procedure from the directory of the example, unless explicitly indicated otherwise:
 
 ```text
 java -jar /path/to/plantuml-1.2026.8.jar -tsvg hello.puml
 ```
 
-Expected result: The conformed result contains Hello, World!, according to the framework described.
+Expected result: The conforming result contains Hello, World!, according to the described scope.
 
 ## Status and evidence
 
 Artifact **created**; syntax **verified**; behavior **verified**.
 
-The real maker produces SVG and the verification reads the node text of the arrow, with Hello, World! exact. SVG compiled remains in work.
+The real renderer produces SVG and the verification reads the text node of the arrow, with exact Hello, World!. The compiled SVG remains in work.
 
 Remaining requirements:
 

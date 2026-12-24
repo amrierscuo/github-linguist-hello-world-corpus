@@ -2,7 +2,7 @@
 
 Canonical entry `AutoHotkey`, type `programming`, `language_id: 26`.
 
-Send Hello, World! and LF to the stdout stream and finish AutoHotkey v2.
+Send Hello, World! and LF to the stdout stream and terminate AutoHotkey v2.
 
 ## Toolchain and reproduction
 
@@ -22,7 +22,7 @@ Exit 0; stdout captured exactly Hello, World! followed by LF.
 
 Artifact **created**; syntax **verified**; behavior **verified**.
 
-FileAppend with destination * writes on stdout. A GUI Windows launcher may not show it directly in the prompt: acquire or redirect stdout, as in the recorded test. No window/hotkey is created.
+FileAppend with destination * writes to stdout. A Windows GUI launcher may not show it directly in the prompt: capture or redirect stdout, as in the recorded test. No window/hotkey is created.
 
 Remaining requirements:
 

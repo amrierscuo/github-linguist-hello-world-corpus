@@ -4,23 +4,23 @@
 
 **Syntax and behavior verified** on November 4, 2026. Load existing compiled unchanged Effects sample; apply its native Direct3D 10 pass, render a full-screen triangle to a 13 x 1 UNORM texture, read RGBA and compare decoded greeting. [Evidence](../../verification/native_20261104_hlsl_fx_result.json).
 
-Role: Effect HLSL Effects10 with technique/pass and shader pixels; do not compute shader hlsl renamed.
+Role: HLSL Effects10 effect with technique/pass and pixel shader; not a renamed HLSL compute shader.
 
 Type: **adapted**. Starting model: examples/#278 HLSL/hello.hlsl; adapted/original content for this suffix.
 
-Original variable adapted to the role of the suffix; the existing main files are not modified. No verification is inherited from the model.
+Original variant adapted to the role of the suffix; the existing main files are not modified. No verification is inherited from the model.
 
 ## Verification command or procedure
 
-From the directory of the variant, except for explicit references to the model. `<output>`
-indicates an external temporary directory; dependencies and compiled products do not
+From the variant directory, except for explicit references to the model. `<output>`
+indicates an external temporary directory; dependencies and compiled products are not
 part of the deliverable.
 
 ```text
 FXC: fxc /T fx_4_0 /Fo <output>/hello.fxo hello.fx; load the effect in a D3D10 harness and read 13 pixels.
 ```
 
-Expected result: Accepted effect; 13 pixel codify Hello, World!.
+Expected result: Effect accepted; 13 pixels encode Hello, World!.
 
 ## Earlier status
 Artifact: **created**.

@@ -2,17 +2,17 @@
 
 Zsh Prompt Theme: PROMPT modification in the trial process alone.
 
-Provenience: original example written for the role of this suffix.
+Origin: original example written for the role of this suffix.
 
 Main artifact: `hello.zsh-theme`.
 
-Control provided, from the folder of the variant:
+Planned check, from the variant folder:
 
 ```text
 zsh -f -c 'source ./hello.zsh-theme; print -r -- "$PROMPT"'
 ```
 
-Expected result: prompt includes Hello, World!.
+Expected result: prompt include Hello, World!
 
 Status: created; syntax and behavior not verified.
 

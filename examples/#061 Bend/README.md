@@ -4,7 +4,7 @@ Canonical entry from the corpus's `reference/languages.yml`. The reference and i
 
 ## Goal
 
-Print Hello, World! through IO.print in the dialect Bend 2.
+Print Hello, World! through IO.print in the Bend 2 dialect.
 
 The original Bend 2 compiler is executed via Bun. The JavaScript backend produces the program then executed by Node; the compiler runtime effs must be available next to the output. This test covers Bend 2, not the previous HVM runtime.
 
@@ -29,7 +29,7 @@ exact stdout: Hello, World! followed by newline; exit 0.
 
 Artifact created: yes. syntax verified: yes. behavior verified: yes.
 
-The `verification/toolchain.json` log records actual commands, versions/origin of the toolchain, output codes, stdout/stderr and SHA-256 of the proven sources.
+The `verification/toolchain.json` log records actual commands, versions/origin of the toolchain, exit codes, stdout/stderr and SHA-256 of the tested sources.
 
 ## Primary sources
 

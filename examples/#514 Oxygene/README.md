@@ -11,7 +11,7 @@ Run from this directory: `ebuild Hello.oxygene && Bin\Release\Hello.exe`.
 <details>
 <summary>Earlier instructions and evidence</summary>
 
-Fill out an Oxygene entry point for .NET that writes in console.
+Compile an Oxygene entry point for .NET that writes to the console.
 
 Canonical type `programming`, language_id `269`.
 
@@ -23,7 +23,7 @@ From the example directory:
 ebuild Hello.elements
 ```
 
-Expected result: .NET printing program Hello, World!.
+Expected result: .NET program prints Hello, World!.
 
 To complete the build you also need an Elements project that is consistent with the compiler available.
 

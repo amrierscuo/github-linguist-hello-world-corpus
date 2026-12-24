@@ -4,9 +4,9 @@ Canonical entry and order from reference/languages.yml. The source and fixtures 
 
 ## Goal
 
-Fill out PogoScript and print Hello, World!.
+Compile PogoScript and print Hello, World!.
 
-The original CLI Pogo compiles the .pogo file and performs it in Node. audience is a language variable, console.log is the IO of the JavaScript backend.
+The original Pogo CLI compiles the .pogo file and runs it in Node. audience is a language variable, console.log is the IO of the JavaScript backend.
 
 ## Toolchain and reproduction
 

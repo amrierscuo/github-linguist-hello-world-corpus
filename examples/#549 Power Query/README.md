@@ -19,9 +19,9 @@ Canonical entry and order from reference/languages.yml. The source and fixtures 
 
 ## Goal
 
-Evaluate an expression PowerQuery M and get Hello, World!.
+Evaluate a PowerQuery M expression and get Hello, World!.
 
-The alloy Audience and Greeting; & concatenates strings and in returns the value. The program is M, distinguished from PowerShell.
+let binds Audience and Greeting; & concatenates strings and in returns the value. The program is M, distinct from PowerShell.
 
 ## Toolchain and reproduction
 
@@ -39,9 +39,9 @@ Result string Hello, World!.
 
 Artifact created: yes. syntax verified: no. behavior verified: no.
 
-Documented source; no original parser/compiler/runtime performed for this item.
+Documented source; no original parser/compiler/runtime was run for this item.
 
-Commitments: Engine PowerQuery not prepared; parsing/evaluation pendants.
+Blockers: PowerQuery engine not set up; parsing/evaluation pending.
 
 ## Primary sources
 

@@ -11,7 +11,7 @@ Run `scala Check.scala using the Scalate runtime`.
 <details>
 <summary>Earlier instructions and evidence</summary>
 
-Rendering an Scaml template.
+Render a Scaml template.
 
 ## Toolchain
 
@@ -19,7 +19,7 @@ Scalate Scaml; Scala/JVM
 
 ## Procedure
 
-Upload hello.scaml with Scaled Engine Template and render the template; record API/version.
+Load hello.scaml with the Scalate template engine and render the template; record API/version.
 
 ## Expected result
 
@@ -27,12 +27,12 @@ Hello, World!
 
 ## Status
 
-Syntax and behavioral verification pending.
+Syntax and behavior verification pending.
 
 
 
 Remaining requirements:
-- Scales engine/dependency graph not predisposed.
+- Scalate engine/dependency graph not set up.
 
 ## Primary sources
 

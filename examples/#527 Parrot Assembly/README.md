@@ -15,21 +15,21 @@ Run `parrot hello.pasm`.
 
 Canonical entry `Parrot Assembly`, type `programming`, language_id `279`.
 
-Perform PASM instructions that set the string log and invoke print.
+Run PASM instructions that set the string register and invoke print.
 
 ## Toolchain and reproduction
 
 Required genuine compiler/runtime, unavailable / not verified. Test environment: **Windows x64, Ubuntu 24.04 WSL2 for Linux tools**.
 
-It requires Parrot VM with frontend PASM.
+It requires Parrot VM with the PASM frontend.
 
-Command/procedure from the directory of the example, unless explicit indications:
+Command/procedure from the directory of the example, unless explicitly indicated otherwise:
 
 ```text
 parrot hello.pasm
 ```
 
-Expected result: The conformed result contains Hello, World!, according to the framework described.
+Expected result: The conforming result contains Hello, World!, according to the described scope.
 
 ## Status and evidence
 

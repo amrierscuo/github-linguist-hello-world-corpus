@@ -4,7 +4,7 @@
 
 **Syntax and behavior verified** for `.cxx`. Variant only. Main language status and other suffixes unchanged. [Recorded evidence](../../verification/native_20261104_followup_2e637878.json).
 
-Role: Textual Alias of the same format and of the same program/dataset of the original model.
+Role: textual alias of the same format and the same program/dataset as the original model.
 
 Variant type: **alias**. Byte-identical copy of examples/#085 C++/hello.cpp
 
@@ -12,15 +12,15 @@ Byte-identical copy of the stated model: byte equality is not equivalent to a ne
 
 ## Verification command or procedure
 
-From the directory of the variant, except for explicit references to the model. `<output>`
-indicates an external temporary directory; dependencies and compiled products do not
+From the variant directory, except for explicit references to the model. `<output>`
+indicates an external temporary directory; dependencies and compiled products are not
 part of the deliverable.
 
 ```text
 g++ -x c++ hello.cxx -o <output>/hello; <output>/hello
 ```
 
-Expected result: Exit 0; exit program 0, stdout Hello, World! plus newline.
+Expected result: Compilation exit 0; program exit 0, stdout Hello, World! plus a newline.
 
 ## Earlier status and evidence
 Artifact: **created**.

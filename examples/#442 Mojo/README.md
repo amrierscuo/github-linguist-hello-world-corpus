@@ -17,7 +17,7 @@ Run `mojo hello.mojo`.
 
 Canonical entry `Mojo`, type `programming`, language_id `1045019587`.
 
-Print greeting from the main fn entry point of Mojo.
+Print the greeting from the Mojo fn main entry point.
 
 ## Toolchain and reproduction
 
@@ -25,7 +25,7 @@ Required genuine toolchain not available/configured, unavailable / not verified.
 
 Requires official Modular Mojo distribution with compatible runtime.
 
-Command/procedure from the directory of the example, unless explicit indications:
+Command/procedure from the directory of the example, unless explicitly indicated otherwise:
 
 ```text
 mojo hello.mojo

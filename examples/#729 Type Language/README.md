@@ -11,7 +11,7 @@ Run `python tl.py with Telethon generator and runtime`.
 <details>
 <summary>Earlier instructions and evidence</summary>
 
-Fill out a manufacturer in the Type Language TL of Telegram.
+Compile a constructor in Telegram's TL Type Language.
 
 ## Toolchain
 
@@ -19,7 +19,7 @@ TL compiler and generated runtime
 
 ## Procedure
 
-Fill hello.tl with a compatible TL tool; build Greeting(text= "Hello, World!") and check roundtrip.
+Compile hello.tl with a compatible TL tool; build Greeting(text= "Hello, World!") and check the roundtrip.
 
 ## Expected result
 
@@ -27,9 +27,9 @@ Hello, World!
 
 ## Status
 
-Syntax and behavioral verification pending.
+Syntax and behavior verification pending.
 
-The scheme does not invent a ID constructor: the compiler must calculate it from the canonical constructor.
+The schema does not invent a constructor ID: the compiler must calculate it from the canonical constructor.
 
 Remaining requirements:
 - TL compiler/runtime for the original schema not set up.

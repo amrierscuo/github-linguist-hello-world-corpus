@@ -2,17 +2,17 @@
 
 OSM XML synthetic test; it does not describe a real place and should not be loaded on OpenStreetMap.
 
-Provenience: original example written for the role of this suffix.
+Origin: original example written for the role of this suffix.
 
 Main artifact: `hello.osm`.
 
-Control provided, from the folder of the variant:
+Planned check, from the variant folder:
 
 ```text
 OSM parser local only
 ```
 
-Expected result: well-formed XML that preserves the greeting; application schema and import have not been verified.
+Expected result: well-formed XML that preserves the greeting; schema/application import not verified
 
 Status: created; syntax and behavior not verified.
 

@@ -4,13 +4,13 @@ Canonical entry `NMODL`, type `programming`, `language_id: 136456478`.
 
 ## Goal
 
-Fill and load a NMODL mechanism that prints greetings during `INITIAL`, executed by `finitialize` in NEURON.
+Compile and load an NMODL mechanism that prints the greeting during `INITIAL`, executed by `finitialize` in NEURON.
 
 ## Toolchain and reproduction
 
-Authentic test with NEURON 9.0.1, CPython 3.12.3 and GCC 13.3.0 on Ubuntu 24.04 WSL2 x86_64. The runtime comes from the official Linux wheel NEURON; compiler and development header must be available.
+Genuine test with NEURON 9.0.1, CPython 3.12.3 and GCC 13.3.0 on Ubuntu 24.04 WSL2 x86_64. The runtime comes from the official NEURON Linux wheel; compiler and development headers must be available.
 
-Copy `greeting.mod` and `check.hoc` in a temporary directory. After installing NEURON in the chosen Python and made available `nrnivmodl` and `nrniv` in PATH:
+Copy `greeting.mod` and `check.hoc` into a temporary directory. After installing NEURON in the chosen Python and making `nrnivmodl` and `nrniv` available in PATH:
 
 ```sh
 nrnivmodl greeting.mod
@@ -27,7 +27,7 @@ Artifact created: yes. syntax verified: yes. behavior verified: yes.
 
 Translation, compilation and linking finish with exit code 0. The NEURON process loads `greeting.mod`, inserts it into the section and produces the greeting only once during initialization. The previous test with `nocmodl` 8.2.2 remains in [verification/native.json](verification/native.json). The new complete test is [verification/runtime.json](verification/runtime.json), with versions, commands, output, relevant environment and SHA-256 of the sources and of the compiled library. The original sources have not changed.
 
-The compilation log keeps a `make` warning on the clock scrap of the mounted filesystem, equal to 0, 013 seconds. Linking, loading and running the mechanism have been successful.
+The compilation log keeps a `make` warning about the clock skew of the mounted filesystem, equal to 0.013 seconds. Linking, loading and running the mechanism were successful.
 
 ## Primary sources
 

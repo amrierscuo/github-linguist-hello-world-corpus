@@ -1,6 +1,6 @@
 # #402 Luau
 
-Check Luau types and print Hello, World! from a string variable.
+Check the Luau types and print Hello, World! from a string variable.
 
 Canonical type `programming`, language_id `365050359`.
 
@@ -15,7 +15,7 @@ luau hello.luau
 
 Expected result: analysis without errors; stdout Hello, World! and LF.
 
-Luau is verified with its analyzer/runtime, separately from Lua; it does not use API Roblox.
+Luau is verified with its own analyzer/runtime, separately from Lua; it does not use the Roblox API.
 
 Recorded status: syntax verified; behavior verified. Toolchain: Luau official release 0.741 Windows x64. [Log](verification/result.json).
 

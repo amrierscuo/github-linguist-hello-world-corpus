@@ -2,17 +2,17 @@
 
 Installer DocStrip to extract a package, not a print program.
 
-Provenience: original example written for the role of this suffix.
+Origin: original example written for the role of this suffix.
 
 Main artifact: `hello.ins`.
 
-Control provided, from the folder of the variant:
+Planned check, from the variant folder:
 
 ```text
 tex hello.ins (in isolated work copy)
 ```
 
-Expected result: hello.sty extracted from package block.
+Expected result: hello.sty extracted from the package block
 
 Status: created; syntax and behavior not verified.
 

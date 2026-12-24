@@ -12,7 +12,7 @@ From the example directory:
 node hello.js
 ```
 
-Expected result: stdout Hello, World! and LF, 0. output
+Expected result: stdout Hello, World! and LF, exit 0.
 
 JavaScript program without dependencies.
 

@@ -15,9 +15,9 @@ Canonical entry and order from reference/languages.yml. The source and fixtures 
 
 ## Goal
 
-Interpret or fill out Nit and print Hello, World!.
+Interpret or compile Nit and print Hello, World!.
 
-The var audience is interpolated in the Nit string with {audience}; print is greeting.
+The var audience is interpolated in the Nit string with {audience}; print emits the greeting.
 
 ## Toolchain and reproduction
 
@@ -35,9 +35,9 @@ Hello, World! followed by a newline; exit0.
 
 Artifact created: yes. syntax verified: no. behavior verified: no.
 
-Documented source; no original parser/compiler/runtime performed for this item.
+Documented source; no original parser/compiler/runtime was run for this item.
 
-Commitments: Compiler/interprete Nit not prepared.
+Blockers: Nit compiler/interpreter not set up.
 
 ## Primary sources
 

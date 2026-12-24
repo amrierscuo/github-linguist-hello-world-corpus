@@ -11,7 +11,7 @@ Run `source envsetup.sh; cjc hello.cj -o hello; ./hello`.
 <details>
 <summary>Earlier instructions and evidence</summary>
 
-Fill out a Cangjie program that prints Hello, World! followed by newline.
+Compile a Cangjie program that prints Hello, World! followed by newline.
 
 Canonical type: `programming`; `language_id`: `581895317`.
 
@@ -24,11 +24,11 @@ cjc hello.cj -o hello
 ./hello
 ```
 
-Expected result: stdout `Hello, World!` followed by newline, 0. output
+Expected result: stdout `Hello, World!` followed by a newline, exit code 0.
 
-On Windows produce hello.exe and start it with.\ hello.exe. The main signature and println follow the compiler guide.
+On Windows produce hello.exe and start it with .\hello.exe. The main signature and println follow the compiler guide.
 
-Initial state: artifact created, syntax and behavioral verification pending. Specific toolchain not yet performed on this example; syntax and behavior remain to be checked.
+Initial state: artifact created, syntax and behavioral verification pending. Specific toolchain not yet run on this example; syntax and behavior remain to be checked.
 
 Primary sources or original references of the project:
 

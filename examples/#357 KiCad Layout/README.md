@@ -15,27 +15,27 @@ Run `kicad-cli pcb export svg --layers F.Silkscreen,Edge.Cuts -o rendered.svg he
 
 Canonical entry `KiCad Layout`, type `data`, language_id `187`.
 
-Describe a KiCad card with rectangular edge and Hello, World! text on the front screen.
+Describe a KiCad board with a rectangular edge and Hello, World! text on the front silkscreen.
 
 ## Toolchain and reproduction
 
 Required genuine toolchain not available/configured, unavailable / not verified. Test environment: **Windows x64, Ubuntu 24.04 WSL2 for Linux tools**.
 
-native .kicad_pcb 20221018 version compatible with KiCad 7. The file contains two layers copper, silkscreen and Edge.Cuts; no component or routing is necessary for the objective.
+Native .kicad_pcb format, version 20221018, compatible with KiCad 7. The file contains two copper layers, silkscreen and Edge.Cuts; no component or routing is necessary for the goal.
 
-Command/procedure from the directory of the example, unless explicit indications:
+Command/procedure from the directory of the example, unless explicitly indicated otherwise:
 
 ```text
 kicad-cli pcb export svg --layers F.Silkscreen,Edge.Cuts --output build/ hello.kicad_pcb; open the board in PCB Editor and check text and edge
 ```
 
-Expected result: KiCad loads the card and SVG shows rectangular edge and Hello, World!.
+Expected result: KiCad loads the board and the SVG shows a rectangular outline and Hello, World!.
 
 ## Status and evidence
 
 Artifact **created**; syntax verification **pending**; behavioral verification **pending**.
 
-The description is original and follows the documentation of the format; the toolchain CAD is not available and is not replaced by a generic parser S-expression.
+The description is original and follows the format documentation; the CAD toolchain is not available and is not replaced by a generic S-expression parser.
 
 Remaining requirements:
 

@@ -21,27 +21,27 @@ Run `svgen <recorded inputs>; iverilog -g2012 -s hello -o greeting.vvp <generate
 
 Canonical entry `TL-Verilog`, type `programming`, language_id `118656070`.
 
-Translate a TL -Verilog signal that brings the 13 byte ASCII greeting to a SV output.
+Translate a TL-Verilog signal that carries the 13 ASCII bytes of the greeting to a SV output.
 
 ## Toolchain and reproduction
 
 Required genuine sandpiper-saas compiler/runtime, unavailable / not verified. Test environment: **Windows x64, Ubuntu 24.04 WSL2 for Linux tools**.
 
-Request translator TL -Verilog SandPiper/SVGen compatible with TL -X1d and SV simulator.
+Requires a TL-Verilog SandPiper/SVGen translator compatible with TL-X1d and an SV simulator.
 
-Command/procedure from the directory of the example, unless explicit indications:
+Command/procedure from the directory of the example, unless explicitly indicated otherwise:
 
 ```text
 sandpiper-saas -i hello.tlv -o build/hello.sv; iverilog -g2012 -o build/hello.vvp build/hello.sv; vvp build/hello.vvp
 ```
 
-Expected result: Hello, World! in the conformed result, according to the framework described.
+Expected result: Hello, World! in the compliant result, according to the framework described.
 
 ## Status and evidence
 
 Artifact **created**; syntax verification **pending**; behavioral verification **pending**.
 
-The TLV block defines the signal and binds it to a wire SV; the greeting is hexadecimal data, so a result display makes the text. Authentic translator not configured; flag pending.
+The TLV block defines the signal and binds it to an SV wire; the greeting is hexadecimal data, so displaying the result produces the text. Authentic translator not configured; flag pending.
 
 Remaining requirements:
 

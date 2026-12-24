@@ -1,6 +1,6 @@
 # 0063 BibTeX: variant `.bibtex`
 
-Role: a textual BibTeX database, not an AUX file or BST style.
+Role: Textual BibTeX database, not an AUX file or BST style.
 
 Variant type: **alias**. Byte-identical copy of examples/#063 BibTeX/hello.bib
 
@@ -8,15 +8,15 @@ Byte-identical copy of the stated model: byte equality is not equivalent to a ne
 
 ## Verification command or procedure
 
-From the directory of the variant, except for explicit references to the model. `<output>`
-indicates an external temporary directory; dependencies and compiled products do not
+From the variant directory, except for explicit references to the model. `<output>`
+indicates an external temporary directory; dependencies and compiled products are not
 part of the deliverable.
 
 ```text
 Copy the AUX driver to an external output, point \bibdata to hello.bibtex; bibtex on the driver.
 ```
 
-Expected result: driver.bbl contains the title { Hello, World! }; exit 0.
+Expected result: driver.bbl contains the title {Hello, World!}; exit 0.
 
 ## Status
 

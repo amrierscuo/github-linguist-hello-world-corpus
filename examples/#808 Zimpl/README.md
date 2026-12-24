@@ -19,7 +19,7 @@ The indexed variable declaration was minimally corrected to bind its iterator ex
 <details>
 <summary>Original instructions and earlier status</summary>
 
-Generate and solve a LP Zimpl whose excellent encodes greeting bytes.
+Generate and solve a Zimpl LP whose optimum encodes the greeting bytes.
 
 ## Toolchain
 
@@ -35,7 +35,7 @@ Hello, World!
 
 ## Status
 
-Syntax and behavioral verification pending.
+Syntax and behavior verification pending.
 
 Original indexed variables have bounds [ ASCII, ASCII + 1 ]; the minimizing objective must choose the lower codes.
 

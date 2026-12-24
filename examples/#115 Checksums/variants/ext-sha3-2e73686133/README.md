@@ -1,22 +1,22 @@
 # 0115 Checksums: variant `.sha3`
 
-Role: Manifest checksum SHA3_256 with real digest of the original fixture bytes; .sha2 chooses SHA-256 and .sha3 chooses SHA3 - 256 explicitly.
+Role: SHA3_256 checksum manifest with the real digest of the bytes of the original fixture; .sha2 explicitly selects SHA-256 and .sha3 explicitly selects SHA3-256.
 
 Type: **adapted**. Starting model: examples/#115 Checksums/SHA256SUMS; adapted/original content for this suffix.
 
-Original variable adapted to the role of the suffix; the existing main files are not modified. No verification is inherited from the model.
+Original variant adapted to the role of the suffix; the existing main files are not modified. No verification is inherited from the model.
 
 ## Verification command or procedure
 
-From the directory of the variant, except for explicit references to the model. `<output>`
-indicates an external temporary directory; dependencies and compiled products do not
+From the variant directory, except for explicit references to the model. `<output>`
+indicates an external temporary directory; dependencies and compiled products are not
 part of the deliverable.
 
 ```text
 rhash --sha3-256 --check hello.sha3
 ```
 
-Expected result: Digest of the corresponding payload; greeting.txt OK.
+Expected result: Digest of the payload matching; greeting.txt OK.
 
 ## Status
 

@@ -2,7 +2,7 @@
 
 Canonical entry `Sweave`, type `prose`, language_id `558779190`.
 
-Run the chunk R of a Sweave document and produce greeting in the generated LaTeX.
+Run the R chunk of a Sweave document and produce the greeting in the generated LaTeX.
 
 ## Toolchain and reproduction
 
@@ -10,19 +10,19 @@ Original R Sweave document engine, R version 4.3.3 ( 2024-02-29 ) -- "Angel Food
 
 GNU R4.3.3 and original Sweave. The log records R_HOME and relocated distribution libraries.
 
-Command/procedure from the directory of the example, unless explicit indications:
+Command/procedure from the directory of the example, unless explicitly indicated otherwise:
 
 ```text
 R --vanilla --slave -e 'utils::Sweave("hello.rnw",output="build/hello.tex")'
 ```
 
-Expected result: Hello, World! in the conformed result, according to the framework described.
+Expected result: Hello, World! in the conforming result, according to the described scope.
 
 ## Status and evidence
 
 Artifact **created**; syntax **verified**; behavior **verified**.
 
-R performs cat in the chunk results=tex; the generated document contains the exact greeting. Scope: Sweave and LaTeX generated, without TeX compilation/typesetting.
+R runs cat in the results=tex chunk; the generated document contains the exact greeting. Scope: Sweave and generated LaTeX, without TeX compilation/typesetting.
 
 Remaining requirements:
 

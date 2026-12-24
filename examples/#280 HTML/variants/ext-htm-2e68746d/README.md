@@ -4,7 +4,7 @@
 
 **Syntax and behavior verified** for `.htm`. Unchanged suffix variant; main example status unchanged. [Recorded evidence](../../verification/native_20261104_followup_2e68746d.json).
 
-Role: Page in subset HTML common; .html.hl remains HTML/Hoplon format, not source ClojureScript .cljs.hl.
+Role: page in the common HTML subset; .html.hl remains HTML/Hoplon format, not ClojureScript .cljs.hl source.
 
 Variant type: **alias**. Byte-identical copy of examples/#280 HTML/hello.html
 
@@ -12,15 +12,15 @@ Byte-identical copy of the stated model: byte equality is not equivalent to a ne
 
 ## Verification command or procedure
 
-From the directory of the variant, except for explicit references to the model. `<output>`
-indicates an external temporary directory; dependencies and compiled products do not
+From the variant directory, except for explicit references to the model. `<output>`
+indicates an external temporary directory; dependencies and compiled products are not
 part of the deliverable.
 
 ```text
 HTML reader of the model: load hello.htm and check the DOM h1; for .html.hl also use the dedicated HTML/Hoplon frontend.
 ```
 
-Expected result: Zero errors parser; heading Hello, World!; PASS.
+Expected result: Zero parser errors; heading Hello, World!; PASS.
 
 ## Earlier status and evidence
 Artifact: **created**.

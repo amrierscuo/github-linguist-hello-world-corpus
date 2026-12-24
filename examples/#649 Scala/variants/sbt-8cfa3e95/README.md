@@ -2,17 +2,17 @@
 
 sbt configuration with a hello task.
 
-Provenience: original example written for the role of this suffix.
+Origin: original example written for the role of this suffix.
 
 Main artifact: `hello.sbt`.
 
-Control provided, from the folder of the variant:
+Planned check, from the variant folder:
 
 ```text
 sbt hello
 ```
 
-Expected result: task hello printing Hello, World!.
+Expected result: task hello prints Hello, World!
 
 Status: created; syntax and behavior not verified.
 

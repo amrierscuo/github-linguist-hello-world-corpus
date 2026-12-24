@@ -2,17 +2,17 @@
 
 Original Xacro URDF macro document.
 
-Provenience: original example written for the role of this suffix.
+Origin: original example written for the role of this suffix.
 
 Main artifact: `hello.xacro`.
 
-Control provided, from the folder of the variant:
+Planned check, from the variant folder:
 
 ```text
 xacro hello.xacro -o work/greeting.urdf
 ```
 
-Expected result: robot.name == Hello, World!.
+Expected result: robot.name == Hello, World!
 
 Status: created; syntax and behavior not verified.
 

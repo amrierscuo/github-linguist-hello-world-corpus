@@ -1,12 +1,12 @@
 # #294 Haxe
 
-Voice and canonical order of the `reference/languages.yml` of the corpus.Sources and fixtures are original.
+Entry and canonical order of the corpus's `reference/languages.yml`. Sources and fixtures are original.
 
 ## Goal
 
 Interpret a Haxe program that uses Sys.println for Hello, World!.
 
-Hello class exposes static main():Void, builds a string and uses IO Sys. Verification passes through parser, typechecker and eval interpreter native Haxe, without transpiler replacement.
+The Hello class exposes static main():Void, builds a string and uses IO Sys. Verification passes through the native Haxe parser, typechecker and eval interpreter, without a replacement transpiler.
 
 ## Toolchain and reproduction
 

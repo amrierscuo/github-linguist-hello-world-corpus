@@ -1,6 +1,6 @@
 # #688 SuperCollider
 
-The script concatenates two strings and `Hello, World!` prints in the post window of SuperCollider. The `.sc` variant defines a true `CorpusGreeting` class whose `message` method returns the same text.
+The script concatenates two strings and prints `Hello, World!` in the post window of SuperCollider. The `.sc` variant defines a real `CorpusGreeting` class whose `message` method returns the same text.
 
 Canonical type `programming`, language_id `361`.
 

@@ -35,13 +35,13 @@ Talon: load hello.talon in the test profile and say hello world
 
 ## Expected result and status
 
-Text inserted Hello, World!.
+Inserted text: Hello, World!.
 
 Artifact created: yes. syntax verified: no. behavior verified: no.
 
-Documented source; no original parser/compiler/runtime performed for this item.
+Documented source; no original parser/compiler/runtime was run for this item.
 
-Commitments: Talon unavailable; recognition and insertion pending.
+Blockers: Talon unavailable; recognition and insertion pending.
 
 ## Primary sources
 

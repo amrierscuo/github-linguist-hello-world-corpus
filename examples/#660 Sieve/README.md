@@ -15,7 +15,7 @@ Pigeonhole compiled the filter and the offline dry run planned fileinto INBOX.Co
 <details>
 <summary>Original instructions and earlier status</summary>
 
-Fix a Sieve message offline based on the greeting in the Subject.
+Filter a Sieve message offline based on the greeting in the Subject.
 
 ## Toolchain
 
@@ -27,13 +27,13 @@ sievec hello.sieve; sieve-test hello.sieve hello.eml; verify fileinto INBOX.Corp
 
 ## Expected result
 
-For fixtures Subject= Hello, World! the result is fileinto INBOX.CorpusGreeting.
+For the fixture with Subject= Hello, World! the result is fileinto INBOX.CorpusGreeting.
 
 ## Status
 
-Syntax and behavioral verification pending.
+Syntax and behavior verification pending.
 
-Original message with example.invalid addresses; scheduled verification offline, without shipments.
+Original message with example.invalid addresses; verification planned offline, without sending anything.
 
 Remaining requirements:
 - Sieve compiler/offline test engine unavailable.

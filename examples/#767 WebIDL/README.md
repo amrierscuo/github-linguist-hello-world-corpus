@@ -2,7 +2,7 @@
 
 Canonical entry `WebIDL`, type `programming`, language_id `395`.
 
-Original WebIDL Contract: enum GreetingText with `Hello, World!` value and namespace Greeting exposed to Window, with hello() method that returns that enum.
+Original WebIDL contract: enum GreetingText with value `Hello, World!` and namespace Greeting exposed to Window, with a hello() method that returns that enum.
 
 ## Toolchain and reproduction
 
@@ -10,19 +10,19 @@ webidl2 / Node.js 22.20.0, 24.5.0. Test environment: **Windows x64, Ubuntu 24.04
 
 Node.js 22.20.0 and webidl2, version in the log. `<prefisso-npm>/node_modules/webidl2` must be the original package.
 
-Command/procedure from the directory of the example, unless explicit indications:
+Command/procedure from the directory of the example, unless explicitly indicated otherwise:
 
 ```text
 node verify.cjs <prefisso-npm>
 ```
 
-Expected result: Hello, World! and PASS for enum and signing of the contract.
+Expected result: Hello, World! and PASS for enum and contract signature.
 
 ## Status and evidence
 
 Artifact **created**; syntax **verified**; behavior **verified**.
 
-webidl2 performs parsing and validation. The driver controls enum, value, namespace and type returned. The declared behavior is the IDL verified contract; no binding browser implementation is established.
+webidl2 performs parsing and validation. The driver checks enum, value, namespace and returned type. The declared behavior is the verified IDL contract; no browser binding implementation is established.
 
 Remaining requirements:
 

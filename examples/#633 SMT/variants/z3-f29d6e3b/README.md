@@ -6,13 +6,13 @@ Origin: copy of the original `examples/#633 SMT/hello.smt2` file.
 
 Main artifact: `hello.z3`.
 
-Control provided, from the folder of the variant:
+Planned check, from the variant folder:
 
 ```text
 z3 -smt2 hello.z3
 ```
 
-Expected result: sat and (greeting "Hello, World!" )..
+Expected result: sat and ((greeting "Hello, World!")).
 
 Status: created; syntax and behavior not verified.
 

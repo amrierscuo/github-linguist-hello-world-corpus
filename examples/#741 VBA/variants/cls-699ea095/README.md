@@ -6,11 +6,11 @@
 
 Exportable/importable VBA class module with class attributes and Message method.
 
-Provenience: original example written for the role of this suffix.
+Origin: original example written for the role of this suffix.
 
 Main artifact: `hello.cls`.
 
-Control provided, from the folder of the variant:
+Planned check, from the variant folder:
 
 ```text
 Office VBA: import hello.cls, create CorpusGreeting, Debug.Print instance.Message

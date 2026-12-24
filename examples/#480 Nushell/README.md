@@ -6,7 +6,7 @@ Canonical entry and order from reference/languages.yml. The source and fixtures 
 
 Interpret Nushell and print Hello, World!.
 
-let alloy audience and the $ "..." interpolated string uses ($audience).The original performer is started without loading the personal configuration.
+let binds audience and the $"..." interpolated string uses ($audience). The original executor is started without loading the personal configuration.
 
 ## Toolchain and reproduction
 

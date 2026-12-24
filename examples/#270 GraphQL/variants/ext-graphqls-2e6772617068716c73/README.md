@@ -4,7 +4,7 @@
 
 **Syntax and behavior verified** on November 4, 2026. Load variant query with corpus schema, and variant schema with an independent query; run GraphQL.js with World, Reader, null and the schema default. [Evidence](../../verification/native_20261104_270_variants_result.json).
 
-Role: GraphQL SDL diagram, distinct from the operating document; byte-identical copy of the original native scheme.
+Role: GraphQL SDL schema, distinct from the operation document; byte-identical copy of the original native schema.
 
 Variant type: **alias**. Byte-identical copy of examples/#270 GraphQL/schema.graphql
 
@@ -12,15 +12,15 @@ Byte-identical copy of the stated model: byte equality is not equivalent to a ne
 
 ## Verification command or procedure
 
-From the directory of the variant, except for explicit references to the model. `<output>`
-indicates an external temporary directory; dependencies and compiled products do not
+From the variant directory, except for explicit references to the model. `<output>`
+indicates an external temporary directory; dependencies and compiled products are not
 part of the deliverable.
 
 ```text
 GraphQL buildSchema(readFileSync("hello.graphqls")); query { greeting } with greeting resolver and result comparison.
 ```
 
-Expected result: greeting= Hello, World!; correct Reader control and null input; PASS.
+Expected result: greeting=Hello, World!; Reader check and null input correct; PASS.
 
 ## Earlier status
 Artifact: **created**.

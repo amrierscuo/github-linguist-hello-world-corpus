@@ -1,6 +1,6 @@
 # #489 ObjDump
 
-Produce an authentic ObjDump list of the greeting C program.
+Produce a genuine ObjDump listing of the greeting C program.
 
 ## Toolchain
 
@@ -18,10 +18,10 @@ Hello, World!
 
 syntax and behavior verified.
 
-hello.objdump is real text output; ELF and binary section remain in work. Greeting is controlled in .rodata section and in program execution.
+hello.objdump is real text output; the ELF and binary section remain in work. The greeting is checked in the .rodata section and in the program execution.
 
 Real check 2026-10-08T13:10:44.904153+00:00: [log](verification/result.json).
-The log includes SHA-256 of sources/checker, versions, commands, exit codes, stdout/stderr and verification field.
+The log includes SHA-256 of sources/checker, versions, commands, exit codes, stdout/stderr and the scope of the check.
 
 ## Primary sources
 

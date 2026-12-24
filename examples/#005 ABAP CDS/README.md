@@ -18,37 +18,37 @@ Run `node literal-projection.cjs && node execute-cds.cjs zi_hello_world.ddls.asd
 <summary>Earlier instructions and evidence</summary>
 
 `zi_hello_world.ddls.asddls` defines the view entity `ZI_Hello_World`: for each
-customer present in the table SAP `T000` exposes `Client` and the constant value
-`Hello, World!` in `Greeting` column. It is a data definition, not a
-program that prints on console. The expected reading does not change `T000`.
+client present in the SAP table `T000` it exposes `Client` and the constant value
+`Hello, World!` in the `Greeting` column. It is a data definition, not a
+program that prints to the console. The expected read does not change `T000`.
 
 ## Toolchain and commands
 
-Local Parsing: **Node.js 22** and **abaplint 2.120.70**. From the example folder:
+Local parsing: **Node.js 22** and **abaplint 2.120.70**. From the example folder:
 
 ```powershell
 npm install --prefix .tools --ignore-scripts --no-audit --no-fund @abaplint/cli@2.120.70
 node .tools/node_modules/@abaplint/cli/abaplint abaplint.json -f json
 ```
 
-The `cds_parser_error` rule controls DDL grammar; expected result:
-0 code and `[]`. The `v758` profile is normalized by this abaplint to `v793`
+The `cds_parser_error` rule checks the DDL grammar; expected result:
+code 0 and `[]`. The `v758` profile is normalized by this abaplint to `v793`
 (on-premise 758 ), visible in the log.
 
-Full check provided: **SAP ABAP Platform with view entity support**,
+Full check expected: **SAP ABAP Platform with view entity support**,
 table `T000` accessible and **ABAP Development Tools (ADT)**. Create a Data
 Definition `ZI_HELLO_WORLD`, insert the source and use `Activate` (Ctrl+F3).
 Open `Data Preview` (F8) of the activated entity.
 `Greeting = Hello, World!`. A compilation separate from activation is not required.
 
 The ADT object must have the same name as the statement: `ZI_HELLO_WORLD`.
-`T000` is an addiction to the classic system; the example does not assume that it is
-a API released for ABAP Cloud.
+`T000` is a dependency on the classic system; the example does not assume that it is
+an API released for ABAP Cloud.
 
 ## Status and limitations
 
 syntax **verified by the abaplint CDS parser**; behavior **not yet
-verified **. `verification/abaplint.json` includes a malformed negative
+verified**. `verification/abaplint.json` includes a malformed negative
 source, actually rejected. The configuration does not resolve the SAP
 dictionary and does not activate the object in the database. The required SAP/ADT system is unavailable
 to complete the verification.

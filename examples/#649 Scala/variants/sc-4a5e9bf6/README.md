@@ -2,17 +2,17 @@
 
 Script scale for scala-cli/Ammonite.
 
-Provenience: original example written for the role of this suffix.
+Origin: original example written for the role of this suffix.
 
 Main artifact: `hello.sc`.
 
-Control provided, from the folder of the variant:
+Planned check, from the variant folder:
 
 ```text
 scala-cli run hello.sc
 ```
 
-Expected result: Hello, World!.
+Expected result: Hello, World!
 
 Status: created; syntax and behavior not verified.
 

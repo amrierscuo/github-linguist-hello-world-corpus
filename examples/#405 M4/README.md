@@ -1,6 +1,6 @@
 # #405 M4
 
-Expand a macro GNU M4 to compose Hello, World!.
+Expand a GNU M4 macro to compose Hello, World!.
 
 Canonical type `programming`, language_id `215`.
 
@@ -14,7 +14,7 @@ m4 hello.m4
 
 Expected result: stdout Hello, World! and LF.
 
-The macro target is expanded by the real M4 processor.
+The target macro is expanded by the real M4 processor.
 
 Recorded status: syntax verified; behavior verified. Toolchain: GNU M4 extracted Ubuntu package. [Log](verification/result.json).
 

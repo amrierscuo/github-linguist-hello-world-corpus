@@ -2,17 +2,17 @@
 
 R6RS Scheme program with an explicit import.
 
-Provenience: original example written for the role of this suffix.
+Origin: original example written for the role of this suffix.
 
 Main artifact: `hello.sps`.
 
-Control provided, from the folder of the variant:
+Planned check, from the variant folder:
 
 ```text
 R6RS runtime --script hello.sps
 ```
 
-Expected result: Hello, World!.
+Expected result: Hello, World!
 
 Status: created; syntax and behavior not verified.
 

@@ -10,13 +10,13 @@ Origin: copy of the original `examples/#588 REXX/hello.rexx` file.
 
 Main artifact: `hello.rex`.
 
-Control provided, from the folder of the variant:
+Planned check, from the variant folder:
 
 ```text
 regina hello.rex
 ```
 
-Expected result: stdout Hello, World! and newline..
+Expected result: stdout Hello, World! and newline.
 
 Status: created; syntax and behavior not verified.
 

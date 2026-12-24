@@ -11,7 +11,7 @@ Run `hbmk2 hello.prg -gtstd -ohello; ./hello`.
 <details>
 <summary>Earlier instructions and evidence</summary>
 
-Fill in and run a xBase program.
+Compile and run an xBase program.
 
 ## Toolchain
 
@@ -27,7 +27,7 @@ Hello, World!
 
 ## Status
 
-Syntax and behavioral verification pending.
+Syntax and behavior verification pending.
 
 
 

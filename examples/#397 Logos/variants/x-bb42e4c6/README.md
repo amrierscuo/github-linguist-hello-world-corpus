@@ -1,24 +1,24 @@
 # 0397: Logos: `.x`
 
-Role: Logos without preprocessing C automatic: %ctor Objective-C greeting.
+Role: Logos without automatic C preprocessing: greeting Objective-C %ctor.
 
-Origin: Original source written for the specific role of the variant, using the mentioned documentation.
+Origin: Original source written for the specific role of the variant, using the cited documentation.
 
 Required toolchain: Theos Logos master snapshot; This is perl 5, version 38, subversion 2 (v5.38.2) built for x86_64-linux-gnu-thread-multi. The exact toolchain version for this variant was not verified in this batch.
 
-Proposed verification procedure, not performed, by the directory of the variant:
+Proposed verification procedure, not performed, from the variant directory:
 
 ```text
 Theos Logos: logos.pl hello.x > generated.m; compile ObjC with import Foundation in the test iOS project
 ```
 
-Expected result: iOS Log with Hello, World!
+Expected result: iOS log with Hello, World!
 
 Individual status: artifact created `true`, syntax verified `false`, behavior verified `false`. Greeting data or configuration alone does not establish execution.
 
 Blockers:
 
-- The variant has not been subject to a new test of the original parser/compiler/runtime; the verifications of the main source are not inherited.
+- The variant has not been tested again with the original parser/compiler/runtime; the verifications of the main source are not inherited.
 
 SHA-256 of variant files:
 

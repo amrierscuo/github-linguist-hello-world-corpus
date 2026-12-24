@@ -11,7 +11,7 @@ Run `rascript-cli -v -i hello.rascript -o out`.
 <details>
 <summary>Earlier instructions and evidence</summary>
 
-Fill RAScript in a presence that displays greeting.
+Compile RAScript into a rich presence that displays the greeting.
 
 Canonical type `programming`, language_id `601118790`.
 

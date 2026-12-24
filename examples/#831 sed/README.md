@@ -1,6 +1,6 @@
 # #831 sed
 
-Perform replacement in the sed program.
+Perform the substitution in the sed program.
 
 ## Toolchain
 
@@ -21,7 +21,7 @@ syntax and behavior verified.
 
 
 Real check 2026-10-08T13:48:50.567949+00:00: [log](verification/result.json).
-The log includes SHA-256 of sources/checker, versions, commands, exit codes, stdout/stderr and verification field.
+The log includes SHA-256 of sources/checker, versions, commands, exit codes, stdout/stderr and the scope of the check.
 
 ## Primary sources
 

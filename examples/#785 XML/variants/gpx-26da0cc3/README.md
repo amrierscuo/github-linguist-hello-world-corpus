@@ -2,17 +2,17 @@
 
 GPX with only original metadata, no personal location.
 
-Provenience: original example written for the role of this suffix.
+Origin: original example written for the role of this suffix.
 
 Main artifact: `hello.gpx`.
 
-Control provided, from the folder of the variant:
+Planned check, from the variant folder:
 
 ```text
 GPX schema validation local file
 ```
 
-Expected result: well-formed XML that preserves the greeting; application schema and import have not been verified.
+Expected result: well-formed XML that preserves the greeting; schema/application import not verified
 
 Status: created; syntax and behavior not verified.
 

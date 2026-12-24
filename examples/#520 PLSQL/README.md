@@ -15,7 +15,7 @@ Run `mariadb < sql-check.sql in the isolated Oracle-mode test database`.
 <details>
 <summary>Earlier instructions and evidence</summary>
 
-Perform an Oracle PL/SQL block and read the DBMS_OUTPUT buffer.
+Run an Oracle PL/SQL block and read the DBMS_OUTPUT buffer.
 
 Canonical type `programming`, language_id `273`.
 

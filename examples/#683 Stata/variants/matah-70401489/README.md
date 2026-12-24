@@ -2,17 +2,17 @@
 
 Mata preprocessor header with a string macro.
 
-Provenience: original example written for the role of this suffix.
+Origin: original example written for the role of this suffix.
 
 Main artifact: `hello.matah`.
 
-Control provided, from the folder of the variant:
+Planned check, from the variant folder:
 
 ```text
 Stata/Mata: include header and compile companion function
 ```
 
-Expected result: macro produces Hello, World!.
+Expected result: macro produce Hello, World!
 
 Status: created; syntax and behavior not verified.
 

@@ -1,6 +1,6 @@
 # #174 E-mail
 
-Decode an e-mail message RFC 5322/MIME with subject and body Hello, World!.
+Decode an RFC 5322/MIME e-mail message with subject and body Hello, World!.
 
 ## Toolchain
 
@@ -12,16 +12,16 @@ python --version; python verify.py
 
 ## Expected result
 
-Parser without defects; subject and correct body; SMTP serialization and rereading preserve the body.
+Parser without defects; subject and body correct; SMTP serialization and rereading preserve the body.
 
 ## Status
 
 syntax and behavior verified.
 
-All addresses use the example.invalid illustrative domain. The file has newline CRLF and charset UTF - 8. This is a local message test: no e-mail is sent.
+All addresses use the example.invalid illustrative domain. The file has CRLF newlines and the UTF-8 charset. This is a local message test: no e-mail is sent.
 
 Actual verification of 2026-10-08T11:56:14.159762+00:00 on Windows x64: [log](verification/result.json).
-Hash of sources/checker, real versions and commands, output codes, stdout/stderr and test limits are in the log.
+Hashes of sources/checker, actual versions and commands, exit codes, stdout/stderr and test limits are in the log.
 
 ## Primary sources and format reference
 

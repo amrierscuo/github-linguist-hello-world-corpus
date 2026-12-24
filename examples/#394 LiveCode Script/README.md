@@ -11,7 +11,7 @@ Run `livecode-server driver.lc`.
 <details>
 <summary>Earlier instructions and evidence</summary>
 
-Upload a script-only LiveCode stack and invoke helloWorld.
+Load a script-only LiveCode stack and invoke helloWorld.
 
 ## Toolchain
 
@@ -23,16 +23,16 @@ In LiveCode load the script-only hello.livecodescript stack; invoke helloWorld f
 
 ## Expected result
 
-Handler put writes Hello, World! in the Message Box.
+The put handler writes Hello, World! in the Message Box.
 
 ## Status
 
-Syntax and behavioral verification pending.
+Syntax and behavior verification pending.
 
-HelloWorld script identifies a script-only stack; greeting is in the original manager.The runtime/compatibility of the version must be recorded before the positive claim.
+The HelloWorld script identifies a script-only stack; the greeting is in the original handler. The runtime/compatibility of the version must be recorded before the positive claim.
 
 Remaining requirements:
-- Engine LiveCode not predisposed; loading stack and handler pending.
+- LiveCode engine not set up; stack loading and handler pending.
 
 ## Primary sources
 

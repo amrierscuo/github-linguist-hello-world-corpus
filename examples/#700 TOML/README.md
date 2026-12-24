@@ -15,19 +15,19 @@ Python standard-library TOML parser, 3.13.9. Test environment: **Windows x64, Ub
 
 Native Python3.13.9 tomllib.
 
-Command/procedure from the directory of the example, unless explicit indications:
+Command/procedure from the directory of the example, unless explicitly indicated otherwise:
 
 ```text
 python verify.py
 ```
 
-Expected result: Hello, World! in the conformed result, according to the framework described.
+Expected result: Hello, World! in the conforming result, according to the described scope.
 
 ## Status and evidence
 
 Artifact **created**; syntax **verified**; behavior **verified**.
 
-The true parser reconstructs an exact typed map; the message field produces greeting.
+The real parser reconstructs an exact typed map; the message field produces the greeting.
 
 Remaining requirements:
 

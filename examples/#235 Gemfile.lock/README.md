@@ -1,10 +1,10 @@
 # #235 Gemfile.lock
 
-Voice and canonical order of the `reference/languages.yml` of the corpus.Sources and fixtures are original.
+Entry and canonical order of the corpus's `reference/languages.yml`. Sources and fixtures are original.
 
 ## Goal
 
-Generate and use a real Gemfile.lock to solve Rake and print Hello, World!.
+Generate and use a real Gemfile.lock to resolve Rake and print Hello, World!.
 
 Gemfile.lock is produced by a genuine Bundler resolution, without inventing checksums or versions. Gemfile and Rakefile are original fixtures. The log records the local installation of the official gem in work, lock/check and Bundler execution; Ruby is invoked explicitly to avoid system shebangs.
 

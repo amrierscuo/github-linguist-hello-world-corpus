@@ -16,21 +16,21 @@ Run a Rebol program with rejoin and print.
 
 Original Rebol3 Oldes branch interpreter — Rebol/Bulk 3.22.1 (2026-05-27 19:59:00 UTC); Copyright (c) 2012 REBOL Technologies; Copyright (c) 2012-2026 Rebol Open Source Contributors; Source:       https://github.com/Oldes/Rebol3. Test environment: **Windows x64, Ubuntu 24.04 WSL2 for Linux tools**.
 
-Rebol/Bulk 3.22.1 Oldes branch, original Linux x64 release. SHA of the axit corresponds to the primary release.
+Rebol/Bulk 3.22.1 Oldes branch, original Linux x64 release. The SHA of the asset matches the primary release.
 
-Command/procedure from the directory of the example, unless explicit indications:
+Command/procedure from the directory of the example, unless explicitly indicated otherwise:
 
 ```text
 rebol3 -q hello.reb
 ```
 
-Expected result: Hello, World! in output or compliant data, according to the scope described.
+Expected result: Hello, World! in the output or in the conforming data, according to the described scope.
 
 ## Status and evidence
 
 Artifact **created**; syntax **verified**; behavior **verified**.
 
-Genuine Interpreter, original script and exact stdout. The Windows track does not work in the non-interactive test terminal, so it used the official Linux runtime.
+Genuine interpreter, original script and exact stdout. The Windows binary does not work in the non-interactive test terminal, so the official Linux runtime was used.
 
 Remaining requirements:
 

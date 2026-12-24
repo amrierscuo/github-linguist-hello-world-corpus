@@ -2,17 +2,17 @@
 
 Textual VB6 form with original Caption and no OleObjectBlob.
 
-Provenience: original example written for the role of this suffix.
+Origin: original example written for the role of this suffix.
 
 Main artifact: `hello.frm`.
 
-Control provided, from the folder of the variant:
+Planned check, from the variant folder:
 
 ```text
 VB6 IDE: open greeting.vbp and run
 ```
 
-Expected result: title window Hello, World!.
+Expected result: window title Hello, World!
 
 Status: created; syntax and behavior not verified.
 

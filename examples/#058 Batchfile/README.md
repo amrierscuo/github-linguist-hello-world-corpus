@@ -2,7 +2,7 @@
 
 Canonical entry `Batchfile`, type `programming`, `language_id: 29`.
 
-Print Hello, World! via the Windows command processor while maintaining the exclamation point.
+Print Hello, World! through the Windows command processor keeping the exclamation mark.
 
 ## Toolchain and reproduction
 
@@ -22,7 +22,7 @@ Exit 0; stdout Hello, World! followed by CRLF.
 
 Artifact **created**; syntax **verified**; behavior **verified**.
 
-Setlocal DisableDelayedExpansion keeps literal! even if the caller uses delayed expansion. The log acquires real stdout and converts CRLF to LF via text mode.
+setlocal DisableDelayedExpansion keeps ! literal even if the caller uses delayed expansion. The log captures real stdout and converts CRLF to LF via text mode.
 
 Remaining requirements:
 

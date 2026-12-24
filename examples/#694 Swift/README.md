@@ -15,7 +15,7 @@ Run `swift hello.swift`.
 
 Canonical entry `Swift`, type `programming`, language_id `362`.
 
-Run a Swift source with interpolation string and print.
+Run a Swift source with string interpolation and print.
 
 ## Toolchain and reproduction
 
@@ -23,13 +23,13 @@ Required genuine swift compiler/runtime, unavailable / not verified. Test enviro
 
 Requires original Swift toolchain compatible with the system.
 
-Command/procedure from the directory of the example, unless explicit indications:
+Command/procedure from the directory of the example, unless explicitly indicated otherwise:
 
 ```text
 swift hello.swift
 ```
 
-Expected result: Hello, World! in the conformed result, according to the framework described.
+Expected result: Hello, World! in the conforming result, according to the described scope.
 
 ## Status and evidence
 

@@ -23,19 +23,19 @@ Required genuine toolchain not available/configured, unavailable / not verified.
 
 Place hello.gsp in grails-app/views and provide the model from the controller.
 
-Command/procedure from the directory of the example, unless explicit indications:
+Command/procedure from the directory of the example, unless explicitly indicated otherwise:
 
 ```text
 Local Grails application: render(view: "/hello", model: [name: "World"]); request the local route and compare the body
 ```
 
-Expected result: Answer text/plain Hello, World!.
+Expected result: text/plain response Hello, World!.
 
 ## Status and evidence
 
 Artifact **created**; syntax verification **pending**; behavioral verification **pending**.
 
-The ${name} page and expression are GSP real. A generic Groovy renderr would not demonstrate the management of the directive or the Grails engine; no one is used as proof.
+The ${name} page and expression are real GSP. A generic Groovy renderer would not demonstrate the handling of the directive or the Grails engine; neither is used as proof.
 
 Remaining requirements:
 

@@ -1,6 +1,6 @@
 # #319 J
 
-Write Hello, World! through the native I/O file of the language J.
+Write Hello, World! through the native file I/O of the J language.
 
 ## Toolchain
 
@@ -12,7 +12,7 @@ Jsoftware jconsole -jprofile version.ijs; Jsoftware jconsole -jprofile hello.ijs
 
 ## Expected result
 
-Version engine observed; console Hello, World! plus newline; exit 0.
+Engine version observed; console Hello, World! plus newline; exit 0.
 
 ## Status
 

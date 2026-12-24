@@ -1,6 +1,6 @@
 # #175 EBNF
 
-Define a EBNF grammar that recognizes Hello, World! and rejects Hello, Moon!.
+Define an EBNF grammar that recognizes Hello, World! and rejects Hello, Moon!.
 
 ## Toolchain
 
@@ -12,16 +12,16 @@ npm install; node check.cjs
 
 ## Expected result
 
-Completed Grammar; AST Greeting with exact text; different input refused.
+Grammar compiled; AST Greeting with exact text; different input rejected.
 
 ## Status
 
 syntax and behavior verified.
 
-The chosen dialect is W3C EBNF, with:= and concatenation of literals; it is not ISO EBNF. The authentic grammarian compiler ebnf generates the parser and applies the productions to the text.
+The chosen dialect is W3C EBNF, with ::= and concatenation of literals; it is not ISO EBNF. The authentic ebnf grammar compiler generates the parser and applies the productions to the text.
 
 Actual verification of 2026-10-08T11:56:13.607325+00:00 on Windows x64: [log](verification/result.json).
-Hash of sources/checker, real versions and commands, output codes, stdout/stderr and test limits are in the log.
+Hashes of sources/checker, actual versions and commands, exit codes, stdout/stderr and test limits are in the log.
 
 ## Primary sources and format reference
 

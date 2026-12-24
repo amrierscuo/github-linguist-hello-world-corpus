@@ -1,10 +1,10 @@
 # #421 Mathematical Programming System
 
-Read a MPS model and solve variable 13 fixed to ASCII greeting codes.
+Read an MPS model and solve 13 variables fixed to the ASCII codes of the greeting.
 
 Canonical type `programming`, language_id `429002699`.
 
-Suggested toolchain: Python 3.13, highspy/HiGHS solver original.
+Suggested toolchain: Python 3.13, original highspy/HiGHS solver.
 
 From the example directory:
 
@@ -12,9 +12,9 @@ From the example directory:
 python verify.py
 ```
 
-Expected result: accepted model, excellent solution and vector ASCII Hello, World!.
+Expected result: model accepted, optimal solution and ASCII vector Hello, World!.
 
-The file is a simple mathematical problem with bounds FX; the greeting is decoded by the solver solution, not read by a comment.
+The file is a simple mathematical problem with FX bounds; the greeting is decoded from the solver's solution, not read from a comment.
 
 Recorded status: syntax verified; behavior verified. Toolchain: Python 3.13.9 + HiGHS/highspy 1.15.1. [Log](verification/result.json).
 

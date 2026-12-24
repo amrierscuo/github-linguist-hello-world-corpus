@@ -4,7 +4,7 @@
 
 **Syntax and behavior verified** on November 4, 2026. Load each source with Asciidoctor.js and assert document title, the exact paragraph, rendered HTML and no diagnostics. [Evidence](../../verification/native_20261104_039_variants_result.json).
 
-Role: Textual Alias of the same format and of the same program/dataset of the original model.
+Role: textual alias of the same format and the same program/dataset as the original model.
 
 Variant type: **alias**. Byte-identical copy of examples/#039 AsciiDoc/hello.adoc
 
@@ -12,15 +12,15 @@ Byte-identical copy of the stated model: byte equality is not equivalent to a ne
 
 ## Verification command or procedure
 
-From the directory of the variant, except for explicit references to the model. `<output>`
-indicates an external temporary directory; dependencies and compiled products do not
+From the variant directory, except for explicit references to the model. `<output>`
+indicates an external temporary directory; dependencies and compiled products are not
 part of the deliverable.
 
 ```text
 asciidoctor hello.asc -o <output>/hello.html
 ```
 
-Expected result: Title Greeting, exactly a paragraph Hello, World!, HTML contains <p> Hello, World! </p>, zero diagnostics and exit 0.
+Expected result: Title Greeting, exactly one paragraph Hello, World!, HTML contains <p>Hello, World!</p>, zero diagnostics and exit 0.
 
 ## Earlier status
 Artifact: **created**.

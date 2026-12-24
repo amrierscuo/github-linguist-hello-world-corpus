@@ -1,15 +1,15 @@
 # 0128 CoNLL-U: variant `.conll`
 
-Role: CoNLL-X table to 10 columns ( HEAD/DEPREL/PHEAD/PDEPREL ), distinct from the columns DEPS/MISC CoNLL-U.
+Role: 10-column CoNLL-X table (HEAD/DEPREL/PHEAD/PDEPREL), distinct from the DEPS/MISC columns of CoNLL-U.
 
 Type: **adapted**. Starting model: examples/#128 CoNLL-U/hello.conllu; adapted/original content for this suffix.
 
-Original variable adapted to the role of the suffix; the existing main files are not modified. No verification is inherited from the model.
+Original variant adapted to the role of the suffix; the existing main files are not modified. No verification is inherited from the model.
 
 ## Verification command or procedure
 
-From the directory of the variant, except for explicit references to the model. `<output>`
-indicates an external temporary directory; dependencies and compiled products do not
+From the variant directory, except for explicit references to the model. `<output>`
+indicates an external temporary directory; dependencies and compiled products are not
 part of the deliverable.
 
 ```text

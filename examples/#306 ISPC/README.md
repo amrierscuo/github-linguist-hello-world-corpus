@@ -1,6 +1,6 @@
 # #306 ISPC
 
-Fill out an exported ISPC function that prints greeting and invoke it from a C++ harness.
+Compile an exported ISPC function that prints the greeting and invoke it from a C++ harness.
 
 ## Toolchain
 
@@ -18,7 +18,7 @@ Exit 0 and a Hello, World! line.
 
 syntax and behavior verified.
 
-ISPC print is an original output operation; the constant greeting is issued once per gang. main.cpp is only the caller of the generated API. --pic allows the linking PIE of the Ubuntu compiler.
+ISPC print is an original output operation; the constant greeting is emitted once per gang. main.cpp is only the caller of the generated API. --pic allows PIE linking with the Ubuntu compiler.
 
 Actual verification of 2026-10-08T12:31:12.168007+00:00 on WSL Ubuntu 24.04.3 x86_64: [log](verification/result.json).
 The log keeps the SHA-256 of sources and checker, the actual versions and commands, exit codes, stdout/stderr and test limits.

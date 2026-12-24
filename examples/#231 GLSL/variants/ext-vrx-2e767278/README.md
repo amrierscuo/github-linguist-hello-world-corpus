@@ -2,9 +2,9 @@
 
 Original stage `vert`. File: `hello.vrx`.
 
-Status: syntax verified, behavior pendant.
+Status: syntax verified, behavior pending.
 
-From this folder, with the installed tools and a temporary output out of the corpus:
+From this folder, with the tools installed and a temporary output outside the corpus:
 
 ```sh
 glslangValidator -V --target-env vulkan1.2 -S vert hello.vrx -o <output>/hello.spv

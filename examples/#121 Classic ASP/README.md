@@ -19,7 +19,7 @@ Run `cscript.exe //B //Nologo program.vbs; request /hello.asp from the local Res
 
 Canonical entry `Classic ASP`, type `programming`, `language_id: 8`.
 
-Serve a Classic ASP page in VBScript and write Hello, World! in the response body HTTP text/plain.
+Serve a Classic ASP page in VBScript and write Hello, World! in the body of the text/plain HTTP response.
 
 ## Toolchain and reproduction
 
@@ -33,13 +33,13 @@ Command/procedure from the example directory, except the build directory explici
 Local IIS with ASP enabled: publish hello.asp in the test site; curl http://localhost:<port>/hello.asp
 ```
 
-Expected result: HTTP 200; body containing exactly the Hello, World! greeting, with possible newline of end of page.
+Expected result: HTTP 200; body containing exactly the greeting Hello, World!, possibly with an end-of-page newline.
 
 ## Status and evidence
 
 Artifact **created**; syntax verification **pending**; behavioral verification **pending**.
 
-Language=VBScript, Option Explicit, ContentType and string concatenation are original ASP source. The test records availability of the VBScript host; a real IIS request is missing, so both flags remain false.
+Language=VBScript, Option Explicit, ContentType and string concatenation are original ASP source. The test records the availability of the VBScript host; a real IIS request is missing, so both flags remain false.
 
 Remaining requirements:
 
@@ -47,11 +47,11 @@ Remaining requirements:
 
 Actual log: [native.json](verification/native.json), with commands, exit codes, stdout/stderr,
 toolchain versions and SHA-256 values for the artifacts. The `path_normalization` property documents
-local route replacements. `<corpus>` identifies the relative files included in
+local path replacements. `<corpus>` identifies the related files included in the
 final corpus, which were first verified in the staging directory.
-sources remain those identified by checksums. The only offspring of availability
-instruments do not attest parsing or execution.
-in the work directory and are not included in the corpus.
+The sources remain those identified by checksums. Availability checks of the
+tools alone do not attest parsing or execution.
+Dependencies and products stay in the work directory and are not included in the corpus.
 
 ## Primary sources
 

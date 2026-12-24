@@ -11,7 +11,7 @@ Run `hello `.
 <details>
 <summary>Earlier instructions and evidence</summary>
 
-Fill ooc and call println on the string.
+Compile ooc and call println on the string.
 
 ## Toolchain
 
@@ -27,12 +27,12 @@ Hello, World!
 
 ## Status
 
-Syntax and behavioral verification pending.
+Syntax and behavior verification pending.
 
 
 
 Remaining requirements:
-- rock compiler/SDK not predisposed.
+- rock compiler/SDK not set up.
 
 ## Primary sources
 

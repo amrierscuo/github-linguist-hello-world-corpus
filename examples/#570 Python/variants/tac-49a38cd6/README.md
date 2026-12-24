@@ -2,17 +2,17 @@
 
 Twisted application descriptor with an endpoint limited to loopback.
 
-Provenience: original example written for the role of this suffix.
+Origin: original example written for the role of this suffix.
 
 Main artifact: `hello.tac`.
 
-Control provided, from the folder of the variant:
+Planned check, from the variant folder:
 
 ```text
 twistd --nodaemon --pidfile=work/hello.pid --logfile=work/hello.log -y hello.tac; local GET localhost:8080
 ```
 
-Expected result: HTTP body Hello, World!.
+Expected result: HTTP body Hello, World!
 
 Status: created; syntax and behavior not verified.
 

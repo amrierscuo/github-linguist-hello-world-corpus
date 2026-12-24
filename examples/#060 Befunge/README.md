@@ -2,13 +2,13 @@
 
 Canonical entry `Befunge`, type `programming`, `language_id: 30`.
 
-Enter the thirteen characters of greeting from the Befunge- 93 pile, add LF and stop with @.
+Emit the thirteen characters of the greeting from the Befunge-93 stack, add LF and stop with @.
 
 ## Toolchain and reproduction
 
-Chris Pressey reference Befunge- 93 interpreter, 2.25. Test environment: **Ubuntu 24.04 WSL2/Linux x86_64**.
+Chris Pressey's reference Befunge- 93 interpreter, 2.25. Test environment: **Ubuntu 24.04 WSL2/Linux x86_64**.
 
-Requires the reference interpreter Befunge- 93 v2.25 by Chris Pressey. Unvaried compilation of the upstream: gcc -O2 -o bef bef.c. Run from the directory of the example with a relative short name; the historical interpreter has limited path buffers.
+Requires the reference interpreter Befunge- 93 v2.25 by Chris Pressey. Unchanged compilation of the upstream: gcc -O2 -o bef bef.c. Run from the directory of the example with a short relative name; the historical interpreter has limited path buffers.
 
 Command/procedure from the example directory:
 

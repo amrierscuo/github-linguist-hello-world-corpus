@@ -1,12 +1,12 @@
 # 0293: Haskell: `.hs-boot`
 
-Role: hs-boot interface for a SOURCE cyclic dependence: only signature, not main.
+Role: hs-boot interface for a cyclic SOURCE dependency: signature only, not main.
 
-Origin: Original source written for the specific role of the variant, using the mentioned documentation.
+Origin: Original source written for the specific role of the variant, using the cited documentation.
 
 Required toolchain: Hugs98 September2006, package98.200609.21-6build3 and bundled Ubuntu libraries. The exact toolchain version for this variant was not verified in this batch.
 
-Proposed verification procedure, not performed, by the directory of the variant:
+Proposed verification procedure, not performed, from the variant directory:
 
 ```text
 GHC: ghc --make Main.hs -o hello; ./hello
@@ -18,7 +18,7 @@ Individual status: artifact created `true`, syntax verified `false`, behavior ve
 
 Blockers:
 
-- The variant has not been subject to a new test of the original parser/compiler/runtime; the verifications of the main source are not inherited.
+- The variant has not been tested again with the original parser/compiler/runtime; the verifications of the main source are not inherited.
 
 SHA-256 of variant files:
 

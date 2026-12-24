@@ -2,17 +2,17 @@
 
 CLI Thor with subcommand hello.
 
-Provenience: original example written for the role of this suffix.
+Origin: original example written for the role of this suffix.
 
 Main artifact: `hello.thor`.
 
-Control provided, from the folder of the variant:
+Planned check, from the variant folder:
 
 ```text
 ruby hello.thor hello
 ```
 
-Expected result: original greeting artifact/result in the indicated consumer.
+Expected result: original greeting artifact/result in the indicated consumer
 
 Status: created; syntax and behavior not verified.
 

@@ -13,23 +13,23 @@ Run `jff-algol hello.alg; ./hello`.
 <details>
 <summary>Earlier instructions and evidence</summary>
 
-`hello.alg` is a ALGOL 60 program for the dialect and environment of I/O
-**jff-algol**, which uses `outstring` and `newline` on the 1. channel
-expected is a `Hello, World!` line. The canonical entry uses `source.algol60`;
-for this the example adopts ALGOL 60 and explicitly declares the environment of I/O.
+`hello.alg` is an ALGOL 60 program for the **jff-algol** dialect and I/O
+environment, which uses `outstring` and `newline` on channel 1. The
+expected output is a `Hello, World!` line. The canonical entry uses `source.algol60`;
+for this reason the example adopts ALGOL 60 and explicitly declares the I/O environment.
 
 ## Toolchain and commands
 
-They serve jff-algol by Jan van Katwijk, his prelude and runtime, and a compiler
-C in its Linux or Cygwin environment. From the example folder:
+It requires jff-algol by Jan van Katwijk, its prelude and runtime, and a C
+compiler in its Linux or Cygwin environment. From the example folder:
 
 ```sh
 jff-algol hello.alg
 ./hello
 ```
 
-The driver translates `hello.alg` into C, compiles and connects the `hello` executable.
-To perform only front-end translation: `jff-algol -o hello.alg`.
+The driver translates `hello.alg` into C, compiles and links the `hello` executable.
+To perform only the front-end translation: `jff-algol -o hello.alg`.
 Follow the manual to configure jff-algol and runtime paths.
 
 ## Status

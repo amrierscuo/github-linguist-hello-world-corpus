@@ -29,9 +29,9 @@ octave --no-gui --quiet hello.m
 
 Expected result: stdout Hello, World! and LF.
 
-Any Octave test will be indicated as Octave compatibility; no test is given to MATLAB runtime without having performed it.
+Any Octave test will be indicated as Octave compatibility; no test is attributed to the MATLAB runtime without having performed it.
 
-Initial state: created; syntax and behavioral verification pending. Toolchain not yet performed: syntax and behavior remain pending.
+Initial state: created; syntax and behavioral verification pending. Toolchain not yet run: syntax and behavior remain pending.
 
 Sources:
 

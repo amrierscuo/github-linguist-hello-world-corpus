@@ -34,7 +34,7 @@ Compile an OverPy rule into an Overwatch Workshop rule that displays a large mes
 
 Canonical type `programming`, language_id `492781155`.
 
-Suggested toolchain: OverPy compiler Node and Overwatch Workshop for execution.
+Suggested toolchain: OverPy Node compiler and Overwatch Workshop for execution.
 
 From the example directory:
 
@@ -42,7 +42,7 @@ From the example directory:
 node verify.cjs
 ```
 
-Expected result: Complete rule with Big Message and literal Hello, World!; game shows greeting.
+Expected result: rule compiled with Big Message and literal Hello, World!; game shows the greeting.
 
 The compiler is verifiable locally; the execution of the rule requires Overwatch. It is not the Python library for Overpass.
 

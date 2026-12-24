@@ -13,7 +13,7 @@ Run: kosrun.exe <dir> hello.ks (harness in the evidence record, compiled with .N
 
 Canonical entry `KerboScript`, type `programming`, language_id `59716426`.
 
-Run a KerboScript program that concatenates a variable and prints greetings on the kOS console.
+Run a KerboScript program that concatenates a variable and prints the greeting on the kOS console.
 
 ## Toolchain and reproduction
 
@@ -21,7 +21,7 @@ Required genuine toolchain not available/configured, unavailable / not verified.
 
 Requires Kerbal Space Program with the kOS mod and an onboard CPU. Copy the file into the available volume. The program does not fly a vehicle or modify flight controls.
 
-Command/procedure from the directory of the example, unless explicit indications:
+Command/procedure from the directory of the example, unless explicitly indicated otherwise:
 
 ```text
 In the kOS terminal of KSP: RUNPATH("hello.ks").
@@ -33,7 +33,7 @@ Expected result: The kOS console emits Hello, World!.
 
 Artifact **created**; syntax verification **pending**; behavioral verification **pending**.
 
-SET/TO and PRINT with terminators. are KerboScript source. game/runtime is not available, so the flags remain hanging.
+SET/TO and PRINT with terminators are KerboScript source. The game/runtime is not available, so the flags remain pending.
 
 Remaining requirements:
 

@@ -2,17 +2,17 @@
 
 Verilog instance template to be included in the caller.
 
-Provenience: original example written for the role of this suffix.
+Origin: original example written for the role of this suffix.
 
 Main artifact: `hello.veo`.
 
-Control provided, from the folder of the variant:
+Planned check, from the variant folder:
 
 ```text
 iverilog -I . -s main -o work/hello.vvp main.v hello.v; vvp work/hello.vvp
 ```
 
-Expected result: Hello, World!.
+Expected result: Hello, World!
 
 Status: created; syntax and behavior not verified.
 

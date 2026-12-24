@@ -2,17 +2,17 @@
 
 Includable Stata SMCL help document.
 
-Provenience: original example written for the role of this suffix.
+Origin: original example written for the role of this suffix.
 
 Main artifact: `hello.ihlp`.
 
-Control provided, from the folder of the variant:
+Planned check, from the variant folder:
 
 ```text
 Stata: view hello.ihlp
 ```
 
-Expected result: document displays Hello, World!.
+Expected result: document displays Hello, World!
 
 Status: created; syntax and behavior not verified.
 

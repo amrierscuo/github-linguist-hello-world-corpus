@@ -2,7 +2,7 @@
 
 Canonical entry `RobotFramework`, type `programming`, language_id `324`.
 
-Run an original Robot Framework test that builds and compares greetings.
+Run an original Robot Framework test that builds and compares the greeting.
 
 ## Toolchain and reproduction
 
@@ -10,19 +10,19 @@ Official Robot Framework test parser and execution engine — Robot Framework 7.
 
 Official Robot Framework 7.5 and Python 3.13.9.
 
-Command/procedure from the directory of the example, unless explicit indications:
+Command/procedure from the directory of the example, unless explicitly indicated otherwise:
 
 ```text
 python -m robot --outputdir build --log NONE --report NONE hello.robot
 ```
 
-Expected result: Hello, World! in output or compliant data, according to the scope described.
+Expected result: Hello, World! in the output or in the conforming data, according to the described scope.
 
 ## Status and evidence
 
 Artifact **created**; syntax **verified**; behavior **verified**.
 
-Parser and real runner, test Should Be Equal past and Log To Console observed; XML output with SHA in the log.
+Real parser and runner, Should Be Equal test passed and Log To Console observed; XML output with SHA in the log.
 
 Remaining requirements:
 

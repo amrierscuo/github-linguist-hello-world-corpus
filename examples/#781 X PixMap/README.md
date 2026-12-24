@@ -4,9 +4,9 @@ Canonical entry and order from reference/languages.yml. The source and fixtures 
 
 ## Goal
 
-Read a raster XPM which visually shows Hello, World!.
+Read an XPM raster that visually shows Hello, World!.
 
-The greeting string is designed in pixels, not in a comment. Pillow decoded the file82× 9; the assistant then inspected the original preview enlarged with nearest-neighbor and Hello, World! bed.
+The greeting string is drawn in the pixels, not in a comment. Pillow decoded the file82× 9; the assistant then inspected the original preview enlarged with nearest-neighbor and read Hello, World!.
 
 ## Toolchain and reproduction
 
@@ -20,7 +20,7 @@ python verify.py
 
 ## Expected result and status
 
-Picture with Hello, World! black glyphs on white background; preview only in temporary build.
+Image with black Hello, World! glyphs on a white background; preview only in the temporary build.
 
 Artifact created: yes. syntax verified: yes. behavior verified: yes.
 

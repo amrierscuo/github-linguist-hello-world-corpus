@@ -1,6 +1,6 @@
 # #422 Maven POM
 
-Interpret a POM Maven, fill out a Java program and create a JAR with greeting.
+Interpret a Maven POM, compile a Java program and create a JAR with the greeting.
 
 Canonical type `data`, language_id `226`.
 
@@ -13,7 +13,7 @@ mvn package
 java -cp target/hello-world-1.0.0.jar corpus.Hello
 ```
 
-Expected result: Maven package successful; program in JAR printing Hello, World! and LF.
+Expected result: Maven package succeeded; the program in the JAR prints Hello, World! and LF.
 
 The artifacts and plug-ins come from Maven Central. The corpus.build.directory parameter allows you to isolate the files generated outside the corpus.
 

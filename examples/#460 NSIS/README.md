@@ -19,27 +19,27 @@ Run `makensis hello.nsi && 7zz x -so HelloInstaller.exe '[NSIS].nsi'`.
 
 Canonical entry `NSIS`, type `programming`, language_id `242`.
 
-Fill out an original NSIS installer whose Section shows greeting and ends.
+Compile an original NSIS installer whose Section shows the greeting and exits.
 
 ## Toolchain and reproduction
 
 Official NSIS script compiler and native Windows installer generator, v3.09-4. Test environment: **Windows x64, Ubuntu 24.04 WSL2 for Linux tools**.
 
-NSIS 3.09-4 authentic with distribution stubs; compiler with cwd build to leave EXE out of the corpus.
+Genuine NSIS 3.09-4 with distribution stubs; compiler with build cwd to leave the EXE out of the corpus.
 
-Command/procedure from the directory of the example, unless explicit indications:
+Command/procedure from the directory of the example, unless explicitly indicated otherwise:
 
 ```text
 makensis -NOCD hello.nsi
 ```
 
-Expected result: Exit 0, installer product; future UI would show Hello, World!.
+Expected result: Compilation exit 0, installer produced; a future UI would show Hello, World!.
 
 ## Status and evidence
 
 Artifact **created**; syntax **verified**; behavioral verification **pending**.
 
-Authentic Compiler produces a Windows installer, SHA in the log. For the agreed scope it is not executed or installed; behavior pending.
+The genuine compiler produces a Windows installer, SHA in the log. For the agreed scope it is not executed or installed; behavior pending.
 
 Remaining requirements:
 

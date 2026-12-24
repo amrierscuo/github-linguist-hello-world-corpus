@@ -4,9 +4,9 @@ Canonical entry from the corpus's `reference/languages.yml`. The reference and i
 
 ## Goal
 
-Read a bibliographical entry whose title is Hello, World! and generate bibliography.
+Read a bibliography entry whose title is Hello, World! and generate the bibliography.
 
-hello.bib is the BibTeX database. driver.aux specific quote, database and plain standard style. behavior verified is the title generation in .bbl file, not a PDF LaTeX compilation.
+hello.bib is the BibTeX database. driver.aux specifies the citation, database and plain standard style. The verified behavior is the generation of the title in the .bbl file, not a PDF LaTeX compilation.
 
 ## Toolchain and reproduction
 
@@ -24,7 +24,7 @@ driver.bbl contains the title { Hello, World! }; exit 0.
 
 Artifact created: yes. syntax verified: yes. behavior verified: yes.
 
-The `verification/toolchain.json` log records actual commands, versions/origin of the toolchain, output codes, stdout/stderr and SHA-256 of the proven sources.
+The `verification/toolchain.json` log records actual commands, versions/origin of the toolchain, exit codes, stdout/stderr and SHA-256 of the tested sources.
 
 ## Primary sources
 

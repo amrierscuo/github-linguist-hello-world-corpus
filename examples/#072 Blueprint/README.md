@@ -2,13 +2,13 @@
 
 Canonical entry `Blueprint`, type `markup`, language_id `765545512`.
 
-Fill out a Blueprint GTK 4 that describes a GtkLabel with Hello, World! text.
+Compile a GTK 4 Blueprint that describes a GtkLabel with text Hello, World!.
 
 ## Toolchain and reproduction
 
 GNOME Blueprint compiler source snapshot; GTK 4.14.5; PyGObject 3.48.2; Python 3.12.3.
 
-Blueprint compiler, Python/PyGObject and GTK4 with typelib transitive; graphical session or virtual display for Gtk.init. In the GI_TYPELIB_PATH and LD_LIBRARY_PATH test they point to a locally extracted Ubuntu prefix.
+Blueprint compiler, Python/PyGObject and GTK4 with transitive typelibs; a graphical session or virtual display for Gtk.init. In the test, GI_TYPELIB_PATH and LD_LIBRARY_PATH point to a locally extracted Ubuntu prefix.
 
 Commands from the directory of the example; `<output>` indicates a temporary directory external to the corpus.
 

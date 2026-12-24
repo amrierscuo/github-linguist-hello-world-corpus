@@ -6,17 +6,17 @@
 
 SQL table definition with the original default.
 
-Provenience: original example written for the role of this suffix.
+Origin: original example written for the role of this suffix.
 
 Main artifact: `hello.tab`.
 
-Control provided, from the folder of the variant:
+Planned check, from the variant folder:
 
 ```text
 sqlite3 :memory: < hello.tab
 ```
 
-Expected result: Hello, World!.
+Expected result: Hello, World!
 
 Status: created; syntax and behavior not verified.
 

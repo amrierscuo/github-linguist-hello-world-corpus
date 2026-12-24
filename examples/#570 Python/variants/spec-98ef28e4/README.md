@@ -2,17 +2,17 @@
 
 Spec file PyInstaller for an executable original console.
 
-Provenience: original example written for the role of this suffix.
+Origin: original example written for the role of this suffix.
 
 Main artifact: `hello.spec`.
 
-Control provided, from the folder of the variant:
+Planned check, from the variant folder:
 
 ```text
 pyinstaller --workpath work/build --distpath work/dist hello.spec
 ```
 
-Expected result: original Hello, World! print executable.
+Expected result: original executable prints Hello, World!
 
 Status: created; syntax and behavior not verified.
 

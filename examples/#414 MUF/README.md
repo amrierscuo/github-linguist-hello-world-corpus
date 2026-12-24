@@ -15,7 +15,7 @@ Send a Hello, World! message to the local user in a MUCK test environment.
 
 Canonical type `programming`, language_id `219`.
 
-Suggested toolchain: Fuzzball MUCK with compiler/interpreter MUF.
+Suggested toolchain: Fuzzball MUCK with MUF compiler/interpreter.
 
 From the example directory:
 
@@ -23,11 +23,11 @@ From the example directory:
 Compile hello.muf as a program in the local test MUCK server and invoke it.
 ```
 
-Expected result: compiled program; the user who performs it receives Hello, World!.
+Expected result: program compiled; the user who runs it receives Hello, World!.
 
 No public server connection: behavior requires a local MUCK runtime with the recipient me.
 
-Initial state: created; syntax and behavioral verification pending. Local runtime MUCK/MUF unavailable.
+Initial state: created; syntax and behavioral verification pending. Local MUCK/MUF runtime unavailable.
 
 Sources:
 

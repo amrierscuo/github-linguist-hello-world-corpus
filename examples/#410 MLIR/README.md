@@ -16,7 +16,7 @@ lli build/hello.ll
 
 Expected result: stdout Hello, World! and LF; exit 0.
 
-The string contains the NUL terminator required by puts. Parsing and MLIR verification are distinguished by translation, linking and execution.
+The string contains the NUL terminator required by puts. MLIR parsing and verification are distinct from translation, linking and execution.
 
 Recorded status: syntax verified; behavior verified. Toolchain: Ubuntu LLVM/MLIR 18.1.3 (mlir-opt, mlir-translate, lli). [Log](verification/result.json).
 

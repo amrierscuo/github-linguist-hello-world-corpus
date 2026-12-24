@@ -15,9 +15,9 @@ Canonical entry and order from reference/languages.yml. The source and fixtures 
 
 ## Goal
 
-Fill in Nemerle and print Hello, World!.
+Compile Nemerle and print Hello, World!.
 
-Hello module exposes Main():void; def defines audience and Console.WriteLine performs IO.
+The Hello module exposes Main():void; def defines audience and Console.WriteLine performs IO.
 
 ## Toolchain and reproduction
 
@@ -39,9 +39,9 @@ Hello, World! followed by a newline; exit0.
 
 Artifact created: yes. syntax verified: no. behavior verified: no.
 
-Documented source; no original parser/compiler/runtime performed for this item.
+Documented source; no original parser/compiler/runtime was run for this item.
 
-Commitments: Compiler Nemerle not prepared.
+Blockers: Nemerle compiler not set up.
 
 ## Primary sources
 

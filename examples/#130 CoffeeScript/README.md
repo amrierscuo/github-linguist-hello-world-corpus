@@ -8,13 +8,13 @@ Latest extension checks:
 
 Canonical entry `CoffeeScript`, type `programming`, `language_id: 63`.
 
-Interpolate the recipient in a CoffeeScript string, fill in JavaScript and print the greeting with Node.
+Interpolate the recipient in a CoffeeScript string, compile to JavaScript and print the greeting with Node.
 
 ## Toolchain and reproduction
 
 Official CoffeeScript compiler with Node.js runtime, CoffeeScript version 2.7.0. Test environment: **Windows x64**.
 
-CoffeeScript 2.7.0 and Node.js 22.20.0. Run commands in a work copy: the corpus does not include node_modules or the JavaScript generated.
+CoffeeScript 2.7.0 and Node.js 22.20.0. Run the commands in a working copy: the corpus does not include node_modules or the generated JavaScript.
 
 Command/procedure from the example directory, except the build directory explicitly indicated:
 
@@ -22,13 +22,13 @@ Command/procedure from the example directory, except the build directory explici
 npm install --prefix .tools coffeescript@2.7.0; node .tools/node_modules/coffeescript/bin/coffee --compile --output build hello.coffee; node build/hello.js
 ```
 
-Expected result: Exit 0; runtime exit 0; Hello, World! followed by newline.
+Expected result: Compilation exit 0; runtime exit 0; Hello, World! followed by a newline.
 
 ## Status and evidence
 
 Artifact **created**; syntax **verified**; behavior **verified**.
 
-The official CoffeeScript compiler produced the JavaScript from the original .coffee source. Node performed that separate product; no JavaScript equivalent is manually rewritten as proof.
+The official CoffeeScript compiler produced the JavaScript from the original .coffee source. Node ran that separate product; no equivalent JavaScript is rewritten by hand as evidence.
 
 Remaining requirements:
 
@@ -36,11 +36,11 @@ No residual requirement for the stated scope.
 
 Actual log: [native.json](verification/native.json), with commands, exit codes, stdout/stderr,
 toolchain versions and SHA-256 values for the artifacts. The `path_normalization` property documents
-local route replacements. `<corpus>` identifies the relative files included in
+local path replacements. `<corpus>` identifies the related files included in the
 final corpus, which were first verified in the staging directory.
-sources remain those identified by checksums. The only offspring of availability
-instruments do not attest parsing or execution.
-in the work directory and are not included in the corpus.
+The sources remain those identified by checksums. Availability checks of the
+tools alone do not attest parsing or execution.
+Dependencies and products stay in the work directory and are not included in the corpus.
 
 ## Primary sources
 

@@ -17,7 +17,7 @@ Run `python check.py with chDB dialect=kusto`.
 <details>
 <summary>Earlier instructions and evidence</summary>
 
-Voice and canonical order of the `reference/languages.yml` of the corpus.Sources and fixtures are original.
+Entry and canonical order of the corpus's `reference/languages.yml`. Sources and fixtures are original.
 
 ## Goal
 
@@ -27,7 +27,7 @@ The driver loads the original Microsoft assembly, uses ParseAndAnalyze and compa
 
 ## Toolchain and reproduction
 
-Microsoft.Azure.Kusto.Language12.4.1; PowerShell7 for the driver; query engine not prepared
+Microsoft.Azure.Kusto.Language 12.4.1; PowerShell 7 for the driver; query engine not set up
 
 Commands in the example folder with the tools available in PATH. Use a temporary copy for build and output; test dependencies are isolated in work.
 
@@ -37,13 +37,13 @@ pwsh -NoProfile -File verify.ps1 /path/to/Kusto.Language.dll
 
 ## Expected result and status
 
-Parser and analyzer produce zero diagnostics; expected engine: a greeting line= Hello, World!.
+Parser and analyzer produce zero diagnostics; expected from the engine: a row greeting = Hello, World!.
 
 Artifact created: yes. syntax verified: yes. behavior verified: no.
 
 The `verification/toolchain.json` log records provenance and versions, SHA-256 of sources, actual commands, exit/stdout/stderr and test scope.
 
-Commitments: Motor Kusto unavailable; execution of the pending query.
+Blockers: Kusto engine unavailable; execution of the query pending.
 
 ## Primary sources
 

@@ -15,7 +15,7 @@ Run `node verify-vb6.mjs <VB6 Studio Web checkout file URL>`.
 <details>
 <summary>Earlier instructions and evidence</summary>
 
-Fill out a Visual Basic 6 project and show greeting with MsgBox.
+Compile a Visual Basic 6 project and show the greeting with MsgBox.
 
 Canonical type `programming`, language_id `679594952`.
 
@@ -27,7 +27,7 @@ From the example directory:
 VB6.EXE /make hello.vbp
 ```
 
-Expected result: compiled project; window MsgBox Hello, World!.
+Expected result: project compiled; MsgBox window Hello, World!.
 
 It is not replaced with VB.NET or VBScript.
 

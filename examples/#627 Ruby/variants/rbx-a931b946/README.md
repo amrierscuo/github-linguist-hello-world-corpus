@@ -6,13 +6,13 @@ Origin: copy of the original `examples/#627 Ruby/hello.rb` file.
 
 Main artifact: `hello.rbx`.
 
-Control provided, from the folder of the variant:
+Planned check, from the variant folder:
 
 ```text
 ruby hello.rbx
 ```
 
-Expected result: Hello, World! on stdout..
+Expected result: Hello, World! on stdout.
 
 Status: created; syntax and behavior not verified.
 

@@ -4,7 +4,7 @@
 
 **Syntax and behavior verified** on November 4, 2026. Execute unchanged Groovy source and unchanged GString/Simple template drivers. Aggregate .groovy preserves the prior unchanged main proof. [Evidence](../../verification/native_20261104_272_variants_result.json).
 
-Role: Textual Alias of the same format and of the same program/dataset of the original model.
+Role: textual alias of the same format and the same program/dataset as the original model.
 
 Variant type: **alias**. Byte-identical copy of examples/#272 Groovy/hello.groovy
 
@@ -12,8 +12,8 @@ Byte-identical copy of the stated model: byte equality is not equivalent to a ne
 
 ## Verification command or procedure
 
-From the directory of the variant, except for explicit references to the model. `<output>`
-indicates an external temporary directory; dependencies and compiled products do not
+From the variant directory, except for explicit references to the model. `<output>`
+indicates an external temporary directory; dependencies and compiled products are not
 part of the deliverable.
 
 ```text

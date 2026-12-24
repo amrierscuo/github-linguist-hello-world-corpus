@@ -11,11 +11,11 @@ Run `earthly --config /etc/earthly-local.yml --buildkit-host tcp://192.0.2.17:83
 <details>
 <summary>Earlier instructions and evidence</summary>
 
-Run a Earthly target that produces a Hello, World! file followed by LF.
+Run an Earthly target that produces a Hello, World! file followed by LF.
 
 Canonical type `programming`, language_id `963512632`.
 
-Provided Toolchain: Earthly 0.8+ with BuildKit backend and Linux image environment.
+Expected toolchain: Earthly 0.8+ with BuildKit backend and Linux image environment.
 
 From the example directory:
 
@@ -23,11 +23,11 @@ From the example directory:
 earthly +greeting
 ```
 
-Expected result: local artifact greeting.txt, exactly 14 byte `Hello, World!\n`.
+Expected result: local artifact greeting.txt, exactly 14 bytes `Hello, World!\n`.
 
 The target only saves a local artifact. The Alpine image is pinned to the 3.20 series; strict reproduction also requires the image digest. The container backend was not set up.
 
-Initial state: created; syntax and behavioral verification pending. native toolchain not yet performed: syntax and behavior verifications remain pending.
+Initial state: created; syntax and behavioral verification pending. Native toolchain not yet run: syntax and behavior verifications remain pending.
 
 Sources for the language/format and original implementations:
 

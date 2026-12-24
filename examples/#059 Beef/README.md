@@ -15,7 +15,7 @@ Run `BeefBuild -workspace=<isolated project> -config=Release -platform=Win64 && 
 
 Canonical entry `Beef`, type `programming`, `language_id: 545626333`.
 
-Fill out a Beef console application and print Hello, World! from Program.Main.
+Compile a Beef console application and print Hello, World! from Program.Main.
 
 ## Toolchain and reproduction
 
@@ -29,13 +29,13 @@ Command/procedure from the example directory:
 In a working copy: BeefBuild -new; replace src/Program.bf with the provided source; BeefBuild -run
 ```
 
-Expected result: Workspace compiled without errors; Hello, World! console followed by newline.
+Expected result: Workspace compiled without errors; console Hello, World! followed by a newline.
 
 ## Status and evidence
 
 Artifact **created**; syntax verification **pending**; behavioral verification **pending**.
 
-Use the main static and Console.WriteLine function of the Beef library. BeefBuild is not present: no compilation or execution is attested.
+Use the static Main function and Console.WriteLine of the Beef library. BeefBuild is not present: no compilation or execution is attested.
 
 Remaining requirements:
 

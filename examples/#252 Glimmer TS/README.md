@@ -13,7 +13,7 @@ Run `node render.cjs hello.gts`.
 <details>
 <summary>Earlier instructions and evidence</summary>
 
-Define a Glimmer TS component with greeting typed string and interpolation in the title.
+Define a Glimmer TS component with greeting typed as string and interpolation in the title.
 
 ## Toolchain
 
@@ -25,13 +25,13 @@ npm install; node check.cjs; integrate hello.gts into an Ember app with Glint/Ty
 
 ## Expected result
 
-Parser accepts TypeScript/template-tag; Glint type check; runtime makes the title Hello, World!.
+Parser accepts TypeScript/template-tag; Glint type check; runtime renders the title as Hello, World!.
 
 ## Status
 
 syntax verified; behavioral verification pending.
 
-SWC/content-tag and Babel TypeScript really analyze the file; Glimmer solves the AST structure {{greeting}}. Babel removes the annotation but is not a complete type checker. Type check Glint and DOM rendering Ember remain pending.
+SWC/content-tag and Babel TypeScript really analyze the file; Glimmer resolves the AST structure {{greeting}}. Babel removes the annotation but is not a complete type checker. Glint type check and Ember DOM rendering remain pending.
 
 Actual verification of 2026-10-08T12:17:25.882443+00:00 on Windows x64: [log](verification/result.json).
 The log keeps the SHA-256 of sources and checker, the actual versions and commands, exit codes, stdout/stderr and test limits.

@@ -1,18 +1,18 @@
 # 0324: JSON: `.yyp`
 
-Role: JSON data of the canon language, with extension associated with languages.yml. Application diagram not verified.
+Role: JSON data of the canonical language, with the extension associated by languages.yml. Application schema not verified.
 
-Origin: Original source written for the specific role of the variant, using the mentioned documentation.
+Origin: Original source written for the specific role of the variant, using the cited documentation.
 
 Required toolchain: Python 3.13.9 json standard library. The log records the version used for the check. Other application environments remain unverified.
 
-Proposed verification procedure, not performed, by the directory of the variant:
+Proposed verification procedure, not performed, from the variant directory:
 
 ```text
 python -m json.tool hello.yyp
 ```
 
-Expected result: Item JSON with greeting Hello, World!; no validity promise for the associated application.
+Expected result: JSON object with greeting Hello, World!; no promise of validity for the associated application.
 
 Individual status: artifact created `true`, syntax verified `true`, behavior verified `false`. Greeting data or configuration alone does not establish execution.
 
@@ -30,9 +30,9 @@ Primary sources:
 - https://www.rfc-editor.org/rfc/rfc8259
 - https://manual.gamemaker.io/
 
-Additive test actually performed:
+Additional test actually performed:
 
-Parsing JSON/JSON Lines real of the canonical grammar alone; no project/application configuration schema has been validated.
+Real JSON/JSON Lines parsing of the canonical grammar only; no project/application configuration schema has been validated.
 
 Log: `verification/native.json`. The proposed procedures above that were not run are distinct from the commands recorded in the log.
 

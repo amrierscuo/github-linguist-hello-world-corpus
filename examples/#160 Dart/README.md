@@ -12,7 +12,7 @@ main uses a final variable, string concatenation and print. The toolchain is the
 
 Official Dart SDK 3.13.5 stable, Windows x64
 
-Commands in the example folder with the toolchain available in PATH. Use a temporary copy: databases, objects, audio and other test outputs do not belong to the corpus.
+Commands in the example folder with the toolchain available in PATH. Use a temporary copy: databases, objects, audio and other test outputs do not belong in the corpus.
 
 ```text
 dart analyze --fatal-infos hello.dart

@@ -10,19 +10,19 @@ Official sugarss compiler/parser, 5.0.2. Test environment: **Windows x64, Ubuntu
 
 Original SugarSS and PostCSS parsers, versions logged.
 
-Command/procedure from the directory of the example, unless explicit indications:
+Command/procedure from the directory of the example, unless explicitly indicated otherwise:
 
 ```text
 npm install --prefix .tools sugarss postcss; node verify.cjs .tools build
 ```
 
-Expected result: Hello, World! in the conformed result, according to the framework described.
+Expected result: Hello, World! in the conforming result, according to the described scope.
 
 ## Status and evidence
 
 Artifact **created**; syntax **verified**; behavior **verified**.
 
-The authentic parser produces a AST content declaration with exact value; PostCSS serializes CSS valid. Scope: compiled model/style.
+The authentic parser produces an AST content declaration with the exact value; PostCSS serializes valid CSS. Scope: compiled model/style.
 
 Remaining requirements:
 

@@ -2,23 +2,23 @@
 
 Role: Limbo module interface: public declarations, no implement init.
 
-Origin: Original source written for the specific role of the variant, using the mentioned documentation.
+Origin: Original source written for the specific role of the variant, using the cited documentation.
 
 Required toolchain: Inferno/Limbo; version to be recorded. The exact toolchain version for this variant was not verified in this batch.
 
-Proposed verification procedure, not performed, by the directory of the variant:
+Proposed verification procedure, not performed, from the variant directory:
 
 ```text
 Limbo: include draw.m and hello.m in module hello.b, compile with limbo and invoke init
 ```
 
-Expected result: Accepted Hello module interface; Hello, World! print implementation
+Expected result: Interface of module Hello accepted; implementation prints Hello, World!
 
 Individual status: artifact created `true`, syntax verified `false`, behavior verified `false`. Greeting data or configuration alone does not establish execution.
 
 Blockers:
 
-- The variant has not been subject to a new test of the original parser/compiler/runtime; the verifications of the main source are not inherited.
+- The variant has not been tested again with the original parser/compiler/runtime; the verifications of the main source are not inherited.
 - The original fixture already states Hello inline: replace that statement with includes "hello.m" in the build directory, keeping the main source intact.
 
 SHA-256 of variant files:

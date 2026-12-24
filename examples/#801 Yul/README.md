@@ -2,7 +2,7 @@
 
 Canonical entry and order from `reference/languages.yml`.
 
-Fill out the original source and return `Hello, World!` by using the bytecode in a local virtual machine.
+Compile the original source and return `Hello, World!` by running the bytecode in a local virtual machine.
 
 ## Toolchain and reproduction
 
@@ -13,7 +13,7 @@ npm install --no-audit --no-fund --save-exact solc@0.8.37 @ethereumjs/evm@10.1.3
 node verify.cjs
 ```
 
-The checker performs bytecodes produced by solc with EthereumJS EVM, hardfork Prague. Check absence of exceptions and all 13 byte returned by RETURN.
+The checker executes the bytecode produced by solc with EthereumJS EVM, hardfork Prague. It checks the absence of exceptions and all 13 bytes returned by RETURN.
 
 Verification only uses a local VM and does not require accounts, funds or connection to a blockchain.
 

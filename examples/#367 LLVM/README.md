@@ -1,16 +1,16 @@
 # #367 LLVM
 
-Voice and canonical order of the `reference/languages.yml` of the corpus.Sources and fixtures are original.
+Entry and canonical order of the corpus's `reference/languages.yml`. Sources and fixtures are original.
 
 ## Goal
 
-Assemble LLVM IR and perform main printing Hello, World! via puts.
+Assemble LLVM IR and run main, which prints Hello, World! through puts.
 
-The di14byte array includes NUL terminator. main calls puts with a LLVM pointer and returns0; llvm-as controls IR and types, lli executes code with native JIT.
+The 14-byte array includes the NUL terminator. main calls puts with an LLVM pointer and returns 0; llvm-as checks IR and types, lli runs the code with native JIT.
 
 ## Toolchain and reproduction
 
-LLVM18.1.3 Ubuntu, llvm-as and lli
+LLVM 18.1.3 Ubuntu, llvm-as and lli
 
 Commands in the example folder with the tools available in PATH. Use a temporary copy for build and output; test dependencies are isolated in work.
 

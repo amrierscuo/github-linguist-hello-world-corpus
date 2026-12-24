@@ -1,12 +1,12 @@
 # #239 Genie
 
-Voice and canonical order of the `reference/languages.yml` of the corpus.Sources and fixtures are original.
+Entry and canonical order of the corpus's `reference/languages.yml`. Sources and fixtures are original.
 
 ## Goal
 
-Fill Genie through the frontend Vala and run the native program Hello, World!.
+Compile Genie through the Vala frontend and run the native program Hello, World!.
 
-init is the entry point Genie; [indent= 4 ] declares the indentation and print adds newline. The actual test uses valac -C with isolated vapes, then GCC with isolated headers GLib and WSL libraries.
+init is the Genie entry point; [indent= 4 ] declares the indentation and print adds a newline. The actual test uses valac -C with isolated vapi, then GCC with isolated GLib headers and WSL libraries.
 
 ## Toolchain and reproduction
 

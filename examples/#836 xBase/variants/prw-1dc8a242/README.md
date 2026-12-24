@@ -2,17 +2,17 @@
 
 Source AdvPL/TOTVS xBase with entrypoint User Function; not Harbour main renamed.
 
-Provenience: original example written for the role of this suffix.
+Origin: original example written for the role of this suffix.
 
 Main artifact: `hello.prw`.
 
-Control provided, from the folder of the variant:
+Planned check, from the variant folder:
 
 ```text
 TOTVS Protheus/TDS: compile hello.prw; invoke U_HELLOWORLD in isolated local environment
 ```
 
-Expected result: Hello, World! console.
+Expected result: console Hello, World!
 
 Status: created; syntax and behavior not verified.
 

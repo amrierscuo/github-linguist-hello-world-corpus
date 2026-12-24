@@ -1,6 +1,6 @@
 # #832 templ
 
-Generate Go from templ and make the original component.
+Generate Go from templ and render the original component.
 
 ## Toolchain
 
@@ -12,16 +12,16 @@ templ generate; go mod tidy; go mod verify; go run .
 
 ## Expected result
 
-HTML rendered contains <h1> Hello, World! </h1>.
+The rendered HTML contains <h1> Hello, World! </h1>.
 
 ## Status
 
 syntax and behavior verified.
 
-CLI/generator and runtime templ original; name is passed as parameter. Go generated and binaries remain in work, go.sum comes from true resolution.
+Original templ CLI/generator and runtime; name is passed as a parameter. Generated Go and binaries remain in work, go.sum comes from the real resolution.
 
 Real check 2026-10-08T13:49:00.064965+00:00: [log](verification/result.json).
-The log includes SHA-256 of sources/checker, versions, commands, exit codes, stdout/stderr and verification field.
+The log includes SHA-256 of sources/checker, versions, commands, exit codes, stdout/stderr and the scope of the check.
 
 ## Primary sources
 

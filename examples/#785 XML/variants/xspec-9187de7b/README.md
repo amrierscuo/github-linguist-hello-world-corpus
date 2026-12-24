@@ -2,17 +2,17 @@
 
 XSpec descriptor test for original companion stylesheet.
 
-Provenience: original example written for the role of this suffix.
+Origin: original example written for the role of this suffix.
 
 Main artifact: `hello.xspec`.
 
-Control provided, from the folder of the variant:
+Planned check, from the variant folder:
 
 ```text
 XSpec native runner hello.xspec, build/output under work
 ```
 
-Expected result: expected test for Hello, World! output.
+Expected result: expected test for output Hello, World!
 
 Status: created; syntax and behavior not verified.
 

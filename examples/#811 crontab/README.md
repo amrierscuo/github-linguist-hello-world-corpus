@@ -1,6 +1,6 @@
 # #811 crontab
 
-Analyze a crontab line and run only its command in the local fixture.
+Parse a crontab line and run only its command in the local fixture.
 
 ## Toolchain
 
@@ -18,10 +18,10 @@ Schedule 0 9 * * * valid; command emits Hello, World!.
 
 syntax and behavior verified.
 
-The existing parser reads time and command; the command is tried once. No cron is installed or planned.
+The existing parser reads time and command; the command is tried once. No cron is installed or scheduled.
 
 Real check 2026-10-08T13:38:34.781824+00:00: [log](verification/result.json).
-The log includes SHA-256 of sources/checker, versions, commands, exit codes, stdout/stderr and verification field.
+The log includes SHA-256 of sources/checker, versions, commands, exit codes, stdout/stderr and the scope of the check.
 
 ## Primary sources
 

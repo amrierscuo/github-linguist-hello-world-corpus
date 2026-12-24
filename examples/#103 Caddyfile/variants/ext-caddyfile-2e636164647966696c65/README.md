@@ -1,6 +1,6 @@
 # 0103 Caddyfile: variant `.caddyfile`
 
-Role: Textual Alias of the same format and of the same program/dataset of the original model.
+Role: Textual alias of the same format and the same program/dataset as the original model.
 
 Variant type: **alias**. Byte-identical copy of examples/#103 Caddyfile/Caddyfile
 
@@ -8,15 +8,15 @@ Byte-identical copy of the stated model: byte equality is not equivalent to a ne
 
 ## Verification command or procedure
 
-From the directory of the variant, except for explicit references to the model. `<output>`
-indicates an external temporary directory; dependencies and compiled products do not
+From the variant directory, except for explicit references to the model. `<output>`
+indicates an external temporary directory; dependencies and compiled products are not
 part of the deliverable.
 
 ```text
 caddy adapt --config hello.caddyfile --adapter caddyfile --validate
 ```
 
-Expected result: GET http://127.0.0.1:18763/ returns state 200 and 13 byte Hello, World!.
+Expected result: GET http://127.0.0.1:18763/ returns status 200 and the 13 bytes Hello, World!.
 
 ## Status
 

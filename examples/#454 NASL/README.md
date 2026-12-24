@@ -18,15 +18,15 @@ Original NASL parsed and display() emitted the exact greeting through Greenbone 
 
 Canonical entry `NASL`, type `programming`, language_id `171666519`.
 
-Only perform greeting display in a local NASL script.
+Only display the greeting in a local NASL script.
 
 ## Toolchain and reproduction
 
 Authentic Greenbone OpenVAS NASL interpreter, openvas-nasl 22.7.9; Copyright (C) 2002 - 2004 Tenable Network Security; Copyright (C) 2022 Greenbone Networks GmbH. Test environment: **Windows x64, Ubuntu 24.04 WSL2 for Linux tools**.
 
-He interprets Greenbone OpenVAS NASL 22.7.9 extracted locally with native libraries.
+Greenbone OpenVAS NASL 22.7.9 interpreter extracted locally with native libraries.
 
-Command/procedure from the directory of the example, unless explicit indications:
+Command/procedure from the directory of the example, unless explicitly indicated otherwise:
 
 ```text
 openvas-nasl -X hello.nasl
@@ -38,7 +38,7 @@ Expected result: Hello, World!
 
 Artifact **created**; syntax verification **pending**; behavioral verification **pending**.
 
-The authentic tool part, but the Redis context is missing: parsing/execution are not attested.
+The genuine tool starts, but the Redis context is missing: parsing/execution are not attested.
 
 Remaining requirements:
 

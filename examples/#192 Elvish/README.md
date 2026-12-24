@@ -12,9 +12,9 @@ From the example directory:
 elvish hello.elv
 ```
 
-Expected result: exact stdout `Hello, World!\n`, 0. output
+Expected result: exact stdout `Hello, World!\n`, exit code 0.
 
-echo is a builtin Elvish function. The string is listed and does not expand variables or commands.
+echo is a builtin Elvish function. The string is quoted and does not expand variables or commands.
 
 Recorded status: syntax verified; behavior verified. Toolchain: Elvish 0.21.0 windows/amd64. See [log](verification/verification.log).
 

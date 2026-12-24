@@ -4,9 +4,9 @@ Canonical entry and order from reference/languages.yml. The source and fixtures 
 
 ## Goal
 
-Evaluate primitive TeX and write Hello, World! in terminale/log.
+Evaluate TeX primitives and write Hello, World! to the terminal/log.
 
-The source explicitly sets the categories of the scratches and uses immediate/write16. The INITEX test does not require formats, fonts or pages; the result is the engine message.
+The source explicitly sets the category codes of the braces and uses immediate/write16. The INITEX test does not require formats, fonts or pages; the result is the engine's message.
 
 ## Toolchain and reproduction
 

@@ -19,9 +19,9 @@ From the example directory:
 python verify.py
 ```
 
-Expected result: stdout Hello, World! and LF, 0. output
+Expected result: stdout Hello, World! and LF, exit 0.
 
-Control of the format and the actual value read by the parser.
+Check of the format and the actual value read by the parser.
 
 Recorded status: syntax verified; behavior verified. Toolchain: Python 3.13.9 json standard library. [Log](verification/result.json).
 

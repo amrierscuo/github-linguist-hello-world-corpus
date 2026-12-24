@@ -15,7 +15,7 @@ Run `firebase emulators:exec --only firestore --project demo-corpus "node verify
 
 Canonical entry `Cloud Firestore Security Rules`, type `data`, `language_id: 407996372`.
 
-Allow public reading of the greetings/hello document only and authenticated creation of the message= Hello, World! field only; deny other scriptures.
+Allow public reading of the greetings/hello document only and authenticated creation of the message= Hello, World! field only; deny other writes.
 
 ## Toolchain and reproduction
 
@@ -29,13 +29,13 @@ Command/procedure from the example directory, except the build directory explici
 npm install; npx firebase emulators:exec --only firestore --project demo-corpus "node verify.mjs"
 ```
 
-Expected result: Local emulator charge firestore.rules; test pass by greeting, authorization, fields, path, update and delete.
+Expected result: Local emulator loads firestore.rules; tests pass for greeting, authorization, fields, path, update and delete.
 
 ## Status and evidence
 
 Artifact **created**; syntax verification **pending**; behavioral verification **pending**.
 
-verify.mjs uses the true SDK of test and the true emulator: it distinguishes authenticated and anonymous users and includes negative controls. Here the dependencies/emulator are not configured and the tests have not been performed; no positive flags are attributed to the rules only.
+verify.mjs uses the real testing SDK and the real emulator: it distinguishes authenticated and anonymous users and includes negative checks. Here the dependencies/emulator are not configured and the tests have not been performed; no positive flags are attributed to the rules alone.
 
 Remaining requirements:
 
@@ -43,11 +43,11 @@ Remaining requirements:
 
 Actual log: [native.json](verification/native.json), with commands, exit codes, stdout/stderr,
 toolchain versions and SHA-256 values for the artifacts. The `path_normalization` property documents
-local route replacements. `<corpus>` identifies the relative files included in
+local path replacements. `<corpus>` identifies the related files included in the
 final corpus, which were first verified in the staging directory.
-sources remain those identified by checksums. The only offspring of availability
-instruments do not attest parsing or execution.
-in the work directory and are not included in the corpus.
+The sources remain those identified by checksums. Availability checks of the
+tools alone do not attest parsing or execution.
+Dependencies and products stay in the work directory and are not included in the corpus.
 
 ## Primary sources
 

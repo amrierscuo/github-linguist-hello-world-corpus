@@ -23,7 +23,7 @@ Required genuine toolchain not available/configured, unavailable / not verified.
 
 Requires Monkey X transcc and backend StdCpp/C++ of the same distribution.
 
-Command/procedure from the directory of the example, unless explicit indications:
+Command/procedure from the directory of the example, unless explicitly indicated otherwise:
 
 ```text
 transcc -target=StdCpp -run hello.monkey
@@ -35,7 +35,7 @@ Expected result: Hello, World!
 
 Artifact **created**; syntax verification **pending**; behavioral verification **pending**.
 
-Monkey X and Monkey C are distinct voices; the program uses Strict, Main:Int and Print. Toolchain absent.
+Monkey X and Monkey C are distinct entries; the program uses Strict, Main:Int and Print. Toolchain absent.
 
 Remaining requirements:
 

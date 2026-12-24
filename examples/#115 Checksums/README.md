@@ -1,6 +1,6 @@
 # #115 Checksums
 
-To associate with the Hello, World! text followed by LF a SHA poster - 256 valid and verify its integrity.
+Associate with the text Hello, World! followed by LF a valid SHA-256 manifest and verify its integrity.
 
 Canonical type: `data`; `language_id`: `372063053`.
 
@@ -12,9 +12,9 @@ From the example folder, depending on the PATH:
 sha256sum --check SHA256SUMS
 ```
 
-Expected result: stdout `greeting.txt: OK`, 0. output
+Expected result: stdout `greeting.txt: OK`, exit 0.
 
-greeting.txt is ASCII/UTF-8 with LF. The digest depends on bytes: a LF/CRLF conversion changes the checksum. The poster uses two spaces between digest and name.
+greeting.txt is ASCII/UTF-8 with LF. The digest depends on the bytes: an LF/CRLF conversion changes the checksum. The manifest uses two spaces between digest and name.
 
 Recorded status: syntax verified; behavior verified. Tried toolchain: GNU Coreutils sha256sum 9.4, WSL Ubuntu 24.04. See [log](verification/verification.log).
 

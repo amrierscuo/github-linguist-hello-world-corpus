@@ -15,11 +15,11 @@ Native FIS-GT.M compiled and ran the exact M bytes after the documented HELLO.m 
 <details>
 <summary>Original instructions and earlier status</summary>
 
-Perform a M/MUMPS routine that writes greeting.
+Run an M/MUMPS routine that writes the greeting.
 
 Canonical type `programming`, language_id `214`.
 
-Suggested toolchain: YottaDB or GT.M with M enabled routine.
+Suggested toolchain: YottaDB or GT.M with M routines enabled.
 
 From the example directory:
 
@@ -29,7 +29,7 @@ yottadb -run HELLO
 
 Expected result: stdout Hello, World! and LF.
 
-In M the initial space distinguishes the commands from the labels. For the runtime to install the routine as HELLO.m in a dedicated routine directory; the .mumps remains the canon artifact.
+In M the initial space distinguishes the commands from the labels. For the runtime, install the routine as HELLO.m in a dedicated routine directory; the .mumps remains the canonical artifact.
 
 Initial state: created; syntax and semantics pending. YottaDB/GT.M runtime not yet available.
 

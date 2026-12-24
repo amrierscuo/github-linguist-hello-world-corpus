@@ -1,6 +1,6 @@
 # #404 M3U
 
-Analyze an Extended M3U UTF playlist - 8 with segment title Hello, World!.
+Parse a UTF-8 Extended M3U playlist with the segment title Hello, World!.
 
 Canonical type `data`, language_id `89638692`.
 
@@ -12,9 +12,9 @@ From the example directory:
 python verify.py
 ```
 
-Expected result: a segment of 1s with title and URI expected; stdout greeting and LF.
+Expected result: one 1s segment with the expected title and URI; stdout greeting and LF.
 
-example.invalid is an illustration URI: it is not downloaded or reproduced. The behavior verified is the structure and metadata of the playlist.
+example.invalid is an illustrative URI: it is not downloaded or played. The verified behavior is the structure and metadata of the playlist.
 
 Recorded status: syntax verified; behavior verified. Toolchain: Python 3.13.9 + m3u8 6.0.0. [Log](verification/result.json).
 

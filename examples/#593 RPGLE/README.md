@@ -48,7 +48,7 @@ CALL PGM(TEST/HELLO)
 
 Expected result: DSPLY Hello, World! message.
 
-Bookcase and path names must be adapted to a IBM test.
+Library and path names must be adapted for an IBM test.
 
 Sources:
 

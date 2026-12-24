@@ -27,9 +27,9 @@ Hello, World!
 
 ## Status
 
-Syntax and behavioral verification pending.
+Syntax and behavior verification pending.
 
-Only start of the local script, no capture interface or network.
+Only startup of the local script, no capture interface or network.
 
 Remaining requirements:
 - Zeek parser/runtime unavailable.

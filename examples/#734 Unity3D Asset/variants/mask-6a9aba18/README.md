@@ -8,7 +8,7 @@ Intended toolchain: Unity Editor; version declared by the upstream project `2019
 
 Provisional verification procedure: In compatible separate Unity project, import hello.mask; check in the inspector the type AvatarMask and name == "Hello, World!".
 
-Expected result: a `AvatarMask` object called `Hello, World!`. Dependencies to solve in the Unity environment: The original AvatarMask file contains no external rig/mesh references (m_Elements: []); the actual masking should be tried with an Avatar in its Unity project.
+Expected result: an `AvatarMask` object called `Hello, World!`. Dependencies to resolve in the Unity environment: the original AvatarMask file contains no external rig/mesh references (m_Elements: []); the actual masking should be tried with an Avatar in its Unity project.
 
 License: `MIT`. `LICENSE_UPSTREAM.md` retains without modification the copyright and license text published by the repository. The notice MIT remains included with this adapted copy.
 

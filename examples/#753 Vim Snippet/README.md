@@ -11,7 +11,7 @@ Run `vim -Nu NONE -n -es -S expand.vim`.
 <details>
 <summary>Earlier instructions and evidence</summary>
 
-Expand a snippet UltiSnips to get greeting.
+Expand an UltiSnips snippet to get the greeting.
 
 Canonical type `markup`, language_id `81265970`.
 
@@ -27,7 +27,7 @@ Expected result: buffer contains Hello, World!.
 
 Verification requires loader and expander, not a parser invented for these three lines.
 
-Initial state: created; syntax and behavioral verification pending. Toolchain not yet performed: syntax and behavior remain pending.
+Initial state: created; syntax and behavioral verification pending. Toolchain not yet run: syntax and behavior remain pending.
 
 Sources:
 

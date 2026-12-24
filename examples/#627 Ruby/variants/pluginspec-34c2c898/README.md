@@ -2,17 +2,17 @@
 
 Jenkins Ruby plugin descriptor, original metadata only; illustrative reserved URL and no repository/publication declared.
 
-Provenience: original example written for the role of this suffix.
+Origin: original example written for the role of this suffix.
 
 Main artifact: `hello.pluginspec`.
 
-Control provided, from the folder of the variant:
+Planned check, from the variant folder:
 
 ```text
 Jenkins Ruby plugin tooling: load hello.pluginspec; inspect metadata
 ```
 
-Expected result: greeting/test/metadata according to the role; DSL host not yet verified.
+Expected result: greeting/test/metadata according to the role; DSL host not yet verified
 
 Status: created; syntax and behavior not verified.
 

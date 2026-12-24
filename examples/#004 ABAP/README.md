@@ -30,13 +30,13 @@ npm install --prefix .tools --ignore-scripts --no-audit --no-fund @abaplint/cli@
 node .tools/node_modules/@abaplint/cli/abaplint abaplint.json -f json
 ```
 
-The active configuration `parser_error` and `check_syntax`. The expected result is
-0 output code and JSON blank `[]` list. The configured `v758` target is
+The active checks are `parser_error` and `check_syntax`. The expected result is
+exit code 0 and an empty JSON `[]` list. The configured `v758` target is
 normalized by this version of abaplint to its profile `v793` (on-premise 758 ),
 as reported in the log.
 
-Runtime verification: create `ZHELLO_WORLD` report in a system ** SAP AS ABAP
-classic**, import the source, use the syntax/activation check and then
+Runtime verification: create a `ZHELLO_WORLD` report in a **classic SAP AS ABAP**
+system, import the source, use the syntax/activation check and then
 `Execute` (F8) in ABAP Editor. The list must contain `Hello, World!`.
 There is no local executable to be compiled separately.
 

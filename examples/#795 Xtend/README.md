@@ -15,7 +15,7 @@ Canonical entry and order from reference/languages.yml. The source and fixtures 
 
 ## Goal
 
-Fill in Xtend and print Hello, World!.
+Compile Xtend and print Hello, World!.
 
 Original Xtend program with val and println. A Java compiler applied directly to the file does not verify Xtend.
 
@@ -35,7 +35,7 @@ Hello, World! on stdout.
 
 Artifact created: yes. syntax verified: no. behavior verified: no.
 
-Documented source; no original parser/compiler/runtime performed for this item.
+Documented source; no original parser/compiler/runtime was run for this item.
 
 Blockers: Xtend/Xbase compiler not set up; Java generation and execution pending.
 

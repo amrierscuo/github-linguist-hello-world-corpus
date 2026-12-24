@@ -17,7 +17,7 @@ Canonical entry and order from reference/languages.yml. The source and fixtures 
 
 Run a RouterOS script that prints Hello, World!.
 
-Script with local variable, concatenation and:put; requires a test RouterOS environment.
+Script with a local variable, concatenation and :put; requires a RouterOS test environment.
 
 ## Toolchain and reproduction
 
@@ -35,9 +35,9 @@ Hello, World! in the RouterOS console.
 
 Artifact created: yes. syntax verified: no. behavior verified: no.
 
-Documented source; no original parser/compiler/runtime performed for this item.
+Documented source; no original parser/compiler/runtime was run for this item.
 
-Commitments: Runtime RouterOS unavailable; execution and hanging parser.
+Blockers: RouterOS runtime unavailable; execution and parser pending.
 
 ## Primary sources
 

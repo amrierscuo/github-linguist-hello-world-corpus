@@ -2,17 +2,17 @@
 
 Header SQF of preprocessor, included by a companion program.
 
-Provenience: original example written for the role of this suffix.
+Origin: original example written for the role of this suffix.
 
 Main artifact: `hello.hqf`.
 
-Control provided, from the folder of the variant:
+Planned check, from the variant folder:
 
 ```text
 Arma SQF preprocessFileLineNumbers main.sqf; execute compiled result
 ```
 
-Expected result: diag_log reports Hello, World!.
+Expected result: diag_log reports Hello, World!
 
 Status: created; syntax and behavior not verified.
 

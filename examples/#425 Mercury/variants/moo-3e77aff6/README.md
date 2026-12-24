@@ -1,24 +1,24 @@
 # 0425: Mercury: `.moo`
 
-Role: Original Grammar Moose, not ordinary Mercury program: recognizes the hello token and returns a string attribute with greeting.
+Role: Original Moose grammar, not an ordinary Mercury program: it recognizes the token hello and returns a string attribute with the greeting.
 
-Origin: Original source written for the specific role of the variant, using the mentioned documentation.
+Origin: Original source written for the specific role of the variant, using the cited documentation.
 
 Required toolchain: Mercury mmc and installed runtime grade. The exact toolchain version for this variant was not verified in this batch.
 
-Proposed verification procedure, not performed, by the directory of the variant:
+Proposed verification procedure, not performed, from the variant directory:
 
 ```text
 Original Moose: moose hello.moo > hello.m; then compile the generated module with mmc. For a semantic test, implement parser_state with stream [hello,eof] and invoke the generated parse.
 ```
 
-Expected result: The generator produces Mercury with parse_result greeting("Hello, World!") for hello,eof tokens; pendant execution.
+Expected result: The generator produces Mercury with parse_result greeting("Hello, World!") for the tokens hello,eof; execution pending.
 
 Individual status: artifact created `true`, syntax verified `false`, behavior verified `false`. Greeting data or configuration alone does not establish execution.
 
 Blockers:
 
-- The variant has not been subject to a new test of the original parser/compiler/runtime; the verifications of the main source are not inherited.
+- The variant has not been tested again with the original parser/compiler/runtime; the verifications of the main source are not inherited.
 - The grammar is documented; the execution of the generator and the parser_state driver is lacking, so both flags remain false.
 
 SHA-256 of variant files:

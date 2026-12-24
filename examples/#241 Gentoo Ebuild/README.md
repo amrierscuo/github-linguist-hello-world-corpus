@@ -13,7 +13,7 @@ Run `ebuild hello-world-1.0.ebuild install (isolated overlay); run its image/usr
 <details>
 <summary>Earlier instructions and evidence</summary>
 
-Install an original hello-world script through the src_install phase of an ebuild EAPI 8.
+Install an original hello-world script through the src_install phase of an EAPI 8 ebuild.
 
 ## Toolchain
 
@@ -25,7 +25,7 @@ bash -n hello-world-1.0.ebuild; ebuild hello-world-1.0.ebuild install; run hello
 
 ## Expected result
 
-syntax Bash accepted; Portage installs binary shell that print Hello, World! more newline.
+Bash syntax accepted; Portage installs a shell binary that prints Hello, World! plus newline.
 
 ## Status
 

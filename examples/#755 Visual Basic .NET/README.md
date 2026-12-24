@@ -1,6 +1,6 @@
 # #755 Visual Basic .NET
 
-Fill out Visual Basic .NET and print your greeting.
+Compile Visual Basic .NET and print the greeting.
 
 Canonical type `programming`, language_id `389`.
 
@@ -14,7 +14,7 @@ vbc /nologo /target:exe /vbruntime- '/define:_MYTYPE="Empty"' /out:build/Hello.e
 build/Hello.exe
 ```
 
-Expected result: CLR press Hello, World! and newline.
+Expected result: CLR program prints Hello, World! and newline.
 
 The class uses a Shared Main method without the need for UI.
 

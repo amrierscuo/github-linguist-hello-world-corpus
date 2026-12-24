@@ -2,17 +2,17 @@
 
 Fixtures of the XML language for .xib suffix associated with Apple Interface Builder XIB. The payload is original well-formed XML; it does NOT represent the proprietary scheme or an export that can be imported from that application.
 
-Provenience: original example written for the role of this suffix.
+Origin: original example written for the role of this suffix.
 
 Main artifact: `hello.xib`.
 
-Control provided, from the folder of the variant:
+Planned check, from the variant folder:
 
 ```text
 XML parser: parse hello.xib and assert fixture/greeting text; native application schema NOT checked
 ```
 
-Expected result: a readable XML payload with the greeting Hello, World!; application compatibility is not claimed.
+Expected result: readable XML payload and greeting Hello, World!; application compatibility not declared
 
 Status: created; syntax and behavior not verified.
 

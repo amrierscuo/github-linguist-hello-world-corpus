@@ -15,7 +15,7 @@ Run `filebench -f hello.f`.
 
 Canonical entry `Filebench WML`, type `programming`, language_id `111`.
 
-Use the echo command of the Workload Model Language Filebench to issue greetings, without I/O. workload
+Use the echo command of the Filebench Workload Model Language to emit the greeting, without an I/O workload.
 
 ## Toolchain and reproduction
 
@@ -23,7 +23,7 @@ Required authentic toolchain not available/configured, unavailable / not verifie
 
 The example does not create data files or worker processes and does not change system parameters.
 
-Command/procedure from the directory of the example, unless explicit indications:
+Command/procedure from the directory of the example, unless explicitly indicated otherwise:
 
 ```text
 filebench -f hello.f
@@ -35,7 +35,7 @@ Expected result: WML file accepted; Filebench output containing Hello, World!.
 
 Artifact **created**; syntax verification **pending**; behavioral verification **pending**.
 
-Greeting is a subject of the WML echo command; the proof of the true parser/runtime. is missing
+Greeting is an argument of the WML echo command; proof from the real parser/runtime is missing.
 
 Remaining requirements:
 

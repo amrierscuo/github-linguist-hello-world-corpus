@@ -1,8 +1,8 @@
 # #030 Answer Set Programming
 
-`hello.lp` contains a greeting fact and a `#show` directive that only shows `greeting/1`. For this declaring language the result is the atom in a reply set, not an imperative print.
+`hello.lp` contains a greeting fact and a `#show` directive that only shows `greeting/1`. For this declarative language the result is the atom in an answer set, not an imperative print.
 
-Prerequisites: Python and the official `clingo==5.8.0` package. The local test used CPython 3.13.9 and wheel Windows x64, installed in the workbook only.
+Prerequisites: Python and the official `clingo==5.8.0` package. The local test used CPython 3.13.9 and the Windows x64 wheel, installed in the working directory only.
 
 ```sh
 python -m pip install clingo==5.8.0

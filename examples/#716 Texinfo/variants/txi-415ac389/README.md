@@ -10,13 +10,13 @@ Origin: copy of the original `examples/#716 Texinfo/hello.texi` file.
 
 Main artifact: `hello.txi`.
 
-Control provided, from the folder of the variant:
+Planned check, from the variant folder:
 
 ```text
 makeinfo --plaintext --output=work/hello.txt hello.txi
 ```
 
-Expected result: Document rendering contains Hello, World!..
+Expected result: Rendered document contains Hello, World!.
 
 Status: created; syntax and behavior not verified.
 

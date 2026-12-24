@@ -4,7 +4,7 @@
 
 **Syntax and behavior verified** for `.sexp`. SBCL natively read and executed the exact Lisp variant; when declared, ASDF loaded the original system definition and companion source. The actual script/load output includes Hello, World!. No editor or historical plugin host is implied. [Recorded evidence](../../verification/native_20261105_batch_2e73657870.json).
 
-Role: Common Lisp/S-expression Shapes; this suffix remains in Common Lisp, not in the omonymous dialects of other folders.
+Role: Common Lisp/S-expression forms; this suffix remains Common Lisp, not the dialects of other folders that share it.
 
 Variant type: **alias**. Byte-identical copy of examples/#133 Common Lisp/hello.lisp
 
@@ -12,8 +12,8 @@ Byte-identical copy of the stated model: byte equality is not equivalent to a ne
 
 ## Verification command or procedure
 
-From the directory of the variant, except for explicit references to the model. `<output>`
-indicates an external temporary directory; dependencies and compiled products do not
+From the variant directory, except for explicit references to the model. `<output>`
+indicates an external temporary directory; dependencies and compiled products are not
 part of the deliverable.
 
 ```text

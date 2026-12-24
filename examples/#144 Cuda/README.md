@@ -17,13 +17,13 @@ The canonical entry and order come from the corpus's `reference/languages.yml`. 
 
 Launch a single CUDA thread that prints Hello, World! and sync the device.
 
-The greeting comes from the __global__ kernel, launched with << 1, 1 >>>> cudaGetLastError and cudaDeviceSynchronize control the launch and flush the output; cuda cudeDeviceReset closes the context. The program returns error if the device or runtime does not work.
+The greeting comes from the __global__ kernel, launched with << 1, 1 >>>. cudaGetLastError and cudaDeviceSynchronize check the launch and flush the output; cudaDeviceReset closes the context. The program returns an error if the device or runtime does not work.
 
 ## Toolchain and reproduction
 
 NVIDIA CUDA Toolkit/nvcc and a compatible CUDA GPU; actual versions to be recorded
 
-Commands in the example folder with the toolchain available in PATH. Use a temporary copy: databases, objects, audio and other test outputs do not belong to the corpus.
+Commands in the example folder with the toolchain available in PATH. Use a temporary copy: databases, objects, audio and other test outputs do not belong in the corpus.
 
 ```text
 nvcc hello.cu -o hello
@@ -39,9 +39,9 @@ stdout Hello, World! followed by newline; launch and synchronization without err
 
 Artifact created: yes. syntax verified: no. behavior verified: no.
 
-The source is documented; native parser/compiler/runtime has not been performed for this item.
+The source is documented; no native parser/compiler/runtime has been run for this item.
 
-Commitments: nvcc and an environment GPU CUDA verifiable are not prepared; compilation and execution device remain pending.
+Blockers: nvcc and a verifiable CUDA GPU environment are not set up; compilation and device execution remain pending.
 
 ## Primary sources
 

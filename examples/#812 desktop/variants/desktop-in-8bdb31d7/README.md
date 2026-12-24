@@ -6,13 +6,13 @@ Origin: copy of the original `examples/#812 desktop/hello.desktop` file.
 
 Main artifact: `hello.desktop.in`.
 
-Control provided, from the folder of the variant:
+Planned check, from the variant folder:
 
 ```text
 desktop-file-validate hello.desktop.in
 ```
 
-Expected result: Validator without errors; Name= Hello, World! and Exec recognized..
+Expected result: Validator without errors; Name=Hello, World! and Exec recognized.
 
 Status: created; syntax and behavior not verified.
 

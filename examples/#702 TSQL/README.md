@@ -21,7 +21,7 @@ Canonical entry and order from reference/languages.yml. The source and fixtures 
 
 Run TSQL and return Hello, World! from SELECT.
 
-The Unicode nvarchar variable is chained with the operator + of the TSQL dialect.
+The Unicode nvarchar variable is concatenated with the + operator of the TSQL dialect.
 
 ## Toolchain and reproduction
 
@@ -39,9 +39,9 @@ A line, greeting = Hello, World!.
 
 Artifact created: yes. syntax verified: no. behavior verified: no.
 
-Documented source; no original parser/compiler/runtime performed for this item.
+Documented source; no original parser/compiler/runtime was run for this item.
 
-Commitments: SQL Server/sqlcmd not available; parser and hanging execution.
+Blockers: SQL Server/sqlcmd not available; parser and execution pending.
 
 ## Primary sources
 

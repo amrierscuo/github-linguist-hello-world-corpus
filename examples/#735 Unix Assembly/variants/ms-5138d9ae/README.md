@@ -6,7 +6,7 @@ Origin: copy of the original `examples/#735 Unix Assembly/hello.s` file.
 
 Main artifact: `hello.ms`.
 
-Control provided, from the folder of the variant:
+Planned check, from the variant folder:
 
 ```text
 as --64 hello.ms -o work/hello.o
@@ -14,7 +14,7 @@ ld work/hello.o -o work/hello
 work/hello
 ```
 
-Expected result: Hello, World!.
+Expected result: Hello, World!
 
 Status: created; syntax and behavior not verified.
 

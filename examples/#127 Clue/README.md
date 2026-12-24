@@ -2,13 +2,13 @@
 
 Canonical entry `Clue`, type `programming`, `language_id: 163763508`.
 
-Fill out the source Clue in Lua and perform it in the official embedded interpreter to print greetings.
+Compile the Clue source into Lua and run it in the official embedded interpreter to print the greeting.
 
 ## Toolchain and reproduction
 
 Official Clue native compiler and embedded Lua interpreter, clue 3.4.7. Test environment: **Windows x64**.
 
-Official portable distribution Clue 3.4.7 Windows x64 from the ClueLang/Clue. --dontsave repository prevents creating the Lua generated in the example folder; --execute uses the embedded feature interpreter.
+Official portable distribution Clue 3.4.7 Windows x64 from the ClueLang/Clue repository. --dontsave prevents creating the generated Lua in the example folder; --execute uses the embedded interpreter feature.
 
 Command/procedure from the example directory, except the build directory explicitly indicated:
 
@@ -30,11 +30,11 @@ No residual requirement for the stated scope.
 
 Actual log: [native.json](verification/native.json), with commands, exit codes, stdout/stderr,
 toolchain versions and SHA-256 values for the artifacts. The `path_normalization` property documents
-local route replacements. `<corpus>` identifies the relative files included in
+local path replacements. `<corpus>` identifies the related files included in the
 final corpus, which were first verified in the staging directory.
-sources remain those identified by checksums. The only offspring of availability
-instruments do not attest parsing or execution.
-in the work directory and are not included in the corpus.
+The sources remain those identified by checksums. Availability checks of the
+tools alone do not attest parsing or execution.
+Dependencies and products stay in the work directory and are not included in the corpus.
 
 ## Primary sources
 

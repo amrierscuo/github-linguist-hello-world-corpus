@@ -1,6 +1,6 @@
 # #563 Public Key
 
-Read a public demonstration key Ed25519 with commentary on the greeting.
+Read a demonstration Ed25519 public key with the greeting comment.
 
 ## Toolchain
 
@@ -18,10 +18,10 @@ ssh-keygen recognizes ED25519 and shows the comment Hello, World!.
 
 syntax and behavior verified.
 
-hello.pub is really generated for this example. The corpus contains only the public key; the temporary private key remains in work. The goal is the valid key and comment, do not encrypt greeting.
+hello.pub is really generated for this example. The corpus contains only the public key; the temporary private key remains in work. The goal is the valid key and comment, not encrypting the greeting.
 
 Real check 2026-10-08T13:16:51.649710+00:00: [log](verification/result.json).
-The log includes SHA-256 of sources/checker, versions, commands, exit codes, stdout/stderr and verification field.
+The log includes SHA-256 of sources/checker, versions, commands, exit codes, stdout/stderr and the scope of the check.
 
 ## Primary sources
 

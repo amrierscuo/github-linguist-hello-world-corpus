@@ -40,15 +40,15 @@ The canonical entry and order come from the corpus's `reference/languages.yml`. 
 
 ## Goal
 
-Perform an OpenVMS DCL procedure that concatenates and writes Hello, World!.
+Run an OpenVMS DCL procedure that concatenates and writes Hello, World!.
 
-The .com file is a DIGITAL Command Language procedure. Each command line begins with $, greeting is a string symbol and WRITE uses SYS $ OUTPUT. The OpenVMS 1 status indicates success; it is not the POSIX error code 1.
+The .com file is a DIGITAL Command Language procedure. Each command line begins with $, greeting is a string symbol and WRITE uses SYS$OUTPUT. The OpenVMS status 1 indicates success; it is not the POSIX error code 1.
 
 ## Toolchain and reproduction
 
 VSI OpenVMS with DCL; actual version to be recorded
 
-Commands in the example folder with the toolchain available in PATH. Use a temporary copy: databases, objects, audio and other test outputs do not belong to the corpus.
+Commands in the example folder with the toolchain available in PATH. Use a temporary copy: databases, objects, audio and other test outputs do not belong in the corpus.
 
 ```text
 @HELLO.COM
@@ -56,13 +56,13 @@ Commands in the example folder with the toolchain available in PATH. Use a tempo
 
 ## Expected result and status
 
-SYS $ OUTPUT contains Hello, World! and newline; EXIT 1 is the successful status of OpenVMS.
+SYS$OUTPUT contains Hello, World! and a newline; EXIT 1 is the success status in OpenVMS.
 
 Artifact created: yes. syntax verified: no. behavior verified: no.
 
-The source is documented; native parser/compiler/runtime has not been performed for this item.
+The source is documented; no native parser/compiler/runtime has been run for this item.
 
-Commitments: OpenVMS/DCL unavailable; no native interpreter has been performed.
+Blockers: OpenVMS/DCL unavailable; no native interpreter has been run.
 
 ## Primary sources
 

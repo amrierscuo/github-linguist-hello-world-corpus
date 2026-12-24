@@ -10,13 +10,13 @@ Authentic PostgreSQL PL/pgSQL engine — psql (PostgreSQL) 16.15 (Ubuntu 16.15-0
 
 PostgreSQL 16.15 with local role and test database; the function lives in pg_temp and the transaction ends with ROLLBACK.
 
-Command/procedure from the directory of the example, unless explicit indications:
+Command/procedure from the directory of the example, unless explicitly indicated otherwise:
 
 ```text
 psql -X -q -A -t -d postgres -v ON_ERROR_STOP=1 -f hello.pgsql
 ```
 
-Expected result: The conformed result contains Hello, World!, according to the framework described.
+Expected result: The conforming result contains Hello, World!, according to the described scope.
 
 ## Status and evidence
 

@@ -1,10 +1,10 @@
 # #679 Squirrel
 
-Run Squirrel and print your greeting.
+Run Squirrel and print the greeting.
 
 Canonical type `programming`, language_id `355`.
 
-Suggested toolchain: Squirrel sq CLI original.
+Suggested toolchain: original Squirrel sq CLI.
 
 From the example directory:
 
@@ -12,9 +12,9 @@ From the example directory:
 sq hello.nut
 ```
 
-Expected result: stdout Hello, World! and newline.
+Expected result: stdout Hello, World! and a newline.
 
-The runtime sq must be Squirrel, not another tool with the same name.
+The sq runtime must be Squirrel, not another tool with the same name.
 
 Recorded status: syntax verified; behavior verified. Toolchain: Squirrel 3.2 original sources + native GNU C++ build. [Log](verification/result.json).
 

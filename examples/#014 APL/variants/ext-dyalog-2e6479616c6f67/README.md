@@ -1,6 +1,6 @@
 # 0014 APL: variant `.dyalog`
 
-Role: Textual Source APL/Dyalog, not a DWS binary workspace.
+Role: Textual APL/Dyalog source, not a binary DWS workspace.
 
 Variant type: **alias**. Byte-identical copy of examples/#014 APL/hello.apl
 
@@ -8,8 +8,8 @@ Byte-identical copy of the stated model: byte equality is not equivalent to a ne
 
 ## Verification command or procedure
 
-From the directory of the variant, except for explicit references to the model. `<output>`
-indicates an external temporary directory; dependencies and compiled products do not
+From the variant directory, except for explicit references to the model. `<output>`
+indicates an external temporary directory; dependencies and compiled products are not
 part of the deliverable.
 
 ```text

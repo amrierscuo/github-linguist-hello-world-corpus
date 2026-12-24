@@ -23,15 +23,15 @@ Run `Rez -I. hello.r -o hello.rsrc.bin with the recorded TEXT resource definitio
 
 Canonical entry `Rez`, type `programming`, language_id `498022874`.
 
-Fill out an original Mac Rez TEXT resource with greeting in the payload.
+Compile an original Mac Rez TEXT resource with the greeting in the payload.
 
 ## Toolchain and reproduction
 
 Apple Rez and DeRez, part of Xcode. Environment of the earlier tests: **Windows x64, Ubuntu 24.04 WSL2 for Linux tools**.
 
-Requires Apple Rez/DeRez and Types.r template of SDK Mac compatible.
+Requires Apple Rez/DeRez and the Types.r template of a compatible Mac SDK.
 
-Command/procedure from the directory of the example, unless explicit indications:
+Command/procedure from the directory of the example, unless explicitly indicated otherwise:
 
 ```text
 Rez -i /path/to/MacSDK/RezHeaders hello.r -o build/hello.rsrc; DeRez -only TEXT build/hello.rsrc

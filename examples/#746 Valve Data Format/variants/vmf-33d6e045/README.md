@@ -2,17 +2,17 @@
 
 Valve Map Format with original worldspawn and metadata message; not generic renamed KeyValues file.
 
-Provenience: original example written for the role of this suffix.
+Origin: original example written for the role of this suffix.
 
 Main artifact: `hello.vmf`.
 
-Control provided, from the folder of the variant:
+Planned check, from the variant folder:
 
 ```text
 Hammer: open hello.vmf in an isolated project; inspect worldspawn message
 ```
 
-Expected result: message == Hello, World!; no geometry/game started.
+Expected result: message == Hello, World!; no geometry/game started
 
 Status: created; syntax and behavior not verified.
 

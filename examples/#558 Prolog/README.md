@@ -4,9 +4,9 @@ Canonical entry and order from reference/languages.yml. The source and fixtures 
 
 ## Goal
 
-Interpret Prolog and solve main printing Hello, World!.
+Interpret Prolog and solve main, which prints Hello, World!.
 
-initialization(main,main) defines the program startup. Atomic_list_concat builds the value and writeln issues it in the original Prolog runtime.
+initialization(main,main) defines the program startup. atomic_list_concat builds the value and writeln emits it in the original Prolog runtime.
 
 ## Toolchain and reproduction
 

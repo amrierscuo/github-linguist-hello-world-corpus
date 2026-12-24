@@ -21,7 +21,7 @@ Run `python check.py`.
 <details>
 <summary>Earlier instructions and evidence</summary>
 
-Upload an original Unity scene with GameObject greeting.
+Load an original Unity scene with the greeting GameObject.
 
 ## Toolchain
 
@@ -29,7 +29,7 @@ Unity scene YAML reader/editor
 
 ## Procedure
 
-Import hello.unity into a Unity project and control the GameObject Hello, World! with Transform.
+Import hello.unity into a Unity project and check the GameObject Hello, World! with Transform.
 
 ## Expected result
 
@@ -39,7 +39,7 @@ Hello, World!
 
 Syntax and behavior verified on 2026-12-21 (see the top of this page).
 
-The goal is the name of the object in the hierarchy, not a UI rendered text; no GUID or external scripts are inserted.
+The goal is the name of the object in the hierarchy, not text rendered in a UI; no GUID or external scripts are inserted.
 
 Remaining requirements:
 - None for the main sample; the variants are still pending.

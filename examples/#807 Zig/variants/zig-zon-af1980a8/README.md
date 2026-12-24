@@ -2,11 +2,11 @@
 
 Manifest Zig Object Notation of local package without invented dipendenze/hash.
 
-Provenience: original example written for the role of this suffix.
+Origin: original example written for the role of this suffix.
 
 Main artifact: `build.zig.zon`.
 
-Control provided, from the folder of the variant:
+Planned check, from the variant folder:
 
 ```text
 ${WORKSPACE}\work\tools_801_820\zig\zig-x86_64-windows-0.15.2\zig.exe version
@@ -15,7 +15,7 @@ ${WORKSPACE}\work\tools_801_820\zig\zig-x86_64-windows-0.15.2\zig.exe build --pr
 ${WORKSPACE}\work\verify_extensions_561_836\807_af1980a8\installed\bin\corpus-greeting.exe
 ```
 
-Expected result: accepted poster and original program produces Hello, World!.
+Expected result: manifest accepted and original program produces Hello, World!
 
 Status: created; syntax verified; behavior verified.
 

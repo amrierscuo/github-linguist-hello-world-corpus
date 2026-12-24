@@ -21,7 +21,7 @@ Canonical entry and order from reference/languages.yml. The source and fixtures 
 
 ## Goal
 
-Fill Propeller Spin and make available the DAT Hello, World! string to main.
+Compile Propeller Spin and make the DAT Hello, World! string available to main.
 
 DAT defines 13byte ASCII and the NUL terminator; PUB main returns the pointer to the string. The authentic compiler generates a 44byte binary. Target execution and reading of the data are not attributed to compilation alone.
 
@@ -41,7 +41,7 @@ Load/run hello.binary on a suitable Propeller runtime.
 
 ## Expected result and status
 
-Accepted compilation; main returns the address of Hello, World! NUL.
+Compilation accepted; main returns the address of Hello, World! NUL.
 
 Artifact created: yes. Syntax verified: yes. Behavior verified: yes.
 

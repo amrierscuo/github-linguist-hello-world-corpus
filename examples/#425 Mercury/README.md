@@ -11,7 +11,7 @@ Run `mmc --make hello; ./hello`.
 <details>
 <summary>Earlier instructions and evidence</summary>
 
-Fill out a deterministic Mercury program with me you are threading.
+Compile a deterministic Mercury program with io state threading.
 
 Canonical type `programming`, language_id `229`.
 
@@ -26,9 +26,9 @@ mmc --make hello
 
 Expected result: stdout Hello, World! and LF, exit 0.
 
-main declares determinism det and uses! IO to pass the state of I/O.
+main declares det determinism and uses !IO to pass the I/O state.
 
-Initial state: created; syntax and behavioral verification pending. Toolchain not yet performed: syntax and behavior remain pending.
+Initial state: created; syntax and behavioral verification pending. Toolchain not yet run: syntax and behavior remain pending.
 
 Sources:
 

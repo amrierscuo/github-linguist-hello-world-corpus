@@ -11,7 +11,7 @@ Run `agda --guardedness -i /usr/share/agda-stdlib --compile Hello.lagda; ./Hello
 <details>
 <summary>Earlier instructions and evidence</summary>
 
-Fill out a literary Agda program that uses IO.Main to print your greeting.
+Compile a literate Agda program that uses IO.Main to print the greeting.
 
 ## Toolchain
 
@@ -23,16 +23,16 @@ agda -i <agda-stdlib/src> --compile Hello.lagda; run the main compiled by toolch
 
 ## Expected result
 
-Selected code blocks; type Main accepted; runtime press Hello, World!.
+Selected code blocks; main type accepted; the runtime prints Hello, World!.
 
 ## Status
 
-Syntax and behavioral verification pending.
+Syntax and behavior verification pending.
 
 Original literate LaTeX file with a code block; the standard library provides run/putStrLn and Main. A LaTeX compiler is not enough to verify Agda.
 
 Remaining requirements:
-- Agda/stdlib/backend GHC not available; type check and IO pending.
+- Agda/stdlib/GHC backend not available; type check and IO pending.
 
 ## Primary sources
 

@@ -15,7 +15,7 @@ Import hello.txt into a BuildStream artifact and read Hello, World! from the exp
 
 ## Toolchain
 
-BuildStream 2.x, project with min-version 2.0; toolchain not performed and concrete version to record.
+BuildStream 2.x, project with min-version 2.0; toolchain not run and exact version to be recorded.
 
 ## Commands and procedure
 
@@ -30,21 +30,21 @@ cat build-artifact/hello.txt
 ```
 
 BuildStream manages its source and artifact cache.
-hello.txt file from the project; checkout makes the result verifiable.
-Register toolchain and build log before accrediting verification.
+The hello.txt file comes from the project; checkout makes the result verifiable.
+Record the toolchain and build log before crediting verification.
 
 ## Expected result
 
-Build of import and checkout element without errors; hello.txt in the artifact contains exactly Hello, World! plus newline.
+Build and checkout of the import element without errors; hello.txt in the artifact contains exactly Hello, World! plus newline.
 
 ## Status
 
-Syntax and behavioral verification pending.
+Syntax and behavior verification pending.
 
-project.conf provides the context of the project; elements/hello.bst uses the local source and import plugin. A YAML parser does not test a BuildStream build.
+project.conf provides the project context; elements/hello.bst uses the local source and the import plugin. A YAML parser does not test a BuildStream build.
 
 Remaining requirements:
-- BuildStream and backend cache/sandbox not available: project parsing and build/check-out not executed.
+- BuildStream and the cache/sandbox backend are not available: project parsing and build/checkout not executed.
 
 ## Primary sources
 

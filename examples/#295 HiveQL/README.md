@@ -13,7 +13,7 @@ Run `java -cp <recorded Maven dependencies> RunHive.java`.
 <details>
 <summary>Earlier instructions and evidence</summary>
 
-Voice and canonical order of the `reference/languages.yml` of the corpus.Sources and fixtures are original.
+Entry and canonical order of the corpus's `reference/languages.yml`. Sources and fixtures are original.
 
 ## Goal
 
@@ -37,7 +37,7 @@ With Hive available: hive -f hello.hql
 
 ## Expected result and status
 
-Query accepted, a greeting line with Hello, World! value.
+Query accepted, one greeting row with Hello, World! value.
 
 Artifact created: yes. syntax verified: yes. behavior verified: no.
 

@@ -1,7 +1,7 @@
 # #661 Simple File Verification
 
 The original `greeting.txt` fixture contains `Hello, World!` followed by LF.
-`hello.sfv` declares his checksum CRC32 `B4E89E84`.
+`hello.sfv` declares its CRC32 checksum `B4E89E84`.
 
 ## Toolchain and reproduction
 

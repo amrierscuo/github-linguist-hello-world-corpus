@@ -12,7 +12,7 @@ From the example directory:
 ruby verify.rb
 ```
 
-Expected result: HTML exact <p> Hello, World! </p>
+Expected result: exact HTML <p>Hello, World!</p>.
 
 The text is rendered by the original engine.
 

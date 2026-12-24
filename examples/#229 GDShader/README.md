@@ -1,6 +1,6 @@
 # #229 GDShader
 
-Fill out a shader canvas_item and represent 13 bytes of Hello, World! in grayscale bands.
+Compile a canvas_item shader and represent the 13 bytes of Hello, World! in grayscale bands.
 
 ## Real Verification
 
@@ -14,7 +14,7 @@ LIBGL_ALWAYS_SOFTWARE=1 xvfb-run -a godot --path . --rendering-method gl_compati
 
 [Log with commands, output and hashes](verification/render.json). The previous Dummy compiler test remains in [toolchain.json](verification/toolchain.json).
 
-The pixels represent the bytes of the gray-scale greeting; this is the behavior of the sample, without text drawn by the driver.
+The pixels represent the bytes of the greeting in grayscale; this is the behavior of the sample, without text drawn by the driver.
 
 ![Pixels rendered by the shader](verification/rendered-main.png)
 

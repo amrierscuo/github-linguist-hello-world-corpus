@@ -2,27 +2,27 @@
 
 Canonical entry `Just`, type `programming`, language_id `128447695`.
 
-Analyze a justfile and run the hello recipe with a explicitly declared Windows shell.
+Parse a justfile and run the hello recipe with an explicitly declared Windows shell.
 
 ## Toolchain and reproduction
 
 Official Just recipe parser and runner, just 1.58.0. Test environment: **Windows x64, Ubuntu 24.04 WSL2 for Linux tools**.
 
-Just official 1.58.0 portable Windows x64. justfile configures windows-shell with powershell.exe -NoLogo -NoProfile -Command. The recipe does not change file or system.
+Official Just 1.58.0 portable Windows x64. justfile configures windows-shell with powershell.exe -NoLogo -NoProfile -Command. The recipe does not change files or the system.
 
-Command/procedure from the directory of the example, unless explicit indications:
+Command/procedure from the directory of the example, unless explicitly indicated otherwise:
 
 ```text
 just --list; just hello
 ```
 
-Expected result: Listed recipe; exit 0; exact greeting.
+Expected result: Recipe listed; exit 0; exact greeting.
 
 ## Status and evidence
 
 Artifact **created**; syntax **verified**; behavior **verified**.
 
-The real parser lists hello and the runner performs the original recipe. echo in the indicated shell produces stdout compared exactly.
+The real parser lists hello and the runner runs the original recipe. echo in the indicated shell produces stdout that is compared exactly.
 
 Remaining requirements:
 

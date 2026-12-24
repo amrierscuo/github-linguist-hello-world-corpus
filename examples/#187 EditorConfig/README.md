@@ -1,6 +1,6 @@
 # #187 EditorConfig
 
-Resolve with EditorConfig the properties of the greeting.txt file and check the text and LF terminator.
+Resolve with EditorConfig the properties of the greeting.txt file and check its text and LF terminator.
 
 Canonical type `data`, language_id `96139566`.
 
@@ -12,9 +12,9 @@ From the example directory:
 python verify.py
 ```
 
-Expected result: expected properties UTF - 8, LF, final newline and indentation of 2 spaces; preserved Hello, World! text.
+Expected result: expected properties UTF-8, LF, final newline and indentation of 2 spaces; text Hello, World! preserved.
 
-The core solves the configuration; it does not apply changes as a editor would. The registered goal is the resolution of the properties and the comparison of the bytes of the file, not the integration with a IDE.
+The core resolves the configuration; it does not apply changes as an editor would. The recorded goal is the resolution of the properties and the comparison of the file's bytes, not integration with an IDE.
 
 Recorded status: syntax verified; behavior verified. Toolchain: Python 3.13.9 + editorconfig-core-py 0.17.1. See [log](verification/verification.log).
 

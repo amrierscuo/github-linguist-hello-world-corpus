@@ -23,11 +23,11 @@ From the example folder, depending on the PATH:
 ligo run interpret greeting --init-file hello.mligo
 ```
 
-Expected result: `"Hello, World!"` string value.
+Expected result: string value `"Hello, World!"`.
 
-The example interprets a module value; does not send Tezos operations and does not require a portfolio.
+The example interprets a module value; it does not send Tezos operations and does not require a wallet.
 
-Initial state: artifact created, syntax and behavioral verification pending. Specific toolchain not yet performed on this example; syntax and behavior remain to be checked.
+Initial state: artifact created, syntax and behavioral verification pending. Specific toolchain not yet run on this example; syntax and behavior remain to be checked.
 
 Primary sources or original references of the project:
 

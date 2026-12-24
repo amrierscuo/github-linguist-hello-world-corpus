@@ -1,22 +1,22 @@
 # 0172 Dylan: variant `.intr`
 
-Role: Melange Dylan interface that imports a function from a header C. Original text form based on the Basic Use section of Melange documentation; the companion C implements the greeting.
+Role: Melange Dylan interface that imports a function from a C header. Original textual form based on the Basic Use section of the Melange documentation; the C companion implements the greeting.
 
 Type: **adapted**. Starting model: examples/#172 Dylan/hello.dylan; adapted/original content for this suffix.
 
-Original variable adapted to the role of the suffix; the existing main files are not modified. No verification is inherited from the model.
+Original variant adapted to the role of the suffix; the existing main files are not modified. No verification is inherited from the model.
 
 ## Verification command or procedure
 
-From the directory of the variant, except for explicit references to the model. `<output>`
-indicates an external temporary directory; dependencies and compiled products do not
+From the variant directory, except for explicit references to the model. `<output>`
+indicates an external temporary directory; dependencies and compiled products are not
 part of the deliverable.
 
 ```text
 melange hello.intr <output>/hello.dylan; cc -c greeting.c -o <output>/greeting.o; compile the generated bindings and link the object in the compatible Dylan/Mindy project; invoke the binding of the hello_world function.
 ```
 
-Expected result: Melange generates bindings for hello_world; the connected consumer Dylan invokes the C function and Hello, World! print.
+Expected result: Melange generates the bindings for hello_world; the linked Dylan consumer invokes the C function and prints Hello, World!.
 
 ## Status
 

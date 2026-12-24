@@ -2,17 +2,17 @@
 
 LaTeX package with an original macro.
 
-Provenience: original example written for the role of this suffix.
+Origin: original example written for the role of this suffix.
 
 Main artifact: `hello.sty`.
 
-Control provided, from the folder of the variant:
+Planned check, from the variant folder:
 
 ```text
 pdflatex -output-directory=work main.tex
 ```
 
-Expected result: document with Hello, World!.
+Expected result: document with Hello, World!
 
 Status: created; syntax and behavior not verified.
 

@@ -1,6 +1,6 @@
 # #338 JavaScript+ERB
 
-Render JavaScript+ ERB with Ruby and then execute the JavaScript generated in Node.
+Render JavaScript+ERB with Ruby and then run the generated JavaScript in Node.
 
 Canonical type `programming`, language_id `914318960`.
 
@@ -12,7 +12,7 @@ From the example directory:
 ruby verify.rb
 ```
 
-Expected result: stdout Hello, World! and LF, both runtimes successfully finish.
+Expected result: stdout Hello, World! and LF, both runtimes exit successfully.
 
 Greeting is included as a literal quoted by Ruby String.dump; the template is not treated as pure JavaScript.
 

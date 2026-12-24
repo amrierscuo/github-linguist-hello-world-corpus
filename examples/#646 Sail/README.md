@@ -12,7 +12,7 @@ Run `sail -i hello.sail (interpreter input greeting
 <details>
 <summary>Earlier instructions and evidence</summary>
 
-Check the type of the constant greeting Sail and read its value.
+Check the type of the Sail greeting constant and read its value.
 
 ## Toolchain
 
@@ -20,7 +20,7 @@ Sail compiler/interpreter
 
 ## Procedure
 
-sail -i hello.sail; in REPL evaluate and record the actual greeting value/command.
+sail -i hello.sail; in the REPL evaluate and record the actual greeting value/command.
 
 ## Expected result
 
@@ -28,7 +28,7 @@ Hello, World!
 
 ## Status
 
-Syntax and behavioral verification pending.
+Syntax and behavior verification pending.
 
 
 

@@ -14,9 +14,9 @@ Expected result: Hello, World!
 
 ## Verification
 
-syntax and behavior verified 2026-10-08T23:32:27.905963+00:00. The variants have separate evidence in the log when consumed.
+syntax and behavior verified 2026-10-08T23:32:27.905963+00:00. Variants that were run have separate evidence in the log.
 
-[Native check](verification/finish_native.json) contains versions, real commands, exit code, output and SHA-256. The local routes are replaced by placeholders.
+[Native check](verification/finish_native.json) contains versions, real commands, exit code, output and SHA-256. The local paths are replaced by placeholders.
 
 ## Primary sources
 

@@ -2,17 +2,17 @@
 
 Qt Linguist translation-source XML, distinct from TypeScript.
 
-Provenience: original example written for the role of this suffix.
+Origin: original example written for the role of this suffix.
 
 Main artifact: `hello.ts`.
 
-Control provided, from the folder of the variant:
+Planned check, from the variant folder:
 
 ```text
 lrelease hello.ts -qm work/hello.qm
 ```
 
-Expected result: translation Greeting == Hello, World!.
+Expected result: translation Greeting == Hello, World!
 
 Status: created; syntax and behavior not verified.
 

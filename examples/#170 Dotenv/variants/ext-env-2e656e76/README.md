@@ -1,6 +1,6 @@
 # 0170 Dotenv: variant `.env`
 
-Role: Dotenv file; .env suffix with the same key/value of the .env.example. model
+Role: dotenv file; .env suffix with the same key/value pairs as the model .env.example.
 
 Variant type: **alias**. Byte-identical copy of examples/#170 Dotenv/.env.example
 
@@ -8,15 +8,15 @@ Byte-identical copy of the stated model: byte equality is not equivalent to a ne
 
 ## Verification command or procedure
 
-From the directory of the variant, except for explicit references to the model. `<output>`
-indicates an external temporary directory; dependencies and compiled products do not
+From the variant directory, except for explicit references to the model. `<output>`
+indicates an external temporary directory; dependencies and compiled products are not
 part of the deliverable.
 
 ```text
 original dotenv: dotenv.parse(readFileSync("hello.env")); verify the greeting property of the model.
 ```
 
-Expected result: Item exactly { GREETING: "Hello, World!" }; printed greeting and exit 0.
+Expected result: Object exactly {GREETING:"Hello, World!"}; greeting printed and exit 0.
 
 ## Status
 

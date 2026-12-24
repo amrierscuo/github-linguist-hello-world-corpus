@@ -1,6 +1,6 @@
 # #167 DirectX 3D File
 
-Import a DirectX .x text model with HelloWorld node and an original triangle.
+Import a text DirectX .x model with a HelloWorld node and an original triangle.
 
 ## Toolchain
 
@@ -23,10 +23,10 @@ Import exit 0; node HelloWorld, a mesh, 3 vertices and a face.
 
 syntax and behavior verified.
 
-The greeting is represented by the name of the node; this format contains geometry and non-print text. FrameTransformMatrix is identity. Assimp’s native DirectX importer really loads the file; the test covers pattern and counts, without declaring a graphical rendering.
+The greeting is represented by the node name; this format contains geometry and does not print text. FrameTransformMatrix is identity. Assimp’s native DirectX importer really loads the file; the test covers model and counts, without claiming a graphical rendering.
 
 Actual verification of 2026-10-08T11:56:11.594568+00:00 on WSL Ubuntu 24.04.3 x86_64: [log](verification/result.json).
-Hash of sources/checker, real versions and commands, output codes, stdout/stderr and test limits are in the log.
+Hashes of sources/checker, actual versions and commands, exit codes, stdout/stderr and test limits are in the log.
 
 ## Primary sources and format reference
 

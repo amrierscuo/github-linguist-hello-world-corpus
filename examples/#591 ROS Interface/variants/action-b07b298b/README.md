@@ -2,17 +2,17 @@
 
 ROS action interface with goal, result and feedback.
 
-Provenience: original example written for the role of this suffix.
+Origin: original example written for the role of this suffix.
 
 Main artifact: `hello.action`.
 
-Control provided, from the folder of the variant:
+Planned check, from the variant folder:
 
 ```text
 rosidl_adapter.parser.parse_action_file("corpus_interfaces", Path("hello.action"))
 ```
 
-Expected result: goal.audience / result.message / feedback.status valid; no robot started.
+Expected result: goal.audience/result.message/feedback.status valid; no robot started
 
 Status: created; syntax and behavior not verified.
 

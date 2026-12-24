@@ -4,7 +4,7 @@
 
 **Syntax and behavior verified** for `.for`. Gforth loaded its original VM image, compiled and executed the exact suffix variant, and printed exactly Hello, World! plus LF without stderr. [Recorded evidence](../../verification/native_20261105_batch_2e666f72.json).
 
-Role: Textual Source Forth; .f / .for / .fs in this folder are not Fortran or F# sources.
+Role: textual Forth source; .f / .for / .fs in this folder are not Fortran or F# sources.
 
 Variant type: **alias**. Byte-identical copy of examples/#215 Forth/hello.fth
 
@@ -12,8 +12,8 @@ Byte-identical copy of the stated model: byte equality is not equivalent to a ne
 
 ## Verification command or procedure
 
-From the directory of the variant, except for explicit references to the model. `<output>`
-indicates an external temporary directory; dependencies and compiled products do not
+From the variant directory, except for explicit references to the model. `<output>`
+indicates an external temporary directory; dependencies and compiled products are not
 part of the deliverable.
 
 ```text

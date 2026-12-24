@@ -6,13 +6,13 @@ Main artifact: `hello.nbp`. It has the same content as the [`.nb` variant](../nb
 
 Why it is unsigned: a genuine Player notebook ends with a Wolfram `NotebookSignature` line. Only Wolfram's discontinued Player publishing tools could add it, and Wolfram Engine has no `NBP` export format: `Export["hello.nbp", notebook]` writes an ordinary `.nb` without the signature. This file is therefore a Hello World notebook in the `.nbp` container, not a signed Player notebook.
 
-Control provided, from the folder of the variant:
+Planned check, from the variant folder:
 
 ```text
 wolframscript -file verify_nbp.wls hello.nbp   (Import as NB, read the Text cell, look for the NotebookSignature line)
 ```
 
-Expected result: a `Notebook` expression whose `Text` cell reads `Hello, World!`, with no Player signature.
+Expected result: Notebook expression whose Text cell reads Hello, World!; no Player signature (unsigned)
 
 Status: syntax and behavior pending. Not yet checked with Wolfram Engine or opened in Wolfram Player.
 

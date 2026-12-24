@@ -12,7 +12,7 @@ From the example directory:
 python verify.py
 ```
 
-Expected result: Hello, World! and LF; subject with proper greeting.
+Expected result: Hello, World! and LF; object with correct greeting.
 
 The artifact uses actual JSON5 characteristics.
 

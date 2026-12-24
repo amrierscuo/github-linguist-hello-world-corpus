@@ -4,9 +4,9 @@ Canonical entry and order from reference/languages.yml. The source and fixtures 
 
 ## Goal
 
-Analyze a TSV table and read the Hello, World! value.
+Parse a TSV table and read the value Hello, World!.
 
-Table with header key and value; csv.DictReader really uses the TAB delimiter.
+Table with key and value header; csv.DictReader really uses the TAB delimiter.
 
 ## Toolchain and reproduction
 

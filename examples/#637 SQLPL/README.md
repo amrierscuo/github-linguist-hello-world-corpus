@@ -19,9 +19,9 @@ Canonical entry and order from reference/languages.yml. The source and fixtures 
 
 ## Goal
 
-Create a SQL PL procedure that returns Hello, World! to a OUT parameter.
+Create an SQL PL procedure that returns Hello, World! in an OUT parameter.
 
-The @ terminator distinguishes the end of the body from its points and commas. The greeting is assigned to the OUT parameter; it serves a subsequent call to read it.
+The @ terminator distinguishes the end of the body from its semicolons. The greeting is assigned to the OUT parameter; a subsequent call is needed to read it.
 
 ## Toolchain and reproduction
 
@@ -35,13 +35,13 @@ db2 -td@ -vf hello.db2
 
 ## Expected result and status
 
-The OUT greeting parameter applies Hello, World! after CALL corpus_greeting(?).
+The OUT greeting parameter holds Hello, World! after CALL corpus_greeting(?).
 
 Artifact created: yes. syntax verified: no. behavior verified: no.
 
-Documented source; no original parser/compiler/runtime performed for this item.
+Documented source; no original parser/compiler/runtime was run for this item.
 
-Commitments: unavailable test Db2; creation/call and parser pending.
+Blockers: Db2 test unavailable; creation/call and parser pending.
 
 ## Primary sources
 

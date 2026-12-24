@@ -13,7 +13,7 @@ Run `gmqcc && qcvm progs.dat (build QCVM with the recorded dedicated-host.py ada
 <details>
 <summary>Earlier instructions and evidence</summary>
 
-Fill QuakeC and invoke worldspawn in a compatible VM.
+Compile QuakeC and invoke worldspawn in a compatible VM.
 
 ## Toolchain
 
@@ -21,7 +21,7 @@ FTEQCC package 3343+svn3400-4; compiler version in stdout
 
 ## Procedure
 
-fteqcc; load progs.dat in a compatible VM Quake and call worldspawn.
+fteqcc; load progs.dat in a compatible Quake VM and call worldspawn.
 
 ## Expected result
 
@@ -31,10 +31,10 @@ Compilation without errors; worldspawn emits Hello, World! in the Quake runtime.
 
 syntax verified; behavioral verification pending.
 
-Builtin # 23 is bprint of the VM Quake; the real compiler can check the bytecode, but does not simulate the builtin.
+Builtin #23 is bprint of the Quake VM; the real compiler can check the bytecode, but does not simulate the builtin.
 
 Real check 2026-10-08T13:16:51.441635+00:00: [log](verification/result.json).
-The log includes SHA-256 of sources/checker, versions, commands, exit codes, stdout/stderr and verification field.
+The log includes SHA-256 of sources/checker, versions, commands, exit codes, stdout/stderr and the scope of the check.
 
 Remaining requirements:
 - Quake VM fixture not available; native execution pending.

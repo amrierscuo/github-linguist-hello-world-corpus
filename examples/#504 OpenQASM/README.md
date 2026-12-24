@@ -1,6 +1,6 @@
 # #504 OpenQASM
 
-Simulate an OpenQASM 2 circuit that prepares and measures the ASCII bits of greeting.
+Simulate an OpenQASM 2 circuit that prepares and measures the ASCII bits of the greeting.
 
 Canonical type `programming`, language_id `153739399`.
 
@@ -12,9 +12,9 @@ From the example directory:
 python verify.py
 ```
 
-Expected result: 104 decoded deterministic measures in Hello, World!.
+Expected result: 104 deterministic measurements decoded into Hello, World!.
 
-X gates prepare computational base states; the stabilizer simulator does not allocate a 2 vector 104 states.
+X gates prepare computational basis states; the stabilizer simulator does not allocate a vector of 2^104 states.
 
 Recorded status: syntax verified; behavior verified. Toolchain: Qiskit 2.5.2 + qiskit-aer 0.17.2 native stabilizer simulator. [Log](verification/result.json).
 

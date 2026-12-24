@@ -1,6 +1,6 @@
 # #581 Quint
 
-Check with Quint a pure expression that returns greeting.
+Verify with Quint a pure expression that returns the greeting.
 
 Canonical type `programming`, language_id `562056483`.
 
@@ -13,9 +13,9 @@ quint typecheck hello.qnt
 quint test hello.qnt
 ```
 
-Expected result: successful typecheck and greetingTest passes.
+Expected result: typecheck successful and greetingTest passes.
 
-Quint is a specific language: the behavior consists in evaluating the string test, without claiming I/O of console.
+Quint is a specification language: the behavior consists in evaluating the string test, without claiming console I/O.
 
 Recorded status: syntax verified; behavior verified. Toolchain: Node.js 22.20.0 + original Quint CLI. [Log](verification/result.json).
 

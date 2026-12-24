@@ -1,6 +1,6 @@
 # #099 CSV
 
-Read CSV the field quoted Hello, World! without dividing it on the inner comma, then rewrite the same data with CRLF.
+Read with CSV the quoted field Hello, World! without splitting it on the internal comma, then rewrite the same data with CRLF.
 
 ## Toolchain
 
@@ -21,16 +21,16 @@ csv.writer and CRLF; it compares bytes with the original.
 
 ## Expected result
 
-Two rows and one column: greeting header, Hello, World! value; roundtrip byte per byte equal to the original UTF-8/CRLF. file
+Two rows and one column: greeting header, Hello, World! value; roundtrip byte-for-byte equal to the original UTF-8/CRLF file.
 
 ## Status
 
 syntax and behavior verified.
 
-Parser csv standard in strict mode, comma delimiter and quotachar double apex. Control includes comma in the field and CRLF terminators.
+Standard csv parser in strict mode, comma delimiter and double quote quotechar. The check includes the comma in the field and the CRLF terminators.
 
 Actual verification of 2026-10-08T11:33:46.142758+00:00 on Windows x64: [log](verification/result.json).
-The log includes hash SHA-256 of the source and the checkers, versions, commands, exit codes, stdout, stderr and test limits.
+The log includes the SHA-256 hashes of the source and the checkers, versions, commands, exit codes, stdout, stderr and test limits.
 
 ## Primary sources
 

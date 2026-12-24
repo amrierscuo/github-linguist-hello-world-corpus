@@ -15,9 +15,9 @@ Canonical entry and order from reference/languages.yml. The source and fixtures 
 
 ## Goal
 
-Import a PowerBuilder user object and show Hello, World! by calling us greet.
+Import a PowerBuilder user object and show Hello, World! by calling greet.
 
-The exported source .sru defines a non-visual object and a public function PowerScript. MessageBox sends greeting; the return value is0.
+The exported .sru source defines a non-visual object and a public PowerScript function. MessageBox sends the greeting; the return value is0.
 
 ## Toolchain and reproduction
 
@@ -35,7 +35,7 @@ MessageBox shows Hello, World!.
 
 Artifact created: yes. syntax verified: no. behavior verified: no.
 
-Documented source; no original parser/compiler/runtime performed for this item.
+Documented source; no original parser/compiler/runtime was run for this item.
 
 Blockers: PowerBuilder environment not prepared; import/compile/execution pending.
 

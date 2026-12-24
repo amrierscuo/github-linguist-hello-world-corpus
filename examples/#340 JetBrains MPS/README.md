@@ -11,9 +11,9 @@ Run `ant -noinput generate; javac -d classes <generated .java>; java -cp classes
 <details>
 <summary>Earlier instructions and evidence</summary>
 
-The `project/` project comes from the official JetBrains **The Simplest Language** sample, distributed under Apache-2.0. Stores `.mps` models, `.mpl` language definition and `.msd` solution descriptor, with the real concept logs and original references.
+The `project/` project comes from the official JetBrains **The Simplest Language** sample, distributed under Apache-2.0. It stores `.mps` models, `.mpl` language definition and `.msd` solution descriptor, with the real concept registries and original references.
 
-The text property of the sandbox node was changed to `Hello, World!`. Folders and descriptor names were shortened, updating the project paths and keeping model roots, namespaces, IDs and registries, to avoid excessively long paths on Windows. The official generator uses BaseLanguage to generate a Java class with `main` and print that property. The generated Java sources and the caches are not included: they must be regenerated from the IDE.
+The text property of the sandbox node was changed to `Hello, World!`. Folders and descriptor names were shortened, updating the project paths and keeping model roots, namespaces, IDs and registries, to avoid excessively long paths on Windows. The official generator uses BaseLanguage to generate a Java class with `main` that prints that property. The generated Java sources and the caches are not included: they must be regenerated from the IDE.
 
 ## Reproduction
 
@@ -25,7 +25,7 @@ Artifact created from an adapted official project. **MPS syntax and semantics no
 
 https://github.com/JetBrains/MPS/tree/master/samples/_theSimplestLanguage
 
-Copyright JetBrains and contributors. Full license: `LICENSE-JetBrains-MPS-Apache-2.0.txt`. `source_provenance.json` records adaptation and footprints; XML files of the official project retain their structures, without AST invented.
+Copyright JetBrains and contributors. Full license: `LICENSE-JetBrains-MPS-Apache-2.0.txt`. `source_provenance.json` records adaptation and fingerprints; XML files of the official project retain their structures, without invented AST.
 
 ## Extension coverage
 

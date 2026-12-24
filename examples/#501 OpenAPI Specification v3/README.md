@@ -1,6 +1,6 @@
 # #501 OpenAPI Specification v3
 
-Validate a specific OpenAPI v3 with text/plain response and greeting example.
+Validate an OpenAPI v3 specification with a text/plain response and a greeting example.
 
 Canonical type `data`, language_id `557959099`.
 
@@ -12,7 +12,7 @@ From the example directory:
 python verify.py
 ```
 
-Expected result: valid OpenAPI scheme and example Hello, World! read from the document.
+Expected result: valid OpenAPI schema and example Hello, World! read from the document.
 
 The verification concerns the API contract and its example; it does not start a HTTP service.
 

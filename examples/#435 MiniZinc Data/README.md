@@ -1,6 +1,6 @@
 # #435 MiniZinc Data
 
-Load separate MiniZinc data and use them in the model to build greetings.
+Load separate MiniZinc data and use it in the model to build the greeting.
 
 Canonical type `data`, language_id `938193433`.
 
@@ -12,9 +12,9 @@ From the example directory:
 minizinc --solver gecode model.mzn hello.dzn
 ```
 
-Expected result: accepted data; solution with Hello, World! output.
+Expected result: data accepted; solution with output Hello, World!.
 
-hello.dzn is the primary data artifact; model.mzn is the consumer who checks the value charged.
+hello.dzn is the primary data artifact; model.mzn is the consumer that checks the loaded value.
 
 Recorded status: syntax verified; behavior verified. Toolchain: MiniZinc 2.10.1 official Linux bundle + Gecode. [Log](verification/result.json).
 

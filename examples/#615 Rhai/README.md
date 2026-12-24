@@ -2,21 +2,21 @@
 
 Canonical entry `Rhai`, type `programming`, language_id `713228814`.
 
-Fill out a AST Rhai and capture the string really issued by print.
+Compile a Rhai AST and capture the string actually emitted by print.
 
 ## Toolchain and reproduction
 
 Authentic Rhai Engine in original Rust/Cargo toolchain — Rhai 1.26.1; cargo 1.90.0 (840b83a10 2025-07-30). Test environment: **Windows x64, Ubuntu 24.04 WSL2 for Linux tools**.
 
-Authentic Rhai 1.26.1 and Rust/Cargo 1.90.0 official. Original Rust Host and Cargo.lock ensure reproducible dependencies; targets and caches are only work.
+Authentic official Rhai 1.26.1 and Rust/Cargo 1.90.0. The original Rust host and Cargo.lock ensure reproducible dependencies; targets and caches are only in work.
 
-Command/procedure from the directory of the example, unless explicit indications:
+Command/procedure from the directory of the example, unless explicitly indicated otherwise:
 
 ```text
 cargo run --locked --quiet -- hello.rhai
 ```
 
-Expected result: Hello, World! in output or compliant data, according to the scope described.
+Expected result: Hello, World! in the output or in the conforming data, according to the described scope.
 
 ## Status and evidence
 

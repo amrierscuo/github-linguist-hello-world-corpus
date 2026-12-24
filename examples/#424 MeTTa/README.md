@@ -15,11 +15,11 @@ The official native Hyperon Python binding evaluated the exact MeTTa program, wi
 <details>
 <summary>Original instructions and earlier status</summary>
 
-Execute a MeTTa expression that calls println! with greeting.
+Run a MeTTa expression that calls println! with the greeting.
 
 Canonical type `programming`, language_id `1037612668`.
 
-Suggested toolchain: Python 3.13 and Hyperon MeTTa original.
+Suggested toolchain: Python 3.13 and original Hyperon MeTTa.
 
 From the example directory:
 
@@ -27,11 +27,11 @@ From the example directory:
 python verify.py
 ```
 
-Expected result: stdout Hello, World! and LF, no MeTTa error.
+Expected result: stdout Hello, World! and LF, no MeTTa errors.
 
-The binding performs the original program with the standard engine library.
+The binding runs the original program with the standard engine library.
 
-Initial state: created; syntax and behavioral verification pending. Toolchain not yet performed: syntax and behavior remain pending.
+Initial state: created; syntax and behavioral verification pending. Toolchain not yet run: syntax and behavior remain pending.
 
 Sources:
 

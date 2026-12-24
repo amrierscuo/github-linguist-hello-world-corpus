@@ -4,7 +4,7 @@ Canonical entry from the corpus's `reference/languages.yml`. The reference and i
 
 ## Goal
 
-Run an original BibTeX style that writes the title Hello, World! in the .bbl. file
+Run an original BibTeX style that writes the title Hello, World! to the .bbl file.
 
 hello.bst is a program in BibTeX's stack language: ENTRY, READ, ITERATE, write$ and newline$. input.bib and driver.aux are fixtures. The native warning about the undefined misc type is recorded. ITERATE calls write.greeting directly and does not dispatch by entry type.
 
@@ -24,7 +24,7 @@ driver.bbl exactly Hello, World! followed by newline; exit 0.
 
 Artifact created: yes. syntax verified: yes. behavior verified: yes.
 
-The `verification/toolchain.json` log records actual commands, versions/origin of the toolchain, output codes, stdout/stderr and SHA-256 of the proven sources.
+The `verification/toolchain.json` log records actual commands, versions/origin of the toolchain, exit codes, stdout/stderr and SHA-256 of the tested sources.
 
 ## Primary sources
 

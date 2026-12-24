@@ -6,13 +6,13 @@ Origin: copy of the original `examples/#622 Rocq Prover/hello.v` file.
 
 Main artifact: `hello.coq`.
 
-Control provided, from the folder of the variant:
+Planned check, from the variant folder:
 
 ```text
 coqc -o work/hello.vo hello.coq
 ```
 
-Expected result: Compute produces "Hello, World!": string and test compile..
+Expected result: Compute produces "Hello, World!" : string and the proof compiles.
 
 Status: created; syntax and behavior not verified.
 

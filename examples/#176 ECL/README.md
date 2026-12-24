@@ -11,7 +11,7 @@ Run `eclcc -platform=hthor -o hello hello.ecl; ./hello`.
 <details>
 <summary>Earlier instructions and evidence</summary>
 
-Return a Hello, World! scale string as OUTPUT result of a HPCC ECL workunit.
+Return a Hello, World! scalar string as the OUTPUT result of an HPCC ECL workunit.
 
 ## Toolchain
 
@@ -19,20 +19,20 @@ HPCC Systems ECL compiler eclcc and a local cluster; versions to be recorded
 
 ## Commands and procedure
 
-eclcc -syntax hello.ecl; perform hello.ecl in the IDE/Playground of the local development cluster and read Results
+eclcc -syntax hello.ecl; run hello.ecl in the IDE/Playground of the local development cluster and read Results
 
 ## Expected result
 
-syntax accepted; result of the workunit contains Hello, World!.
+syntax accepted; the workunit result contains Hello, World!.
 
 ## Status
 
-Syntax and behavioral verification pending.
+Syntax and behavior verification pending.
 
 ECL here means Enterprise Control Language of HPCC Systems. OUTPUT returns a result of the workunit; it does not declare a stdout console.
 
 Remaining requirements:
-- eclcc and local HPCC cluster not available; parsing and result workunit pending.
+- eclcc and local HPCC cluster not available; parsing and workunit result pending.
 
 ## Primary sources and format reference
 

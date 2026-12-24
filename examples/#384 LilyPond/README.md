@@ -11,7 +11,7 @@ Run `lilypond -dbackend=svg -o rendered hello.ly`.
 <details>
 <summary>Earlier instructions and evidence</summary>
 
-Engage a short original LilyPond score with Hello, World! title.
+Typeset a short original LilyPond score with the title Hello, World!.
 
 ## Toolchain
 
@@ -27,9 +27,9 @@ SVG of the score contains the title Hello, World! and four original notes.
 
 ## Status
 
-Syntax and behavioral verification pending.
+Syntax and behavior verification pending.
 
-The goal is the score with title, not vocal reproduction of the text. No external score or redistributed font.
+The goal is the score with a title, not vocal rendering of the text. No external score or redistributed font.
 
 Remaining requirements:
 - LilyPond/font/rendering toolchain not set up; compilation and SVG reading pending.

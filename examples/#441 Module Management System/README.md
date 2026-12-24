@@ -41,15 +41,15 @@ Run `MMK /DESCRIPTION=SYS$SYSROOT:[SYSMGR]DESCRIP.MMS /RULES_FILE=SYS$SYSROOT:[S
 
 Canonical entry `Module Management System`, type `programming`, language_id `235`.
 
-Invoke WRITE SYS $ OUTPUT from an OpenVMS Module Management System target.
+Invoke WRITE SYS$OUTPUT from an OpenVMS Module Management System target.
 
 ## Toolchain and reproduction
 
 Required genuine toolchain not available/configured, unavailable / not verified. Test environment: **Windows x64, Ubuntu 24.04 WSL2 for Linux tools**.
 
-Requires OpenVMS and VSI MMS or MMK compatible, with DCL.
+Requires OpenVMS and VSI MMS or compatible MMK, with DCL.
 
-Command/procedure from the directory of the example, unless explicit indications:
+Command/procedure from the directory of the example, unless explicitly indicated otherwise:
 
 ```text
 MMS /DESCRIPTION=descrip.mms HELLO
@@ -61,7 +61,7 @@ Expected result: Hello, World!
 
 Artifact **created**; syntax verification **pending**; behavioral verification **pending**.
 
-Target and action DCL original; no OpenVMS environment available.
+Original DCL target and action; no OpenVMS environment available.
 
 Remaining requirements:
 

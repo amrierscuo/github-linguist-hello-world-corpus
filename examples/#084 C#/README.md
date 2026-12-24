@@ -1,6 +1,6 @@
 # #084 C#
 
-Print exactly Hello, World! followed by newline from a C# console program.
+Print exactly Hello, World! followed by a newline from a C# console program.
 
 ## Toolchain
 
@@ -17,9 +17,9 @@ csc /nologo /target:exe /out:build/Hello.exe Hello.cs
 ./build/Hello.exe
 ```
 
-In the csc test it was invoked by the Windows Framework64 and the executable
-executed by the CLR .NET Framework installed.
-in the workbook, without distributing it in the corpus.
+In the test, csc was invoked from the Windows Framework64 and the executable
+was run by the installed .NET Framework CLR,
+in the work folder, without distributing it in the corpus.
 
 ## Expected result
 
@@ -29,10 +29,10 @@ Exit 0; runtime exit 0, stdout Hello, World! plus newline.
 
 syntax and behavior verified.
 
-Source compatible with the csc .NET Framework compiler present. The log records the version of the observed compiler; it is not a proof of a different SDK .NET.
+Source compatible with the .NET Framework csc compiler present. The log records the version of the observed compiler; it is not proof of a different .NET SDK.
 
 Actual verification of 2026-10-08T11:33:09.613198+00:00 on Windows x64: [log](verification/result.json).
-The log includes hash SHA-256 of the source and the checkers, versions, commands, exit codes, stdout, stderr and test limits.
+The log includes the SHA-256 hashes of the source and the checkers, versions, commands, exit codes, stdout, stderr and test limits.
 
 ## Primary sources
 

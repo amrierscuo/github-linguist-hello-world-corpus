@@ -1,12 +1,12 @@
 # #286 HTTP
 
-Voice and canonical order of the `reference/languages.yml` of the corpus.Sources and fixtures are original.
+Entry and canonical order of the corpus's `reference/languages.yml`. Sources and fixtures are original.
 
 ## Goal
 
-Analyze a real HTTP/1.1 response and transfer Hello, World! via a loopback connection.
+Parse a real HTTP/1.1 response and transfer Hello, World! over a loopback connection.
 
-hello.http is a wire response with header CRLF, blank line and 13 byte body. A fixture sends it intact via socket on 127.0.0.1; h11 analyzes request and response and controls compares the body. The listener uses an ephemeral port, the socket is closed and the thread is expected.
+hello.http is a wire response with CRLF headers, a blank line and a 13 byte body. A fixture sends it intact via socket on 127.0.0.1; h11 parses request and response and the check compares the body. The listener uses an ephemeral port, the socket is closed and the thread is awaited.
 
 ## Toolchain and reproduction
 

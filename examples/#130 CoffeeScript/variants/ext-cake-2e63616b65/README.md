@@ -4,16 +4,16 @@
 
 **Syntax and behavior verified** for `.cake`. Original .cake copied byte-identically as Cakefile. Official Cake task executed; main example unchanged. [Recorded evidence](../../verification/native_20261104_followup_2e63616b65.json).
 
-Role: Cake task CoffeeScript, distinguished from .cake C# file of the 84. voice
+Role: CoffeeScript Cake task, distinct from the C# .cake file of entry 84.
 
 Type: **adapted**. Starting model: examples/#130 CoffeeScript/hello.coffee; adapted/original content for this suffix.
 
-Original variable adapted to the role of the suffix; the existing main files are not modified. No verification is inherited from the model.
+Original variant adapted to the role of the suffix; the existing main files are not modified. No verification is inherited from the model.
 
 ## Verification command or procedure
 
-From the directory of the variant, except for explicit references to the model. `<output>`
-indicates an external temporary directory; dependencies and compiled products do not
+From the variant directory, except for explicit references to the model. `<output>`
+indicates an external temporary directory; dependencies and compiled products are not
 part of the deliverable.
 
 ```text

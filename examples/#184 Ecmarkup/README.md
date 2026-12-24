@@ -1,6 +1,6 @@
 # #184 Ecmarkup
 
-Fill out an Ecmarkup document with a numbered clause containing Hello, World!.
+Compile an Ecmarkup document with a numbered clause containing Hello, World!.
 
 Canonical type `markup`, language_id `844766630`.
 
@@ -12,9 +12,9 @@ From the example directory:
 ecmarkup hello.html build/hello.html
 ```
 
-Expected result: final HTML document containing the sec-greeting clause and the Hello, World! paragraph.
+Expected result: final HTML document containing the sec-greeting clause and the paragraph Hello, World!.
 
-It is a minimum markup specification, without algorithms or statements on ECMAScript. Control requires Ecmarkup, not only a generic parser HTML.
+It is a minimal markup specification, without algorithms or claims about ECMAScript. The check requires Ecmarkup, not only a generic HTML parser.
 
 Recorded status: syntax verified; behavior verified. Toolchain: Node.js 22.20.0 + ecmarkup 23.0.2. See [log](verification/verification.log).
 

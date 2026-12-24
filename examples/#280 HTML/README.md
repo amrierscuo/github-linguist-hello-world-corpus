@@ -7,7 +7,7 @@ Latest extension checks:
 
 Canonical entry `HTML`, type `markup`, language_id `146`.
 
-Analyze a valid HTML5 document and check the visible text of a heading h1 under main.
+Parse a valid HTML5 document and check the visible text of an h1 heading under main.
 
 ## Toolchain and reproduction
 
@@ -15,19 +15,19 @@ Existing html5lib strict HTML5 tree builder, 1.1. Test environment: **Windows x6
 
 html5lib 1.1 on Python 3.13.9. The document includes doctype, language, charset and title. The strict parser raises errors on non-conforming parsing.
 
-Command/procedure from the directory of the example, unless explicit indications:
+Command/procedure from the directory of the example, unless explicitly indicated otherwise:
 
 ```text
 python -m pip install html5lib==1.1; python verify.py hello.html
 ```
 
-Expected result: Zero errors parser; heading Hello, World!; PASS.
+Expected result: Zero parser errors; heading Hello, World!; PASS.
 
 ## Status and evidence
 
 Artifact **created**; syntax **verified**; behavior **verified**.
 
-The test delegates tokenization and construction of the DOM to the existing parser HTML5; it controls title, language and text of the heading. The semantic scope is the DOM with visible content, without declaring a visual rendering of the pixels.
+The test delegates tokenization and construction of the DOM to the existing HTML5 parser; it checks title, language and text of the heading. The semantic scope is the DOM with visible content, without claiming a visual rendering of the pixels.
 
 Remaining requirements:
 

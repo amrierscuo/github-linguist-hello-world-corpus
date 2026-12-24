@@ -4,9 +4,9 @@ Canonical entry from the corpus's `reference/languages.yml`. The reference and i
 
 ## Goal
 
-Simulate a Bluespec SystemVerilog rule that prints Hello, World! and ends.
+Simulate a Bluespec SystemVerilog rule that prints Hello, World! and terminates.
 
-Hello.bsv uses the Bluespec SystemVerilog dialect. The rule invokes $display and $finish; the test involves Bluesim simulation, not implementation on FPGA. Binaries and processing files remain out of the corpus.
+Hello.bsv uses the Bluespec SystemVerilog dialect. The rule invokes $display and $finish; the test concerns Bluesim simulation, not FPGA implementation. Binaries and elaboration files remain outside the corpus.
 
 ## Toolchain and reproduction
 
@@ -29,7 +29,7 @@ exact stdout Hello, World! followed by newline; simulation exit 0.
 
 Artifact created: yes. syntax verified: yes. behavior verified: yes.
 
-The `verification/toolchain.json` log records actual commands, versions/origin of the toolchain, output codes, stdout/stderr and SHA-256 of the proven sources.
+The `verification/toolchain.json` log records actual commands, versions/origin of the toolchain, exit codes, stdout/stderr and SHA-256 of the tested sources.
 
 ## Primary sources
 

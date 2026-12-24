@@ -15,7 +15,7 @@ Run `voc -m -O2 Hello.ob2; ./Hello`.
 <details>
 <summary>Earlier instructions and evidence</summary>
 
-Perform a Oberon- 2 module that uses Out.
+Run an Oberon-2 module that uses Out.
 
 ## Toolchain
 
@@ -33,7 +33,7 @@ Hello, World!
 
 Syntax and behavior verified.
 
-The file uses the MODULE/IMPORT/BEGIN subset common in Oberon- 2; Out is a real dependence of the chosen runtime.
+The file uses the MODULE/IMPORT/BEGIN subset common in Oberon-2; Out is a real dependency of the chosen runtime.
 
 ## Primary sources
 

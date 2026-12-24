@@ -15,7 +15,7 @@ Run `fpp-check hello.fpp; fpp-to-json -d output hello.fpp`.
 
 Canonical entry `FPP`, type `programming`, language_id `252360067`.
 
-Declare a constant Greeting string in the Corpus module of the NASA FPP language.
+Declare a Greeting string constant in the Corpus module of the NASA FPP language.
 
 ## Toolchain and reproduction
 
@@ -23,7 +23,7 @@ Required authentic toolchain not available/configured, unavailable / not verifie
 
 Requires the authentic NASA FPP tools. The current upstream build uses Scala/sbt and JDK 25; they are not configured here. The model is an FPP declaration, so the goal is the value of the constant, not a standalone console process.
 
-Command/procedure from the directory of the example, unless explicit indications:
+Command/procedure from the directory of the example, unless explicitly indicated otherwise:
 
 ```text
 fpp-check hello.fpp; fpp-to-xml -d build hello.fpp
@@ -35,7 +35,7 @@ Expected result: FPP accepted; constant Corpus.Greeting equal to Hello, World!.
 
 Artifact **created**; syntax verification **pending**; behavioral verification **pending**.
 
-Greeting is the actual value of the constant. No XML or YAML generic replaces fpp-check.
+Greeting is the actual value of the constant. No generic XML or YAML check replaces fpp-check.
 
 Remaining requirements:
 

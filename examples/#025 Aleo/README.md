@@ -23,7 +23,7 @@ arguments, builds a public array of thirteen `u8` that encodes
 
 Parser verified on Windows x64 with Node.js **22.20.0** and the official package
 **@provablehq/wasm 0.12.0, mainnet**; SDK 0.12.0 available in the environment.
-The Verifier directly imports WASM SnarkVM bindings. From the directory
+The verifier directly imports the SnarkVM WASM bindings. From the directory
 of this example:
 
 ```powershell
@@ -31,9 +31,9 @@ npm --prefix .tools install --no-audit --no-fund --save-exact @provablehq/wasm@0
 node verify.cjs .tools/node_modules hello.aleo --syntax-only
 ```
 
-Syntactic test result: `Program.fromString` accepts the program,
-exposes only `greeting` without input and refuses non-existent education.
-Both assertions produce `PASS` and the process ends with 0. code
+Syntax test result: `Program.fromString` accepts the program,
+exposes only `greeting` with no inputs and rejects a non-existent instruction.
+Both assertions produce `PASS` and the process ends with code 0.
 For the behavior test still to be completed:
 
 ```powershell
@@ -56,7 +56,7 @@ were moved out of the corpus.
 
 Log: [aleo-wasm.json](verification/aleo-wasm.json), with output of the parser,
 version, SHA-256 of the source and the verification. `path_normalization` describes
-normalized routes; no VM execution result is attested.
+normalized paths; no VM execution result is attested.
 
 ## Official sources
 

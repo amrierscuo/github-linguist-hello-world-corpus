@@ -16,17 +16,17 @@ Run `g++ check.cpp <2DAImporter.cpp> <libgemrb_core.so> -o check; ./check`.
 <summary>Earlier instructions and evidence</summary>
 
 `hello.2da` is a **2DA V2.0** table, the variant used by the Aurora Engine of Neverwinter Nights.
-`0` line contains `Hello,` in `GREETING` column and `World!` in column
-`TARGET`. It is an example of data, so it does not print a message independently.
-Reading the two values and separating them with a space you get `Hello, World!`.
+Row `0` contains `Hello,` in the `GREETING` column and `World!` in the
+`TARGET` column. It is a data example, so it does not print a message by itself.
+Reading the two values and separating them with a space gives `Hello, World!`.
 
 The header identifies the format. The second line is blank, because this table sets no default
 value. The greeting uses two cells, one for each word.
 
 ## Toolchain and reproducible verification
 
-The earlier GemRB check used its native 2DA importer of **GemRB**, via
-its Python console, with the file available between the resources of the game as
+The earlier GemRB check used the native 2DA importer of **GemRB**, via
+its Python console, with the file available among the resources of the game as
 `hello.2da`:
 
 ```python
@@ -37,10 +37,10 @@ greeting = t.GetValue(0, 0, GTV_STR) + " " + t.GetValue(0, 1, GTV_STR)
 assert greeting == "Hello, World!"
 ```
 
-There is no step in compiling the data file. Import must succeed,
-with a row and two columns, and the arrangement must pass.
-with game resources/configuration. The file does not replace tables of the game:
-has a dedicated name.
+There is no step for compiling the data file. The import must succeed,
+with one row and two columns, and the assertion must pass
+with game resources/configuration. The file does not replace game tables:
+it has a dedicated name.
 
 ## Status and limitations
 

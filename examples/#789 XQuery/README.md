@@ -6,7 +6,7 @@ Canonical entry and order from reference/languages.yml. The source and fixtures 
 
 Evaluate XQuery3.1 and return Hello, World!.
 
-Saxon analyzes and evaluates the variabile/concat. On Windows use; as a classpath separator instead of:.
+Saxon parses and evaluates the variable/concat. On Windows use ; as the classpath separator instead of :.
 
 ## Toolchain and reproduction
 

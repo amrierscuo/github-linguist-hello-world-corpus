@@ -11,7 +11,7 @@ Run `cm3 -build`.
 <details>
 <summary>Earlier instructions and evidence</summary>
 
-Perform a m3makefile in the Quake language of the Modula- 3. build system
+Run an m3makefile in the Quake language of the Modula-3 build system.
 
 ## Toolchain
 
@@ -27,12 +27,12 @@ Hello, World!
 
 ## Status
 
-Syntax and behavioral verification pending.
+Syntax and behavior verification pending.
 
-The canonical name m3makefile identifies the scripting language of the build system Modula- 3.
+The canonical name m3makefile identifies the scripting language of the Modula-3 build system.
 
 Remaining requirements:
-- Build interpreter CM3/Quake unavailable.
+- CM3/Quake build interpreter unavailable.
 
 ## Primary sources
 

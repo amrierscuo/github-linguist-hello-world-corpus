@@ -1,18 +1,18 @@
 # 0598: Raku: `.p6l`
 
-Modulo/libreria Raku exposing message; the caller produces stdout.
+Raku module/library exposing message; the caller produces stdout.
 
-Provenience: original example written for the role of this suffix.
+Origin: original example written for the role of this suffix.
 
 Main artifact: `Greeting.p6l`.
 
-Control provided, from the folder of the variant:
+Planned check, from the variant folder:
 
 ```text
 raku main.raku
 ```
 
-Expected result: Hello, World!.
+Expected result: stdout Hello, World! and newline.
 
 Status: created; syntax and behavior not verified.
 

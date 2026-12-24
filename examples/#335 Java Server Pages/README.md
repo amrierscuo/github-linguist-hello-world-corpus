@@ -12,9 +12,9 @@ From the example directory:
 java -cp "$TOMCAT_CLASSPATH" Verify.java build/tomcat
 ```
 
-Expected result: HTTP 200, content-type text/plain, body Hello, World! followed by newline.
+Expected result: HTTP 200, content-type text/plain, body Hello, World! followed by a newline.
 
-The JSP directive and expression require Jasper; a generic parser HTML does not verify its compilation.
+The JSP directive and expression require Jasper; a generic HTML parser does not verify their compilation.
 
 Recorded status: syntax verified; behavior verified. Toolchain: OpenJDK 21.0.12 + Apache Tomcat/Jasper 10.1.42 + ECJ 3.33.0. [Log](verification/result.json).
 

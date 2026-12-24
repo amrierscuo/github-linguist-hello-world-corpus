@@ -29,13 +29,13 @@ ioke hello.ik
 
 ## Expected result
 
-Hello, World! more newline.
+Hello, World! plus newline.
 
 ## Status
 
-Syntax and behavioral verification pending.
+Syntax and behavior verification pending.
 
-Ioke is the language to messages of the original project, distinct from Io. The .ik file is a concrete example; compatibility with Java/CLR and runtime are still tested.
+Ioke is the message-based language of the original project, distinct from Io. The .ik file is a concrete example; compatibility with Java/CLR and runtime are still to be tested.
 
 Remaining requirements:
 - Historical Ioke runtime unavailable; no verification with generic Io.

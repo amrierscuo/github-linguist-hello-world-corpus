@@ -4,9 +4,9 @@ Canonical entry from the corpus's `reference/languages.yml`. The reference and i
 
 ## Goal
 
-Simulate a rule in the Bluespec Haskell dialect that prints Hello, World! and ends.
+Simulate a rule in the Bluespec Haskell dialect that prints Hello, World! and terminates.
 
-Hello.bs is in the BH dialect: Module, rules, when and action, with significant indentation. The BSC compiler accepts this dialect and generates the Bluesim simulator; it is not a copy of a BSV file with other extension.
+Hello.bs is in the BH dialect: Module, rules, when and action, with significant indentation. The BSC compiler accepts this dialect and generates the Bluesim simulator; it is not a copy of a BSV file with another extension.
 
 ## Toolchain and reproduction
 
@@ -29,7 +29,7 @@ exact stdout Hello, World! followed by newline; simulation exit 0.
 
 Artifact created: yes. syntax verified: yes. behavior verified: yes.
 
-The `verification/toolchain.json` log records actual commands, versions/origin of the toolchain, output codes, stdout/stderr and SHA-256 of the proven sources.
+The `verification/toolchain.json` log records actual commands, versions/origin of the toolchain, exit codes, stdout/stderr and SHA-256 of the tested sources.
 
 ## Primary sources
 

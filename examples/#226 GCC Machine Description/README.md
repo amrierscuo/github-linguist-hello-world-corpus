@@ -11,17 +11,17 @@ Run `build/genconstants hello.md`.
 <details>
 <summary>Earlier instructions and evidence</summary>
 
-Voice and canonical order of the `reference/languages.yml` of the corpus.Sources and fixtures are original.
+Entry and canonical order of the corpus's `reference/languages.yml`. Sources and fixtures are original.
 
 ## Goal
 
-Define 13 constant GCC Machine Description that encode Hello, World! bytes.
+Define 13 GCC Machine Description constants that encode the Hello, World! bytes.
 
-The file uses the documented MD construct called_constants, without inventing instruction patterns for a CPU. Greeting is contained in the values of the constants. genconstants is an internal tool of the GCC build; an installed gcc compiler is not equivalent to the MD parser.
+The file uses the documented MD construct called define_constants, without inventing instruction patterns for a CPU. The greeting is contained in the values of the constants. genconstants is an internal tool of the GCC build; an installed gcc compiler is not equivalent to the MD parser.
 
 ## Toolchain and reproduction
 
-Genconstants internal generators of a build tree GCC; actual version to record
+Internal genconstants generator of a GCC build tree; actual version to be recorded
 
 Commands in the example folder with the tools available in PATH. Use a temporary copy for build and output; test dependencies are isolated in work.
 
@@ -39,9 +39,9 @@ The 13 emitted macros have the ASCII values 72,101,108,108,111,44,32,87,111,114,
 
 Artifact created: yes. syntax verified: no. behavior verified: no.
 
-Documented source; no native parser/compiler/runtime performed for this item.
+Documented source; no native parser/compiler/runtime was run for this item.
 
-Commitments: A build tree GCC with genconstants generator is not available; the MD file has not been analyzed by the original generator.
+Blockers: A GCC build tree with the genconstants generator is not available; the MD file has not been analyzed by the original generator.
 
 ## Primary sources
 

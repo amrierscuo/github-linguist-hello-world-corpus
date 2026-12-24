@@ -11,7 +11,7 @@ Run `nescc -I. -fnesc-target=env HelloAppC.nc -o hello && ./hello`.
 <details>
 <summary>Earlier instructions and evidence</summary>
 
-Fill in a nesC TinyOS configuration and record your greeting from Boot.
+Compile a TinyOS nesC configuration and log the greeting from Boot.
 
 ## Toolchain
 
@@ -27,7 +27,7 @@ Hello, World!
 
 ## Status
 
-Syntax and behavioral verification pending.
+Syntax and behavior verification pending.
 
 
 

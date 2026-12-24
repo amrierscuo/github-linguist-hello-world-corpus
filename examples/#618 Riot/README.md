@@ -2,21 +2,21 @@
 
 Canonical entry `Riot`, type `markup`, language_id `878396783`.
 
-Fill and make a parameter Riot component.
+Compile and render a parametric Riot component.
 
 ## Toolchain and reproduction
 
 Official Riot component compiler and official SSR runtime, 9.4.6 / SSR 9. Test environment: **Windows x64, Ubuntu 24.04 WSL2 for Linux tools**.
 
-Compiler Riot 9.4.6 and SSR official 9, precise versions in the log; Node 22.20.0.
+Riot compiler 9.4.6 and official SSR 9, precise versions in the log; Node 22.20.0.
 
-Command/procedure from the directory of the example, unless explicit indications:
+Command/procedure from the directory of the example, unless explicitly indicated otherwise:
 
 ```text
 npm install --prefix .tools @riotjs/compiler@9.4.6 @riotjs/ssr@9; node verify.cjs .tools build
 ```
 
-Expected result: Hello, World! in output or compliant data, according to the scope described.
+Expected result: Hello, World! in the output or in the conforming data, according to the described scope.
 
 ## Status and evidence
 

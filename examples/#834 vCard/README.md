@@ -1,6 +1,6 @@
 # #834 vCard
 
-Read an original vCard with CRLF and store FN in roundtrip.
+Read an original vCard with CRLF and preserve FN in the roundtrip.
 
 ## Toolchain
 
@@ -18,10 +18,10 @@ Hello, World!
 
 syntax and behavior verified.
 
-CRLF real and emptied comma; name and address example.invalid are illustrative. Authentic parser vobject, no imported column.
+Real CRLF and escaped comma; the name and the example.invalid address are illustrative. Authentic vobject parser, no address book imported.
 
 Real check 2026-10-08T13:48:50.935305+00:00: [log](verification/result.json).
-The log includes SHA-256 of sources/checker, versions, commands, exit codes, stdout/stderr and verification field.
+The log includes SHA-256 of sources/checker, versions, commands, exit codes, stdout/stderr and the scope of the check.
 
 ## Primary sources
 

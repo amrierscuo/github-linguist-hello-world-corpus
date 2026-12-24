@@ -15,7 +15,7 @@ Run `ncl -Q hello.ncl`.
 
 Canonical entry `NCL`, type `programming`, language_id `240`.
 
-Print a chained string in NCAR NCL.
+Print a concatenated string in NCAR NCL.
 
 ## Toolchain and reproduction
 
@@ -23,7 +23,7 @@ Required genuine toolchain not available/configured, unavailable / not verified.
 
 It requires NCL and compatible NCAR scientific libraries. -Q suppresses banner, -n suppresses index in printed strings.
 
-Command/procedure from the directory of the example, unless explicit indications:
+Command/procedure from the directory of the example, unless explicitly indicated otherwise:
 
 ```text
 ncl -Q -n hello.ncl

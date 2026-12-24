@@ -2,7 +2,7 @@
 
 Original canonical entry and order from reference/languages.yml.
 
-Analyze a Zmodel scheme with default greeting.
+Parse a Zmodel schema with a default greeting.
 
 ## Toolchain and reproduction
 
@@ -19,9 +19,9 @@ python verify.py .tools .tools-prisma
 
 Artifact created; syntax verified; behavior verified.
 
-The official ZenStack parser uploads the original scheme and its PrismaSchemaGenerator produces the Prisma scheme. Prisma 6 valid and generates SQL; SQLite inserts a row without message and checks the default greeting. The policy allow is not exercised through a ORM client. Dependencies and results are isolated from the sample folder.
+The official ZenStack parser loads the original schema and its PrismaSchemaGenerator produces the Prisma schema. Prisma 6 validates and generates SQL; SQLite inserts a row without message and checks the default greeting. The allow policy is not exercised through an ORM client. Dependencies and results are isolated from the sample folder.
 
-Expected result: Hello, World!.
+Expected result: Hello, World!
 
 Real log: [verification/result.json](verification/result.json) with commands, versions, exit code, stdout/stderr and SHA-256. No access to cloud services or remote databases.
 

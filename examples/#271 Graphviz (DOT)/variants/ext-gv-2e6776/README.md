@@ -4,7 +4,7 @@
 
 **Syntax and behavior verified** for `.gv`. Graphviz natively parsed and laid out the exact .gv file; the resulting SVG contains a text node exactly Hello, World!. Rendering stayed in files without a viewer. [Recorded evidence](../../verification/native_20261105_batch_2e6776.json).
 
-Role: Textual Alias of the same format and of the same program/dataset of the original model.
+Role: textual alias of the same format and the same program/dataset as the original model.
 
 Variant type: **alias**. Byte-identical copy of examples/#271 Graphviz (DOT)/hello.dot
 
@@ -12,15 +12,15 @@ Byte-identical copy of the stated model: byte equality is not equivalent to a ne
 
 ## Verification command or procedure
 
-From the directory of the variant, except for explicit references to the model. `<output>`
-indicates an external temporary directory; dependencies and compiled products do not
+From the variant directory, except for explicit references to the model. `<output>`
+indicates an external temporary directory; dependencies and compiled products are not
 part of the deliverable.
 
 ```text
 dot -Tsvg hello.gv -o <output>/hello.svg; check the node text in the SVG.
 ```
 
-Expected result: SVG valid with Hello, World! text; PASS.
+Expected result: Valid SVG with text Hello, World!; PASS.
 
 ## Earlier status and evidence
 Artifact: **created**.

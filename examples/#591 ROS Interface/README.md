@@ -1,10 +1,10 @@
 # #591 ROS Interface
 
-Analyze a ROS message interface with constant GREETING and string message field.
+Parse a ROS message interface with a GREETING constant and a string field message.
 
 Canonical type `data`, language_id `809230569`.
 
-Suggested toolchain: ROS2 rosidl_adapter parser original.
+Suggested toolchain: original ROS2 rosidl_adapter parser.
 
 From the example directory:
 
@@ -12,7 +12,7 @@ From the example directory:
 python verify.py
 ```
 
-Expected result: constant and accepted field; constant value Hello, World!.
+Expected result: constant and field accepted; constant value Hello, World!.
 
 The declared behavior is the definition of the interface, not a DDS transmission.
 

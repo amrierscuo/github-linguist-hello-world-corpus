@@ -1,24 +1,24 @@
 # 0378: Lean: `.hlean`
 
-Role: Lean 2 HoTT definition of a greeting string; eval reduces the term. It does not use Lean 3 IO/main.
+Role: Lean 2 HoTT definition of a greeting string; eval reduces the term. Does not use Lean 3 IO/main.
 
-Origin: Original source written for the specific role of the variant, using the mentioned documentation.
+Origin: Original source written for the specific role of the variant, using the cited documentation.
 
 Required toolchain: Lean3.51.1 official community Windows. The exact toolchain version for this variant was not verified in this batch.
 
-Proposed verification procedure, not performed, by the directory of the variant:
+Proposed verification procedure, not performed, from the variant directory:
 
 ```text
 Original Lean 2 with HoTT library on LEAN_PATH: lean hello.hlean
 ```
 
-Expected result: Elaboration of the term greeting:string and eval output with the Hello, World! string (the formatting of the pretty-printer can include quotes).
+Expected result: Elaboration of the term greeting:string and eval output with the string Hello, World! (pretty-printer formatting may include quotes).
 
 Individual status: artifact created `true`, syntax verified `false`, behavior verified `false`. Greeting data or configuration alone does not establish execution.
 
 Blockers:
 
-- The variant has not been subject to a new test of the original parser/compiler/runtime; the verifications of the main source are not inherited.
+- The variant has not been tested again with the original parser/compiler/runtime; the verifications of the main source are not inherited.
 - Lean 2 and compatible HoTT bookshelf not prepared. Lean 3 and Lean 4 do not validate this historic dialect.
 
 SHA-256 of variant files:

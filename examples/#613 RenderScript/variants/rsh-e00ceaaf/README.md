@@ -2,17 +2,17 @@
 
 Header RenderScript C-like with constant data, included by a companion kernel.
 
-Provenience: original example written for the role of this suffix.
+Origin: original example written for the role of this suffix.
 
 Main artifact: `hello.rsh`.
 
-Control provided, from the folder of the variant:
+Planned check, from the variant folder:
 
 ```text
 Android RenderScript compiler: compile main.rs and invoke hello on local test device
 ```
 
-Expected result: rsDebug contains Hello, World!.
+Expected result: rsDebug contains Hello, World!
 
 Status: created; syntax and behavior not verified.
 

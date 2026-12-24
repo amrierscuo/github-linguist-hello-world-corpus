@@ -1,12 +1,12 @@
 # #289 Haml
 
-Voice and canonical order of the `reference/languages.yml` of the corpus.Sources and fixtures are original.
+Entry and canonical order of the corpus's `reference/languages.yml`. Sources and fixtures are original.
 
 ## Goal
 
-Render a Haml template that chains Hello, and World! into a paragraph.
+Render a Haml template that concatenates Hello, and World! in a paragraph.
 
-%p defines the tag and = introduces the expression Ruby. Haml::Template is the original renderr; the fixed driver Haml6.3.0 for reproducibility and uses the recorded gems in the log, installed in work.
+%p defines the tag and = introduces the Ruby expression. Haml::Template is the original renderer; the driver pins Haml6.3.0 for reproducibility and uses the gems recorded in the log, installed in work.
 
 ## Toolchain and reproduction
 

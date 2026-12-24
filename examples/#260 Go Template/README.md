@@ -1,6 +1,6 @@
 # #260 Go Template
 
-Run a Go Template that interpolates Recipient and produces Hello, World!, controlling HTML escaping.
+Run a Go Template that interpolates Recipient and produces Hello, World!, checking HTML escaping.
 
 ## Toolchain
 
@@ -12,13 +12,13 @@ go version; go run render.go
 
 ## Expected result
 
-World produces Hello, World! more newline; <world> produces Hello, &lt;world&gt;! more newline.
+World produces Hello, World! plus newline; <world> produces Hello, &lt;world&gt;! plus newline.
 
 ## Status
 
 syntax and behavior verified.
 
-render.go uses html/template.ParseFiles and Execute of the Go runtime, without hand-translating the actions. The named template greeting and its invocation are evaluated; the additional input controls escaping. The checker is support, hello.gotmpl is the canonical sample.
+render.go uses html/template.ParseFiles and Execute of the Go runtime, without hand-translating the actions. The named template greeting and its invocation are evaluated; the additional input checks escaping. The checker is support, hello.gotmpl is the canonical sample.
 
 Actual verification of 2026-10-08T12:16:16.831119+00:00 on Windows x64: [log](verification/result.json).
 The log keeps the SHA-256 of sources and checker, the actual versions and commands, exit codes, stdout/stderr and test limits.

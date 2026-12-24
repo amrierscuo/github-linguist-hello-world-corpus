@@ -1,6 +1,6 @@
 # #254 Glyph Bitmap Distribution Format
 
-Upload an original BDF font and rasterize all Hello, World! characters.
+Load an original BDF font and rasterize all the characters of Hello, World!.
 
 ## Toolchain
 
@@ -12,7 +12,7 @@ python -m pip install -r requirements.txt; python verify.py build/hello.png
 
 ## Expected result
 
-FreeType charge BDF; each string character has bitmap 5 × 7 correct; PNG reads greeting.
+FreeType loads BDF; each string character has a correct 5 × 7 bitmap; the PNG reads greeting.
 
 ## Status
 

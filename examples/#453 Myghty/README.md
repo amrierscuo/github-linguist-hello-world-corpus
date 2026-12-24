@@ -15,15 +15,15 @@ Run `python2.7 check.py (with Myghty and MyghtyUtils)`.
 
 Canonical entry `Myghty`, type `programming`, language_id `239`.
 
-Render a Myghty component with a stated parameter in the args block.
+Render a Myghty component with a parameter declared in the args block.
 
 ## Toolchain and reproduction
 
 Required genuine toolchain not available/configured, unavailable / not verified. Test environment: **Windows x64, Ubuntu 24.04 WSL2 for Linux tools**.
 
-It requires the Myghty historical engender and a compatible Python version, according to its API Interpreter.
+It requires the historical Myghty engine and a compatible Python version, according to its Interpreter API.
 
-Command/procedure from the directory of the example, unless explicit indications:
+Command/procedure from the directory of the example, unless explicitly indicated otherwise:
 
 ```text
 Configure Myghty Interpreter with the folder's component_root and invoke hello.myt with name=World.

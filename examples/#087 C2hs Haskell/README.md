@@ -1,6 +1,6 @@
 # #087 C2hs Haskell
 
-Solve with C2HS the constant C HELLO_SENTINEL = 1 and print Hello, World! from the Haskell program generated when the value is correct.
+Resolve the C constant HELLO_SENTINEL=1 with C2HS and print Hello, World! from the generated Haskell program when the value is correct.
 
 ## Reproduction
 
@@ -13,13 +13,13 @@ ghc build/Hello.hs -o build/hello
 ./build/hello
 ```
 
-Expected result: C2HS generates Haskell with constant 1; GHC compile; Hello, World! print runtime, exit 0.
+Expected result: C2HS generates Haskell with constant 1; GHC compiles; runtime prints Hello, World!, exit 0.
 
 ## Verification
 
-syntax and behavior verified 2026-10-08T23:34:12.651012+00:00. The variants have separate evidence in the log when consumed.
+syntax and behavior verified 2026-10-08T23:34:12.651012+00:00. The variants have separate evidence in the log when used.
 
-[Native check](verification/finish_native.json) contains versions, real commands, exit code, output and SHA-256. The local routes are replaced by placeholders.
+[Native check](verification/finish_native.json) contains versions, real commands, exit code, output and SHA-256. The local paths are replaced by placeholders.
 
 ## Primary sources
 

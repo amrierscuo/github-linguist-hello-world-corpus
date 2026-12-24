@@ -1,6 +1,6 @@
 # #312 Inform 7
 
-Fill out a story Inform 7 that greets you on startup and ends.
+Compile an Inform 7 story that greets at startup and ends.
 
 ## Toolchain
 
@@ -18,7 +18,7 @@ Transcript contains Hello, World!; quit closes the final menu and runtime ends w
 
 syntax and behavior verified.
 
-The rules in natural language are compiled by Inform 7, translated into the Backend Inform 6 and interpreted by Frotz as true story Z-machine v8. The standard final menu is part of the transcript; no stdout is required composed only by the greeting. Story/Inter/output binaries remain in work.
+The rules in natural language are compiled by Inform 7, translated into the Inform 6 backend and interpreted by Frotz as a true Z-machine v8 story. The standard final menu is part of the transcript; no stdout composed only of the greeting is required. Story/Inter/output binaries remain in work.
 
 Actual verification of 2026-10-08T12:34:30.772531+00:00 on WSL Ubuntu 24.04.3 x86_64: [log](verification/result.json).
 The log keeps the SHA-256 of sources and checker, the actual versions and commands, exit codes, stdout/stderr and test limits.

@@ -2,27 +2,27 @@
 
 Canonical entry `HCL`, type `programming`, language_id `144`.
 
-Read an attribute string HCL2 which contains greeting.
+Read an HCL2 string attribute that contains the greeting.
 
 ## Toolchain and reproduction
 
 Existing python-hcl2 HCL2 parser, 7.3.1. Test environment: **Windows x64, Ubuntu 24.04 WSL2 for Linux tools**.
 
-python-hcl2 7.3.1, parser HCL2 existing with Lark, on Python 3.13.9. Install in a venv or work directory.
+python-hcl2 7.3.1, existing HCL2 parser with Lark, on Python 3.13.9. Install in a venv or work directory.
 
-Command/procedure from the directory of the example, unless explicit indications:
+Command/procedure from the directory of the example, unless explicitly indicated otherwise:
 
 ```text
 python -m pip install python-hcl2==7.3.1; python verify.py hello.hcl
 ```
 
-Expected result: Exact Dictionary {message: Hello, World! }; PASS.
+Expected result: Exact dictionary {message: Hello, World!}; PASS.
 
 ## Status and evidence
 
 Artifact **created**; syntax **verified**; behavior **verified**.
 
-The verification concerns syntax HCL2 and decoding of the literal value message. It is not attributed execution to Terraform provider or evaluation of expressions not present.
+The verification concerns HCL2 syntax and decoding of the literal value message. No execution with Terraform providers or evaluation of expressions that are not present is claimed.
 
 Remaining requirements:
 

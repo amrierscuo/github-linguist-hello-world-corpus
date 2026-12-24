@@ -15,7 +15,7 @@ Run `q hello.q (then close STDIN)`.
 <details>
 <summary>Earlier instructions and evidence</summary>
 
-Run a q file that writes greeting.
+Run a q file that writes the greeting.
 
 ## Toolchain
 
@@ -31,9 +31,9 @@ Hello, World!
 
 ## Status
 
-Syntax and behavioral verification pending.
+Syntax and behavior verification pending.
 
-- 1 is the handle console text; the sample uses the q canon language KX.
+- 1 is the console text handle; the sample uses KX's canonical q language.
 
 Remaining requirements:
 - KX q runtime unavailable.

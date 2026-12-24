@@ -1,6 +1,6 @@
 # #746 Valve Data Format
 
-Analyze Valve Data Format and read the message value.
+Parse Valve Data Format and read the message value.
 
 Canonical type `data`, language_id `544060961`.
 
@@ -14,7 +14,7 @@ python verify.py
 
 Expected result: KeyValues structure with greeting.
 
-The text format KeyValues is used, not JSON.
+The KeyValues text format is used, not JSON.
 
 Recorded status: syntax verified; behavior verified. Toolchain: Python 3.13.9 + ValvePython vdf parser. [Log](verification/result.json).
 

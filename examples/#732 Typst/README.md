@@ -1,6 +1,6 @@
 # #732 Typst
 
-Engage Typst greeting and read the text of the PDF product.
+Typeset the Typst greeting and read the text of the produced PDF.
 
 ## Toolchain
 
@@ -21,7 +21,7 @@ syntax and behavior verified.
 
 
 Real check 2026-10-08T13:30:07.268985+00:00: [log](verification/result.json).
-The log includes SHA-256 of sources/checker, versions, commands, exit codes, stdout/stderr and verification field.
+The log includes SHA-256 of sources/checker, versions, commands, exit codes, stdout/stderr and the scope of the check.
 
 ## Primary sources
 

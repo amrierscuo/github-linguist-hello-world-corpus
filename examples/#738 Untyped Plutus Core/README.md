@@ -17,7 +17,7 @@ Current native command or procedure: `aiken uplc eval hello.uplc`.
 <details>
 <summary>Original instructions and earlier status</summary>
 
-Analyze and evaluate a constant string Untyped Plutus Core.
+Parse and evaluate an Untyped Plutus Core constant string.
 
 ## Toolchain
 
@@ -25,7 +25,7 @@ UPLC parser/CEK evaluator
 
 ## Procedure
 
-Use the official parser/evaluator UPLC of the compatible version to evaluate hello.uplc.
+Use the official UPLC parser/evaluator of the compatible version to evaluate hello.uplc.
 
 ## Expected result
 
@@ -33,7 +33,7 @@ Hello, World!
 
 ## Status
 
-Syntax and behavioral verification pending.
+Syntax and behavior verification pending.
 
 The program is a constant, no transactions or deployment.
 

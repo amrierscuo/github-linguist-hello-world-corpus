@@ -17,13 +17,13 @@ The canonical entry and order come from the corpus's `reference/languages.yml`. 
 
 Use Cycript's C interoperability to pass the greeting to puts.
 
-The source combines ECMAScript concatenation and the Cycript cast (typedef const char *). The puts call requires libc statements available in the Cycript runtime. The file goes verified in the original engine: Node.js does not interpret this syntax FFI.
+The source combines ECMAScript concatenation and the Cycript cast (typedef const char *). The puts call requires libc declarations available in the Cycript runtime. The file is to be verified in the original engine: Node.js does not interpret this FFI syntax.
 
 ## Toolchain and reproduction
 
 Cycript with JavaScriptCore and libc binding, on a supported platform; actual version to be recorded
 
-Commands in the example folder with the toolchain available in PATH. Use a temporary copy: databases, objects, audio and other test outputs do not belong to the corpus.
+Commands in the example folder with the toolchain available in PATH. Use a temporary copy: databases, objects, audio and other test outputs do not belong in the corpus.
 
 ```text
 cycript hello.cy
@@ -35,9 +35,9 @@ puts emits Hello, World! and newline.
 
 Artifact created: yes. syntax verified: no. behavior verified: no.
 
-The source is documented; native parser/compiler/runtime has not been performed for this item.
+The source is documented; no native parser/compiler/runtime has been run for this item.
 
-Commitments: Cycript/JavaScriptCore with binding C not available in the current environment; parsing and FFI remain pendants.
+Blockers: Cycript/JavaScriptCore with C binding not available in the current environment; parsing and FFI remain pending.
 
 ## Primary sources
 

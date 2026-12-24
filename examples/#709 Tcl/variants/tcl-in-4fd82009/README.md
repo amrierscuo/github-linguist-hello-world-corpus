@@ -10,13 +10,13 @@ Origin: copy of the original `examples/#709 Tcl/hello.tcl` file.
 
 Main artifact: `hello.tcl.in`.
 
-Control provided, from the folder of the variant:
+Planned check, from the variant folder:
 
 ```text
 tclsh hello.tcl.in
 ```
 
-Expected result: Hello, World! on stdout..
+Expected result: Hello, World! on stdout.
 
 Status: created; syntax and behavior not verified.
 

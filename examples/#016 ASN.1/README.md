@@ -2,7 +2,7 @@
 
 `hello.asn` declares the `Greeting` type ( `UTF8String`) and the `hello` value,
 equal to `Hello World`. ASN.1 describes data: the equivalent of Hello World is
-fill out the specification, codify the declared value and recover it identical.
+to compile the specification, encode the declared value and recover it identically.
 
 Toolchain verified: Python **3.13.9**, asn1tools **0.167.0**, bitstruct **8.23.0**,
 pyparsing **3.3.3**, Windows x64. From the example folder:
@@ -13,8 +13,8 @@ python -m venv .venv
 .\.venv\Scripts\python verify.py
 ```
 
-The script uses the parser ASN.1 of asn1tools to read also the `hello` value,
-fill out the type and check the encoding/decoding DER cycle. Expected result:
+The script uses the ASN.1 parser of asn1tools to also read the `hello` value,
+compile the type and check the DER encoding/decoding cycle. Expected result:
 
 ```text
 DER: 0c0b48656c6c6f20576f726c64

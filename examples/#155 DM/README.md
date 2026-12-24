@@ -15,15 +15,15 @@ The canonical entry and order come from the corpus's `reference/languages.yml`. 
 
 ## Goal
 
-Fill out a world BYOND DM that writes Hello, World! on the log server and stops.
+Compile a BYOND DM world that writes Hello, World! to the server log and shuts down.
 
-hello.dm redefines /world/New(), recalls..() and uses the output of the world. hello.dme includes the source for DreamMaker. The goal is a short local server startup, without maps, clients or graphic resources.
+hello.dm redefines /world/New(), calls ..() and uses the world's output. hello.dme includes the source for DreamMaker. The goal is a short local server startup, without maps, clients or graphic resources.
 
 ## Toolchain and reproduction
 
 BYOND DreamMaker and DreamDaemon; actual versions to be recorded
 
-Commands in the example folder with the toolchain available in PATH. Use a temporary copy: databases, objects, audio and other test outputs do not belong to the corpus.
+Commands in the example folder with the toolchain available in PATH. Use a temporary copy: databases, objects, audio and other test outputs do not belong in the corpus.
 
 ```text
 DreamMaker hello.dme
@@ -35,11 +35,11 @@ DreamDaemon hello.dmb -trusted -close
 
 ## Expected result and status
 
-world.log shows Hello, World! during /world/New(); shutdown() concludes the world.
+world.log shows Hello, World! during /world/New(); shutdown() terminates the world.
 
 Artifact created: yes. syntax verified: no. behavior verified: no.
 
-The source is documented; native parser/compiler/runtime has not been performed for this item.
+The source is documented; no native parser/compiler/runtime has been run for this item.
 
 Blockers: BYOND toolchain not set up; DM compilation and DreamDaemon runtime remain to be run.
 

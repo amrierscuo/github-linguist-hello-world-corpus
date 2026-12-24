@@ -1,6 +1,6 @@
 # #727 Turtle
 
-Read a triple Turtle and recover the literal greeting.
+Read a Turtle triple and retrieve the greeting literal.
 
 ## Toolchain
 
@@ -18,10 +18,10 @@ Hello, World!
 
 syntax and behavior verified.
 
-RDFLib parser authentic; IRIs are illustrative identifiers without network requests.
+Authentic RDFLib parser; the IRIs are illustrative identifiers without network requests.
 
 Real check 2026-10-08T13:30:05.471503+00:00: [log](verification/result.json).
-The log includes SHA-256 of sources/checker, versions, commands, exit codes, stdout/stderr and verification field.
+The log includes SHA-256 of sources/checker, versions, commands, exit codes, stdout/stderr and the scope of the check.
 
 ## Primary sources
 

@@ -23,21 +23,21 @@ Concatenate two strings on the Factor stack and print the greeting.
 
 Required authentic toolchain not available/configured, unavailable / not verified. Test environment: **Windows x64**.
 
-It requires the VM of the Factor language and its immagine/librerie. Use the factorcode.org distribution executable, avoiding the homonymous GNU command of full factorization.
+It requires the VM of the Factor language and its image/libraries. Use the executable of the factorcode.org distribution, avoiding the GNU command of the same name for integer factorization.
 
-Command/procedure from the directory of the example, unless explicit indications:
+Command/procedure from the directory of the example, unless explicitly indicated otherwise:
 
 ```text
 factor hello.factor
 ```
 
-Expected result: A Hello, World! line.
+Expected result: One line Hello, World!.
 
 ## Status and evidence
 
 Artifact **created**; syntax verification **pending**; behavioral verification **pending**.
 
-USING imports me and sequences; hangs strings before print. VM is absent.
+USING imports io and sequences; concatenates strings before print. The VM is absent.
 
 Remaining requirements:
 

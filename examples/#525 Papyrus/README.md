@@ -19,27 +19,27 @@ Run `Compile CorpusGreeting.psc with Caprica and the recorded host declarations,
 
 Canonical entry `Papyrus`, type `programming`, language_id `277`.
 
-Greetings in the Papyrus log when an original one receives OnInit.
+Greeting in the Papyrus log when an original quest receives OnInit.
 
 ## Toolchain and reproduction
 
 Required genuine compiler/runtime, unavailable / not verified. Test environment: **Windows x64, Ubuntu 24.04 WSL2 for Linux tools**.
 
-Requires Creation Kit Papyrus compiler, standard script Quest/Debug and runtime Skyrim with active logging.
+Requires the Creation Kit Papyrus compiler, the standard Quest/Debug scripts and the Skyrim runtime with logging active.
 
-Command/procedure from the directory of the example, unless explicit indications:
+Command/procedure from the directory of the example, unless explicitly indicated otherwise:
 
 ```text
 PapyrusCompiler CorpusGreeting.psc -f=TESV_Papyrus_Flags.flg -i=/path/to/SkyrimScripts -o=build; attach to a test quest and trigger OnInit in the local game.
 ```
 
-Expected result: The conformed result contains Hello, World!, according to the framework described.
+Expected result: The conforming result contains Hello, World!, according to the described scope.
 
 ## Status and evidence
 
 Artifact **created**; syntax verification **pending**; behavioral verification **pending**.
 
-Original source; compiler and runtime host not available. Event and call Debug.Trace are executable in its host.
+Original source; compiler and host runtime not available. The event and the Debug.Trace call are executable in their host.
 
 Remaining requirements:
 

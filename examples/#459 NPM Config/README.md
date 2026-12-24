@@ -2,15 +2,15 @@
 
 Canonical entry `NPM Config`, type `data`, language_id `685022663`.
 
-Read the Hello, World! value from the local NPM configuration of the project.
+Read the value Hello, World! from the project's local NPM configuration.
 
 ## Toolchain and reproduction
 
 Actual NPM project npmrc parser/config reader, 11.14.1. Test environment: **Windows x64, Ubuntu 24.04 WSL2 for Linux tools**.
 
-NPM real 11.14.1. Copy .npmrc in a temporary project with private package.json and use two empty config files to isolate the project.
+Real NPM 11.14.1. Copy .npmrc into a temporary project with a private package.json and use two empty config files to isolate the project.
 
-Command/procedure from the directory of the example, unless explicit indications:
+Command/procedure from the directory of the example, unless explicitly indicated otherwise:
 
 ```text
 npm --userconfig /path/to/empty-user.npmrc --globalconfig /path/to/empty-global.npmrc config get init-author-name
@@ -22,7 +22,7 @@ Expected result: Hello, World!
 
 Artifact **created**; syntax **verified**; behavior **verified**.
 
-The parser/config reader NPM read init-author-name and audit=false. No package installed, no modification to utente/globali. configurations
+The NPM parser/config reader read init-author-name and audit=false. No package installed, no modification to user/global configurations.
 
 Remaining requirements:
 

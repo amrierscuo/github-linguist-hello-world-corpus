@@ -1,12 +1,12 @@
 # #293 Haskell
 
-Voice and canonical order of the `reference/languages.yml` of the corpus.Sources and fixtures are original.
+Entry and canonical order of the corpus's `reference/languages.yml`. Sources and fixtures are original.
 
 ## Goal
 
 Interpret Haskell98 and print the value greeting = Hello, World!.
 
-The Main module states greeting::String and main:: IO (). ++ concatenates strings and putStrLn realizes the IO. The test uses the authentic Haskell Hugs interpreter in + 98 mode, with HUGSDIR and search path of isolated libraries.
+The Main module declares greeting::String and main:: IO (). ++ concatenates strings and putStrLn performs the IO. The test uses the authentic Haskell Hugs interpreter in + 98 mode, with HUGSDIR and library search paths isolated.
 
 ## Toolchain and reproduction
 

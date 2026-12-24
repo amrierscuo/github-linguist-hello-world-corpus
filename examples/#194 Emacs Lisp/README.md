@@ -2,7 +2,7 @@
 
 Canonical entry and order from `reference/languages.yml`.
 
-Upload a batch Emacs Lisp script and print Hello, World! followed by newline.
+Load an Emacs Lisp script in batch mode and print Hello, World! followed by a newline.
 
 ## Toolchain and reproduction
 

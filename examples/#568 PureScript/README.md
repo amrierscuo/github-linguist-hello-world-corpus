@@ -11,7 +11,7 @@ Run `purs compile Main.purs <prelude, effect and console library sources>; impor
 <details>
 <summary>Earlier instructions and evidence</summary>
 
-Fill PureScript and run main.
+Compile PureScript and run main.
 
 ## Toolchain
 
@@ -19,7 +19,7 @@ PureScript purs; effect/console/Prelude; Node.js
 
 ## Procedure
 
-In the compatible Spago project copy Main.purs in src; spago build; spago run
+In the compatible Spago project copy Main.purs into src; spago build; spago run
 
 ## Expected result
 
@@ -27,7 +27,7 @@ Hello, World!
 
 ## Status
 
-Syntax and behavioral verification pending.
+Syntax and behavior verification pending.
 
 
 

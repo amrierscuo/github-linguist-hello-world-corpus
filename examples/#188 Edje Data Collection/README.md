@@ -11,7 +11,7 @@ Run `edje_cc hello.edc hello.edj; run verify_edje.c with Edje and Ecore-Evas`.
 <details>
 <summary>Earlier instructions and evidence</summary>
 
-Fill out a Edje group with a textual part showing Hello, World!.
+Compile an Edje group with a text part showing Hello, World!.
 
 Canonical type `data`, language_id `342840478`.
 
@@ -24,11 +24,11 @@ edje_cc hello.edc hello.edj
 edje_player hello.edj -g greeting
 ```
 
-Expected result: greeting collection compiled; in the label part appears Hello, World!.
+Expected result: greeting collection compiled; Hello, World! appears in the label part.
 
-The compilation of the collection and the observation of the text in the viewer are distinct controls; it serves a EFL graphic environment with Sans font available.
+Compiling the collection and observing the text in the viewer are distinct checks; an EFL graphical environment with the Sans font available is needed.
 
-Initial state: created; syntax and behavioral verification pending. native toolchain not yet performed: syntax and behavior verifications remain pending.
+Initial state: created; syntax and behavioral verification pending. Native toolchain not yet run: syntax and behavior verifications remain pending.
 
 Sources for the language/format and original implementations:
 

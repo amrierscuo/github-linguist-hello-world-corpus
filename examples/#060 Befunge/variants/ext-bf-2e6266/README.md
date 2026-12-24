@@ -1,6 +1,6 @@
 # 0060 Befunge: variant `.bf`
 
-Role: Grid Befunge- 93; .bf belongs to Befunge in this folder, distinguished by the .bf Brainfuck.
+Role: Befunge-93 grid; the .bf in this folder belongs to Befunge, distinct from the Brainfuck .bf files.
 
 Variant type: **alias**. Byte-identical copy of examples/#060 Befunge/hello.befunge
 
@@ -8,8 +8,8 @@ Byte-identical copy of the stated model: byte equality is not equivalent to a ne
 
 ## Verification command or procedure
 
-From the directory of the variant, except for explicit references to the model. `<output>`
-indicates an external temporary directory; dependencies and compiled products do not
+From the variant directory, except for explicit references to the model. `<output>`
+indicates an external temporary directory; dependencies and compiled products are not
 part of the deliverable.
 
 ```text

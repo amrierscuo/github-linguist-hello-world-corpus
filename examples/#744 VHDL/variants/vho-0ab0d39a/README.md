@@ -6,17 +6,17 @@
 
 Hand-written structural VHDL netlist with original wire/constant cells; not declared as a Quartus export.
 
-Provenience: original example written for the role of this suffix.
+Origin: original example written for the role of this suffix.
 
 Main artifact: `hello.vho`.
 
-Control provided, from the folder of the variant:
+Planned check, from the variant folder:
 
 ```text
 ghdl: analyze hello.vho and testbench.vhdl in work, elaborate/test greeting_tb
 ```
 
-Expected result: reports notes Hello, World! after assertion on the signal.
+Expected result: report note Hello, World! after assertion on the signal
 
 Status: created; syntax and behavior not verified.
 

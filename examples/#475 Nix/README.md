@@ -19,9 +19,9 @@ Canonical entry and order from reference/languages.yml. The source and fixtures 
 
 ## Goal
 
-Evaluate an expression Nix and get Hello, World!.
+Evaluate a Nix expression and get Hello, World!.
 
-The pure expression let/in uses ${audience} interpolation. It does not contain derivatives, fetch or system modifications; however, the test requires the evaluator Nix.
+The pure let/in expression uses ${audience} interpolation. It does not contain derivations, fetch or system modifications; however, the test requires the Nix evaluator.
 
 ## Toolchain and reproduction
 
@@ -39,7 +39,7 @@ String value "Hello, World!".
 
 Artifact created: yes. syntax verified: no. behavior verified: no.
 
-Documented source; no original parser/compiler/runtime performed for this item.
+Documented source; no original parser/compiler/runtime was run for this item.
 
 Blockers: original Nix not set up; evaluator pending.
 

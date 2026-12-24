@@ -1,6 +1,6 @@
 # 0197 Euphoria: variant `.e`
 
-Role: Euphoria Source included; the simple body remains valid as .e. unit
+Role: Includable Euphoria source; the plain body remains valid as a .e unit.
 
 Variant type: **alias**. Byte-identical copy of examples/#197 Euphoria/hello.ex
 
@@ -8,15 +8,15 @@ Byte-identical copy of the stated model: byte equality is not equivalent to a ne
 
 ## Verification command or procedure
 
-From the directory of the variant, except for explicit references to the model. `<output>`
-indicates an external temporary directory; dependencies and compiled products do not
+From the variant directory, except for explicit references to the model. `<output>`
+indicates an external temporary directory; dependencies and compiled products are not
 part of the deliverable.
 
 ```text
 eui hello.e
 ```
 
-Expected result: exact stdout `Hello, World!\n`, 0. output
+Expected result: exact stdout `Hello, World!\n`, exit code 0.
 
 ## Status
 

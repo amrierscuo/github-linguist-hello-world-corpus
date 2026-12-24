@@ -1,6 +1,6 @@
 # #752 Vim Help File
 
-Generate helptags with Vim and solve the hello-world tag in documentation.
+Generate helptags with Vim and resolve the hello-world tag in the documentation.
 
 Canonical type `prose`, language_id `508563686`.
 
@@ -12,7 +12,7 @@ From the example directory:
 Copy hello.txt into a test doc directory; :helptags doc; :help hello-world
 ```
 
-Expected result: help tag solved; buffer help contains the Hello, World! line.
+Expected result: help tag resolved; the help buffer contains the line Hello, World!.
 
 The tag is read by the Vim help engine; it does not just search for the string with Python.
 

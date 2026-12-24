@@ -2,7 +2,7 @@
 
 Canonical entry `Pike`, type `programming`, language_id `287`.
 
-Run a main Pike that format and writes greeting.
+Execute a Pike main that formats and writes the greeting.
 
 ## Toolchain and reproduction
 
@@ -10,19 +10,19 @@ Genuine Pike language interpreter — Pike v8.0 release 1738 Copyright © 1994-2
 
 Authentic Pike 8.0 release 1738. The relocated distribution uses PIKE_MODULE_PATH, PIKE_INCLUDE_PATH and -m master.pike, all recorded in the log.
 
-Command/procedure from the directory of the example, unless explicit indications:
+Command/procedure from the directory of the example, unless explicitly indicated otherwise:
 
 ```text
 pike hello.pike
 ```
 
-Expected result: The conformed result contains Hello, World!, according to the framework described.
+Expected result: The conforming result contains Hello, World!, according to the described scope.
 
 ## Status and evidence
 
 Artifact **created**; syntax **verified**; behavior **verified**.
 
-Original Runtime reads and performs the main; exact stdout.
+The original runtime reads and executes main; exact stdout.
 
 Remaining requirements:
 

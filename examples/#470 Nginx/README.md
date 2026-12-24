@@ -4,9 +4,9 @@ Canonical entry and order from reference/languages.yml. The source and fixtures 
 
 ## Goal
 
-Upload a Nginx configuration and serve Hello, World! via HTTP on loopback.
+Load an Nginx configuration and serve Hello, World! via HTTP on loopback.
 
-The main file .nginxconf uses return200 in location/greeting. The driver invokes nginx-t, starts only the dedicated process su127.0.0.1: 18080, compares the body and finally stops the process and checks the closing of the listener. Temporary files and logs remain in the copy in work.
+The main file .nginxconf uses return200 in location/greeting. The driver invokes nginx-t, starts only the dedicated process on127.0.0.1:18080, compares the body and finally stops the process and checks that the listener is closed. Temporary files and logs remain in the copy in work.
 
 ## Toolchain and reproduction
 

@@ -6,13 +6,13 @@ Origin: copy of the original `examples/#637 SQLPL/hello.db2` file.
 
 Main artifact: `hello.sql`.
 
-Control provided, from the folder of the variant:
+Planned check, from the variant folder:
 
 ```text
 db2 -td@ -vf hello.sql
 ```
 
-Expected result: The OUT greeting parameter is worth Hello, World! after CALL corpus_greeting(?).
+Expected result: The OUT parameter greeting equals Hello, World! after CALL corpus_greeting(?).
 
 Status: created; syntax and behavior not verified.
 

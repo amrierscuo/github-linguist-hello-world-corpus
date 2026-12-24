@@ -11,11 +11,11 @@ Run `gams hello.gms lo=2`.
 <details>
 <summary>Earlier instructions and evidence</summary>
 
-Voice and canonical order of the `reference/languages.yml` of the corpus.Sources and fixtures are original.
+Entry and canonical order of the corpus's `reference/languages.yml`. Sources and fixtures are original.
 
 ## Goal
 
-Run GAMS and write Hello, World! in greeting.txt file.
+Run GAMS and write Hello, World! to the greeting.txt file.
 
 The source uses a GAMS file, put and putclose. The result is a text file, not the output of a solver: an optimization model is not defined.
 
@@ -35,7 +35,7 @@ greeting.txt contains Hello, World! followed by newline.
 
 Artifact created: yes. syntax verified: no. behavior verified: no.
 
-Documented source; no native parser/compiler/runtime performed for this item.
+Documented source; no native parser/compiler/runtime was run for this item.
 
 Blockers: Proprietary GAMS runtime not set up; parsing and put execution remain pending.
 

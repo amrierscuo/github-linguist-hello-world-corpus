@@ -17,7 +17,7 @@ Canonical entry from the corpus's `reference/languages.yml`. The reference and i
 
 Run a concatenation and print in Boo.
 
-The source uses the original Boo syntax and the inference of the string type. It is not converted into Python; the verification requires authentic booi.
+The source uses the original Boo syntax and string type inference. It is not converted into Python; the verification requires the authentic booi.
 
 ## Toolchain and reproduction
 
@@ -35,9 +35,9 @@ stdout Hello, World! followed by newline; exit 0.
 
 Artifact created: yes. syntax verified: no. behavior verified: no.
 
-The source is documented; no native parser or runtime has been performed for this item.
+The source is documented; no native parser or runtime has been run for this item.
 
-Commitments: Boo/booi and its compatible runtime not available; no Boo compiler has been executed.
+Blockers: Boo/booi and its compatible runtime are not available; no Boo compiler has been executed.
 
 ## Primary sources
 

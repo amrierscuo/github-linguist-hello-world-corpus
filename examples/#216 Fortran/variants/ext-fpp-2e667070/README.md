@@ -4,7 +4,7 @@
 
 **Syntax and behavior verified** for `.fpp`. Compiled and ran the exact variant with the declared fixed or free source form; .fpp also used the compiler preprocessor. [Recorded evidence](../../verification/native_20261104_followup_2e667070.json).
 
-Role: Fortran fixed form; the role of .fpp includes preprocession but the model does not require macro.
+Role: fixed-form Fortran; the role of .fpp includes preprocessing but the model does not require macros.
 
 Variant type: **alias**. Byte-identical copy of examples/#216 Fortran/hello.f
 
@@ -12,15 +12,15 @@ Byte-identical copy of the stated model: byte equality is not equivalent to a ne
 
 ## Verification command or procedure
 
-From the directory of the variant, except for explicit references to the model. `<output>`
-indicates an external temporary directory; dependencies and compiled products do not
+From the variant directory, except for explicit references to the model. `<output>`
+indicates an external temporary directory; dependencies and compiled products are not
 part of the deliverable.
 
 ```text
 gfortran -x f77 -ffixed-form -cpp hello.fpp -o <output>/hello; <output>/hello
 ```
 
-Expected result: Compilation/run exit 0; exact greeting followed by newline.
+Expected result: Compile/run exit 0; exact greeting followed by a newline.
 
 ## Earlier status and evidence
 Artifact: **created**.

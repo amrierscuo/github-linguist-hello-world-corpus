@@ -4,13 +4,13 @@ Canonical entry and order of reference/languages.yml. Original document.
 
 ## Goal
 
-Analyze and render a Pod6/Rakudoc document with Hello, World!.
+Parse and render a Pod6/Rakudoc document with Hello, World!.
 
-Original Pod6 document really analyzed and rendered by Rakudo. The driver uses the relocated MoarVM runtime; the verification concerns documentation Pod6, not POD5 Perl.
+Original Pod6 document actually parsed and rendered by Rakudo. The driver uses the relocated MoarVM runtime; the verification concerns Pod6 documentation, not Perl POD5.
 
 ## Toolchain and reproduction
 
-Rakudo/MoarVM2022.12 original, parser Pod6 and maker Pod::To::Text. Versions/origin and SHA-256 in the log; isolated dependencies in work.
+Original Rakudo/MoarVM2022.12, Pod6 parser and Pod::To::Text renderer. Versions/origin and SHA-256 in the log; isolated dependencies in work.
 
 ```text
 raku --doc=Text hello.pod6
@@ -18,11 +18,11 @@ raku --doc=Text hello.pod6
 
 ## Expected result and status
 
-Text rendered contains Hello, World!.
+The rendered text contains Hello, World!.
 
 Artifact created: yes. syntax verified: yes. behavior verified: yes.
 
-verification/toolchain.json records SHA source - 256, actual command, exit/stdout/stderr and original runtime. The direct call to MoarVM in the log serves to relocate Rakudo without global installation.
+verification/toolchain.json records source SHA-256, actual command, exit/stdout/stderr and original runtime. The direct call to MoarVM in the log serves to relocate Rakudo without global installation.
 
 ## Primary sources
 

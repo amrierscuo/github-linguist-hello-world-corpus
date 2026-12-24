@@ -1,6 +1,6 @@
 # #038 ArkTS
 
-Original ArkTS/ArkUI page showing **Hello, World!** centered.The numbering of the folder remains that of the canonical snapshot; the number in the aggregate dashboard is separated.
+Original ArkTS/ArkUI page showing **Hello, World!** centered. The numbering of the folder remains that of the canonical snapshot; the number in the aggregate dashboard is separate.
 
 ## Real Verification
 
@@ -16,14 +16,14 @@ syntax and behavior of the page are **verified**. This test concerns the compila
 
 Download the Windows/Linux SDK from the official link in the sources and verify SHA-256 `f06a2a8ae38a3cf01c583557f5a4bb1e6e3626df975599aa71f4a59e9af70ecc`. Install the Windows ETS, toolchains and previewer components in a short path. The SDK includes the modified ArkUI compiler, its dependencies and `es2abc`. Do not substitute ordinary TypeScript.
 
-Python 3 and Node are necessary for helpers. Capturing Windows requires `websocket-client`, `pywin32` and Pillow. Store all the directories generated outside the corpus. From the example folder, assign `ARKTS_SDK`, `NODE_EXE` and `ARKTS_WORK` to local routes, with `ARKTS_WORK` external:
+Python 3 and Node are necessary for the helpers. Windows capture requires `websocket-client`, `pywin32` and Pillow. Store all the generated directories outside the corpus. From the example folder, assign `ARKTS_SDK`, `NODE_EXE` and `ARKTS_WORK` to local paths, with `ARKTS_WORK` external:
 
 ```powershell
 python verify_native_arkui.py --sdk-root "$env:ARKTS_SDK" --source Index.ets --node "$env:NODE_EXE" --project "$env:ARKTS_WORK" --compile
 python verify_native_preview.py --previewer "$env:ARKTS_SDK/previewer/common/bin/Previewer.exe" --output "$env:ARKTS_WORK/native-render" --timeout 45 -- -j "$env:ARKTS_WORK/compiler-output" -url pages/Index -or 720 1280 -cr 720 1280 -device phone -shape rect -av ACE_2_0 -pm Stage -arp "$env:ARKTS_WORK/runtime-resources" -pages main_pages -l en_US -hf false -sd 320
 ```
 
-The second uses named Windows pipe and WebSocket only local, acquires the original JPEG and stops the process it started. A present frame is not enough to certify the greeting: check the text in the image.
+The second uses a named Windows pipe and a local-only WebSocket, acquires the original JPEG and stops the process it started. A present frame is not enough to certify the greeting: check the text in the image.
 
 ## Primary sources
 
@@ -34,4 +34,4 @@ The second uses named Windows pipe and WebSocket only local, acquires the origin
 
 ## GitHub Languages
 
-The local verification is complete. The ArkTS name recognition in GitHub statistics depends on the Linguist register distributed on the service, separately from compilation and execution.
+The local verification is complete. The recognition of the ArkTS name in GitHub statistics depends on the Linguist registry deployed on the service, separately from compilation and execution.

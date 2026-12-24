@@ -17,13 +17,13 @@ Canonical entry and order from reference/languages.yml. The source and fixtures 
 
 ## Goal
 
-Render NetLinx+ ERB and get the startup program with Hello, World!.
+Render NetLinx+ERB and get the startup program with Hello, World!.
 
-ERB.new /result(binding) interpolates audience in .axs.erb template and produces NetLinx source. The test really checks the ERB renderr; the NetLinx compilation/execution of the result remains pending.
+ERB.new/result(binding) interpolates audience in the .axs.erb template and produces NetLinx source. The test really checks the ERB render; the NetLinx compilation/execution of the result remains pending.
 
 ## Toolchain and reproduction
 
-ERB original Ruby3.2.3; compiler/runtime NetLinx not prepared
+Original ERB, Ruby3.2.3; NetLinx compiler/runtime not set up
 
 Commands from the example folder; use tools installed in PATH and a temporary copy for build/output. The test dependencies are isolated in work.
 
@@ -33,13 +33,13 @@ ruby render.rb
 
 ## Expected result and status
 
-Source rendered contains SEND_STRING0 with Hello, World!.
+The rendered source contains SEND_STRING0 with Hello, World!.
 
 Artifact created: yes. syntax verified: yes. behavior verified: no.
 
 The verification/toolchain.json log records SHA-256 of the sources, provenance and versions, actual commands, exit/stdout/stderr and test scope.
 
-Commitments: Compiler/runtime NetLinx not available; behavior of target pendant.
+Blockers: NetLinx compiler/runtime not available; target behavior pending.
 
 ## Primary sources
 

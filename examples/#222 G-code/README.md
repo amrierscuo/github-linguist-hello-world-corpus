@@ -13,13 +13,13 @@ Run `PYTHONPATH=<Klipper checkout> python3 check.py`.
 <details>
 <summary>Earlier instructions and evidence</summary>
 
-Voice and canonical order of the `reference/languages.yml` of the corpus.Sources and fixtures are original.
+Entry and canonical order of the corpus's `reference/languages.yml`. Sources and fixtures are original.
 
 ## Goal
 
-Define the LCD Hello, World! message by M117 in the Marlin dialect, without movements.
+Define the Hello, World! LCD message with M117 in the Marlin dialect, without movements.
 
-The original gcodeparser parser recognizes M117 but treats the message letters as parameters: this lexical test does not validate the complete dialect. No command has been sent to serial machines or ports.
+The original gcodeparser parser recognizes M117 but treats the message letters as parameters: this lexical test does not validate the complete dialect. No command has been sent to machines or serial ports.
 
 ## Toolchain and reproduction
 
@@ -39,7 +39,7 @@ Artifact created: yes. syntax verified: no. behavior verified: no.
 
 The `verification/toolchain.json` log records provenance and versions, SHA-256 of sources, actual commands, exit/stdout/stderr and test scope.
 
-Commitments: The available parser does not properly support the free text topic M117; syntax of the dialect and LCD message remain unchecked.
+Blockers: The available parser does not properly support the free-text argument of M117; syntax of the dialect and LCD message remain unchecked.
 
 ## Primary sources
 

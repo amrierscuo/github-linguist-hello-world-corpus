@@ -1,6 +1,6 @@
 # #255 Gno
 
-Run a main Gno printing Hello, World! with println.
+Run a Gno main that prints Hello, World! with println.
 
 ## Toolchain
 

@@ -1,24 +1,24 @@
 # 0288: Hack: `.hhi`
 
-Role: Hack HHI interface with statement only; implementation is in .hack. fixtures
+Role: Hack HHI interface with declaration only; the implementation is in the .hack fixture.
 
-Origin: Original source written for the specific role of the variant, using the mentioned documentation.
+Origin: Original source written for the specific role of the variant, using the cited documentation.
 
 Required toolchain: HHVM/Hack and hh_client typechecker; actual versions to be recorded. The exact toolchain version for this variant was not verified in this batch.
 
-Proposed verification procedure, not performed, by the directory of the variant:
+Proposed verification procedure, not performed, from the variant directory:
 
 ```text
 hh_client in a project that exposes hello.hhi and the related implementation; hhvm driver.hack
 ```
 
-Expected result: Greeting statement(): string; Hello, World! print driver
+Expected result: Declaration of greeting(): string; driver prints Hello, World!
 
 Individual status: artifact created `true`, syntax verified `false`, behavior verified `false`. Greeting data or configuration alone does not establish execution.
 
 Blockers:
 
-- The variant has not been subject to a new test of the original parser/compiler/runtime; the verifications of the main source are not inherited.
+- The variant has not been tested again with the original parser/compiler/runtime; the verifications of the main source are not inherited.
 - HHI and implementation must be configured as an external library interface, avoiding duplicate statements in the same project.
 
 SHA-256 of variant files:

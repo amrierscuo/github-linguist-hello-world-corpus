@@ -2,15 +2,15 @@
 
 Canonical entry `HOCON`, type `data`, language_id `679725279`.
 
-Solve a HOCON replacement and a concatenation to get greeting.
+Resolve a HOCON substitution and a concatenation to get greeting.
 
 ## Toolchain and reproduction
 
 Official Lightbend/Typesafe Config HOCON implementation, 1.4.3. Test environment: **Windows x64, Ubuntu 24.04 WSL2 for Linux tools**.
 
-Typesafe/Lightbend Config 1.4.3 official from Maven Central and JDK 21. Java helper calls ConfigFactory.parseFile (...) .resolve ().
+Official Typesafe/Lightbend Config 1.4.3 from Maven Central and JDK 21. A Java helper calls ConfigFactory.parseFile(...).resolve().
 
-Command/procedure from the directory of the example, unless explicit indications:
+Command/procedure from the directory of the example, unless explicitly indicated otherwise:
 
 ```text
 java --class-path .tools/config-1.4.3.jar HoconCheck.java hello.hocon
@@ -22,7 +22,7 @@ Expected result: Hello, World! and PASS: official HOCON parser, concatenation an
 
 Artifact **created**; syntax **verified**; behavior **verified**.
 
-The message value combines a literal fragment, ${target} and an exclamation point.The authentic parser and resolver produce and verify the final value.
+The message value combines a literal fragment, ${target} and an exclamation point. The authentic parser and resolver produce and verify the final value.
 
 Remaining requirements:
 

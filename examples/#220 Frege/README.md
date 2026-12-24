@@ -2,21 +2,21 @@
 
 Canonical entry `Frege`, type `programming`, language_id `116`.
 
-Fill out the Frege Hello functional module in bytecode JVM and invoke the main.
+Compile the Frege functional module Hello to JVM bytecode and invoke its main.
 
 ## Toolchain and reproduction
 
 Official Frege compiler and runtime JVM jar — 3.25.153; commit 2abfb8f17a795185503b537625afc0cd57e1fac9; Merge: 067cad05 ea4fe246; Author: Ingo Wechsung ; Date:   Sat Jul 11 10:33:45 2026 +0200; ;     Merge pull request #401 from poeik/native-gen-fixes;     ;     Native gen fixes. Test environment: **Windows x64**.
 
-Official 3.25.153 and JDK 21 on Windows. On Linux the classpath separator is: instead of;. Java generated and classes remain in build.
+Official 3.25.153 and JDK 21 on Windows. On Linux the classpath separator is : instead of ;. Generated Java and classes remain in build.
 
-Command/procedure from the directory of the example, unless explicit indications:
+Command/procedure from the directory of the example, unless explicitly indicated otherwise:
 
 ```text
 java -jar .tools/frege-3.25.153.jar -d build Hello.fr; java -cp ".tools/frege-3.25.153.jar;build" Hello
 ```
 
-Expected result: Compiler exit 0; Hello exit 0 execution and exact greeting.
+Expected result: Compiler exit 0; Hello execution exit 0 and exact greeting.
 
 ## Status and evidence
 

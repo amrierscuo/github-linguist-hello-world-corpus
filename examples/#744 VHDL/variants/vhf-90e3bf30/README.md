@@ -10,7 +10,7 @@ Origin: copy of the original `examples/#744 VHDL/hello.vhdl` file.
 
 Main artifact: `hello.vhf`.
 
-Control provided, from the folder of the variant:
+Planned check, from the variant folder:
 
 ```text
 ghdl -a --std=08 --workdir=work hello.vhf

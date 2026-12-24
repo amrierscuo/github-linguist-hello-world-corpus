@@ -1,12 +1,12 @@
 # #368 LLVM TableGen
 
-Voice and canonical order of the `reference/languages.yml` of the corpus.Sources and fixtures are original.
+Entry and canonical order of the corpus's `reference/languages.yml`. Sources and fixtures are original.
 
 ## Goal
 
-Evaluate a LLVM TableGen record and get Text= Hello, World!.
+Evaluate an LLVM TableGen record and obtain Text=Hello, World!.
 
-The Greeting class receives audiences,!strconcat builds value and def Hello specializes World. The goal is a record evaluated by the true TableGen, without simulating a machine architecture.
+The Greeting class receives audience, !strconcat builds the value and def Hello specializes World. The goal is a record evaluated by the real TableGen, without simulating a machine architecture.
 
 ## Toolchain and reproduction
 
@@ -20,7 +20,7 @@ llvm-tblgen hello.td -print-records
 
 ## Expected result and status
 
-The record def Hello contains text string = "Hello, World!"; exit0.
+The record def Hello contains text string = "Hello, World!"; exit 0.
 
 Artifact created: yes. syntax verified: yes. behavior verified: yes.
 

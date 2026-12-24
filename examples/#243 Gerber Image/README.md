@@ -1,6 +1,6 @@
 # #243 Gerber Image
 
-Render an original Gerber image representing Hello, World! with vector points.
+Render an original Gerber image that represents Hello, World! with vector points.
 
 ## Toolchain
 

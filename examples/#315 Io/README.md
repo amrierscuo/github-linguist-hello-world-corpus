@@ -11,7 +11,7 @@ Run `io hello.io`.
 <details>
 <summary>Earlier instructions and evidence</summary>
 
-Send println to a string in the runtime I.
+Send println to a string in the Io runtime.
 
 ## Toolchain
 
@@ -23,13 +23,13 @@ io hello.io
 
 ## Expected result
 
-Hello, World! more newline; exit 0.
+Hello, World! plus newline; exit 0.
 
 ## Status
 
-Syntax and behavioral verification pending.
+Syntax and behavior verification pending.
 
-The program uses the dispatch to messages of Io and the println method of the string. No translation to other languages is used to count verification.
+The program uses Io message dispatch and the println method of the string. No translation to other languages is used to count verification.
 
 Remaining requirements:
 - Native Io interpreter not set up; parsing/evaluation pending.

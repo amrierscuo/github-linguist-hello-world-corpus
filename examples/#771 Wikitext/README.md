@@ -16,7 +16,7 @@ mwparserfromhell / Python 3.13.9, 0.7.2. Test environment: **Windows x64, Ubuntu
 
 Python 3.13.9 and mwparserfromhell 0.7.2 in an isolated environment.
 
-Command/procedure from the directory of the example, unless explicit indications:
+Command/procedure from the directory of the example, unless explicitly indicated otherwise:
 
 ```text
 python verify.py
@@ -28,7 +28,7 @@ Expected result: Title Greeting, text Hello, World! and PASS.
 
 Artifact **created**; syntax **verified**; behavior **verified**.
 
-The existing Wikitext parser builds the AST; the driver controls title and text obtained from strip_code. The goal is the source page and its text view, without affirming a HTML rendering of the MediaWiki server.
+The existing Wikitext parser builds the AST; the driver checks the title and the text obtained from strip_code. The goal is the source page and its text view, without claiming an HTML rendering by the MediaWiki server.
 
 Remaining requirements:
 

@@ -1,12 +1,12 @@
 # #300 HyPhy
 
-Voice and canonical order of the `reference/languages.yml` of the corpus.Sources and fixtures are original.
+Entry and canonical order of the corpus's `reference/languages.yml`. Sources and fixtures are original.
 
 ## Goal
 
-Play a batch HyPhy HBL and print the greeting via fprintf(stdout,...).
+Interpret a HyPhy HBL batch and print the greeting through fprintf(stdout,...).
 
-The .bf file is HyPhy Batch Language, distinguished by Brainfuck. greeting is a string and fprintf expression emits the value. The program does not require genetic data, sequence analysis or statistical calculation; the log test the original runtime.
+The .bf file is HyPhy Batch Language, distinct from Brainfuck. greeting is a string expression and fprintf emits the value. The program does not require genetic data, sequence analysis or statistical calculation; the log proves the original runtime.
 
 ## Toolchain and reproduction
 

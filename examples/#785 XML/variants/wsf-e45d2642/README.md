@@ -2,17 +2,17 @@
 
 Windows Script File XML hosting original VBScript.
 
-Provenience: original example written for the role of this suffix.
+Origin: original example written for the role of this suffix.
 
 Main artifact: `hello.wsf`.
 
-Control provided, from the folder of the variant:
+Planned check, from the variant folder:
 
 ```text
 cscript //nologo hello.wsf
 ```
 
-Expected result: stdout Hello, World!.
+Expected result: stdout Hello, World!
 
 Status: created; syntax and behavior not verified.
 

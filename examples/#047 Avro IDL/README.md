@@ -2,7 +2,7 @@
 
 Canonical entry `Avro IDL`, type `data`, `language_id: 785497837`.
 
-Fill in a record Avro IDL with default Hello, World!, read the default and save the greeting during encode/decode binary Avro.
+Compile an Avro IDL record with default Hello, World!, read the default and preserve the greeting during Avro binary encode/decode.
 
 ## Toolchain and reproduction
 
@@ -22,7 +22,7 @@ Exit 0; Hello, World!; PASS: compiled IDL default; genuine Avro binary encode/de
 
 Artifact **created**; syntax **verified**; behavior **verified**.
 
-AvroCheck.java delegates parsing of the protocol, access to the default and serialization to org.apache.avro; does not implement a Avro parser. The generated protocol and binary data are verified in work.
+AvroCheck.java delegates protocol parsing, default access and serialization to org.apache.avro; it does not implement an Avro parser. The generated protocol and binary data are verification products in the work directory.
 
 Remaining requirements:
 

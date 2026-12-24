@@ -1,6 +1,6 @@
 # #649 Scala
 
-Fill Scale and run main on the JVM.
+Compile Scala and run main on the JVM.
 
 ## Toolchain
 
@@ -21,7 +21,7 @@ syntax and behavior verified.
 
 
 Real check 2026-10-08T13:23:07.902520+00:00: [log](verification/result.json).
-The log includes SHA-256 of sources/checker, versions, commands, exit codes, stdout/stderr and verification field.
+The log includes SHA-256 of sources/checker, versions, commands, exit codes, stdout/stderr and the scope of the check.
 
 ## Primary sources
 

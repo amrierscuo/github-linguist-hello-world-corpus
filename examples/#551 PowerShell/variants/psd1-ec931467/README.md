@@ -1,24 +1,24 @@
 # 0551: PowerShell: `.psd1`
 
-Role: Manifest PowerShell module, hashtable of only data; RootModule is a separate fixture.
+Role: PowerShell module manifest, data-only hashtable; RootModule is a separate fixture.
 
-Origin: Original source written for the specific role of the variant, using the mentioned documentation.
+Origin: Original source written for the specific role of the variant, using the cited documentation.
 
 Required toolchain: original Windows PowerShell7.6.5. The log records the version used for the check. Other application environments remain unverified.
 
-Proposed verification procedure, not performed, by the directory of the variant:
+Proposed verification procedure, not performed, from the variant directory:
 
 ```text
 pwsh -NoProfile -Command "Test-ModuleManifest ./hello.psd1; Import-Module ./hello.psd1; Get-CorpusGreeting"
 ```
 
-Expected result: Accepted Manifest and Hello, World! from function
+Expected result: Manifest accepted and Hello, World! from the function
 
 Individual status: artifact created `true`, syntax verified `true`, behavior verified `true`. Greeting data or configuration alone does not establish execution.
 
 Blockers:
 
-- No impediment for the scope actually verified.
+- No blocker for the scope actually verified.
 
 SHA-256 of variant files:
 
@@ -30,7 +30,7 @@ Primary sources:
 - https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.core/about/about_module_manifests
 - https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.utility/write-output
 
-Additive test actually performed:
+Additional test actually performed:
 
 Original PowerShell: module import; for .psd1 Test-ModuleManifest; exported function performed and exact stdout.
 

@@ -1,24 +1,24 @@
 # 0519: PHP: `.ctp`
 
-Role: Template CakePHP historical .ctp with HTML output of greeting.
+Role: Historical CakePHP .ctp template with HTML output of the greeting.
 
-Origin: Original source written for the specific role of the variant, using the mentioned documentation.
+Origin: Original source written for the specific role of the variant, using the cited documentation.
 
 Required toolchain: PHP 8.3.6 native Ubuntu CLI. The exact toolchain version for this variant was not verified in this batch.
 
-Proposed verification procedure, not performed, by the directory of the variant:
+Proposed verification procedure, not performed, from the variant directory:
 
 ```text
 CakePHP 3: render hello.ctp with the global helper h available
 ```
 
-Expected result: <p> Hello, World! </p>
+Expected result: <p>Hello, World!</p>
 
 Individual status: artifact created `true`, syntax verified `false`, behavior verified `false`. Greeting data or configuration alone does not establish execution.
 
 Blockers:
 
-- The variant has not been subject to a new test of the original parser/compiler/runtime; the verifications of the main source are not inherited.
+- The variant has not been tested again with the original parser/compiler/runtime; the verifications of the main source are not inherited.
 
 SHA-256 of variant files:
 

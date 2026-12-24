@@ -29,7 +29,7 @@ World and missing name give Hello, World!; <World> is escaped.
 
 syntax and behavior checked with LiquidJS (unofficial reference run, not counted).
 
-LiquidJS is an independent community implementation of Liquid; the checker calls engine.parse /render and default/escape. test is not an execution on a Shopify store.
+LiquidJS is an independent community implementation of Liquid; the checker calls engine.parse /render and default/escape. The test is not an execution on a Shopify store.
 
 Actual verification of 2026-10-08T12:49:20.783420+00:00 on Windows x64: [log](verification/result.json).
 The log keeps the SHA-256 of sources and checker, the actual versions and commands, exit codes, stdout/stderr and test limits.

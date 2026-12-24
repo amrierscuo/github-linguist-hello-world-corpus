@@ -6,13 +6,13 @@ Origin: copy of the original `examples/#628 Rust/hello.rs` file.
 
 Main artifact: `hello.rs.in`.
 
-Control provided, from the folder of the variant:
+Planned check, from the variant folder:
 
 ```text
 rustc --crate-name greeting hello.rs.in -o work/hello
 ```
 
-Expected result: Hello, World! on stdout..
+Expected result: Hello, World! on stdout.
 
 Status: created; syntax and behavior not verified.
 

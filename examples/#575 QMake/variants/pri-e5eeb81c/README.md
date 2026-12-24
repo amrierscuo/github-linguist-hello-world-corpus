@@ -6,17 +6,17 @@
 
 Includes qmake with variable and message, consumed by a companion project.
 
-Provenience: original example written for the role of this suffix.
+Origin: original example written for the role of this suffix.
 
 Main artifact: `hello.pri`.
 
-Control provided, from the folder of the variant:
+Planned check, from the variant folder:
 
 ```text
 qmake main.pro -o work/Makefile
 ```
 
-Expected result: qmake signals Hello, World!.
+Expected result: qmake reports Hello, World!
 
 Status: created; syntax and behavior not verified.
 

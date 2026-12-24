@@ -15,27 +15,27 @@ Run `Read hello.nl with SCIP’s AMPL NL reader, optimize and decode the ordered
 
 Canonical entry `NL`, type `data`, language_id `241`.
 
-Represent the 13 ASCII codes of greeting as bound variables in an authentic AMPL NL model.
+Represent the 13 ASCII codes of the greeting as constrained variables in a genuine AMPL NL model.
 
 ## Toolchain and reproduction
 
 Pyomo native AMPL NL writer ( reader/solver pending), 6.9.5. Test environment: **Windows x64, Ubuntu 24.04 WSL2 for Linux tools**.
 
-Pyomo 6.9.5 generates NL format. Reading/solving it needs a true AMPL/ASL solver driver that supports NL, not a generic HiGHS build.
+Pyomo 6.9.5 generates NL format. Reading/solving it needs a real AMPL/ASL solver driver that supports NL, not a generic HiGHS build.
 
-Command/procedure from the directory of the example, unless explicit indications:
+Command/procedure from the directory of the example, unless explicitly indicated otherwise:
 
 ```text
 python model.py build/hello.nl; highs build/hello -AMPL
 ```
 
-Expected result: The solver reads the model, returns the 13 bound values, which rebuild Hello, World!.
+Expected result: The solver reads the model and returns the 13 constrained values, which reconstruct Hello, World!.
 
 ## Status and evidence
 
 Artifact **created**; syntax verification **pending**; behavioral verification **pending**.
 
-hello.nl was created by the real writer NL of Pyomo and the regeneration produces identical bytes. Each character is a numerical bond; it is not a greeting in a comment. An independent reader/solver is missing, so both flags remain false.
+hello.nl was created by Pyomo's real NL writer and regeneration produces identical bytes. Each character is a numerical constraint; it is not a greeting in a comment. An independent reader/solver is missing, so both flags remain false.
 
 Remaining requirements:
 

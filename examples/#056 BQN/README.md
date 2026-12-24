@@ -2,13 +2,13 @@
 
 Canonical entry `BQN`, type `programming`, `language_id: 330386870`.
 
-Concatenate three BQN strings and write Hello, World! using the •Out system.
+Concatenate three BQN strings and write Hello, World! using the system •Out.
 
 ## Toolchain and reproduction
 
 Official CBQN C implementation locally built, c893d3e7828899a50150df03ad33c9052fa51d3c. Test environment: **Ubuntu 24.04 WSL2/Linux x86_64**.
 
-CBQN was compiled from the official repository at commit c893d3e7828899a50150df03ad33c9052fa51d3c. Local Linux build: make REPLXX=0 FFI=0 -j2. The program does not require REPL editor or FFI features.
+CBQN was compiled from the official repository at commit c893d3e7828899a50150df03ad33c9052fa51d3c. Local Linux build: make REPLXX=0 FFI=0 -j2. The program does not require the REPL editor or FFI features.
 
 Command/procedure from the example directory:
 
@@ -22,7 +22,7 @@ Exit 0; stdout Hello, World! followed by newline.
 
 Artifact **created**; syntax **verified**; behavior **verified**.
 
-The verification uses the true CBQN interpreter. The log contains commit and SHA-256 of the track, as well as the SHA-256 of the BQN source. The concatenation  ⁇  and the assignment ← are syntax BQN.
+The verification uses the real CBQN interpreter. The log contains the commit and SHA-256 of the binary, as well as the SHA-256 of the BQN source. The concatenation ∾ and the assignment ← are BQN syntax.
 
 Remaining requirements:
 

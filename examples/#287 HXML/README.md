@@ -1,12 +1,12 @@
 # #287 HXML
 
-Voice and canonical order of the `reference/languages.yml` of the corpus.Sources and fixtures are original.
+Entry and canonical order of the corpus's `reference/languages.yml`. Sources and fixtures are original.
 
 ## Goal
 
 Use HXML to configure the Haxe compiler and run the Hello, World! program.
 
-The HXML file is the main artifact: classpath tax, main class and backend --interp. Hello.hx is the compiled fixture. The Haxe compiler reads the configuration and executes the program through its eval interpreter.
+The HXML file is the main artifact: it sets classpath, main class and backend --interp. Hello.hx is the compiled fixture. The Haxe compiler reads the configuration and executes the program through its eval interpreter.
 
 ## Toolchain and reproduction
 

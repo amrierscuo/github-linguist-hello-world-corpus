@@ -4,9 +4,9 @@ Canonical entry from the corpus's `reference/languages.yml`. The reference and i
 
 ## Goal
 
-Demonstrate that Greeting returns 13 length and 13 ASCII string Hello, World! codes.
+Prove that Greeting returns length 13 and the 13 ASCII codes of the string Hello, World!.
 
-Boogie is a verification language: the behavior here is the proof of post-conditions, not a consul print. The program assigns the length and every element of the map; Z3 demonstrates all post-conditions. The actual runner invokes BoogieDriver.dll with dotnet and the path of the explicit solver.
+Boogie is a verification language: the behavior here is the proof of the postconditions, not a console print. The program assigns the length and every element of the map; Z3 proves all the postconditions. The actual runner invokes BoogieDriver.dll with dotnet and the explicit solver path.
 
 ## Toolchain and reproduction
 
@@ -25,7 +25,7 @@ Parsing and typecheck without errors; Boogie: 1 verified, 0 errors.
 
 Artifact created: yes. syntax verified: yes. behavior verified: yes.
 
-The `verification/toolchain.json` log records actual commands, versions/origin of the toolchain, output codes, stdout/stderr and SHA-256 of the proven sources.
+The `verification/toolchain.json` log records actual commands, versions/origin of the toolchain, exit codes, stdout/stderr and SHA-256 of the tested sources.
 
 ## Primary sources
 

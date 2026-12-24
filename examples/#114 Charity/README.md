@@ -15,7 +15,7 @@ Run `Run the original i386 binary from its PRELUDE directory and supply hello.ch
 
 `hello.ch` retains the draft proposed by the user. **It is not a validated Charity example**: the `def hello : unit` statement and the primitive `putStrLn` remain to be confirmed with the original manual and the original Charity interpreter.
 
-Textual artifact created as draft; syntax and behavior not verified. The presence of the `.ch` extension does not show that the program is accepted by language.
+Textual artifact created as a draft; syntax and behavior not verified. The presence of the `.ch` extension does not show that the program is accepted by the language.
 
 Procedure: obtain a compatible Charity interpreter, adapt the definition to its actual grammar, and check whether the output operation works. The desired result is `Hello, World!`.
 

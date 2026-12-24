@@ -11,13 +11,13 @@ Run `hare run hello.ha`.
 <details>
 <summary>Earlier instructions and evidence</summary>
 
-Voice and canonical order of the `reference/languages.yml` of the corpus.Sources and fixtures are original.
+Entry and canonical order of the corpus's `reference/languages.yml`. Sources and fixtures are original.
 
 ## Goal
 
-Fill Hare and issue Hello, World! using fmt:printfln.
+Compile Hare and emit Hello, World! using fmt::printfln.
 
-main is exported, audience is a constant string and Hello format, {}! replaces World. The operator! asserts the success of IO. The necessary toolchain includes the native components of Hare.
+main is exported, audience is a constant string and the format Hello, {}! substitutes World. The ! operator asserts the success of IO. The necessary toolchain includes the native components of Hare.
 
 ## Toolchain and reproduction
 
@@ -39,7 +39,7 @@ stdout Hello, World! followed by newline.
 
 Artifact created: yes. syntax verified: no. behavior verified: no.
 
-Documented source; no native parser/compiler/runtime performed for this item.
+Documented source; no native parser/compiler/runtime was run for this item.
 
 Blockers: Hare/harec and QBE not set up; compiler and runtime pending.
 

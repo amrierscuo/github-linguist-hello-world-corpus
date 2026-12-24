@@ -19,7 +19,7 @@ Canonical entry and order from reference/languages.yml. The source and fixtures 
 
 ## Goal
 
-Upload a custom XPages control configured to show Hello, World!.
+Load a custom XPages control configured to show Hello, World!.
 
 The canonical .xsp-config artifact registers the control, namespace, tag and composite file. The .xsp fixture contains the value to render. No XPages verification is attributed to XML well-formedness alone.
 
@@ -39,9 +39,9 @@ Greeting control rendered with Hello, World!.
 
 Artifact created: yes. syntax verified: no. behavior verified: no.
 
-Documented source; no original parser/compiler/runtime performed for this item.
+Documented source; no original parser/compiler/runtime was run for this item.
 
-Commitments: Domino Designer/XPages unavailable; component parser and hanging renderings.
+Blockers: Domino Designer/XPages unavailable; component parser and renderings pending.
 
 ## Primary sources
 

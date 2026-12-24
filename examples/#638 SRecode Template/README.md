@@ -2,7 +2,7 @@
 
 Canonical entry and order from `reference/languages.yml`.
 
-Upload a SRecode template and enter Hello, World!.
+Load an SRecode template and insert Hello, World!.
 
 ## Toolchain and reproduction
 
@@ -12,7 +12,7 @@ GNU Emacs 29.3 + bundled SRecode. Run from the example folder:
 emacs -Q --batch --script verify.el
 ```
 
-The Checker empowers Semantic, compile hello.srt with srecode-compile-file and inserts files:greeting with srecode-insert. Check the text produced by AUDIENCE dictionary resolution.
+The checker enables Semantic, compiles hello.srt with srecode-compile-file and inserts file:greeting with srecode-insert. Check the text produced by AUDIENCE dictionary resolution.
 
 `-Q` disables the personal configuration of Emacs.
 

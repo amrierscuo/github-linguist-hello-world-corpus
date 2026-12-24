@@ -1,15 +1,15 @@
 # 0280 HTML: variant `.xht`
 
-Role: Document XHTML 1.0 Strict XML well formed and with namespace, distinct from the parsing HTML5.
+Role: Well-formed XHTML 1.0 Strict XML document with a namespace, distinct from HTML5 parsing.
 
 Type: **adapted**. Starting model: examples/#280 HTML/hello.html; adapted/original content for this suffix.
 
-Original variable adapted to the role of the suffix; the existing main files are not modified. No verification is inherited from the model.
+Original variant adapted to the role of the suffix; the existing main files are not modified. No verification is inherited from the model.
 
 ## Verification command or procedure
 
-From the directory of the variant, except for explicit references to the model. `<output>`
-indicates an external temporary directory; dependencies and compiled products do not
+From the variant directory, except for explicit references to the model. `<output>`
+indicates an external temporary directory; dependencies and compiled products are not
 part of the deliverable.
 
 ```text

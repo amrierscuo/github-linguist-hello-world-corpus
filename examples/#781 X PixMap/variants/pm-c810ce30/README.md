@@ -6,13 +6,13 @@ Origin: copy of the original `examples/#781 X PixMap/hello.xpm` file.
 
 Main artifact: `hello.pm`.
 
-Control provided, from the folder of the variant:
+Planned check, from the variant folder:
 
 ```text
 libXpm or Pillow: decode hello.pm and inspect the original pixel greeting
 ```
 
-Expected result: Picture with black glyphs Hello, World! on white background; preview only in temporary build..
+Expected result: Image with black glyphs Hello, World! on a white background; preview only in the temporary build.
 
 Status: created; syntax and behavior not verified.
 

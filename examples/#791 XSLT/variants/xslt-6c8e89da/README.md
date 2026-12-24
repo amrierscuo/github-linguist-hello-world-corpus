@@ -10,13 +10,13 @@ Origin: copy of the original `examples/#791 XSLT/hello.xsl` file.
 
 Main artifact: `hello.xslt`.
 
-Control provided, from the folder of the variant:
+Planned check, from the variant folder:
 
 ```text
 xsltproc hello.xslt input.xml
 ```
 
-Expected result: Hello, World! as a textual result of transformation..
+Expected result: Hello, World! as the text result of the transformation.
 
 Status: created; syntax and behavior not verified.
 

@@ -1,6 +1,6 @@
 # #758 Vue
 
-Fill in a Vue Single File Component and render it server-side.
+Compile a Vue Single File Component and render it server-side.
 
 Canonical type `markup`, language_id `391`.
 
@@ -12,7 +12,7 @@ From the example directory:
 node verify.cjs
 ```
 
-Expected result: SSR HTML exact <p> Hello, World! </p>
+Expected result: exact SSR HTML <p>Hello, World!</p>.
 
 The declared behavior is the original SSR rendering; it does not certify events or browser interactions.
 

@@ -15,21 +15,21 @@ Run `java -cp <Gosu jars> gw.lang.Gosu -classpath . Run.gsp`.
 
 Canonical entry `Gosu`, type `programming`, language_id `134`.
 
-Define the Gosu Hello class with a main static that concatenates and prints greeting.
+Define the Gosu class Hello with a static main that concatenates and prints greeting.
 
 ## Toolchain and reproduction
 
 Required genuine toolchain not available/configured, unavailable / not verified. Test environment: **Windows x64, Ubuntu 24.04 WSL2 for Linux tools**.
 
-Requires the compatible compiler and runtime Gosu. Hello.gs is a Gosu class; use the distribution launcher to charge it and call the main, recording the actual command.
+Requires the compatible Gosu compiler and runtime. Hello.gs is a Gosu class; use the distribution launcher to load it and call the main, recording the actual command.
 
-Command/procedure from the directory of the example, unless explicit indications:
+Command/procedure from the directory of the example, unless explicitly indicated otherwise:
 
 ```text
 Gosu toolchain: add the class directory to the classpath and invoke Hello.main(new String[0]) from the distribution's launcher/host
 ```
 
-Expected result: Accepted class; main invocation emits Hello, World!.
+Expected result: Class accepted; invoking main emits Hello, World!.
 
 ## Status and evidence
 

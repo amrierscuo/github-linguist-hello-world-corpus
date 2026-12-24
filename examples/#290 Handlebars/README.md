@@ -1,12 +1,12 @@
 # #290 Handlebars
 
-Voice and canonical order of the `reference/languages.yml` of the corpus.Sources and fixtures are original.
+Entry and canonical order of the corpus's `reference/languages.yml`. Sources and fixtures are original.
 
 ## Goal
 
-Fill in and make a Handlebars template with audience=World.
+Compile and render a Handlebars template with audience=World.
 
-The original Handlebars compiler interprets {{audience}} in strict mode. The fixture provides the context and controls the product markup; the dependencies are isolated in work and the log keeps posters and lockfile NPM.
+The original Handlebars compiler interprets {{audience}} in strict mode. The fixture provides the context and checks the produced markup; the dependencies are isolated in work and the log keeps the NPM manifest and lockfile.
 
 ## Toolchain and reproduction
 

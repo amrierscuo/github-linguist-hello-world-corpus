@@ -25,10 +25,10 @@ Hello, World!
 
 syntax and behavior verified.
 
-Doctree and writer HTML5 are those of original Docutils; they compare the text of the paragraph and strong greeting.
+The Doctree and HTML5 writer are those of the original Docutils; the paragraph text and the strong greeting are compared.
 
 Real check 2026-10-08T13:48:50.865932+00:00: [log](verification/result.json).
-The log includes SHA-256 of sources/checker, versions, commands, exit codes, stdout/stderr and verification field.
+The log includes SHA-256 of sources/checker, versions, commands, exit codes, stdout/stderr and the scope of the check.
 
 ## Primary sources
 

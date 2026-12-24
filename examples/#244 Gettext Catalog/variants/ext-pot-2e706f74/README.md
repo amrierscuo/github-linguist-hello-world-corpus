@@ -4,23 +4,23 @@
 
 **Syntax and behavior verified** for `.pot`. GNU gettext accepted and compiled the exact POT template; msgattrib returned its untranslated Hello, World! entry. GNUTranslations loaded the compiled catalog and preserved untranslated and unknown keys. This checks template behavior, not a supplied translation. [Recorded evidence](../../verification/native_20261105_batch_2e706f74.json).
 
-Role: Template gettext POT: msgid contains the source text and msgstr is empty, distinct from the translated PO catalog.
+Role: gettext POT template: msgid contains the source text and msgstr is empty, distinct from the translated PO catalog.
 
 Version type: **adapted**. Starting model: examples/#244 Gettext Catalog/hello.po; adapted/original content for this suffix.
 
-Original variable adapted to the role of the suffix; the existing main files are not modified. No verification is inherited from the model.
+Original variant adapted to the role of the suffix; the existing main files are not modified. No verification is inherited from the model.
 
 ## Verification command or procedure
 
-From the directory of the variant, except for explicit references to the model. `<output>`
-indicates an external temporary directory; dependencies and compiled products do not
+From the variant directory, except for explicit references to the model. `<output>`
+indicates an external temporary directory; dependencies and compiled products are not
 part of the deliverable.
 
 ```text
 msgfmt --check --check-format hello.pot -o <output>/template.mo; gettext reader: check the msgid Hello, World! and the still empty translation.
 ```
 
-Expected result: valid template catalog; msgid Hello, World! not translated.
+Expected result: Valid template catalog; msgid Hello, World! not translated.
 
 ## Earlier status and evidence
 Artifact: **created**.

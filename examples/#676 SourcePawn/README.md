@@ -15,11 +15,11 @@ Run `spcomp64 -i <SourceMod include> hello.sp -ohello.smx; python runtime-check.
 <details>
 <summary>Earlier instructions and evidence</summary>
 
-Fill out a SourcePawn plugin that prints greeting to its upload.
+Compile a SourcePawn plugin that prints the greeting when it is loaded.
 
 Canonical type `programming`, language_id `354`.
 
-Provided Toolchain: SourceMod spcomp and a Source engine test server.
+Expected toolchain: SourceMod spcomp and a Source engine test server.
 
 From the example directory:
 
@@ -27,11 +27,11 @@ From the example directory:
 spcomp hello.sp -o build/hello.smx
 ```
 
-Expected result: compiled plugin and server console contains Hello, World!.
+Expected result: plugin compiled and server console contains Hello, World!.
 
-The compiler tries the plugin; the callback requires the game server for the behavior.
+The compiler tests the plugin; the callback requires the game server for the behavior.
 
-Initial state: created; syntax and behavioral verification pending. Toolchain not yet performed: syntax and behavior remain pending.
+Initial state: created; syntax and behavioral verification pending. Toolchain not yet run: syntax and behavior remain pending.
 
 Sources:
 

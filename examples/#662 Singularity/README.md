@@ -24,11 +24,11 @@ apptainer build hello.sif Singularity
 apptainer run hello.sif
 ```
 
-Expected result: Hello, World! and newline printing container runtime.
+Expected result: runtime container prints Hello, World! and a newline.
 
-The construction requires the basic image and a container runtime; the file is not counted as a pure shell script.
+The build requires the base image and a container runtime; the file is not counted as a pure shell script.
 
-Initial state: created; syntax and behavioral verification pending. Toolchain not yet performed: syntax and behavior remain pending.
+Initial state: created; syntax and behavioral verification pending. Toolchain not yet run: syntax and behavior remain pending.
 
 Sources:
 

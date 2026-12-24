@@ -2,7 +2,7 @@
 
 ## Verified on November 18, 2026
 
-The official Zephir generator compiled the unchanged class, and the compiled PHP extension called the original method and printed the greeting.
+Compile a Zephir class and call greet from the PHP extension.
 
 Run `php zephir.phar generate; phpize; ./configure; make; php -n -d extension=modules/corpus.so -r 'Corpus\Hello::greet();'`.
 
@@ -11,7 +11,7 @@ Run `php zephir.phar generate; phpize; ./configure; make; php -n -d extension=mo
 <details>
 <summary>Earlier instructions and evidence</summary>
 
-Fill in a Zephir class and call us greet from the PHP extension.
+Compile a Zephir class and call greet from the PHP extension.
 
 ## Toolchain
 
@@ -19,7 +19,7 @@ Zephir compiler; PHP development toolchain
 
 ## Procedure
 
-In the project Zephir corpus fill out Hello.zep; load the extension and invoke Corpus\Hello::greet().
+In the Zephir corpus project compile Hello.zep; load the extension and invoke Corpus\Hello::greet().
 
 ## Expected result
 
@@ -27,7 +27,7 @@ Hello, World!
 
 ## Status
 
-Syntax and behavioral verification pending.
+Syntax and behavior verification pending.
 
 
 

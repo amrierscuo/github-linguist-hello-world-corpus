@@ -2,15 +2,15 @@
 
 Canonical entry `Fantom`, type `programming`, language_id `110`.
 
-Fill out the script Fantom Hello and concatenate greeting in the main method.
+Compile the Fantom Hello script and concatenate the greeting in the main method.
 
 ## Toolchain and reproduction
 
 Official Fantom JVM distribution, 1.0.83. Test environment: **Windows x64**.
 
-Portable distribution Fantom 1.0.83 with JVM. The test directly uses java -Dfan.home =<fantom> -cp <fantom>/ lib/java/sys.jar fanx.tools.Fan hello.fan. The log retains the actual command and the JARhash.
+Portable Fantom 1.0.83 distribution with JVM. The test directly uses java -Dfan.home =<fantom> -cp <fantom>/ lib/java/sys.jar fanx.tools.Fan hello.fan. The log retains the actual command and the JAR hash.
 
-Command/procedure from the directory of the example, unless explicit indications:
+Command/procedure from the directory of the example, unless explicitly indicated otherwise:
 
 ```text
 fan hello.fan
@@ -22,7 +22,7 @@ Exit 0; stdout exactly Hello, World! followed by newline.
 
 Artifact **created**; syntax **verified**; behavior **verified**.
 
-The -version Fantom command returns 3 code in the distribution used, while reporting the full version; the output ends 0 and produces the exact greeting.
+The Fantom -version command returns code 3 in the distribution used, while still reporting the full version; execution exits 0 and produces the exact greeting.
 
 Remaining requirements:
 

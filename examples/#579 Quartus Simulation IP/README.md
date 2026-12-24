@@ -15,11 +15,11 @@ Run `tclsh load_sip.tcl; iverilog -o hello.vvp <SIP-assigned input>; vvp hello.v
 <details>
 <summary>Earlier instructions and evidence</summary>
 
-Referee a simulation testbench in a SIP Quartus file.
+Reference a simulation testbench in a Quartus SIP file.
 
 ## Toolchain
 
-Quartus Prime project Tcl; simulator Verilog
+Quartus Prime project Tcl; Verilog simulator
 
 ## Procedure
 
@@ -31,7 +31,7 @@ Hello, World!
 
 ## Status
 
-Syntax and behavioral verification pending.
+Syntax and behavior verification pending.
 
 MISC_FILE/file join/quartus(sip_path) follow the canonical sample format; the original testbench is the consumer of the reference.
 

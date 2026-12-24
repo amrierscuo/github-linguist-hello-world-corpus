@@ -2,7 +2,7 @@
 
 Canonical entry `Wolfram Language`, type `programming`, language_id `224`.
 
-Original Wolfram Language Expressions that assign the recipient, make up the string with StringJoin and print it with Print.
+Original Wolfram Language expressions that assign the recipient, compose the string with StringJoin and print it with Print.
 
 ## Verified on December 19, 2026 with Wolfram Language 15.0.1 (Wolfram Cloud)
 
@@ -16,13 +16,13 @@ Mathics3 (compatible Wolfram Language evaluator) — Mathics3 10.0.1; Running on
 
 Python 3.13.9 and Mathics3 10.0.1, Mathics3-Scanner 10.0.1, SymPy 1.14.0; install Mathics3 dependencies in an isolated environment. The driver initializes the builtin and the original engine session.
 
-Command/procedure from the directory of the example, unless explicit indications:
+Command/procedure from the directory of the example, unless explicitly indicated otherwise:
 
 ```text
 python verify.py
 ```
 
-Expected result: Hello, World! from the output Print and PASS.
+Expected result: Print writes Hello, World!.
 
 ## Status and evidence
 

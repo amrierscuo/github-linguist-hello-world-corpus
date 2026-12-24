@@ -15,9 +15,9 @@ Canonical entry and order from reference/languages.yml. The source and fixtures 
 
 ## Goal
 
-Fill out xC for a XMOS target and print Hello, World!.
+Compile xC for an XMOS target and print Hello, World!.
 
-Original xC source with entry point and IO stdio. It is necessary a toolchain/target XMOS; filling as C with GCC would not verify xC.
+Original xC source with an entry point and stdio IO. An XMOS toolchain/target is necessary; compiling it as C with GCC would not verify xC.
 
 ## Toolchain and reproduction
 
@@ -31,13 +31,13 @@ xcc -target=<XMOS-test-target> hello.xc -o hello.xe; xsim hello.xe
 
 ## Expected result and status
 
-Hello, World! in simulatore/target. terminal
+Hello, World! in the simulator/target terminal.
 
 Artifact created: yes. syntax verified: no. behavior verified: no.
 
-Documented source; no original parser/compiler/runtime performed for this item.
+Documented source; no original parser/compiler/runtime was run for this item.
 
-Commitments: XTC/xcc and target/simulator XMOS not available; verification pending.
+Blockers: XTC/xcc and XMOS target/simulator not available; verification pending.
 
 ## Primary sources
 

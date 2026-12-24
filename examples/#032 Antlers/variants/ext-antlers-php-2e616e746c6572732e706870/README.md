@@ -1,15 +1,15 @@
 # 0032 Antlers: variant `.antlers.php`
 
-Role: View Antlers with PHP content, requires PHP parsing explicitly enabled in Statamic.
+Role: Antlers view with PHP content, requires PHP parsing explicitly enabled in Statamic.
 
 Type: **adapted**. Starting model: examples/#032 Antlers/hello.antlers.html; adapted/original content for this suffix.
 
-Original variable adapted to the role of the suffix; the existing main files are not modified. No verification is inherited from the model.
+Original variant adapted to the role of the suffix; the existing main files are not modified. No verification is inherited from the model.
 
 ## Verification command or procedure
 
-From the directory of the variant, except for explicit references to the model. `<output>`
-indicates an external temporary directory; dependencies and compiled products do not
+From the variant directory, except for explicit references to the model. `<output>`
+indicates an external temporary directory; dependencies and compiled products are not
 part of the deliverable.
 
 ```text

@@ -13,7 +13,7 @@ Run `node render.cjs hello.gjs`.
 <details>
 <summary>Earlier instructions and evidence</summary>
 
-Define a template-only component Glimmer JS with Hello, World! title.
+Define a template-only Glimmer JS component with Hello, World! title.
 
 ## Toolchain
 
@@ -21,7 +21,7 @@ Node.js v22.20.0; content-tag 4.2.1, @glimmer/syntax 0.95.0, @babel/core 8.0.7, 
 
 ## Commands and procedure
 
-npm install; node check.cjs; integrate hello.gjs as a component in a compatible Ember app and make it
+npm install; node check.cjs; integrate hello.gjs as a component in a compatible Ember app and render it
 
 ## Expected result
 
@@ -31,7 +31,7 @@ The parser accepts template-tag and the generated JavaScript; the Ember runtime 
 
 syntax verified; behavioral verification pending.
 
-content-tag uses the Rust/SWC preprocessor in WASM; Glimmer analyzes the template and Babel the host code generated. The title in the AST template is verified. This compilation/parsing test does not attest to the rendering of the Ember component, which remains pending.
+content-tag uses the Rust/SWC preprocessor in WASM; Glimmer analyzes the template and Babel the generated host code. The title in the template AST is verified. This compilation/parsing test does not attest to the rendering of the Ember component, which remains pending.
 
 Actual verification of 2026-10-08T12:17:25.190660+00:00 on Windows x64: [log](verification/result.json).
 The log keeps the SHA-256 of sources and checker, the actual versions and commands, exit codes, stdout/stderr and test limits.

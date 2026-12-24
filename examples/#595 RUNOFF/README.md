@@ -11,11 +11,11 @@ Run `rnotroff -n < hello.rno > hello.troff && groff -Tascii hello.troff`.
 <details>
 <summary>Earlier instructions and evidence</summary>
 
-Format a RUNOFF document containing greeting.
+Format a RUNOFF document containing the greeting.
 
 Canonical type `markup`, language_id `315`.
 
-Provided Toolchain: Digital Standard Runoff or compatible implementation.
+Expected toolchain: Digital Standard Runoff or compatible implementation.
 
 From the example directory:
 
@@ -25,7 +25,7 @@ RUNOFF hello.rno
 
 Expected result: formatted document with Hello, World!.
 
-A Markdown renderr does not verify the RUNOFF commands.
+A Markdown renderer does not verify the RUNOFF commands.
 
 Initial status: created; syntax and semantics pending. Historical RUNOFF runtime not available.
 

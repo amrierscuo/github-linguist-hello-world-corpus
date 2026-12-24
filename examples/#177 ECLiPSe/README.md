@@ -1,6 +1,6 @@
 # #177 ECLiPSe
 
-Load a main preacher in ECLiPSe Prolog and printf of greeting.
+Load a main predicate in ECLiPSe Prolog and run printf of the greeting.
 
 ## Toolchain
 
@@ -12,7 +12,7 @@ eclipse -e "get_flag(version, V), writeln(V)"; eclipse -b hello.ecl -e main
 
 ## Expected result
 
-Upload exit 0; main writes Hello, World! more newline, exit 0.
+Load exit 0; main writes Hello, World! plus newline, exit 0.
 
 ## Status
 
@@ -21,7 +21,7 @@ syntax and behavior verified.
 Official native ECLiPSe CLP runtime. The portable distribution uses ECLIPSEDIR to find its own kernel and libraries. %n is the format control for the newline; no dependency on HPCC.
 
 Actual verification of 2026-10-08T12:01:23.327370+00:00 on WSL Ubuntu 24.04.3 x86_64: [log](verification/result.json).
-Hash of sources/checker, real versions and commands, output codes, stdout/stderr and test limits are in the log.
+Hashes of sources/checker, actual versions and commands, exit codes, stdout/stderr and test limits are in the log.
 
 ## Primary sources and format reference
 

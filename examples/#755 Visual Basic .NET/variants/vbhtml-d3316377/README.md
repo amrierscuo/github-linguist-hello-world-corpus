@@ -2,17 +2,17 @@
 
 View Razor VB.NET for ASP.NET Web Pages/MVC historical; distinct from the CLR program.
 
-Provenience: original example written for the role of this suffix.
+Origin: original example written for the role of this suffix.
 
 Main artifact: `hello.vbhtml`.
 
-Control provided, from the folder of the variant:
+Planned check, from the variant folder:
 
 ```text
 ASP.NET Razor VB host: render hello.vbhtml in isolated local application
 ```
 
-Expected result: HTML <p> Hello, World! </p>
+Expected result: HTML <p>Hello, World!</p>
 
 Status: created; syntax and behavior not verified.
 

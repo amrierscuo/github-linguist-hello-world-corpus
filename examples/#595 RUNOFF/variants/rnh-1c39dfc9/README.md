@@ -6,13 +6,13 @@ Origin: copy of the original `examples/#595 RUNOFF/hello.rno` file.
 
 Main artifact: `hello.rnh`.
 
-Control provided, from the folder of the variant:
+Planned check, from the variant folder:
 
 ```text
 RUNOFF hello.rnh
 ```
 
-Expected result: formatted document with Hello, World!..
+Expected result: formatted document with Hello, World!.
 
 Status: created; syntax and behavior not verified.
 

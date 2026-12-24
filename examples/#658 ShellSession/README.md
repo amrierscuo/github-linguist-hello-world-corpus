@@ -1,6 +1,6 @@
 # #658 ShellSession
 
-Record an authentic transcript of greeting shell session.
+Record an authentic shell session transcript of the greeting.
 
 ## Toolchain
 
@@ -21,7 +21,7 @@ syntax and behavior verified.
 The transcript contains the conventional prompts and the actual output of the equivalent script; the prompts are not interpreted as commands.
 
 Real check 2026-10-08T13:23:04.712051+00:00: [log](verification/result.json).
-The log includes SHA-256 of sources/checker, versions, commands, exit codes, stdout/stderr and verification field.
+The log includes SHA-256 of sources/checker, versions, commands, exit codes, stdout/stderr and the scope of the check.
 
 ## Primary sources
 

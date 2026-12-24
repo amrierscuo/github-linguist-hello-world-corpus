@@ -27,11 +27,11 @@ Run `Compile hello.lsl with Lummao, execute its state machine and capture llOwne
 <details>
 <summary>Earlier instructions and evidence</summary>
 
-Voice and canonical order of the `reference/languages.yml` of the corpus.Sources and fixtures are original.
+Entry and canonical order of the corpus's `reference/languages.yml`. Sources and fixtures are original.
 
 ## Goal
 
-On receiving state_entry, communicate Hello, World! to the owner via LSL.
+On receiving state_entry, say Hello, World! to the owner via LSL.
 
 The default state contains a state_entry event and calls llOwnerSay; the greeting is executable code for the LSL runtime.
 
@@ -47,13 +47,13 @@ Load hello.lsl as the script of an object and trigger state_entry.
 
 ## Expected result and status
 
-Owner's chat contains Hello, World!.
+The owner's chat contains Hello, World!.
 
 Artifact created: yes. syntax verified: no. behavior verified: no.
 
-Documented source; no native parser/compiler/runtime performed for this item.
+Documented source; no native parser/compiler/runtime was run for this item.
 
-Commitments: Runtime LSL unavailable; no access to the online platform.
+Blockers: LSL runtime unavailable; no access to the online platform.
 
 ## Primary sources
 

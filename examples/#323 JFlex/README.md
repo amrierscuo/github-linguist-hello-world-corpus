@@ -14,7 +14,7 @@ javac -d build build/GreetingLexer.java
 java -cp build GreetingLexer input.txt
 ```
 
-Expected result: 0 output; stdout Hello, World! followed by newline.
+Expected result: exit 0; stdout Hello, World! followed by a newline.
 
 The word World is the input of the generated lexer: the output comes from the action of the rule, not from an ad hoc test parser.
 
@@ -24,7 +24,7 @@ Sources:
 
 - [JFlex — original manual](https://jflex.de/manual.html)
 
-Classpath required: `jflex-1.9.1.jar`, `java-cup-runtime-11b-20160615-3.jar`. The original JAR are available from [Maven Central](https://repo.maven.apache.org/maven2/). Set the command classpath variable; `;` separator on Windows, `:` on Unix.
+Classpath required: `jflex-1.9.1.jar`, `java-cup-runtime-11b-20160615-3.jar`. The original JARs are available from [Maven Central](https://repo.maven.apache.org/maven2/). Set the command classpath variable; `;` separator on Windows, `:` on Unix.
 
 ## Extension coverage
 

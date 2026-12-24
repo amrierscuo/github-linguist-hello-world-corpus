@@ -1,6 +1,6 @@
 # #329 Jac
 
-Perform an entry block Jac printing Hello, World!.
+Run a Jac entry block that prints Hello, World!.
 
 Canonical type `programming`, language_id `235277043`.
 
@@ -12,9 +12,9 @@ From the example directory:
 jac run hello.jac
 ```
 
-Expected result: stdout Hello, World! and LF, 0. output
+Expected result: stdout Hello, World! and LF, exit 0.
 
-The program does not use walkers, services, models or external API: it requires only the Jac runtime.
+The program does not use walkers, services, models or external APIs: it requires only the Jac runtime.
 
 Recorded status: syntax verified; behavior verified. Toolchain: Python 3.13.9 + jaclang 0.16.7. [Log](verification/result.json).
 

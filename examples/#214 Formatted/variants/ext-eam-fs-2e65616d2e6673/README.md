@@ -1,22 +1,22 @@
 # 0214 Formatted: variant `.eam.fs`
 
-Role: Native dataset EAM /Finnis–Sinclair to a species: embedding array of 13 values encoding greeting; didactic numerical fixtures not calibrated, distinct from the fixed-width .for. record
+Role: Native single-species EAM/Finnis–Sinclair dataset: embedding array of 13 values that encodes the greeting; uncalibrated didactic numeric fixture, distinct from the fixed-width .for record.
 
 Type: **adapted**. Starting model: examples/#214 Formatted/hello.for; adapted/original content for this suffix.
 
-Original variable adapted to the role of the suffix; the existing main files are not modified. No verification is inherited from the model.
+Original variant adapted to the role of the suffix; the existing main files are not modified. No verification is inherited from the model.
 
 ## Verification command or procedure
 
-From the directory of the variant, except for explicit references to the model. `<output>`
-indicates an external temporary directory; dependencies and compiled products do not
+From the variant directory, except for explicit references to the model. `<output>`
+indicates an external temporary directory; dependencies and compiled products are not
 part of the deliverable.
 
 ```text
 original EAM/FS reader (LAMMPS pair_style eam/fs or ASE EAM): load hello.eam.fs and check the 13 embedding tabulations against the code points of the greeting.
 ```
 
-Expected result: Reader accepts header, array F(rho), rho(r) and r*phi(r); 13 samples F encode Hello, World!.
+Expected result: Reader accepts header, arrays F(rho), rho(r) and r*phi(r); the 13 F samples encode Hello, World!.
 
 ## Status
 

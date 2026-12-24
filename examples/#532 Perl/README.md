@@ -2,7 +2,7 @@
 
 Canonical entry `Perl`, type `programming`, language_id `282`.
 
-Run a Perl program with World parameter interpolation.
+Execute a Perl program with interpolation of the World parameter.
 
 ## Toolchain and reproduction
 
@@ -10,13 +10,13 @@ Authentic Perl interpreter, This is perl 5, version 38, subversion 2 ( v5.38.2 )
 
 Genuine perl available in Ubuntu WSL, version in the log.
 
-Command/procedure from the directory of the example, unless explicit indications:
+Command/procedure from the directory of the example, unless explicitly indicated otherwise:
 
 ```text
 perl -c hello.pl; perl hello.pl
 ```
 
-Expected result: The conformed result contains Hello, World!, according to the framework described.
+Expected result: The conforming result contains Hello, World!, according to the described scope.
 
 ## Status and evidence
 

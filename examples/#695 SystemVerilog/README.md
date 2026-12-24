@@ -2,7 +2,7 @@
 
 Canonical entry `SystemVerilog`, type `programming`, language_id `363`.
 
-Fill and simulate a SystemVerilog2012 testbench that prints greetings.
+Compile and simulate a SystemVerilog2012 testbench that prints the greeting.
 
 ## Toolchain and reproduction
 
@@ -10,13 +10,13 @@ Authentic Icarus SystemVerilog compiler and vvp simulator, Icarus 12.0-2build2. 
 
 Icarus Verilog12.0 authentic, frontend selected with -g2012; relocated tool uses -B for native components.
 
-Command/procedure from the directory of the example, unless explicit indications:
+Command/procedure from the directory of the example, unless explicitly indicated otherwise:
 
 ```text
 iverilog -g2012 -o build/hello.vvp hello.sv; vvp build/hello.vvp
 ```
 
-Expected result: Hello, World! in the conformed result, according to the framework described.
+Expected result: Hello, World! in the conforming result, according to the described scope.
 
 ## Status and evidence
 

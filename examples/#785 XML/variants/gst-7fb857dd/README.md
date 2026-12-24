@@ -2,17 +2,17 @@
 
 Fixture BattleScribe game-system XML original; unverified schema and upload editor.
 
-Provenience: original example written for the role of this suffix.
+Origin: original example written for the role of this suffix.
 
 Main artifact: `hello.gst`.
 
-Control provided, from the folder of the variant:
+Planned check, from the variant folder:
 
 ```text
 XML parser; BattleScribe schema/import pending
 ```
 
-Expected result: well-formed XML that preserves the greeting; application schema and import have not been verified.
+Expected result: well-formed XML that preserves the greeting; schema/application import not verified
 
 Status: created; syntax and behavior not verified.
 

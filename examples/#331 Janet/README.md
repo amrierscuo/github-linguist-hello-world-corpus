@@ -4,7 +4,7 @@ Print Hello, World! using Janet.
 
 Canonical type `programming`, language_id `1028705371`.
 
-Suggested toolchain: Janet CLI original.
+Suggested toolchain: original Janet CLI.
 
 From the example directory:
 
@@ -12,7 +12,7 @@ From the example directory:
 janet hello.janet
 ```
 
-Expected result: stdout Hello, World! and LF, 0. output
+Expected result: stdout Hello, World! and LF, exit 0.
 
 Program without external dependencies.
 

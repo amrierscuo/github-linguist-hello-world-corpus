@@ -1,6 +1,6 @@
 # #674 Solidity
 
-Fill out a Solidity contract with pure function that returns greeting.
+Compile a Solidity contract with a pure function that returns the greeting.
 
 Canonical type `programming`, language_id `237469032`.
 

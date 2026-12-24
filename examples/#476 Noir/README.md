@@ -15,7 +15,7 @@ Canonical entry and order from reference/languages.yml. The source and fixtures 
 
 ## Goal
 
-Fill Noir and return the public array ASCII which represents Hello, World!.
+Compile Noir and return the public ASCII array which represents Hello, World!.
 
 main returns13u8 as the public output of the circuit; Nargo.toml describes the local package. Greeting is a typed datum of the circuit, not a comment or print foreign to the language.
 
@@ -39,9 +39,9 @@ Public array72,101,108,108,111,44,32,87,111,114,108,100,33.
 
 Artifact created: yes. syntax verified: no. behavior verified: no.
 
-Documented source; no original parser/compiler/runtime performed for this item.
+Documented source; no original parser/compiler/runtime was run for this item.
 
-Commitments: Compiler/runtime nargo not prepared.
+Blockers: nargo compiler/runtime not set up.
 
 ## Primary sources
 

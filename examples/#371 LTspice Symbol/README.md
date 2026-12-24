@@ -15,13 +15,13 @@ Run `python check.py (spicelib AsyReader)`.
 <details>
 <summary>Earlier instructions and evidence</summary>
 
-Voice and canonical order of the `reference/languages.yml` of the corpus.Sources and fixtures are original.
+Entry and canonical order of the corpus's `reference/languages.yml`. Sources and fixtures are original.
 
 ## Goal
 
 Open an original LTspice symbol and display the Hello, World! value.
 
-The artifact is a graphic symbol .asy with window3 for Value. Greeting is a label: this fixture does not define an electric model and is not simulated.
+The artifact is a .asy graphic symbol with window3 for Value. The greeting is a label: this fixture does not define an electrical model and is not simulated.
 
 ## Toolchain and reproduction
 
@@ -39,7 +39,7 @@ Rectangle, two pins and visible Value attribute: Hello, World!.
 
 Artifact created: yes. syntax verified: no. behavior verified: no.
 
-Documented source; no native parser/compiler/runtime performed for this item.
+Documented source; no native parser/compiler/runtime was run for this item.
 
 Blockers: LTspice not set up; native parsing and display pending.
 

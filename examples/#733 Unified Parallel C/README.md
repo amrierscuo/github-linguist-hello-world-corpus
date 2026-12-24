@@ -11,7 +11,7 @@ Run `upcc -network=smp -T 2 -o hello hello.upc; upcrun -n 2 ./hello`.
 <details>
 <summary>Earlier instructions and evidence</summary>
 
-Fill Unified Parallel C and print from one thread.
+Compile Unified Parallel C and print from one thread.
 
 ## Toolchain
 
@@ -27,7 +27,7 @@ Hello, World!
 
 ## Status
 
-Syntax and behavioral verification pending.
+Syntax and behavior verification pending.
 
 
 

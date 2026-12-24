@@ -4,9 +4,9 @@ Canonical entry and order from reference/languages.yml. The source and fixtures 
 
 ## Goal
 
-Analyze an original TSP problem and read the Hello, World! metadata.
+Parse an original TSP problem and read the metadata Hello, World!.
 
-Three cities, distances EUC_2D and COMMENT containing greeting. The driver uses the authentic parser, controls the knots and a distance, then reads COMMENT; does not solve a TSP.
+Three cities, EUC_2D distances and COMMENT containing the greeting. The driver uses the authentic parser, checks the nodes and one distance, then reads COMMENT; it does not solve a TSP.
 
 ## Toolchain and reproduction
 

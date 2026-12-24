@@ -1,24 +1,24 @@
 # 0359: KiCad Schematic: `.kicad_sym`
 
-Role: Bookcase KiCad symbols with Value property of greeting, distinct from schematic.
+Role: KiCad symbol library with the greeting's Value property, distinct from a schematic.
 
-Origin: Original source written for the specific role of the variant, using the mentioned documentation.
+Origin: Original source written for the specific role of the variant, using the cited documentation.
 
 Required toolchain: Required genuine toolchain not available/configured, unavailable / not verified. The exact toolchain version for this variant was not verified in this batch.
 
-Proposed verification procedure, not performed, by the directory of the variant:
+Proposed verification procedure, not performed, from the variant directory:
 
 ```text
 KiCad Symbol Editor: open/import hello.kicad_sym
 ```
 
-Expected result: Greeting Symbol with Value Hello, World!
+Expected result: Greeting symbol with Value Hello, World!
 
 Individual status: artifact created `true`, syntax verified `false`, behavior verified `false`. Greeting data or configuration alone does not establish execution.
 
 Blockers:
 
-- The variant has not been subject to a new test of the original parser/compiler/runtime; the verifications of the main source are not inherited.
+- The variant has not been tested again with the original parser/compiler/runtime; the verifications of the main source are not inherited.
 
 SHA-256 of variant files:
 

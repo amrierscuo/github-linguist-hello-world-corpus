@@ -2,17 +2,17 @@
 
 Turing compilation unit with a module and an exported function.
 
-Provenience: original example written for the role of this suffix.
+Origin: original example written for the role of this suffix.
 
 Main artifact: `hello.tu`.
 
-Control provided, from the folder of the variant:
+Planned check, from the variant folder:
 
 ```text
 OpenTuring: import Greeting unit from caller; put Greeting.message
 ```
 
-Expected result: Hello, World!.
+Expected result: Hello, World!
 
 Status: created; syntax and behavior not verified.
 

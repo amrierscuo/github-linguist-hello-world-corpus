@@ -2,7 +2,7 @@
 
 Canonical entry `Mustache`, type `markup`, language_id `638334590`.
 
-Render a parametric Mustache template and check the HTML scaling.
+Render a parametric Mustache template and check the HTML escaping.
 
 ## Toolchain and reproduction
 
@@ -10,19 +10,19 @@ Existing Pystache Mustache compiler/renderer, 0.6.8. Test environment: **Windows
 
 Python and Pystache 0.6.8; isolated installation under work.
 
-Command/procedure from the directory of the example, unless explicit indications:
+Command/procedure from the directory of the example, unless explicitly indicated otherwise:
 
 ```text
 python verify.py hello.mustache
 ```
 
-Expected result: Hello, World! and PASS of engine controls.
+Expected result: Hello, World! and PASS of the engine checks.
 
 ## Status and evidence
 
 Artifact **created**; syntax **verified**; behavior **verified**.
 
-The real maker produces the greeting and the variant <Reader> is evacuated as expected; missing_tags strict.
+The real renderer produces the greeting and the <Reader> variant is escaped as expected; missing_tags strict.
 
 Remaining requirements:
 

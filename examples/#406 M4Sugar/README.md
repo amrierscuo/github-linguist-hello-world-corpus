@@ -1,6 +1,6 @@
 # #406 M4Sugar
 
-Use M4Sugar with quad odds, initialization and diversions to expand greeting.
+Use M4Sugar with square quotes, initialization and diversions to expand greeting.
 
 Canonical type `programming`, language_id `216`.
 
@@ -12,9 +12,9 @@ From the example directory:
 autom4te --language=M4sugar --no-cache hello.m4
 ```
 
-Expected result: Hello, World! greeting in output; only spaces/end external line is allowed.
+Expected result: greeting Hello, World! in the output; only external spaces/line endings are allowed.
 
-M4 simple does not automatically charge M4Sugar: the command uses autom4te and the appropriate language.
+Plain M4 does not automatically load M4Sugar: the command uses autom4te and the appropriate language.
 
 Recorded status: syntax verified; behavior verified. Toolchain: GNU Autoconf autom4te + M4Sugar (local extracted packages). [Log](verification/result.json).
 

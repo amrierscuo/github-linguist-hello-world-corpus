@@ -15,7 +15,7 @@ Run `cscript.exe //B //Nologo program.vbs`.
 <details>
 <summary>Earlier instructions and evidence</summary>
 
-Run a macro VBA and write greetings in the Immediate Window.
+Run a VBA macro and write the greeting to the Immediate Window.
 
 Canonical type `programming`, language_id `399230729`.
 
@@ -31,7 +31,7 @@ Expected result: Hello, World! in the immediate window.
 
 Requires a VBA host; the code does not automate user documents.
 
-Initial state: created; syntax and semantics pending. Test VBA host not set up.
+Initial state: created; syntax and semantics pending. VBA test host not set up.
 
 Sources:
 

@@ -4,9 +4,9 @@ Canonical entry and order from reference/languages.yml. The source and fixtures 
 
 ## Goal
 
-Fill in SCSS and get a CSS content value equal to Hello, World!.
+Compile SCSS and obtain a CSS content value equal to Hello, World!.
 
-The Sass compiler evaluates interpolation in the string; the test involves the CSS generated and not a browser.
+The Sass compiler evaluates the interpolation in the string; the test concerns the generated CSS and not a browser.
 
 ## Toolchain and reproduction
 

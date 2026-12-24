@@ -15,13 +15,13 @@ Run `4glpc hello.4gl -o hello; ./hello`.
 <details>
 <summary>Earlier instructions and evidence</summary>
 
-Voice and canonical order of the `reference/languages.yml` of the corpus.Sources and fixtures are original.
+Entry and canonical order of the corpus's `reference/languages.yml`. Sources and fixtures are original.
 
 ## Goal
 
-Run the MAIN Genero 4GL block and display Hello, World!.
+Run the Genero 4GL MAIN block and display Hello, World!.
 
-MAIN defines the program, DISPLAY issues string concatenation by |||. The toolchain must interpret Genero 4GL; a parser SQL does not verify the program block.
+MAIN defines the program, DISPLAY outputs the string concatenation with |||. The toolchain must interpret Genero 4GL; an SQL parser does not verify the program block.
 
 ## Toolchain and reproduction
 
@@ -43,7 +43,7 @@ DISPLAY produces Hello, World! in the terminal.
 
 Artifact created: yes. syntax verified: no. behavior verified: no.
 
-Documented source; no native parser/compiler/runtime performed for this item.
+Documented source; no native parser/compiler/runtime was run for this item.
 
 Blockers: Proprietary Genero BDL compiler/runtime not set up; syntax and execution pending.
 

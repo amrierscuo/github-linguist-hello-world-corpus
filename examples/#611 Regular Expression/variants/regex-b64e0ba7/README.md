@@ -10,13 +10,13 @@ Origin: copy of the original `examples/#611 Regular Expression/hello.regexp` fil
 
 Main artifact: `hello.regex`.
 
-Control provided, from the folder of the variant:
+Planned check, from the variant folder:
 
 ```text
 python -c "import re,pathlib; r=re.compile(pathlib.Path('hello.regex').read_text().strip()); assert r.fullmatch('Hello, World!')"
 ```
 
-Expected result: Hello, World! in output or compliant data, according to the scope described..
+Expected result: Hello, World! in the output or in the conforming data, according to the described scope.
 
 Status: created; syntax and behavior not verified.
 

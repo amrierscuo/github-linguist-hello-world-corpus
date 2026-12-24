@@ -2,7 +2,7 @@
 
 Canonical entry `Gradle`, type `data`, language_id `136`.
 
-Record a Gradle task in the Groovy DSL and print its greeting during doLast.
+Register a Gradle task in the Groovy DSL and print the greeting from it during doLast.
 
 ## Toolchain and reproduction
 
@@ -10,7 +10,7 @@ Official Gradle distribution Groovy DSL, 8.14.3; JDK 21. Test environment: **Win
 
 Official Gradle 8.14.3 distribution with JDK 21. The project uses no external plugins or repositories. Run in a copy with an isolated GRADLE_USER_HOME.
 
-Command/procedure from the directory of the example, unless explicit indications:
+Command/procedure from the directory of the example, unless explicitly indicated otherwise:
 
 ```text
 gradle --no-daemon --offline --console=plain --max-workers=1 -q hello

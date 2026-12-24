@@ -1,6 +1,6 @@
 # #508 OpenType Feature File
 
-Fill out an OpenType Feature File statement in the name table of a font.
+Compile an OpenType Feature File declaration into the name table of a font.
 
 Canonical type `data`, language_id `374317347`.
 
@@ -12,9 +12,9 @@ From the example directory:
 python verify.py
 ```
 
-Expected result: name ID 4 built by the compiler and equal to greeting.
+Expected result: name ID 4 built by the compiler and equal to the greeting.
 
-Greeting is the full font name; the fixture does not demand a font with glifi drawn.
+The greeting is the full font name; the fixture does not claim to be a font with drawn glyphs.
 
 Recorded status: syntax verified; behavior verified. Toolchain: Python 3.13.9 + fontTools 4.66.1 feaLib. [Log](verification/result.json).
 

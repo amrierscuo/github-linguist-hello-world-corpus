@@ -8,11 +8,11 @@ Latest extension checks:
 - `.makefile`: GNU Make parsed the exact variant and executed its hello recipe, emitting exactly Hello, World! plus LF. [Evidence](verification/native_20261105_batch_2e6d616b6566696c65.json).
 - `.mk`: GNU Make parsed the exact variant and executed its hello recipe, emitting exactly Hello, World! plus LF. [Evidence](verification/native_20261105_batch_2e6d6b.json).
 
-Perform a Make recipe that prints greetings.
+Run a Make recipe that prints the greeting.
 
 Canonical type `programming`, language_id `220`.
 
-Suggested toolchain: GNU Make and shell POSIX.
+Suggested toolchain: GNU Make and a POSIX shell.
 
 From the example directory:
 

@@ -2,17 +2,17 @@
 
 Property-list XML original for .tmCommand: payload suitable for command/grammar/preference/snippet/theme; local UUID assigned by the corpus.
 
-Provenience: original example written for the role of this suffix.
+Origin: original example written for the role of this suffix.
 
 Main artifact: `hello.tmCommand`.
 
-Control provided, from the folder of the variant:
+Planned check, from the variant folder:
 
 ```text
 plistlib original XML plist parser; native TextMate/Sublime import pending
 ```
 
-Expected result: valid original dictionary; greeting payload in the specified role.
+Expected result: valid original dictionary; greeting payload in the indicated role
 
 Status: created; syntax and behavior not verified.
 

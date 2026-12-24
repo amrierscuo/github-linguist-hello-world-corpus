@@ -26,9 +26,9 @@ Concatenate FreeBASIC strings and print them with Print.
 
 Required authentic toolchain not available/configured, unavailable / not verified. Test environment: **Windows x64**.
 
-Requires FreeBASIC fbc compiler and its compatible runtime. The compiler is not present in this environment.
+Requires the FreeBASIC fbc compiler and its compatible runtime. The compiler is not present in this environment.
 
-Command/procedure from the directory of the example, unless explicit indications:
+Command/procedure from the directory of the example, unless explicitly indicated otherwise:
 
 ```text
 fbc hello.bas -x build/hello; ./build/hello
@@ -40,7 +40,7 @@ Exit 0; Hello, World! followed by newline.
 
 Artifact **created**; syntax verification **pending**; behavioral verification **pending**.
 
-Dim As String, concatenation + and End 0 are original FreeBASIC source; an execution with a different BASIC is not attested.
+Dim As String, + concatenation and End 0 are original FreeBASIC source; execution with a different BASIC is not attested.
 
 Remaining requirements:
 

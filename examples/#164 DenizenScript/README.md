@@ -23,16 +23,16 @@ Copy hello.dsc into plugins/Denizen/scripts; run /ex reload and /ex run hello_wo
 
 ## Expected result
 
-Reload without errors; hello_world task writes Hello, World! in the console.
+Reload without errors; the hello_world task writes Hello, World! in the console.
 
 ## Status
 
-Syntax and behavioral verification pending.
+Syntax and behavior verification pending.
 
-The structure is a real Denizen task; a YAML parser alone would not wait for the plugin commands.
+The structure is a real Denizen task; a YAML parser alone would not check the plugin commands.
 
 Remaining requirements:
-- Minecraft/Paper and compatible Denizen plugins not available; reloading and unrun task.
+- Minecraft/Paper and compatible Denizen plugin not available; reload and task not run.
 
 ## Primary sources and format reference
 

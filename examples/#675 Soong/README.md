@@ -27,9 +27,9 @@ From the example directory:
 m corpus_hello_world
 ```
 
-Expected result: genrule output contains Hello, World! and newline.
+Expected result: Soong builds the genrule and hello.txt contains Hello, World! and a newline.
 
-It is not JSON or a generic HCL: it requires the Blueprint/Soong. model
+It is not JSON or a generic HCL: it requires the Blueprint/Soong model.
 
 Sources:
 

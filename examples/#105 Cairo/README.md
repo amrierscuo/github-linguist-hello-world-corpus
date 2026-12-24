@@ -17,7 +17,7 @@ Current native command or procedure: `scarb build; scarb execute (use the pinned
 <details>
 <summary>Original instructions and earlier status</summary>
 
-Fill out and execute a modern Cairo program that prints Hello, World!.
+Compile and run a modern Cairo program that prints Hello, World!.
 
 Canonical type: `programming`; `language_id`: `620599567`.
 
@@ -30,11 +30,11 @@ scarb build
 scarb execute
 ```
 
-Expected result: between Scarb messages, a `Hello, World!` line and 0. output
+Expected result: among the Scarb messages, a line `Hello, World!` and exit code 0.
 
-Cairo modern and Cairo Zero are separate voices of the reference.This project uses the executable and Scarb attribute; it is not a Starknet contract.
+Modern Cairo and Cairo Zero are separate entries in the reference. This project uses the executable attribute and Scarb; it is not a Starknet contract.
 
-Initial state: artifact created, syntax and behavioral verification pending. Specific toolchain not yet performed on this example; syntax and behavior remain to be checked.
+Initial state: artifact created, syntax and behavioral verification pending. Specific toolchain not yet run on this example; syntax and behavior remain to be checked.
 
 Primary sources or original references of the project:
 

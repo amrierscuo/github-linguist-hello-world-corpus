@@ -15,13 +15,13 @@ Run `bcause -o greeting hello.b; ./greeting`.
 
 Canonical entry `B`, type `programming`, `language_id: 700792152`.
 
-Enter the ASCII characters of Hello, World! one at a time via the putchar library of the historical language B.
+Emit the ASCII characters of Hello, World! one at a time via the putchar library of the historical language B.
 
 ## Toolchain and reproduction
 
 b, unavailable / not verified. Test environment: **Windows x64**.
 
-It requires a toolchain of Ken Thompson's historic B and his putchar library. No toolchain B has been found; it is not compiled as C.
+It requires a toolchain for Ken Thompson's historical B and its putchar library. No B toolchain has been found; it is not compiled as C.
 
 Command/procedure from the example directory:
 
@@ -29,7 +29,7 @@ Command/procedure from the example directory:
 Historical B compiler: compile hello.b with the library that provides putchar; run the resulting program (specific command to be recorded when available).
 ```
 
-Expected result: successful B compilation; stdout Hello, World! followed by newline.
+Expected result: B compilation succeeded; stdout Hello, World! followed by a newline.
 
 ## Status and evidence
 

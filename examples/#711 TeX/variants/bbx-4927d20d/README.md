@@ -2,17 +2,17 @@
 
 biblatex bibliography style with the original misc driver.
 
-Provenience: original example written for the role of this suffix.
+Origin: original example written for the role of this suffix.
 
 Main artifact: `hello.bbx`.
 
-Control provided, from the folder of the variant:
+Planned check, from the variant folder:
 
 ```text
 LaTeX/biber local document using bibstyle=hello
 ```
 
-Expected result: original bibliographical item Hello, World!.
+Expected result: original bibliography entry Hello, World!
 
 Status: created; syntax and behavior not verified.
 

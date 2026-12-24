@@ -1,6 +1,6 @@
 # #249 Git Revision List
 
-Ignore with git blame a real cosmetic review that adds space in Hello, World!.
+Ignore with git blame a real cosmetic revision that adds the space in Hello, World!.
 
 ## Toolchain
 
@@ -12,7 +12,7 @@ python verify.py 249 /path/to/new-temporary-repo git
 
 ## Expected result
 
-Without ignore: line attributed to the commit formatting; with the list: attributed to the previous commit; final text Hello, World!.
+Without ignore: line attributed to the formatting commit; with the list: attributed to the previous commit; final text Hello, World!.
 
 ## Status
 

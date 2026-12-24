@@ -17,9 +17,9 @@ Canonical entry and order from reference/languages.yml. The source and fixtures 
 
 ## Goal
 
-Fill out a SELinux module that declares hello_world_t.
+Compile an SELinux module that declares hello_world_t.
 
-hello_world_t is the equivalent greeting identifier for a policy. The compiler controls form, types and rule allow; the policy is not loaded into the system.
+hello_world_t is the equivalent greeting identifier for a policy. The compiler checks the form, types and allow rule; the policy is not loaded into the system.
 
 ## Toolchain and reproduction
 
@@ -33,13 +33,13 @@ checkmodule -M -m -o corpus_greeting.mod hello.te
 
 ## Expected result and status
 
-Filling the form ends with exit0.
+Compiling the module ends with exit0.
 
 Artifact created: yes. syntax verified: yes. behavior verified: no.
 
 The verification/toolchain.json log records SHA-256 of the sources, provenance and versions, actual commands, exit/stdout/stderr and test scope.
 
-Commitments: Behavior of the not verified policy on a SELinux system; behavior operational pendant.
+Blockers: Behavior of the policy on a SELinux system not verified; operational behavior pending.
 
 ## Primary sources
 

@@ -2,13 +2,13 @@
 
 Canonical entry `BIRD2`, type `data`, language_id `584191811`.
 
-Upload a BIRD2 configuration with constant GREETING = Hello, World! and a blackhole route in the internal table; read greetings with the BIRD client.
+Load a BIRD2 configuration with constant GREETING = Hello, World! and a blackhole route in the internal table; read the greeting with the BIRD client.
 
 ## Toolchain and reproduction
 
 BIRD 2.14, Ubuntu package extracted locally.
 
-BIRD 2.14. Use an Unix socket and an exclusive PID on Linux filesystem. Launch the daemon in a separate session and always end with birdc down.
+BIRD 2.14. Use a Unix socket and an exclusive PID on a Linux filesystem. Launch the daemon in a separate session and always end with birdc down.
 
 Commands from the directory of the example; `<output>` indicates a temporary directory external to the corpus.
 
@@ -26,7 +26,7 @@ birdc -s /tmp/corpus-bird.sock eval GREETING
 birdc -s /tmp/corpus-bird.sock down
 ```
 
-Expected result: Parser exit 0; the BIRD client returns the Hello, World! line; isolated daemon finished with exit 0.
+Expected result: Parser exit 0; the BIRD client returns the line Hello, World!; isolated daemon terminated with exit 0.
 
 ## Status and evidence
 

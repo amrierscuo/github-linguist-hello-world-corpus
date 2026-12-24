@@ -1,16 +1,16 @@
 # #366 LFE
 
-Voice and canonical order of the `reference/languages.yml` of the corpus.Sources and fixtures are original.
+Entry and canonical order of the corpus's `reference/languages.yml`. Sources and fixtures are original.
 
 ## Goal
 
-Fill in LFE in BEAM and perform the Hello, World! greeting.
+Compile LFE to BEAM and run the Hello, World! greeting.
 
-defmodule exports main/0; i:format uses ~s format with a list containing World. The original LFE compiler is built by the authentic Erlang source; BEAM performs the product form.
+defmodule exports main/0; io:format uses the ~s format with a list containing World. The original LFE compiler is built from the genuine Erlang source; BEAM runs the produced module.
 
 ## Toolchain and reproduction
 
-LFE2.2.2, ErlangOTP25/ERTS13.2.2.5
+LFE 2.2.2, Erlang OTP 25/ERTS 13.2.2.5
 
 Commands in the example folder with the tools available in PATH. Use a temporary copy for build and output; test dependencies are isolated in work.
 

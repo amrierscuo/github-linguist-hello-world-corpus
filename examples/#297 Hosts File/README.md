@@ -1,12 +1,12 @@
 # #297 Hosts File
 
-Voice and canonical order of the `reference/languages.yml` of the corpus.Sources and fixtures are original.
+Entry and canonical order of the corpus's `reference/languages.yml`. Sources and fixtures are original.
 
 ## Goal
 
-Analyze an Illustrative Hosts File that associates hello-world.example.invalid to 192.0.2.1.
+Parse an illustrative Hosts File that maps hello-world.example.invalid to 192.0.2.1.
 
-A hostname does not contain spaces or punctuation of greetings: the appropriate equivalent is the hello-world name. The original Hosts parser reads only the explicit path of fixtures; the operating system file is not written or used as a resolver.
+A hostname does not contain the spaces or punctuation of the greeting: the appropriate equivalent is the name hello-world. The original Hosts parser reads only the explicit path of the fixture; the operating system file is not written or used as a resolver.
 
 ## Toolchain and reproduction
 
@@ -20,7 +20,7 @@ python verify.py
 
 ## Expected result and status
 
-IPv4 voice with indirizzo192.0.2.1 and hello-world.example.invalid name; exit 0.
+IPv4 entry with address 192.0.2.1 and hello-world.example.invalid name; exit 0.
 
 Artifact created: yes. syntax verified: yes. behavior verified: yes.
 

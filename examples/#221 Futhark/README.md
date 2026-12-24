@@ -1,12 +1,12 @@
 # #221 Futhark
 
-Voice and canonical order of the `reference/languages.yml` of the corpus.Sources and fixtures are original.
+Entry and canonical order of the corpus's `reference/languages.yml`. Sources and fixtures are original.
 
 ## Goal
 
-Fill Futhark and get the 13 byte UTF - 8 by Hello, World! from the main entry point.
+Compile Futhark and obtain the 13 UTF-8 bytes of Hello, World! from the main entry point.
 
-Futhark is a pure language: the strings are array u8. main concatenates two strings and the CLI generated program returns the numerical array. The verification compares all the bytes of output with greeting; the runtime does not offer a textual print in the source.
+Futhark is a pure language: strings are u8 arrays. main concatenates two strings and the generated CLI program returns the numeric array. The check compares all the output bytes with the greeting; the runtime does not offer text printing in the source.
 
 ## Toolchain and reproduction
 

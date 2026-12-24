@@ -1,6 +1,6 @@
 # #339 Jest Snapshot
 
-Read an original Jest snapshot and compare it to the Hello, World! value.
+Read an original Jest snapshot and compare it with the value Hello, World!.
 
 Canonical type `data`, language_id `774635084`.
 
@@ -12,7 +12,7 @@ From the example directory:
 node verify.cjs
 ```
 
-Expected result: snapshot greeting 1 loaded and successful comparison; stdout greeting and LF.
+Expected result: snapshot greeting 1 loaded and comparison succeeded; stdout greeting and LF.
 
 updateSnapshot is none: the checker has to compare the existing file and does not create or update expectations.
 

@@ -1,22 +1,22 @@
 # 0124 Clojure: variant `.hic`
 
-Role: Given Hiccup (vector DOM ), no Clojure program with main.
+Role: Hiccup data (DOM vector), not a Clojure program with main.
 
 Type: **adapted**. Starting model: examples/#124 Clojure/hello.clj; adapted/original content for this suffix.
 
-Original variable adapted to the role of the suffix; the existing main files are not modified. No verification is inherited from the model.
+Original variant adapted to the role of the suffix; the existing main files are not modified. No verification is inherited from the model.
 
 ## Verification command or procedure
 
-From the directory of the variant, except for explicit references to the model. `<output>`
-indicates an external temporary directory; dependencies and compiled products do not
+From the variant directory, except for explicit references to the model. `<output>`
+indicates an external temporary directory; dependencies and compiled products are not
 part of the deliverable.
 
 ```text
 Clojure/Hiccup: read hello.hic with read-string; (hiccup2.core/html dato) and verify h1.
 ```
 
-Expected result: <main><h1> Hello, World! </h1></main>
+Expected result: <main><h1>Hello, World!</h1></main>
 
 ## Status
 

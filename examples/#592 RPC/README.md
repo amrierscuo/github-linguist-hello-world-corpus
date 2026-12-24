@@ -1,6 +1,6 @@
 # #592 RPC
 
-Generate XDR from a RPC definition and serialize/deserialize the greeting in memory.
+Generate XDR from an RPC definition and serialize/deserialize the greeting in memory.
 
 Canonical type `programming`, language_id `1031374237`.
 
@@ -16,9 +16,9 @@ gcc -Ibuild -I/usr/include/tirpc verify.c build/hello_xdr.c -ltirpc -o build/ver
 ./build/verify
 ```
 
-Expected result: XDR encoded and decoded equal to greeting.
+Expected result: Encoded and decoded XDR equal to the greeting.
 
-It does not start rpcbind or network services: verify the generated XDR code.
+It does not start rpcbind or network services: it verifies the generated XDR code.
 
 Recorded status: syntax verified; behavior verified. Toolchain: rpcgen1.4.2 + GCC13.3 + libtirpc native XDR. [Log](verification/result.json).
 

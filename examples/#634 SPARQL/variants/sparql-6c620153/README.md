@@ -10,13 +10,13 @@ Origin: copy of the original `examples/#634 SPARQL/hello.rq` file.
 
 Main artifact: `hello.sparql`.
 
-Control provided, from the folder of the variant:
+Planned check, from the variant folder:
 
 ```text
 rdflib SPARQL engine: execute hello.sparql and assert the greeting binding
 ```
 
-Expected result: One line with greeting = Hello, World!..
+Expected result: A single row with greeting = Hello, World!.
 
 Status: created; syntax and behavior not verified.
 

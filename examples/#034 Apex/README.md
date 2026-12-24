@@ -21,7 +21,7 @@ Run `epex run hello.apex`.
 <details>
 <summary>Earlier instructions and evidence</summary>
 
-Build Hello, World!, control it with System.assertEquals and register it with System.debug in an anonymous Apex block.
+Build Hello, World!, check it with System.assertEquals and log it with System.debug in an anonymous Apex block.
 
 ## File
 
@@ -33,9 +33,9 @@ Build Hello, World!, control it with System.assertEquals and register it with Sy
 
 Node.js v22.20.0; @apexdevtools/apex-parser 5.2.0 (community parser). behavior: Salesforce CLI and authenticated development org.
 
-Run the commands in the example folder. `package.json` fixes the parser
-Community version 5.2.0. `check.cjs` collects errors of the lexer and the
-parser and use the appropriate `anonymousUnit` input for an anonymous block.
+Run the commands in the example folder. `package.json` pins the community
+parser at version 5.2.0. `check.cjs` collects errors of the lexer and the
+parser and uses the appropriate `anonymousUnit` entry point for an anonymous block.
 
 ```powershell
 npm install
@@ -49,22 +49,22 @@ To complete the behavior use an authenticated development org, replacing
 sf apex run --file hello.apex --target-org ALIAS
 ```
 
-The result of the local parser attests the grammar accepted by toolchain
-Community. Type control and `System.assertEquals` will be carried out by
-Salesforce platform only in the still pending test.
+The result of the local parser attests the grammar accepted by the community
+toolchain. Type checking and `System.assertEquals` will be carried out by
+the Salesforce platform only in the still pending test.
 
 ## Expected result
 
-Local control: zero lexer/parser errors, exit 0. On Salesforce: assertEquals passes and log USER_DEBUG contains Hello, World!.
+Local check: zero lexer/parser errors, exit 0. On Salesforce: assertEquals passes and the log USER_DEBUG contains Hello, World!.
 
 ## State of the test
 
 syntax and behavior verified on 2026-12-21 (see the top of this page).
 
-syntax checked by the community ANTLR parser (not counted); this control does not compile Salesforce or Apex asset.
+syntax checked by the community ANTLR parser (not counted); this check does not compile Salesforce or Apex assets.
 
 Actual Windows x64 test of 2026-10-08T11:01:56.068379+00:00: [log](verification/result.json).
-The log includes hash SHA-256 of the source, observed versions, commands, exit codes, stdout and stderr.
+The log includes the SHA-256 hash of the source, observed versions, commands, exit codes, stdout and stderr.
 
 ## Primary sources
 

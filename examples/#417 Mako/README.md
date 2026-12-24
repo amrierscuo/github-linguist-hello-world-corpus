@@ -1,6 +1,6 @@
 # #417 Mako
 
-Fill out a Mako template and replace targets with World.
+Compile a Mako template and replace target with World.
 
 Canonical type `programming`, language_id `221`.
 
@@ -14,7 +14,7 @@ python verify.py
 
 Expected result: stdout Hello, World! and LF, exit 0.
 
-The engine generates and executes Python from the template; no simulated renderr.
+The engine generates and executes Python from the template; no simulated renderer.
 
 Recorded status: syntax verified; behavior verified. Toolchain: Python 3.13.9 + Mako 1.4.3. [Log](verification/result.json).
 

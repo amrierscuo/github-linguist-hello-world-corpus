@@ -13,13 +13,13 @@ Provenience: Only block documentation; no artifact with required extension was m
 
 Required toolchain: Oracle Database and SQL*Plus. The exact toolchain version for this variant was not verified in this batch.
 
-Proposed verification procedure, not performed, by the directory of the variant:
+Proposed verification procedure, not performed, from the variant directory:
 
 ```text
 The original tool must be available; see the blockers.
 ```
 
-Expected result: To check with the native format after the block resolution.
+Expected result: To be checked with the native format once the blocker is resolved.
 
 Individual status: artifact created `false`, syntax verified `false`, behavior verified `false`. Greeting data or configuration alone does not establish execution.
 

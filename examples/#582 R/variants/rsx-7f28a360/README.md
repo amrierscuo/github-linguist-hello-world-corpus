@@ -2,17 +2,17 @@
 
 Script R of the Processing/QGIS provider with output statement.
 
-Provenience: original example written for the role of this suffix.
+Origin: original example written for the role of this suffix.
 
 Main artifact: `hello.rsx`.
 
-Control provided, from the folder of the variant:
+Planned check, from the variant folder:
 
 ```text
 QGIS Processing R provider: load hello.rsx and run
 ```
 
-Expected result: Greeting string output == Hello, World!.
+Expected result: output string Greeting == Hello, World!
 
 Status: created; syntax and behavior not verified.
 

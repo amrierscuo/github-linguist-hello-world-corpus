@@ -41,7 +41,7 @@ Canonical entry and order from reference/languages.yml. The source and fixtures 
 
 Run SQF and write Hello, World! in the log.
 
-The local variable is formatted and written with diag_log; a generic parser C does not replace SQF.
+The local variable is formatted and written with diag_log; a generic C parser does not replace SQF.
 
 ## Toolchain and reproduction
 
@@ -59,9 +59,9 @@ Hello, World! in the SQF log.
 
 Earlier state, superseded by the status at the top. Artifact created: yes. syntax verified: no. behavior verified: no.
 
-Documented source; no original parser/compiler/runtime performed for this item.
+Documented source; no original parser/compiler/runtime was run for this item.
 
-Impedimenti: Runtime SQF/Arma unavailable; verification pending.
+Blockers: SQF/Arma runtime unavailable; verification pending.
 
 ## Primary sources
 

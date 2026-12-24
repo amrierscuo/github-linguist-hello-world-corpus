@@ -2,21 +2,21 @@
 
 Canonical entry `Fluent`, type `programming`, language_id `206353404`.
 
-Analyze the Fluent localization message and render Hello, World! with a variable name; check also Reader.
+Parse the Fluent localization message and render Hello, World! with a name variable; also check Reader.
 
 ## Toolchain and reproduction
 
 Official Mozilla Fluent syntax AST and runtime bundle, @fluent/syntax 0.19.0; @fluent/bundle 0.19.1; v22.20.0. Test environment: **Windows x64**.
 
-Node.js 22.20.0 and official Mozilla Fluent packages set to the specified versions. .tools is placed in a work copy.
+Node.js 22.20.0 and official Mozilla Fluent packages pinned to the specified versions. .tools is placed in a work copy.
 
-Command/procedure from the directory of the example, unless explicit indications:
+Command/procedure from the directory of the example, unless explicitly indicated otherwise:
 
 ```text
 npm install --prefix .tools @fluent/syntax@0.19.0 @fluent/bundle@0.19.1; node verify.cjs .tools hello.ftl
 ```
 
-Expected result: World greeting and correct Reader control; PASS.
+Expected result: World greeting and Reader check correct; PASS.
 
 ## Status and evidence
 

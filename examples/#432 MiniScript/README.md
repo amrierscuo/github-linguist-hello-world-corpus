@@ -8,7 +8,7 @@ Print Hello, World! in MiniScript.
 
 Original JoeStrout MiniScript C# sources at b4510312059df4288af3ce849b235535a4e1bfa7 + Microsoft Roslyn Toolset 4.8.0 / .NET Framework.
 
-The official MiniScript C# sources are required to the specified commit, Roslyn 4.8.0 and .NET Framework. Fill the unchanged driver in a temporary directory and start it with hello.ms as a local file in the current directory.
+The official MiniScript C# sources at the specified commit, Roslyn 4.8.0 and .NET Framework are required. Compile the unchanged driver in a temporary directory and start it with hello.ms as a local file in the current directory.
 
 ```text
 Compile Verify.cs with the official MiniScript-cs sources; run verify.exe from the directory containing hello.ms.

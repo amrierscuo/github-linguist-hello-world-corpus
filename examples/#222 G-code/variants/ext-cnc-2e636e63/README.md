@@ -1,6 +1,6 @@
 # 0222 G-code: variant `.cnc`
 
-Role: Files of the same G-code dialect: the control remains offline, with the data/goal of the model.
+Role: File of the same G-code dialect: the check stays offline, with the model's data/objective.
 
 Variant type: **alias**. Byte-identical copy of examples/#222 G-code/hello.gcode
 
@@ -8,15 +8,15 @@ Byte-identical copy of the stated model: byte equality is not equivalent to a ne
 
 ## Verification command or procedure
 
-From the directory of the variant, except for explicit references to the model. `<output>`
-indicates an external temporary directory; dependencies and compiled products do not
+From the variant directory, except for explicit references to the model. `<output>`
+indicates an external temporary directory; dependencies and compiled products are not
 part of the deliverable.
 
 ```text
 Offline parser of the same G-code variant as the model: read hello.cnc and check the command sequence without sending the commands to a machine.
 ```
 
-Expected result: The M117 command has the Hello, World! message; it does not contain movement instructions.
+Expected result: The M117 command has the message Hello, World!; it contains no movement instructions.
 
 ## Status
 

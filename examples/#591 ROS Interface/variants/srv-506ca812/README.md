@@ -2,17 +2,17 @@
 
 ROS service interface with request and response separated by ---.
 
-Provenience: original example written for the role of this suffix.
+Origin: original example written for the role of this suffix.
 
 Main artifact: `hello.srv`.
 
-Control provided, from the folder of the variant:
+Planned check, from the variant folder:
 
 ```text
 rosidl_adapter.parser.parse_service_file("corpus_interfaces", Path("hello.srv"))
 ```
 
-Expected result: request.audience / response.message fields; a real server could return Hello, World!.
+Expected result: fields request.audience/response.message; a real server could return Hello, World!
 
 Status: created; syntax and behavior not verified.
 

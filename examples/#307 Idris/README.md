@@ -11,7 +11,7 @@ Run `idris2 --cg chez hello.idr -o hi_run; run the generated executable or Chez 
 <details>
 <summary>Earlier instructions and evidence</summary>
 
-Type and run a main Idris that uses putStrLn.
+Type-check and run an Idris main that uses putStrLn.
 
 ## Toolchain
 
@@ -23,16 +23,16 @@ idris --check hello.idr; idris hello.idr -o build/hello; build/hello
 
 ## Expected result
 
-Main type: IO (); Hello, World! press program more newline.
+Main type: IO (); the program prints Hello, World! plus newline.
 
 ## Status
 
-Syntax and behavioral verification pending.
+Syntax and behavior verification pending.
 
-The Main module and the IO type make the goal concrete.This simple sample is documented according to Idris 1; a possible migration Idris 2 will have to record actual tool/backend.
+The Main module and the IO type make the goal concrete. This simple sample is documented according to Idris 1; a possible migration to Idris 2 will have to record the actual tool/backend.
 
 Remaining requirements:
-- Compilatore/backend Idris not available in this tranche; type check and runtime pending.
+- Idris compiler/backend not available in this tranche; type check and runtime pending.
 
 ## Primary sources
 

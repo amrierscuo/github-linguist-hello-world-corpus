@@ -1,10 +1,10 @@
 # #109 Cap'n Proto
 
-Analyze a Cap’n Proto scheme, create Greeting with the default value and store it in a serialization/reading cycle.
+Parse a Cap’n Proto schema, create Greeting with the default value and preserve it through a serialization/read cycle.
 
 Canonical type: `programming`; `language_id`: `52`.
 
-Suggested toolchain: Python 3 and pycapnp (binding parser/runtime C++ Cap’n Proto).
+Suggested toolchain: Python 3 and pycapnp (bindings to the C++ Cap’n Proto parser/runtime).
 
 From the example folder, depending on the PATH:
 
@@ -12,9 +12,9 @@ From the example folder, depending on the PATH:
 python verify.py
 ```
 
-Expected result: default and round-trip both equal to `Hello, World!`; greeting print and 0. output
+Expected result: default and round-trip both equal to `Hello, World!`; greeting printed and exit code 0.
 
-The schematic identifier was randomly generated with the high bit set. Control uses the native parser via pycapnp, not a parser built for the corpus.
+The schema identifier was randomly generated with the high bit set. The check uses the native parser via pycapnp, not a parser built for the corpus.
 
 Recorded status: syntax verified; behavior verified. Toolchain proven: Python 3.13.9 + pycapnp 2.2.4 (native Cap’n Proto parser/runtime ). See [log](verification/verification.log).
 
@@ -23,7 +23,7 @@ Primary sources or original references of the project:
 - [Cap’n Proto — schema language](https://capnproto.org/language.html)
 - [pycapnp — reading and writing](https://capnproto.github.io/pycapnp/quickstart.html)
 
-Reproducible dependencies in a dedicated workbook:
+Reproducible dependencies in a dedicated work folder:
 
 ```sh
 python -m pip install pycapnp==2.2.4

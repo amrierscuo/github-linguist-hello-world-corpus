@@ -1,6 +1,6 @@
 # #730 TypeScript
 
-Check the TypeScript types and run the completed JavaScript.
+Check the TypeScript types and run the compiled JavaScript.
 
 ## Toolchain
 
@@ -21,7 +21,7 @@ syntax and behavior verified.
 
 
 Real check 2026-10-08T13:30:07.173282+00:00: [log](verification/result.json).
-The log includes SHA-256 of sources/checker, versions, commands, exit codes, stdout/stderr and verification field.
+The log includes SHA-256 of sources/checker, versions, commands, exit codes, stdout/stderr and the scope of the check.
 
 ## Primary sources
 

@@ -1,6 +1,6 @@
 # #163 Debian Package Control File
 
-Describe and extract a small native Debian source package 1.0; hello.txt extract must contain Hello, World!.
+Describe and extract a small native 1.0 Debian source package; the extracted hello.txt must contain Hello, World!.
 
 ## Toolchain
 
@@ -12,16 +12,16 @@ dpkg-source --version; dpkg-source -x hello-world-corpus_1.0.dsc build/source; c
 
 ## Expected result
 
-Accepted descriptor and checksum; exit 0; hello.txt contains the newest greeting.
+Descriptor and checksums accepted; exit 0; hello.txt contains the newest greeting.
 
 ## Status
 
 syntax and behavior verified.
 
-The .dsc is a source package descriptor, with MD5, SHA - 1 and SHA-256 real of the original tar.gz included. The deterministic archive contains only hello.txt, without warnings.
+The .dsc is a source package descriptor, with real MD5, SHA-1 and SHA-256 of the original tar.gz included. The deterministic archive contains only hello.txt, without warnings.
 
 Actual verification of 2026-10-08T11:56:17.956022+00:00 on WSL Ubuntu 24.04.3 x86_64: [log](verification/result.json).
-Hash of sources/checker, real versions and commands, output codes, stdout/stderr and test limits are in the log.
+Hashes of sources/checker, actual versions and commands, exit codes, stdout/stderr and test limits are in the log.
 
 ## Primary sources and format reference
 

@@ -1,6 +1,6 @@
 # #198 F#
 
-Play a F# script and print Hello, World! followed by newline.
+Interpret an F# script and print Hello, World! followed by a newline.
 
 Canonical type `programming`, language_id `105`.
 
@@ -12,9 +12,9 @@ From the example directory:
 dotnet fsi --exec hello.fsx
 ```
 
-Expected result: stdout `Hello, World!` followed by newline, 0. output
+Expected result: stdout `Hello, World!` followed by a newline, exit code 0.
 
-With FSI standalone for .NET Framework use fsi.exe --exec hello.fsx. The log indicates which of the two distributions has actually been tested.
+With standalone FSI for .NET Framework use fsi.exe --exec hello.fsx. The log indicates which of the two distributions has actually been tested.
 
 Recorded status: syntax verified; behavior verified. Toolchain: FSharp.Compiler.Tools 10.2.3 — FSI standalone on .NET Framework. See [log](verification/verification.log).
 

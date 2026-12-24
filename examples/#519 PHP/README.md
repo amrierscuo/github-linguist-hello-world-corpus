@@ -1,6 +1,6 @@
 # #519 PHP
 
-Run PHP and print your greeting.
+Execute PHP and print the greeting.
 
 Canonical type `programming`, language_id `272`.
 
@@ -12,7 +12,7 @@ From the example directory:
 php hello.php
 ```
 
-Expected result: stdout Hello, World! and newline.
+Expected result: stdout Hello, World! and a newline.
 
 CLI program without web service.
 

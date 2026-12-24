@@ -8,15 +8,15 @@ Byte-identical copy of the stated model: byte equality is not equivalent to a ne
 
 ## Verification command or procedure
 
-From the directory of the variant, except for explicit references to the model. `<output>`
-indicates an external temporary directory; dependencies and compiled products do not
+From the variant directory, except for explicit references to the model. `<output>`
+indicates an external temporary directory; dependencies and compiled products are not
 part of the deliverable.
 
 ```text
 httpd -t -f <absolute-path>/hello.vhost; start the isolated instance and read hello.txt with a loopback request.
 ```
 
-Expected result: Syntax OK and exit 0; HTTP successful request with body exactly Hello, World! followed by newline.
+Expected result: Syntax OK and exit 0; HTTP request succeeded with body exactly Hello, World! followed by a newline.
 
 ## Status
 

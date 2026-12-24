@@ -6,17 +6,17 @@
 
 Original man page of the 3x section; .in is a static template without replacements.
 
-Provenience: original example written for the role of this suffix.
+Origin: original example written for the role of this suffix.
 
 Main artifact: `hello.3x`.
 
-Control provided, from the folder of the variant:
+Planned check, from the variant folder:
 
 ```text
 groff -Tascii -man hello.3x
 ```
 
-Expected result: formatted text containing Hello, World!.
+Expected result: formatted text containing Hello, World!
 
 Status: created; syntax and behavior not verified.
 

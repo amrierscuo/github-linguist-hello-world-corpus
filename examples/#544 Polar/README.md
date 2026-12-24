@@ -4,9 +4,9 @@ Canonical entry and order from reference/languages.yml. The source and fixtures 
 
 ## Goal
 
-Upload a Polar rule and get binding= Hello, World!.
+Load a Polar rule and derive the binding message=Hello, World!.
 
-The greeting rule is an original Polar fact. Oso loads the policy and the driver questions the engine with Variable(message), comparing the binding value. It is not an authorization policy applied to resources; the Oso notice for absence of allow is recorded.
+The greeting rule is an original Polar fact. Oso loads the policy and the driver queries the engine with Variable(message), comparing the binding value. It is not an authorization policy applied to resources; the Oso warning about the missing allow is recorded.
 
 ## Toolchain and reproduction
 
@@ -20,7 +20,7 @@ python3 verify.py
 
 ## Expected result and status
 
-A message= Hello, World! solution, issued by the driver; exit0.
+One message=Hello, World! solution, emitted by the driver; exit0.
 
 Artifact created: yes. syntax verified: yes. behavior verified: yes.
 

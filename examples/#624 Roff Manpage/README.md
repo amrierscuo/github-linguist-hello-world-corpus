@@ -29,11 +29,11 @@ Canonical entry and order from reference/languages.yml. The source and fixtures 
 
 Render a man page describing the Hello, World! greeting.
 
-The man page is distinct from the generic Roff; it uses TH, SH and PP. The ASCII rendering can contain overstrike sequences for titles and bold.
+The man page is distinct from the generic Roff entry; it uses TH, SH and PP. The ASCII rendering can contain overstrike sequences for headings and bold.
 
 ## Toolchain and reproduction
 
-GNU groff1.23.0 and macro man
+GNU groff1.23.0 and the man macros
 
 Commands from the example folder; use tools installed in PATH and a temporary copy for build/output. The test dependencies are isolated in work.
 

@@ -11,11 +11,11 @@ Run `gel query --file hello.edgeql against isolated local Gel/EdgeDB`.
 <details>
 <summary>Earlier instructions and evidence</summary>
 
-Evaluate a EdgeQL query that returns a singleton type str containing Hello, World!.
+Evaluate an EdgeQL query that returns a singleton of type str containing Hello, World!.
 
 Canonical type `programming`, language_id `925235833`.
 
-Provided toolchain: Gel/EdgeDB server and CLI client compatible.
+Expected toolchain: Gel/EdgeDB server and compatible CLI client.
 
 From the example directory:
 
@@ -23,11 +23,11 @@ From the example directory:
 gel query --file hello.edgeql
 ```
 
-Expected result: together singleton {' Hello, World! '}.
+Expected result: insieme singleton {'Hello, World!'}.
 
-The query is read-only and does not require an application scheme. A local Gel server is however necessary for actual verification.
+The query is read-only and does not require an application schema. A local Gel server is however necessary for actual verification.
 
-Initial state: created; syntax and behavioral verification pending. native toolchain not yet performed: syntax and behavior verifications remain pending.
+Initial state: created; syntax and behavioral verification pending. Native toolchain not yet run: syntax and behavior verifications remain pending.
 
 Sources for the language/format and original implementations:
 

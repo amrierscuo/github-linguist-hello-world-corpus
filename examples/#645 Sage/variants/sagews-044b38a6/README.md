@@ -2,17 +2,17 @@
 
 Original Sage/CoCalc worksheet: FE20 cell separators, locally assigned UUID and Sage input. No simulated output record.
 
-Provenience: original example written for the role of this suffix.
+Origin: original example written for the role of this suffix.
 
 Main artifact: `hello.sagews`.
 
-Control provided, from the folder of the variant:
+Planned check, from the variant folder:
 
 ```text
 CoCalc/Sage worksheet host: open hello.sagews and execute the input cell
 ```
 
-Expected result: recognized input cell and printed greeting; import hanging host.
+Expected result: input cell recognized and greeting printed; host import pending
 
 Status: created; syntax and behavior not verified.
 

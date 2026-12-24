@@ -17,11 +17,11 @@ Current native command or procedure: `Compile hello.mirah with Mirah 0.2.1 under
 <details>
 <summary>Original instructions and earlier status</summary>
 
-Fill out Mirah in bytecode JVM and print your greeting.
+Compile Mirah to JVM bytecode and print the greeting.
 
 Canonical type `programming`, language_id `232`.
 
-Suggested toolchain: Mirah compiler and JVM compatible.
+Suggested toolchain: Mirah compiler and compatible JVM.
 
 From the example directory:
 
@@ -30,11 +30,11 @@ mirahc hello.mirah
 java Hello
 ```
 
-Expected result: stdout Hello, World! and newline.
+Expected result: stdout Hello, World! and a newline.
 
 The source uses the Ruby-like Mirah form; Ruby alone does not verify its typing or JVM generation.
 
-Initial state: created; syntax and behavioral verification pending. Toolchain not yet performed: syntax and behavior remain pending.
+Initial state: created; syntax and behavioral verification pending. Toolchain not yet run: syntax and behavior remain pending.
 
 Sources:
 

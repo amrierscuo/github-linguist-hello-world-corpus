@@ -2,17 +2,17 @@
 
 Test Raku with Test, not entrypoint plain say.
 
-Provenience: original example written for the role of this suffix.
+Origin: original example written for the role of this suffix.
 
 Main artifact: `hello.t`.
 
-Control provided, from the folder of the variant:
+Planned check, from the variant folder:
 
 ```text
 raku hello.t
 ```
 
-Expected result: a successful TAP test.
+Expected result: a successful TAP test
 
 Status: created; syntax and behavior not verified.
 

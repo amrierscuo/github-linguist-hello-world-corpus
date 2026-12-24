@@ -11,7 +11,7 @@ Run `pbcompiler hello.pb --console --executable hello; ./hello`.
 <details>
 <summary>Earlier instructions and evidence</summary>
 
-Fill out a PureBasic console program.
+Compile a PureBasic console program.
 
 ## Toolchain
 
@@ -19,7 +19,7 @@ PureBasic compiler
 
 ## Procedure
 
-Fill hello.pb as a console application with pbcompiler and start the result.
+Compile hello.pb as a console application with pbcompiler and start the result.
 
 ## Expected result
 
@@ -27,7 +27,7 @@ Hello, World!
 
 ## Status
 
-Syntax and behavioral verification pending.
+Syntax and behavior verification pending.
 
 
 

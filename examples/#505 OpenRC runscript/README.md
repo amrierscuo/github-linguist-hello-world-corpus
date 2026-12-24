@@ -11,11 +11,11 @@ Native OpenRC start invoked the original script and ebegin emitted its greeting.
 <details>
 <summary>Original instructions and earlier status</summary>
 
-Play an OpenRC script that initiates a demonstration service and shows greeting.
+Run an OpenRC script that starts a demonstration service and shows the greeting.
 
 Canonical type `programming`, language_id `265`.
 
-Suggested toolchain: OpenRC openrc-run; sh for initial grammar control.
+Suggested toolchain: OpenRC openrc-run; sh for the initial grammar check.
 
 From the example directory:
 
@@ -24,9 +24,9 @@ sh -n hello
 openrc-run hello start
 ```
 
-Expected result: valid syntax shell; demonstrative start with Hello, World! message.
+Expected result: valid shell syntax; demonstration startup with message Hello, World!.
 
-The script remains in the corpus and is not installed in / etc/init.d. sh -n does not test the OpenRC functions.
+The script remains in the corpus and is not installed in /etc/init.d. sh -n does not test the OpenRC functions.
 
 Registered state: syntax verified; behavioral verification pending. Toolchain: Ubuntu POSIX sh syntax only. [Log](verification/result.json). POSIX shell syntax verified; openrc-run not executed. OpenRC semantics and functions pending.
 

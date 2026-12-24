@@ -2,17 +2,17 @@
 
 WiX3 XML localization with original string.
 
-Provenience: original example written for the role of this suffix.
+Origin: original example written for the role of this suffix.
 
 Main artifact: `hello.wxl`.
 
-Control provided, from the folder of the variant:
+Planned check, from the variant folder:
 
 ```text
 WiX3 light -loc hello.wxl in local test build
 ```
 
-Expected result: localized Greeting == Hello, World!.
+Expected result: localized Greeting == Hello, World!
 
 Status: created; syntax and behavior not verified.
 

@@ -1,6 +1,6 @@
 # #196 Erlang
 
-Fill in a Erlang form and call main/0 to print Hello, World!.
+Compile an Erlang module and call main/0 to print Hello, World!.
 
 Canonical type `programming`, language_id `104`.
 
@@ -14,9 +14,9 @@ erlc -o build hello.erl
 erl -noshell -pa build -s hello main -s init stop
 ```
 
-Expected result: exact stdout `Hello, World!\n`, 0. output
+Expected result: exact stdout `Hello, World!\n`, exit code 0.
 
-~n is the newline format of I:format. The second call init stop ends the VM after greeting.
+~n is the newline format of io:format. The second call init stop terminates the VM after the greeting.
 
 Recorded status: syntax verified; behavior verified. Toolchain: Erlang OTP 25 / ERTS 13.2.2.5 original compile:file + BEAM runtime. See [log](verification/verification.log).
 

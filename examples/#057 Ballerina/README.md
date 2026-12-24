@@ -21,7 +21,7 @@ Concatenate and print Hello, World! with io:println in Ballerina.
 
 bal, unavailable / not verified. Test environment: **Windows x64**.
 
-Requires Ballerina Swan Lake distribution with ballerina/io. Local version unavailable and to register before verification.
+Requires the Ballerina Swan Lake distribution with ballerina/io. Local version unavailable, to be recorded before verification.
 
 Command/procedure from the example directory:
 
@@ -29,7 +29,7 @@ Command/procedure from the example directory:
 bal version; bal run hello.bal
 ```
 
-Expected result: successful compilation and execution; stdout Hello, World! followed by newline.
+Expected result: Compilation and execution succeeded; stdout Hello, World! followed by a newline.
 
 ## Status and evidence
 

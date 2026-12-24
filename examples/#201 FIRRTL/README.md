@@ -17,27 +17,27 @@ Run `firtool hello.fir -o hello.sv; iverilog -g2012 -s tb -o sim tb.sv hello.sv;
 
 Canonical entry `FIRRTL`, type `programming`, language_id `906694254`.
 
-Describe a FIRRTL circuit with thirteen ASCII outputs that form greeting and an active printf when reset is low.
+Describe a FIRRTL circuit with thirteen ASCII outputs that form the greeting and a printf active when reset is low.
 
 ## Toolchain and reproduction
 
 Required authentic toolchain not available/configured, unavailable / not verified. Test environment: **Windows x64**.
 
-Requires CIRCT firtool and a RTL simulator. Provide clock and reset to the module; greeting samples[ 0..12 ] must rebuild the greeting.
+Requires CIRCT firtool and an RTL simulator. Provide clock and reset to the module; samples greeting[0..12] must rebuild the greeting.
 
-Command/procedure from the directory of the example, unless explicit indications:
+Command/procedure from the directory of the example, unless explicitly indicated otherwise:
 
 ```text
 firtool hello.fir -o build/hello.sv; simulate the Hello module with clock and reset in an RTL testbench
 ```
 
-Expected result: Filler accepts the circuit; ASCII outputs and printf produce Hello, World! during simulation.
+Expected result: Compiler accepts the circuit; ASCII outputs and printf produce Hello, World! during simulation.
 
 ## Status and evidence
 
 Artifact **created**; syntax verification **pending**; behavioral verification **pending**.
 
-The text is an original circuit, with vector UInt< 8 >[ 13 ] and printf of the FIRRTL language. No compiler/simulator is available; the only bytes present in the source are not a proof of execution.
+The text is an original circuit, with a vector UInt<8>[13] and the printf of the FIRRTL language. No compiler/simulator is available; the mere bytes present in the source are not a proof of execution.
 
 Remaining requirements:
 

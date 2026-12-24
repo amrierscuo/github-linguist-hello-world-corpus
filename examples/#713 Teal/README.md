@@ -6,21 +6,21 @@ Type-check Teal, generate Lua and run Hello, World!.
 
 ## Toolchain and reproduction
 
-Original tea from the teal-language/tl repository and Lua5.4.6.
+Original Teal from the teal-language/tl repository and Lua5.4.6.
 
-The original compiler Teal, Lua 5.4.6 and LuaFileSystem/compat53 modules of the test. Run check/gen and Lua in a temporary copy to hold hello.lua out of the corpus.
+The original Teal compiler, Lua 5.4.6 and the LuaFileSystem/compat53 modules of the test. Run check/gen and Lua in a temporary copy to keep hello.lua out of the corpus.
 
 ```text
 tl check hello.tl; tl gen hello.tl; lua hello.lua
 ```
 
-Expected result: Typecheck and output generation 0; runtime exit 0, stdout exactly Hello, World! followed by newline.
+Expected result: Typecheck and generation exit 0; runtime exit 0, stdout exactly Hello, World! followed by a newline.
 
 ## Status and evidence
 
 Artifact **created**; syntax **verified**; behavior **verified**.
 
-The original compiler rechecks the types, generates Lua, and Lua5.4 performs the result with exact greeting. Comment and statement typed local distinguish the .tl file from Type Language.
+The original compiler rechecks the types, generates Lua, and Lua5.4 runs the result with the exact greeting. A comment and a typed local declaration distinguish the .tl file from Type Language.
 
 Current evidence: [recognition.json](verification/recognition.json), with a UTC timestamp, native commands, exit codes, stdout/stderr, toolchain details and SHA-256 values for modified sources and drivers. Earlier evidence is retained as history. Expected Linguist classification is distinct from the statistics actually observed on GitHub. This batch applies no language override.
 

@@ -4,9 +4,9 @@ Canonical entry and order from reference/languages.yml. The source and fixtures 
 
 ## Goal
 
-Fill out an extension Perl XS and read Hello, World! from function C.
+Compile a Perl XS extension and read Hello, World! from the C function.
 
-xsubpp really interprets Greeting.xs; GCC generates a shared library then imported with XSLoader. The XS function is called by Perl and its compared value.
+xsubpp really interprets Greeting.xs; GCC generates a shared library that is then imported with XSLoader. The XS function is called from Perl and its value is compared.
 
 ## Toolchain and reproduction
 

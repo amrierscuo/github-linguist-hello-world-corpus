@@ -1,12 +1,12 @@
 # #227 GDB
 
-Voice and canonical order of the `reference/languages.yml` of the corpus.Sources and fixtures are original.
+Entry and canonical order of the corpus's `reference/languages.yml`. Sources and fixtures are original.
 
 ## Goal
 
-Run a script of GDB commands that print Hello, World!.
+Run a GDB command script that prints Hello, World!.
 
-The printf command belongs to the GDB command language. -nx avoids user initialization file and -batch only runs the script; no external process is connected or analyzed.
+The printf command belongs to the GDB command language. -nx avoids user initialization files and -batch runs only the script; no external process is attached or analyzed.
 
 ## Toolchain and reproduction
 

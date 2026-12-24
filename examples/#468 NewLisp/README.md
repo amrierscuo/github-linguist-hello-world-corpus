@@ -6,7 +6,7 @@ Canonical entry and order from reference/languages.yml. The source and fixtures 
 
 Interpret newLISP and print Hello, World!.
 
-set alloy audience; string builds greeting, println realizes the IO and exit0 ends the program.
+set binds audience; string builds the greeting, println performs the IO and exit0 ends the program.
 
 ## Toolchain and reproduction
 

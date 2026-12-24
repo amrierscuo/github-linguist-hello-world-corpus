@@ -15,15 +15,15 @@ Run `moo -e Minimal.db test.db <commands.txt`.
 
 Canonical entry `Moocode`, type `programming`, language_id `237`.
 
-Send greeting to the player through a Moocode verb body.
+Send the greeting to the player through a Moocode verb body.
 
 ## Toolchain and reproduction
 
 Required genuine toolchain not available/configured, unavailable / not verified. Test environment: **Windows x64, Ubuntu 24.04 WSL2 for Linux tools**.
 
-It requires LambdaMOO servers and databases with player:tell, as well as an authorized test player.
+It requires a LambdaMOO server and database with player:tell, as well as an authorized test player.
 
-Command/procedure from the directory of the example, unless explicit indications:
+Command/procedure from the directory of the example, unless explicitly indicated otherwise:
 
 ```text
 In a local LambdaMOO server with the LambdaCore database: create a greeting verb on the player, load hello.moo with @program, then invoke player:greeting().

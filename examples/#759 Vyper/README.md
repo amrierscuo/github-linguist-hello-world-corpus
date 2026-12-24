@@ -1,6 +1,6 @@
 # #759 Vyper
 
-Fill Vyper and perform the pure greeting function in an isolated EVM.
+Compile Vyper and execute the pure function greeting in an isolated EVM.
 
 Canonical type `programming`, language_id `1055641948`.
 
@@ -14,7 +14,7 @@ python verify.py
 
 Expected result: Original Vyper compiler produces ABI/bytecode; in-memory EVM returns ABI string Hello, World!.
 
-The expected execution is in memory, without external blockchain.
+The expected execution is in memory, without an external blockchain.
 
 Recorded status: syntax verified; behavior verified. Toolchain: Original Solidity solc0.8.37 or Vyper0.4.3 compiler + eth-tester0.14.0b1/PyEVM0.12.1b1 in-memory EVM. [Log](verification/result.json).
 

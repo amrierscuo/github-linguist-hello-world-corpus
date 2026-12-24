@@ -27,12 +27,12 @@ Hello, World!
 
 ## Status
 
-Syntax and behavioral verification pending.
+Syntax and behavior verification pending.
 
 
 
 Remaining requirements:
-- SageMath runtime unavailable; generic Python test not enough.
+- SageMath runtime unavailable; a generic Python test is not enough.
 
 ## Primary sources
 

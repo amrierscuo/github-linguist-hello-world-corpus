@@ -11,7 +11,7 @@ Run `Load Main.qs with qsharp.eval and invoke Corpus.Main() on the local QDK int
 <details>
 <summary>Earlier instructions and evidence</summary>
 
-Perform a classic Q# entry point that invokes Message.
+Run a classic Q# entry point that invokes Message.
 
 ## Toolchain
 
@@ -19,7 +19,7 @@ Compatible Q# compiler/runtime
 
 ## Procedure
 
-Fill in Main.qs with Q# toolchain that supports @EntryPoint and register local execution.
+Compile Main.qs with a Q# toolchain that supports @EntryPoint and record local execution.
 
 ## Expected result
 
@@ -27,12 +27,12 @@ Hello, World!
 
 ## Status
 
-Syntax and behavioral verification pending.
+Syntax and behavior verification pending.
 
 
 
 Remaining requirements:
-- Local Q# compiler/runtime not predisposed; entry-point compatibility to be recorded.
+- Local Q# compiler/runtime not set up; entry-point compatibility to be recorded.
 
 ## Primary sources
 

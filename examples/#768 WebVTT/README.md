@@ -10,19 +10,19 @@ webvtt-py / Python 3.13.9, 0.5.1. Test environment: **Windows x64, Ubuntu 24.04 
 
 Python 3.13.9 and webvtt-py 0.5.1 in an isolated environment.
 
-Command/procedure from the directory of the example, unless explicit indications:
+Command/procedure from the directory of the example, unless explicitly indicated otherwise:
 
 ```text
 python verify.py
 ```
 
-Expected result: Hello, World! and PASS for 0 to 2 seconds.
+Expected result: Hello, World! and PASS for the cue from 0 to 2 seconds.
 
 ## Status and evidence
 
 Artifact **created**; syntax **verified**; behavior **verified**.
 
-The existing WebVTT decoder reads the cue; the driver controls the times and the text. The test covers the data model of the caption, without attesting the rendering of a player.
+The existing WebVTT decoder reads the cue; the driver checks the times and the text. The test covers the data model of the caption, without attesting the rendering of a player.
 
 Remaining requirements:
 

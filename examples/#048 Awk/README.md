@@ -10,7 +10,7 @@ Latest extension checks:
 
 Canonical entry `Awk`, type `programming`, `language_id: 28`.
 
-Perform the BEGIN Awk block without input and print the concatenate greeting.
+Run the Awk BEGIN block without input and print the concatenated greeting.
 
 ## Toolchain and reproduction
 
@@ -30,7 +30,7 @@ Exit 0; stdout Hello, World! followed by newline.
 
 Artifact **created**; syntax **verified**; behavior **verified**.
 
-The Awk concatenation is expressed by flanking strings; BEGIN performs the program before reading the records.
+Awk concatenation is expressed by placing strings side by side; BEGIN runs the program before reading records.
 
 Remaining requirements:
 

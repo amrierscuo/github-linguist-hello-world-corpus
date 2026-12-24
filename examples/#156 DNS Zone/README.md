@@ -4,15 +4,15 @@ The canonical entry and order come from the corpus's `reference/languages.yml`. 
 
 ## Goal
 
-Validate a DNS area and preserve a TXT greeting record with Hello, World! value.
+Validate a DNS zone and preserve a greeting TXT record with the value Hello, World!.
 
-The area contains SOA, NS, A for the nameserver and TXT of greeting. Use the reserved domain .example and the 192.0.2.1 documentation address. The original tool BIND controls syntax and integrity, without starting DNS server or changing resolver
+The zone contains SOA, NS, A for the nameserver and the greeting TXT. It uses the reserved domain .example and the 192.0.2.1 documentation address. The original BIND tool checks syntax and integrity, without starting DNS servers or changing resolvers
 
 ## Toolchain and reproduction
 
 ISC BIND named-checkzone 9.18.39-0ubuntu0.24.04.7-Ubuntu
 
-Commands in the example folder with the toolchain available in PATH. Use a temporary copy: databases, objects, audio and other test outputs do not belong to the corpus.
+Commands in the example folder with the toolchain available in PATH. Use a temporary copy: databases, objects, audio and other test outputs do not belong in the corpus.
 
 ```text
 named-checkzone -D -o normalized.zone corpus.example hello.zone

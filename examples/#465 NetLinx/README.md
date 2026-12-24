@@ -4,9 +4,9 @@ Canonical entry and order from reference/languages.yml. The source and fixtures 
 
 ## Goal
 
-Run the NetLinx startup code that writes Hello, World! on the diagnostic channel0.
+Execute the NetLinx startup code that writes Hello, World! to diagnostic channel0.
 
-PROGRAM_NAME and DEFINE_START define the program. SEND_STRING0 uses a NetLinx expression string with the value of greeting.
+PROGRAM_NAME and DEFINE_START define the program. SEND_STRING 0 uses a NetLinx expression string with the value of greeting.
 
 ## Toolchain and reproduction
 

@@ -2,15 +2,15 @@
 
 Canonical entry `Groovy`, type `programming`, language_id `142`.
 
-Interpolate a variable in a GString Groovy and print it.
+Interpolate a variable in a Groovy GString and print it.
 
 ## Toolchain and reproduction
 
 Official Apache Groovy compiler/runtime jar — Groovy Version: 3.0.24 JVM: 21.0.12.1 Vendor: Microsoft OS: Windows 11. Test environment: **Windows x64, Ubuntu 24.04 WSL2 for Linux tools**.
 
-Apache Groovy 3.0.24 official, JAR original present in the distribution Gradle 8.14.3; JDK 21. The test invokes java -cp groovy-3.0.24.jar groovy.ui.GroovyMain hello.groovy.
+Official Apache Groovy 3.0.24, original JAR present in the Gradle 8.14.3 distribution; JDK 21. The test invokes java -cp groovy-3.0.24.jar groovy.ui.GroovyMain hello.groovy.
 
-Command/procedure from the directory of the example, unless explicit indications:
+Command/procedure from the directory of the example, unless explicitly indicated otherwise:
 
 ```text
 groovy hello.groovy

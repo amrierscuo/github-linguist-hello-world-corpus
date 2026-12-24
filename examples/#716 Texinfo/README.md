@@ -12,7 +12,7 @@ Canonical entry and order from reference/languages.yml. The source and fixtures 
 
 Render a Texinfo document with Hello, World!.
 
-Texi2any/makeinfo original analyzes nodes and directives and generates simple text.
+The original Texi2any/makeinfo parses nodes and directives and generates plain text.
 
 ## Toolchain and reproduction
 
@@ -26,7 +26,7 @@ makeinfo --plaintext --output=- hello.texi
 
 ## Expected result and status
 
-Document rendered contains Hello, World!.
+The rendered document contains Hello, World!.
 
 Artifact created: yes. syntax verified: yes. behavior verified: yes.
 

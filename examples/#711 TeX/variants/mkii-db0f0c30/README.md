@@ -2,17 +2,17 @@
 
 ConTeXt document for MKII generation, without macros that depend on other generations.
 
-Provenience: original example written for the role of this suffix.
+Origin: original example written for the role of this suffix.
 
 Main artifact: `hello.mkii`.
 
-Control provided, from the folder of the variant:
+Planned check, from the variant folder:
 
 ```text
 context --result=work/hello hello.mkii
 ```
 
-Expected result: document with Hello, World!.
+Expected result: document with Hello, World!
 
 Status: created; syntax and behavior not verified.
 

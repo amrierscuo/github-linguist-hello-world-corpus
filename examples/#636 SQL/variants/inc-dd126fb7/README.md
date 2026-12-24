@@ -10,13 +10,13 @@ Origin: copy of the original `examples/#636 SQL/hello.sql` file.
 
 Main artifact: `hello.inc`.
 
-Control provided, from the folder of the variant:
+Planned check, from the variant folder:
 
 ```text
 sqlite3 :memory: < hello.inc
 ```
 
-Expected result: A line, greeting column, Hello, World! value..
+Expected result: One row, column greeting, value Hello, World!.
 
 Status: created; syntax and behavior not verified.
 

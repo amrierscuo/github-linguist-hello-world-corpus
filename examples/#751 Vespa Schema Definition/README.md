@@ -11,7 +11,7 @@ Run `java -cp <Vespa config-model and document dependencies> ReadSchema.java`.
 <details>
 <summary>Earlier instructions and evidence</summary>
 
-Validate a Vespa scheme and save a message field readable by summary.
+Validate a Vespa schema and keep a message field readable through summary.
 
 Canonical type `data`, language_id `587879709`.
 
@@ -23,11 +23,11 @@ From the example directory:
 Validate hello.sd in an application package and load document.json into an isolated instance.
 ```
 
-Expected result: accepted scheme; document summary returns message Hello, World!.
+Expected result: schema accepted; document summary returns message Hello, World!.
 
 The contract and the document are original. The complete validation requires the Vespa model.
 
-Initial state: created; syntax and behavioral verification pending. Toolchain not yet performed: syntax and behavior remain pending.
+Initial state: created; syntax and behavioral verification pending. Toolchain not yet run: syntax and behavior remain pending.
 
 Sources:
 

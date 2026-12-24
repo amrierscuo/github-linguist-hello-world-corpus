@@ -19,7 +19,7 @@ Run `ti842py hello.txt from the inert .8xp.txt listing`.
 
 Canonical entry `TI Program`, type `programming`, language_id `422`.
 
-Show greeting with Disp in a TI program - BASIC exported as text.
+Show the greeting with Disp in a TI-BASIC program exported as text.
 
 ## Toolchain and reproduction
 
@@ -27,19 +27,19 @@ Required genuine TI -Connect compiler/runtime, unavailable / not verified. Test 
 
 Requires TI tool that supports the exported text format and the calculator runtime.
 
-Command/procedure from the directory of the example, unless explicit indications:
+Command/procedure from the directory of the example, unless explicitly indicated otherwise:
 
 ```text
 Import hello.8xp.txt with a compatible TI tool, tokenize into the .8xp format and start HELLO on TI-83/84 or an authentic emulator.
 ```
 
-Expected result: Hello, World! in the conformed result, according to the framework described.
+Expected result: Hello, World! in the conforming result, according to the described scope.
 
 ## Status and evidence
 
 Artifact **created**; syntax verification **pending**; behavioral verification **pending**.
 
-The canon file. 8xp.txt contains original source with PROGRAM header and Disp instruction, not a false binary package. 8xp. Toolchain/calcolatrice absent.
+The canonical file .8xp.txt contains original source with a PROGRAM header and a Disp instruction, not a fake binary .8xp package. Toolchain/calculator absent.
 
 Remaining requirements:
 

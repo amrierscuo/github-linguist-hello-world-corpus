@@ -2,17 +2,17 @@
 
 NaviServer ADP with Tcl command of the renderr.
 
-Provenience: original example written for the role of this suffix.
+Origin: original example written for the role of this suffix.
 
 Main artifact: `hello.adp`.
 
-Control provided, from the folder of the variant:
+Planned check, from the variant folder:
 
 ```text
 NaviServer: ns_adp_parse -file hello.adp
 ```
 
-Expected result: HTML/text Hello, World!.
+Expected result: HTML/testo Hello, World!
 
 Status: created; syntax and behavior not verified.
 

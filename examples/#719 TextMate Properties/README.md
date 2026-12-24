@@ -15,9 +15,9 @@ Canonical entry and order from reference/languages.yml. The source and fixtures 
 
 ## Goal
 
-Upload a TextMate property containing Hello, World!.
+Load a TextMate property containing Hello, World!.
 
-Fixtures .tm_properties original with glob selector and string value; the file is not installed in the editor configuration.
+Original .tm_properties fixture with a glob selector and a string value; the file is not installed in the editor configuration.
 
 ## Toolchain and reproduction
 
@@ -31,13 +31,13 @@ TextMate: open a .txt file in the project and read GREETING from the variables o
 
 ## Expected result and status
 
-GREETING = Hello, World! for files * .txt.
+GREETING = Hello, World! for *.txt files.
 
 Artifact created: yes. syntax verified: no. behavior verified: no.
 
-Documented source; no original parser/compiler/runtime performed for this item.
+Documented source; no original parser/compiler/runtime was run for this item.
 
-Commitments: TextMate/macOS not available; property parser and actual hanging variable.
+Blockers: TextMate/macOS not available; property parser and actual variable pending.
 
 ## Primary sources
 

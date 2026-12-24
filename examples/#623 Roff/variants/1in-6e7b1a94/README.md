@@ -4,19 +4,19 @@
 
 **Syntax and behavior verified** for `.1in`. Native groff rendered the exact variant using its plain, man, mdoc, me or ms input as recorded; the rendered text contains Hello, World!. Macro includes were loaded natively when present. No GUI renderer was used. [Recorded evidence](../../verification/native_20261105_batch_2e31696e.json).
 
-Original man page of the 1 section; .in is a static template without replacements.
+Original man page of section 1; .in is a static template without replacements.
 
-Provenience: original example written for the role of this suffix.
+Origin: original example written for the role of this suffix.
 
 Main artifact: `hello.1in`.
 
-Control provided, from the folder of the variant:
+Planned check, from the variant folder:
 
 ```text
 groff -Tascii -man hello.1in
 ```
 
-Expected result: formatted text containing Hello, World!.
+Expected result: formatted text containing Hello, World!
 
 Status: created; syntax and behavior not verified.
 

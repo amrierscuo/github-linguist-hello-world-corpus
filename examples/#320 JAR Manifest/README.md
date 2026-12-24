@@ -1,6 +1,6 @@
 # #320 JAR Manifest
 
-Use an authentic JAR Manifest to start the class that prints greeting.
+Use an authentic JAR Manifest to launch the class that prints the greeting.
 
 ## Toolchain
 
@@ -12,7 +12,7 @@ javac -d build Hello.java VerifyManifest.java; java -cp build VerifyManifest MAN
 
 ## Expected result
 
-java.util.jar.Manifest reads three correct attributes; JAR starts Hello and Hello, World! print, exit 0.
+java.util.jar.Manifest reads three correct attributes; JAR starts Hello and prints Hello, World!, exit 0.
 
 ## Status
 

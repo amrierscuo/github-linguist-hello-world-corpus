@@ -1,6 +1,6 @@
 # #103 Caddyfile
 
-Serve a local HTTP response 200 whose body is exactly Hello, World!.
+Serve a local HTTP 200 response whose body is exactly Hello, World!.
 
 Canonical type: `data`; `language_id`: `615465151`.
 
@@ -13,9 +13,9 @@ caddy validate --config Caddyfile --adapter caddyfile
 caddy run --config Caddyfile --adapter caddyfile
 ```
 
-Expected result: GET http://127.0.0.1:18763/ returns state 200 and 13 byte `Hello, World!`.
+Expected result: GET http://127.0.0.1:18763/ returns status 200 and the 13 bytes `Hello, World!`.
 
-The address is only loopback and HTTP; it does not require DNS or certificates. Stop the process with Ctrl+C after request; automatic verification starts and ends its process.
+The address is loopback and HTTP only; it does not require DNS or certificates. Stop the process with Ctrl+C after the request; the automatic verification starts and terminates its own process.
 
 Recorded status: syntax verified; behavior verified. Tried toolchain: Caddy 2.11.7 windows/amd64. See [log](verification/verification.log).
 

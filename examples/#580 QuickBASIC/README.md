@@ -15,7 +15,7 @@ Run `fbc -lang qb hello.bas -x hello; ./hello`.
 <details>
 <summary>Earlier instructions and evidence</summary>
 
-Fill in and run QuickBASIC console.
+Compile and run QuickBASIC console.
 
 ## Toolchain
 
@@ -23,7 +23,7 @@ Microsoft QuickBASIC 4.5; DOS emulator
 
 ## Procedure
 
-In the DOS runtime: BC HELLO.BAS; LINK HELLO.OBJ; HELLO.EXE (record options/versions actual).
+In the DOS runtime: BC HELLO.BAS; LINK HELLO.OBJ; HELLO.EXE (record actual options/versions).
 
 ## Expected result
 
@@ -31,12 +31,12 @@ Hello, World!
 
 ## Status
 
-Syntax and behavioral verification pending.
+Syntax and behavior verification pending.
 
-Original source in the PRINT/END subset; a test with other BASIC is not counted as QuickBASIC verification.
+Original source in the PRINT/END subset; a test with another BASIC is not counted as QuickBASIC verification.
 
 Remaining requirements:
-- Compiler Microsoft QuickBASIC and runtime DOS not available.
+- Microsoft QuickBASIC compiler and DOS runtime not available.
 
 ## Primary sources
 

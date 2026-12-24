@@ -4,15 +4,15 @@ The canonical entry and order come from the corpus's `reference/languages.yml`. 
 
 ## Goal
 
-Fill out a Cython module with variable cdef str and print its value during import.
+Compile a Cython module with a cdef str variable and print its value during import.
 
-The parser/compiler Cython generates C from hello.pyx; a C compiler builds a real CPython extension and Python imports it. In the log compilation GCC uses header Python isolated and performs the .so in WSL. setup.py offers the normal setuptools path to play build with Cyth
+The Cython parser/compiler generates C from hello.pyx; a C compiler builds a real CPython extension and Python imports it. In the log, the GCC compilation uses isolated Python headers and runs the .so in WSL. setup.py offers the normal setuptools path to reproduce the build with Cython
 
 ## Toolchain and reproduction
 
 Cython 3.3.0; GNU C 13.3.0; CPython 3.12.3 Ubuntu WSL (C generation on Windows Python 3.13.9)
 
-Commands in the example folder with the toolchain available in PATH. Use a temporary copy: databases, objects, audio and other test outputs do not belong to the corpus.
+Commands in the example folder with the toolchain available in PATH. Use a temporary copy: databases, objects, audio and other test outputs do not belong in the corpus.
 
 ```text
 python setup.py build_ext --inplace

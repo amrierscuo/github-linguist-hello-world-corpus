@@ -2,17 +2,17 @@
 
 UDF scale T- SQL for SQL Server in test database.
 
-Provenience: original example written for the role of this suffix.
+Origin: original example written for the role of this suffix.
 
 Main artifact: `hello.udf`.
 
-Control provided, from the folder of the variant:
+Planned check, from the variant folder:
 
 ```text
 sqlcmd -i hello.udf (isolated test database)
 ```
 
-Expected result: Hello, World! return function.
+Expected result: function returns Hello, World!
 
 Status: created; syntax and behavior not verified.
 

@@ -1,6 +1,6 @@
 # 0001 1C Enterprise: variant `.bsl`
 
-Role: BSL 1C/OneScript source module: same instruction Сообщить of the .os model; reader/runtime is explicitly invoked on the BSL file.
+Role: BSL 1C/OneScript source module: same Сообщить statement as the .os model; the reader/runtime must be invoked explicitly on the BSL file.
 
 Variant type: **alias**. Byte-identical copy of examples/#001 1C Enterprise/hello.os
 
@@ -8,15 +8,15 @@ Byte-identical copy of the stated model: byte equality is not equivalent to a ne
 
 ## Verification command or procedure
 
-From the directory of the variant, except for explicit references to the model. `<output>`
-indicates an external temporary directory; dependencies and compiled products do not
+From the variant directory, except for explicit references to the model. `<output>`
+indicates an external temporary directory; dependencies and compiled products are not
 part of the deliverable.
 
 ```text
 oscript hello.bsl
 ```
 
-Expected result: Syntax check: exit 0, No errors; run: exit 0, exactly Hello, World! followed by newline
+Expected result: Syntax check: exit 0, No errors.; run: exit 0, exactly Hello, World! followed by newline
 
 ## Status
 

@@ -2,27 +2,27 @@
 
 Canonical entry `GraphQL`, type `data`, language_id `139`.
 
-Analyze schema/query GraphQL, check the types and execute a parametric query with a local resolver.
+Parse a GraphQL schema/query, check the types and execute a parameterized query with a local resolver.
 
 ## Toolchain and reproduction
 
 Official GraphQL.js reference implementation, 16.11.0; Node.js 22.20.0. Test environment: **Windows x64, Ubuntu 24.04 WSL2 for Linux tools**.
 
-GraphQL.js official 16.11.0 and Node.js 22.20.0. No server/account is necessary; schema.graphql and hello.graphql files are original.
+Official GraphQL.js 16.11.0 and Node.js 22.20.0. No server/account is necessary; schema.graphql and hello.graphql files are original.
 
-Command/procedure from the directory of the example, unless explicit indications:
+Command/procedure from the directory of the example, unless explicitly indicated otherwise:
 
 ```text
 npm install --prefix .tools graphql@16.11.0; node verify.cjs .tools
 ```
 
-Expected result: greeting= Hello, World!; correct Reader control and null input; PASS.
+Expected result: greeting=Hello, World!; Reader check and null input correct; PASS.
 
 ## Status and evidence
 
 Artifact **created**; syntax **verified**; behavior **verified**.
 
-The valid AST test against schema, runs World and Reader and checks the error by name=null. The local resolver calculates the string through the authentic GraphQL execution engine.
+The test validates the AST against the schema, runs World and Reader and checks the error for name=null. The local resolver calculates the string through the authentic GraphQL execution engine.
 
 Remaining requirements:
 

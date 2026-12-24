@@ -2,17 +2,17 @@
 
 Grammar highlighting YAML for TextMate converter with greeting pattern.
 
-Provenience: original example written for the role of this suffix.
+Origin: original example written for the role of this suffix.
 
 Main artifact: `hello.yaml-tmlanguage`.
 
-Control provided, from the folder of the variant:
+Planned check, from the variant folder:
 
 ```text
 native editor grammar loader: load hello.yaml-tmlanguage; highlight greeting sample
 ```
 
-Expected result: pattern recognized in Hello, World! document.
+Expected result: pattern recognized in the document Hello, World!
 
 Status: created; syntax and behavior not verified.
 

@@ -2,27 +2,27 @@
 
 Canonical entry `X Font Directory Index`, type `data`, language_id `208700028`.
 
-Index X Source Directory original for a BDF minimum font, with alias `Hello, World!` and FAMILY_NAME properties containing greeting.
+Original X Font Directory index for a minimal BDF font, with alias `Hello, World!` and a FAMILY_NAME property containing the greeting.
 
 ## Toolchain and reproduction
 
 mkfontdir / Xvfb / xlsfonts, 7.7+6build2; 1:7.7+6build3; 2:21.1.12-1ubuntu1.6. Test environment: **Windows x64, Ubuntu 24.04 WSL2 for Linux tools**.
 
-Linux: xfonts-utils 1:7.7+6build3, x11-utils 7.7+6build2, Xvfb 2:21.1.12-1ubuntu1.6 and Python 3.12. Serves the font path of fallback / usr/share/fonts/X11/misc. The driver copy font and alias in the external output directory; Xvfb is started without TCP and finished at the end.
+Linux: xfonts-utils 1:7.7+6build3, x11-utils 7.7+6build2, Xvfb 2:21.1.12-1ubuntu1.6 and Python 3.12. The fallback font path /usr/share/fonts/X11/misc is needed. The driver copies font and alias into the external output directory; Xvfb is started without TCP and terminated at the end.
 
-Command/procedure from the directory of the example, unless explicit indications:
+Command/procedure from the directory of the example, unless explicitly indicated otherwise:
 
 ```text
 python3 verify.py <directory-font-output-esterna>
 ```
 
-Expected result: Index generated equal to fonts.dir, alias Hello, World! solved by Xvfb and PASS.
+Expected result: Generated index equal to fonts.dir, alias Hello, World! resolved by Xvfb and PASS.
 
 ## Status and evidence
 
 Artifact **created**; syntax **verified**; behavior **verified**.
 
-mkfontdir generates fonts.dir and is compared with the original index. A true Xvfb loads that font path; xlsfonts solves the alias and reads the data from the server. The font has a single glyph space: the declared behavior covers index, alias and property, not the design of the greeting letters.
+mkfontdir generates fonts.dir, which is compared with the original index. A real Xvfb loads that font path; xlsfonts resolves the alias and reads the data from the server. The font has a single space glyph: the declared behavior covers index, alias and properties, not the drawing of the greeting letters.
 
 Remaining requirements:
 

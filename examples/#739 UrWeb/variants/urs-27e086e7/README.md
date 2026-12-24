@@ -2,17 +2,17 @@
 
 UrWeb signature matching the original page module.
 
-Provenience: original example written for the role of this suffix.
+Origin: original example written for the role of this suffix.
 
 Main artifact: `hello.urs`.
 
-Control provided, from the folder of the variant:
+Planned check, from the variant folder:
 
 ```text
 urweb hello
 ```
 
-Expected result: accepted signature and Hello, World! page.
+Expected result: signature accepted and page Hello, World!
 
 Status: created; syntax and behavior not verified.
 

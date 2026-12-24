@@ -2,15 +2,15 @@
 
 Canonical entry `Gradle Kotlin DSL`, type `data`, language_id `432600901`.
 
-Record and run a Gradle task in the Kotlin DSL using an interpolated valley.
+Register and run a Gradle task in the Kotlin DSL using an interpolated val.
 
 ## Toolchain and reproduction
 
 Official Gradle distribution Kotlin DSL, 8.14.3; JDK 21. Test environment: **Windows x64, Ubuntu 24.04 WSL2 for Linux tools**.
 
-Official grade 8.14.3, Kotlin embedded 2.0.21 and JDK 21. Do not need Kotlin plugins downloaded. Run in a copy of work with Gradle cache isolated.
+Official Gradle 8.14.3, embedded Kotlin 2.0.21 and JDK 21. No downloaded Kotlin plugins are needed. Run in a work copy with an isolated Gradle cache.
 
-Command/procedure from the directory of the example, unless explicit indications:
+Command/procedure from the directory of the example, unless explicitly indicated otherwise:
 
 ```text
 gradle --no-daemon --offline --console=plain --max-workers=1 -q hello
@@ -22,7 +22,7 @@ Expected result: Task hello exit 0; exact greeting.
 
 Artifact **created**; syntax **verified**; behavior **verified**.
 
-build.gradle.kts and settings.gradle.kts are actually compiled by Kotlin DSL Gradle; they are not executed as a normal Kotlin application.
+build.gradle.kts and settings.gradle.kts are actually compiled by the Gradle Kotlin DSL; they are not executed as a normal Kotlin application.
 
 Remaining requirements:
 

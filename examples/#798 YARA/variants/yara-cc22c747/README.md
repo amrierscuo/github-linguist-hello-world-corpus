@@ -10,13 +10,13 @@ Origin: copy of the original `examples/#798 YARA/hello.yar` file.
 
 Main artifact: `hello.yara`.
 
-Control provided, from the folder of the variant:
+Planned check, from the variant folder:
 
 ```text
 yara hello.yara greeting.txt
 ```
 
-Expected result: A CorpusGreeting correspondence for Hello, World!, none for Hello, Moon!.
+Expected result: One CorpusGreeting match for Hello, World!, none for Hello, Moon!.
 
 Status: created; syntax and behavior not verified.
 

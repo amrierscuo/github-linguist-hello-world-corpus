@@ -1,24 +1,24 @@
 # 0485: OCaml: `.ml4`
 
-Role: Standard OCaml Source as the text input of the Camlp4 preprocessor; it does not introduce undocumented grammar extensions.
+Role: Standard OCaml source as textual input to the Camlp4 preprocessor; does not introduce undocumented grammar extensions.
 
-Origin: Original source written for the specific role of the variant, using the mentioned documentation.
+Origin: Original source written for the specific role of the variant, using the cited documentation.
 
 Required toolchain: OCaml 4.14.1. The exact toolchain version for this variant was not verified in this batch.
 
-Proposed verification procedure, not performed, by the directory of the variant:
+Proposed verification procedure, not performed, from the variant directory:
 
 ```text
 In a working directory: camlp4o hello.ml4 > hello.ml; ocaml hello.ml
 ```
 
-Expected result: Hello, World! and LF after Camlp4 preprocession and OCaml interpretation.
+Expected result: Hello, World! and LF after Camlp4 preprocessing and OCaml interpretation.
 
 Individual status: artifact created `true`, syntax verified `false`, behavior verified `false`. Greeting data or configuration alone does not establish execution.
 
 Blockers:
 
-- The variant has not been subject to a new test of the original parser/compiler/runtime; the verifications of the main source are not inherited.
+- The variant has not been tested again with the original parser/compiler/runtime; the verifications of the main source are not inherited.
 - Camlp4 original compatible unprepared. No evidence is inherited from the main OCaml.
 
 SHA-256 of variant files:

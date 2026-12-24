@@ -11,7 +11,7 @@ Run `gec --finalize --cc=gcc hello_world.e; run native executable`.
 <details>
 <summary>Earlier instructions and evidence</summary>
 
-Fill in a Eiffel root class and print Hello, World! followed by newline.
+Compile an Eiffel root class and print Hello, World! followed by a newline.
 
 Canonical type `programming`, language_id `99`.
 
@@ -23,11 +23,11 @@ From the example directory:
 Compile hello_world.e as root class HELLO_WORLD, creation make; run the resulting program.
 ```
 
-Expected result: stdout `Hello, World!` followed by newline.
+Expected result: stdout `Hello, World!` followed by a newline.
 
-The system configuration goes created in the IDE or with the compilation function of single file documented for distribution.
+The system configuration is created in the IDE or with the single-file compilation function documented for the distribution.
 
-Initial state: created; syntax and behavioral verification pending. native toolchain not yet performed: syntax and behavior verifications remain pending.
+Initial state: created; syntax and behavioral verification pending. Native toolchain not yet run: syntax and behavior verifications remain pending.
 
 Sources for the language/format and original implementations:
 

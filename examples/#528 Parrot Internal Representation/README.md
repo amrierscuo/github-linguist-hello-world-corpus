@@ -15,21 +15,21 @@ Run `parrot hello.pir`.
 
 Canonical entry `Parrot Internal Representation`, type `programming`, language_id `280`.
 
-Perform a main PIR with local binding and concatenation via print/say.
+Run a PIR main with local binding and concatenation via print/say.
 
 ## Toolchain and reproduction
 
 Required genuine compiler/runtime, unavailable / not verified. Test environment: **Windows x64, Ubuntu 24.04 WSL2 for Linux tools**.
 
-It requires Parrot VM with frontend PIR.
+It requires Parrot VM with the PIR frontend.
 
-Command/procedure from the directory of the example, unless explicit indications:
+Command/procedure from the directory of the example, unless explicitly indicated otherwise:
 
 ```text
 parrot hello.pir
 ```
 
-Expected result: The conformed result contains Hello, World!, according to the framework described.
+Expected result: The conforming result contains Hello, World!, according to the described scope.
 
 ## Status and evidence
 

@@ -2,7 +2,7 @@
 
 Canonical entry `Rich Text Format`, type `markup`, language_id `51601661`.
 
-Decode an original Rich Text Format document in plain text greeting.
+Decode an original Rich Text Format document into the greeting in plain text.
 
 ## Toolchain and reproduction
 
@@ -10,13 +10,13 @@ Existing striprtf authentic format parser, 0.0.33. Test environment: **Windows x
 
 Existing striprtf 0.0.33 parser.
 
-Command/procedure from the directory of the example, unless explicit indications:
+Command/procedure from the directory of the example, unless explicitly indicated otherwise:
 
 ```text
 python verify.py
 ```
 
-Expected result: Hello, World! in output or compliant data, according to the scope described.
+Expected result: Hello, World! in the output or in the conforming data, according to the described scope.
 
 ## Status and evidence
 

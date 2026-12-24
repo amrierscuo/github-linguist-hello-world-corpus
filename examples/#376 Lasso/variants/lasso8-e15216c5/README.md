@@ -1,24 +1,24 @@
 # 0376: Lasso: `.lasso8`
 
-Role: Template Lasso 8 bracket syntax with string expression; distinct from the template Lasso 9.
+Role: Lasso 8 bracket syntax template with a string expression; distinct from the Lasso 9 template.
 
-Origin: Original source written for the specific role of the variant, using the mentioned documentation.
+Origin: Original source written for the specific role of the variant, using the cited documentation.
 
 Required toolchain: original Lasso9; version to be recorded. The exact toolchain version for this variant was not verified in this batch.
 
-Proposed verification procedure, not performed, by the directory of the variant:
+Proposed verification procedure, not performed, from the variant directory:
 
 ```text
 Lasso 8: serve the template hello.lasso8 from a test host
 ```
 
-Expected result: Hello, World! in rendering
+Expected result: Hello, World! in the rendering
 
 Individual status: artifact created `true`, syntax verified `false`, behavior verified `false`. Greeting data or configuration alone does not establish execution.
 
 Blockers:
 
-- The variant has not been subject to a new test of the original parser/compiler/runtime; the verifications of the main source are not inherited.
+- The variant has not been tested again with the original parser/compiler/runtime; the verifications of the main source are not inherited.
 
 SHA-256 of variant files:
 

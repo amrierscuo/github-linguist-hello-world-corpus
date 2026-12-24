@@ -2,17 +2,17 @@
 
 R6RS Scheme library.
 
-Provenience: original example written for the role of this suffix.
+Origin: original example written for the role of this suffix.
 
 Main artifact: `hello.sls`.
 
-Control provided, from the folder of the variant:
+Planned check, from the variant folder:
 
 ```text
 R6RS runtime: install library under isolated corpus/greeting.sls, import and invoke greeting
 ```
 
-Expected result: greeting function returns Hello, World!.
+Expected result: greeting function returns Hello, World!
 
 Status: created; syntax and behavior not verified.
 

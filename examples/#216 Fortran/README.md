@@ -9,27 +9,27 @@ Latest extension checks:
 
 Canonical entry `Fortran`, type `programming`, language_id `107`.
 
-Fill out a fixed Fortran program and write a chained string of thirteen characters.
+Compile a fixed-form Fortran program and write a concatenated string of thirteen characters.
 
 ## Toolchain and reproduction
 
 GNU Fortran compiler extracted locally from Ubuntu, GNU Fortran (Ubuntu 13.3.0-6ubuntu2 ~ 24.04.1 ) 13.3.0. Test environment: **Ubuntu 24.04 WSL2/Linux x86_64**.
 
-GNU Fortran 13.3.0 on Ubuntu 24.04. The test uses the compiler locally extracted, local Fortran libraries and assembler/linker GCC 13. The rows respect the columns of the fixed form.
+GNU Fortran 13.3.0 on Ubuntu 24.04. The test uses the locally extracted compiler, local Fortran libraries and the GCC 13 assembler/linker. The lines respect the columns of the fixed form.
 
-Command/procedure from the directory of the example, unless explicit indications:
+Command/procedure from the directory of the example, unless explicitly indicated otherwise:
 
 ```text
 gfortran -std=legacy -ffixed-form hello.f -o build/hello; ./build/hello
 ```
 
-Expected result: Compilation/run exit 0; exact greeting followed by newline.
+Expected result: Compile/run exit 0; exact greeting followed by a newline.
 
 ## Status and evidence
 
 Artifact **created**; syntax **verified**; behavior **verified**.
 
-The voice Fortran canonical uses here the format fixed form; CHARACTER * 13 and WRITE with A format produce greeting without additional padding.
+The canonical Fortran entry uses the fixed form format here; CHARACTER*13 and WRITE with format A produce the greeting without additional padding.
 
 Remaining requirements:
 

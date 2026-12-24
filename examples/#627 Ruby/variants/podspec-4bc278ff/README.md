@@ -2,17 +2,17 @@
 
 Description CocoaPods original; URL illustration, not a project published.
 
-Provenience: original example written for the role of this suffix.
+Origin: original example written for the role of this suffix.
 
 Main artifact: `hello.podspec`.
 
-Control provided, from the folder of the variant:
+Planned check, from the variant folder:
 
 ```text
 CocoaPods local development pod consumer, no download/publish
 ```
 
-Expected result: original greeting artifact/result in the indicated consumer.
+Expected result: original greeting artifact/result in the indicated consumer
 
 Status: created; syntax and behavior not verified.
 

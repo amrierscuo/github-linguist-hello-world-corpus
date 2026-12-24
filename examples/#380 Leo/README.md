@@ -13,13 +13,13 @@ Run `leo run main`.
 <details>
 <summary>Earlier instructions and evidence</summary>
 
-Voice and canonical order of the `reference/languages.yml` of the corpus.Sources and fixtures are original.
+Entry and canonical order of the corpus's `reference/languages.yml`. Sources and fixtures are original.
 
 ## Goal
 
-Fill Leo and return i13byte ASCII of Hello, World! as result of the transition main.
+Compile Leo and return the 13-byte ASCII of Hello, World! as the result of the main transition.
 
-The Leo circuits return typic data instead of printing text: the transition exposes an array of13u8. program.json identifies the local program; no deploy or network transaction is required.
+Leo circuits return typed data instead of printing text: the transition exposes an array of 13 u8. program.json identifies the local program; no deploy or network transaction is required.
 
 ## Toolchain and reproduction
 
@@ -41,7 +41,7 @@ Output array [72u8,101u8,108u8,108u8,111u8,44u8,32u8,87u8,111u8,114u8,108u8,100u
 
 Artifact created: yes. syntax verified: no. behavior verified: no.
 
-Documented source; no native parser/compiler/runtime performed for this item.
+Documented source; no native parser/compiler/runtime was run for this item.
 
 Blockers: Leo compiler/runtime not set up; local build and evaluation pending.
 

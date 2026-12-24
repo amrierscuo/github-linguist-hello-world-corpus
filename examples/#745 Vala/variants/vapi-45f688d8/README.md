@@ -2,17 +2,17 @@
 
 Binding Vala for an original C function; distinguished by an entrypoint Vala.
 
-Provenience: original example written for the role of this suffix.
+Origin: original example written for the role of this suffix.
 
 Main artifact: `hello.vapi`.
 
-Control provided, from the folder of the variant:
+Planned check, from the variant folder:
 
 ```text
 valac --vapidir=. --pkg hello -X -I. --directory=work -o hello main.vala greeting.c; work/hello
 ```
 
-Expected result: accepted binding and stdout Hello, World!.
+Expected result: binding accepted and stdout Hello, World!
 
 Status: created; syntax and behavior not verified.
 

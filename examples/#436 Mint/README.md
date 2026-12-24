@@ -13,11 +13,11 @@ Run `mint build; node render.cjs with jsdom`.
 <details>
 <summary>Earlier instructions and evidence</summary>
 
-Fill out a Main Mint component and show greeting in a paragraph.
+Compile a Mint Main component and show the greeting in a paragraph.
 
 Canonical type `programming`, language_id `968740319`.
 
-Suggested toolchain: Mint compiler compatible with the syntax typed Html.
+Suggested toolchain: Mint compiler compatible with the typed Html syntax.
 
 From the example directory:
 
@@ -25,11 +25,11 @@ From the example directory:
 mint build
 ```
 
-Expected result: successful compilation; application shows Hello, World!.
+Expected result: compilation succeeded; the application shows Hello, World!.
 
-The syntax Html is documented in the guide; the compatibility with the available compiler version must be verified.
+The Html syntax is documented in the guide; the compatibility with the available compiler version must be verified.
 
-Initial state: created; syntax and behavioral verification pending. Toolchain not yet performed: syntax and behavior remain pending.
+Initial state: created; syntax and behavioral verification pending. Toolchain not yet run: syntax and behavior remain pending.
 
 Sources:
 

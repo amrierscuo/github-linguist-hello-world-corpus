@@ -1,6 +1,6 @@
 # #040 AspectJ
 
-Print Hello, World! from an AspectJ before advice, applied to the execution of the Java HelloWorld.greet method through weaving in compilation.
+Print Hello, World! from an AspectJ before advice, applied to the execution of the Java method HelloWorld.greet through compile-time weaving.
 
 ## File
 
@@ -11,10 +11,10 @@ Print Hello, World! from an AspectJ before advice, applied to the execution of t
 
 AspectJ ajc/aspectjrt 1.9.22; Microsoft OpenJDK 21.0.12.1; Sources and bytecode Java 17.x
 
-Download `aspectjtools-1.9.22.jar` and `aspectjrt-1.9.22.jar` from directories
-Maven officers listed below; place them in a tool folder outside the
+Download `aspectjtools-1.9.22.jar` and `aspectjrt-1.9.22.jar` from the official
+Maven directories listed below; place them in a tool folder outside the
 corpus. The following commands use relative paths for simplicity: adapt them
-to the actual location of JAR. Run from the example folder with
+to the actual location of the JARs. Run from the example folder with
 JDK 21 (the test used Microsoft OpenJDK 21.0.12.1 ).
 
 ```powershell
@@ -23,10 +23,10 @@ java -cp aspectjtools-1.9.22.jar org.aspectj.tools.ajc.Main -17 -classpath aspec
 java -cp "build;aspectjrt-1.9.22.jar" HelloWorld
 ```
 
-On Linux/macOS replace `;` with `:` in classpath.
-`build` out of the files to be delivered. `ajc` compiles both sources and
-apply the weaving; the Java `greet` method is empty, so the observed print
-It comes from the AspectJ advice in `Greeting.aj`. You don't need a runtime agent.
+On Linux/macOS replace `;` with `:` in the classpath.
+`build` is not among the files to be delivered. `ajc` compiles both sources and
+applies the weaving; the Java `greet` method is empty, so the observed print
+comes from the AspectJ advice in `Greeting.aj`. You don't need a runtime agent.
 
 ## Expected result
 
@@ -36,10 +36,10 @@ ajc exit 0; program exit 0, stdout is exactly Hello, World! followed by a newlin
 
 syntax verified. behavior verified.
 
-Source AspectJ .aj compiled and woven with ajc. The Java class has greeted empty: the result checks that the advice really produces greeting.
+AspectJ .aj source compiled and woven with ajc. The Java class has an empty greet: the result checks that the advice really produces the greeting.
 
 Actual Windows x64 test of 2026-10-08T11:01:56.068379+00:00: [log](verification/result.json).
-The log includes hash SHA-256 of the source, observed versions, commands, exit codes, stdout and stderr.
+The log includes the SHA-256 hash of the source, observed versions, commands, exit codes, stdout and stderr.
 
 ## Primary sources
 

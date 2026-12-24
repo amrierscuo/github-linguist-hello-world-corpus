@@ -17,27 +17,27 @@ The genuine pMARS assembler accepted the original warrior. Its generated load li
 
 Canonical entry `Redcode`, type `programming`, language_id `321`.
 
-Upload an original Redcode warrior with ASCII greeting codes in its data segment.
+Load an original Redcode warrior with the ASCII codes of the greeting in its data segment.
 
 ## Toolchain and reproduction
 
 Required genuine pmars compiler/runtime, unavailable / not verified. Test environment: **Windows x64, Ubuntu 24.04 WSL2 for Linux tools**.
 
-It requires pMARS ICWS - 94 with CORESIZE 8000 and access to the memory view of the simulator.
+It requires pMARS ICWS-94 with CORESIZE 8000 and access to the memory view of the simulator.
 
-Command/procedure from the directory of the example, unless explicit indications:
+Command/procedure from the directory of the example, unless explicitly indicated otherwise:
 
 ```text
 pmars -a hello.cw; pmars hello.cw hello.cw
 ```
 
-Expected result: Hello, World! in output or compliant data, according to the scope described.
+Expected result: Hello, World! in the output or in the conforming data, according to the described scope.
 
 ## Status and evidence
 
 Artifact **created**; syntax verification **pending**; behavioral verification **pending**.
 
-Redcode does not possess I/O string: the goal is to assemble and observe the 13 operand A of the DAT, which reconstruct Hello, World!, while JMP maintains the process. Parser/simulatore missing; no claim to output console.
+Redcode does not have string I/O: the goal is to assemble and observe the 13 A operands of the DAT, which reconstruct Hello, World!, while JMP keeps the process alive. Parser/simulator missing; no claim of console output.
 
 Remaining requirements:
 

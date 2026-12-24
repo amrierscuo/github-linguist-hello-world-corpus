@@ -11,7 +11,7 @@ Run `sh iris-local.sh inside the digest-verified IRIS Community image`.
 <details>
 <summary>Earlier instructions and evidence</summary>
 
-Fill in an InterSystems class and invoke Greet.
+Compile an InterSystems class and invoke Greet.
 
 ## Toolchain
 
@@ -19,7 +19,7 @@ InterSystems IRIS ObjectScript
 
 ## Procedure
 
-In the test namespace: do $ SYSTEM.OBJ.Load ( "Hello.cls", "ck" ) then do ##class( Corpus.Hello ) .Greet ()
+In the test namespace: do $SYSTEM.OBJ.Load("Hello.cls","ck") then do ##class(Corpus.Hello).Greet()
 
 ## Expected result
 
@@ -27,7 +27,7 @@ Hello, World!
 
 ## Status
 
-Syntax and behavioral verification pending.
+Syntax and behavior verification pending.
 
 
 
