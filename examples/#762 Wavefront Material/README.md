@@ -10,7 +10,7 @@ trimesh / Python 3.13.9, 5.1.1. Test environment: **Windows x64, Ubuntu 24.04 WS
 
 Python 3.13.9, trimesh 5.1.1 and NumPy. Install the libraries in an isolated environment; the test uses the MTL/OBJ loader of the trimesh project.
 
-Comando/procedura from the directory of the example, unless explicit indications:
+Command/procedure from the directory of the example, unless explicit indications:
 
 ```text
 python verify.py

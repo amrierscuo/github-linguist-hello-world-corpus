@@ -26,7 +26,7 @@ GAMA Platform with GAML runtime; actual version to be recorded
 Commands in the example folder with the tools available in PATH. Use a temporary copy for build and output; test dependencies are isolated in work.
 
 ```text
-Aprire hello.gaml in GAMA, avviare l’esperimento greeting.
+Open hello.gaml in GAMA, start the greeting experiment.
 ```
 
 ## Expected result and status
@@ -35,7 +35,7 @@ The global/init section writes Hello, World! once.
 
 Artifact created: yes. syntax verified: no. behavior verified: no.
 
-Documented source; no native parser/compilatore/runtime performed for this item.
+Documented source; no native parser/compiler/runtime performed for this item.
 
 Commitments: GAMA/Eclipse and runtime GAML unprepared; no parser or GAMA experiment was executed.
 

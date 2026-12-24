@@ -23,7 +23,7 @@ Required genuine toolchain not available/configured, unavailable / not verified.
 
 It requires the Jolie and console.iol interpreter of the same distribution, with JVM compatible. The program invokes println@Console according to the library protocol.
 
-Comando/procedura from the directory of the example, unless explicit indications:
+Command/procedure from the directory of the example, unless explicit indications:
 
 ```text
 jolie hello.ol

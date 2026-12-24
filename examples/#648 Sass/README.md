@@ -21,7 +21,7 @@ syntax and behavior verified.
 Original Dart Sass compiler and verification of the content generated in the true CSS Chromium engine; CSS/profilo browser remain in work.
 
 Real check 2026-10-08T13:24:10.648526+00:00: [log](verification/result.json).
-The log includes SHA-256 of sorgenti/checker, versions, commands, exit codes, stdout/stderr and verification field.
+The log includes SHA-256 of sources/checker, versions, commands, exit codes, stdout/stderr and verification field.
 
 ## Primary sources
 

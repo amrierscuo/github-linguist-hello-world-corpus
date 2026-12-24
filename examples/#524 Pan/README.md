@@ -10,7 +10,7 @@ Official Quattor Pan compiler, pan compiler version: 10.8. Test environment: **W
 
 Quattor Pan 10.8 official. The fat JAR has Main-Class Compiler which only prints the version; the true CLI is pan_compiler, used in the test.
 
-Comando/procedura from the directory of the example, unless explicit indications:
+Command/procedure from the directory of the example, unless explicit indications:
 
 ```text
 java -cp /path/to/panc-10.8.jar org.quattor.pan.pan_compiler --formats json --output-dir build greeting.pan

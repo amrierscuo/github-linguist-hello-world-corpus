@@ -10,7 +10,7 @@ Official MoonBit compiler/build tool and core standard library, moon 0.1.2026092
 
 Official MoonBit and core standard library: Windows portabile distribution, MOON_HOME local. The preparation of the core uses moon bundle --target js --all from the directory lib/core.
 
-Comando/procedura from the directory of the example, unless explicit indications:
+Command/procedure from the directory of the example, unless explicit indications:
 
 ```text
 moon run --target js cmd/main

@@ -19,7 +19,7 @@ Canonical entry and order from reference/languages.yml. The source and fixtures 
 
 Render NetLinx+ ERB and get the startup program with Hello, World!.
 
-ERB.new /result(binding) interpolates audience in .axs.erb template and produces NetLinx source. The test really checks the ERB renderr; the compilazione/esecuzione NetLinx of the result remains pending.
+ERB.new /result(binding) interpolates audience in .axs.erb template and produces NetLinx source. The test really checks the ERB renderr; the NetLinx compilation/execution of the result remains pending.
 
 ## Toolchain and reproduction
 

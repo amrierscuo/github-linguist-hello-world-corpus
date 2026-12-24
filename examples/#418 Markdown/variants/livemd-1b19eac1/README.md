@@ -9,7 +9,7 @@ Required toolchain: Python 3.13.9 + markdown-it-py 4.2.0. The exact toolchain ve
 Proposed verification procedure, not performed, by the directory of the variant:
 
 ```text
-Livebook: importare hello.livemd e valutare la cella
+Livebook: import hello.livemd and evaluate the cell
 ```
 
 Expected result: Hello, World! in cell

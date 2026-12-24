@@ -18186,7 +18186,7 @@
           "examples/#312 Inform 7/variants/i7x-25250f70/README.md"
         ],
         "build_command": null,
-        "run_or_check_command": "inform7 -internal <risorse-vendor> -external build/external -transient build/transient -no-index -no-problems -no-census-update -format=Inform6/16 -source hello.ni -o build/hello.inf; inform6 -wSDv8 build/hello.inf build/hello.z8; dfrotz -m build/hello.z8 (stdin: quit plus newline)",
+        "run_or_check_command": "inform7 -internal <vendor-resources> -external build/external -transient build/transient -no-index -no-problems -no-census-update -format=Inform6/16 -source hello.ni -o build/hello.inf; inform6 -wSDv8 build/hello.inf build/hello.z8; dfrotz -m build/hello.z8 (stdin: quit plus newline)",
         "expected_result": "Transcript contains Hello, World!; quit closes the final menu and the runtime ends with exit 0.",
         "sources": [
           "https://github.com/ganelson/inform/releases/tag/v10.1.2",

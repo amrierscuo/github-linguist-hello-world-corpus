@@ -20,7 +20,7 @@ Suggested toolchain: MetaTrader 5 MetaEditor/compiler.
 From the example directory:
 
 ```sh
-Compilare hello.mq5 in MetaEditor; eseguire lo script nel terminale di prova.
+Compile hello.mq5 in MetaEditor; run the script in the test terminal.
 ```
 
 Expected result: compilation without errors; Experts register contains Hello, World!.

@@ -18,7 +18,7 @@ The glyphs and the commentary of the font are original: an external font is not 
 
 Recorded status: syntax verified; behavior verified. Toolchain: Python 3.13.9 + pyfiglet 1.0.4. See [log](verification/verification.log).
 
-Sources of linguaggio/formato and original implementations:
+Sources for the language/format and original implementations:
 
 - [FIGfont — original specification](https://github.com/cmatsuoka/figlet/blob/master/figfont.txt)
 - [pyfiglet — parser and renderer](https://github.com/pwaller/pyfiglet)

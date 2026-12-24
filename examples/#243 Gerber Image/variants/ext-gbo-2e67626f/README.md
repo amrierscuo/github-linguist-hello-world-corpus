@@ -13,7 +13,7 @@ indicates an external temporary directory; dependencies and compiled products do
 part of the deliverable.
 
 ```text
-PyGerber originale: caricare hello.gbo come Gerber RS-274X, renderizzare e verificare visivamente Hello, World!.
+original PyGerber: load hello.gbo as Gerber RS-274X, render and visually verify Hello, World!.
 ```
 
 Expected result: Parser without errors; PNG law Hello, World! with comma and exclamation point.

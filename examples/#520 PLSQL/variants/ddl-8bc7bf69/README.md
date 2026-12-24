@@ -13,7 +13,7 @@ Required toolchain: Oracle Database and SQL*Plus. The exact toolchain version fo
 Proposed verification procedure, not performed, by the directory of the variant:
 
 ```text
-Oracle DB schema temporaneo isolato: @hello.ddl; leggere default nel dictionary; eliminare schema di test
+Isolated temporary Oracle DB schema: @hello.ddl; read the default in the dictionary; drop the test schema
 ```
 
 Expected result: Default message = Hello, World!

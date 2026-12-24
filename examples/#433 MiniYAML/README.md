@@ -24,7 +24,7 @@ Suggested toolchain: OpenRA MiniYaml parser original.
 From the example directory:
 
 ```sh
-Caricare hello.yaml con OpenRA.MiniYaml.FromFile e confrontare Greeting/Text.
+Load hello.yaml with OpenRA.MiniYaml.FromFile and compare Greeting/Text.
 ```
 
 Expected result: a Greeting node, son Text equal to Hello, World!.

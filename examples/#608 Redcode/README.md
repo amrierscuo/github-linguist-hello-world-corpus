@@ -25,7 +25,7 @@ Required genuine pmars compiler/runtime, unavailable / not verified. Test enviro
 
 It requires pMARS ICWS - 94 with CORESIZE 8000 and access to the memory view of the simulator.
 
-Comando/procedura from the directory of the example, unless explicit indications:
+Command/procedure from the directory of the example, unless explicit indications:
 
 ```text
 pmars -a hello.cw; pmars hello.cw hello.cw

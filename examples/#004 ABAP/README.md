@@ -36,7 +36,7 @@ normalized by this version of abaplint to its profile `v793` (on-premise 758 ),
 as reported in the log.
 
 Runtime verification: create `ZHELLO_WORLD` report in a system ** SAP AS ABAP
-classic**, import the source, use sintassi/attivazione control and then
+classic**, import the source, use the syntax/activation check and then
 `Execute` (F8) in ABAP Editor. The list must contain `Hello, World!`.
 There is no local executable to be compiled separately.
 

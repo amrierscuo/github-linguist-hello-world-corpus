@@ -23,10 +23,10 @@ Required genuine toolchain not available/configured, unavailable / not verified.
 
 native .kicad_pcb 20221018 version compatible with KiCad 7. The file contains two layers copper, silkscreen and Edge.Cuts; no component or routing is necessary for the objective.
 
-Comando/procedura from the directory of the example, unless explicit indications:
+Command/procedure from the directory of the example, unless explicit indications:
 
 ```text
-kicad-cli pcb export svg --layers F.Silkscreen,Edge.Cuts --output build/ hello.kicad_pcb; aprire la scheda in PCB Editor e controllare testo e bordo
+kicad-cli pcb export svg --layers F.Silkscreen,Edge.Cuts --output build/ hello.kicad_pcb; open the board in PCB Editor and check text and edge
 ```
 
 Expected result: KiCad loads the card and SVG shows rectangular edge and Hello, World!.

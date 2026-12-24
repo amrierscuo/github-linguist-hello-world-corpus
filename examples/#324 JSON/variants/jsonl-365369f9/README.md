@@ -13,7 +13,7 @@ Required toolchain: Python 3.13.9 json standard library. The log records the ver
 Proposed verification procedure, not performed, by the directory of the variant:
 
 ```text
-Lettore JSON Lines: decodificare ogni riga come JSON e leggere greeting
+JSON Lines reader: decode each line as JSON and read greeting
 ```
 
 Expected result: A record with greeting Hello, World!
@@ -35,7 +35,7 @@ Primary sources:
 
 Additive test actually performed:
 
-Parsing JSON/JSON Lines real of the canonical grammar alone; no progetto/configurazione application scheme has been validated.
+Parsing JSON/JSON Lines real of the canonical grammar alone; no project/application configuration schema has been validated.
 
 Log: `verification/native.json`. The proposed procedures above that were not run are distinct from the commands recorded in the log.
 

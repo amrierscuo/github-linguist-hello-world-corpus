@@ -10,7 +10,7 @@ Official Clue native compiler and embedded Lua interpreter, clue 3.4.7. Test env
 
 Official portable distribution Clue 3.4.7 Windows x64 from the ClueLang/Clue. --dontsave repository prevents creating the Lua generated in the example folder; --execute uses the embedded feature interpreter.
 
-Comando/procedura from the example directory, except the build directory explicitly indicated:
+Command/procedure from the example directory, except the build directory explicitly indicated:
 
 ```text
 clue --dontsave --execute hello.clue

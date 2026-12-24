@@ -10,7 +10,7 @@ Genuine GNU Pic and groff ASCII renderr, GNU pic (groff) version 1.23.0. Test en
 
 Authentic GNU Pic/groff 1.23.0.
 
-Comando/procedura from the directory of the example, unless explicit indications:
+Command/procedure from the directory of the example, unless explicit indications:
 
 ```text
 pic hello.pic; groff -p -Tascii hello.pic

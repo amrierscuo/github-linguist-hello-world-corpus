@@ -12,7 +12,7 @@ Control provided, from the folder of the variant:
 Wolfram Notebook frontend: open hello.nb, evaluate Input cell
 ```
 
-Expected result: notebook visualizza/stampa Hello, World!.
+Expected result: notebook displays/prints Hello, World!.
 
 Status: created; syntax and behavior not verified.
 

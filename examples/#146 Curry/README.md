@@ -26,9 +26,9 @@ PAKCS or another Curry implementation; actual version to be recorded
 Commands in the example folder with the toolchain available in PATH. Use a temporary copy: databases, objects, audio and other test outputs do not belong to the corpus.
 
 ```text
-Nella REPL PAKCS: :load Hello
-Poi valutare: main
-Infine: :quit
+In the PAKCS REPL: :load Hello
+Then evaluate: main
+Finally: :quit
 ```
 
 ## Expected result and status
@@ -37,7 +37,7 @@ stdout Hello, World! followed by newline.
 
 Artifact created: yes. syntax verified: no. behavior verified: no.
 
-The source is documented; native parser/compilatore/runtime has not been performed for this item.
+The source is documented; native parser/compiler/runtime has not been performed for this item.
 
 Commitments: PAKCS/KiCS2 and its runtime not available; no Curry parser has been executed.
 

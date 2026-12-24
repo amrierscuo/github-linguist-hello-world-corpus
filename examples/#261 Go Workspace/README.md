@@ -10,7 +10,7 @@ Official Go toolchain workspace loader and compiler, go version go1.27.1 windows
 
 Go 1.27.1 portable Windows x64. go.work lists app and greeting; app requires example.org/corpus/greeting v0.0.0. The workspace resolves that dependency to the local directory. The test uses GOPROXY=off, GOSUMDB=off, GOTOOLCHAIN=local and caches under work.
 
-Comando/procedura from the directory of the example, unless explicit indications:
+Command/procedure from the directory of the example, unless explicit indications:
 
 ```text
 go work edit -json; go run ./app

@@ -8,7 +8,7 @@ inform7 version 10.1.2 'Krypton' (29 August 2022); Inform 6 Inform 6.41 for Linu
 
 ## Commands and procedure
 
-inform7 -internal <risorse-vendor> -external build/external -transient build/transient -no-index -no-problems -no-census-update -format=Inform6/16 -source hello.ni -o build/hello.inf; inform6 -wSDv8 build/hello.inf build/hello.z8; dfrotz -m build/hello.z8 (stdin: quit plus newline)
+inform7 -internal <vendor-resources> -external build/external -transient build/transient -no-index -no-problems -no-census-update -format=Inform6/16 -source hello.ni -o build/hello.inf; inform6 -wSDv8 build/hello.inf build/hello.z8; dfrotz -m build/hello.z8 (stdin: quit plus newline)
 
 ## Expected result
 

@@ -23,10 +23,10 @@ Required authentic toolchain not available/configured, unavailable / not verifie
 
 Requires a historical Android toolchain with llvm-rs-cc and a compatible RenderScript/FilterScript runtime. RenderScript is deprecated; the current toolchain here is not configured.
 
-Comando/procedura from the directory of the example, unless explicit indications:
+Command/procedure from the directory of the example, unless explicit indications:
 
 ```text
-Progetto Android con SDK/Build Tools storici che supportano FilterScript: compilare hello.fs; invocare ScriptC_hello.forEach_root su allocation U8 lunga 13 e copiarne i byte sul lato Java
+Android project with historical SDK/Build Tools that support FilterScript: compile hello.fs; invoke ScriptC_hello.forEach_root on a U8 allocation of length 13 and copy its bytes on the Java side
 ```
 
 Expected result: Kernel compiled; allocation equal to Hello, World!.

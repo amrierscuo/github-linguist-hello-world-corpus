@@ -21,7 +21,7 @@ syntax and behavior verified.
 The .dsc is a source package descriptor, with MD5, SHA - 1 and SHA-256 real of the original tar.gz included. The deterministic archive contains only hello.txt, without warnings.
 
 Actual verification of 2026-10-08T11:56:17.956022+00:00 on WSL Ubuntu 24.04.3 x86_64: [log](verification/result.json).
-Hash of sorgenti/checker, real versions and commands, output codes, stdout/stderr and test limits are in the log.
+Hash of sources/checker, real versions and commands, output codes, stdout/stderr and test limits are in the log.
 
 ## Primary sources and format reference
 

@@ -9,10 +9,10 @@ Required toolchain: Node.js 22.20.0. The exact toolchain version for this varian
 Proposed verification procedure, not performed, by the directory of the variant:
 
 ```text
-njs -c o nginx -t con js_import hello.njs; chiamare handler solo su 127.0.0.1 e arrestare server
+njs -c or nginx -t with js_import hello.njs; call handler only on 127.0.0.1 and stop server
 ```
 
-Expected result: Hello, World! in log/valore/risposta or geometry according to the role; PAC returns DIRECT without network.
+Expected result: Hello, World! in log/value/response or geometry according to the role; PAC returns DIRECT without network.
 
 Individual status: artifact created `true`, syntax verified `false`, behavior verified `false`. Greeting data or configuration alone does not establish execution.
 

@@ -27,10 +27,10 @@ Required native toolchain unavailable or not configured, unavailable version / n
 
 This module explicitly chooses that Component Pascal runtime; GPCP console is a different library and is not supposed.
 
-Comando/procedura from the example directory, except the build directory explicitly indicated:
+Command/procedure from the example directory, except the build directory explicitly indicated:
 
 ```text
-BlackBox Component Builder: aprire Hello.cp come modulo di una copia di lavoro; compilare il modulo; invocare il comando Hello.Say e controllare il log.
+BlackBox Component Builder: open Hello.cp as a module of a working copy; compile the module; invoke the Hello.Say command and check the log.
 ```
 
 Expected result: Filled form; Hello.Say command available; log with Hello, World! and newline.

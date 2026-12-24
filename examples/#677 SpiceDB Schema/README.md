@@ -20,7 +20,7 @@ Suggested toolchain: SpiceDB and zed in isolated environment.
 From the example directory:
 
 ```sh
-zed validate hello.zed; valutare la caveat greeting in un backend SpiceDB isolato con message="Hello, World!".
+zed validate hello.zed; evaluate the greeting caveat in an isolated SpiceDB backend with message="Hello, World!".
 ```
 
 Expected result: accepted scheme; caveat greeting true only for Hello, World!.

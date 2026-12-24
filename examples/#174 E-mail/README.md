@@ -21,7 +21,7 @@ syntax and behavior verified.
 All addresses use the example.invalid illustrative domain. The file has newline CRLF and charset UTF - 8. This is a local message test: no e-mail is sent.
 
 Actual verification of 2026-10-08T11:56:14.159762+00:00 on Windows x64: [log](verification/result.json).
-Hash of sorgenti/checker, real versions and commands, output codes, stdout/stderr and test limits are in the log.
+Hash of sources/checker, real versions and commands, output codes, stdout/stderr and test limits are in the log.
 
 ## Primary sources and format reference
 

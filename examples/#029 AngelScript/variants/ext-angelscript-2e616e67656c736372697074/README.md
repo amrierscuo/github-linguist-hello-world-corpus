@@ -1,6 +1,6 @@
 # 0029 AngelScript: variant `.angelscript`
 
-Role: Textual Alias of the same format and of the same programma/dataset of the original model.
+Role: Textual Alias of the same format and of the same program/dataset of the original model.
 
 Variant type: **alias**. Byte-identical copy of examples/#029 AngelScript/hello.as
 
@@ -13,7 +13,7 @@ indicates an external temporary directory; dependencies and compiled products do
 part of the deliverable.
 
 ```text
-AngelScript host originale: compilare e invocare la funzione del file hello.angelscript con lo stesso engine del modello.
+Original AngelScript host: compile and invoke the function of the file hello.angelscript with the same engine as the model.
 ```
 
 Expected result: Compilation bytecode and VM: exit 0; stdout exactly Hello, World! followed by newline.

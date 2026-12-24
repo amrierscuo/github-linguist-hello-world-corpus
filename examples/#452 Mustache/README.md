@@ -10,7 +10,7 @@ Existing Pystache Mustache compiler/renderer, 0.6.8. Test environment: **Windows
 
 Python and Pystache 0.6.8; isolated installation under work.
 
-Comando/procedura from the directory of the example, unless explicit indications:
+Command/procedure from the directory of the example, unless explicit indications:
 
 ```text
 python verify.py hello.mustache

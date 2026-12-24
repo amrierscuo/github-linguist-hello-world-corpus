@@ -29,7 +29,7 @@ Handler put writes Hello, World! in the Message Box.
 
 Syntax and behavioral verification pending.
 
-HelloWorld script identifies a script-only stack; greeting is in the original manager.The runtime/compatibilità of the version must be recorded before the positive claim.
+HelloWorld script identifies a script-only stack; greeting is in the original manager.The runtime/compatibility of the version must be recorded before the positive claim.
 
 Remaining requirements:
 - Engine LiveCode not predisposed; loading stack and handler pending.

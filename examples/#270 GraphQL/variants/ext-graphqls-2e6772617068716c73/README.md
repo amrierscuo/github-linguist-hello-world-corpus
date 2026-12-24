@@ -17,7 +17,7 @@ indicates an external temporary directory; dependencies and compiled products do
 part of the deliverable.
 
 ```text
-GraphQL buildSchema(readFileSync("hello.graphqls")); query { greeting } con resolver saluto e confronto risultato.
+GraphQL buildSchema(readFileSync("hello.graphqls")); query { greeting } with greeting resolver and result comparison.
 ```
 
 Expected result: greeting= Hello, World!; correct Reader control and null input; PASS.

@@ -12,7 +12,7 @@ Proposed verification procedure, not performed, by the directory of the variant:
 tsc -p hello.tsconfig.json; node build/hello.js
 ```
 
-Expected result: Recognized configuration; inserimento/nome of greeting according to the role. For the theme: color rule, no emission of greeting.
+Expected result: Recognized configuration; insertion/name of the greeting according to the role. For the theme: color rule, no emission of greeting.
 
 Individual status: artifact created `true`, syntax verified `true`, behavior verified `false`. Greeting data or configuration alone does not establish execution.
 

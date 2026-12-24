@@ -13,7 +13,7 @@ indicates an external temporary directory; dependencies and compiled products do
 part of the deliverable.
 
 ```text
-Reader HTML del modello: caricare hello.html.hl e controllare il DOM h1; per .html.hl usare inoltre il frontend HTML/Hoplon dedicato.
+HTML reader of the model: load hello.html.hl and check the DOM h1; for .html.hl also use the dedicated HTML/Hoplon frontend.
 ```
 
 Expected result: Zero errors parser; heading Hello, World!; PASS.

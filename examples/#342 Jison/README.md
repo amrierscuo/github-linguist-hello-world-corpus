@@ -10,13 +10,13 @@ Official Jison grammar compiler/parser generator, jison 0.4.18. Test environment
 
 Jison 0.4.18 and Node.js 22.20.0. hello.jison includes scanners, start symbol and behavior action; the generated JavaScript remains in build.
 
-Comando/procedura from the directory of the example, unless explicit indications:
+Command/procedure from the directory of the example, unless explicit indications:
 
 ```text
 npm install --prefix .tools jison@0.4.18; node verify.cjs .tools build
 ```
 
-Expected result: Parser generated; accettati/rifiutati input as expected; Hello, World! result.
+Expected result: Parser generated; inputs accepted/rejected as expected; result Hello, World!.
 
 ## Status and evidence
 

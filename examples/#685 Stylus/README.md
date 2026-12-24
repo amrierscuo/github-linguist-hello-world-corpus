@@ -10,7 +10,7 @@ Official stylus compiler/parser, 0.64.0. Test environment: **Windows x64, Ubuntu
 
 Authentic Stylus 0.64.0 compiler.
 
-Comando/procedura from the directory of the example, unless explicit indications:
+Command/procedure from the directory of the example, unless explicit indications:
 
 ```text
 npm install --prefix .tools stylus@0.64.0; node verify.cjs .tools build

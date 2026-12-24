@@ -23,7 +23,7 @@ Observed toolchain: Zig 0.15.2.
 
 Real ambition: Manifest ZON original with fingerprint assigned by zig init; zig build accepts the local package and the program produces Hello, World! on stderr.
 
-Log: `verification/result.json`; SHA-256 of each sorgente/supporto of the variant, commands, exit code and actual output. Build/cache remain under `work/verify_extensions_561_836`.
+Log: `verification/result.json`; SHA-256 of each source/support file of the variant, commands, exit code and actual output. Build/cache remain under `work/verify_extensions_561_836`.
 
 Primary sources:
 

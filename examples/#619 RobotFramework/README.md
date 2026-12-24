@@ -10,7 +10,7 @@ Official Robot Framework test parser and execution engine — Robot Framework 7.
 
 Official Robot Framework 7.5 and Python 3.13.9.
 
-Comando/procedura from the directory of the example, unless explicit indications:
+Command/procedure from the directory of the example, unless explicit indications:
 
 ```text
 python -m robot --outputdir build --log NONE --report NONE hello.robot

@@ -9,7 +9,7 @@ Required toolchain: original ERB Ruby3.2.3; NetLinx compiler/runtime not set up.
 Proposed verification procedure, not performed, by the directory of the variant:
 
 ```text
-ruby render.rb; poi NetLinx Studio include di hello.axi nel progetto di test
+ruby render.rb; then NetLinx Studio include of hello.axi in the test project
 ```
 
 Expected result: Includes generated with Hello, World!; runtime hanging controller

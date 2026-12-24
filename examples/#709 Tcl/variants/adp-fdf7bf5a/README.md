@@ -12,7 +12,7 @@ Control provided, from the folder of the variant:
 NaviServer: ns_adp_parse -file hello.adp
 ```
 
-Expected result: HTML/testo Hello, World!.
+Expected result: HTML/text Hello, World!.
 
 Status: created; syntax and behavior not verified.
 

@@ -43,10 +43,10 @@ World of Warcraft native addon loader, unavailable / not verified. Test environm
 
 The Interface 110200 field declares a 11.2.0 retail target, not a pretext for compatibility with any future version. For other clients, please explicitly update that target and check with the client loader. Source: Blizzard original UI sources distributed in the mirror indicated.
 
-Comando/procedura from the directory of the example, unless explicit indications:
+Command/procedure from the directory of the example, unless explicit indications:
 
 ```text
-Nel client compatibile, collocare Greeting.toc e Greeting.lua in Interface/AddOns/Greeting; abilitare l’addon; ricaricare l’interfaccia e osservare il saluto nella chat.
+In the compatible client, place Greeting.toc and Greeting.lua in Interface/AddOns/Greeting; enable the addon; reload the interface and watch the greeting in the chat.
 ```
 
 Expected result: Loader accepts Greeting.toc, charge Greeting.lua and appears Hello, World! in the chat.

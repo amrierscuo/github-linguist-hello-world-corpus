@@ -10,7 +10,7 @@ Chris Pressey reference Befunge- 93 interpreter, 2.25. Test environment: **Ubunt
 
 Requires the reference interpreter Befunge- 93 v2.25 by Chris Pressey. Unvaried compilation of the upstream: gcc -O2 -o bef bef.c. Run from the directory of the example with a relative short name; the historical interpreter has limited path buffers.
 
-Comando/procedura from the example directory:
+Command/procedure from the example directory:
 
 ```text
 bef -q hello.befunge

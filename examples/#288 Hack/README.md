@@ -26,7 +26,7 @@ HHVM/Hack and hh_client typechecker; actual versions to be recorded
 Commands in the example folder with the tools available in PATH. Use a temporary copy for build and output; test dependencies are isolated in work.
 
 ```text
-Con progetto Hack appropriato: hh_client
+With a suitable Hack project: hh_client
 ```
 
 ```text
@@ -39,7 +39,7 @@ stdout Hello, World! followed by newline.
 
 Artifact created: yes. syntax verified: no. behavior verified: no.
 
-Documented source; no native parser/compilatore/runtime performed for this item.
+Documented source; no native parser/compiler/runtime performed for this item.
 
 Commitments: HHVM/Hack and typechecker not available; verification pending.
 

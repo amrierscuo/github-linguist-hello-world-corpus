@@ -36,7 +36,7 @@ Primary sources:
 
 Additive test actually performed:
 
-Parsing JSON/JSON Lines real of the canonical grammar alone; no progetto/configurazione application scheme has been validated.
+Parsing JSON/JSON Lines real of the canonical grammar alone; no project/application configuration schema has been validated.
 
 Log: `verification/native.json`. The proposed procedures above that were not run are distinct from the commands recorded in the log.
 

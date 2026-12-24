@@ -17,4 +17,4 @@ Primary sources:
 - [Original asset, immutable commit](https://github.com/Unity-Technologies/2d-techdemos/blob/6593d544df2ea598e51f5cf1d7165d5ed42ceba7/Assets/Tilemap/Destructible/Explosion/explosion.anim)
 - [Original license](https://github.com/Unity-Technologies/2d-techdemos/blob/6593d544df2ea598e51f5cf1d7165d5ed42ceba7/LICENSE.md)
 - [Unity text format](https://docs.unity3d.com/Manual/FormatDescription.html)
-- [Tipo AnimationClip](https://docs.unity3d.com/ScriptReference/AnimationClip.html)
+- [AnimationClip type](https://docs.unity3d.com/ScriptReference/AnimationClip.html)

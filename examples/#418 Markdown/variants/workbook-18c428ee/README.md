@@ -9,7 +9,7 @@ Required toolchain: Python 3.13.9 + markdown-it-py 4.2.0. The exact toolchain ve
 Proposed verification procedure, not performed, by the directory of the variant:
 
 ```text
-Xamarin Workbooks storico: aprire hello.workbook, selezionare Console e valutare cella
+Historical Xamarin Workbooks: open hello.workbook, select Console and evaluate the cell
 ```
 
 Expected result: Hello, World! in the console

@@ -2,7 +2,7 @@
 
 Role: Grammar Yecc, which produces the greeting from four tokens.
 
-Type: **adapted**. Starting model: examples/#196 Erlang/hello.erl; adattato/originale content for this suffix.
+Type: **adapted**. Starting model: examples/#196 Erlang/hello.erl; adapted/original content for this suffix.
 
 Original variable adapted to the role of the suffix; the existing main files are not modified. No verification is inherited from the model.
 

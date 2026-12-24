@@ -4,7 +4,7 @@
 
 **Syntax and behavior verified** for `.properties`. Unchanged suffix variant; main example status unchanged. [Recorded evidence](../../verification/native_20261104_followup_2e70726f70657274696573.json).
 
-Role: Java properties: pair chiave/valore without section header.
+Role: Java properties: key/value pair without section header.
 
 Origin: Original source written for the specific role of the variant, using the mentioned documentation.
 
@@ -13,7 +13,7 @@ Required toolchain: Python 3.13.9 stdlib configparser. The exact toolchain versi
 Proposed verification procedure, not performed, by the directory of the variant:
 
 ```text
-Esaminare il file con il lettore originale del prodotto. Per unità systemd: systemd-analyze verify FILE (solo offline; non installare/avviare).
+Examine the file with the product's original reader. For systemd units: systemd-analyze verify FILE (offline only; do not install/start).
 ```
 
 Expected result: the configuration is recognized and the specified value or description contains the greeting. This does not establish runtime behavior.

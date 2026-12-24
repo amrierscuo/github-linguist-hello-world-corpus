@@ -31,7 +31,7 @@ The documented command verifies the types, but does not run main. OCaml extracti
 
 Initial state: created; syntax and behavioral verification pending. native toolchain not yet performed: syntax and behavior verifications remain pending.
 
-Sources of linguaggio/formato and original implementations:
+Sources for the language/format and original implementations:
 
 - [F* — toolchain guide](https://fstar-lang.org/tutorial/book/part1/part1_getting_off_the_ground.html)
 - [FStar.IO — original interface](https://github.com/FStarLang/FStar/blob/master/ulib/FStar.IO.fsti)

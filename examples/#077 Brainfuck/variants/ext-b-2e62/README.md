@@ -1,6 +1,6 @@
 # 0077 Brainfuck: variant `.b`
 
-Role: Textual Alias of the same format and of the same programma/dataset of the original model.
+Role: Textual Alias of the same format and of the same program/dataset of the original model.
 
 Variant type: **alias**. Byte-identical copy of examples/#077 Brainfuck/hello.bf
 
@@ -13,7 +13,7 @@ indicates an external temporary directory; dependencies and compiled products do
 part of the deliverable.
 
 ```text
-Interprete Brainfuck originale: eseguire hello.b e confrontare stdout.
+Original Brainfuck interpreter: run hello.b and compare stdout.
 ```
 
 Expected result: exact stdout Hello, World! followed by newline; exit 0.

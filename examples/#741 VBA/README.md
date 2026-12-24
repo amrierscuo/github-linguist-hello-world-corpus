@@ -24,7 +24,7 @@ Suggested toolchain: Microsoft Office VBA host.
 From the example directory:
 
 ```sh
-Importare hello.bas, eseguire HelloWorld e leggere la Immediate Window.
+Import hello.bas, run HelloWorld and read the Immediate Window.
 ```
 
 Expected result: Hello, World! in the immediate window.

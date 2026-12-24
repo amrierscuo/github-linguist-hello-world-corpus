@@ -23,7 +23,7 @@ Required genuine ligo compiler/runtime, unavailable / not verified. Test environ
 
 Requires a LIGO release that supports ReasonLIGO; modern releases may have removed the frontend.
 
-Comando/procedura from the directory of the example, unless explicit indications:
+Command/procedure from the directory of the example, unless explicit indications:
 
 ```text
 ligo interpret result --init-file hello.religo --syntax reasonligo

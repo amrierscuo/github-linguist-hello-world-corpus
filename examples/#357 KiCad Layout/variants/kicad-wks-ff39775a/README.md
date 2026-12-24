@@ -9,7 +9,7 @@ Required toolchain: Required genuine toolchain not available/configured, unavail
 Proposed verification procedure, not performed, by the directory of the variant:
 
 ```text
-KiCad Drawing Sheet Editor: aprire hello.kicad_wks
+KiCad Drawing Sheet Editor: open hello.kicad_wks
 ```
 
 Expected result: Hello, World! in sheet

@@ -10,7 +10,7 @@ Actual NPM project npmrc parser/config reader, 11.14.1. Test environment: **Wind
 
 NPM real 11.14.1. Copy .npmrc in a temporary project with private package.json and use two empty config files to isolate the project.
 
-Comando/procedura from the directory of the example, unless explicit indications:
+Command/procedure from the directory of the example, unless explicit indications:
 
 ```text
 npm --userconfig /path/to/empty-user.npmrc --globalconfig /path/to/empty-global.npmrc config get init-author-name

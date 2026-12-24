@@ -27,10 +27,10 @@ Required native toolchain unavailable or not configured, unavailable version / n
 
 It requires IIS with the Classic ASP feature and the VBScript engine. Use a dedicated local site. cscript.exe exists, but does not provide the ASP Response object and does not demonstrate the validity of the page.
 
-Comando/procedura from the example directory, except the build directory explicitly indicated:
+Command/procedure from the example directory, except the build directory explicitly indicated:
 
 ```text
-IIS locale con ASP abilitato: pubblicare hello.asp nel sito di prova; curl http://localhost:<porta>/hello.asp
+Local IIS with ASP enabled: publish hello.asp in the test site; curl http://localhost:<port>/hello.asp
 ```
 
 Expected result: HTTP 200; body containing exactly the Hello, World! greeting, with possible newline of end of page.

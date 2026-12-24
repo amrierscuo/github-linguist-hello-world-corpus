@@ -21,7 +21,7 @@ syntax and behavior verified.
 The type checker and the official normalizer solve targets: Text and interpolation. Source does not matter network resources.
 
 Actual verification of 2026-10-08T11:56:10.980886+00:00 on Windows x64: [log](verification/result.json).
-Hash of sorgenti/checker, real versions and commands, output codes, stdout/stderr and test limits are in the log.
+Hash of sources/checker, real versions and commands, output codes, stdout/stderr and test limits are in the log.
 
 ## Primary sources and format reference
 

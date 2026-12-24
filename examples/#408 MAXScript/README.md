@@ -20,7 +20,7 @@ Suggested toolchain: Autodesk 3ds Max MAXScript runtime.
 From the example directory:
 
 ```sh
-Eseguire fileIn "hello.ms" nel MAXScript Listener di una scena di prova.
+Run fileIn "hello.ms" in the MAXScript Listener of a test scene.
 ```
 
 Expected result: Listener shows Hello, World! and newline.

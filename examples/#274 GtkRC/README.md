@@ -23,7 +23,7 @@ Required genuine toolchain not available/configured, unavailable / not verified.
 
 Requires GTK 2.24, development header and local display or Xvfb. The runtime library has been extracted under work, but the widget test requirements are not configured.
 
-Comando/procedura from the directory of the example, unless explicit indications:
+Command/procedure from the directory of the example, unless explicit indications:
 
 ```text
 cc check.c -o build/check $(pkg-config --cflags --libs gtk+-2.0); xvfb-run build/check hello.gtkrc

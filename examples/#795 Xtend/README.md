@@ -26,7 +26,7 @@ Eclipse Xtend compiler/Xbase, version to be recorded
 Commands from the example folder; use tools installed in PATH and a temporary copy for build/output. The test dependencies are isolated in work.
 
 ```text
-Eclipse Xtend: compilare Hello.xtend nel progetto Java di prova e avviare Hello.main
+Eclipse Xtend: compile Hello.xtend in the test Java project and run Hello.main
 ```
 
 ## Expected result and status

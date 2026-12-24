@@ -10,7 +10,7 @@ Official Netlify Redirect Parser, 16.1.1. Test environment: **Windows x64, Ubunt
 
 Official Netlify parser 16.1.1, Node 22.20.0.
 
-Comando/procedura from the directory of the example, unless explicit indications:
+Command/procedure from the directory of the example, unless explicit indications:
 
 ```text
 npm install --prefix .tools @netlify/redirect-parser@16.1.1; node verify.cjs .tools

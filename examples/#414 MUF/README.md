@@ -15,12 +15,12 @@ Send a Hello, World! message to the local user in a MUCK test environment.
 
 Canonical type `programming`, language_id `219`.
 
-Suggested toolchain: Fuzzball MUCK with compilatore/interprete MUF.
+Suggested toolchain: Fuzzball MUCK with compiler/interpreter MUF.
 
 From the example directory:
 
 ```sh
-Compilare hello.muf come programma nel server MUCK locale di prova e invocarlo.
+Compile hello.muf as a program in the local test MUCK server and invoke it.
 ```
 
 Expected result: compiled program; the user who performs it receives Hello, World!.

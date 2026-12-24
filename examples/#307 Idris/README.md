@@ -15,7 +15,7 @@ Type and run a main Idris that uses putStrLn.
 
 ## Toolchain
 
-Idris; scegliere/registrare a version compatible with .idr
+Idris; choose/record a version compatible with .idr
 
 ## Commands and procedure
 

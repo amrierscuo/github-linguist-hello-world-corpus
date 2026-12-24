@@ -20,7 +20,7 @@ Expected result: exact stdout `Hello, World!\n`, 0. output
 
 Recorded status: syntax verified; behavior verified. Toolchain: Erlang OTP 25 / ERTS 13.2.2.5 original compile:file + BEAM runtime. See [log](verification/verification.log).
 
-Sources of linguaggio/formato and original implementations:
+Sources for the language/format and original implementations:
 
 - [Erlang — modules and output](https://www.erlang.org/doc/system/seq_prog.html)
 

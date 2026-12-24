@@ -2,7 +2,7 @@
 
 Role: Melange Dylan interface that imports a function from a header C. Original text form based on the Basic Use section of Melange documentation; the companion C implements the greeting.
 
-Type: **adapted**. Starting model: examples/#172 Dylan/hello.dylan; adattato/originale content for this suffix.
+Type: **adapted**. Starting model: examples/#172 Dylan/hello.dylan; adapted/original content for this suffix.
 
 Original variable adapted to the role of the suffix; the existing main files are not modified. No verification is inherited from the model.
 
@@ -13,7 +13,7 @@ indicates an external temporary directory; dependencies and compiled products do
 part of the deliverable.
 
 ```text
-melange hello.intr <output>/hello.dylan; cc -c greeting.c -o <output>/greeting.o; compilare i binding generati e collegare l’oggetto nel progetto Dylan/Mindy compatibile; invocare il binding della funzione hello_world.
+melange hello.intr <output>/hello.dylan; cc -c greeting.c -o <output>/greeting.o; compile the generated bindings and link the object in the compatible Dylan/Mindy project; invoke the binding of the hello_world function.
 ```
 
 Expected result: Melange generates bindings for hello_world; the connected consumer Dylan invokes the C function and Hello, World! print.

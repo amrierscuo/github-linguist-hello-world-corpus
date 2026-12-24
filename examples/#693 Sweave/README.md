@@ -10,7 +10,7 @@ Original R Sweave document engine, R version 4.3.3 ( 2024-02-29 ) -- "Angel Food
 
 GNU R4.3.3 and original Sweave. The log records R_HOME and relocated distribution libraries.
 
-Comando/procedura from the directory of the example, unless explicit indications:
+Command/procedure from the directory of the example, unless explicit indications:
 
 ```text
 R --vanilla --slave -e 'utils::Sweave("hello.rnw",output="build/hello.tex")'
@@ -22,7 +22,7 @@ Expected result: Hello, World! in the conformed result, according to the framewo
 
 Artifact **created**; syntax **verified**; behavior **verified**.
 
-R performs cat in the chunk results=tex; the generated document contains the exact greeting. Scope: Sweave and LaTeX generated, without compilazione/impaginazione TeX.
+R performs cat in the chunk results=tex; the generated document contains the exact greeting. Scope: Sweave and LaTeX generated, without TeX compilation/typesetting.
 
 Remaining requirements:
 

@@ -21,7 +21,7 @@ syntax and behavior verified.
 std.debug.print writes on stderr: the checker compares that stream, does not invent stdout.
 
 Real check 2026-10-08T13:38:42.134007+00:00: [log](verification/result.json).
-The log includes SHA-256 of sorgenti/checker, versions, commands, exit codes, stdout/stderr and verification field.
+The log includes SHA-256 of sources/checker, versions, commands, exit codes, stdout/stderr and verification field.
 
 ## Primary sources
 

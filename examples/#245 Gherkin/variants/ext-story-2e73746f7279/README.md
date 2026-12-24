@@ -2,7 +2,7 @@
 
 Role: JBehave Story (Scenario/Given/When/Then), distinct from the Feature header of Gherkin feature.
 
-Type: **adapted**. Starting model: examples/#245 Gherkin/hello.feature; adattato/originale content for this suffix.
+Type: **adapted**. Starting model: examples/#245 Gherkin/hello.feature; adapted/original content for this suffix.
 
 Original variable adapted to the role of the suffix; the existing main files are not modified. No verification is inherited from the model.
 
@@ -13,7 +13,7 @@ indicates an external temporary directory; dependencies and compiled products do
 part of the deliverable.
 
 ```text
-JBehave StoryParser: leggere hello.story e collegare step bindings del progetto di test temporaneo.
+JBehave StoryParser: read hello.story and link step bindings of the temporary test project.
 ```
 
 Expected result: Hello, World!

@@ -10,7 +10,7 @@ Original dcwatson/bbcode Python parser/renderer, 1.1.0. Test environment: **Wind
 
 Toolchain: Python 3.13.9 and parser/renderer dcwatson/bbcode 1.1.0. Here the dependence is isolated in work; for reproduction you can install it in a venv.
 
-Comando/procedura from the example directory:
+Command/procedure from the example directory:
 
 ```text
 python -m pip install bbcode==1.1.0; python verify.py hello.bbcode

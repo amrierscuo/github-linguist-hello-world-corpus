@@ -23,7 +23,7 @@ Required genuine toolchain not available/configured, unavailable / not verified.
 
 Requires HIP/ROCm or compatible NVIDIA backend, hipcc and GPU/runtime available. The code controls allocation, launch, synchronization, copy and release errors.
 
-Comando/procedura from the directory of the example, unless explicit indications:
+Command/procedure from the directory of the example, unless explicit indications:
 
 ```text
 hipcc hello.hip -o build/hello; ./build/hello
@@ -35,7 +35,7 @@ Expected result: Kernel executed; exact readback Hello, World!; exit 0.
 
 Artifact **created**; syntax verification **pending**; behavioral verification **pending**.
 
-The greeting comes from bytes written by the kernel. The compilation as normal C++ would ignore semantica/device HIP and is not presented as a verification. Hardware/toolchain absent.
+The greeting comes from bytes written by the kernel. The compilation as normal C++ would ignore semantics/device HIP and is not presented as a verification. Hardware/toolchain absent.
 
 Remaining requirements:
 

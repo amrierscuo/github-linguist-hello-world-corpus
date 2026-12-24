@@ -39,7 +39,7 @@ stdout Hello, World! followed by newline; launch and synchronization without err
 
 Artifact created: yes. syntax verified: no. behavior verified: no.
 
-The source is documented; native parser/compilatore/runtime has not been performed for this item.
+The source is documented; native parser/compiler/runtime has not been performed for this item.
 
 Commitments: nvcc and an environment GPU CUDA verifiable are not prepared; compilation and execution device remain pending.
 

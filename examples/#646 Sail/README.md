@@ -20,7 +20,7 @@ Sail compiler/interpreter
 
 ## Procedure
 
-sail -i hello.sail; in REPL evaluate and record actual valore/comando greeting.
+sail -i hello.sail; in REPL evaluate and record the actual greeting value/command.
 
 ## Expected result
 

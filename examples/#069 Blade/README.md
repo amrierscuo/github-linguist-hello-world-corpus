@@ -26,7 +26,7 @@ Laravel 12.x with compatible PHP and a configured application; actual version to
 Command from the example folder, with the toolchain indicated available in the PATH. Run the build in a temporary copy to keep the generated files out of the corpus.
 
 ```text
-Copiare hello.blade.php e verify.php nella root di un’app Laravel configurata, poi: php verify.php
+Copy hello.blade.php and verify.php into the root of a configured Laravel app, then: php verify.php
 ```
 
 ## Expected result and status

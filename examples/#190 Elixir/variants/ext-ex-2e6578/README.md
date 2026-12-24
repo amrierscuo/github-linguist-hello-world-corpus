@@ -13,7 +13,7 @@ indicates an external temporary directory; dependencies and compiled products do
 part of the deliverable.
 
 ```text
-elixirc -o <output> hello.ex; verificare stdout della valutazione del corpo della unità Elixir.
+elixirc -o <output> hello.ex; verify the stdout of the evaluation of the Elixir unit body.
 ```
 
 Expected result: exact stdout `Hello, World!\n`, 0. output

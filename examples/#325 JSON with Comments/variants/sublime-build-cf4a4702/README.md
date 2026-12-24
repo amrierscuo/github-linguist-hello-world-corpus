@@ -1,6 +1,6 @@
 # 0325: JSON with Comments: `.sublime-build`
 
-Role: Build system Sublime per program Original Node.
+Role: Sublime build system for the original Node program.
 
 Origin: Original source written for the specific role of the variant, using the mentioned documentation.
 
@@ -9,10 +9,10 @@ Required toolchain: Node.js 22.20.0 + jsonc-parser 3.3.1. The log records the ve
 Proposed verification procedure, not performed, by the directory of the variant:
 
 ```text
-Aprire/interpretare con VS Code o Sublime Text secondo il ruolo; il file è solo un fixture e non viene installato nelle preferenze utente.
+Open/interpret with VS Code or Sublime Text according to the role; the file is only a fixture and is not installed in the user preferences.
 ```
 
-Expected result: Recognized configuration; inserimento/nome of greeting according to the role. For the theme: color rule, no emission of greeting.
+Expected result: Recognized configuration; insertion/name of the greeting according to the role. For the theme: color rule, no emission of greeting.
 
 Individual status: artifact created `true`, syntax verified `true`, behavior verified `false`. Greeting data or configuration alone does not establish execution.
 

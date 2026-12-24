@@ -22,7 +22,7 @@ objdump -d -r -s hello.o > hello.d-objdump
 ```text
 ldc2 -betterC hello.d -of=hello
 ./hello
-Confrontare il dump rigenerato con hello.d-objdump.
+Compare the regenerated dump with hello.d-objdump.
 ```
 
 ## Expected result and status

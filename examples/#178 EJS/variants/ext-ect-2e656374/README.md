@@ -2,7 +2,7 @@
 
 Role: ECT template: CoffeeScript interpolation of the @greeting member, not an EJS JavaScript expression.
 
-Type: **adapted**. Starting model: examples/#178 EJS/hello.ejs; adattato/originale content for this suffix.
+Type: **adapted**. Starting model: examples/#178 EJS/hello.ejs; adapted/original content for this suffix.
 
 Original variable adapted to the role of the suffix; the existing main files are not modified. No verification is inherited from the model.
 
@@ -13,7 +13,7 @@ indicates an external temporary directory; dependencies and compiled products do
 part of the deliverable.
 
 ```text
-Node ECT originale: renderizzare hello.ect con greeting="Hello, World!" e confrontare h1.
+original Node ECT: render hello.ect with greeting="Hello, World!" and compare h1.
 ```
 
 Expected result: Hello, World!

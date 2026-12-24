@@ -2,7 +2,7 @@
 
 Role: Assembly NASM x86- 64 Linux ELF64, distinguished by the syntax GNU of the model.
 
-Type: **adapted**. Starting model: examples/#041 Assembly/hello.s; adattato/originale content for this suffix.
+Type: **adapted**. Starting model: examples/#041 Assembly/hello.s; adapted/original content for this suffix.
 
 Original variable adapted to the role of the suffix; the existing main files are not modified. No verification is inherited from the model.
 

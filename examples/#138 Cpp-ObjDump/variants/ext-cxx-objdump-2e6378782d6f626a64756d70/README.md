@@ -13,7 +13,7 @@ indicates an external temporary directory; dependencies and compiled products do
 part of the deliverable.
 
 ```text
-Rigenerare disassembly con objdump -d -C sul binario C++ originale in output esterno e confrontare con hello.cxx-objdump.
+Regenerate the disassembly with objdump -d -C on the original C++ binary in an external output and compare with hello.cxx-objdump.
 ```
 
 Expected result: Dump ELF x86_64 with <main>: and .rodata section; strings identifies Hello, World!; the executable ends 0 with greeting.

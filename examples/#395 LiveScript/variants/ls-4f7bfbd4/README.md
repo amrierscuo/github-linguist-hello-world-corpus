@@ -9,7 +9,7 @@ Required toolchain: livescript 1.6.0; Node 22.20.0. The exact toolchain version 
 Proposed verification procedure, not performed, by the directory of the variant:
 
 ```text
-Usare la toolchain del README principale sul file hello._ls; eventuali file generati e rinomine richieste dal compilatore vanno in una directory di lavoro.
+Use the toolchain from the main README on the file hello._ls; any generated files and renames required by the compiler go in a working directory.
 ```
 
 Exit 0; Hello, World! plus newline.

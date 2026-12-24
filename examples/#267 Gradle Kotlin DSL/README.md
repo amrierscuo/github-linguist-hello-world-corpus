@@ -10,7 +10,7 @@ Official Gradle distribution Kotlin DSL, 8.14.3; JDK 21. Test environment: **Win
 
 Official grade 8.14.3, Kotlin embedded 2.0.21 and JDK 21. Do not need Kotlin plugins downloaded. Run in a copy of work with Gradle cache isolated.
 
-Comando/procedura from the directory of the example, unless explicit indications:
+Command/procedure from the directory of the example, unless explicit indications:
 
 ```text
 gradle --no-daemon --offline --console=plain --max-workers=1 -q hello

@@ -9,7 +9,7 @@ Main artifact: `hello.pubxml`.
 Control provided, from the folder of the variant:
 
 ```text
-MSBuild hello.pubxml /t:Greeting (process/project isolato)
+MSBuild hello.pubxml /t:Greeting (isolated process/project)
 ```
 
 Expected result: well-formed XML that preserves the greeting; application schema and import have not been verified.

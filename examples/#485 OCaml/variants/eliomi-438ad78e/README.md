@@ -9,7 +9,7 @@ Required toolchain: OCaml 4.14.1. The exact toolchain version for this variant w
 Proposed verification procedure, not performed, by the directory of the variant:
 
 ```text
-Eliom originale: compilare greeting.eliomi e greeting.eliom lato server
+Original Eliom: compile greeting.eliomi and greeting.eliom server side
 ```
 
 Expected result: Server interface with greeting string

@@ -10,10 +10,10 @@ GNU G++ and GNU objdump genuine C++ ELF disassembly, GNU objdump ( GNU Binutils 
 
 GNU G++ 13.3.0 and Binutils objdump/strings 2.42 on Ubuntu 24.04 x86_64. hello.cpp is the source source source; hello.cppobjdump is the real output of the tool and is the canonical data entry. Run from the build directory with a relative short track name to avoid personal paths
 
-Comando/procedura from the example directory, except the build directory explicitly indicated:
+Command/procedure from the example directory, except the build directory explicitly indicated:
 
 ```text
-In una directory build isolata: g++ -std=c++17 -O0 <example>/hello.cpp -o hello; objdump -drwC -s hello > hello.cppobjdump; strings -a hello; ./hello
+In an isolated build directory: g++ -std=c++17 -O0 <example>/hello.cpp -o hello; objdump -drwC -s hello > hello.cppobjdump; strings -a hello; ./hello
 ```
 
 Expected result: Dump ELF x86_64 with <main>: and .rodata section; strings identifies Hello, World!; the executable ends 0 with greeting.

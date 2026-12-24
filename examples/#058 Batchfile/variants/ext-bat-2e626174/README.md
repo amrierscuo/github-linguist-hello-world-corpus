@@ -1,6 +1,6 @@
 # 0058 Batchfile: variant `.bat`
 
-Role: Textual Alias of the same format and of the same programma/dataset of the original model.
+Role: Textual Alias of the same format and of the same program/dataset of the original model.
 
 Variant type: **alias**. Byte-identical copy of examples/#058 Batchfile/hello.cmd
 

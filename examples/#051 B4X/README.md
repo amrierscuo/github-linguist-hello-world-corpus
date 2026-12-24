@@ -21,10 +21,10 @@ B4J.exe, unavailable / not verified. Test environment: **Windows x64**.
 
 Requires B4J and a compatible JDK. Add Main.bas as the source module of a new non-UI project. The IDE creates the project attributes and metadata.
 
-Comando/procedura from the example directory:
+Command/procedure from the example directory:
 
 ```text
-B4J IDE: File > New > Non-UI Project; sostituire il modulo Main con Main.bas; Run in Release; controllare il log.
+B4J IDE: File > New > Non-UI Project; replace the Main module with Main.bas; Run in Release; check the log.
 ```
 
 Expected result: Successful Build and a Hello, World! row in the application log.

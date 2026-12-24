@@ -13,7 +13,7 @@ Required toolchain: Oracle Database and SQL*Plus. The exact toolchain version fo
 Proposed verification procedure, not performed, by the directory of the variant:
 
 ```text
-SQL*Plus di test: @hello.fnc; SELECT corpus_greeting FROM dual
+Test SQL*Plus: @hello.fnc; SELECT corpus_greeting FROM dual
 ```
 
 Expected result: Hello, World!

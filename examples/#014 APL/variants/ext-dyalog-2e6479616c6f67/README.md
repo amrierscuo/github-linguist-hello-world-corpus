@@ -13,7 +13,7 @@ indicates an external temporary directory; dependencies and compiled products do
 part of the deliverable.
 
 ```text
-Dyalog: caricare hello.dyalog come sorgente testuale e valutare il corpo nel workspace di prova.
+Dyalog: load hello.dyalog as a textual source and evaluate the body in the test workspace.
 ```
 
 Exit 0; vacuum stderr; stdout exactly Hello, World! and a LF/CRLF terminator ( CRLF observed on Windows) in dzaima/APL. dialect

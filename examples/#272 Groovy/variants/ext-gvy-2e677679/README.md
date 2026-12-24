@@ -4,7 +4,7 @@
 
 **Syntax and behavior verified** on November 4, 2026. Execute unchanged Groovy source and unchanged GString/Simple template drivers. Aggregate .groovy preserves the prior unchanged main proof. [Evidence](../../verification/native_20261104_272_variants_result.json).
 
-Role: Textual Alias of the same format and of the same programma/dataset of the original model.
+Role: Textual Alias of the same format and of the same program/dataset of the original model.
 
 Variant type: **alias**. Byte-identical copy of examples/#272 Groovy/hello.groovy
 

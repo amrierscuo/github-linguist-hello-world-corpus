@@ -21,7 +21,7 @@ syntax and behavior verified.
 The original compiler generates Python; the verification reads the real constant from the generated module.
 
 Real check 2026-10-08T13:30:04.884795+00:00: [log](verification/result.json).
-The log includes SHA-256 of sorgenti/checker, versions, commands, exit codes, stdout/stderr and verification field.
+The log includes SHA-256 of sources/checker, versions, commands, exit codes, stdout/stderr and verification field.
 
 ## Primary sources
 

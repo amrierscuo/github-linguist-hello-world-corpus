@@ -9,7 +9,7 @@ Required toolchain: Python 3.13.9 + Mako 1.4.3. The exact toolchain version for 
 Proposed verification procedure, not performed, by the directory of the variant:
 
 ```text
-Usare la toolchain del README principale sul file hello.mao; eventuali file generati e rinomine richieste dal compilatore vanno in una directory di lavoro.
+Use the toolchain from the main README on the file hello.mao; any generated files and renames required by the compiler go in a working directory.
 ```
 
 Expected result: stdout Hello, World! and LF, exit 0.

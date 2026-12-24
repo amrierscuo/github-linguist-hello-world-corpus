@@ -35,7 +35,7 @@ greeting.txt contains Hello, World! followed by newline.
 
 Artifact created: yes. syntax verified: no. behavior verified: no.
 
-Documented source; no native parser/compilatore/runtime performed for this item.
+Documented source; no native parser/compiler/runtime performed for this item.
 
 Blockers: Proprietary GAMS runtime not set up; parsing and put execution remain pending.
 

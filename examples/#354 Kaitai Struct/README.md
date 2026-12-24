@@ -10,7 +10,7 @@ Official Kaitai Struct Scala compiler JavaScript build and Python runtime, compi
 
 Compiler Kaitai Struct official 0.11.0, build JavaScript of the compiler Original scale, and runtime Python kaitaistruct 0.11. greeting.bin contains the original bytes HW, 0x0d and thirteen greeting characters.
 
-Comando/procedura from the directory of the example, unless explicit indications:
+Command/procedure from the directory of the example, unless explicit indications:
 
 ```text
 npm install --prefix .tools kaitai-struct-compiler@0.11.0 js-yaml@4.1.0; python -m pip install kaitaistruct==0.11; node compile.cjs .tools build; python verify.py build greeting.bin

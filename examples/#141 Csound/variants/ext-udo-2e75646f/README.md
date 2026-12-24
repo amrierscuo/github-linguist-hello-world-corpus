@@ -2,7 +2,7 @@
 
 Role: Csound user-defined opcode included in the companion orchestra.
 
-Type: **adapted**. Starting model: examples/#141 Csound/hello.orc; adattato/originale content for this suffix.
+Type: **adapted**. Starting model: examples/#141 Csound/hello.orc; adapted/original content for this suffix.
 
 Original variable adapted to the role of the suffix; the existing main files are not modified. No verification is inherited from the model.
 

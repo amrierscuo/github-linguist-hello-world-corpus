@@ -23,7 +23,7 @@ wit-parser 0.240.0 / official Rust, rustc 1.90.0 ( 1159e78c4 2025-09-14 ). Test 
 
 Rust 1.90.0 and crate official wit-parser 0.240.0, fixed in the poster. Use CARGO_HOME and CARGO_TARGET_DIR external to the example; Cargo.lock retains the resolution.
 
-Comando/procedura from the directory of the example, unless explicit indications:
+Command/procedure from the directory of the example, unless explicit indications:
 
 ```text
 cargo run --locked --manifest-path Cargo.toml -- hello.wit

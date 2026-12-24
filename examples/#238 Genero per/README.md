@@ -36,7 +36,7 @@ fglform hello.per
 ```
 
 ```text
-Aprire hello.42f con OPEN WINDOW ... WITH FORM in un programma Genero BDL.
+Open hello.42f with OPEN WINDOW ... WITH FORM in a Genero BDL program.
 ```
 
 ## Expected result and status
@@ -45,7 +45,7 @@ The form shows the LABEL greeting_label with Hello, World! text.
 
 Artifact created: yes. syntax verified: no. behavior verified: no.
 
-Documented source; no native parser/compilatore/runtime performed for this item.
+Documented source; no native parser/compiler/runtime performed for this item.
 
 Commitments: Toolchain owner Genero form and front-end not prepared; compilation/rendering pendants.
 

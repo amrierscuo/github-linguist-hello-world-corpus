@@ -10,7 +10,7 @@ Official Julia native runtime, julia version 1.13.1. Test environment: **Windows
 
 Official portable Julia 1.13.1 Windows x64. The archive is verified against the SHA-256 from the official versions.json. JULIA_DEPOT_PATH is isolated in the working directory.
 
-Comando/procedura from the directory of the example, unless explicit indications:
+Command/procedure from the directory of the example, unless explicit indications:
 
 ```text
 julia --startup-file=no --history-file=no hello.jl

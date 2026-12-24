@@ -30,7 +30,7 @@ Original TempleOS/HolyC; actual version to be recorded
 Commands in the example folder with the tools available in PATH. Use a temporary copy for build and output; test dependencies are isolated in work.
 
 ```text
-Nel terminale TempleOS: #include "hello.hc"
+In the TempleOS terminal: #include "hello.hc"
 ```
 
 ## Expected result and status
@@ -39,7 +39,7 @@ Print emits Hello, World! followed by newline.
 
 Artifact created: yes. syntax verified: no. behavior verified: no.
 
-Documented source; no native parser/compilatore/runtime performed for this item.
+Documented source; no native parser/compiler/runtime performed for this item.
 
 Commitments: TempleOS and compiler/runtime HolyC not available; no verification with GCC replacement.
 

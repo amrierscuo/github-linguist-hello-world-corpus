@@ -23,10 +23,10 @@ Required genuine toolchain not available/configured, unavailable / not verified.
 
 It requires the Myghty historical engender and a compatible Python version, according to its API Interpreter.
 
-Comando/procedura from the directory of the example, unless explicit indications:
+Command/procedure from the directory of the example, unless explicit indications:
 
 ```text
-Configurare Myghty Interpreter con component_root della cartella e invocare hello.myt con name=World.
+Configure Myghty Interpreter with the folder's component_root and invoke hello.myt with name=World.
 ```
 
 Expected result: Hello, World!

@@ -19,7 +19,7 @@ Salt local state runtime
 
 ## Procedure
 
-salt-call --local --file-root=<cartella> state.apply hello
+salt-call --local --file-root=<folder> state.apply hello
 
 ## Expected result
 

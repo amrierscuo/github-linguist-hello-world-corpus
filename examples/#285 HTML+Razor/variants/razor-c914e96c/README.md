@@ -13,7 +13,7 @@ Required toolchain: ASP.NET Core Razor with .NET SDK and host application; actua
 Proposed verification procedure, not performed, by the directory of the variant:
 
 ```text
-SDK .NET con Blazor: aggiungere Hello.razor a un progetto e renderizzare il componente
+.NET SDK with Blazor: add Hello.razor to a project and render the component
 ```
 
 Expected result: Element p with Hello, World!

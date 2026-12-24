@@ -18,7 +18,7 @@ content of:before is Hello, World!; color rgb( 18, 69, 120 ); pass=true.
 
 syntax and behavior verified.
 
-The file uses Less variables, interpolation and nesting. The original compiler generates CSS; Chromium loads the CSS and controls stile/computed content real. hello.html is the consumer/checker; CSS compiled and browser profile are only in work.
+The file uses Less variables, interpolation and nesting. The original compiler generates CSS; Chromium loads the CSS and controls style/computed content real. hello.html is the consumer/checker; CSS compiled and browser profile are only in work.
 
 Actual verification of 2026-10-08T12:49:26.160251+00:00 on Windows x64: [log](verification/result.json).
 The log keeps the SHA-256 of sources and checker, the actual versions and commands, exit codes, stdout/stderr and test limits.

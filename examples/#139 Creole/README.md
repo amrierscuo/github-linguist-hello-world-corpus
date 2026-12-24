@@ -10,7 +10,7 @@ Existing creoleparser Creole 1.0 renderr with Genshi, 0.7.5; 0.7.11. Test enviro
 
 Python 3.13.9, creoleparser 0.7.5 and Genshi 0.7.11. Insulated dependencies in work; to reproduce use a venv. The returnr returns byte UTF - 8, which verify.py decodes before the assertions.
 
-Comando/procedura from the example directory, except the build directory explicitly indicated:
+Command/procedure from the example directory, except the build directory explicitly indicated:
 
 ```text
 python -m pip install creoleparser==0.7.5; python verify.py hello.creole

@@ -9,7 +9,7 @@ Required toolchain: Ruby3.2.3, ERB from the standard library. The exact toolchai
 Proposed verification procedure, not performed, by the directory of the variant:
 
 ```text
-Deface: collocare hello.html.erb.deface sotto app/overrides/posts/show/ e renderizzare il fixture di vista
+Deface: place hello.html.erb.deface under app/overrides/posts/show/ and render the view fixture
 ```
 
 Expected result: A paragraph added after h1 containing Hello, World!

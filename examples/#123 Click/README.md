@@ -23,7 +23,7 @@ Required native toolchain unavailable or not configured, unavailable version / n
 
 Requires the userlevel driver of The Click Modular Router, compiled from the kohler/click repository with the standard Script element. No network card, real packet or kernel module is needed.
 
-Comando/procedura from the example directory, except the build directory explicitly indicated:
+Command/procedure from the example directory, except the build directory explicitly indicated:
 
 ```text
 click hello.click

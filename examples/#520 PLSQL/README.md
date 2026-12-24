@@ -24,7 +24,7 @@ Suggested toolchain: Oracle Database and SQL *Plus.
 From the example directory:
 
 ```sh
-sqlplus <connessione-di-prova> @hello.sql
+sqlplus <test-connection> @hello.sql
 ```
 
 Expected result: DBMS_OUTPUT contains Hello, World!.

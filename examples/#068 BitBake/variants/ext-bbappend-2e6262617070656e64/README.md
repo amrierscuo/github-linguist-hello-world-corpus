@@ -7,7 +7,7 @@ The append was applied to hello_1.0.bb. The original corpus variant retains the 
 BitBake branch 2.10 (runtime 2.9.1), Python 3.12.3 and en_US.UTF-8. Copy the variant files into the temporary layer of the main sample. For .bbappend, BBFILES must also discover ${LAYERDIR}/*.bbappend. Use a Linux filesystem that supports Unix sockets. The main README documents the private locale.
 
 ```text
-Nel layer temporaneo configurato: bitbake -p; bitbake hello -c build
+In the configured temporary layer: bitbake -p; bitbake hello -c build
 ```
 
 Artifact **created**; syntax **verified**; behavior **verified**.

@@ -9,7 +9,7 @@ Required toolchain: Lua 5.4.8 native Linux build from original sources. The exac
 Proposed verification procedure, not performed, by the directory of the variant:
 
 ```text
-luarocks lint corpus-hello-1.0-1.rockspec; in build locale generare il tar del fixture e luarocks make
+luarocks lint corpus-hello-1.0-1.rockspec; in a local build, generate the fixture's tar and luarocks make
 ```
 
 Expected result: Descriptor registered; module returns Hello, World!

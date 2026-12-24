@@ -21,7 +21,7 @@ syntax and behavior verified.
 SVG original with text node; no embedded font. The browser interprets the true SVG and produces a screenshot.
 
 Real check 2026-10-08T13:23:05.345487+00:00: [log](verification/result.json).
-The log includes SHA-256 of sorgenti/checker, versions, commands, exit codes, stdout/stderr and verification field.
+The log includes SHA-256 of sources/checker, versions, commands, exit codes, stdout/stderr and verification field.
 
 ## Primary sources
 

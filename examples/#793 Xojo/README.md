@@ -26,7 +26,7 @@ Xojo IDE/compiler, version to be recorded
 Commands from the example folder; use tools installed in PATH and a temporary copy for build/output. The test dependencies are isolated in work.
 
 ```text
-Xojo: importare CorpusGreeting.xojo_code in un progetto Console e chiamare Print(CorpusGreeting.Greeting)
+Xojo: import CorpusGreeting.xojo_code into a Console project and call Print(CorpusGreeting.Greeting)
 ```
 
 ## Expected result and status

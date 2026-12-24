@@ -18,7 +18,7 @@ echo is a builtin Elvish function. The string is listed and does not expand vari
 
 Recorded status: syntax verified; behavior verified. Toolchain: Elvish 0.21.0 windows/amd64. See [log](verification/verification.log).
 
-Sources of linguaggio/formato and original implementations:
+Sources for the language/format and original implementations:
 
 - [Elvish — tour](https://elv.sh/learn/tour.html)
 

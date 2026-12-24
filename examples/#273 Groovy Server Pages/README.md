@@ -23,10 +23,10 @@ Required genuine toolchain not available/configured, unavailable / not verified.
 
 Place hello.gsp in grails-app/views and provide the model from the controller.
 
-Comando/procedura from the directory of the example, unless explicit indications:
+Command/procedure from the directory of the example, unless explicit indications:
 
 ```text
-Applicazione Grails locale: render(view: "/hello", model: [name: "World"]); richiedere la route locale e confrontare il body
+Local Grails application: render(view: "/hello", model: [name: "World"]); request the local route and compare the body
 ```
 
 Expected result: Answer text/plain Hello, World!.

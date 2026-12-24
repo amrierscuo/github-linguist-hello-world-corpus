@@ -9,7 +9,7 @@ Required toolchain: Genuine Free Pascal compiler, 3.2.2. The exact toolchain ver
 Proposed verification procedure, not performed, by the directory of the variant:
 
 ```text
-Usare la toolchain del README principale sul file hello.lpr; eventuali file generati e rinomine richieste dal compilatore vanno in una directory di lavoro.
+Use the toolchain from the main README on the file hello.lpr; any generated files and renames required by the compiler go in a working directory.
 ```
 
 Expected result: The conformed result contains Hello, World!, according to the framework described.

@@ -25,7 +25,7 @@ Required authentic toolchain not available/configured, unavailable / not verifie
 
 It requires the VM of the Factor language and its immagine/librerie. Use the factorcode.org distribution executable, avoiding the homonymous GNU command of full factorization.
 
-Comando/procedura from the directory of the example, unless explicit indications:
+Command/procedure from the directory of the example, unless explicit indications:
 
 ```text
 factor hello.factor

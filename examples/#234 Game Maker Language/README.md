@@ -36,7 +36,7 @@ GameMaker IDE/runtime, actual version to be recorded
 Commands in the example folder with the tools available in PATH. Use a temporary copy for build and output; test dependencies are isolated in work.
 
 ```text
-Inserire hello.gml nell’evento Create di un oggetto in una room, poi eseguire il progetto.
+Put hello.gml in the Create event of an object in a room, then run the project.
 ```
 
 ## Expected result and status

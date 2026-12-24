@@ -10,7 +10,7 @@ Official Kakoune command parser and editor runtime, Kakoune unknown. Test enviro
 
 Kakoune from the Ubuntu 2022.10.31-2 package. The -version command reports "Kakoune unknown" in the package build; the source is documented by the .deb. archive The dummy terminal avoids an interactive UI.
 
-Comando/procedura from the directory of the example, unless explicit indications:
+Command/procedure from the directory of the example, unless explicit indications:
 
 ```text
 kak -n -ui dummy -e "source hello.kak; buffer '*debug*'; write build/debug.txt; quit!"

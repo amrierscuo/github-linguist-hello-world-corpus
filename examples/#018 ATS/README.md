@@ -9,7 +9,7 @@ Toolchain: ATS/Postiats 0.4.2; GCC 13.3.0. Test environment: Ubuntu 24.04 WSL2 x
 ```text
 patscc -DATS_MEMALLOC_LIBC -o hello hello.dats
 ./hello
-Per .hats/.sats compilare ed eseguire consumer.dats dalla relativa directory variants.
+For .hats/.sats, compile and run consumer.dats from the corresponding variants directory.
 ```
 
 Expected result: stdout: Hello World followed by a boss; exit 0.

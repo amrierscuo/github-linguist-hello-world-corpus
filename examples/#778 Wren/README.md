@@ -10,7 +10,7 @@ Original Wren 0.4.0 C VM / GCC, gcc (Ubuntu 13.3.0-6ubuntu2 ~ 24.04.1 ) 13.3.0. 
 
 Official Sources Wren 0.4.0 from the release tagged; GCC 13.3.0. WREN and output are external directories for the example. host.c is a small original host for the API C Wren; all VM and the parser come from the original project.
 
-Comando/procedura from the directory of the example, unless explicit indications:
+Command/procedure from the directory of the example, unless explicit indications:
 
 ```text
 Linux: gcc -std=c99 -I<WREN>/src/include -I<WREN>/src/vm -I<WREN>/src/optional host.c <WREN>/src/vm/*.c <WREN>/src/optional/*.c -lm -o <output>/wrenhost

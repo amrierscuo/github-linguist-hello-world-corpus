@@ -23,10 +23,10 @@ b, unavailable / not verified. Test environment: **Windows x64**.
 
 It requires a toolchain of Ken Thompson's historic B and his putchar library. No toolchain B has been found; it is not compiled as C.
 
-Comando/procedura from the example directory:
+Command/procedure from the example directory:
 
 ```text
-Compilatore storico B: compilare hello.b con la libreria che espone putchar; eseguire il programma risultante (comando specifico da registrare quando disponibile).
+Historical B compiler: compile hello.b with the library that provides putchar; run the resulting program (specific command to be recorded when available).
 ```
 
 Expected result: successful B compilation; stdout Hello, World! followed by newline.

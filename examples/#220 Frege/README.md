@@ -10,7 +10,7 @@ Official Frege compiler and runtime JVM jar — 3.25.153; commit 2abfb8f17a79518
 
 Official 3.25.153 and JDK 21 on Windows. On Linux the classpath separator is: instead of;. Java generated and classes remain in build.
 
-Comando/procedura from the directory of the example, unless explicit indications:
+Command/procedure from the directory of the example, unless explicit indications:
 
 ```text
 java -jar .tools/frege-3.25.153.jar -d build Hello.fr; java -cp ".tools/frege-3.25.153.jar;build" Hello

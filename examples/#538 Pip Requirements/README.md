@@ -10,7 +10,7 @@ Actual pip requirements reader/local package resolver and Python, pip 26.1 from 
 
 Pip 26.1 and Python 3.13.9 with setuptools. The test copy requirements and project in work, installs only in the temporary folder and does not use the network.
 
-Comando/procedura from the directory of the example, unless explicit indications:
+Command/procedure from the directory of the example, unless explicit indications:
 
 ```text
 python -m pip install --no-index --no-deps --no-build-isolation --target build/installed -r requirements.txt; PYTHONPATH=build/installed python -m corpus_greeting
@@ -22,7 +22,7 @@ Expected result: The conformed result contains Hello, World!, according to the f
 
 Artifact **created**; syntax **verified**; behavior **verified**.
 
-The real parser/resolver of Pip reads the local requirement, costruisce/install the original package and the installed module prints the greeting.
+The real parser/resolver of Pip reads the local requirement, builds/installs the original package and the installed module prints the greeting.
 
 Remaining requirements:
 

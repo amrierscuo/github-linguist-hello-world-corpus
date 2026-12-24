@@ -10,7 +10,7 @@ Original Universal Dependencies udtools validator and existing conllu reader, 0.
 
 In a venv: python -m pip install udtools== 0.2.8 conllu== 6.0.0. udvalidate is the entry point of the original UniversalDependencies/tools. package The local test invokes the same udtools.cli.main function from Python isolated under work.
 
-Comando/procedura from the example directory, except the build directory explicitly indicated:
+Command/procedure from the example directory, except the build directory explicitly indicated:
 
 ```text
 udvalidate --lang en --level 3 hello.conllu; python verify.py hello.conllu

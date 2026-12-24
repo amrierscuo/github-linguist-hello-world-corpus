@@ -10,7 +10,7 @@ GNU GAS and ld, Linux x86_64 syscall ABI, GNU assembler ( GNU Binutils for Ubunt
 
 Run in Linux x86_64 with GNU Binutils. In Windows use Ubuntu WSL2; this source uses GAS in syntax Intel and ABI Linux, not the PE Windows format.
 
-Comando/procedura from the example directory:
+Command/procedure from the example directory:
 
 ```text
 as --64 -o hello.o hello.s; ld -o hello hello.o; ./hello

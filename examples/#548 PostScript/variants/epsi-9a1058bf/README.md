@@ -9,7 +9,7 @@ Required toolchain: official Ubuntu Ghostscript10.02.1. The exact toolchain vers
 Proposed verification procedure, not performed, by the directory of the variant:
 
 ```text
-Ghostscript: renderizzare hello.epsi; tool EPSI originale per leggere BeginPreview
+Ghostscript: render hello.epsi; original EPSI tool to read BeginPreview
 ```
 
 Expected result: Text Hello, World! in vector rendering; white preview of 8x1 pixel

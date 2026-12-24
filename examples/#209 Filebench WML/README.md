@@ -23,7 +23,7 @@ Required authentic toolchain not available/configured, unavailable / not verifie
 
 The example does not create data files or worker processes and does not change system parameters.
 
-Comando/procedura from the directory of the example, unless explicit indications:
+Command/procedure from the directory of the example, unless explicit indications:
 
 ```text
 filebench -f hello.f

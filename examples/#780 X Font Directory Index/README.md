@@ -10,7 +10,7 @@ mkfontdir / Xvfb / xlsfonts, 7.7+6build2; 1:7.7+6build3; 2:21.1.12-1ubuntu1.6. T
 
 Linux: xfonts-utils 1:7.7+6build3, x11-utils 7.7+6build2, Xvfb 2:21.1.12-1ubuntu1.6 and Python 3.12. Serves the font path of fallback / usr/share/fonts/X11/misc. The driver copy font and alias in the external output directory; Xvfb is started without TCP and finished at the end.
 
-Comando/procedura from the directory of the example, unless explicit indications:
+Command/procedure from the directory of the example, unless explicit indications:
 
 ```text
 python3 verify.py <directory-font-output-esterna>

@@ -27,10 +27,10 @@ Required native toolchain unavailable or not configured, unavailable version / n
 
 Requires a CFML Adobe ColdFusion or Lucee engine configured locally; record its version and URL test.The cfsetting/cfcontent tags are part of the template, not simulated with a HTML rendering.
 
-Comando/procedura from the example directory, except the build directory explicitly indicated:
+Command/procedure from the example directory, except the build directory explicitly indicated:
 
 ```text
-Server Lucee/Adobe ColdFusion locale: servire hello.cfm; curl http://localhost:<porta>/hello.cfm
+Local Lucee/Adobe ColdFusion server: serve hello.cfm; curl http://localhost:<port>/hello.cfm
 ```
 
 Expected result: HTTP 200; text/plain response containing Hello, World!, without debug output.

@@ -18,7 +18,7 @@ It is a minimum markup specification, without algorithms or statements on ECMASc
 
 Recorded status: syntax verified; behavior verified. Toolchain: Node.js 22.20.0 + ecmarkup 23.0.2. See [log](verification/verification.log).
 
-Sources of linguaggio/formato and original implementations:
+Sources for the language/format and original implementations:
 
 - [Ecmarkup — TC39 project](https://github.com/tc39/ecmarkup)
 

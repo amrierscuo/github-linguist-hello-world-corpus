@@ -10,7 +10,7 @@ Official Mozilla Fluent syntax AST and runtime bundle, @fluent/syntax 0.19.0; @f
 
 Node.js 22.20.0 and official Mozilla Fluent packages set to the specified versions. .tools is placed in a work copy.
 
-Comando/procedura from the directory of the example, unless explicit indications:
+Command/procedure from the directory of the example, unless explicit indications:
 
 ```text
 npm install --prefix .tools @fluent/syntax@0.19.0 @fluent/bundle@0.19.1; node verify.cjs .tools hello.ftl

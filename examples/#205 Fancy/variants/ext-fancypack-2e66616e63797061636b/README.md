@@ -2,7 +2,7 @@
 
 Role: Descriptor Fancy Package Specification with include_files and metadata, adapted to the original implementation of the package manager; no dependency to install.
 
-Type: **adapted**. Starting model: examples/#205 Fancy/hello.fy; adattato/originale content for this suffix.
+Type: **adapted**. Starting model: examples/#205 Fancy/hello.fy; adapted/original content for this suffix.
 
 Original variable adapted to the role of the suffix; the existing main files are not modified. No verification is inherited from the model.
 
@@ -13,7 +13,7 @@ indicates an external temporary directory; dependencies and compiled products do
 part of the deliverable.
 
 ```text
-Fancy originale: File eval: "hello.fancypack"; confrontare description e include_files della Specification; eseguire greeting.fy separatamente.
+original Fancy: File eval: "hello.fancypack"; compare description and include_files of the Specification; run greeting.fy separately.
 ```
 
 Expected result: Descriptor returns a Specification with Hello, World! description and includes_files greeting.fy; companion print greeting.

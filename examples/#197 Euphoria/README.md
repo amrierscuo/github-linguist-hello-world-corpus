@@ -18,7 +18,7 @@ The 1 descriptor is the default Euphoria stdout. The program does not require ad
 
 Recorded status: syntax verified; behavior verified. Toolchain: OpenEuphoria 4.1.0 Linux x64. See [log](verification/verification.log).
 
-Sources of linguaggio/formato and original implementations:
+Sources for the language/format and original implementations:
 
 - [OpenEuphoria — Hello World](https://openeuphoria.org/wiki/view/tutHelloWorld.wc)
 

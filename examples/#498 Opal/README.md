@@ -32,7 +32,7 @@ Syntax and behavioral verification pending.
 The choice of alerts and comments -- follows the Linguist/upstream sample; it is not replaced with the Ruby Opal language or with the distinct OPAL algebric.
 
 Remaining requirements:
-- The runtime/compilatore historical dialect .opal has not been identified and prepared.
+- The runtime/compiler historical dialect .opal has not been identified and prepared.
 
 ## Primary sources
 

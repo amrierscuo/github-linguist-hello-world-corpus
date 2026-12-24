@@ -20,7 +20,7 @@ part of the deliverable.
 gfortran -x f95 -ffree-form hello.f08 -o <output>/hello; <output>/hello
 ```
 
-Expected result: Compilazione/run exit 0; exact greeting followed by newline.
+Expected result: Compilation/run exit 0; exact greeting followed by newline.
 
 ## Earlier status and evidence
 Artifact: **created**.

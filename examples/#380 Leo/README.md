@@ -41,7 +41,7 @@ Output array [72u8,101u8,108u8,108u8,111u8,44u8,32u8,87u8,111u8,114u8,108u8,100u
 
 Artifact created: yes. syntax verified: no. behavior verified: no.
 
-Documented source; no native parser/compilatore/runtime performed for this item.
+Documented source; no native parser/compiler/runtime performed for this item.
 
 Blockers: Leo compiler/runtime not set up; local build and evaluation pending.
 

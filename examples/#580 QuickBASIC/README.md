@@ -23,7 +23,7 @@ Microsoft QuickBASIC 4.5; DOS emulator
 
 ## Procedure
 
-In the DOS runtime: BC HELLO.BAS; LINK HELLO.OBJ; HELLO.EXE (record opzioni/versioni actual).
+In the DOS runtime: BC HELLO.BAS; LINK HELLO.OBJ; HELLO.EXE (record options/versions actual).
 
 ## Expected result
 

@@ -9,7 +9,7 @@ Required toolchain: Theos Logos master snapshot; This is perl 5, version 38, sub
 Proposed verification procedure, not performed, by the directory of the variant:
 
 ```text
-Theos Logos: logos.pl hello.x > generated.m; compilare ObjC con import Foundation nel progetto iOS di test
+Theos Logos: logos.pl hello.x > generated.m; compile ObjC with import Foundation in the test iOS project
 ```
 
 Expected result: iOS Log with Hello, World!

@@ -30,7 +30,7 @@ msdev hello.dsp /MAKE "Hello - Win32 Debug"
 Debug/Hello.exe
 ```
 
-Expected result: caricato/compilato project; Hello, World! and newline press console program.
+Expected result: project loaded/compiled; the console program prints Hello, World! and a newline.
 
 It is a legacy .dsp format distinct from .vcxproj; the Visual C++ 6 environment remains to be prepared.
 

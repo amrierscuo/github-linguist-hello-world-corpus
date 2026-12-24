@@ -1,6 +1,6 @@
 # #109 Cap'n Proto
 
-Analyze a Cap’n Proto scheme, create Greeting with the default value and store it in a serializzazione/lettura. cycle
+Analyze a Cap’n Proto scheme, create Greeting with the default value and store it in a serialization/reading cycle.
 
 Canonical type: `programming`; `language_id`: `52`.
 

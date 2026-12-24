@@ -18,7 +18,7 @@ ghdl -e --std=08 --workdir=work hello
 ghdl -r --std=08 --workdir=work hello --stop-time=1ns
 ```
 
-Expected result: analisi/elaborazione successful; reports notes Hello, World!..
+Expected result: analysis/elaboration successful; report note Hello, World!.
 
 Status: created; syntax and behavior not verified.
 

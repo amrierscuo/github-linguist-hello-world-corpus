@@ -12,7 +12,7 @@ Control provided, from the folder of the variant:
 Hammer: open hello.vmf in an isolated project; inspect worldspawn message
 ```
 
-Expected result: message == Hello, World!; no geometria/gioco started.
+Expected result: message == Hello, World!; no geometry/game started.
 
 Status: created; syntax and behavior not verified.
 

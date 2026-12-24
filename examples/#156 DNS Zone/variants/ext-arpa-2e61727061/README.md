@@ -2,7 +2,7 @@
 
 Role: Zone DNS reverse IPv4 for document block 192.0.2.0 / 24, with PTR and TXT greeting.
 
-Type: **adapted**. Starting model: examples/#156 DNS Zone/hello.zone; adattato/originale content for this suffix.
+Type: **adapted**. Starting model: examples/#156 DNS Zone/hello.zone; adapted/original content for this suffix.
 
 Original variable adapted to the role of the suffix; the existing main files are not modified. No verification is inherited from the model.
 

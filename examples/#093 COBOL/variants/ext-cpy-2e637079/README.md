@@ -2,7 +2,7 @@
 
 Role: COBOL Working-Storage copybook, included by COPY.
 
-Type: **adapted**. Starting model: examples/#093 COBOL/hello.cob; adattato/originale content for this suffix.
+Type: **adapted**. Starting model: examples/#093 COBOL/hello.cob; adapted/original content for this suffix.
 
 Original variable adapted to the role of the suffix; the existing main files are not modified. No verification is inherited from the model.
 

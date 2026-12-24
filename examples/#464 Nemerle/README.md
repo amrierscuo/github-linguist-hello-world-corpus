@@ -30,7 +30,7 @@ ncc -out:Hello.exe Hello.n
 ```
 
 ```text
-Eseguire Hello.exe dopo compilazione.
+Run Hello.exe after compilation.
 ```
 
 ## Expected result and status

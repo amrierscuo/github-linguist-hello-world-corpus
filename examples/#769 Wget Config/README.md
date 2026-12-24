@@ -10,7 +10,7 @@ GNU Wget, GNU Wget 1.21.4 built on linux-gnu.. Test environment: **Windows x64, 
 
 Linux: GNU Wget 1.21.4 and Python 3.12; start the command in the directory of the example.The driver sets WGETRC on the local .wgetrc, opens a temporary loopback port and closes the server at the end of the test.
 
-Comando/procedura from the directory of the example, unless explicit indications:
+Command/procedure from the directory of the example, unless explicit indications:
 
 ```text
 python3 verify.py

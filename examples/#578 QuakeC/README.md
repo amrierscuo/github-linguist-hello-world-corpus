@@ -34,7 +34,7 @@ syntax verified; behavioral verification pending.
 Builtin # 23 is bprint of the VM Quake; the real compiler can check the bytecode, but does not simulate the builtin.
 
 Real check 2026-10-08T13:16:51.441635+00:00: [log](verification/result.json).
-The log includes SHA-256 of sorgenti/checker, versions, commands, exit codes, stdout/stderr and verification field.
+The log includes SHA-256 of sources/checker, versions, commands, exit codes, stdout/stderr and verification field.
 
 Remaining requirements:
 - Quake VM fixture not available; native execution pending.

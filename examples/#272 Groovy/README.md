@@ -10,7 +10,7 @@ Official Apache Groovy compiler/runtime jar — Groovy Version: 3.0.24 JVM: 21.0
 
 Apache Groovy 3.0.24 official, JAR original present in the distribution Gradle 8.14.3; JDK 21. The test invokes java -cp groovy-3.0.24.jar groovy.ui.GroovyMain hello.groovy.
 
-Comando/procedura from the directory of the example, unless explicit indications:
+Command/procedure from the directory of the example, unless explicit indications:
 
 ```text
 groovy hello.groovy

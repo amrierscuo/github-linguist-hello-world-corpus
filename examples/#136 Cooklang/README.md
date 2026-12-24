@@ -10,7 +10,7 @@ Official CookCLI Cooklang parser — cookcli 0.37.0 - in food we trust. Test env
 
 CookCLI official 0.37.0 portable Windows x64. The recipe uses YAML frontmatter, ingredients @, cookware # and timer ~ according to the extensions supported by this version.
 
-Comando/procedura from the example directory, except the build directory explicitly indicated:
+Command/procedure from the example directory, except the build directory explicitly indicated:
 
 ```text
 cook --version; cook recipe hello.cook --format json

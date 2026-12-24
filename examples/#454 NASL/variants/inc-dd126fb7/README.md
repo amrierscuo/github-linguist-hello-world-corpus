@@ -13,7 +13,7 @@ Required toolchain: Authentic Greenbone OpenVAS NASL interpreter, openvas-nasl 2
 Proposed verification procedure, not performed, by the directory of the variant:
 
 ```text
-NASL originale: caricare driver.nasl senza target di rete
+Original NASL: load driver.nasl with no network target
 ```
 
 Expected result: Hello, World!

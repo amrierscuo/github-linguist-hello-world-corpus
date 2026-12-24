@@ -12,6 +12,6 @@ The generator writes `hello.asc` to the build directory, imports the key into an
 
 Expected result: `Hello, World! <corpus@example.invalid>` and public key Ed25519 recognized.
 
-State: syntax and behavior verified. Toolchain observed: gpg (GnuPG) 2.4.4. Log `verification/result.json` with SHA-256 of each sorgente/helper, commands, environment, exit code and real output.
+State: syntax and behavior verified. Toolchain observed: gpg (GnuPG) 2.4.4. Log `verification/result.json` with SHA-256 of each source/helper, commands, environment, exit code and real output.
 
 Primary source: [GnuPG OpenPGP Key Management](https://www.gnupg.org/documentation/manuals/gnupg/OpenPGP-Key-Management.html).

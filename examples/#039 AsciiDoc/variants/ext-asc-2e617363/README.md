@@ -4,7 +4,7 @@
 
 **Syntax and behavior verified** on November 4, 2026. Load each source with Asciidoctor.js and assert document title, the exact paragraph, rendered HTML and no diagnostics. [Evidence](../../verification/native_20261104_039_variants_result.json).
 
-Role: Textual Alias of the same format and of the same programma/dataset of the original model.
+Role: Textual Alias of the same format and of the same program/dataset of the original model.
 
 Variant type: **alias**. Byte-identical copy of examples/#039 AsciiDoc/hello.adoc
 

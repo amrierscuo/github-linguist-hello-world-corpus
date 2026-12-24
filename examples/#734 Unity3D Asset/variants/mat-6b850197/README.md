@@ -17,4 +17,4 @@ Primary sources:
 - [Original asset, immutable commit](https://github.com/Unity-Technologies/ml-agents/blob/2f97e1cbb408fe40169b720aa82a46f3f8a0a8e9/Project/Assets/ML-Agents/Examples/SharedAssets/Materials/UIDefault.mat)
 - [Original license](https://github.com/Unity-Technologies/ml-agents/blob/2f97e1cbb408fe40169b720aa82a46f3f8a0a8e9/LICENSE.md)
 - [Unity text format](https://docs.unity3d.com/Manual/FormatDescription.html)
-- [Tipo Material](https://docs.unity3d.com/ScriptReference/Material.html)
+- [Material type](https://docs.unity3d.com/ScriptReference/Material.html)

@@ -33,7 +33,7 @@ Kbuild generates hello.mod reported to hello.o; offline build accepted; module c
 
 Syntax and behavioral verification pending.
 
-Linux Kernel Module in the baseline is a .mod. hello.mod data format is the textual sample of the object list, with its illustrative path; Kbuild and hello.c provide the real context. It is not a .ko binary and cannot be loaded directly. The future predicted verification is compilazione/metadata offline; init/runtime kernel is not certified
+Linux Kernel Module in the baseline is a .mod. hello.mod data format is the textual sample of the object list, with its illustrative path; Kbuild and hello.c provide the real context. It is not a .ko binary and cannot be loaded directly. The future predicted verification is offline compilation/metadata; init/runtime kernel is not certified
 
 Remaining requirements:
 - Header/build tree kbuild kernel not prepared; offline compilation and .mod pending regeneration.

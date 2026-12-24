@@ -19,7 +19,7 @@ Scalate Scaml; Scala/JVM
 
 ## Procedure
 
-Upload hello.scaml with Scaled Engine Template and render the template; register API/versione.
+Upload hello.scaml with Scaled Engine Template and render the template; record API/version.
 
 ## Expected result
 

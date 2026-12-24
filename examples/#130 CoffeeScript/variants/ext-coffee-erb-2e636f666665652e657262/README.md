@@ -2,7 +2,7 @@
 
 Role: Template ERB Ruby of the CoffeeScript source; first ERB interpolation, then CoffeeScript.
 
-Type: **adapted**. Starting model: examples/#130 CoffeeScript/hello.coffee; adattato/originale content for this suffix.
+Type: **adapted**. Starting model: examples/#130 CoffeeScript/hello.coffee; adapted/original content for this suffix.
 
 Original variable adapted to the role of the suffix; the existing main files are not modified. No verification is inherited from the model.
 
@@ -13,7 +13,7 @@ indicates an external temporary directory; dependencies and compiled products do
 part of the deliverable.
 
 ```text
-Ruby ERB con name="World": generare hello.coffee; coffee -c hello.coffee; node hello.js
+Ruby ERB with name="World": generate hello.coffee; coffee -c hello.coffee; node hello.js
 ```
 
 Expected result: Hello, World!

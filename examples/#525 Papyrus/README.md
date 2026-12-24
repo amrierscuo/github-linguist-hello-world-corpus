@@ -27,10 +27,10 @@ Required genuine compiler/runtime, unavailable / not verified. Test environment:
 
 Requires Creation Kit Papyrus compiler, standard script Quest/Debug and runtime Skyrim with active logging.
 
-Comando/procedura from the directory of the example, unless explicit indications:
+Command/procedure from the directory of the example, unless explicit indications:
 
 ```text
-PapyrusCompiler CorpusGreeting.psc -f=TESV_Papyrus_Flags.flg -i=/path/to/SkyrimScripts -o=build; collegare a una quest di prova e attivare OnInit nel gioco locale.
+PapyrusCompiler CorpusGreeting.psc -f=TESV_Papyrus_Flags.flg -i=/path/to/SkyrimScripts -o=build; attach to a test quest and trigger OnInit in the local game.
 ```
 
 Expected result: The conformed result contains Hello, World!, according to the framework described.

@@ -21,9 +21,9 @@ Send println to a Fancy string containing greeting.
 
 Required authentic toolchain not available/configured, unavailable / not verified. Test environment: **Windows x64**.
 
-Requires the original compilatore/runtime Fancy and the compatible VM Rubinius. No manual translation in Ruby is used as proof.
+Requires the original compiler/runtime Fancy and the compatible VM Rubinius. No manual translation in Ruby is used as proof.
 
-Comando/procedura from the directory of the example, unless explicit indications:
+Command/procedure from the directory of the example, unless explicit indications:
 
 ```text
 fancy hello.fy

@@ -49,7 +49,7 @@ Required genuine toolchain not available/configured, unavailable / not verified.
 
 Requires OpenVMS and VSI MMS or MMK compatible, with DCL.
 
-Comando/procedura from the directory of the example, unless explicit indications:
+Command/procedure from the directory of the example, unless explicit indications:
 
 ```text
 MMS /DESCRIPTION=descrip.mms HELLO

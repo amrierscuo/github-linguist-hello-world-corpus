@@ -2,7 +2,7 @@
 
 Role: Scheme ESDL with Greeting type and default of the message property, not EdgeQL query.
 
-Type: **adapted**. Starting model: examples/#186 EdgeQL/hello.edgeql; adattato/originale content for this suffix.
+Type: **adapted**. Starting model: examples/#186 EdgeQL/hello.edgeql; adapted/original content for this suffix.
 
 Original variable adapted to the role of the suffix; the existing main files are not modified. No verification is inherited from the model.
 
@@ -13,7 +13,7 @@ indicates an external temporary directory; dependencies and compiled products do
 part of the deliverable.
 
 ```text
-Gel/EdgeDB in istanza temporanea: applicare lo schema hello.esdl; eseguire insert Greeting; select Greeting.message;
+Gel/EdgeDB in a temporary instance: apply the hello.esdl schema; run insert Greeting; select Greeting.message;
 ```
 
 Expected result: Hello, World!

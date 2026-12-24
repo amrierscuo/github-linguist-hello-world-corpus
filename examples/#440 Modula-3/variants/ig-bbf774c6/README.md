@@ -9,7 +9,7 @@ Required toolchain: Critical Mass Modula-3 cm3 and libm3. The exact toolchain ve
 Proposed verification procedure, not performed, by the directory of the variant:
 
 ```text
-cm3 con m3makefile del fixture; ./hello
+cm3 with the fixture's m3makefile; ./hello
 ```
 
 Expected result: Hello, World!

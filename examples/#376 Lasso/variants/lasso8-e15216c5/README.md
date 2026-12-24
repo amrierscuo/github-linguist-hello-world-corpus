@@ -9,7 +9,7 @@ Required toolchain: original Lasso9; version to be recorded. The exact toolchain
 Proposed verification procedure, not performed, by the directory of the variant:
 
 ```text
-Lasso 8: servire il template hello.lasso8 da host di test
+Lasso 8: serve the template hello.lasso8 from a test host
 ```
 
 Expected result: Hello, World! in rendering

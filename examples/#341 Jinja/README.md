@@ -10,7 +10,7 @@ Official Jinja compiler/runtime, jinja2 3.1.6. Test environment: **Windows x64, 
 
 Jinja 3.1.6 official already present on Python 3.13.9. Environment uses StrictUndefined and keep_trailing_newline=True.
 
-Comando/procedura from the directory of the example, unless explicit indications:
+Command/procedure from the directory of the example, unless explicit indications:
 
 ```text
 python verify.py hello.jinja

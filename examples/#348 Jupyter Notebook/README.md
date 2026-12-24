@@ -10,7 +10,7 @@ Official nbformat, nbclient and genuine Jupyter Python kernel, nbformat 5.10.4; 
 
 nbformat 5.10.4, nbclient 0.10.2 and ipykernel 7.1.0 already present. Requires the kernelspec python3 local. The initial notebook has empty outputs; the completed copy remains in build.
 
-Comando/procedura from the directory of the example, unless explicit indications:
+Command/procedure from the directory of the example, unless explicit indications:
 
 ```text
 python verify.py hello.ipynb build

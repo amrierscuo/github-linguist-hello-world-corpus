@@ -20,7 +20,7 @@ python verify.py
 
 ## Expected result and status
 
-Dizionario {greeting: Hello, World!}.
+Dictionary {greeting: Hello, World!}.
 
 Artifact created: yes. syntax verified: yes. behavior verified: yes.
 

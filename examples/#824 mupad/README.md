@@ -23,7 +23,7 @@ MuPAD symbolic runtime
 
 ## Procedure
 
-Caricare/eseguire hello.mu in MuPAD and record string representation.
+Load/run hello.mu in MuPAD and record the string representation.
 
 ## Expected result
 

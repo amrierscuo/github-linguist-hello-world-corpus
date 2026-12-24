@@ -10,7 +10,7 @@ Official svelte compiler/parser and server renderr, 5.57.2. Test environment: **
 
 Compiler and server maker original Svelte, precise version in the log.
 
-Comando/procedura from the directory of the example, unless explicit indications:
+Command/procedure from the directory of the example, unless explicit indications:
 
 ```text
 npm install --prefix .tools svelte; node verify.cjs .tools build

@@ -26,11 +26,11 @@ Blitz3D/BlitzBasic official for Windows; actual version to record
 Command from the example folder, with the toolchain indicated available in the PATH. Run the build in a temporary copy to keep the generated files out of the corpus.
 
 ```text
-Aprire hello.bb nell’IDE Blitz3D e usare Build and Run (F5).
+Open hello.bb in the Blitz3D IDE and use Build and Run (F5).
 ```
 
 ```text
-Eseguire il programma dalla stessa operazione dell’IDE.
+Run the program from the same IDE operation.
 ```
 
 ## Expected result and status

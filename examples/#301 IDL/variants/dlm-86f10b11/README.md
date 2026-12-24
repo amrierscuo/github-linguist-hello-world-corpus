@@ -9,7 +9,7 @@ Required toolchain: Proprietary NV5 Geospatial IDL; version to be recorded. The 
 Proposed verification procedure, not performed, by the directory of the variant:
 
 ```text
-IDL con SDK: compilare una libreria che esporta IDL_Load e CORPUS_HELLO; impostare !DLM_PATH e DLM_LOAD, "corpus_hello"
+IDL with SDK: compile a library that exports IDL_Load and CORPUS_HELLO; set !DLM_PATH and DLM_LOAD, "corpus_hello"
 ```
 
 Expected result: IDL records the module described; a future native press routine Hello, World!

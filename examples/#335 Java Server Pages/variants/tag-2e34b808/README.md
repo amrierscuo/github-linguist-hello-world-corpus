@@ -9,7 +9,7 @@ Required toolchain: OpenJDK 21.0.12 + Apache Tomcat/Jasper 10.1.42 + ECJ 3.33.0.
 Proposed verification procedure, not performed, by the directory of the variant:
 
 ```text
-Jasper/Tomcat: installare hello.tag in WEB-INF/tags e compilare/renderizzare fixture hello.jsp
+Jasper/Tomcat: install hello.tag in WEB-INF/tags and compile/render fixture hello.jsp
 ```
 
 Expected result: Hello, World! in the local response

@@ -20,7 +20,7 @@ Suggested toolchain: REALbasic/Xojo with import text project.
 From the example directory:
 
 ```sh
-Importare Greeting.rbbas e chiamare Greeting.Message in un progetto console di prova.
+Import Greeting.rbbas and call Greeting.Message in a test console project.
 ```
 
 Expected result: filling out the form; Message returns Hello, World!.

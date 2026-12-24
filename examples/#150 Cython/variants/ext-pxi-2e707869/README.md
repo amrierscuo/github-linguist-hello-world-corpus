@@ -2,7 +2,7 @@
 
 Role: Includes Cython pxi, including in the companion unit.
 
-Type: **adapted**. Starting model: examples/#150 Cython/hello.pyx; adattato/originale content for this suffix.
+Type: **adapted**. Starting model: examples/#150 Cython/hello.pyx; adapted/original content for this suffix.
 
 Original variable adapted to the role of the suffix; the existing main files are not modified. No verification is inherited from the model.
 
@@ -13,7 +13,7 @@ indicates an external temporary directory; dependencies and compiled products do
 part of the deliverable.
 
 ```text
-Cython/setuptools: compilare consumer.pyx; python -c "import consumer"
+Cython/setuptools: compile consumer.pyx; python -c "import consumer"
 ```
 
 Expected result: Hello, World!

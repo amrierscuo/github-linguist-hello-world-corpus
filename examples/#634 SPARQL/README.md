@@ -11,7 +11,7 @@ Canonical entry and order from reference/languages.yml. The source and fixtures 
 
 Evaluate a SPARQL query that chain Hello, and World!.
 
-Query SPARQL1.1 on blank graph; the driver uses parser/evaluatore RDFlib and controls a single solution.
+Query SPARQL1.1 on blank graph; the driver uses parser/evaluator RDFlib and controls a single solution.
 
 ## Toolchain and reproduction
 

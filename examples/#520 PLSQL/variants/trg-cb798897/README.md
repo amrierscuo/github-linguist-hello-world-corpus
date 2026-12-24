@@ -13,7 +13,7 @@ Required toolchain: Oracle Database and SQL*Plus. The exact toolchain version fo
 Proposed verification procedure, not performed, by the directory of the variant:
 
 ```text
-Oracle schema temporaneo: creare corpus_events(message VARCHAR2(30)); @hello.trg; INSERT con valore null; SELECT message
+Temporary Oracle schema: create corpus_events(message VARCHAR2(30)); @hello.trg; INSERT with a null value; SELECT message
 ```
 
 Expected result: Row containing Hello, World! after trigger

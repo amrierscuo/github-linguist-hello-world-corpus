@@ -9,7 +9,7 @@ Toolchain: cwltool 3.3.20260925135507; Python 3.12.3. Test environment: Ubuntu 2
 ```text
 cwltool --validate hello.cwl
 cwltool --no-container --outdir results hello.cwl job.yml
-Verificare results/hello.txt esattamente Hello, World! seguito da newline.
+Verify that results/hello.txt is exactly Hello, World! followed by a newline.
 ```
 
 Expected result: Successful validation; job exit 0; output File hello.txt with exact Hello, World! content followed by newline.

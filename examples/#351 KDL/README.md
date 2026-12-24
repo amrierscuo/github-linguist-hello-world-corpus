@@ -10,7 +10,7 @@ Existing KDL - JS document parser, kdljs 0.3.0. Test environment: **Windows x64,
 
 KDL - JS 0.3.0 on Node.js 22.20.0. The document uses a compatible form of the node language: greeting, string value and language=en property.
 
-Comando/procedura from the directory of the example, unless explicit indications:
+Command/procedure from the directory of the example, unless explicit indications:
 
 ```text
 npm install --prefix .tools kdljs@0.3.0; node verify.cjs .tools

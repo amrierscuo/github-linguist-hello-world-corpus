@@ -10,7 +10,7 @@ Windows cmd.exe, Microsoft Windows [Version 10.0.26300.9457 ]. Test environment:
 
 Use Windows cmd.exe. The test is performed on Windows 10.0.26300.9457; /d avoids the profile AutoRun instructions.
 
-Comando/procedura from the example directory:
+Command/procedure from the example directory:
 
 ```text
 cmd /d /c hello.cmd

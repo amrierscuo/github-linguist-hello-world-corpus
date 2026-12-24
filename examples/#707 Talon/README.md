@@ -30,7 +30,7 @@ Talon, version to be recorded
 Commands from the example folder; use tools installed in PATH and a temporary copy for build/output. The test dependencies are isolated in work.
 
 ```text
-Talon: caricare hello.talon nel profilo di prova e pronunciare hello world
+Talon: load hello.talon in the test profile and say hello world
 ```
 
 ## Expected result and status

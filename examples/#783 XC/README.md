@@ -26,7 +26,7 @@ XMOS XTC/xcc with appropriate target, version to be recorded
 Commands from the example folder; use tools installed in PATH and a temporary copy for build/output. The test dependencies are isolated in work.
 
 ```text
-xcc -target=<target-XMOS-di-prova> hello.xc -o hello.xe; xsim hello.xe
+xcc -target=<XMOS-test-target> hello.xc -o hello.xe; xsim hello.xe
 ```
 
 ## Expected result and status
@@ -37,7 +37,7 @@ Artifact created: yes. syntax verified: no. behavior verified: no.
 
 Documented source; no original parser/compiler/runtime performed for this item.
 
-Commitments: XTC/xcc and target/simulatore XMOS not available; verification pending.
+Commitments: XTC/xcc and target/simulator XMOS not available; verification pending.
 
 ## Primary sources
 

@@ -4,7 +4,7 @@
 
 **Syntax and behavior verified** for `.gp`. The genuine Gnuplot no-X executable evaluated the exact script and rendered its y=x plot to ASCII, including Hello, World! and plotted line markers. No graphical terminal was used. [Recorded evidence](../../verification/native_20261105_batch_2e6770.json).
 
-Role: Textual Alias of the same format and of the same programma/dataset of the original model.
+Role: Textual Alias of the same format and of the same program/dataset of the original model.
 
 Variant type: **alias**. Byte-identical copy of examples/#256 Gnuplot/hello.gnuplot
 

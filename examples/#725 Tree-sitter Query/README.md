@@ -21,7 +21,7 @@ syntax and behavior verified.
 Parser and QueryCursor engine are the original ones; they control catching the caller and string.
 
 Real check 2026-10-08T13:30:04.904502+00:00: [log](verification/result.json).
-The log includes SHA-256 of sorgenti/checker, versions, commands, exit codes, stdout/stderr and verification field.
+The log includes SHA-256 of sources/checker, versions, commands, exit codes, stdout/stderr and verification field.
 
 ## Primary sources
 

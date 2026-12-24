@@ -10,7 +10,7 @@ rdflib / Python 3.13.9, 7.6.0. Test environment: **Windows x64, Ubuntu 24.04 WSL
 
 Python 3.13.9 and RDFLib 7.6.0 in an isolated environment.
 
-Comando/procedura from the directory of the example, unless explicit indications:
+Command/procedure from the directory of the example, unless explicit indications:
 
 ```text
 python verify.py

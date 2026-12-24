@@ -26,7 +26,7 @@ Authentic Greenbone OpenVAS NASL interpreter, openvas-nasl 22.7.9; Copyright (C)
 
 He interprets Greenbone OpenVAS NASL 22.7.9 extracted locally with native libraries.
 
-Comando/procedura from the directory of the example, unless explicit indications:
+Command/procedure from the directory of the example, unless explicit indications:
 
 ```text
 openvas-nasl -X hello.nasl
@@ -38,7 +38,7 @@ Expected result: Hello, World!
 
 Artifact **created**; syntax verification **pending**; behavioral verification **pending**.
 
-The authentic tool part, but the Redis context is missing: parsing/esecuzione are not attested.
+The authentic tool part, but the Redis context is missing: parsing/execution are not attested.
 
 Remaining requirements:
 

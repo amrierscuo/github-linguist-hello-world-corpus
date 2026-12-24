@@ -19,7 +19,7 @@ d2 hello.d2 hello.svg
 ```
 
 ```text
-Controllare la label nell’SVG prodotto.
+Check the label in the generated SVG.
 ```
 
 ## Expected result and status

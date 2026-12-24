@@ -27,10 +27,10 @@ Windows .reg import parser in disposable Windows registry hive, unavailable / no
 
 The structure follows the REGEDIT5 format documented by Microsoft. The file only uses ASCII characters. For native verification, a disposable Windows environment or an isolated hive supported by the tool is required.
 
-Comando/procedura from the directory of the example, unless explicit indications:
+Command/procedure from the directory of the example, unless explicit indications:
 
 ```text
-Solo in una VM Windows usa e getta: reg import hello.reg; reg query HKCU\Software\CorpusGreeting /v Message
+Only in a disposable Windows VM: reg import hello.reg; reg query HKCU\Software\CorpusGreeting /v Message
 ```
 
 Expected result: Successful import and Message value equal to Hello, World! in the disposable environment.

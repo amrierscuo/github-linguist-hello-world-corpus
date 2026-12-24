@@ -8,7 +8,7 @@ git version 2.51.0.windows.1
 
 ## Commands and procedure
 
-python verify.py 249 /percorso/nuovo-repo-temporaneo git
+python verify.py 249 /path/to/new-temporary-repo git
 
 ## Expected result
 
@@ -18,7 +18,7 @@ Without ignore: line attributed to the commit formatting; with the list: attribu
 
 syntax and behavior verified.
 
-The list contains the real ID object of the second repeatable fix commit; not a invented hash. verify.py recreates commits with identità/date deterministic and compares the recorded value. ID relates to this temporary repository and not the future history of the public corpus.
+The list contains the real object ID of the second commit of the repeatable fixture, not an invented hash. verify.py recreates the commits with deterministic identities/dates and compares the recorded value. The ID relates to this temporary repository and not the future history of the public corpus.
 
 Actual verification of 2026-10-08T12:15:32.429631+00:00 on Windows x64: [log](verification/result.json).
 The log keeps the SHA-256 of sources and checker, the actual versions and commands, exit codes, stdout/stderr and test limits.

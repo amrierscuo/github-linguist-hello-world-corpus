@@ -8,9 +8,9 @@ Fill out a MoonScript source with interpolation and then execute the generated L
 
 Official MoonScript compiler with LPeg and genuine Lua, MoonScript 0.5.0; Lua 5.4.6 Copyright (C) 1994-2023 Lua.org, PUC -Rio. Test environment: **Windows x64, Ubuntu 24.04 WSL2 for Linux tools**.
 
-MoonScript 0.5.0 original, LPeg and Lua 5.4.6. The two env values containing; they must be passed as singoli/quotati arguments in the shell.
+MoonScript 0.5.0 original, LPeg and Lua 5.4.6. The two env values containing; they must be passed as single/quoted arguments in the shell.
 
-Comando/procedura from the directory of the example, unless explicit indications:
+Command/procedure from the directory of the example, unless explicit indications:
 
 ```text
 LUA_PATH=/path/to/moonscript/?.lua;/path/to/moonscript/?/init.lua;; LUA_CPATH=/path/to/lpeg/?.so;; lua5.4 verify.lua hello.moon build/hello.lua

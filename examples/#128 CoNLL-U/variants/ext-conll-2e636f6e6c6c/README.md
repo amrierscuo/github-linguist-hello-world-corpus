@@ -2,7 +2,7 @@
 
 Role: CoNLL-X table to 10 columns ( HEAD/DEPREL/PHEAD/PDEPREL ), distinct from the columns DEPS/MISC CoNLL-U.
 
-Type: **adapted**. Starting model: examples/#128 CoNLL-U/hello.conllu; adattato/originale content for this suffix.
+Type: **adapted**. Starting model: examples/#128 CoNLL-U/hello.conllu; adapted/original content for this suffix.
 
 Original variable adapted to the role of the suffix; the existing main files are not modified. No verification is inherited from the model.
 
@@ -13,7 +13,7 @@ indicates an external temporary directory; dependencies and compiled products do
 part of the deliverable.
 
 ```text
-Parser CoNLL-X: leggere hello.conll, verificare quattro token e dependency tree; ricomporre Hello, World!.
+CoNLL-X parser: read hello.conll, verify four tokens and dependency tree; reassemble Hello, World!.
 ```
 
 Expected result: Hello, World!

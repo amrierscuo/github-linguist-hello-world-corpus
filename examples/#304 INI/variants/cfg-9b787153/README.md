@@ -13,7 +13,7 @@ Required toolchain: Python 3.13.9 stdlib configparser. The exact toolchain versi
 Proposed verification procedure, not performed, by the directory of the variant:
 
 ```text
-Esaminare il file con il lettore originale del prodotto. Per unità systemd: systemd-analyze verify FILE (solo offline; non installare/avviare).
+Examine the file with the product's original reader. For systemd units: systemd-analyze verify FILE (offline only; do not install/start).
 ```
 
 Expected result: the configuration is recognized and the specified value or description contains the greeting. This does not establish runtime behavior.

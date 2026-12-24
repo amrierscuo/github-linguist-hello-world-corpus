@@ -10,7 +10,7 @@ Existing python-hcl2 HCL2 parser, 7.3.1. Test environment: **Windows x64, Ubuntu
 
 python-hcl2 7.3.1, parser HCL2 existing with Lark, on Python 3.13.9. Install in a venv or work directory.
 
-Comando/procedura from the directory of the example, unless explicit indications:
+Command/procedure from the directory of the example, unless explicit indications:
 
 ```text
 python -m pip install python-hcl2==7.3.1; python verify.py hello.hcl

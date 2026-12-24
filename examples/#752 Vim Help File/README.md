@@ -9,7 +9,7 @@ Suggested toolchain: Vim help engine.
 From the example directory:
 
 ```sh
-Copiare hello.txt in una directory doc di prova; :helptags doc; :help hello-world
+Copy hello.txt into a test doc directory; :helptags doc; :help hello-world
 ```
 
 Expected result: help tag solved; buffer help contains the Hello, World! line.

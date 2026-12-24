@@ -9,7 +9,7 @@ Required toolchain: PHP 8.3.6 native Ubuntu CLI. The exact toolchain version for
 Proposed verification procedure, not performed, by the directory of the variant:
 
 ```text
-CakePHP 3: renderizzare hello.ctp con helper globale h disponibile
+CakePHP 3: render hello.ctp with the global helper h available
 ```
 
 Expected result: <p> Hello, World! </p>

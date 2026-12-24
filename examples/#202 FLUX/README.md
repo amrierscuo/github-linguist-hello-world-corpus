@@ -25,13 +25,13 @@ Required authentic toolchain not available/configured, unavailable / not verifie
 
 Requires the historical Java compiler of emeryberger/flux, distribution dependencies and the generated C++ driver. Follow the upstream procedure for the backend thread. mImpl.h is produced by the generator and is not invented in the corpus.
 
-Comando/procedura from the directory of the example, unless explicit indications:
+Command/procedure from the directory of the example, unless explicit indications:
 
 ```text
-Nel checkout ufficiale Flux: ant; java -cp bin:lib/jdsl.jar:lib/javacuplex.jar:lib/getopt.jar edu.umass.cs.flux.Main -r build/server -t hello.fx; copiare mImpl.cpp nel server generato; compilare il server C++ generato con pthread; eseguirlo
+In the official Flux checkout: ant; java -cp bin:lib/jdsl.jar:lib/javacuplex.jar:lib/getopt.jar edu.umass.cs.flux.Main -r build/server -t hello.fx; copy mImpl.cpp into the generated server; compile the generated C++ server with pthread; run it
 ```
 
-Expected result: Generazione/compilazione successful; server outputs a Hello, World! line and ends 0.
+Expected result: Generation/compilation successful; the server outputs one Hello, World! line and exits 0.
 
 ## Status and evidence
 

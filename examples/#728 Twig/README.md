@@ -7,7 +7,7 @@ Render a Twig template with default and escaping.
 Toolchain: PHP 8.3.6; Twig 3.8.0. Test environment: Ubuntu 24.04 WSL2 x86_64.
 
 ```text
-PHP con autoload Twig: creare FilesystemLoader("."), Environment(autoescape="html") e renderizzare hello.twig con name=World, senza name e con name=<World>. Il log include il comando PHP esatto.
+PHP with Twig autoload: create FilesystemLoader("."), Environment(autoescape="html") and render hello.twig with name=World, without name and with name=<World>. The log includes the exact PHP command.
 ```
 
 Expected result: Hello, World!

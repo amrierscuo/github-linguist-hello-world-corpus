@@ -2,7 +2,7 @@
 
 Role: Nyquist/Audacity plugin: plugin header and XLISP/Nyquist body, not full ANSI Common Lisp.
 
-Version type: **adapted**. Start model: examples/#133 Common Lisp/hello.lisp; adattato/originale content for this suffix.
+Version type: **adapted**. Start model: examples/#133 Common Lisp/hello.lisp; adapted/original content for this suffix.
 
 Original variable adapted to the role of the suffix; the existing main files are not modified. No verification is inherited from the model.
 
@@ -13,7 +13,7 @@ indicates an external temporary directory; dependencies and compiled products do
 part of the deliverable.
 
 ```text
-Audacity/Nyquist: caricare hello.ny come tool plugin in progetto temporaneo; eseguire e leggere il messaggio.
+Audacity/Nyquist: load hello.ny as a tool plugin in a temporary project; run it and read the message.
 ```
 
 Expected result: Hello, World!

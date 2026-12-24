@@ -2,7 +2,7 @@
 
 Role: Script IDC for IDA: API Message and main entry point of runtime IDC.
 
-Type: **adapted**. Starting model: examples/#083 C/hello.c; adattato/originale content for this suffix.
+Type: **adapted**. Starting model: examples/#083 C/hello.c; adapted/original content for this suffix.
 
 Original variable adapted to the role of the suffix; the existing main files are not modified. No verification is inherited from the model.
 
@@ -13,7 +13,7 @@ indicates an external temporary directory; dependencies and compiled products do
 part of the deliverable.
 
 ```text
-IDA in ambiente di prova: eseguire hello.idc con il motore IDC e leggere il messaggio nella console.
+IDA in a test environment: run hello.idc with the IDC engine and read the message in the console.
 ```
 
 Expected result: Hello, World!

@@ -21,7 +21,7 @@ syntax and behavior verified.
 Two original expressions equal to (display...) and (newline); it serves the authentic Wisp reader.
 
 Real check 2026-10-08T13:50:50.760897+00:00: [log](verification/result.json).
-The log includes SHA-256 of sorgenti/checker, versions, commands, exit codes, stdout/stderr and verification field.
+The log includes SHA-256 of sources/checker, versions, commands, exit codes, stdout/stderr and verification field.
 
 ## Primary sources
 

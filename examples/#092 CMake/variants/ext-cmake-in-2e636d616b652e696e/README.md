@@ -6,7 +6,7 @@
 
 Role: CMake template configured with configure_file @ONLY.
 
-Type: **adapted**. Starting model: examples/#092 CMake/hello.cmake; adattato/originale content for this suffix.
+Type: **adapted**. Starting model: examples/#092 CMake/hello.cmake; adapted/original content for this suffix.
 
 Original variable adapted to the role of the suffix; the existing main files are not modified. No verification is inherited from the model.
 

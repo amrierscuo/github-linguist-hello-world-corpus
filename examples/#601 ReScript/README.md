@@ -10,7 +10,7 @@ Original BuckleScript ReScript/Reason compiler with standard library, BuckleScri
 
 Authentic BuckleScript/ReScript 9.0.2 with the OCaml library from the same distribution. Original bsconfig.json project.
 
-Comando/procedura from the directory of the example, unless explicit indications:
+Command/procedure from the directory of the example, unless explicit indications:
 
 ```text
 bsc -I /path/to/bs-platform/lib/ocaml -bs-package-name corpus-greeting -bs-package-output commonjs:. -o Hello.cmj Hello.res; node Hello.js

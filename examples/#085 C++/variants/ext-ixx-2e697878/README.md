@@ -6,7 +6,7 @@
 
 Role: C++ 20 module interface exported, imported from the consumer.
 
-Type: **adapted**. Starting model: examples/#085 C++/hello.cpp; adattato/originale content for this suffix.
+Type: **adapted**. Starting model: examples/#085 C++/hello.cpp; adapted/original content for this suffix.
 
 Original variable adapted to the role of the suffix; the existing main files are not modified. No verification is inherited from the model.
 
@@ -17,7 +17,7 @@ indicates an external temporary directory; dependencies and compiled products do
 part of the deliverable.
 
 ```text
-Clang con moduli C++20: clang++ -std=c++20 -x c++-module --precompile hello.ixx -o <output>/greeting.pcm; clang++ -std=c++20 consumer.cpp <output>/greeting.pcm -fprebuilt-module-path=<output> -o <output>/hello; <output>/hello
+Clang with C++20 modules: clang++ -std=c++20 -x c++-module --precompile hello.ixx -o <output>/greeting.pcm; clang++ -std=c++20 consumer.cpp <output>/greeting.pcm -fprebuilt-module-path=<output> -o <output>/hello; <output>/hello
 ```
 
 Expected result: Hello, World!

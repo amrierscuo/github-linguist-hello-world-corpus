@@ -2,7 +2,7 @@
 
 Role: NuGet preprocession template, with rootnamespace token to be replaced before compilation.
 
-Type: **adapted**. Starting model: examples/#084 C#/Hello.cs; adattato/originale content for this suffix.
+Type: **adapted**. Starting model: examples/#084 C#/Hello.cs; adapted/original content for this suffix.
 
 Original variable adapted to the role of the suffix; the existing main files are not modified. No verification is inherited from the model.
 
@@ -13,7 +13,7 @@ indicates an external temporary directory; dependencies and compiled products do
 part of the deliverable.
 
 ```text
-NuGet content transform: sostituire $rootnamespace$ con Corpus in un progetto temporaneo; compilare il C# risultante ed eseguirlo.
+NuGet content transform: replace $rootnamespace$ with Corpus in a temporary project; compile the resulting C# and run it.
 ```
 
 Expected result: Hello, World!

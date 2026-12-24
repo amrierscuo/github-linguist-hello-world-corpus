@@ -39,7 +39,7 @@ world.log shows Hello, World! during /world/New(); shutdown() concludes the worl
 
 Artifact created: yes. syntax verified: no. behavior verified: no.
 
-The source is documented; native parser/compilatore/runtime has not been performed for this item.
+The source is documented; native parser/compiler/runtime has not been performed for this item.
 
 Blockers: BYOND toolchain not set up; DM compilation and DreamDaemon runtime remain to be run.
 

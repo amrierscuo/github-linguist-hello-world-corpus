@@ -9,7 +9,7 @@ Required toolchain: Inno Setup ISCC; version to be recorded. The exact toolchain
 Proposed verification procedure, not performed, by the directory of the variant:
 
 ```text
-ISCC driver.iss; avviare l’installer solo in ambiente di test per leggere WelcomeLabel1
+ISCC driver.iss; start the installer only in a test environment to read WelcomeLabel1
 ```
 
 Expected result: The initial wizard message contains Hello, World!

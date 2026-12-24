@@ -2,7 +2,7 @@
 
 Role: Task function Vark/Gosu, in the same role as the hello.vark canon sample.
 
-Type: **adapted**. Starting model: examples/#264 Gosu/Hello.gs; adattato/originale content for this suffix.
+Type: **adapted**. Starting model: examples/#264 Gosu/Hello.gs; adapted/original content for this suffix.
 
 Original variable adapted to the role of the suffix; the existing main files are not modified. No verification is inherited from the model.
 
@@ -13,7 +13,7 @@ indicates an external temporary directory; dependencies and compiled products do
 part of the deliverable.
 
 ```text
-Vark originale: caricare hello.vark e invocare il target hello.
+Original Vark: load hello.vark and invoke the hello target.
 ```
 
 Expected result: Hello, World!

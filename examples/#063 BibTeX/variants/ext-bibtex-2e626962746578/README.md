@@ -13,7 +13,7 @@ indicates an external temporary directory; dependencies and compiled products do
 part of the deliverable.
 
 ```text
-Copiare il driver AUX in output esterno, indirizzare \bibdata a hello.bibtex; bibtex sul driver.
+Copy the AUX driver to an external output, point \bibdata to hello.bibtex; bibtex on the driver.
 ```
 
 Expected result: driver.bbl contains the title { Hello, World! }; exit 0.

@@ -9,7 +9,7 @@ Required toolchain: Official NSIS script compiler and native Windows installer g
 Proposed verification procedure, not performed, by the directory of the variant:
 
 ```text
-makensis driver.nsi; eseguire solo installer di test e leggere dettagli
+makensis driver.nsi; run only the test installer and read the details
 ```
 
 Expected result: Hello, World! in details

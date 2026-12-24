@@ -2,7 +2,7 @@
 
 Role: EAGLE XML PCB document with board/plain/text on layer tPlace; not a renamed schematic.
 
-Type: **adapted**. Starting model: examples/#180 Eagle/hello.sch; adattato/originale content for this suffix.
+Type: **adapted**. Starting model: examples/#180 Eagle/hello.sch; adapted/original content for this suffix.
 
 Original variable adapted to the role of the suffix; the existing main files are not modified. No verification is inherited from the model.
 
@@ -13,7 +13,7 @@ indicates an external temporary directory; dependencies and compiled products do
 part of the deliverable.
 
 ```text
-Validatore EAGLE DTD originale: validare hello.brd; aprire in EAGLE/Fusion Electronics e leggere il testo sul board.
+original EAGLE DTD validator: validate hello.brd; open in EAGLE/Fusion Electronics and read the text on the board.
 ```
 
 Expected result: Hello, World!

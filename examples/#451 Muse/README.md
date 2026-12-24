@@ -23,10 +23,10 @@ Required genuine toolchain not available/configured, unavailable / not verified.
 
 Requires Emacs Muse and muse-html/muse-publish. libraries The documented procedure publishes in the current directory.
 
-Comando/procedura from the directory of the example, unless explicit indications:
+Command/procedure from the directory of the example, unless explicit indications:
 
 ```text
-Aprire hello.muse in Emacs con Muse attivo; M-x muse-project-publish-this-file; selezionare lo stile html.
+Open hello.muse in Emacs with Muse active; M-x muse-project-publish-this-file; select the html style.
 ```
 
 Expected result: Hello, World!

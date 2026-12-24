@@ -13,7 +13,7 @@ indicates an external temporary directory; dependencies and compiled products do
 part of the deliverable.
 
 ```text
-dotenv originale: dotenv.parse(readFileSync("hello.env")); verificare la proprietà greeting del modello.
+original dotenv: dotenv.parse(readFileSync("hello.env")); verify the greeting property of the model.
 ```
 
 Expected result: Item exactly { GREETING: "Hello, World!" }; printed greeting and exit 0.

@@ -23,7 +23,7 @@ Required genuine compiler/runtime, unavailable / not verified. Test environment:
 
 It requires Parrot VM with frontend PASM.
 
-Comando/procedura from the directory of the example, unless explicit indications:
+Command/procedure from the directory of the example, unless explicit indications:
 
 ```text
 parrot hello.pasm

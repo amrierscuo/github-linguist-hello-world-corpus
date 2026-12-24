@@ -2,7 +2,7 @@
 
 Role: Web Forms user control, with a local host page.
 
-Type: **adapted**. Starting model: examples/#017 ASP.NET / hello.aspx; adattato/originale content for this suffix.
+Type: **adapted**. Starting model: examples/#017 ASP.NET/hello.aspx; adapted/original content for this suffix.
 
 Original variable adapted to the role of the suffix; the existing main files are not modified. No verification is inherited from the model.
 
@@ -13,7 +13,7 @@ indicates an external temporary directory; dependencies and compiled products do
 part of the deliverable.
 
 ```text
-Host ASP.NET Framework isolato: servire host.aspx e invocare la pagina/handler con una richiesta HTTP locale.
+Isolated ASP.NET Framework host: serve host.aspx and invoke the page/handler with a local HTTP request.
 ```
 
 Expected result: Hello, World!

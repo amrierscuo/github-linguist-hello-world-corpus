@@ -23,10 +23,10 @@ BeefBuild.exe, unavailable / not verified. Test environment: **Windows x64**.
 
 The workspace files must be generated with BeefBuild -new in the work copy; the corpus contains the original source module.
 
-Comando/procedura from the example directory:
+Command/procedure from the example directory:
 
 ```text
-In una copia di lavoro: BeefBuild -new; sostituire src/Program.bf con il sorgente fornito; BeefBuild -run
+In a working copy: BeefBuild -new; replace src/Program.bf with the provided source; BeefBuild -run
 ```
 
 Expected result: Workspace compiled without errors; Hello, World! console followed by newline.

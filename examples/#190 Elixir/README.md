@@ -18,7 +18,7 @@ The script does not start network applications. The command also requires the Er
 
 Recorded status: syntax verified; behavior verified. Toolchain: Elixir 1.14.0 + Erlang OTP 25 / ERTS 13.2.2.5 Linux original packages. See [log](verification/verification.log).
 
-Sources of linguaggio/formato and original implementations:
+Sources for the language/format and original implementations:
 
 - [Elixir — introduction](https://elixir.hexdocs.pm/introduction.html)
 

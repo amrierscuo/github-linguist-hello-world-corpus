@@ -2,7 +2,7 @@
 
 Role: Workflow historical GitHub Actions in HCL, with action Docker. The current service uses YAML: here is only historical format and parsing offline.
 
-Type: **adapted**. Starting model: examples/#276 HCL/hello.hcl; adattato/originale content for this suffix.
+Type: **adapted**. Starting model: examples/#276 HCL/hello.hcl; adapted/original content for this suffix.
 
 Original variable adapted to the role of the suffix; the existing main files are not modified. No verification is inherited from the model.
 
@@ -13,7 +13,7 @@ indicates an external temporary directory; dependencies and compiled products do
 part of the deliverable.
 
 ```text
-Parser HCL originale: caricare hello.workflow, controllare workflow/action e args; runtime GitHub HCL storico non disponibile.
+Original HCL parser: load hello.workflow, check workflow/action and args; historical GitHub HCL runtime not available.
 ```
 
 Expected result: Hello, World!

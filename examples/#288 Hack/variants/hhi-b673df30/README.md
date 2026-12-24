@@ -9,7 +9,7 @@ Required toolchain: HHVM/Hack and hh_client typechecker; actual versions to be r
 Proposed verification procedure, not performed, by the directory of the variant:
 
 ```text
-hh_client in progetto che espone hello.hhi e la relativa implementazione; hhvm driver.hack
+hh_client in a project that exposes hello.hhi and the related implementation; hhvm driver.hack
 ```
 
 Expected result: Greeting statement(): string; Hello, World! print driver

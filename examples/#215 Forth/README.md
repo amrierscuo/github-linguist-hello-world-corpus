@@ -21,7 +21,7 @@ Gforth native interpreter and original gforth.fi image, gforth 0.7.3. Test envir
 
 Gforth 0.7.3, with the original engine and gforth.fi image of the Ubuntu distribution.
 
-Comando/procedura from the directory of the example, unless explicit indications:
+Command/procedure from the directory of the example, unless explicit indications:
 
 ```text
 gforth hello.fth

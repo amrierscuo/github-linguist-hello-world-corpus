@@ -15,7 +15,7 @@ luau hello.luau
 
 Expected result: analysis without errors; stdout Hello, World! and LF.
 
-Luau is verified with its analizzatore/runtime, separately from Lua; it does not use API Roblox.
+Luau is verified with its analyzer/runtime, separately from Lua; it does not use API Roblox.
 
 Recorded status: syntax verified; behavior verified. Toolchain: Luau official release 0.741 Windows x64. [Log](verification/result.json).
 

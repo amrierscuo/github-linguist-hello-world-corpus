@@ -12,7 +12,7 @@ Control provided, from the folder of the variant:
 eye check hello.eye
 ```
 
-Expected result: saluto/test/metadata according to the role; DSL host not yet verified.
+Expected result: greeting/test/metadata according to the role; DSL host not yet verified.
 
 Status: created; syntax and behavior not verified.
 

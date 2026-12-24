@@ -23,7 +23,7 @@ Required native toolchain unavailable or not configured, unavailable version / n
 
 package.json pins firebase 13.0.0, @firebase/rules-unit-testing 6.0.0 and firebase-tools 15.33.0. firebase.json configures Firestore on 127.0.0.1:8788. Run in a working copy with a compatible Node and the JDK required by the Firebase Emulator Suite. The project ID demo-corpus is local; no cloud account or deployment is needed.
 
-Comando/procedura from the example directory, except the build directory explicitly indicated:
+Command/procedure from the example directory, except the build directory explicitly indicated:
 
 ```text
 npm install; npx firebase emulators:exec --only firestore --project demo-corpus "node verify.mjs"
@@ -35,7 +35,7 @@ Expected result: Local emulator charge firestore.rules; test pass by greeting, a
 
 Artifact **created**; syntax verification **pending**; behavioral verification **pending**.
 
-verify.mjs uses the true SDK of test and the true emulator: it distinguishes authenticated and anonymous users and includes negative controls. Here the dipendenze/emulatore are not configured and the tests have not been performed; no positive flags are attributed to the rules only.
+verify.mjs uses the true SDK of test and the true emulator: it distinguishes authenticated and anonymous users and includes negative controls. Here the dependencies/emulator are not configured and the tests have not been performed; no positive flags are attributed to the rules only.
 
 Remaining requirements:
 

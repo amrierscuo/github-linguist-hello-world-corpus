@@ -23,7 +23,7 @@ Required genuine renpy compiler/runtime, unavailable / not verified. Test enviro
 
 Requires Ren’Py SDK compatible and project in current directory with game/script.rpy.
 
-Comando/procedura from the directory of the example, unless explicit indications:
+Command/procedure from the directory of the example, unless explicit indications:
 
 ```text
 renpy . lint; renpy .

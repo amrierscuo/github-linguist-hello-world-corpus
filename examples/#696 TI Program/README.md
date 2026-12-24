@@ -27,10 +27,10 @@ Required genuine TI -Connect compiler/runtime, unavailable / not verified. Test 
 
 Requires TI tool that supports the exported text format and the calculator runtime.
 
-Comando/procedura from the directory of the example, unless explicit indications:
+Command/procedure from the directory of the example, unless explicit indications:
 
 ```text
-Importare hello.8xp.txt con uno strumento TI compatibile, tokenizzare nel formato .8xp e avviare HELLO su TI-83/84 o emulatore autentico.
+Import hello.8xp.txt with a compatible TI tool, tokenize into the .8xp format and start HELLO on TI-83/84 or an authentic emulator.
 ```
 
 Expected result: Hello, World! in the conformed result, according to the framework described.

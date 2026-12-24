@@ -9,7 +9,7 @@ Required toolchain: WeeChat logger/backlog; version to be recorded. The exact to
 Proposed verification procedure, not performed, by the directory of the variant:
 
 ```text
-Aprire il transcript come testo UTF-8; verificare struttura [HH:MM:SS] <nick> messaggio
+Open the transcript as UTF-8 text; verify the structure [HH:MM:SS] <nick> message
 ```
 
 Expected result: A line with illustrative nickname and Hello, World!

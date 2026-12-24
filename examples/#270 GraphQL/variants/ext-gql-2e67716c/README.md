@@ -4,7 +4,7 @@
 
 **Syntax and behavior verified** on November 4, 2026. Load variant query with corpus schema, and variant schema with an independent query; run GraphQL.js with World, Reader, null and the schema default. [Evidence](../../verification/native_20261104_270_variants_result.json).
 
-Role: Textual Alias of the same format and of the same programma/dataset of the original model.
+Role: Textual Alias of the same format and of the same program/dataset of the original model.
 
 Variant type: **alias**. Byte-identical copy of examples/#270 GraphQL/hello.graphql
 
@@ -17,7 +17,7 @@ indicates an external temporary directory; dependencies and compiled products do
 part of the deliverable.
 
 ```text
-GraphQL parser: parse hello.gql; eseguire sullo schema originale con variabile name=World e resolver greeting.
+GraphQL parser: parse hello.gql; execute against the original schema with variable name=World and greeting resolver.
 ```
 
 Expected result: greeting= Hello, World!; correct Reader control and null input; PASS.

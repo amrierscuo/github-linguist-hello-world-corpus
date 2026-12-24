@@ -9,7 +9,7 @@ Required toolchain: Nim1.6.14 Ubuntu, backend C/GCC. The exact toolchain version
 Proposed verification procedure, not performed, by the directory of the variant:
 
 ```text
-Copiare il sorgente in build/hello.nim; nim c -r build/hello.nim
+Copy the source to build/hello.nim; nim c -r build/hello.nim
 ```
 
 Expected result: Hello, World! followed by newline; exit0.

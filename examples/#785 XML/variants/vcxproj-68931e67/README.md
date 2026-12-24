@@ -9,7 +9,7 @@ Main artifact: `hello.vcxproj`.
 Control provided, from the folder of the variant:
 
 ```text
-MSBuild hello.vcxproj /t:Greeting (process/project isolato)
+MSBuild hello.vcxproj /t:Greeting (isolated process/project)
 ```
 
 Expected result: well-formed XML that preserves the greeting; application schema and import have not been verified.

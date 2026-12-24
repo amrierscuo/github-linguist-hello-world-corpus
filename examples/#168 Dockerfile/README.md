@@ -38,7 +38,7 @@ syntax verified; behavioral verification pending.
 Local parsing of the Dockerfile with community library and parsing JSON native CMD. The Daemon Docker is not active: no container has been built or executed. The base version is explicit; a future build will require access to the Alpine image. No publication planned.
 
 Actual verification of 2026-10-08T12:00:44.301455+00:00 on Windows x64: [log](verification/result.json).
-Hash of sorgenti/checker, real versions and commands, output codes, stdout/stderr and test limits are in the log.
+Hash of sources/checker, real versions and commands, output codes, stdout/stderr and test limits are in the log.
 
 Remaining requirements:
 - Docker Engine not running: named pipe dockerDesktopLinuxEngine absent; build/run pending.

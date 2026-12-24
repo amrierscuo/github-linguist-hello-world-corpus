@@ -23,10 +23,10 @@ Required genuine toolchain not available/configured, unavailable / not verified.
 
 It requires LambdaMOO servers and databases with player:tell, as well as an authorized test player.
 
-Comando/procedura from the directory of the example, unless explicit indications:
+Command/procedure from the directory of the example, unless explicit indications:
 
 ```text
-In un server LambdaMOO locale con database LambdaCore: creare un verb greeting sul player, caricare hello.moo con @program, quindi invocare player:greeting().
+In a local LambdaMOO server with the LambdaCore database: create a greeting verb on the player, load hello.moo with @program, then invoke player:greeting().
 ```
 
 Expected result: Hello, World!

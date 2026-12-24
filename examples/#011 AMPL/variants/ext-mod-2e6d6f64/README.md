@@ -1,6 +1,6 @@
 # 0011 AMPL: variant `.mod`
 
-Role: Textual Alias of the same format and of the same programma/dataset of the original model.
+Role: Textual Alias of the same format and of the same program/dataset of the original model.
 
 Variant type: **alias**. Byte-identical copy of examples/#011 AMPL/hello.ampl
 

@@ -10,7 +10,7 @@ Clean 3.1 stable distribution, local clm, 3.1. Test environment: **Ubuntu 24.04 
 
 Official Clean 3.1 Linux x86_64 distribution, installed with make in a working directory. If clm does not resolve the internal paths, set CLEANLIB=<clean>/lib/exe, CLEANPATH=<clean>/lib/StdEnv and CLEANILIB=<clean>/lib. Compile a copy of Hello.icl: clm creates its products next to the module.
 
-Comando/procedura from the example directory, except the build directory explicitly indicated:
+Command/procedure from the example directory, except the build directory explicitly indicated:
 
 ```text
 clm -nr -nt -nw Hello -o hello; ./hello

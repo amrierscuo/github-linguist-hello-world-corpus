@@ -10,7 +10,7 @@ Official Jison Lex lexer generator, jison-lex 0.3.4. Test environment: **Windows
 
 official jison-lex 0.3.4 and Node.js 22.20.0. hello.jisonlex is a specific autonomous scanner, without parser grammar.
 
-Comando/procedura from the directory of the example, unless explicit indications:
+Command/procedure from the directory of the example, unless explicit indications:
 
 ```text
 npm install --prefix .tools jison-lex@0.3.4; node verify.cjs .tools

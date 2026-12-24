@@ -1,6 +1,6 @@
 # #562 Protocol Buffer Text Format
 
-Fill out the Protocol Buffer scheme and leggere/serializzare text message.
+Compile the Protocol Buffer schema and read/serialize a text message.
 
 ## Toolchain
 
@@ -21,7 +21,7 @@ syntax and behavior verified.
 The original compiler generates the Python module only in work; the real text_format parser reads the message, then the runtime serializes and deserializes the field.
 
 Real check 2026-10-08T13:16:51.728488+00:00: [log](verification/result.json).
-The log includes SHA-256 of sorgenti/checker, versions, commands, exit codes, stdout/stderr and verification field.
+The log includes SHA-256 of sources/checker, versions, commands, exit codes, stdout/stderr and verification field.
 
 ## Primary sources
 

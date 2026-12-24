@@ -9,7 +9,7 @@ Required toolchain: Required genuine toolchain not available/configured, unavail
 Proposed verification procedure, not performed, by the directory of the variant:
 
 ```text
-KiCad Footprint Editor: importare hello.kicad_mod e visualizzare il testo
+KiCad Footprint Editor: import hello.kicad_mod and display the text
 ```
 
 Expected result: Hello, World! on the silkscreen of the footprint

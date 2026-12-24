@@ -20,7 +20,7 @@ Suggested toolchain: Vespa application validator and test server.
 From the example directory:
 
 ```sh
-Validare hello.sd in un application package e caricare document.json in un’istanza isolata.
+Validate hello.sd in an application package and load document.json into an isolated instance.
 ```
 
 Expected result: accepted scheme; document summary returns message Hello, World!.

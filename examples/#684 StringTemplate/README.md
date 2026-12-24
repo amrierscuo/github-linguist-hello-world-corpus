@@ -2,7 +2,7 @@
 
 Canonical entry `StringTemplate`, type `markup`, language_id `89855901`.
 
-Compilare/renderizzare a StringTemplate template with name parameter.
+Compile/render a StringTemplate template with a name parameter.
 
 ## Toolchain and reproduction
 

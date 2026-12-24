@@ -17,7 +17,7 @@ Voice and canonical order of the `reference/languages.yml` of the corpus.Sources
 
 Interpret KoLmafia ASH and print Hello, World!.
 
-The main input point chains a string variable with print. The test requires the parser/interprete ASH of the KoLmafia distribution.
+The main input point chains a string variable with print. The test requires the parser/interpreter ASH of the KoLmafia distribution.
 
 ## Toolchain and reproduction
 
@@ -26,7 +26,7 @@ Original KoLmafia/ASH; version to be recorded
 Commands in the example folder with the tools available in PATH. Use a temporary copy for build and output; test dependencies are isolated in work.
 
 ```text
-Nel CLI KoLmafia: call hello.ash
+In the KoLmafia CLI: call hello.ash
 ```
 
 ## Expected result and status
@@ -35,7 +35,7 @@ Console contains Hello, World!.
 
 Artifact created: yes. syntax verified: no. behavior verified: no.
 
-Documented source; no native parser/compilatore/runtime performed for this item.
+Documented source; no native parser/compiler/runtime performed for this item.
 
 Commitments: KoLmafia not prepared; no connection to the game performed.
 

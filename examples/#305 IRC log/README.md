@@ -19,7 +19,7 @@ WeeChat logger/backlog; version to be recorded
 
 ## Commands and procedure
 
-Open hello.weechatlog in the lettore/backlog of WeeChat; check timestamps, prefix corpus-example and message
+Open hello.weechatlog in the reader/backlog of WeeChat; check timestamps, prefix corpus-example and message
 
 ## Expected result
 

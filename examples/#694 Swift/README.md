@@ -23,7 +23,7 @@ Required genuine swift compiler/runtime, unavailable / not verified. Test enviro
 
 Requires original Swift toolchain compatible with the system.
 
-Comando/procedura from the directory of the example, unless explicit indications:
+Command/procedure from the directory of the example, unless explicit indications:
 
 ```text
 swift hello.swift

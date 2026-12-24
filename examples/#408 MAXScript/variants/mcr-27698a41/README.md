@@ -13,7 +13,7 @@ Required toolchain: Autodesk 3ds Max MAXScript runtime. The exact toolchain vers
 Proposed verification procedure, not performed, by the directory of the variant:
 
 ```text
-3ds Max: valutare hello.mcr; eseguire la macro CorpusGreeting in ambiente di test
+3ds Max: evaluate hello.mcr; run the CorpusGreeting macro in a test environment
 ```
 
 Expected result: Hello, World! in Listener

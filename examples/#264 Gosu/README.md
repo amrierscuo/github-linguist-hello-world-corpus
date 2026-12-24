@@ -23,10 +23,10 @@ Required genuine toolchain not available/configured, unavailable / not verified.
 
 Requires the compatible compiler and runtime Gosu. Hello.gs is a Gosu class; use the distribution launcher to charge it and call the main, recording the actual command.
 
-Comando/procedura from the directory of the example, unless explicit indications:
+Command/procedure from the directory of the example, unless explicit indications:
 
 ```text
-Toolchain Gosu: aggiungere la directory della classe al classpath e invocare Hello.main(new String[0]) dal launcher/host della distribuzione
+Gosu toolchain: add the class directory to the classpath and invoke Hello.main(new String[0]) from the distribution's launcher/host
 ```
 
 Expected result: Accepted class; main invocation emits Hello, World!.

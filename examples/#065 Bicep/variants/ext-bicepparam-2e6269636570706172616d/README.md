@@ -2,7 +2,7 @@
 
 Role: Bicep parameter files, associated with a module with declared parameter.
 
-Type: **adapted**. Starting model: examples/#065 Bicep/hello.bicep; adattato/originale content for this suffix.
+Type: **adapted**. Starting model: examples/#065 Bicep/hello.bicep; adapted/original content for this suffix.
 
 Original variable adapted to the role of the suffix; the existing main files are not modified. No verification is inherited from the model.
 

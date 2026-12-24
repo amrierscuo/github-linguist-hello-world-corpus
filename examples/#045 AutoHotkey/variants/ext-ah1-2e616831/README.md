@@ -2,7 +2,7 @@
 
 Role: Script AutoHotkey v1; syntax command, does not function v2.
 
-Type: **adapted**. Starting model: examples/#045 AutoHotkey/hello.ahk; adattato/originale content for this suffix.
+Type: **adapted**. Starting model: examples/#045 AutoHotkey/hello.ahk; adapted/original content for this suffix.
 
 Original variable adapted to the role of the suffix; the existing main files are not modified. No verification is inherited from the model.
 

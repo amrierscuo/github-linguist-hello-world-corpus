@@ -10,7 +10,7 @@ Official KCL configuration language compiler/evaluator, kcl version 0.13.0-windo
 
 CLI KCL official 0.13.0 portable Windows x64 from kcl-lang/cli. repository This is KCL of kcl-lang, CNCF configuration language.
 
-Comando/procedura from the directory of the example, unless explicit indications:
+Command/procedure from the directory of the example, unless explicit indications:
 
 ```text
 kcl run hello.k

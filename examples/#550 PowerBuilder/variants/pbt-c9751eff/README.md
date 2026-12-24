@@ -9,7 +9,7 @@ Required toolchain: original Appeon PowerBuilder; version to be recorded. The ex
 Proposed verification procedure, not performed, by the directory of the variant:
 
 ```text
-PowerBuilder: creare corpus_hello.pbl nel work, importare corpus_hello.sra e aprire hello.pbt
+PowerBuilder: create corpus_hello.pbl in the work, import corpus_hello.sra and open hello.pbt
 ```
 
 Expected result: Target of test application showing Hello, World!

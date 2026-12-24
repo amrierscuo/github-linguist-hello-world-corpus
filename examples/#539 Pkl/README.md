@@ -10,7 +10,7 @@ Official Pkl Javascriptor, Pkl 0.32.1 (Windows 10.0, Java 21.0.12.1 ). Test envi
 
 Pkl Java CLI 0.32.1 official, checksum corresponding to the jpkl axis of the Apple release.
 
-Comando/procedura from the directory of the example, unless explicit indications:
+Command/procedure from the directory of the example, unless explicit indications:
 
 ```text
 java -jar /path/to/pkl-0.32.1.jar eval --format json hello.pkl

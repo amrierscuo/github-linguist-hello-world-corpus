@@ -18,7 +18,7 @@ The data passed to the renderer is local and constant. No web server is started.
 
 Recorded status: syntax verified; behavior verified. Toolchain: Node.js 22.20.0 + edge.js 6.5.1. See [log](verification/verification.log).
 
-Sources of linguaggio/formato and original implementations:
+Sources for the language/format and original implementations:
 
 - [Edge — engine documentation](https://edgejs.dev/docs/introduction)
 - [Edge — implementation](https://github.com/edge-js/edge)

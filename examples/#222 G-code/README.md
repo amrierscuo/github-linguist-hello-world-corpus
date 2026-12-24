@@ -28,7 +28,7 @@ Marlin M117; Python parser gcodeparser 0.3.0 tested offline
 Commands in the example folder with the tools available in PATH. Use a temporary copy for build and output; test dependencies are isolated in work.
 
 ```text
-Solo offline: analizzare hello.gcode con un parser che supporti il testo libero Marlin M117.
+Offline only: analyze hello.gcode with a parser that supports Marlin M117 free text.
 ```
 
 ## Expected result and status

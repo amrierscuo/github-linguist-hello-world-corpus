@@ -18,7 +18,7 @@ GNU Awk: GNU Awk 5.2.1, API 3.2, PMA Avon 8-g1, (GNU MPFR 4.2.1, GNU MP 6.3.0). 
 
 Requires GNU Awk 5.2.1; test performed in Ubuntu 24.04 WSL2.
 
-Comando/procedura from the example directory:
+Command/procedure from the example directory:
 
 ```text
 gawk -f hello.awk

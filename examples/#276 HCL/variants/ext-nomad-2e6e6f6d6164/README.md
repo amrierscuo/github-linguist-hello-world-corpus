@@ -2,7 +2,7 @@
 
 Role: Job HashiCorp Nomad batch with raw_exec task; parsing verification offline before any scheduler.
 
-Type: **adapted**. Starting model: examples/#276 HCL/hello.hcl; adattato/originale content for this suffix.
+Type: **adapted**. Starting model: examples/#276 HCL/hello.hcl; adapted/original content for this suffix.
 
 Original variable adapted to the role of the suffix; the existing main files are not modified. No verification is inherited from the model.
 
@@ -13,7 +13,7 @@ indicates an external temporary directory; dependencies and compiled products do
 part of the deliverable.
 
 ```text
-nomad job validate hello.nomad (offline/istanza temporanea; nessuna esecuzione scheduler effettuata)
+nomad job validate hello.nomad (offline/temporary instance; no scheduler execution performed)
 ```
 
 Expected result: Hello, World!

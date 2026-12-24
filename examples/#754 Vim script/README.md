@@ -9,7 +9,7 @@ Suggested toolchain: Vim.
 From the example directory:
 
 ```sh
-vim -Nu NONE -n -es -S hello.vim; leggere il messaggio con redir in un harness headless.
+vim -Nu NONE -n -es -S hello.vim; read the message with redir in a headless harness.
 ```
 
 Expected result: actual message Hello, World!.

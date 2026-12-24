@@ -18,8 +18,8 @@ For the `.sc` class, add `variants/sc-4a5e9bf6` to an isolated class library and
 
 ```yaml
 includePaths:
-  - /percorso/della/SCClassLibrary
-  - /percorso/dell/esempio/variants/sc-4a5e9bf6
+  - /path/to/SCClassLibrary
+  - /path/to/example/variants/sc-4a5e9bf6
 excludePaths: []
 excludeDefaultPaths: true
 postInlineWarnings: false

@@ -30,7 +30,7 @@ Original PowerQuery M engine; version to be recorded
 Commands from the example folder; use tools installed in PATH and a temporary copy for build/output. The test dependencies are isolated in work.
 
 ```text
-Caricare hello.pq in una query vuota PowerQuery e valutare.
+Load hello.pq in an empty PowerQuery query and evaluate it.
 ```
 
 ## Expected result and status

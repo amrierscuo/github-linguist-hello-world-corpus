@@ -9,7 +9,7 @@ Required toolchain: inform7 version 10.1.2 'Krypton' (29 August 2022); Inform 6 
 Proposed verification procedure, not performed, by the directory of the variant:
 
 ```text
-Inform 7: installare Corpus Greeting.i7x e compilare il fixture hello.ni; eseguire lo story file
+Inform 7: install Corpus Greeting.i7x and compile the fixture hello.ni; run the story file
 ```
 
 Expected result: Hello, World!

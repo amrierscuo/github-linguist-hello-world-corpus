@@ -1,6 +1,6 @@
 # 0159 Darcs Patch: variant `.darcspatch`
 
-Role: Textual Alias of the same format and of the same programma/dataset of the original model.
+Role: Textual Alias of the same format and of the same program/dataset of the original model.
 
 Variant type: **alias**. Byte-identical copy of examples/#159 Darcs Patch/hello.dpatch
 
@@ -13,7 +13,7 @@ indicates an external temporary directory; dependencies and compiled products do
 part of the deliverable.
 
 ```text
-Darcs in repository temporaneo della fixture: darcs apply --dry-run hello.darcspatch; applicare nel repo temporaneo e leggere greeting.txt.
+Darcs in the fixture's temporary repository: darcs apply --dry-run hello.darcspatch; apply in the temporary repo and read greeting.txt.
 ```
 
 Expected result: Application exit 0 and greeting.txt exactly Hello, World! followed by newline.

@@ -39,7 +39,7 @@ stdout Hello, World! followed by newline.
 
 Artifact created: yes. syntax verified: no. behavior verified: no.
 
-Documented source; no native parser/compilatore/runtime performed for this item.
+Documented source; no native parser/compiler/runtime performed for this item.
 
 Blockers: Hare/harec and QBE not set up; compiler and runtime pending.
 

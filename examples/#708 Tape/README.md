@@ -39,7 +39,7 @@ Artifact created: yes. syntax verified: yes. behavior verified: no.
 
 The verification/toolchain.json log records SHA-256 of the sources, provenance and versions, actual commands, exit/stdout/stderr and test scope.
 
-Commitments: Registrazione/controllo of the video not executed; requires ttyd, ffmpeg and compatible browser.
+Commitments: Recording/checking of the video not executed; requires ttyd, ffmpeg and compatible browser.
 
 ## Primary sources
 

@@ -36,7 +36,7 @@ hbmk2 hello.hb -ohello
 ```
 
 ```text
-./hello oppure hbrun hello.hb
+./hello or hbrun hello.hb
 ```
 
 ## Expected result and status
@@ -45,7 +45,7 @@ stdout Hello, World! followed by the eol of the platform.
 
 Artifact created: yes. syntax verified: no. behavior verified: no.
 
-Documented source; no native parser/compilatore/runtime performed for this item.
+Documented source; no native parser/compiler/runtime performed for this item.
 
 Blockers: Harbour compiler/runtime not set up; parsing and execution pending.
 

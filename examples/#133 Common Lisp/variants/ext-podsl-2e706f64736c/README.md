@@ -13,7 +13,7 @@ indicates an external temporary directory; dependencies and compiled products do
 part of the deliverable.
 
 ```text
-SBCL: (load "hello.podsl"); per il frontend PODSL storico occorre una verifica separata.
+SBCL: (load "hello.podsl"); the historical PODSL frontend requires a separate check.
 ```
 
 Exit 0; stdout Hello, World! followed by newline.

@@ -23,10 +23,10 @@ Whiley Compiler / verification backend, unavailable / not verified. Test environ
 
 The official guide documents wy init and wy build. No compiler has been installed for this item.
 
-Comando/procedura from the directory of the example, unless explicit indications:
+Command/procedure from the directory of the example, unless explicit indications:
 
 ```text
-In un progetto Whiley temporaneo: wy init; copiare hello.whiley in src/hello.whiley; wy build; valutare hello.greeting() con il runtime Whiley.
+In a temporary Whiley project: wy init; copy hello.whiley into src/hello.whiley; wy build; evaluate hello.greeting() with the Whiley runtime.
 ```
 
 Expected result: 13 code point array corresponding to Hello, World!.

@@ -2,7 +2,7 @@
 
 Role: BlitzBasic Userlib Declaration for MessageBoxA Windows; the companion shows greeting.
 
-Type: **adapted**. Starting model: examples/#070 BlitzBasic/hello.bb; adattato/originale content for this suffix.
+Type: **adapted**. Starting model: examples/#070 BlitzBasic/hello.bb; adapted/original content for this suffix.
 
 Original variable adapted to the role of the suffix; the existing main files are not modified. No verification is inherited from the model.
 
@@ -13,7 +13,7 @@ indicates an external temporary directory; dependencies and compiled products do
 part of the deliverable.
 
 ```text
-Blitz3D/BlitzPlus 32-bit: aggiungere hello.decls al userlib di un progetto temporaneo; compilare ed eseguire consumer.bb.
+Blitz3D/BlitzPlus 32-bit: add hello.decls to the userlib of a temporary project; compile and run consumer.bb.
 ```
 
 Expected result: Hello, World!

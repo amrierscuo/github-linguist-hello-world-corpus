@@ -13,7 +13,7 @@ Required toolchain: Node.js v22.20.0; {'@apidevtools/swagger-parser': '13.1.0', 
 Proposed verification procedure, not performed, by the directory of the variant:
 
 ```text
-Usare la toolchain del README principale sul file hello.yml; eventuali file generati e rinomine richieste dal compilatore vanno in una directory di lavoro.
+Use the toolchain from the main README on the file hello.yml; any generated files and renames required by the compiler go in a working directory.
 ```
 
 Expected result: Hello, World!

@@ -2,7 +2,7 @@
 
 Role: Sketch Arduino with setup/loop and greeting on the serial.
 
-Type: **adapted**. Starting model: examples/#085 C++/hello.cpp; adattato/originale content for this suffix.
+Type: **adapted**. Starting model: examples/#085 C++/hello.cpp; adapted/original content for this suffix.
 
 Original variable adapted to the role of the suffix; the existing main files are not modified. No verification is inherited from the model.
 
@@ -13,7 +13,7 @@ indicates an external temporary directory; dependencies and compiled products do
 part of the deliverable.
 
 ```text
-Arduino CLI/IDE: compilare lo sketch per una board esplicita; caricare su board di prova e acquisire seriale a 9600 baud.
+Arduino CLI/IDE: compile the sketch for an explicit board; upload to a test board and capture serial at 9600 baud.
 ```
 
 Expected result: Hello, World!

@@ -27,10 +27,10 @@ CD Projekt RED WitcherScript compiler / REDkit, unavailable / not verified. Test
 
 You need the WitcherScript compiler of the game or REDkit, with compatible version.The manufacturer guide describes global functions, types and compile environment.
 
-Comando/procedura from the directory of the example, unless explicit indications:
+Command/procedure from the directory of the example, unless explicit indications:
 
 ```text
-In REDkit / The Witcher 3: aggiungere hello.ws a una mod di prova sotto content/scripts; compilare gli script; invocare CorpusGreeting() da un harness di debug e confrontare il risultato.
+In REDkit / The Witcher 3: add hello.ws to a test mod under content/scripts; compile the scripts; invoke CorpusGreeting() from a debug harness and compare the result.
 ```
 
 Expected result: Successful Compilation and CorpusGreeting() equal to Hello, World!.

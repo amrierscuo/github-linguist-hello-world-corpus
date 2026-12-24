@@ -9,7 +9,7 @@ Required toolchain: Lua 5.4.8 native Linux build from original sources. The exac
 Proposed verification procedure, not performed, by the directory of the variant:
 
 ```text
-Pure Data con pdlua: creare [hello], inviare bang e leggere outlet con [print]
+Pure Data with pdlua: create [hello], send bang and read outlet with [print]
 ```
 
 Expected result: Symbol Hello, World!

@@ -2,7 +2,7 @@
 
 Role: Fixture text resource AXD served by an IHttpHandler ASP.NET explicitly recorded in Web.config. The AXD file contains the actual payload of the endpoint; this context does not define a standard ASP.NET source.
 
-Type: **adapted**. Starting model: examples/#017 ASP.NET / hello.aspx; adattato/originale content for this suffix.
+Type: **adapted**. Starting model: examples/#017 ASP.NET/hello.aspx; adapted/original content for this suffix.
 
 Original variable adapted to the role of the suffix; the existing main files are not modified. No verification is inherited from the model.
 
@@ -13,7 +13,7 @@ indicates an external temporary directory; dependencies and compiled products do
 part of the deliverable.
 
 ```text
-Copiare tutti i file della variante in un sito temporaneo ASP.NET Framework 4.x; IISExpress.exe /path:<copia-assoluta> /port:18717 /clr:v4.0; da altro terminale Invoke-WebRequest http://127.0.0.1:18717/hello.axd -UseBasicParsing; confrontare Content con Hello, World! più LF.
+Copy all the variant files to a temporary ASP.NET Framework 4.x site; IISExpress.exe /path:<absolute-copy> /port:18717 /clr:v4.0; from another terminal Invoke-WebRequest http://127.0.0.1:18717/hello.axd -UseBasicParsing; compare Content with Hello, World! plus LF.
 ```
 
 Expected result: GET / hello.axd answers 200 text/plain UTF - 8 with the content of Hello, World! fixtures followed by LF.

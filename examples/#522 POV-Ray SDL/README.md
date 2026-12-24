@@ -10,7 +10,7 @@ Original POV -Ray SDL parser and maker, POV -Ray 3.7.0.10 Ubuntu 3build4. Test e
 
 Official POV-Ray 3.7.0.10, local SDL/runtime libraries.
 
-Comando/procedura from the directory of the example, unless explicit indications:
+Command/procedure from the directory of the example, unless explicit indications:
 
 ```text
 povray +Ihello.pov +Obuild/hello.png +W16 +H16 -D +FN

@@ -9,7 +9,7 @@ Required toolchain: Required genuine toolchain not available/configured, unavail
 Proposed verification procedure, not performed, by the directory of the variant:
 
 ```text
-KiCad: aprire hello.sch e controllare il testo prima dell’eventuale conversione
+KiCad: open hello.sch and check the text before any conversion
 ```
 
 Expected result: Note Hello, World!

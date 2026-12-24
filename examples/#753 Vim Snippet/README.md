@@ -20,7 +20,7 @@ Suggested toolchain: Vim with original UltiSnips.
 From the example directory:
 
 ```sh
-Caricare hello.snippets come filetype fixture; digitare hello e attivare l’espansione.
+Load hello.snippets as filetype fixture; type hello and trigger the expansion.
 ```
 
 Expected result: buffer contains Hello, World!.

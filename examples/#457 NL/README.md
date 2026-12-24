@@ -21,9 +21,9 @@ Represent the 13 ASCII codes of greeting as bound variables in an authentic AMPL
 
 Pyomo native AMPL NL writer ( reader/solver pending), 6.9.5. Test environment: **Windows x64, Ubuntu 24.04 WSL2 for Linux tools**.
 
-Pyomo 6.9.5 generates NL format. For leggere/risolvere, a true solver AMPL/ASL driver capable of NL is not a generic build of HiGHS.
+Pyomo 6.9.5 generates NL format. Reading/solving it needs a true AMPL/ASL solver driver that supports NL, not a generic HiGHS build.
 
-Comando/procedura from the directory of the example, unless explicit indications:
+Command/procedure from the directory of the example, unless explicit indications:
 
 ```text
 python model.py build/hello.nl; highs build/hello -AMPL

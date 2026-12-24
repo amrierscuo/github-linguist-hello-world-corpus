@@ -6,7 +6,7 @@
 
 Role: Includes FreeBASIC bi with function, included by the companion program.
 
-Type: **adapted**. Starting model: examples/#218 FreeBASIC/hello.bas; adattato/originale content for this suffix.
+Type: **adapted**. Starting model: examples/#218 FreeBASIC/hello.bas; adapted/original content for this suffix.
 
 Original variable adapted to the role of the suffix; the existing main files are not modified. No verification is inherited from the model.
 

@@ -2,7 +2,7 @@
 
 Role: Includes shared GSH with greeting function without entry point.
 
-Type: **adapted**. Starting model: examples/#233 GSC/hello.gsc; adattato/originale content for this suffix.
+Type: **adapted**. Starting model: examples/#233 GSC/hello.gsc; adapted/original content for this suffix.
 
 Original variable adapted to the role of the suffix; the existing main files are not modified. No verification is inherited from the model.
 
@@ -13,7 +13,7 @@ indicates an external temporary directory; dependencies and compiled products do
 part of the deliverable.
 
 ```text
-gsc-tool originale: compilare hello.gsh per un target Call of Duty esplicito; collegare/invocare nel client o script consumer compatibile.
+original gsc-tool: compile hello.gsh for an explicit Call of Duty target; link/invoke in the compatible consumer client or script.
 ```
 
 Expected result: Hello, World!

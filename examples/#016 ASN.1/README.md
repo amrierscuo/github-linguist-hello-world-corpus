@@ -14,7 +14,7 @@ python -m venv .venv
 ```
 
 The script uses the parser ASN.1 of asn1tools to read also the `hello` value,
-fill out the type and check the codifica/decodifica DER cycle. Expected result:
+fill out the type and check the encoding/decoding DER cycle. Expected result:
 
 ```text
 DER: 0c0b48656c6c6f20576f726c64

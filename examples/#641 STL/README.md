@@ -7,7 +7,7 @@ Upload an original mesh STL that builds greeting with extruded pixels.
 Trimesh 4.9.0; Matplotlib 3.10.6; CPython 3.13.9
 
 ```text
-pip install trimesh==4.9.0 matplotlib==3.10.6; python verify_render.py; aprire verification/top-view.png.
+pip install trimesh==4.9.0 matplotlib==3.10.6; python verify_render.py; open verification/top-view.png.
 ```
 
 Expected result: STL accepted; triangles of extruded pixels show Hello, World! from above.

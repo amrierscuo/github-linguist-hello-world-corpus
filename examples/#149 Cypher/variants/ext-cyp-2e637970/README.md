@@ -1,6 +1,6 @@
 # 0149 Cypher: variant `.cyp`
 
-Role: Textual Alias of the same format and of the same programma/dataset of the original model.
+Role: Textual Alias of the same format and of the same program/dataset of the original model.
 
 Variant type: **alias**. Byte-identical copy of examples/#149 Cypher/hello.cypher
 
@@ -13,7 +13,7 @@ indicates an external temporary directory; dependencies and compiled products do
 part of the deliverable.
 
 ```text
-Cypher runtime locale: eseguire il file hello.cyp e confrontare la colonna di risultato originale.
+Local Cypher runtime: run the file hello.cyp and compare the original result column.
 ```
 
 Expected result: PASS: one row greeting, = Hello, World!; exit 0.

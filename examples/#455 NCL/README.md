@@ -23,7 +23,7 @@ Required genuine toolchain not available/configured, unavailable / not verified.
 
 It requires NCL and compatible NCAR scientific libraries. -Q suppresses banner, -n suppresses index in printed strings.
 
-Comando/procedura from the directory of the example, unless explicit indications:
+Command/procedure from the directory of the example, unless explicit indications:
 
 ```text
 ncl -Q -n hello.ncl

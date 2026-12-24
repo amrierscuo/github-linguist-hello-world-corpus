@@ -9,7 +9,7 @@ Required toolchain: Elixir1.14.0, Erlang/OTP25 and ERTS13.2.2.5, Ubuntu packages
 Proposed verification procedure, not performed, by the directory of the variant:
 
 ```text
-Phoenix.Component: embed_templates; render del template con assigns audience="World" e conversione in HTML
+Phoenix.Component: embed_templates; render the template with assigns audience="World" and convert to HTML
 ```
 
 Expected result: <p> Hello, World! </p>

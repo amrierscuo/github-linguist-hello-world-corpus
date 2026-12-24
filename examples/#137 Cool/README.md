@@ -23,10 +23,10 @@ Required native toolchain unavailable or not configured, unavailable version / n
 
 Requires Stanford's Cool reference compiler and its compatible SPIM/trap handler runtime. The exact command of the runtime depends on the wrapper provided by the distribution and must be recorded in future verification.
 
-Comando/procedura from the example directory, except the build directory explicitly indicated:
+Command/procedure from the example directory, except the build directory explicitly indicated:
 
 ```text
-coolc -o hello hello.cl; eseguire hello con il wrapper/SPIM della stessa distribuzione Cool
+coolc -o hello hello.cl; run hello with the wrapper/SPIM of the same Cool distribution
 ```
 
 Expected result: Cool typecheck/codegen successful; MIPS/SPIM runtime emits Hello, World! followed by newline.

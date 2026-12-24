@@ -10,7 +10,7 @@ Official Eclipse Golo compiler and JVM runtime, 3.4.0. Test environment: **Windo
 
 Eclipse Golo 3.4.0 portable and JDK 21. The test recalls org.eclipse.golo.cli.Main with the classpath of JAR of the original distribution.
 
-Comando/procedura from the directory of the example, unless explicit indications:
+Command/procedure from the directory of the example, unless explicit indications:
 
 ```text
 golo check --files hello.golo; golo golo --files hello.golo

@@ -21,7 +21,7 @@ syntax and behavior verified.
 --rcfile avoids utente/globali. configurations The buffer and highlight rule are original; PTY test must confirm parsing and text color sequence.
 
 Real check 2026-10-08T13:50:49.777443+00:00: [log](verification/result.json).
-The log includes SHA-256 of sorgenti/checker, versions, commands, exit codes, stdout/stderr and verification field.
+The log includes SHA-256 of sources/checker, versions, commands, exit codes, stdout/stderr and verification field.
 
 ## Primary sources
 

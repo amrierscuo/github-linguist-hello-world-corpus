@@ -2,7 +2,7 @@
 
 Role: Specification of Ada package with public constant, consumed by the companion program.
 
-Type: **adapted**. Starting model: examples/#020 Ada/hello.adb; adattato/originale content for this suffix.
+Type: **adapted**. Starting model: examples/#020 Ada/hello.adb; adapted/original content for this suffix.
 
 Original variable adapted to the role of the suffix; the existing main files are not modified. No verification is inherited from the model.
 

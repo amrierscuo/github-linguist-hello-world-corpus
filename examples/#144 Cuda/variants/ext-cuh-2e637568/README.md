@@ -2,7 +2,7 @@
 
 Role: Header CUDA with kernel, included by the translation unit companion.
 
-Type: **adapted**. Starting model: examples/#144 Cuda/hello.cu; adattato/originale content for this suffix.
+Type: **adapted**. Starting model: examples/#144 Cuda/hello.cu; adapted/original content for this suffix.
 
 Original variable adapted to the role of the suffix; the existing main files are not modified. No verification is inherited from the model.
 
@@ -13,7 +13,7 @@ indicates an external temporary directory; dependencies and compiled products do
 part of the deliverable.
 
 ```text
-nvcc consumer.cu -o <output>/hello; eseguire su GPU CUDA compatibile.
+nvcc consumer.cu -o <output>/hello; run on a compatible CUDA GPU.
 ```
 
 Expected result: Hello, World!

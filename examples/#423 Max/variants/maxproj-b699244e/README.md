@@ -9,7 +9,7 @@ Required toolchain: Cycling ’74 Max 8+. The exact toolchain version for this v
 Proposed verification procedure, not performed, by the directory of the variant:
 
 ```text
-Max originale: aprire hello.maxproj in directory di lavoro; confermare progetto e hello.maxpat locale top-level; eseguire patcher e leggere console.
+Original Max: open hello.maxproj in a working directory; confirm the project and local top-level hello.maxpat; run the patcher and read the console.
 ```
 
 Expected result: Hello, World! project with greeting patcher; schema/loading original pendants.

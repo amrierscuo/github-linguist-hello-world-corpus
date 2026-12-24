@@ -13,7 +13,7 @@ Required toolchain: GNU Make on Ubuntu 24.04. The exact toolchain version for th
 Proposed verification procedure, not performed, by the directory of the variant:
 
 ```text
-Usare la toolchain del README principale sul file hello.make; eventuali file generati e rinomine richieste dal compilatore vanno in una directory di lavoro.
+Use the toolchain from the main README on the file hello.make; any generated files and renames required by the compiler go in a working directory.
 ```
 
 Expected result: stdout Hello, World! and LF, exit 0.

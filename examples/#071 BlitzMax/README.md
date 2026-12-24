@@ -30,7 +30,7 @@ bmk makeapp -t console -o hello hello.bmx
 ```
 
 ```text
-./hello (su Windows: hello.exe)
+./hello (on Windows: hello.exe)
 ```
 
 ## Expected result and status

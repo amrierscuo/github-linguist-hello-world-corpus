@@ -9,7 +9,7 @@ Required toolchain: original Appeon PowerBuilder; version to be recorded. The ex
 Proposed verification procedure, not performed, by the directory of the variant:
 
 ```text
-PowerBuilder: importare corpus_hello.sra in libreria di test e impostare application target
+PowerBuilder: import corpus_hello.sra into a test library and set the application target
 ```
 
 Expected result: MessageBox Hello, World!

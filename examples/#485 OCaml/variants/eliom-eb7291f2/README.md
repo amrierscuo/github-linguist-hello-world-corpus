@@ -9,7 +9,7 @@ Required toolchain: OCaml 4.14.1. The exact toolchain version for this variant w
 Proposed verification procedure, not performed, by the directory of the variant:
 
 ```text
-Eliom originale con ppx_eliom: compilare il modulo lato server
+Original Eliom with ppx_eliom: compile the server-side module
 ```
 
 Expected result: Hello, World! in the local server log

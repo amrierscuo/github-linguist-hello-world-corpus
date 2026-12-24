@@ -6,7 +6,7 @@
 
 Role: Includes HLSL with shared data and function, without entry point.
 
-Type: **adapted**. Starting model: examples/#278 HLSL/hello.hlsl; adattato/originale content for this suffix.
+Type: **adapted**. Starting model: examples/#278 HLSL/hello.hlsl; adapted/original content for this suffix.
 
 Original variable adapted to the role of the suffix; the existing main files are not modified. No verification is inherited from the model.
 
@@ -17,7 +17,7 @@ indicates an external temporary directory; dependencies and compiled products do
 part of the deliverable.
 
 ```text
-dxc -T cs_6_0 -E main -I . consumer.hlsl -Fo <output>/hello.dxil; eseguire il compute in un harness GPU.
+dxc -T cs_6_0 -E main -I . consumer.hlsl -Fo <output>/hello.dxil; run the compute in a GPU harness.
 ```
 
 Expected result: Includes compiled in the consumer; buffer of 13 code point Hello, World!.

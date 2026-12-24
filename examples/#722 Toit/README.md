@@ -38,7 +38,7 @@ Syntax and behavioral verification pending.
 
 
 Remaining requirements:
-- Runtime Toit not predisposed; sintassi/versione CLI to check.
+- Runtime Toit not predisposed; CLI syntax/version to check.
 
 ## Primary sources
 

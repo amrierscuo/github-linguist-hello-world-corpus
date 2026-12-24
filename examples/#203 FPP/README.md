@@ -23,7 +23,7 @@ Required authentic toolchain not available/configured, unavailable / not verifie
 
 Requires the authentic NASA FPP tools. The current upstream build uses Scala/sbt and JDK 25; they are not configured here. The model is an FPP declaration, so the goal is the value of the constant, not a standalone console process.
 
-Comando/procedura from the directory of the example, unless explicit indications:
+Command/procedure from the directory of the example, unless explicit indications:
 
 ```text
 fpp-check hello.fpp; fpp-to-xml -d build hello.fpp

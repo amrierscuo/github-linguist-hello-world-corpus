@@ -13,7 +13,7 @@ indicates an external temporary directory; dependencies and compiled products do
 part of the deliverable.
 
 ```text
-httpd -t -f <percorso-assoluto>/hello.vhost; avviare l’istanza isolata e leggere hello.txt con richiesta loopback.
+httpd -t -f <absolute-path>/hello.vhost; start the isolated instance and read hello.txt with a loopback request.
 ```
 
 Expected result: Syntax OK and exit 0; HTTP successful request with body exactly Hello, World! followed by newline.

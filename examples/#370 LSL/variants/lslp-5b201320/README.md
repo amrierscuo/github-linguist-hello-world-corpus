@@ -9,7 +9,7 @@ Required toolchain: Second Life/LSL or a compatible runtime; version to be recor
 Proposed verification procedure, not performed, by the directory of the variant:
 
 ```text
-Usare la toolchain del README principale sul file hello.lslp; eventuali file generati e rinomine richieste dal compilatore vanno in una directory di lavoro.
+Use the toolchain from the main README on the file hello.lslp; any generated files and renames required by the compiler go in a working directory.
 ```
 
 Expected result: Owner's Chat contains Hello, World!.

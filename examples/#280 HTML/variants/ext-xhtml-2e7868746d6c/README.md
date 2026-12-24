@@ -2,7 +2,7 @@
 
 Role: Document XHTML 1.0 Strict XML well formed and with namespace, distinct from the parsing HTML5.
 
-Type: **adapted**. Starting model: examples/#280 HTML/hello.html; adattato/originale content for this suffix.
+Type: **adapted**. Starting model: examples/#280 HTML/hello.html; adapted/original content for this suffix.
 
 Original variable adapted to the role of the suffix; the existing main files are not modified. No verification is inherited from the model.
 
@@ -13,7 +13,7 @@ indicates an external temporary directory; dependencies and compiled products do
 part of the deliverable.
 
 ```text
-Parser XML con DTD XHTML locale: validare hello.xhtml; renderer XHTML: controllare h1.
+XML parser with a local XHTML DTD: validate hello.xhtml; XHTML renderer: check h1.
 ```
 
 Expected result: Hello, World!

@@ -13,8 +13,8 @@ Put BitBake and Python 3 on PATH and run in a temporary copy on a Linux filesyst
 Commands from the directory of the example; `<output>` indicates a temporary directory external to the corpus.
 
 ```text
-Da build/: BBPATH="$PWD" bitbake -p
-Da build/: BBPATH="$PWD" bitbake hello
+From build/: BBPATH="$PWD" bitbake -p
+From build/: BBPATH="$PWD" bitbake hello
 ```
 
 Expected result: 1 analyzed recipe, 0 errors; task do_build successful and row Hello, World! in the log.

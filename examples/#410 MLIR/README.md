@@ -24,7 +24,7 @@ Sources:
 
 - [MLIR — LLVM dialect](https://mlir.llvm.org/docs/Dialects/LLVM/)
 
-Effective verification: parsing/verifica of the dialect LLVM, translation into LLVM IR and JIT execution with lli.
+Effective verification: parsing/verification of the LLVM dialect, translation into LLVM IR and JIT execution with lli.
 
 ## Extension coverage
 

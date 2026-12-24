@@ -1,6 +1,6 @@
 # 0172 Dylan: variant `.dyl`
 
-Role: Textual Alias of the same format and of the same programma/dataset of the original model.
+Role: Textual Alias of the same format and of the same program/dataset of the original model.
 
 Variant type: **alias**. Byte-identical copy of examples/#172 Dylan/hello.dylan
 
@@ -13,7 +13,7 @@ indicates an external temporary directory; dependencies and compiled products do
 part of the deliverable.
 
 ```text
-Open Dylan: nel progetto temporaneo del modello indirizzare hello.lid al sorgente hello.dyl; dylan-compiler -build hello.lid; eseguire il binario esterno.
+Open Dylan: in the model's temporary project point hello.lid to the hello.dyl source; dylan-compiler -build hello.lid; run the external binary.
 ```
 
 Expected result: Compilation and linking exit 0; executable print the most newline greeting.

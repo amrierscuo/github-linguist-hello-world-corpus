@@ -11,7 +11,7 @@ Original JoeStrout MiniScript C# sources at b4510312059df4288af3ce849b235535a4e1
 The official MiniScript C# sources are required to the specified commit, Roslyn 4.8.0 and .NET Framework. Fill the unchanged driver in a temporary directory and start it with hello.ms as a local file in the current directory.
 
 ```text
-Compilare Verify.cs con i sorgenti ufficiali MiniScript-cs; eseguire verify.exe dalla directory contenente hello.ms.
+Compile Verify.cs with the official MiniScript-cs sources; run verify.exe from the directory containing hello.ms.
 ```
 
 Exit 0, stdout exactly Hello, World! followed by newline.

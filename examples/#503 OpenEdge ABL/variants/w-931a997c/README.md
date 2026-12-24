@@ -9,7 +9,7 @@ Required toolchain: Progress OpenEdge ABL. The exact toolchain version for this 
 Proposed verification procedure, not performed, by the directory of the variant:
 
 ```text
-OpenEdge GUI: RUN hello.w in sessione locale di test; chiudere la finestra
+OpenEdge GUI: RUN hello.w in a local test session; close the window
 ```
 
 Expected result: Window with title Hello, World!

@@ -9,7 +9,7 @@ Required toolchain: Lean3.51.1 official community Windows. The exact toolchain v
 Proposed verification procedure, not performed, by the directory of the variant:
 
 ```text
-Lean 2 originale con libreria HoTT sul LEAN_PATH: lean hello.hlean
+Original Lean 2 with HoTT library on LEAN_PATH: lean hello.hlean
 ```
 
 Expected result: Elaboration of the term greeting:string and eval output with the Hello, World! string (the formatting of the pretty-printer can include quotes).

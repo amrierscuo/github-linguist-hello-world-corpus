@@ -19,7 +19,7 @@ bicep build hello.bicep --outfile hello.json
 ```
 
 ```text
-Controllare hello.json: outputs.greeting == {"type":"string","value":"Hello, World!"}.
+Check hello.json: outputs.greeting == {"type":"string","value":"Hello, World!"}.
 ```
 
 ## Expected result and status
@@ -28,7 +28,7 @@ Exit 0 and output ARM JSON exactly the same as the constant request.
 
 Artifact created: yes. syntax verified: yes. behavior verified: yes.
 
-The `verification/toolchain.json` log records actual commands, versioni/provenienza of the toolchain, output codes, stdout/stderr and SHA-256 of the proven sources.
+The `verification/toolchain.json` log records actual commands, versions/origin of the toolchain, output codes, stdout/stderr and SHA-256 of the proven sources.
 
 ## Primary sources
 

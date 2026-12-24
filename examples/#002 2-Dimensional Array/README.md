@@ -39,7 +39,7 @@ assert greeting == "Hello, World!"
 
 There is no step in compiling the data file. Import must succeed,
 with a row and two columns, and the arrangement must pass.
-with risorse/configurazione game. The file does not replace tables of the game:
+with game resources/configuration. The file does not replace tables of the game:
 has a dedicated name.
 
 ## Status and limitations

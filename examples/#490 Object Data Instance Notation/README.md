@@ -19,7 +19,7 @@ Parser ODIN openEHR conforme
 
 ## Procedure
 
-Upload hello.odin with a parser ODIN openEHR and read greeting; record API/versione/risultato.
+Upload hello.odin with a parser ODIN openEHR and read greeting; record API/version/result.
 
 ## Expected result
 

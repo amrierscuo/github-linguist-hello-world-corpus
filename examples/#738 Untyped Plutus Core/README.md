@@ -25,7 +25,7 @@ UPLC parser/CEK evaluator
 
 ## Procedure
 
-Use the official parser/evaluatore UPLC of the compatible version to evaluate hello.uplc.
+Use the official parser/evaluator UPLC of the compatible version to evaluate hello.uplc.
 
 ## Expected result
 

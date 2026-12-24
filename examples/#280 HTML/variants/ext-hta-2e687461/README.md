@@ -2,7 +2,7 @@
 
 Role: HTML Application Windows with hta:application element and visible text, without script or filesystem operations.
 
-Type: **adapted**. Starting model: examples/#280 HTML/hello.html; adattato/originale content for this suffix.
+Type: **adapted**. Starting model: examples/#280 HTML/hello.html; adapted/original content for this suffix.
 
 Original variable adapted to the role of the suffix; the existing main files are not modified. No verification is inherited from the model.
 
@@ -13,7 +13,7 @@ indicates an external temporary directory; dependencies and compiled products do
 part of the deliverable.
 
 ```text
-Windows in ambiente di prova: mshta.exe hello.hta; verificare il saluto nell’interfaccia nativa e chiudere la finestra.
+Windows in a test environment: mshta.exe hello.hta; verify the greeting in the native interface and close the window.
 ```
 
 Expected result: Hello, World!

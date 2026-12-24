@@ -9,7 +9,7 @@ Required toolchain: Lua 5.4.8 native Linux build from original sources. The exac
 Proposed verification procedure, not performed, by the directory of the variant:
 
 ```text
-nmap --script-help hello.nse (offline, carica descriptor; action da verificare in harness originale senza target)
+nmap --script-help hello.nse (offline, loads descriptor; action to be verified in original harness without target)
 ```
 
 Expected result: NSE records the descriptor; action returns Hello, World!

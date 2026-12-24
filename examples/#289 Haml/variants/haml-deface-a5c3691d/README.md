@@ -9,7 +9,7 @@ Required toolchain: Haml6.3.0, Temple0.10.7, Tilt2.9.0, Thor1.5.0; Ruby3.2.3. Th
 Proposed verification procedure, not performed, by the directory of the variant:
 
 ```text
-Deface: collocare hello.html.haml.deface sotto app/overrides/posts/show/ e renderizzare il fixture
+Deface: place hello.html.haml.deface under app/overrides/posts/show/ and render the fixture
 ```
 
 Expected result: Hello, World! paragraph added after h1

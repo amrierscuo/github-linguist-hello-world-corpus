@@ -10,7 +10,7 @@ Existing language_data authentic format parser, 1.4.0. Test environment: **Windo
 
 language-data 1.4.0 and its existing registry_parser.parse_file.
 
-Comando/procedura from the directory of the example, unless explicit indications:
+Command/procedure from the directory of the example, unless explicit indications:
 
 ```text
 python verify.py

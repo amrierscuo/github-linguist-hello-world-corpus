@@ -25,7 +25,7 @@ Required genuine toolchain not available/configured, unavailable / not verified.
 
 The self-hosted compiler generates JavaScript; fill in a work copy to store the clean source.
 
-Comando/procedura from the directory of the example, unless explicit indications:
+Command/procedure from the directory of the example, unless explicit indications:
 
 ```text
 minigrace-js hello.grace

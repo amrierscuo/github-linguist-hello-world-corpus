@@ -10,7 +10,7 @@ Official Apache Avro tools and core Java APIs, 1.12.0. Test environment: **Windo
 
 Download avro-tools-1.12.0.jar from the official Maven Central repository into .tools. Use a JDK to run the Java source. The local check used Microsoft OpenJDK 21.0.12.1.
 
-Comando/procedura from the example directory:
+Command/procedure from the example directory:
 
 ```text
 java -jar .tools/avro-tools-1.12.0.jar idl hello.avdl hello.avpr; java --class-path .tools/avro-tools-1.12.0.jar AvroCheck.java hello.avpr

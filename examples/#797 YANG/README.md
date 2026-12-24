@@ -6,7 +6,7 @@ Canonical entry and order from reference/languages.yml. The source and fixtures 
 
 Validate a YANG1.1 model and read the default Hello, World!.
 
-Pyang controls the grammar and constraints of modello/default and the driver reads the validated leaf. The goal is the default value of the model; no dispositivo/NETCONF is configured.
+Pyang controls the grammar and constraints of the model/default and the driver reads the validated leaf. The goal is the default value of the model; no device/NETCONF is configured.
 
 ## Toolchain and reproduction
 

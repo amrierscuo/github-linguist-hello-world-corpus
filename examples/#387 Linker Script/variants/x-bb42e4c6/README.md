@@ -9,7 +9,7 @@ Required toolchain: GNU ld (GNU Binutils for Ubuntu) 2.42; GCC 13.3.0. The exact
 Proposed verification procedure, not performed, by the directory of the variant:
 
 ```text
-Usare la toolchain del README principale sul file hello.x; eventuali file generati e rinomine richieste dal compilatore vanno in una directory di lavoro.
+Use the toolchain from the main README on the file hello.x; any generated files and renames required by the compiler go in a working directory.
 ```
 
 Expected result: Section .greeting contains the text; boundary symbols enclose 14 byte; runtime print greeting.

@@ -23,7 +23,7 @@ Required genuine toolchain not available/configured, unavailable / not verified.
 
 Requires compiler/test runner move-language/move and the MoveStdlib indicated in Move.toml, with compatible version.
 
-Comando/procedura from the directory of the example, unless explicit indications:
+Command/procedure from the directory of the example, unless explicit indications:
 
 ```text
 move build; move test

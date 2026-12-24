@@ -35,7 +35,7 @@ Bundle does not compile libraries: postinstall instructions produce an original 
 
 Initial state: created; syntax and behavioral verification pending. native toolchain not yet performed: syntax and behavior verifications remain pending.
 
-Sources of linguaggio/formato and original implementations:
+Sources for the language/format and original implementations:
 
 - [EasyBuild — easyconfig](https://docs.easybuild.io/writing-easyconfig-files/)
 - [Original Bundle easyblock](https://github.com/easybuilders/easybuild-easyblocks/blob/develop/easybuild/easyblocks/generic/bundle.py)

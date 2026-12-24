@@ -23,7 +23,7 @@ Required genuine red compiler/runtime, unavailable / not verified. Test environm
 
 Requires official Red distribution with console/runtime compatible.
 
-Comando/procedura from the directory of the example, unless explicit indications:
+Command/procedure from the directory of the example, unless explicit indications:
 
 ```text
 red hello.red

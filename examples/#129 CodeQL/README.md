@@ -23,7 +23,7 @@ Required native toolchain unavailable or not configured, unavailable version / n
 
 It requires the authentic CodeQL CLI. qlpack.yml defines a local query pack without dependencies; the constant query does not matter a specific analysis scheme or libraries of a language. The evaluation command is to be checked with the available CLI; if it requires a database, use a compatible local test.
 
-Comando/procedura from the example directory, except the build directory explicitly indicated:
+Command/procedure from the example directory, except the build directory explicitly indicated:
 
 ```text
 codeql query compile hello.ql; codeql query run hello.ql --output hello.bqrs; codeql bqrs decode --format=csv hello.bqrs

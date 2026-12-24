@@ -10,7 +10,7 @@ NetworkX native GML reader, 3.5. Test environment: **Windows x64, Ubuntu 24.04 W
 
 NetworkX 3.5 on Python 3.13.9. read_gml(label=None) retains the numerical id and label law as an attribute.
 
-Comando/procedura from the directory of the example, unless explicit indications:
+Command/procedure from the directory of the example, unless explicit indications:
 
 ```text
 python -m pip install networkx==3.5; python verify.py hello.gml

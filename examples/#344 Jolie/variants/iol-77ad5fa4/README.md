@@ -9,7 +9,7 @@ Required toolchain: Required genuine toolchain not available/configured, unavail
 Proposed verification procedure, not performed, by the directory of the variant:
 
 ```text
-Jolie: include hello.iol in progetto di test e compilare l’interfaccia; inviare greet con Hello, World! solo se host disponibile
+Jolie: include hello.iol in a test project and compile the interface; send greet with Hello, World! only if a host is available
 ```
 
 Expected result: Accepted interface and given Greeting string

@@ -21,7 +21,7 @@ syntax and behavior verified.
 dircolors really generates LS_COLORS and ls consumes code for .hello. EXEC 00 disables the color of executables to make reproducible the test also on Windows filesystems mounted in WSL.
 
 Real check 2026-10-08T13:39:24.271672+00:00: [log](verification/result.json).
-The log includes SHA-256 of sorgenti/checker, versions, commands, exit codes, stdout/stderr and verification field.
+The log includes SHA-256 of sources/checker, versions, commands, exit codes, stdout/stderr and verification field.
 
 ## Primary sources
 

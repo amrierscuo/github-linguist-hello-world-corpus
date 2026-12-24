@@ -10,7 +10,7 @@ Original BuckleScript ReScript/Reason compiler with standard library, BuckleScri
 
 Reason frontend of authentic BuckleScript 9.0.2.
 
-Comando/procedura from the directory of the example, unless explicit indications:
+Command/procedure from the directory of the example, unless explicit indications:
 
 ```text
 bsc -I /path/to/bs-platform/lib/ocaml -bs-package-name corpus-greeting -bs-package-output commonjs:. -o Hello.cmj Hello.re; node Hello.js

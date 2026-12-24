@@ -12,7 +12,7 @@ Control provided, from the folder of the variant:
 rescript build in an isolated copy of this variant project
 ```
 
-Expected result: interfaccia/implementazione accepted and main produces Hello, World!.
+Expected result: interface/implementation accepted and main produces Hello, World!.
 
 Status: created; syntax and behavior not verified.
 

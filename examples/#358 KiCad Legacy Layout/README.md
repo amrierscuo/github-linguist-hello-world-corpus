@@ -23,10 +23,10 @@ Required genuine toolchain not available/configured, unavailable / not verified.
 
 Format PCBNEW - BOARD Version 1, coordinates in 1/10000 inch. The text is a $ TEXTPCB object on the 21 legacy layer; the file ends with $EndBOARD.
 
-Comando/procedura from the directory of the example, unless explicit indications:
+Command/procedure from the directory of the example, unless explicit indications:
 
 ```text
-PCB Editor KiCad: aprire/importare hello.brd in una copia di lavoro, salvare come .kicad_pcb ed esportare SVG della serigrafia frontale
+KiCad PCB Editor: open/import hello.brd in a working copy, save as .kicad_pcb and export SVG of the front silkscreen
 ```
 
 Expected result: Successful native import; frontal serigraphy shows Hello, World!.

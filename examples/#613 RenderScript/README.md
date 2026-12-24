@@ -23,10 +23,10 @@ Required genuine llvm-rs-cc compiler/runtime, unavailable / not verified. Test e
 
 Requires historical toolchain Android RenderScript and rs_debug.rsh, Java package org.corpus.greeting.
 
-Comando/procedura from the directory of the example, unless explicit indications:
+Command/procedure from the directory of the example, unless explicit indications:
 
 ```text
-llvm-rs-cc -I /path/to/renderscript/include -o build hello.rs; caricare il relativo ScriptC_hello ed eseguire invoke_hello in un progetto Android compatibile.
+llvm-rs-cc -I /path/to/renderscript/include -o build hello.rs; load the corresponding ScriptC_hello and run invoke_hello in a compatible Android project.
 ```
 
 Expected result: Hello, World! in output or compliant data, according to the scope described.

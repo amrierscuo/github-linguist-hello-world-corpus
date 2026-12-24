@@ -10,7 +10,7 @@ Official Survex Cavern survey processor and dump3d reader, <workspace>/ work/too
 
 Survex 1.4.4 authentic and PROJ9.4 local. PRoot5.1.0 map only in the view of the process the message files extracted under / usr/share/survex, without installation or global writing.
 
-Comando/procedura from the directory of the example, unless explicit indications:
+Command/procedure from the directory of the example, unless explicit indications:
 
 ```text
 cavern -o build/hello.3d hello.svx; dump3d build/hello.3d

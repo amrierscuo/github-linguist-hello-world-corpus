@@ -4,7 +4,7 @@
 
 **Syntax and behavior verified** for `.gv`. Graphviz natively parsed and laid out the exact .gv file; the resulting SVG contains a text node exactly Hello, World!. Rendering stayed in files without a viewer. [Recorded evidence](../../verification/native_20261105_batch_2e6776.json).
 
-Role: Textual Alias of the same format and of the same programma/dataset of the original model.
+Role: Textual Alias of the same format and of the same program/dataset of the original model.
 
 Variant type: **alias**. Byte-identical copy of examples/#271 Graphviz (DOT)/hello.dot
 
@@ -17,7 +17,7 @@ indicates an external temporary directory; dependencies and compiled products do
 part of the deliverable.
 
 ```text
-dot -Tsvg hello.gv -o <output>/hello.svg; controllare il testo del nodo nel SVG.
+dot -Tsvg hello.gv -o <output>/hello.svg; check the node text in the SVG.
 ```
 
 Expected result: SVG valid with Hello, World! text; PASS.

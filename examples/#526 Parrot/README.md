@@ -23,7 +23,7 @@ Required genuine compiler/runtime, unavailable / not verified. Test environment:
 
 Parrot and frontend PASM. The .parrot file is source text in assembly format, explicitly selected with -a; it is not invented bytecode.
 
-Comando/procedura from the directory of the example, unless explicit indications:
+Command/procedure from the directory of the example, unless explicit indications:
 
 ```text
 parrot -a hello.parrot

@@ -23,7 +23,7 @@ Required genuine compiler/runtime, unavailable / not verified. Test environment:
 
 Requires CompuPhase Pawn, console.inc and the host runner with the native consoles recorded.
 
-Comando/procedura from the directory of the example, unless explicit indications:
+Command/procedure from the directory of the example, unless explicit indications:
 
 ```text
 pawncc hello.pwn -obuild/hello.amx; pawnrun build/hello.amx

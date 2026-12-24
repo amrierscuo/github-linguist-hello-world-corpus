@@ -1,6 +1,6 @@
 # 0195 EmberScript: variant `.emberscript`
 
-Role: Textual Alias of the same format and of the same programma/dataset of the original model.
+Role: Textual Alias of the same format and of the same program/dataset of the original model.
 
 Variant type: **alias**. Byte-identical copy of examples/#195 EmberScript/hello.em
 
@@ -13,7 +13,7 @@ indicates an external temporary directory; dependencies and compiled products do
 part of the deliverable.
 
 ```text
-EmberScript compiler originale: compilare hello.emberscript e lanciare il JavaScript generato.
+original EmberScript compiler: compile hello.emberscript and launch the generated JavaScript.
 ```
 
 Expected result: stdout `Hello, World!\n`, 0. output

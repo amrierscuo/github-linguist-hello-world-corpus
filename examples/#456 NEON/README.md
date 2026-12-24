@@ -10,7 +10,7 @@ Official Nette NEON PHP decoder source snapshot — nette/neon 3.5-dev snapshot;
 
 Original source nette/neon branch 3.5-dev, PHP CLI 8.3.6; snapshot and SHA of the decoder in the log.
 
-Comando/procedura from the directory of the example, unless explicit indications:
+Command/procedure from the directory of the example, unless explicit indications:
 
 ```text
 php -n verify.php /path/to/nette-neon hello.neon

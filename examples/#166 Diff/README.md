@@ -26,7 +26,7 @@ syntax and behavior verified.
 The patch included is compared bytes per bytes with GNU diff. patch applies it in a temporary directory; greeting in the resulting file is verified. Exit 1 da diff is the correct code for different files.
 
 Actual verification of 2026-10-08T11:56:12.780978+00:00 on WSL Ubuntu 24.04.3 x86_64: [log](verification/result.json).
-Hash of sorgenti/checker, real versions and commands, output codes, stdout/stderr and test limits are in the log.
+Hash of sources/checker, real versions and commands, output codes, stdout/stderr and test limits are in the log.
 
 ## Primary sources and format reference
 

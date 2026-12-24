@@ -41,7 +41,7 @@ Artifact created: yes. syntax verified: no. behavior verified: no.
 
 Documented source; no original parser/compiler/runtime performed for this item.
 
-Commitments: unavailable test Db2; creazione/chiamata and hanging parser.
+Commitments: unavailable test Db2; creation/call and parser pending.
 
 ## Primary sources
 

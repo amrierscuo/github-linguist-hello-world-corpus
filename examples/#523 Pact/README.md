@@ -25,7 +25,7 @@ Required genuine compiler/runtime, unavailable / not verified. Test environment:
 
 It requires the Pact interpreter of kadena-io/pact, with the REPL print function.
 
-Comando/procedura from the directory of the example, unless explicit indications:
+Command/procedure from the directory of the example, unless explicit indications:
 
 ```text
 pact; (load "hello.pact")

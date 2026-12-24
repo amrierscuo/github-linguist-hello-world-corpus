@@ -13,10 +13,10 @@ indicates an external temporary directory; dependencies and compiled products do
 part of the deliverable.
 
 ```text
-FLUX UMass compiler: generare il C++ da hello.flux e collegare l’implementazione mImpl.cpp del modello in un progetto temporaneo.
+FLUX UMass compiler: generate the C++ from hello.flux and link the model's mImpl.cpp implementation in a temporary project.
 ```
 
-Expected result: Generazione/compilazione successful; server outputs a Hello, World! line and ends 0.
+Expected result: Generation/compilation successful; the server outputs one Hello, World! line and exits 0.
 
 ## Status
 

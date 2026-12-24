@@ -25,7 +25,7 @@ ghdl -e --std=08 --workdir=build hello
 ghdl -r --std=08 --workdir=build hello --stop-time=1ns
 ```
 
-Expected result: analisi/elaborazione successful; reports notes Hello, World!.
+Expected result: analysis/elaboration successful; report note Hello, World!.
 
 The string appears in the simulator report; it is not a hardware UART console.
 

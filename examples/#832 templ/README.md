@@ -21,7 +21,7 @@ syntax and behavior verified.
 CLI/generator and runtime templ original; name is passed as parameter. Go generated and binaries remain in work, go.sum comes from true resolution.
 
 Real check 2026-10-08T13:49:00.064965+00:00: [log](verification/result.json).
-The log includes SHA-256 of sorgenti/checker, versions, commands, exit codes, stdout/stderr and verification field.
+The log includes SHA-256 of sources/checker, versions, commands, exit codes, stdout/stderr and verification field.
 
 ## Primary sources
 

@@ -16,7 +16,7 @@ mwparserfromhell / Python 3.13.9, 0.7.2. Test environment: **Windows x64, Ubuntu
 
 Python 3.13.9 and mwparserfromhell 0.7.2 in an isolated environment.
 
-Comando/procedura from the directory of the example, unless explicit indications:
+Command/procedure from the directory of the example, unless explicit indications:
 
 ```text
 python verify.py

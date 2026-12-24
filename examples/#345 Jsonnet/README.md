@@ -16,7 +16,7 @@ Official Jsonnet C++ compiler/evaluator, Jsonnet commandline interpreter v0.20.0
 
 Jsonnet C++ 0.20.0 official from the Ubuntu package, extracted under work without global installation.
 
-Comando/procedura from the directory of the example, unless explicit indications:
+Command/procedure from the directory of the example, unless explicit indications:
 
 ```text
 jsonnet hello.jsonnet

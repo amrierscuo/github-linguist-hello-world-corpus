@@ -9,7 +9,7 @@ Required toolchain: original Appeon PowerBuilder; version to be recorded. The ex
 Proposed verification procedure, not performed, by the directory of the variant:
 
 ```text
-PowerBuilder: importare w_hello.srw in libreria di test e Open(w_hello) da application
+PowerBuilder: import w_hello.srw into a test library and Open(w_hello) from an application
 ```
 
 Expected result: Title and MessageBox Hello, World!

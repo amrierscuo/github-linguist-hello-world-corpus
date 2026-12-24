@@ -20,7 +20,7 @@ Toolchain provided: Movable Type template engine.
 From the example directory:
 
 ```sh
-Renderizzare hello.mtml con il motore template Movable Type locale.
+Render hello.mtml with the local Movable Type template engine.
 ```
 
 Expected result: Hello, World! output and newline.

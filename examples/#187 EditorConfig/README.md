@@ -18,7 +18,7 @@ The core solves the configuration; it does not apply changes as a editor would. 
 
 Recorded status: syntax verified; behavior verified. Toolchain: Python 3.13.9 + editorconfig-core-py 0.17.1. See [log](verification/verification.log).
 
-Sources of linguaggio/formato and original implementations:
+Sources for the language/format and original implementations:
 
 - [EditorConfig — specification and properties](https://editorconfig.org/)
 - [Original EditorConfig Python core](https://github.com/editorconfig/editorconfig-core-py)

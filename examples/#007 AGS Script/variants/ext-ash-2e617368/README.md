@@ -2,7 +2,7 @@
 
 Role: Header AGS with global function statement implemented in the companion.
 
-Type: **adapted**. Starting model: examples/#007 AGS Script/room1.asc; adattato/originale content for this suffix.
+Type: **adapted**. Starting model: examples/#007 AGS Script/room1.asc; adapted/original content for this suffix.
 
 Original variable adapted to the role of the suffix; the existing main files are not modified. No verification is inherited from the model.
 
@@ -13,7 +13,7 @@ indicates an external temporary directory; dependencies and compiled products do
 part of the deliverable.
 
 ```text
-In un progetto AGS di prova: importare hello.ash come script header e greeting.asc come global script; chiamare ShowCorpusGreeting() da un evento.
+In a test AGS project: import hello.ash as a script header and greeting.asc as a global script; call ShowCorpusGreeting() from an event.
 ```
 
 Expected result: Hello, World!

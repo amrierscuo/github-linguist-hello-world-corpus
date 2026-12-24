@@ -30,7 +30,7 @@ genconstants hello.md > greeting-constants.h
 ```
 
 ```text
-Controllare CORPUS_CHAR_00..12 nell’header generato.
+Check CORPUS_CHAR_00..12 in the generated header.
 ```
 
 ## Expected result and status
@@ -39,7 +39,7 @@ The 13 emitted macros have the ASCII values 72,101,108,108,111,44,32,87,111,114,
 
 Artifact created: yes. syntax verified: no. behavior verified: no.
 
-Documented source; no native parser/compilatore/runtime performed for this item.
+Documented source; no native parser/compiler/runtime performed for this item.
 
 Commitments: A build tree GCC with genconstants generator is not available; the MD file has not been analyzed by the original generator.
 

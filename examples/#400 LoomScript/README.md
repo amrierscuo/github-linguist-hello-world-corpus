@@ -29,7 +29,7 @@ run invokes base initialization and trace emits Hello, World!.
 
 Syntax and behavioral verification pending.
 
-It is the LoomScript language of the Loom Native SDK for applicazioni/giochi. The class extends loom.Application and keeps super.run as indicated by the vendor code. It is not a SDK blockchain of the same name.
+It is the LoomScript language of the Loom Native SDK for applications/games. The class extends loom.Application and keeps super.run as indicated by the vendor code. It is not a SDK blockchain of the same name.
 
 Remaining requirements:
 - Historical Loom compiler/runtime not set up; application build/startup pending.

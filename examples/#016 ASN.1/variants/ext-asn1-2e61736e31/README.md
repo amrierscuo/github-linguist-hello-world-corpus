@@ -1,6 +1,6 @@
 # 0016 ASN.1: variant `.asn1`
 
-Role: Textual Alias of the same format and of the same programma/dataset of the original model.
+Role: Textual Alias of the same format and of the same program/dataset of the original model.
 
 Variant type: **alias**. Byte-identical copy of examples/#016 ASN.1/hello.asn
 
@@ -13,7 +13,7 @@ indicates an external temporary directory; dependencies and compiled products do
 part of the deliverable.
 
 ```text
-asn1tools compile -c uper hello.asn1; applicare lo stesso test encode/decode del modello al file variante.
+asn1tools compile -c uper hello.asn1; apply the same encode/decode test as the model to the variant file.
 ```
 
 Expected result: DER 0c0b48656c6c6f20576f726c64; decoded value Hello World; PASS.

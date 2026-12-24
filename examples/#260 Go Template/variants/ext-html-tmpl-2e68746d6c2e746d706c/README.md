@@ -17,7 +17,7 @@ indicates an external temporary directory; dependencies and compiled products do
 part of the deliverable.
 
 ```text
-Go html/template: ParseFiles("hello.html.tmpl"); Execute con Recipient="World"; confrontare Hello, World!.
+Go html/template: ParseFiles("hello.html.tmpl"); Execute with Recipient="World"; compare Hello, World!.
 ```
 
 Expected result: World produces Hello, World! more newline; <world> produces Hello, &lt;world&gt;! more newline.

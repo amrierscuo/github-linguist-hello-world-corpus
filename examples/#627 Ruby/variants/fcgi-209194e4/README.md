@@ -1,6 +1,6 @@
 # 0627: Ruby: `.fcgi`
 
-Entrypoint FastCGI Ruby.
+Ruby FastCGI entrypoint.
 
 Provenience: original example written for the role of this suffix.
 
@@ -12,7 +12,7 @@ Control provided, from the folder of the variant:
 FastCGI frontend local only
 ```
 
-Expected result: artefatto/risultato original greeting in the indicated consumer.
+Expected result: original greeting artifact/result in the indicated consumer.
 
 Status: created; syntax and behavior not verified.
 

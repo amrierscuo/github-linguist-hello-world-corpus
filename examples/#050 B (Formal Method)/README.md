@@ -23,10 +23,10 @@ probcli, unavailable / not verified. Test environment: **Windows x64**.
 
 Requires ProB/probcli or ProB2 UI with parser Classical B. The actual version must be recorded when the toolchain will be available.
 
-Comando/procedura from the example directory:
+Command/procedure from the example directory:
 
 ```text
-ProB2 UI: aprire HelloWorld.mch, eseguire setup dei constants e l’operazione hello, controllare result = "Hello, World!".
+ProB2 UI: open HelloWorld.mch, execute setup of the constants and the hello operation, check result = "Hello, World!".
 ```
 
 Expected result: Charged and typed machine; hello enabled operation and result output exactly Hello, World!.
@@ -35,7 +35,7 @@ Expected result: Charged and typed machine; hello enabled operation and result o
 
 Artifact **created**; syntax verification **pending**; behavioral verification **pending**.
 
-This canonical entry is the formal method B. The non-printing machine: the greeting is the symbolic value and the result of the operation. No parser/animatore B was executed in this test.
+This canonical entry is the formal method B. The non-printing machine: the greeting is the symbolic value and the result of the operation. No parser/animator B was executed in this test.
 
 Remaining requirements:
 

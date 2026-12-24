@@ -23,10 +23,10 @@ Required genuine toolchain not available/configured, unavailable / not verified.
 
 native format .kicad_sch 20230121 compatible with KiCad 7. The document contains original UUID, A4 sheet, empty lib_symbols and a text object.
 
-Comando/procedura from the directory of the example, unless explicit indications:
+Command/procedure from the directory of the example, unless explicit indications:
 
 ```text
-kicad-cli sch export svg --output build/ hello.kicad_sch; aprire in Schematic Editor e controllare il testo
+kicad-cli sch export svg --output build/ hello.kicad_sch; open in Schematic Editor and check the text
 ```
 
 Expected result: Charged diagram; SVG shows Hello, World!.

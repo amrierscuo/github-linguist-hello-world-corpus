@@ -36,7 +36,7 @@ gsc-tool -m comp -g iw5 -s pc hello.gsc
 ```
 
 ```text
-Con un motore IW5 PC compatibile, caricare lo script e chiamare main().
+With a compatible IW5 PC engine, load the script and call main().
 ```
 
 ## Expected result and status

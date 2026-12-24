@@ -1,6 +1,6 @@
 # 0325: JSON with Comments: `.sublime_session`
 
-Role: JSONC data of the canon language; not a serialization of stato/sessione Original Sublime.
+Role: JSONC data of the canon language; not a serialization of original Sublime state/session.
 
 Origin: Original source written for the specific role of the variant, using the mentioned documentation.
 
@@ -9,7 +9,7 @@ Required toolchain: Node.js 22.20.0 + jsonc-parser 3.3.1. The log records the ve
 Proposed verification procedure, not performed, by the directory of the variant:
 
 ```text
-Parser JSONC originale sul file hello.sublime_session
+Original JSONC parser on the file hello.sublime_session
 ```
 
 Expected result: Given greeting Hello, World!; application scheme Sublime not verified.
@@ -19,7 +19,7 @@ Individual status: artifact created `true`, syntax verified `true`, behavior ver
 Blockers:
 
 - The language parser accepted the file; the application-specific schema, loader and semantics remain unverified.
-- The schema/versione of the editor status is unknown; this fixture should not be imported as the editor’s session or cache.
+- The schema/version of the editor status is unknown; this fixture should not be imported as the editor’s session or cache.
 
 SHA-256 of variant files:
 

@@ -31,7 +31,7 @@ The .epj retains the documented structure of the 0.2 version; the support source
 
 Initial state: created; syntax and behavioral verification pending. native toolchain not yet performed: syntax and behavior verifications remain pending.
 
-Sources of linguaggio/formato and original implementations:
+Sources for the language/format and original implementations:
 
 - [Ecere — original console project](https://github.com/ecere/ecere-sdk/blob/master/samples/eC/HelloWorld/HelloWorld.epj)
 - [Ecere SDK](https://github.com/ecere/ecere-sdk)

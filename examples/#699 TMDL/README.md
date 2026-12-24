@@ -27,10 +27,10 @@ Required genuine Microsoft.AnalysisServices.Tabular TmdlSerializer compiler/runt
 
 Requires Microsoft.AnalysisServices.Tabular TOM/TmdlSerializer and tabular engine for DAX.
 
-Comando/procedura from the directory of the example, unless explicit indications:
+Command/procedure from the directory of the example, unless explicit indications:
 
 ```text
-TmdlSerializer.DeserializeModelFromFolder(directory); in un motore tabulare compatibile valutare la misura Greeting[Hello].
+TmdlSerializer.DeserializeModelFromFolder(directory); in a compatible tabular engine evaluate the measure Greeting[Hello].
 ```
 
 Expected result: Hello, World! in the conformed result, according to the framework described.

@@ -23,7 +23,7 @@ Required genuine toolchain not available/configured, unavailable / not verified.
 
 Requires K Framework with configured backend and builtin STRING modules.
 
-Comando/procedura from the directory of the example, unless explicit indications:
+Command/procedure from the directory of the example, unless explicit indications:
 
 ```text
 kompile hello.k --main-module HELLO --syntax-module HELLO; krun input.hello

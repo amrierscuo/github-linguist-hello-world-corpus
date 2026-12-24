@@ -21,7 +21,7 @@ Observed toolchain: TeX 3.141592653 (TeX Live 2023/Debian).
 
 Actual scope: The original TeX engine creates a real auxiliary file and reads it back; macro expansion observed in the console log. No simulated LaTeX format.
 
-Log: `verification/result.json`; SHA-256 of each sorgente/supporto of the variant, commands, exit code and actual output. Build/cache remain under `work/verify_extensions_561_836`.
+Log: `verification/result.json`; SHA-256 of each source/support file of the variant, commands, exit code and actual output. Build/cache remain under `work/verify_extensions_561_836`.
 
 Primary sources:
 

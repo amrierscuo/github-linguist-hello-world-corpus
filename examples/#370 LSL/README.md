@@ -42,7 +42,7 @@ Second Life/LSL or a compatible runtime; version to be recorded
 Commands in the example folder with the tools available in PATH. Use a temporary copy for build and output; test dependencies are isolated in work.
 
 ```text
-Caricare hello.lsl come script di un oggetto e avviare state_entry.
+Load hello.lsl as the script of an object and trigger state_entry.
 ```
 
 ## Expected result and status
@@ -51,7 +51,7 @@ Owner's chat contains Hello, World!.
 
 Artifact created: yes. syntax verified: no. behavior verified: no.
 
-Documented source; no native parser/compilatore/runtime performed for this item.
+Documented source; no native parser/compiler/runtime performed for this item.
 
 Commitments: Runtime LSL unavailable; no access to the online platform.
 

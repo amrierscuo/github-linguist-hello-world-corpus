@@ -2,7 +2,7 @@
 
 Role: FreeMarker HTML template with explicit output format and autoescaping.
 
-Type: **adapted**. Starting model: examples/#219 FreeMarker/hello.ftl; adattato/originale content for this suffix.
+Type: **adapted**. Starting model: examples/#219 FreeMarker/hello.ftl; adapted/original content for this suffix.
 
 Original variable adapted to the role of the suffix; the existing main files are not modified. No verification is inherited from the model.
 
@@ -13,7 +13,7 @@ indicates an external temporary directory; dependencies and compiled products do
 part of the deliverable.
 
 ```text
-FreeMarker Configuration: caricare hello.ftlh e processare con name="World"; controllare il paragrafo HTML.
+FreeMarker Configuration: load hello.ftlh and process with name="World"; check the HTML paragraph.
 ```
 
 Expected result: <p> Hello, World! </p>

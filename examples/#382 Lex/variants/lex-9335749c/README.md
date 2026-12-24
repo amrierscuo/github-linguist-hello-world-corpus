@@ -9,7 +9,7 @@ Required toolchain: flex 2.6.4; GCC 13.3.0. The exact toolchain version for this
 Proposed verification procedure, not performed, by the directory of the variant:
 
 ```text
-Usare la toolchain del README principale sul file hello.lex; eventuali file generati e rinomine richieste dal compilatore vanno in una directory di lavoro.
+Use the toolchain from the main README on the file hello.lex; any generated files and renames required by the compiler go in a working directory.
 ```
 
 Expected result: Scanner exit 0; a Hello, World! line.

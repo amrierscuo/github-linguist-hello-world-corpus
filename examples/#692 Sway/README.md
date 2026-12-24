@@ -25,7 +25,7 @@ Required genuine forc compiler/runtime, unavailable / not verified. Test environ
 
 Requires Fuel Sway compiler/forc and a compatible local runner, without sending transactions.
 
-Comando/procedura from the directory of the example, unless explicit indications:
+Command/procedure from the directory of the example, unless explicit indications:
 
 ```text
 forc build; forc run --dry-run

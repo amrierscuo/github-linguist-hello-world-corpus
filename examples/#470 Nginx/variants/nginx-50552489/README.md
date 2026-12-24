@@ -9,7 +9,7 @@ Required toolchain: Nginx1.24.0 Ubuntu, Python3 of the local fixture. The exact 
 Proposed verification procedure, not performed, by the directory of the variant:
 
 ```text
-Usare la toolchain del README principale sul file hello.nginx; eventuali file generati e rinomine richieste dal compilatore vanno in una directory di lavoro.
+Use the toolchain from the main README on the file hello.nginx; any generated files and renames required by the compiler go in a working directory.
 ```
 
 Expected result: Accepted configuration; HTTP200/body exact Hello, World!; CLEANUP confirmed.

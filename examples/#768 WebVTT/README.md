@@ -10,7 +10,7 @@ webvtt-py / Python 3.13.9, 0.5.1. Test environment: **Windows x64, Ubuntu 24.04 
 
 Python 3.13.9 and webvtt-py 0.5.1 in an isolated environment.
 
-Comando/procedura from the directory of the example, unless explicit indications:
+Command/procedure from the directory of the example, unless explicit indications:
 
 ```text
 python verify.py

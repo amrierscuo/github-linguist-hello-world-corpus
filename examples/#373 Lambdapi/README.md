@@ -39,7 +39,7 @@ greeting is well typed; compute normalizes the 13naturals72,101,108,108,111,44,3
 
 Artifact created: yes. syntax verified: no. behavior verified: no.
 
-Documented source; no native parser/compilatore/runtime performed for this item.
+Documented source; no native parser/compiler/runtime performed for this item.
 
 Blockers: Lambdapi/OCaml environment not set up; type check and normalization pending.
 

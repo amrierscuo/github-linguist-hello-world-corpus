@@ -10,7 +10,7 @@ Authentic Motoko compiler and actor interpreter via official-linked Node binding
 
 Complete Motoko through the binding Node quoted by the official project; the version actually used is in the log.
 
-Comando/procedura from the directory of the example, unless explicit indications:
+Command/procedure from the directory of the example, unless explicit indications:
 
 ```text
 npm install --prefix .tools motoko; node verify.cjs .tools

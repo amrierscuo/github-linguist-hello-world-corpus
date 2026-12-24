@@ -17,7 +17,7 @@ indicates an external temporary directory; dependencies and compiled products do
 part of the deliverable.
 
 ```text
-EJS originale: ejs.renderFile("hello.jst", {greeting:"Hello, World!"}); controllare h1.
+original EJS: ejs.renderFile("hello.jst", {greeting:"Hello, World!"}); check h1.
 ```
 
 Expected result: HTML exactly <h1> Hello, World! </h1> more newline; <world> is escaped correctly.

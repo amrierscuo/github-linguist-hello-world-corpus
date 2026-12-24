@@ -2,7 +2,7 @@
 
 Role: CodeQL .qll Library exports a function, imported from the companion query.
 
-Type: **adapted**. Starting model: examples/#129 CodeQL/hello.ql; adattato/originale content for this suffix.
+Type: **adapted**. Starting model: examples/#129 CodeQL/hello.ql; adapted/original content for this suffix.
 
 Original variable adapted to the role of the suffix; the existing main files are not modified. No verification is inherited from the model.
 

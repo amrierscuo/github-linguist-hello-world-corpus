@@ -18,7 +18,7 @@ node verify.cjs .tools/node_modules hello.txt
 The first command prepares a local dependence; `verify.cjs` imports the parser and
 the engine matcher. It does not replace the grammar with a parser of the corpus.
 Expected result: five correct decisions, blocked banner image, image
-allowed greeting, scripts and requests outside percorso/dominio without correspondence —
+allowed greeting, scripts and requests outside path/domain without correspondence —
 and `PASS: 2 active filters; 5 engine decisions; invalid-option rejected`.
 
 ## Status and evidence

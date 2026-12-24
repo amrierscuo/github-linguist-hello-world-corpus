@@ -2,7 +2,7 @@
 
 Role: Descriptor GDNative Godot 3 NativeScript with resource_name Hello, World!, which reports a GDNative library and the Greeting class.
 
-Version type: **adapted**. Starting model: examples/#262 Godot Resource/hello.tscn; adattato/originale content for this suffix.
+Version type: **adapted**. Starting model: examples/#262 Godot Resource/hello.tscn; adapted/original content for this suffix.
 
 Original variable adapted to the role of the suffix; the existing main files are not modified. No verification is inherited from the model.
 
@@ -13,7 +13,7 @@ indicates an external temporary directory; dependencies and compiled products do
 part of the deliverable.
 
 ```text
-Godot 3.5: importare il descriptor; leggere resource_name e controllare il riferimento alla libreria. Per invocare la classe compilare una vera libreria GDNative Greeting esterna. Godot 4 non è il reader di questo formato.
+Godot 3.5: import the descriptor; read resource_name and check the reference to the library. To invoke the class compile a real external GDNative Greeting library. Godot 4 is not the reader of this format.
 ```
 
 Expected result: Importable descriptor with resource_name Hello, World!; compiled library and Greeting method still to be supplied.

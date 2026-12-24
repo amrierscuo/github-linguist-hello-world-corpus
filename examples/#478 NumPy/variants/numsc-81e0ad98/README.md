@@ -9,7 +9,7 @@ Required toolchain: NumPy2.5.3, CPython3.13.9. The exact toolchain version for t
 Proposed verification procedure, not performed, by the directory of the variant:
 
 ```text
-Python con NumPy: python hello.numsc. Il parser Python può analizzare i byte letti dal file; non si valida un consumer storico del suffisso.
+Python with NumPy: python hello.numsc. The Python parser can analyze the bytes read from the file; no historical consumer of the suffix is validated.
 ```
 
 Expected result: Hello, World! and LF; NumPy uint8 array with 13 elements.

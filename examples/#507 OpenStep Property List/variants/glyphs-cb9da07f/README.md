@@ -9,7 +9,7 @@ Required toolchain: Python 3.13.9 + openstep-parser 2.0.3. The exact toolchain v
 Proposed verification procedure, not performed, by the directory of the variant:
 
 ```text
-Parser originale di OpenStep Property List: leggere hello.glyphs
+Original OpenStep Property List parser: read hello.glyphs
 ```
 
 Expected result: OpenStep Dictionary with greeting Hello, World!; no valid Glyphs font promise.
@@ -19,7 +19,7 @@ Individual status: artifact created `true`, syntax verified `false`, behavior ve
 Blockers:
 
 - The variant has not been subject to a new test of the original parser/compiler/runtime; the verifications of the main source are not inherited.
-- The progetto/font Glyphs schema remains not verified; do not import the fixture as a full font.
+- The Glyphs project/font schema remains not verified; do not import the fixture as a full font.
 
 SHA-256 of variant files:
 

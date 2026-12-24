@@ -9,7 +9,7 @@ Required toolchain: Nim1.6.14 Ubuntu, backend C/GCC. The exact toolchain version
 Proposed verification procedure, not performed, by the directory of the variant:
 
 ```text
-nim c --out:build/hello hello.nim; ./build/hello (Nim carica hello.nim.cfg associato)
+nim c --out:build/hello hello.nim; ./build/hello (Nim loads the associated hello.nim.cfg)
 ```
 
 Expected result: Hello, World!

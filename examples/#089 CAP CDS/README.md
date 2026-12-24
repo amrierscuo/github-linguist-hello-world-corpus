@@ -17,7 +17,7 @@ node check.cjs
 
 The checker uses compileSync of SAP compiler, reads CSN typed
 obtained and generates SQL SQLite with compiler.to.sql.
-tipo/lunghezza/default of the field and annotation, then the default in SQL.
+type/length/default of the field and annotation, then the default in SQL.
 
 ## Expected result
 

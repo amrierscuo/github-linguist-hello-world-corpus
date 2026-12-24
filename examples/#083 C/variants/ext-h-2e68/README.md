@@ -6,7 +6,7 @@
 
 Role: Header C with inline function, included by the consumer.
 
-Type: **adapted**. Starting model: examples/#083 C/hello.c; adattato/originale content for this suffix.
+Type: **adapted**. Starting model: examples/#083 C/hello.c; adapted/original content for this suffix.
 
 Original variable adapted to the role of the suffix; the existing main files are not modified. No verification is inherited from the model.
 

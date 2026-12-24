@@ -10,7 +10,7 @@ Genuine Pike language interpreter — Pike v8.0 release 1738 Copyright © 1994-2
 
 Authentic Pike 8.0 release 1738. The relocated distribution uses PIKE_MODULE_PATH, PIKE_INCLUDE_PATH and -m master.pike, all recorded in the log.
 
-Comando/procedura from the directory of the example, unless explicit indications:
+Command/procedure from the directory of the example, unless explicit indications:
 
 ```text
 pike hello.pike

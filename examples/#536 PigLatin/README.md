@@ -23,7 +23,7 @@ Required genuine compiler/runtime, unavailable / not verified. Test environment:
 
 Requires Apache Pig 0.17.0 and runtime Java/Hadoop compatible for execution local.
 
-Comando/procedura from the directory of the example, unless explicit indications:
+Command/procedure from the directory of the example, unless explicit indications:
 
 ```text
 pig -x local hello.pig

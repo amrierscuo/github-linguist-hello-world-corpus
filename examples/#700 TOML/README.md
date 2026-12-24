@@ -15,7 +15,7 @@ Python standard-library TOML parser, 3.13.9. Test environment: **Windows x64, Ub
 
 Native Python3.13.9 tomllib.
 
-Comando/procedura from the directory of the example, unless explicit indications:
+Command/procedure from the directory of the example, unless explicit indications:
 
 ```text
 python verify.py

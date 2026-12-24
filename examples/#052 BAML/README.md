@@ -23,10 +23,10 @@ Official BoundaryML BAML CLI, 0.226.2. Test environment: **Windows x64**.
 
 Install locally @boundaryml/baml@0.226.2. generators.baml fixes the version and output TypeScript; the verification has generated 14 file in an isolated copy under work.
 
-Comando/procedura from the example directory:
+Command/procedure from the example directory:
 
 ```text
-npx baml-cli generate --from baml_src; BAML playground: eseguire GreetingForWorld con client configurato.
+npx baml-cli generate --from baml_src; BAML playground: run GreetingForWorld with a configured client.
 ```
 
 Expected result: Successful TypeScript client generation; waiting model call with message exactly Hello, World! (not performed).

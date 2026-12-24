@@ -10,7 +10,7 @@ augparse / libaugeas Ubuntu package extracted locally, augparse 1.14.1 < http://
 
 Requires Augeas augparse and standard modules of the same version. The test uses Ubuntu 1.14.1 packages extracted in local work and LD_LIBRARY_PATH, without system installation.
 
-Comando/procedura from the example directory:
+Command/procedure from the example directory:
 
 ```text
 augparse -I . hello.aug

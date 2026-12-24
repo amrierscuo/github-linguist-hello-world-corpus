@@ -9,7 +9,7 @@ Required toolchain: Authentic Perl interpreter, This is perl 5, version 38, subv
 Proposed verification procedure, not performed, by the directory of the variant:
 
 ```text
-Plack::Test locale: do hello.psgi; richiedere GET / nel test in-process (nessuna porta esterna)
+Local Plack::Test: do hello.psgi; request GET / in the in-process test (no external port)
 ```
 
 Expected result: HTTP 200 and Hello, World! body

@@ -23,7 +23,7 @@ Voice and canonical order of the `reference/languages.yml` of the corpus.Sources
 
 Analyze Kusto and return, with the query engine, the greeting column containing Hello, World!.
 
-The driver loads the original Microsoft assembly, uses ParseAndAnalyze and compares diagnostics. print and strcat are operatori/funzioni Kusto; the parser verification does not query the service.
+The driver loads the original Microsoft assembly, uses ParseAndAnalyze and compares diagnostics. print and strcat are Kusto operators/functions; the parser verification does not query the service.
 
 ## Toolchain and reproduction
 

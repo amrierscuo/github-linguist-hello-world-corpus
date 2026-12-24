@@ -9,10 +9,10 @@ Required toolchain: Node.js 22.20.0. The exact toolchain version for this varian
 Proposed verification procedure, not performed, by the directory of the variant:
 
 ```text
-Eseguire hello nell’editor Apps Script; leggere log locale del progetto
+Run hello in the Apps Script editor; read the project's local log
 ```
 
-Expected result: Hello, World! in log/valore/risposta or geometry according to the role; PAC returns DIRECT without network.
+Expected result: Hello, World! in log/value/response or geometry according to the role; PAC returns DIRECT without network.
 
 Individual status: artifact created `true`, syntax verified `false`, behavior verified `false`. Greeting data or configuration alone does not establish execution.
 

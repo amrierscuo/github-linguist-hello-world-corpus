@@ -9,7 +9,7 @@ Required toolchain: Required genuine compiler/runtime, unavailable / not verifie
 Proposed verification procedure, not performed, by the directory of the variant:
 
 ```text
-AMX Mod X compiler: amxxpc hello.sma; caricare solo in server di test locale
+AMX Mod X compiler: amxxpc hello.sma; load only on a local test server
 ```
 
 Expected result: Hello, World! in the log server

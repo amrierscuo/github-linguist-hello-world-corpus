@@ -9,7 +9,7 @@ Required toolchain: PHP 8.3.6 native Ubuntu CLI. The exact toolchain version for
 Proposed verification procedure, not performed, by the directory of the variant:
 
 ```text
-php-cgi -l hello.fcgi; PHP-CGI FastCGI host locale con richiesta loopback di test
+php-cgi -l hello.fcgi; local PHP-CGI FastCGI host with test loopback request
 ```
 
 Expected result: Header text/plain and body Hello, World!

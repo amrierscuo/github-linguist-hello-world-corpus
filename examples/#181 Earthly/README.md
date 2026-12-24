@@ -29,7 +29,7 @@ The target only saves a local artifact. The Alpine image is pinned to the 3.20 s
 
 Initial state: created; syntax and behavioral verification pending. native toolchain not yet performed: syntax and behavior verifications remain pending.
 
-Sources of linguaggio/formato and original implementations:
+Sources for the language/format and original implementations:
 
 - [Earthfile reference](https://docs.earthly.dev/docs/earthfile)
 

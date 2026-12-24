@@ -9,7 +9,7 @@ Required toolchain: Required genuine toolchain not available/configured, unavail
 Proposed verification procedure, not performed, by the directory of the variant:
 
 ```text
-Monkey2 mx2cc: compilare hello.monkey2 e avviare programma locale
+Monkey2 mx2cc: compile hello.monkey2 and start the local program
 ```
 
 Expected result: Hello, World!

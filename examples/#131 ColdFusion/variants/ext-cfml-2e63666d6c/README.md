@@ -1,6 +1,6 @@
 # 0131 ColdFusion: variant `.cfml`
 
-Role: Textual Alias of the same format and of the same programma/dataset of the original model.
+Role: Textual Alias of the same format and of the same program/dataset of the original model.
 
 Variant type: **alias**. Byte-identical copy of examples/#131 ColdFusion/hello.cfm
 
@@ -13,7 +13,7 @@ indicates an external temporary directory; dependencies and compiled products do
 part of the deliverable.
 
 ```text
-Server CFML isolato: GET /hello.cfml e confrontare il body con il modello.
+Isolated CFML server: GET /hello.cfml and compare the body with the model.
 ```
 
 Expected result: HTTP 200; text/plain response containing Hello, World!, without debug output.

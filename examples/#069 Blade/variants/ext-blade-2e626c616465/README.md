@@ -1,6 +1,6 @@
 # 0069 Blade: variant `.blade`
 
-Role: Textual Alias of the same format and of the same programma/dataset of the original model.
+Role: Textual Alias of the same format and of the same program/dataset of the original model.
 
 Variant type: **alias**. Byte-identical copy of examples/#069 Blade/hello.blade.php
 
@@ -13,7 +13,7 @@ indicates an external temporary directory; dependencies and compiled products do
 part of the deliverable.
 
 ```text
-Laravel Blade: renderizzare hello.blade con greeting = "Hello, World!" tramite il renderer Blade originale.
+Laravel Blade: render hello.blade with greeting = "Hello, World!" using the original Blade renderer.
 ```
 
 Expected result: exact stdout <p> Hello, World! </p> followed by newline; exit 0.

@@ -43,7 +43,7 @@ DISPLAY produces Hello, World! in the terminal.
 
 Artifact created: yes. syntax verified: no. behavior verified: no.
 
-Documented source; no native parser/compilatore/runtime performed for this item.
+Documented source; no native parser/compiler/runtime performed for this item.
 
 Blockers: Proprietary Genero BDL compiler/runtime not set up; syntax and execution pending.
 

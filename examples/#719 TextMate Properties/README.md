@@ -26,7 +26,7 @@ Original TextMate2 on macOS, version to be recorded
 Commands from the example folder; use tools installed in PATH and a temporary copy for build/output. The test dependencies are isolated in work.
 
 ```text
-TextMate: aprire un file .txt nel progetto e leggere GREETING dalle variabili di un comando bundle
+TextMate: open a .txt file in the project and read GREETING from the variables of a bundle command
 ```
 
 ## Expected result and status

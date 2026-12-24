@@ -10,7 +10,7 @@ wabt / Node.js 22.20.0, 1.0.39. Test environment: **Windows x64, Ubuntu 24.04 WS
 
 Node.js 22.20.0 and package npm wabt, version in the log. `<prefisso-npm>/node_modules/wabt` must exist; the second argument is an external directory already created, where to write hello.wasm.
 
-Comando/procedura from the directory of the example, unless explicit indications:
+Command/procedure from the directory of the example, unless explicit indications:
 
 ```text
 node verify.cjs <prefisso-npm> <directory-output-esterna>

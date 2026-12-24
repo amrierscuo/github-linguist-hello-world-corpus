@@ -34,7 +34,7 @@ g++ (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0
 
 ## Commands and procedure
 
-Da Linux/WSL:
+From Linux/WSL:
 
 ```sh
 mkdir -p build

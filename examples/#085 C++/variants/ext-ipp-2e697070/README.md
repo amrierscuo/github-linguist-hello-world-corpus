@@ -6,7 +6,7 @@
 
 Role: Header/frammento inline C+++ included by a consumer; no main in the include file.
 
-Type: **adapted**. Starting model: examples/#085 C++/hello.cpp; adattato/originale content for this suffix.
+Type: **adapted**. Starting model: examples/#085 C++/hello.cpp; adapted/original content for this suffix.
 
 Original variable adapted to the role of the suffix; the existing main files are not modified. No verification is inherited from the model.
 

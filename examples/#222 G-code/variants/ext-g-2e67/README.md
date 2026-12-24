@@ -1,6 +1,6 @@
 # 0222 G-code: variant `.g`
 
-Role: Files of the same G-code dialect: the control remains offline, with the dati/obiettivo of the model.
+Role: Files of the same G-code dialect: the control remains offline, with the data/goal of the model.
 
 Variant type: **alias**. Byte-identical copy of examples/#222 G-code/hello.gcode
 
@@ -13,7 +13,7 @@ indicates an external temporary directory; dependencies and compiled products do
 part of the deliverable.
 
 ```text
-Parser offline della stessa variante G-code del modello: leggere hello.g e controllare la sequenza di comandi senza inviarli a una macchina.
+Offline parser of the same G-code variant as the model: read hello.g and check the command sequence without sending the commands to a machine.
 ```
 
 Expected result: The M117 command has the Hello, World! message; it does not contain movement instructions.

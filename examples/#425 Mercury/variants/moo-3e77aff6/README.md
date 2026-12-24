@@ -9,7 +9,7 @@ Required toolchain: Mercury mmc and installed runtime grade. The exact toolchain
 Proposed verification procedure, not performed, by the directory of the variant:
 
 ```text
-Moose originale: moose hello.moo > hello.m; poi compilare il modulo generato con mmc. Per una prova semantica, implementare parser_state con stream [hello,eof] e invocare il parse generato.
+Original Moose: moose hello.moo > hello.m; then compile the generated module with mmc. For a semantic test, implement parser_state with stream [hello,eof] and invoke the generated parse.
 ```
 
 Expected result: The generator produces Mercury with parse_result greeting("Hello, World!") for hello,eof tokens; pendant execution.

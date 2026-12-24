@@ -13,7 +13,7 @@ Required toolchain: OpenJDK 21.0.12. The exact toolchain version for this varian
 Proposed verification procedure, not performed, by the directory of the variant:
 
 ```text
-Copiare hello.jav in una directory di build come hello.java; javac hello.java; java Hello
+Copy hello.jav into a build directory as hello.java; javac hello.java; java Hello
 ```
 
 Expected result: stdout Hello, World! and LF, 0. output

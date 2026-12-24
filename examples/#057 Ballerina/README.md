@@ -23,7 +23,7 @@ bal, unavailable / not verified. Test environment: **Windows x64**.
 
 Requires Ballerina Swan Lake distribution with ballerina/io. Local version unavailable and to register before verification.
 
-Comando/procedura from the example directory:
+Command/procedure from the example directory:
 
 ```text
 bal version; bal run hello.bal

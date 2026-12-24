@@ -12,7 +12,7 @@ From the example directory:
 autom4te --language=M4sugar --no-cache hello.m4
 ```
 
-Expected result: Hello, World! greeting in output; only spazi/fine external line is allowed.
+Expected result: Hello, World! greeting in output; only spaces/end external line is allowed.
 
 M4 simple does not automatically charge M4Sugar: the command uses autom4te and the appropriate language.
 

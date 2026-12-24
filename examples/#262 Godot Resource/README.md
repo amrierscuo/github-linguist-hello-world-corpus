@@ -10,7 +10,7 @@ Official Godot PackedScene loader and engine, 4.7.2.stable.official.ed1daf0bf. T
 
 Official 4.7.2 stable Windows x64 Godot. Run in a work copy with project.godot, hello.tscn and verify.gd: Godot can create .godot cache and metadata next to the project.
 
-Comando/procedura from the directory of the example, unless explicit indications:
+Command/procedure from the directory of the example, unless explicit indications:
 
 ```text
 godot --headless --path . --script verify.gd

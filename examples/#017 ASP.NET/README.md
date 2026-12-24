@@ -20,7 +20,7 @@ aspnet_compiler -v / -p C:\temp\aspnet-check\site C:\temp\aspnet-check\precompil
 
 Then `VerifyHost.exe` creates a domain ASP.NET by `ApplicationHost`, send
 a request to `hello.aspx` using `HttpRuntime` and compares the complete answer
-(took the iniziali/finali spaces) with `Hello World`. Expected result:
+(took the initial/final spaces) with `Hello World`. Expected result:
 
 ```text
 Rendered: Hello World

@@ -30,7 +30,7 @@ The compilation of the collection and the observation of the text in the viewer 
 
 Initial state: created; syntax and behavioral verification pending. native toolchain not yet performed: syntax and behavior verifications remain pending.
 
-Sources of linguaggio/formato and original implementations:
+Sources for the language/format and original implementations:
 
 - [Edje — original EDC reference](https://github.com/Enlightenment/efl/blob/master/doc/edcref.dox)
 

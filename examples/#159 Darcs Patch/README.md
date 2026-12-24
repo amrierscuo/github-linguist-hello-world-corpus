@@ -15,14 +15,14 @@ Darcs 2.16.3 release, official Windows binary
 Commands in the example folder with the toolchain available in PATH. Use a temporary copy: databases, objects, audio and other test outputs do not belong to the corpus.
 
 ```text
-Preparare due repository locali origin e receiver con darcs init.
-Da receiver: darcs log --context > ../origin/receiver.context
-Da origin: darcs add greeting.txt; darcs record --all --name "Add original corpus greeting" --author "Corpus Example <corpus@example.invalid>"
+Prepare two local repositories, origin and receiver, with darcs init.
+From receiver: darcs log --context > ../origin/receiver.context
+From origin: darcs add greeting.txt; darcs record --all --name "Add original corpus greeting" --author "Corpus Example <corpus@example.invalid>"
 darcs send --all --no-edit-description --no-set-default --context receiver.context --output hello.dpatch ../receiver
 ```
 
 ```text
-Nel repository locale destinatario vuoto: darcs apply --all hello.dpatch
+In the empty local destination repository: darcs apply --all hello.dpatch
 ```
 
 ## Expected result and status

@@ -25,7 +25,7 @@ Asymptote interpreter distributed with MiKTeX, miktex-asy version 2.88 [(C) 2004
 
 It requires Asymptote and a consistent distribution of its standard modules. It does not use graphics, TeX or a viewer: the program only invokes write on a string.
 
-Comando/procedura from the example directory:
+Command/procedure from the example directory:
 
 ```text
 asy -noV hello.asy

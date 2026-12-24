@@ -60,7 +60,7 @@ SYS $ OUTPUT contains Hello, World! and newline; EXIT 1 is the successful status
 
 Artifact created: yes. syntax verified: no. behavior verified: no.
 
-The source is documented; native parser/compilatore/runtime has not been performed for this item.
+The source is documented; native parser/compiler/runtime has not been performed for this item.
 
 Commitments: OpenVMS/DCL unavailable; no native interpreter has been performed.
 

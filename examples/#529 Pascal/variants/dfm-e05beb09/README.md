@@ -1,6 +1,6 @@
 # 0529: Pascal: `.dfm`
 
-Role: Resorsa form Delphi in text format with Caption del Greeting, not Pascal.
+Role: Delphi form resource in text format with the greeting as Caption, not Pascal.
 
 Origin: Original source written for the specific role of the variant, using the mentioned documentation.
 
@@ -9,7 +9,7 @@ Required toolchain: Genuine Free Pascal compiler, 3.2.2. The exact toolchain ver
 Proposed verification procedure, not performed, by the directory of the variant:
 
 ```text
-Delphi: associare hello.dfm a unità TGreetingForm ereditata da TForm; aprire il form in progetto GUI locale
+Delphi: associate hello.dfm with a TGreetingForm unit inherited from TForm; open the form in a local GUI project
 ```
 
 Expected result: Title Hello, World!

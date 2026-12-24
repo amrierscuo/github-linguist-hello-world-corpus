@@ -27,10 +27,10 @@ Required genuine toolchain not available/configured, unavailable / not verified.
 
 Requires Grammatical Framework. Greeting.gf declares category Message and manufacturer Hello; GreetingEng.gf uses lincat Str without depending on RGL.
 
-Comando/procedura from the directory of the example, unless explicit indications:
+Command/procedure from the directory of the example, unless explicit indications:
 
 ```text
-gf -make GreetingEng.gf; gf GreetingEng.gf; nella shell GF: l Hello
+gf -make GreetingEng.gf; gf GreetingEng.gf; in the GF shell: l Hello
 ```
 
 Expected result: Complete Grammar; Hello returns Hello, World!.

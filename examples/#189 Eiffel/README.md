@@ -20,7 +20,7 @@ Toolchain provided: EiffelStudio with ec compiler and basic library.
 From the example directory:
 
 ```sh
-Compilare hello_world.e come classe root HELLO_WORLD, creazione make; eseguire il programma prodotto.
+Compile hello_world.e as root class HELLO_WORLD, creation make; run the resulting program.
 ```
 
 Expected result: stdout `Hello, World!` followed by newline.
@@ -29,7 +29,7 @@ The system configuration goes created in the IDE or with the compilation functio
 
 Initial state: created; syntax and behavioral verification pending. native toolchain not yet performed: syntax and behavior verifications remain pending.
 
-Sources of linguaggio/formato and original implementations:
+Sources for the language/format and original implementations:
 
 - [Eiffel — Hello World and compilation](https://www.eiffel.org/article/hello_world)
 - [Eiffel — language tutorial](https://www.eiffel.org/doc/eiffel/ET-_Hello_World)

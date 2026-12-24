@@ -9,7 +9,7 @@ Required toolchain: Fuzzball MUCK with the MUF compiler/interpreter. The exact t
 Proposed verification procedure, not performed, by the directory of the variant:
 
 ```text
-Usare la toolchain del README principale sul file hello.m; eventuali file generati e rinomine richieste dal compilatore vanno in una directory di lavoro.
+Use the toolchain from the main README on the file hello.m; any generated files and renames required by the compiler go in a working directory.
 ```
 
 Expected result: compiled program; the user who performs it receives Hello, World!.

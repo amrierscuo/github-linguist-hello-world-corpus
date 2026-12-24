@@ -20,7 +20,7 @@ Suggested toolchain: RATools RAScript interpreter/compiler.
 From the example directory:
 
 ```sh
-Aprire hello.rascript in RATools e compilare il Rich Presence output.
+Open hello.rascript in RATools and compile the Rich Presence output.
 ```
 
 Expected result: Rich Presence output with Display: and Hello, World!.

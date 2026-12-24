@@ -30,7 +30,7 @@ HCL Domino Designer/XPages, version to be recorded
 Commands from the example folder; use tools installed in PATH and a temporary copy for build/output. The test dependencies are isolated in work.
 
 ```text
-Domino Designer: importare Greeting.xsp-config e Greeting.xsp nella cartella CustomControls, compilare e inserire il controllo Greeting in una pagina di prova
+Domino Designer: import Greeting.xsp-config and Greeting.xsp into the CustomControls folder, compile, and insert the Greeting control into a test page
 ```
 
 ## Expected result and status

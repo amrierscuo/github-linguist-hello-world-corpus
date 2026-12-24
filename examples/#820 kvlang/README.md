@@ -7,7 +7,7 @@ Analyze kvlang and show a Label with greeting.
 Kivy 2.3.1; CPython 3.12.3; Xvfb; Mesa software GL
 
 ```text
-pip install Kivy==2.3.1; xvfb-run -a python verify_render.py; aprire verification/rendered.png. Con un display attivo usare python verify_render.py.
+pip install Kivy==2.3.1; xvfb-run -a python verify_render.py; open verification/rendered.png. With an active display use python verify_render.py.
 ```
 
 Expected result: Hello, World!

@@ -2,7 +2,7 @@
 
 Canonical entry `Fennel`, type `programming`, language_id `239946126`.
 
-Fill out a Fennel program in Lua and concatenare/stampare the recipient.
+Compile a Fennel program to Lua and concatenate/print the recipient.
 
 ## Toolchain and reproduction
 
@@ -10,7 +10,7 @@ Official Fennel compiler/interpreter CLI with Lua 5.4 — Fennel 1.6.0; Lua 5.4.
 
 Compiler/CLI Fennel official 1.6.0 and Lua 5.4.6. fennel-1.6.0 is the original compiler script, placed in an instrument directory external to the corpus.
 
-Comando/procedura from the directory of the example, unless explicit indications:
+Command/procedure from the directory of the example, unless explicit indications:
 
 ```text
 lua5.4 fennel-1.6.0 --compile hello.fnl; lua5.4 fennel-1.6.0 hello.fnl

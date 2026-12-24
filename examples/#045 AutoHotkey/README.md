@@ -10,7 +10,7 @@ Official AutoHotkey 64-bit portable interpreter v2, 2.0.27. Test environment: **
 
 Extract the official package AutoHotkey 2.0.27 and use AutoHotkey64.exe. The code requires v2.0; it is not syntax AutoHotkey v1.
 
-Comando/procedura from the example directory:
+Command/procedure from the example directory:
 
 ```text
 AutoHotkey64.exe /ErrorStdOut hello.ahk
@@ -22,7 +22,7 @@ Exit 0; stdout captured exactly Hello, World! followed by LF.
 
 Artifact **created**; syntax **verified**; behavior **verified**.
 
-FileAppend with destination * writes on stdout. A GUI Windows launcher may not show it directly in the prompt: acquire or redirect stdout, as in the recorded test. No finestra/hotkey comes created.
+FileAppend with destination * writes on stdout. A GUI Windows launcher may not show it directly in the prompt: acquire or redirect stdout, as in the recorded test. No window/hotkey is created.
 
 Remaining requirements:
 

@@ -10,7 +10,7 @@ Genuine Free Pascal compiler, 3.2.2. Test environment: **Windows x64, Ubuntu 24.
 
 Free Pascal 3.2.2 official; compiler and units RTL extracted under work.
 
-Comando/procedura from the directory of the example, unless explicit indications:
+Command/procedure from the directory of the example, unless explicit indications:
 
 ```text
 fpc -FEbuild -FUbuild hello.pas; build/hello

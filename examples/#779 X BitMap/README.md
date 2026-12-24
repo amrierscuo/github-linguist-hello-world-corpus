@@ -10,7 +10,7 @@ Pillow / Python 3.13.9, 12.0.0. Test environment: **Windows x64, Ubuntu 24.04 WS
 
 Python 3.13.9 and Pillow 12.0.0 in an isolated environment.
 
-Comando/procedura from the directory of the example, unless explicit indications:
+Command/procedure from the directory of the example, unless explicit indications:
 
 ```text
 python verify.py

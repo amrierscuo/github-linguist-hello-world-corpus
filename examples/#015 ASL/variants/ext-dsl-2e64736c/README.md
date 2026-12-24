@@ -1,6 +1,6 @@
 # 0015 ASL: variant `.dsl`
 
-Role: Textual Alias of the same format and of the same programma/dataset of the original model.
+Role: Textual Alias of the same format and of the same program/dataset of the original model.
 
 Variant type: **alias**. Byte-identical copy of examples/#015 ASL/hello.asl
 
@@ -13,7 +13,7 @@ indicates an external temporary directory; dependencies and compiled products do
 part of the deliverable.
 
 ```text
-iasl hello.dsl; eseguire il metodo ACPI originale con acpiexec sul risultato esterno.
+iasl hello.dsl; execute the original ACPI method with acpiexec on the external result.
 ```
 
 Expected result: 0 errors; ACPI Debug: "Hello World"; string return Hello World.

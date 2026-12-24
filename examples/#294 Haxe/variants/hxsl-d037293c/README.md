@@ -9,7 +9,7 @@ Required toolchain: Haxe4.3.3, Ubuntu package4.3.3-1build2. The exact toolchain 
 Proposed verification procedure, not performed, by the directory of the variant:
 
 ```text
-In una directory di lavoro copiare GreetingShader.hxsl come GreetingShader.hx; con Haxe + Heaps: haxe -lib heaps -main Main --interp. L’importer nativo del suffisso e il rendering GPU restano da verificare.
+In a working directory copy GreetingShader.hxsl as GreetingShader.hx; with Haxe + Heaps: haxe -lib heaps -main Main --interp. The native importer for the suffix and GPU rendering remain to be verified.
 ```
 
 Expected result: The host driver prints Hello, World!; the HXSL macro compiler analyzes SRC. No text rendered by the shader is promised.

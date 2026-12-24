@@ -17,13 +17,13 @@ GNU Fortran compiler extracted locally from Ubuntu, GNU Fortran (Ubuntu 13.3.0-6
 
 GNU Fortran 13.3.0 on Ubuntu 24.04. The test uses the compiler locally extracted, local Fortran libraries and assembler/linker GCC 13. The rows respect the columns of the fixed form.
 
-Comando/procedura from the directory of the example, unless explicit indications:
+Command/procedure from the directory of the example, unless explicit indications:
 
 ```text
 gfortran -std=legacy -ffixed-form hello.f -o build/hello; ./build/hello
 ```
 
-Expected result: Compilazione/run exit 0; exact greeting followed by newline.
+Expected result: Compilation/run exit 0; exact greeting followed by newline.
 
 ## Status and evidence
 

@@ -9,7 +9,7 @@ Required toolchain: Genuine Free Pascal compiler, 3.2.2. The exact toolchain ver
 Proposed verification procedure, not performed, by the directory of the variant:
 
 ```text
-dcc32 hello.dpr; hello.exe (oppure FPC in modalità Delphi nel work locale)
+dcc32 hello.dpr; hello.exe (or FPC in Delphi mode in the local work)
 ```
 
 Expected result: Hello, World!

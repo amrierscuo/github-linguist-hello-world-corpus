@@ -10,10 +10,10 @@ HAProxy native configuration parser and HTTP engine, HAProxy version 2.8.16-0ubu
 
 HAProxy 2.8.16 from the Ubuntu package extracted locally, with liblua5.4. verify.py requires prefix with usr/sbin/haproxy and bookcases. The only bind is 127.0.0.1: 18881; if the door is occupied the test fails.
 
-Comando/procedura from the directory of the example, unless explicit indications:
+Command/procedure from the directory of the example, unless explicit indications:
 
 ```text
-haproxy -c -f haproxy.cfg; python3 verify.py <prefix-pacchetti-haproxy> haproxy.cfg
+haproxy -c -f haproxy.cfg; python3 verify.py <haproxy-package-prefix> haproxy.cfg
 ```
 
 Expected result: HTTP 200; body Hello, World!; PASS; finished process.

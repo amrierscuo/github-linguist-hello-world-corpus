@@ -2,7 +2,7 @@
 
 Role: Subset of Clojure forms for the historical frontend .cljscm; the dedicated backend remains to be configured.
 
-Type: **adapted**. Starting model: examples/#124 Clojure/hello.clj; adattato/originale content for this suffix.
+Type: **adapted**. Starting model: examples/#124 Clojure/hello.clj; adapted/original content for this suffix.
 
 Original variable adapted to the role of the suffix; the existing main files are not modified. No verification is inherited from the model.
 
@@ -13,7 +13,7 @@ indicates an external temporary directory; dependencies and compiled products do
 part of the deliverable.
 
 ```text
-Frontend .cljscm originale: leggere/compilare questo sorgente e catturare l’output del backend; non sostituire il frontend con un compilatore JVM generico.
+Original .cljscm frontend: read/compile this source and capture the backend output; do not replace the frontend with a generic JVM compiler.
 ```
 
 Expected result: Hello, World!

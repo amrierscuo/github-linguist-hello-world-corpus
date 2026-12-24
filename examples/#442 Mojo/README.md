@@ -25,7 +25,7 @@ Required genuine toolchain not available/configured, unavailable / not verified.
 
 Requires official Modular Mojo distribution with compatible runtime.
 
-Comando/procedura from the directory of the example, unless explicit indications:
+Command/procedure from the directory of the example, unless explicit indications:
 
 ```text
 mojo hello.mojo

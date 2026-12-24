@@ -10,7 +10,7 @@ Official GraphQL.js reference implementation, 16.11.0; Node.js 22.20.0. Test env
 
 GraphQL.js official 16.11.0 and Node.js 22.20.0. No server/account is necessary; schema.graphql and hello.graphql files are original.
 
-Comando/procedura from the directory of the example, unless explicit indications:
+Command/procedure from the directory of the example, unless explicit indications:
 
 ```text
 npm install --prefix .tools graphql@16.11.0; node verify.cjs .tools

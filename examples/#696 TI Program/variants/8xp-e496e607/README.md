@@ -1,8 +1,8 @@
 # 0696: `.8xp`
 
-TI program - 84 Plus tokenized and contenitore/checksum products really from the original library tivars; source Disp original and generator included. No calcolatrice/emulatore execution declared.
+TI program - 84 Plus tokenized and container/checksum products really from the original library tivars; source Disp original and generator included. No calculator/emulator execution declared.
 
-Origin: produttore/serializzatore original executed, as recorded in the log.
+Origin: producer/serializer original executed, as recorded in the log.
 
 Main artifact: `hello.8xp`.
 
@@ -21,9 +21,9 @@ Observed toolchain: tivars 1.1.1; Python 3.13.9.
 
 Actual scope: Native serialization/tokenization and roundtrip with tivars. The parser recognizes the program and preserves the Disp tokens; a TI runtime was not run.
 
-Log: `verification/result.json`; SHA-256 of each sorgente/supporto of the variant, commands, exit code and actual output. Build/cache remain under `work/verify_extensions_561_836`.
+Log: `verification/result.json`; SHA-256 of each source/support file of the variant, commands, exit code and actual output. Build/cache remain under `work/verify_extensions_561_836`.
 
-Blocks: Execution of the program on calcolatrice/emulatore TI - 84 Plus still hanging.
+Blocks: Execution of the program on calculator/emulator TI - 84 Plus still hanging.
 
 Primary sources:
 

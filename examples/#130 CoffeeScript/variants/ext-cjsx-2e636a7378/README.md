@@ -2,7 +2,7 @@
 
 Role: Component JSX in CoffeeScript, requires frontend CJSX before CoffeeScript.
 
-Type: **adapted**. Starting model: examples/#130 CoffeeScript/hello.coffee; adattato/originale content for this suffix.
+Type: **adapted**. Starting model: examples/#130 CoffeeScript/hello.coffee; adapted/original content for this suffix.
 
 Original variable adapted to the role of the suffix; the existing main files are not modified. No verification is inherited from the model.
 

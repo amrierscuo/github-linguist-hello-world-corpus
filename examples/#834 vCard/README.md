@@ -21,7 +21,7 @@ syntax and behavior verified.
 CRLF real and emptied comma; name and address example.invalid are illustrative. Authentic parser vobject, no imported column.
 
 Real check 2026-10-08T13:48:50.935305+00:00: [log](verification/result.json).
-The log includes SHA-256 of sorgenti/checker, versions, commands, exit codes, stdout/stderr and verification field.
+The log includes SHA-256 of sources/checker, versions, commands, exit codes, stdout/stderr and verification field.
 
 ## Primary sources
 

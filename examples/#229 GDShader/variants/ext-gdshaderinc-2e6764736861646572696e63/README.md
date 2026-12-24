@@ -2,7 +2,7 @@
 
 Role: Includes GDShader Godot 4 with constants and function, without shader_type or entry point.
 
-Type: **adapted**. Starting model: examples/#229 GDShader/hello.gdshader; adattato/originale content for this suffix.
+Type: **adapted**. Starting model: examples/#229 GDShader/hello.gdshader; adapted/original content for this suffix.
 
 Original variable adapted to the role of the suffix; the existing main files are not modified. No verification is inherited from the model.
 
@@ -13,7 +13,7 @@ indicates an external temporary directory; dependencies and compiled products do
 part of the deliverable.
 
 ```text
-Godot 4: aprire il progetto temporaneo con consumer.gdshader e compilare; renderizzare 13 campioni e decodificare il saluto.
+Godot 4: open the temporary project with consumer.gdshader and compile; render 13 samples and decode the greeting.
 ```
 
 Expected result: Hello, World!

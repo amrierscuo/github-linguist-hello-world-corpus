@@ -9,7 +9,7 @@ Required toolchain: GNU M4 extracted Ubuntu package. The exact toolchain version
 Proposed verification procedure, not performed, by the directory of the variant:
 
 ```text
-Dalla distribuzione sendmail-cf: m4 hello.mc > hello.cf (offline; non avviare sendmail)
+From the sendmail-cf distribution: m4 hello.mc > hello.cf (offline; do not start sendmail)
 ```
 
 Expected result: Configuration sendmail text with VERSIONID greeting

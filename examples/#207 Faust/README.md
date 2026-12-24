@@ -10,7 +10,7 @@ Official Faust compiler extracted from Ubuntu package, Faust 2.70.3; GCC 13.3.0.
 
 Faust 2.70.3 and GNU G++ 13.3.0 on Ubuntu. For locally extracted distribution, use LD_LIBRARY_PATH of Faust libraries. The generated file and the track remain in the build directory.
 
-Comando/procedura from the directory of the example, unless explicit indications:
+Command/procedure from the directory of the example, unless explicit indications:
 
 ```text
 faust -lang cpp -cn GreetingDSP -o build/GreetingDSP.h hello.dsp; g++ -std=c++17 -O2 -I build verify.cpp -o build/check; ./build/check

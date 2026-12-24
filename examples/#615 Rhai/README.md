@@ -10,7 +10,7 @@ Authentic Rhai Engine in original Rust/Cargo toolchain — Rhai 1.26.1; cargo 1.
 
 Authentic Rhai 1.26.1 and Rust/Cargo 1.90.0 official. Original Rust Host and Cargo.lock ensure reproducible dependencies; targets and caches are only work.
 
-Comando/procedura from the directory of the example, unless explicit indications:
+Command/procedure from the directory of the example, unless explicit indications:
 
 ```text
 cargo run --locked --quiet -- hello.rhai

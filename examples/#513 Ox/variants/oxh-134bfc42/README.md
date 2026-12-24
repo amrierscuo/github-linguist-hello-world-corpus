@@ -13,7 +13,7 @@ Required toolchain: Ox Console/OxMetrics and oxstd. The exact toolchain version 
 Proposed verification procedure, not performed, by the directory of the variant:
 
 ```text
-Ox Console: compilare hello.ox che include hello.oxh
+Ox Console: compile hello.ox, which includes hello.oxh
 ```
 
 Expected result: Hello, World!

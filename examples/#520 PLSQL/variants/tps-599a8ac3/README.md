@@ -13,7 +13,7 @@ Required toolchain: Oracle Database and SQL*Plus. The exact toolchain version fo
 Proposed verification procedure, not performed, by the directory of the variant:
 
 ```text
-Oracle schema isolato: @hello.tps; @body.sql; SELECT corpus_greeting('World').greeting() FROM dual
+Isolated Oracle schema: @hello.tps; @body.sql; SELECT corpus_greeting('World').greeting() FROM dual
 ```
 
 Expected result: Hello, World!

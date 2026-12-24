@@ -1,6 +1,6 @@
 # 0785: XML: `.vsixmanifest`
 
-VSIX manifest fixtures with only metadata; no binary extension pubblicata/installata.
+VSIX manifest fixtures with only metadata; no binary extension published/installed.
 
 Provenience: original example written for the role of this suffix.
 

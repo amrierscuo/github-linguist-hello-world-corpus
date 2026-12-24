@@ -9,7 +9,7 @@ Required toolchain: OCaml 4.14.1. The exact toolchain version for this variant w
 Proposed verification procedure, not performed, by the directory of the variant:
 
 ```text
-In una directory di lavoro: camlp4o hello.ml4 > hello.ml; ocaml hello.ml
+In a working directory: camlp4o hello.ml4 > hello.ml; ocaml hello.ml
 ```
 
 Expected result: Hello, World! and LF after Camlp4 preprocession and OCaml interpretation.

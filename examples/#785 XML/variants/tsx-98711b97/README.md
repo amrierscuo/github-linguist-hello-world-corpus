@@ -1,6 +1,6 @@
 # 0785: XML: `.tsx`
 
-Fixture Tiled external tileset XML with original property; no immagine/font invented.
+Fixture Tiled external tileset XML with original property; no image/font invented.
 
 Provenience: original example written for the role of this suffix.
 

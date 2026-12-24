@@ -10,7 +10,7 @@ Official CBQN C implementation locally built, c893d3e7828899a50150df03ad33c9052f
 
 CBQN was compiled from the official repository at commit c893d3e7828899a50150df03ad33c9052fa51d3c. Local Linux build: make REPLXX=0 FFI=0 -j2. The program does not require REPL editor or FFI features.
 
-Comando/procedura from the example directory:
+Command/procedure from the example directory:
 
 ```text
 BQN hello.bqn

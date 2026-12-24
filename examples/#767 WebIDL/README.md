@@ -10,7 +10,7 @@ webidl2 / Node.js 22.20.0, 24.5.0. Test environment: **Windows x64, Ubuntu 24.04
 
 Node.js 22.20.0 and webidl2, version in the log. `<prefisso-npm>/node_modules/webidl2` must be the original package.
 
-Comando/procedura from the directory of the example, unless explicit indications:
+Command/procedure from the directory of the example, unless explicit indications:
 
 ```text
 node verify.cjs <prefisso-npm>

@@ -8,7 +8,7 @@ git version 2.51.0.windows.1
 
 ## Commands and procedure
 
-python verify.py 247 /percorso/nuovo-repo-temporaneo git
+python verify.py 247 /path/to/new-temporary-repo git
 
 ## Expected result
 

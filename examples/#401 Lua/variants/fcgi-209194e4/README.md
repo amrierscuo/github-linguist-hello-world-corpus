@@ -9,7 +9,7 @@ Required toolchain: Lua 5.4.8 native Linux build from original sources. The exac
 Proposed verification procedure, not performed, by the directory of the variant:
 
 ```text
-Host Lua MSYS FastCGI: socket FD 0 ereditato da un processo di test; una sola richiesta di test e cleanup
+Lua MSYS FastCGI host: FD 0 socket inherited from a test process; a single test request and cleanup
 ```
 
 Expected result: FastCGI response with Hello, World!

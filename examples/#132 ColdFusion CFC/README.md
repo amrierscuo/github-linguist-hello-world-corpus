@@ -27,10 +27,10 @@ Required native toolchain unavailable or not configured, unavailable version / n
 
 Requires a CFML engine with syntax script component/function. The CFC file defines a public method with string and default argument; check.cfm uses new Greeting and launches an exception for unexpected results.
 
-Comando/procedura from the example directory, except the build directory explicitly indicated:
+Command/procedure from the example directory, except the build directory explicitly indicated:
 
 ```text
-Server Lucee/Adobe ColdFusion locale: servire check.cfm con Greeting.cfc nella stessa directory; curl http://localhost:<porta>/check.cfm
+Local Lucee/Adobe ColdFusion server: serve check.cfm with Greeting.cfc in the same directory; curl http://localhost:<port>/check.cfm
 ```
 
 Expected result: Component loaded; hello() returns Hello, World!; hello( "Reader" ) returns Hello, Reader!; HTTP answer with greeting.

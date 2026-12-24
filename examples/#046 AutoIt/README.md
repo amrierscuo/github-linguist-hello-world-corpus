@@ -10,7 +10,7 @@ Official AutoIt x64 and Au3Check portable, 3.3.18.0. Test environment: **Windows
 
 Extract AutoIt 3.3.18.0 Portable from the official site; use Au3Check.exe and AutoIt3_x64.exe of the install directory.
 
-Comando/procedura from the example directory:
+Command/procedure from the example directory:
 
 ```text
 Au3Check.exe hello.au3; AutoIt3_x64.exe /ErrorStdOut hello.au3

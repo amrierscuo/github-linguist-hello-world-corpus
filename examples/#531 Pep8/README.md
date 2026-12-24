@@ -21,12 +21,12 @@ Print a string finished from scratch in the educational simulator Pep/8.
 
 Required genuine compiler/runtime, unavailable / not verified. Test environment: **Windows x64, Ubuntu 24.04 WSL2 for Linux tools**.
 
-It requires the assembler/simulatore Pep/8 and its OS, not Pep/9 or a different CPU.
+It requires the assembler/simulator Pep/8 and its OS, not Pep/9 or a different CPU.
 
-Comando/procedura from the directory of the example, unless explicit indications:
+Command/procedure from the directory of the example, unless explicit indications:
 
 ```text
-Aprire hello.pep nel software Pep/8 ufficiale, Assemble, poi Run con il suo OS standard.
+Open hello.pep in the official Pep/8 software, Assemble, then Run with its standard OS.
 ```
 
 Expected result: The conformed result contains Hello, World!, according to the framework described.

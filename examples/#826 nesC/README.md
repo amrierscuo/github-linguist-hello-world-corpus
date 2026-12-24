@@ -15,11 +15,11 @@ Fill in a nesC TinyOS configuration and record your greeting from Boot.
 
 ## Toolchain
 
-nesC; TinyOS; piattaforma/simulatore
+nesC; TinyOS; platform/simulator
 
 ## Procedure
 
-In the context of TinyOS with MAKERULES/TOSROOT configured: make <target-di-prova>; start and read the printf channel.
+In the context of TinyOS with MAKERULES/TOSROOT configured: make <test-target>; start and read the printf channel.
 
 ## Expected result
 

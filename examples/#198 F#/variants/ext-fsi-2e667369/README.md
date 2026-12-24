@@ -2,7 +2,7 @@
 
 Role: Signature F# fsi, which binds the implementation unit of the same name.
 
-Type: **adapted**. Starting model: examples/#198 F#/hello.fsx; adattato/originale content for this suffix.
+Type: **adapted**. Starting model: examples/#198 F#/hello.fsx; adapted/original content for this suffix.
 
 Original variable adapted to the role of the suffix; the existing main files are not modified. No verification is inherited from the model.
 
@@ -13,7 +13,7 @@ indicates an external temporary directory; dependencies and compiled products do
 part of the deliverable.
 
 ```text
-F# compiler: compilare Greeting.fsi, Greeting.fs, Program.fs in questo ordine nel progetto esterno; eseguire.
+F# compiler: compile Greeting.fsi, Greeting.fs, Program.fs in this order in the external project; run.
 ```
 
 Expected result: Hello, World!

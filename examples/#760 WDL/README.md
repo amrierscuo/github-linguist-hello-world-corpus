@@ -33,7 +33,7 @@ Artifact created, syntax verified, behavior verified.
 
 The original miniwdl runner ends with exit code 0, returns `{"greeting.message": "Hello, World!"}` and the task produces exactly `Hello, World!` followed by newline, without stderr. The parsing/typecheck and the checker on the real results pass. `miniwdl check` reports the preexisting notice `NameCollision` for the `greeting` name; the
 
-[Log runtime](verification/runtime.json) with timestamp UTC, versions, commands, exit code, output, runner logs, image digest and sorgenti/checker. hash The previous parsing test remains in [result.json](verification/result.json). The backend is officially included in miniwdl, classified BETA by documentation. The test certifies this minimal workflow in this minimum environment
+[Log runtime](verification/runtime.json) with timestamp UTC, versions, commands, exit code, output, runner logs, image digest and sources/checker hash. The previous parsing test remains in [result.json](verification/result.json). The backend is officially included in miniwdl, classified BETA by documentation. The test certifies this minimal workflow in this minimum environment
 
 ## Primary sources
 

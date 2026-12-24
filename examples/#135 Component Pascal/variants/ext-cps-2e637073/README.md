@@ -1,6 +1,6 @@
 # 0135 Component Pascal: variant `.cps`
 
-Role: Textual Alias of the same format and of the same programma/dataset of the original model.
+Role: Textual Alias of the same format and of the same program/dataset of the original model.
 
 Variant type: **alias**. Byte-identical copy of examples/#135 Component Pascal/Hello.cp
 
@@ -13,7 +13,7 @@ indicates an external temporary directory; dependencies and compiled products do
 part of the deliverable.
 
 ```text
-BlackBox Component Builder: importare il sorgente hello.cps e invocare il comando esportato del modulo originale.
+BlackBox Component Builder: import the hello.cps source and invoke the exported command of the original module.
 ```
 
 Expected result: Filled form; Hello.Say command available; log with Hello, World! and newline.

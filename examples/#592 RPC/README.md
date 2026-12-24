@@ -1,6 +1,6 @@
 # #592 RPC
 
-Generate XDR from a RPC definition and serializzare/deserializzare greeting in memory.
+Generate XDR from a RPC definition and serialize/deserialize the greeting in memory.
 
 Canonical type `programming`, language_id `1031374237`.
 

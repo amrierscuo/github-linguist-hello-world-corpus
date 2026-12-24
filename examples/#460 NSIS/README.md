@@ -27,7 +27,7 @@ Official NSIS script compiler and native Windows installer generator, v3.09-4. T
 
 NSIS 3.09-4 authentic with distribution stubs; compiler with cwd build to leave EXE out of the corpus.
 
-Comando/procedura from the directory of the example, unless explicit indications:
+Command/procedure from the directory of the example, unless explicit indications:
 
 ```text
 makensis -NOCD hello.nsi

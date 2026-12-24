@@ -26,7 +26,7 @@ Original Appeon PowerBuilder; version to be recorded
 Commands from the example folder; use tools installed in PATH and a temporary copy for build/output. The test dependencies are isolated in work.
 
 ```text
-Importare u_hello.sru in una libreria PowerBuilder; istanziare u_hello e chiamare greet().
+Import u_hello.sru into a PowerBuilder library; instantiate u_hello and call greet().
 ```
 
 ## Expected result and status

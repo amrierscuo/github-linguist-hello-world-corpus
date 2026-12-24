@@ -35,7 +35,7 @@ puts emits Hello, World! and newline.
 
 Artifact created: yes. syntax verified: no. behavior verified: no.
 
-The source is documented; native parser/compilatore/runtime has not been performed for this item.
+The source is documented; native parser/compiler/runtime has not been performed for this item.
 
 Commitments: Cycript/JavaScriptCore with binding C not available in the current environment; parsing and FFI remain pendants.
 

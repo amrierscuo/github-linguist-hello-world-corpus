@@ -30,7 +30,7 @@ Original Neverwinter Nights/NWScript compiler and VM; version to be recorded
 Commands from the example folder; use tools installed in PATH and a temporary copy for build/output. The test dependencies are isolated in work.
 
 ```text
-Compilare hello.nss nel toolset NWN ed eseguirlo in un modulo locale.
+Compile hello.nss in the NWN toolset and run it in a local module.
 ```
 
 ## Expected result and status

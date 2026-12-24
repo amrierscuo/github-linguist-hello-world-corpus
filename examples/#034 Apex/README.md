@@ -55,7 +55,7 @@ Salesforce platform only in the still pending test.
 
 ## Expected result
 
-Local control: zero lexer/parser errors, exit 0. Su Salesforce: assertEquals passes and log USER_DEBUG contains Hello, World!.
+Local control: zero lexer/parser errors, exit 0. On Salesforce: assertEquals passes and log USER_DEBUG contains Hello, World!.
 
 ## State of the test
 

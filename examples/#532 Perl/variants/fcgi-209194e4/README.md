@@ -9,7 +9,7 @@ Required toolchain: Authentic Perl interpreter, This is perl 5, version 38, subv
 Proposed verification procedure, not performed, by the directory of the variant:
 
 ```text
-perl -c hello.fcgi con FCGI installato; host FastCGI locale, richiesta loopback e cleanup
+perl -c hello.fcgi with FCGI installed; local FastCGI host, loopback request and cleanup
 ```
 
 Expected result: Response body Hello, World!

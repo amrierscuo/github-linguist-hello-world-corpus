@@ -9,8 +9,8 @@ Toolchain: GNAT 13.3.0; GCC Ada 13.3.0. Test environment: Ubuntu 24.04 WSL2 x86_
 ```text
 gnatmake hello.adb
 ./hello
-Per .ada: gcc -c -x ada hello.ada -o hello.o; gnatbind hello.ali; gnatlink hello.ali -o hello; ./hello
-Per .ads: gnatmake consumer.adb; ./consumer dalla relativa directory variants.
+For .ada: gcc -c -x ada hello.ada -o hello.o; gnatbind hello.ali; gnatlink hello.ali -o hello; ./hello
+For .ads: gnatmake consumer.adb; ./consumer from the corresponding variants directory.
 ```
 
 Expected result: stdout: Hello World followed by a boss; exit 0.

@@ -15,7 +15,7 @@ Existing html5lib strict HTML5 tree builder, 1.1. Test environment: **Windows x6
 
 html5lib 1.1 on Python 3.13.9. The document includes doctype, language, charset and title. The strict parser raises errors on non-conforming parsing.
 
-Comando/procedura from the directory of the example, unless explicit indications:
+Command/procedure from the directory of the example, unless explicit indications:
 
 ```text
 python -m pip install html5lib==1.1; python verify.py hello.html

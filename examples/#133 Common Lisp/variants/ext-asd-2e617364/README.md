@@ -6,7 +6,7 @@
 
 Role: Description ASDF system with Lisp component that emits greeting.
 
-Version type: **adapted**. Start model: examples/#133 Common Lisp/hello.lisp; adattato/originale content for this suffix.
+Version type: **adapted**. Start model: examples/#133 Common Lisp/hello.lisp; adapted/original content for this suffix.
 
 Original variable adapted to the role of the suffix; the existing main files are not modified. No verification is inherited from the model.
 
@@ -17,7 +17,7 @@ indicates an external temporary directory; dependencies and compiled products do
 part of the deliverable.
 
 ```text
-SBCL: require asdf; asdf:load-asd sul file hello.asd; asdf:load-system "corpus-greeting".
+SBCL: require asdf; asdf:load-asd on the file hello.asd; asdf:load-system "corpus-greeting".
 ```
 
 Expected result: Hello, World!

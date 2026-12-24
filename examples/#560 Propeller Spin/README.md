@@ -36,7 +36,7 @@ openspin -b -o hello.binary hello.spin
 ```
 
 ```text
-Caricare/eseguire hello.binary su un runtime Propeller appropriato.
+Load/run hello.binary on a suitable Propeller runtime.
 ```
 
 ## Expected result and status

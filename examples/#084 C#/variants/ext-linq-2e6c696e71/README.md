@@ -2,7 +2,7 @@
 
 Role: LINQPad query of type Program, with LINQPad XML header and Main.
 
-Type: **adapted**. Starting model: examples/#084 C#/Hello.cs; adattato/originale content for this suffix.
+Type: **adapted**. Starting model: examples/#084 C#/Hello.cs; adapted/original content for this suffix.
 
 Original variable adapted to the role of the suffix; the existing main files are not modified. No verification is inherited from the model.
 
@@ -13,7 +13,7 @@ indicates an external temporary directory; dependencies and compiled products do
 part of the deliverable.
 
 ```text
-LINQPad/lprun: aprire ed eseguire hello.linq come Program.
+LINQPad/lprun: open and run hello.linq as Program.
 ```
 
 Expected result: Hello, World!

@@ -10,7 +10,7 @@ Original Pykickstart Kickstart parser, 3.68; Fedora F42 handler. Test environmen
 
 Pykickstart original 3.68, handler Fedora F42. The helper calls KickstartParser.readKickstart and controls language, timezone, script number and inChroot=False.
 
-Comando/procedura from the directory of the example, unless explicit indications:
+Command/procedure from the directory of the example, unless explicit indications:
 
 ```text
 python -m pip install pykickstart==3.68; python verify.py hello.ks
@@ -22,7 +22,7 @@ Expected result: Accepted commands; post-script printf of the greeting preserved
 
 Artifact **created**; syntax **verified**; behavior **verified**.
 
-The test only uses the parser: it does not start Anaconda, does not installa/partiziona a system and does not run the script post. The declared behavior covers the configuration model and the content of the preserved script.
+The test only uses the parser: it does not start Anaconda, does not installs/partitions a system and does not run the script post. The declared behavior covers the configuration model and the content of the preserved script.
 
 Remaining requirements:
 

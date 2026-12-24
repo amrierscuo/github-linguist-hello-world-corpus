@@ -2,7 +2,7 @@
 
 Role: Fragment HTML inc, to be included on the host page; no duplicated standalone document.
 
-Type: **adapted**. Starting model: examples/#280 HTML/hello.html; adattato/originale content for this suffix.
+Type: **adapted**. Starting model: examples/#280 HTML/hello.html; adapted/original content for this suffix.
 
 Original variable adapted to the role of the suffix; the existing main files are not modified. No verification is inherited from the model.
 
@@ -13,7 +13,7 @@ indicates an external temporary directory; dependencies and compiled products do
 part of the deliverable.
 
 ```text
-Server SSI in progetto temporaneo: servire host.shtml con Include; controllare h1 nel DOM.
+SSI server in a temporary project: serve host.shtml with Include; check h1 in the DOM.
 ```
 
 Expected result: Hello, World!

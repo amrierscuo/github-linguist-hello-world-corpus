@@ -25,10 +25,10 @@ Required authentic toolchain not available/configured, unavailable / not verifie
 
 Requires CIRCT firtool and a RTL simulator. Provide clock and reset to the module; greeting samples[ 0..12 ] must rebuild the greeting.
 
-Comando/procedura from the directory of the example, unless explicit indications:
+Command/procedure from the directory of the example, unless explicit indications:
 
 ```text
-firtool hello.fir -o build/hello.sv; simulare il modulo Hello con clock e reset in un testbench RTL
+firtool hello.fir -o build/hello.sv; simulate the Hello module with clock and reset in an RTL testbench
 ```
 
 Expected result: Filler accepts the circuit; ASCII outputs and printf produce Hello, World! during simulation.
@@ -37,7 +37,7 @@ Expected result: Filler accepts the circuit; ASCII outputs and printf produce He
 
 Artifact **created**; syntax verification **pending**; behavioral verification **pending**.
 
-The text is an original circuit, with vector UInt< 8 >[ 13 ] and printf of the FIRRTL language. No compilatore/simulatore is available; the only bytes present in the source are not a proof of execution.
+The text is an original circuit, with vector UInt< 8 >[ 13 ] and printf of the FIRRTL language. No compiler/simulator is available; the only bytes present in the source are not a proof of execution.
 
 Remaining requirements:
 

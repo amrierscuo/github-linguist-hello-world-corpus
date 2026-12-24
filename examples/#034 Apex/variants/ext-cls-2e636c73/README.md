@@ -2,7 +2,7 @@
 
 Role: Apex class with static method, not anonymous Apex.
 
-Type: **adapted**. Starting model: examples/#034 Apex/hello.apex; adattato/originale content for this suffix.
+Type: **adapted**. Starting model: examples/#034 Apex/hello.apex; adapted/original content for this suffix.
 
 Original variable adapted to the role of the suffix; the existing main files are not modified. No verification is inherited from the model.
 
@@ -13,7 +13,7 @@ indicates an external temporary directory; dependencies and compiled products do
 part of the deliverable.
 
 ```text
-Compilatore/parser Apex: compilare CorpusGreeting.cls; nell’org di test autorizzata eseguire System.assertEquals('Hello, World!', CorpusGreeting.hello());
+Apex compiler/parser: compile CorpusGreeting.cls; in the authorized test org execute System.assertEquals('Hello, World!', CorpusGreeting.hello());
 ```
 
 Expected result: Hello, World!

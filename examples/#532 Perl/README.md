@@ -10,7 +10,7 @@ Authentic Perl interpreter, This is perl 5, version 38, subversion 2 ( v5.38.2 )
 
 Genuine perl available in Ubuntu WSL, version in the log.
 
-Comando/procedura from the directory of the example, unless explicit indications:
+Command/procedure from the directory of the example, unless explicit indications:
 
 ```text
 perl -c hello.pl; perl hello.pl

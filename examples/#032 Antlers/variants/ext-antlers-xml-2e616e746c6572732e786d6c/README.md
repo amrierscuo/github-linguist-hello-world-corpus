@@ -2,7 +2,7 @@
 
 Role: View Antlers with markup XML and data greeting interpolation.
 
-Type: **adapted**. Starting model: examples/#032 Antlers/hello.antlers.html; adattato/originale content for this suffix.
+Type: **adapted**. Starting model: examples/#032 Antlers/hello.antlers.html; adapted/original content for this suffix.
 
 Original variable adapted to the role of the suffix; the existing main files are not modified. No verification is inherited from the model.
 
@@ -13,7 +13,7 @@ indicates an external temporary directory; dependencies and compiled products do
 part of the deliverable.
 
 ```text
-Statamic: renderizzare hello.antlers.xml come vista Antlers nel profilo compatibile, con greeting = "Hello, World!"; confrontare l’output.
+Statamic: render hello.antlers.xml as an Antlers view in the compatible profile, with greeting = "Hello, World!"; compare the output.
 ```
 
 Expected result: Hello, World!

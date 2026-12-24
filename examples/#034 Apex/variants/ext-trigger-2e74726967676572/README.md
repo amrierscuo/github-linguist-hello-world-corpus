@@ -2,7 +2,7 @@
 
 Role: Trigger Apex before entering Account, with modification of the Description field.
 
-Type: **adapted**. Starting model: examples/#034 Apex/hello.apex; adattato/originale content for this suffix.
+Type: **adapted**. Starting model: examples/#034 Apex/hello.apex; adapted/original content for this suffix.
 
 Original variable adapted to the role of the suffix; the existing main files are not modified. No verification is inherited from the model.
 
@@ -13,7 +13,7 @@ indicates an external temporary directory; dependencies and compiled products do
 part of the deliverable.
 
 ```text
-Parser/compiler Apex: compilare il trigger; solo in org di test autorizzata inserire Account e confrontare Description con Hello, World!.
+Apex parser/compiler: compile the trigger; only in an authorized test org insert an Account and compare Description with Hello, World!.
 ```
 
 Expected result: Hello, World!

@@ -10,7 +10,7 @@ Original Pod6 document really analyzed and rendered by Rakudo. The driver uses t
 
 ## Toolchain and reproduction
 
-Rakudo/MoarVM2022.12 original, parser Pod6 and maker Pod::To::Text. Versioni/provenienza and SHA-256 in the log; isolated dependencies in work.
+Rakudo/MoarVM2022.12 original, parser Pod6 and maker Pod::To::Text. Versions/origin and SHA-256 in the log; isolated dependencies in work.
 
 ```text
 raku --doc=Text hello.pod6

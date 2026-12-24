@@ -29,7 +29,7 @@ Required genuine sandpiper-saas compiler/runtime, unavailable / not verified. Te
 
 Request translator TL -Verilog SandPiper/SVGen compatible with TL -X1d and SV simulator.
 
-Comando/procedura from the directory of the example, unless explicit indications:
+Command/procedure from the directory of the example, unless explicit indications:
 
 ```text
 sandpiper-saas -i hello.tlv -o build/hello.sv; iverilog -g2012 -o build/hello.vvp build/hello.sv; vvp build/hello.vvp

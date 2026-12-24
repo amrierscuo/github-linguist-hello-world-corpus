@@ -23,7 +23,7 @@ Required genuine surreal compiler/runtime, unavailable / not verified. Test envi
 
 Requires SurrealDB CLI/engine original with endpoint memory compatible.
 
-Comando/procedura from the directory of the example, unless explicit indications:
+Command/procedure from the directory of the example, unless explicit indications:
 
 ```text
 surreal sql --endpoint memory --namespace corpus --database greeting < hello.surql

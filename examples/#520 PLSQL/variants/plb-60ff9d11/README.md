@@ -7,7 +7,7 @@
 <details>
 <summary>Earlier status</summary>
 
-Role: Variant with ruolo/formato distinct from the main source.
+Role: Variant with role/format distinct from the main source.
 
 Provenience: Only block documentation; no artifact with required extension was manufactured.
 
@@ -16,7 +16,7 @@ Required toolchain: Oracle Database and SQL*Plus. The exact toolchain version fo
 Proposed verification procedure, not performed, by the directory of the variant:
 
 ```text
-Disponibilità del tool originale necessaria; consultare gli impedimenti.
+The original tool must be available; see the blockers.
 ```
 
 Expected result: To check with the native format after the block resolution.

@@ -2,7 +2,7 @@
 
 Role: Archives ECLXML minimum hand-drawn according to the official consumer EclCC::processXmlFile, which reads Query and Query/@originalFilename. Do not declare an export executed by the compiler; the eclcc test is still pending.
 
-Type: **adapted**. Starting model: examples/#176 ECL/hello.ecl; adattato/originale content for this suffix.
+Type: **adapted**. Starting model: examples/#176 ECL/hello.ecl; adapted/original content for this suffix.
 
 Original variable adapted to the role of the suffix; the existing main files are not modified. No verification is inherited from the model.
 
@@ -13,7 +13,7 @@ indicates an external temporary directory; dependencies and compiled products do
 part of the deliverable.
 
 ```text
-eclcc -syntax hello.eclxml; per l’esecuzione compilare/inviare questo archivio a un ambiente HPCC locale di prova e confrontare OUTPUT.
+eclcc -syntax hello.eclxml; for execution compile/submit this archive to a local HPCC test environment and compare OUTPUT.
 ```
 
 Expected result: eclcc reads the archive and accepts the OUTPUT query; HPCC execution produces Hello, World!.

@@ -32,7 +32,7 @@ python check.py
 ```
 
 ```text
-Con Hive disponibile: hive -f hello.hql
+With Hive available: hive -f hello.hql
 ```
 
 ## Expected result and status

@@ -6,7 +6,7 @@
 
 Role: Effect HLSL Effects10 with technique/pass and shader pixels; do not compute shader hlsl renamed.
 
-Type: **adapted**. Starting model: examples/#278 HLSL/hello.hlsl; adattato/originale content for this suffix.
+Type: **adapted**. Starting model: examples/#278 HLSL/hello.hlsl; adapted/original content for this suffix.
 
 Original variable adapted to the role of the suffix; the existing main files are not modified. No verification is inherited from the model.
 
@@ -17,7 +17,7 @@ indicates an external temporary directory; dependencies and compiled products do
 part of the deliverable.
 
 ```text
-FXC: fxc /T fx_4_0 /Fo <output>/hello.fxo hello.fx; caricare l’effetto in un harness D3D10 e leggere 13 pixel.
+FXC: fxc /T fx_4_0 /Fo <output>/hello.fxo hello.fx; load the effect in a D3D10 harness and read 13 pixels.
 ```
 
 Expected result: Accepted effect; 13 pixel codify Hello, World!.

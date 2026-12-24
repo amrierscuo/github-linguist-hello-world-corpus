@@ -27,7 +27,7 @@ Required genuine ring compiler/runtime, unavailable / not verified. Test environ
 
 Requires official ring and compatible librerie/runtime.
 
-Comando/procedura from the directory of the example, unless explicit indications:
+Command/procedure from the directory of the example, unless explicit indications:
 
 ```text
 ring hello.ring

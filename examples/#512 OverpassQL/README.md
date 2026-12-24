@@ -20,7 +20,7 @@ Suggested toolchain: Overpass API query engine.
 From the example directory:
 
 ```sh
-Eseguire il file con un motore Overpass locale o Overpass Turbo.
+Run the file with a local Overpass engine or Overpass Turbo.
 ```
 
 Expected result: JSON with derived element greeting and tag message Hello, World!.

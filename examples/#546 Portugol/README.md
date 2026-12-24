@@ -26,7 +26,7 @@ Original Portugol Studio/UNIVALI; version to be recorded
 Commands from the example folder; use tools installed in PATH and a temporary copy for build/output. The test dependencies are isolated in work.
 
 ```text
-Aprire hello.por in Portugol Studio ed eseguire inicio.
+Open hello.por in Portugol Studio and run inicio.
 ```
 
 ## Expected result and status

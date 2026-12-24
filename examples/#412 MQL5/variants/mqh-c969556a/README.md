@@ -9,7 +9,7 @@ Required toolchain: MetaTrader 5 MetaEditor/compiler. The exact toolchain versio
 Proposed verification procedure, not performed, by the directory of the variant:
 
 ```text
-MetaEditor: compilare driver.mq5; eseguire solo il driver nel terminale di test
+MetaEditor: compile driver.mq5; run only the driver in the test terminal
 ```
 
 Expected result: Hello, World! in the log

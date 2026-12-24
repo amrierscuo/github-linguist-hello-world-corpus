@@ -9,7 +9,7 @@ Required toolchain: Required genuine compiler/runtime, unavailable / not verifie
 Proposed verification procedure, not performed, by the directory of the variant:
 
 ```text
-pawncc driver.pwn; runtime AMX con binding console originale
+pawncc driver.pwn; AMX runtime with original console binding
 ```
 
 Expected result: Hello, World!

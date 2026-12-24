@@ -2,7 +2,7 @@
 
 Role: Clean .dcl definition module, with .icl implementation and consumer program.
 
-Type: **adapted**. Starting model: examples/#122 Clean/Hello.icl; adattato/originale content for this suffix.
+Type: **adapted**. Starting model: examples/#122 Clean/Hello.icl; adapted/original content for this suffix.
 
 Original variable adapted to the role of the suffix; the existing main files are not modified. No verification is inherited from the model.
 
@@ -13,7 +13,7 @@ indicates an external temporary directory; dependencies and compiled products do
 part of the deliverable.
 
 ```text
-Clean clm: compilare Consumer con Greeting.dcl/Greeting.icl nel module path; eseguire il programma esterno.
+Clean clm: compile Consumer with Greeting.dcl/Greeting.icl in the module path; run the external program.
 ```
 
 Expected result: Hello, World!

@@ -9,7 +9,7 @@ Required toolchain: Node.js 22.20.0. The log records the version used for the ch
 Proposed verification procedure, not performed, by the directory of the variant:
 
 ```text
-node --check hello.es (per suffissi non supportati: leggere il testo via vm.Script); eseguire nello stesso host console/ECMAScript del sorgente
+node --check hello.es (for unsupported suffixes: read the text via vm.Script); run in the same console/ECMAScript host as the source
 ```
 
 Expected result: stdout Hello, World! and LF, 0. output

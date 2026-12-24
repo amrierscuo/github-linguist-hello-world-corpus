@@ -9,7 +9,7 @@ Required toolchain: Elixir1.14.0, Erlang/OTP25 and ERTS13.2.2.5, Ubuntu packages
 Proposed verification procedure, not performed, by the directory of the variant:
 
 ```text
-Phoenix.LiveView.Engine 0.11: compilare con EEx usando engine Phoenix.LiveView.Engine, assigns audience="World"
+Phoenix.LiveView.Engine 0.11: compile with EEx using engine Phoenix.LiveView.Engine, assigns audience="World"
 ```
 
 Expected result: <p> Hello, World! </p>

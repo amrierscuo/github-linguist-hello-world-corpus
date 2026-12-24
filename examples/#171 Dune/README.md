@@ -21,7 +21,7 @@ syntax and behavior verified.
 dune-project is the canonical name recognized by Linguist; dunes contains the support rule. Also a rule only echo requires Dune a real OCaml context. Build and local dependencies remain under work during verification.
 
 Actual verification of 2026-10-08T12:01:45.272622+00:00 on WSL Ubuntu 24.04.3 x86_64: [log](verification/result.json).
-Hash of sorgenti/checker, real versions and commands, output codes, stdout/stderr and test limits are in the log.
+Hash of sources/checker, real versions and commands, output codes, stdout/stderr and test limits are in the log.
 
 ## Primary sources and format reference
 

@@ -10,7 +10,7 @@ Official Just recipe parser and runner, just 1.58.0. Test environment: **Windows
 
 Just official 1.58.0 portable Windows x64. justfile configures windows-shell with powershell.exe -NoLogo -NoProfile -Command. The recipe does not change file or system.
 
-Comando/procedura from the directory of the example, unless explicit indications:
+Command/procedure from the directory of the example, unless explicit indications:
 
 ```text
 just --list; just hello

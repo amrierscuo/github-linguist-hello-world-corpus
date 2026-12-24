@@ -2,7 +2,7 @@
 
 Role: Mailbox mbox with From_ separator and a RFC 5322 original message, not only a EML file renamed.
 
-Type: **adapted**. Starting model: examples/#174 E-mail/hello.eml; adattato/originale content for this suffix.
+Type: **adapted**. Starting model: examples/#174 E-mail/hello.eml; adapted/original content for this suffix.
 
 Original variable adapted to the role of the suffix; the existing main files are not modified. No verification is inherited from the model.
 
@@ -13,7 +13,7 @@ indicates an external temporary directory; dependencies and compiled products do
 part of the deliverable.
 
 ```text
-Python mailbox.mbox("hello.mbox"): leggere il messaggio, controllare Subject e body Hello, World!.
+Python mailbox.mbox("hello.mbox"): read the message, check Subject and body Hello, World!.
 ```
 
 Expected result: Hello, World!

@@ -9,7 +9,7 @@ Required toolchain: Lua 5.4.8 native Linux build from original sources. The exac
 Proposed verification procedure, not performed, by the directory of the variant:
 
 ```text
-Roblox Studio: importare il testo come Script e leggere Output in progetto locale
+Roblox Studio: import the text as a Script and read Output in a local project
 ```
 
 Expected result: Hello, World!

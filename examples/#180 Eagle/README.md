@@ -42,7 +42,7 @@ syntax and behavior verified on 2026-12-21 (see the top of this page).
 The schematic is an EAGLE XML artifact with drawing/settings/grid/layers/schematic/sheets/plain/text, without invented circuits or components. The vendor's original DTD is retrieved from a third-party mirror and is kept only in work with its hash in the log. The checker uses that complete DTD, not a custom validation.
 
 Actual verification of 2026-10-08T12:01:47.817528+00:00 on Windows x64: [log](verification/result.json).
-Hash of sorgenti/checker, real versions and commands, output codes, stdout/stderr and test limits are in the log.
+Hash of sources/checker, real versions and commands, output codes, stdout/stderr and test limits are in the log.
 
 ## Primary sources and format reference
 

@@ -2,7 +2,7 @@
 
 Role: Assembly 8051 Keil A51; send greeting via UART (clock 11.0592 MHz, timer 1 ).
 
-Type: **adapted**. Starting model: examples/#041 Assembly/hello.s; adattato/originale content for this suffix.
+Type: **adapted**. Starting model: examples/#041 Assembly/hello.s; adapted/original content for this suffix.
 
 Original variable adapted to the role of the suffix; the existing main files are not modified. No verification is inherited from the model.
 
@@ -13,7 +13,7 @@ indicates an external temporary directory; dependencies and compiled products do
 part of the deliverable.
 
 ```text
-Keil A51: assemblare hello.a51; collegare e simulare un 8051 a 11.0592 MHz; acquisire l’UART.
+Keil A51: assemble hello.a51; link and simulate an 8051 at 11.0592 MHz; capture the UART.
 ```
 
 Expected result: Hello, World!

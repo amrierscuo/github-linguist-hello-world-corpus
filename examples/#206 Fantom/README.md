@@ -10,7 +10,7 @@ Official Fantom JVM distribution, 1.0.83. Test environment: **Windows x64**.
 
 Portable distribution Fantom 1.0.83 with JVM. The test directly uses java -Dfan.home =<fantom> -cp <fantom>/ lib/java/sys.jar fanx.tools.Fan hello.fan. The log retains the actual command and the JARhash.
 
-Comando/procedura from the directory of the example, unless explicit indications:
+Command/procedure from the directory of the example, unless explicit indications:
 
 ```text
 fan hello.fan

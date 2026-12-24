@@ -10,7 +10,7 @@ Official Google Closure Templates SoyFileSet compiler and SoyTofu maker, 2024-02
 
 Download the official Maven JAR com.google.template:soy:2024-02-26 with classifier SoyToJsSrcCompiler into .tools. It also contains SoyFileSet/SoyTofu and the Java dependencies. Requires a JDK; OpenJDK 21.0.12.1 was used here.
 
-Comando/procedura from the example directory, except the build directory explicitly indicated:
+Command/procedure from the example directory, except the build directory explicitly indicated:
 
 ```text
 java --class-path .tools/soy-2024-02-26-SoyToJsSrcCompiler.jar SoyCheck.java hello.soy

@@ -10,7 +10,7 @@ Official Clojure JVM runtime, 1.12.0. Test environment: **Windows x64**.
 
 Put in .tools official JAR chlojure 1.12.0, spec.alpha 0.5.238 and core.specs.alpha 0.4.74 from Maven Central. The wildcard classpath works with java on Windows and Linux. Try with Microsoft OpenJDK 21.0.12.1.
 
-Comando/procedura from the example directory, except the build directory explicitly indicated:
+Command/procedure from the example directory, except the build directory explicitly indicated:
 
 ```text
 java -cp ".tools/*" clojure.main hello.clj

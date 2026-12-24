@@ -6,7 +6,7 @@
 
 Role: Cake task CoffeeScript, distinguished from .cake C# file of the 84. voice
 
-Type: **adapted**. Starting model: examples/#130 CoffeeScript/hello.coffee; adattato/originale content for this suffix.
+Type: **adapted**. Starting model: examples/#130 CoffeeScript/hello.coffee; adapted/original content for this suffix.
 
 Original variable adapted to the role of the suffix; the existing main files are not modified. No verification is inherited from the model.
 
@@ -17,7 +17,7 @@ indicates an external temporary directory; dependencies and compiled products do
 part of the deliverable.
 
 ```text
-CoffeeScript cake: nel progetto temporaneo caricare hello.cake come Cakefile ed eseguire cake hello.
+CoffeeScript cake: in the temporary project load hello.cake as a Cakefile and run cake hello.
 ```
 
 Expected result: Hello, World!

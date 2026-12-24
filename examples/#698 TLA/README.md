@@ -10,7 +10,7 @@ Original TLA + SANY parser and TLC finite-state model checker, TLA + tools relea
 
 Official TLA+ tools1.8.0, SANY and TLC.
 
-Comando/procedura from the directory of the example, unless explicit indications:
+Command/procedure from the directory of the example, unless explicit indications:
 
 ```text
 java -cp /path/to/tla2tools.jar tla2sany.SANY Hello.tla; java -cp /path/to/tla2tools.jar tlc2.TLC -cleanup -metadir build/states -config Hello.cfg Hello.tla

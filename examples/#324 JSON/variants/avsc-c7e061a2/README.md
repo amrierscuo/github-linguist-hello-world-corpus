@@ -9,7 +9,7 @@ Required toolchain: Python 3.13.9 json standard library. The log records the ver
 Proposed verification procedure, not performed, by the directory of the variant:
 
 ```text
-python -m json.tool hello.avsc; poi usare il validatore/lettore originale dello schema (il parsing JSON non dimostra lo schema prodotto).
+python -m json.tool hello.avsc; then use the schema's original validator/reader (JSON parsing does not prove the product schema).
 ```
 
 Expected result: JSON document recognized in the specific scheme; greeting in the indicated field.
@@ -31,7 +31,7 @@ Primary sources:
 
 Additive test actually performed:
 
-Parsing JSON/JSON Lines real of the canonical grammar alone; no progetto/configurazione application scheme has been validated.
+Parsing JSON/JSON Lines real of the canonical grammar alone; no project/application configuration schema has been validated.
 
 Log: `verification/native.json`. The proposed procedures above that were not run are distinct from the commands recorded in the log.
 

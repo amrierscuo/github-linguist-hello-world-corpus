@@ -12,7 +12,7 @@ Control provided, from the folder of the variant:
 rackup hello.ru --host 127.0.0.1
 ```
 
-Expected result: artefatto/risultato original greeting in the indicated consumer.
+Expected result: original greeting artifact/result in the indicated consumer.
 
 Status: created; syntax and behavior not verified.
 

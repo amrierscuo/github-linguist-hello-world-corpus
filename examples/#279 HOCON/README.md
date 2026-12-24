@@ -10,7 +10,7 @@ Official Lightbend/Typesafe Config HOCON implementation, 1.4.3. Test environment
 
 Typesafe/Lightbend Config 1.4.3 official from Maven Central and JDK 21. Java helper calls ConfigFactory.parseFile (...) .resolve ().
 
-Comando/procedura from the directory of the example, unless explicit indications:
+Command/procedure from the directory of the example, unless explicit indications:
 
 ```text
 java --class-path .tools/config-1.4.3.jar HoconCheck.java hello.hocon

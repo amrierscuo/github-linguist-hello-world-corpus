@@ -10,7 +10,7 @@ Official PlantUML MIT Light sequence-diagram parser/renderer — PlantUML versio
 
 PlantUML 1.2026.8 MIT Official Light and Java 21; sequence does not require Graphviz for rendering.
 
-Comando/procedura from the directory of the example, unless explicit indications:
+Command/procedure from the directory of the example, unless explicit indications:
 
 ```text
 java -jar /path/to/plantuml-1.2026.8.jar -tsvg hello.puml

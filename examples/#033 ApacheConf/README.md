@@ -1,6 +1,6 @@
 # #033 ApacheConf
 
-`httpd.conf` configures a server limited to `127.0.0.1:18033` and makes `www/hello.txt` accessible. Configuration requires DSO event MPM, unixd and authz_core and a utente/gruppo local `apache`.
+`httpd.conf` configures a server limited to `127.0.0.1:18033` and makes `www/hello.txt` accessible. Configuration requires DSO event MPM, unixd and authz_core and a user/group local `apache`.
 
 Before you run the commands, set `CORPUS_ROOT` to the absolute path of this folder, `CORPUS_RUN` to a temporary folder already written created and `APACHE_MODULE_DIR` to the module directory of the same build of Apache. If the distribution uses different names per user and group, adapt them and repeat the tests; registered results refer to the bytes delivered here.
 

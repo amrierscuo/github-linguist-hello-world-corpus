@@ -18,7 +18,7 @@ Original Rebol3 Oldes branch interpreter — Rebol/Bulk 3.22.1 (2026-05-27 19:59
 
 Rebol/Bulk 3.22.1 Oldes branch, original Linux x64 release. SHA of the axit corresponds to the primary release.
 
-Comando/procedura from the directory of the example, unless explicit indications:
+Command/procedure from the directory of the example, unless explicit indications:
 
 ```text
 rebol3 -q hello.reb

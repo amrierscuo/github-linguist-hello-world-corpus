@@ -9,10 +9,10 @@ Main artifact: `hello.gypi`.
 Control provided, from the folder of the variant:
 
 ```text
-gyp hello.gyp (oppure includere hello.gypi in una configurazione GYP); build in work
+gyp hello.gyp (or include hello.gypi in a GYP configuration); build in work
 ```
 
-Expected result: variabile/configurazione original greeting.
+Expected result: original greeting variable/configuration.
 
 Status: created; syntax and behavior not verified.
 

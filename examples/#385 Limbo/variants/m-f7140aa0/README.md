@@ -9,7 +9,7 @@ Required toolchain: Inferno/Limbo; version to be recorded. The exact toolchain v
 Proposed verification procedure, not performed, by the directory of the variant:
 
 ```text
-Limbo: includere draw.m e hello.m nel modulo hello.b, compilare con limbo e invocare init
+Limbo: include draw.m and hello.m in module hello.b, compile with limbo and invoke init
 ```
 
 Expected result: Accepted Hello module interface; Hello, World! print implementation

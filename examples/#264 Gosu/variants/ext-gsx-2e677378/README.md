@@ -2,7 +2,7 @@
 
 Role: Enhancement Gosu of the String type, invoked on World.
 
-Type: **adapted**. Starting model: examples/#264 Gosu/Hello.gs; adattato/originale content for this suffix.
+Type: **adapted**. Starting model: examples/#264 Gosu/Hello.gs; adapted/original content for this suffix.
 
 Original variable adapted to the role of the suffix; the existing main files are not modified. No verification is inherited from the model.
 
@@ -13,7 +13,7 @@ indicates an external temporary directory; dependencies and compiled products do
 part of the deliverable.
 
 ```text
-Gosu compiler: compilare CorpusGreeting.gsx nel classpath del progetto temporaneo; valutare "World".asGreeting().
+Gosu compiler: compile CorpusGreeting.gsx on the classpath of the temporary project; evaluate "World".asGreeting().
 ```
 
 Expected result: Hello, World!

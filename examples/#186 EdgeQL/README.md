@@ -29,7 +29,7 @@ The query is read-only and does not require an application scheme. A local Gel s
 
 Initial state: created; syntax and behavioral verification pending. native toolchain not yet performed: syntax and behavior verifications remain pending.
 
-Sources of linguaggio/formato and original implementations:
+Sources for the language/format and original implementations:
 
 - [EdgeQL — SELECT](https://docs.geldata.com/reference/edgeql/select)
 

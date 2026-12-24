@@ -9,7 +9,7 @@ Required toolchain: gcc (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0; GNU libobjc4 14
 Proposed verification procedure, not performed, by the directory of the variant:
 
 ```text
-clang/GNUstep o Xcode: compilare greeting.m che importa hello.h; link Foundation e avviare
+clang/GNUstep or Xcode: compile greeting.m which imports hello.h; link Foundation and start
 ```
 
 Expected result: Hello, World!

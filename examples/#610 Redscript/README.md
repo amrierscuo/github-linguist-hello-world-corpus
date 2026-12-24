@@ -21,12 +21,12 @@ Define an original Redscript function that returns the greeting string.
 
 Required genuine redscript compiler/runtime, unavailable / not verified. Test environment: **Windows x64, Ubuntu 24.04 WSL2 for Linux tools**.
 
-Requires compiler jac3km4/redscript and runtime/librerie of the compatible game.
+Requires compiler jac3km4/redscript and runtime/libraries of the compatible game.
 
-Comando/procedura from the directory of the example, unless explicit indications:
+Command/procedure from the directory of the example, unless explicit indications:
 
 ```text
-redscript compile con i sorgenti hello.reds e il cache bundle/script resources del proprio Cyberpunk 2077; invocare CorpusGreeting.hello() nel relativo host.
+redscript compile with the hello.reds sources and the bundle/script resources cache of your own Cyberpunk 2077; invoke CorpusGreeting.hello() in the corresponding host.
 ```
 
 Expected result: Hello, World! in output or compliant data, according to the scope described.

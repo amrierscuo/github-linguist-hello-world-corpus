@@ -9,7 +9,7 @@ Required toolchain: Cycling ’74 Max 8+. The exact toolchain version for this v
 Proposed verification procedure, not performed, by the directory of the variant:
 
 ```text
-Max originale compatibile: aprire hello.pat come patcher testuale (o importare dal clipboard) e leggere la console; verificare il reader legacy e il collegamento loadbang/message/itoa/print.
+Compatible original Max: open hello.pat as a textual patcher (or import from the clipboard) and read the console; verify the legacy reader and the loadbang/message/itoa/print connection.
 ```
 
 Expected result: Console with Hello, World! symbol (prefix print corpus allowed).

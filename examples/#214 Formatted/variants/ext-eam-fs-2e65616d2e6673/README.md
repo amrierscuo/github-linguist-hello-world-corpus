@@ -2,7 +2,7 @@
 
 Role: Native dataset EAM /Finnis–Sinclair to a species: embedding array of 13 values encoding greeting; didactic numerical fixtures not calibrated, distinct from the fixed-width .for. record
 
-Type: **adapted**. Starting model: examples/#214 Formatted/hello.for; adattato/originale content for this suffix.
+Type: **adapted**. Starting model: examples/#214 Formatted/hello.for; adapted/original content for this suffix.
 
 Original variable adapted to the role of the suffix; the existing main files are not modified. No verification is inherited from the model.
 
@@ -13,7 +13,7 @@ indicates an external temporary directory; dependencies and compiled products do
 part of the deliverable.
 
 ```text
-Reader EAM/FS originale (LAMMPS pair_style eam/fs o ASE EAM): caricare hello.eam.fs e controllare le 13 tabulazioni embedding contro i code point del saluto.
+original EAM/FS reader (LAMMPS pair_style eam/fs or ASE EAM): load hello.eam.fs and check the 13 embedding tabulations against the code points of the greeting.
 ```
 
 Expected result: Reader accepts header, array F(rho), rho(r) and r*phi(r); 13 samples F encode Hello, World!.

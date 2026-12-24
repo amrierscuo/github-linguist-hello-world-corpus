@@ -17,7 +17,7 @@ Primary sources:
 - [Original asset, immutable commit](https://github.com/giacomelli/unity-avatar-mask-and-animation-layers/blob/1f267607f39ef842a991972e386b1ca2243408b1/avatar-mask-complete/Assets/_Tutorial/Animations/UpperBody.mask)
 - [Original license](https://github.com/giacomelli/unity-avatar-mask-and-animation-layers/blob/1f267607f39ef842a991972e386b1ca2243408b1/LICENSE)
 - [Unity text format](https://docs.unity3d.com/Manual/FormatDescription.html)
-- [Tipo AvatarMask](https://docs.unity3d.com/ScriptReference/AvatarMask.html)
+- [AvatarMask type](https://docs.unity3d.com/ScriptReference/AvatarMask.html)
 
 The author’s primary source explains the creation of this AvatarMask via Assets/Create/Avatar Mask. This fixture retains the author’s MIT license; it does not include other files, models or tutorial animations.
 

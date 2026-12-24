@@ -2,7 +2,7 @@
 
 Role: Godot Resource 4 with property exported from the Resource script, not PackedScene tscn renamed.
 
-Version type: **adapted**. Starting model: examples/#262 Godot Resource/hello.tscn; adattato/originale content for this suffix.
+Version type: **adapted**. Starting model: examples/#262 Godot Resource/hello.tscn; adapted/original content for this suffix.
 
 Original variable adapted to the role of the suffix; the existing main files are not modified. No verification is inherited from the model.
 
@@ -13,7 +13,7 @@ indicates an external temporary directory; dependencies and compiled products do
 part of the deliverable.
 
 ```text
-Godot 4 nel progetto temporaneo: ResourceLoader.load("res://hello.tres"); confrontare resource.message.
+Godot 4 in the temporary project: ResourceLoader.load("res://hello.tres"); compare resource.message.
 ```
 
 Expected result: Hello, World!

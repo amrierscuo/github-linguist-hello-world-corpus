@@ -13,7 +13,7 @@ indicates an external temporary directory; dependencies and compiled products do
 part of the deliverable.
 
 ```text
-Interprete Befunge-93 originale: caricare hello.bf e confrontare stdout.
+Original Befunge-93 interpreter: load hello.bf and compare stdout.
 ```
 
 Exit 0; stdout exactly Hello, World! followed by LF.

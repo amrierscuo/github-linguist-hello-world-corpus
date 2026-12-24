@@ -22,7 +22,7 @@ Suggested toolchain: IBM z/OS JES and IEBGENER utilities.
 From the example directory:
 
 ```sh
-Sottoporre hello.jcl a JES in una coda di prova e leggere SYSUT2.
+Submit hello.jcl to JES in a test queue and read SYSUT2.
 ```
 
 Expected result: step COPY with RC 0; SYSUT2 contains Hello, World!.

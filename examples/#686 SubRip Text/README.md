@@ -10,7 +10,7 @@ Existing PySRT format parser, 1.1.2. Test environment: **Windows x64, Ubuntu 24.
 
 Existing pysrt 1.1.2 parser.
 
-Comando/procedura from the directory of the example, unless explicit indications:
+Command/procedure from the directory of the example, unless explicit indications:
 
 ```text
 python verify.py

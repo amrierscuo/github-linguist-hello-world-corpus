@@ -15,7 +15,7 @@ Genuine Graphviz DOT parser and SVG layout maker, dot - graphviz version 2.43.0 
 
 Graphviz 2.43.0 available on Ubuntu WSL2. The SVG product remains in build. verify_svg.py reads the XML of the real product.
 
-Comando/procedura from the directory of the example, unless explicit indications:
+Command/procedure from the directory of the example, unless explicit indications:
 
 ```text
 dot -Tsvg hello.dot -o build/hello.svg; python verify_svg.py build/hello.svg

@@ -17,13 +17,13 @@ GNU Fortran compiler extracted locally from Ubuntu, GNU Fortran (Ubuntu 13.3.0-6
 
 GNU Fortran 13.3.0 on Ubuntu 24.04. implied none, character parameter and free form lines distinguish this source from the fixed-shaped voice.
 
-Comando/procedura from the directory of the example, unless explicit indications:
+Command/procedure from the directory of the example, unless explicit indications:
 
 ```text
 gfortran -std=f2008 -ffree-form hello.f90 -o build/hello; ./build/hello
 ```
 
-Expected result: Compilazione/run exit 0; exact greeting followed by newline.
+Expected result: Compilation/run exit 0; exact greeting followed by newline.
 
 ## Status and evidence
 

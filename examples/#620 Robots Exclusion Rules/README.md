@@ -10,7 +10,7 @@ Python standard-library urllib.robotparser policy engine, 3.13.9. Test environme
 
 urllib.robotparser from the Python standard library; original file and local target.
 
-Comando/procedura from the directory of the example, unless explicit indications:
+Command/procedure from the directory of the example, unless explicit indications:
 
 ```text
 python verify.py

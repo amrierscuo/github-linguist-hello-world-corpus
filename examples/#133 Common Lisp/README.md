@@ -20,7 +20,7 @@ Native SBCL Ubuntu distribution extracted locally, SBCL 2.2.9.debian. Test envir
 
 SBCL 2.2.9.debian from the Ubuntu package, extracted under work without global installation. For a local extraction set SBCL_HOME to the usr/lib/sbcl directory of the package.
 
-Comando/procedura from the example directory, except the build directory explicitly indicated:
+Command/procedure from the example directory, except the build directory explicitly indicated:
 
 ```text
 sbcl --script hello.lisp

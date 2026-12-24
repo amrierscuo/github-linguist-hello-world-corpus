@@ -29,7 +29,7 @@ Type of accepted print; evaluation writes Hello, World!.
 
 Syntax and behavioral verification pending.
 
-The sample is pure text and does not open sources, devices or streams. The evaluation command must be adattato/registrato according to the actual CLI; there is no generic parser OCaml.
+The sample is pure text and does not open sources, devices or streams. The evaluation command must be adapted/recorded according to the actual CLI; there is no generic parser OCaml.
 
 Remaining requirements:
 - Liquidsoap runtime not set up; parsing/type check and evaluation pending.

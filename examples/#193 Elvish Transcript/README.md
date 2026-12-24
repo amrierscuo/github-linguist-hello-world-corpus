@@ -10,7 +10,7 @@ From the example directory:
 
 ```sh
 go mod tidy
-go run verify.go [percorso del binario elvish]
+go run verify.go [path to the elvish binary]
 ```
 
 Expected result: an interaction, echo code of greeting and `Hello, World!` output followed by LF.
@@ -19,7 +19,7 @@ The canonical reference does not list extensions for this item; .elvts is the ex
 
 Recorded status: syntax verified; behavior verified. Toolchain: Go 1.27.1 + src.elv.sh/pkg/transcript v0.21.0 + Elvish 0.21.0. See [log](verification/verification.log).
 
-Sources of linguaggio/formato and original implementations:
+Sources for the language/format and original implementations:
 
 - [Elvish — transcript format and parser](https://pkg.go.dev/src.elv.sh/pkg/transcript)
 - [Elvish — original transcript tests](https://github.com/elves/elvish/blob/main/docs/testing.md)

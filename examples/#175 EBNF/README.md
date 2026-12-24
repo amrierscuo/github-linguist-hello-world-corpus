@@ -21,7 +21,7 @@ syntax and behavior verified.
 The chosen dialect is W3C EBNF, with:= and concatenation of literals; it is not ISO EBNF. The authentic grammarian compiler ebnf generates the parser and applies the productions to the text.
 
 Actual verification of 2026-10-08T11:56:13.607325+00:00 on Windows x64: [log](verification/result.json).
-Hash of sorgenti/checker, real versions and commands, output codes, stdout/stderr and test limits are in the log.
+Hash of sources/checker, real versions and commands, output codes, stdout/stderr and test limits are in the log.
 
 ## Primary sources and format reference
 

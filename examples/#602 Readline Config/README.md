@@ -10,7 +10,7 @@ Authentic GNU Bash Readline inputrc reader/bind macro listing — GNU bash, vers
 
 Bash 5.2.21 with GNU Readline; the file contains original editing-mode and macro keybinding.
 
-Comando/procedura from the directory of the example, unless explicit indications:
+Command/procedure from the directory of the example, unless explicit indications:
 
 ```text
 bash --noprofile --norc -c 'bind -f "$1"; bind -S' bash .inputrc

@@ -18,7 +18,7 @@ With FSI standalone for .NET Framework use fsi.exe --exec hello.fsx. The log ind
 
 Recorded status: syntax verified; behavior verified. Toolchain: FSharp.Compiler.Tools 10.2.3 — FSI standalone on .NET Framework. See [log](verification/verification.log).
 
-Sources of linguaggio/formato and original implementations:
+Sources for the language/format and original implementations:
 
 - [F# — command line and FSI](https://learn.microsoft.com/en-us/dotnet/fsharp/get-started/get-started-command-line)
 

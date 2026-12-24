@@ -9,7 +9,7 @@ Required toolchain: Python 3.13.9 json standard library. The log records the ver
 Proposed verification procedure, not performed, by the directory of the variant:
 
 ```text
-Validatore HAR 1.2 e lettura log.entries[0].response.content.text
+HAR 1.2 validator and reading of log.entries[0].response.content.text
 ```
 
 Expected result: Hello, World! in the represented body
@@ -31,7 +31,7 @@ Primary sources:
 
 Additive test actually performed:
 
-Parsing JSON/JSON Lines real of the canonical grammar alone; no progetto/configurazione application scheme has been validated.
+Parsing JSON/JSON Lines real of the canonical grammar alone; no project/application configuration schema has been validated.
 
 Log: `verification/native.json`. The proposed procedures above that were not run are distinct from the commands recorded in the log.
 

@@ -2,7 +2,7 @@
 
 Role: Cake C# build script with task Hello.
 
-Type: **adapted**. Starting model: examples/#084 C#/Hello.cs; adattato/originale content for this suffix.
+Type: **adapted**. Starting model: examples/#084 C#/Hello.cs; adapted/original content for this suffix.
 
 Original variable adapted to the role of the suffix; the existing main files are not modified. No verification is inherited from the model.
 

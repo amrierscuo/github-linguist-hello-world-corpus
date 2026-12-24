@@ -6,7 +6,7 @@
 
 Role: Template gettext POT: msgid contains the source text and msgstr is empty, distinct from the translated PO catalog.
 
-Version type: **adapted**. Starting model: examples/#244 Gettext Catalog/hello.po; adattato/originale content for this suffix.
+Version type: **adapted**. Starting model: examples/#244 Gettext Catalog/hello.po; adapted/original content for this suffix.
 
 Original variable adapted to the role of the suffix; the existing main files are not modified. No verification is inherited from the model.
 
@@ -17,7 +17,7 @@ indicates an external temporary directory; dependencies and compiled products do
 part of the deliverable.
 
 ```text
-msgfmt --check --check-format hello.pot -o <output>/template.mo; gettext reader: controllare il msgid Hello, World! e la traduzione ancora vuota.
+msgfmt --check --check-format hello.pot -o <output>/template.mo; gettext reader: check the msgid Hello, World! and the still empty translation.
 ```
 
 Expected result: valid template catalog; msgid Hello, World! not translated.

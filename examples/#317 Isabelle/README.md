@@ -29,7 +29,7 @@ Theory accepted, lemma greeting_correct proved; value returns the string Hello, 
 
 Syntax and behavioral verification pending.
 
-The original example uses a HOL string, definition, test with simp and value command; the goal is a valutazione/prova, not console output of a generic program. ROOT provides context.
+The original example uses a HOL string, definition, test with simp and value command; the goal is an evaluation/proof, not console output of a generic program. ROOT provides context.
 
 Remaining requirements:
 - Isabelle and HOL image not available; type check/proof/value pending.

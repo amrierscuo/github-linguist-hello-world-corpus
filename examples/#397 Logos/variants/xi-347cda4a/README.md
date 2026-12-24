@@ -9,7 +9,7 @@ Required toolchain: Theos Logos master snapshot; This is perl 5, version 38, sub
 Proposed verification procedure, not performed, by the directory of the variant:
 
 ```text
-Theos: includere hello.xi nel sorgente .x; invocare corpusGreeting da %ctor
+Theos: include hello.xi in the .x source; invoke corpusGreeting from %ctor
 ```
 
 Expected result: Hello, World! in the log

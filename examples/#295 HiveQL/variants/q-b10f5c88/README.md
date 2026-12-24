@@ -9,7 +9,7 @@ Required toolchain: SQLGlot30.21.0 Hive parser; Apache Hive for runtime queries 
 Proposed verification procedure, not performed, by the directory of the variant:
 
 ```text
-Usare la toolchain del README principale sul file hello.q; eventuali file generati e rinomine richieste dal compilatore vanno in una directory di lavoro.
+Use the toolchain from the main README on the file hello.q; any generated files and renames required by the compiler go in a working directory.
 ```
 
 Expected result: Query accepted, a greeting line with Hello, World! value.

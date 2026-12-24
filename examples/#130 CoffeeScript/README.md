@@ -16,7 +16,7 @@ Official CoffeeScript compiler with Node.js runtime, CoffeeScript version 2.7.0.
 
 CoffeeScript 2.7.0 and Node.js 22.20.0. Run commands in a work copy: the corpus does not include node_modules or the JavaScript generated.
 
-Comando/procedura from the example directory, except the build directory explicitly indicated:
+Command/procedure from the example directory, except the build directory explicitly indicated:
 
 ```text
 npm install --prefix .tools coffeescript@2.7.0; node .tools/node_modules/coffeescript/bin/coffee --compile --output build hello.coffee; node build/hello.js

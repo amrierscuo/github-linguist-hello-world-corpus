@@ -28,7 +28,7 @@ Required authentic toolchain not available/configured, unavailable / not verifie
 
 Requires FreeBASIC fbc compiler and its compatible runtime. The compiler is not present in this environment.
 
-Comando/procedura from the directory of the example, unless explicit indications:
+Command/procedure from the directory of the example, unless explicit indications:
 
 ```text
 fbc hello.bas -x build/hello; ./build/hello

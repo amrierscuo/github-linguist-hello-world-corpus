@@ -18,7 +18,7 @@ Greetings use a call to the console that does not depend on Ember classes. It re
 
 Recorded status: syntax verified; behavior verified. Toolchain: Node.js 22.20.0 + ember-script 0.0.14. See [log](verification/verification.log).
 
-Sources of linguaggio/formato and original implementations:
+Sources for the language/format and original implementations:
 
 - [EmberScript — original project](https://github.com/ghempton/ember-script)
 

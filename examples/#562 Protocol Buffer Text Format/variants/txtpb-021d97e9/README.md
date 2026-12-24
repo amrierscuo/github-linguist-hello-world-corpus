@@ -9,7 +9,7 @@ Main artifact: `hello.txtpb`.
 Control provided, from the folder of the variant:
 
 ```text
-Prerequisiti: protoc e runtime Python google.protobuf compatibili, disponibili in toolchain isolata.
+Prerequisites: compatible protoc and Python google.protobuf runtime, available in an isolated toolchain.
 mkdir -p /absolute/work/protobuf-build
 protoc --proto_path=. --python_out=/absolute/work/protobuf-build hello.proto
 python verify.py /absolute/work/protobuf-build

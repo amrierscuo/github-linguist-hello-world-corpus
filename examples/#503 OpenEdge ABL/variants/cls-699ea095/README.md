@@ -9,7 +9,7 @@ Required toolchain: Progress OpenEdge ABL. The exact toolchain version for this 
 Proposed verification procedure, not performed, by the directory of the variant:
 
 ```text
-OpenEdge: compilare CorpusGreeting.cls e driver.p; eseguire driver in sessione di test
+OpenEdge: compile CorpusGreeting.cls and driver.p; run driver in a test session
 ```
 
 Expected result: Hello, World!

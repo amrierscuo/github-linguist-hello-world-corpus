@@ -10,7 +10,7 @@ Authentic Icarus SystemVerilog compiler and vvp simulator, Icarus 12.0-2build2. 
 
 Icarus Verilog12.0 authentic, frontend selected with -g2012; relocated tool uses -B for native components.
 
-Comando/procedura from the directory of the example, unless explicit indications:
+Command/procedure from the directory of the example, unless explicit indications:
 
 ```text
 iverilog -g2012 -o build/hello.vvp hello.sv; vvp build/hello.vvp

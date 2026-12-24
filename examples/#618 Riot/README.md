@@ -10,7 +10,7 @@ Official Riot component compiler and official SSR runtime, 9.4.6 / SSR 9. Test e
 
 Compiler Riot 9.4.6 and SSR official 9, precise versions in the log; Node 22.20.0.
 
-Comando/procedura from the directory of the example, unless explicit indications:
+Command/procedure from the directory of the example, unless explicit indications:
 
 ```text
 npm install --prefix .tools @riotjs/compiler@9.4.6 @riotjs/ssr@9; node verify.cjs .tools build

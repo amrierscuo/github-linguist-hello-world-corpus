@@ -2,7 +2,7 @@
 
 Canonical entry `FlatBuffers`, type `data`, language_id `577640576`.
 
-Define the FlatBuffers Greeting scheme and codificare/decodificare a JSON message with HELO binary identifier.
+Define the FlatBuffers Greeting scheme and encode/decode a JSON message with HELO binary identifier.
 
 ## Toolchain and reproduction
 
@@ -10,7 +10,7 @@ Official FlatBuffers flatc binary schema compiler and codec, flatc version 25.12
 
 official flatc 25.12.19 portable Windows x64. Use a separate build folder; schema, JSON original and log are the only artifacts included.
 
-Comando/procedura from the directory of the example, unless explicit indications:
+Command/procedure from the directory of the example, unless explicit indications:
 
 ```text
 flatc --binary --strict-json -o build hello.fbs greeting.json; flatc --json --strict-json -o build hello.fbs -- build/greeting.bin

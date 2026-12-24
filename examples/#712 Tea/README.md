@@ -26,7 +26,7 @@ TeaTrove Tea compiler/runtime, version to be recorded
 Commands from the example folder; use tools installed in PATH and a temporary copy for build/output. The test dependencies are isolated in work.
 
 ```text
-TeaTrove: compilare hello.tea e invocare hello con parametro World
+TeaTrove: compile hello.tea and invoke hello with parameter World
 ```
 
 ## Expected result and status

@@ -31,7 +31,7 @@ Apple Rez and DeRez, part of Xcode. Environment of the earlier tests: **Windows 
 
 Requires Apple Rez/DeRez and Types.r template of SDK Mac compatible.
 
-Comando/procedura from the directory of the example, unless explicit indications:
+Command/procedure from the directory of the example, unless explicit indications:
 
 ```text
 Rez -i /path/to/MacSDK/RezHeaders hello.r -o build/hello.rsrc; DeRez -only TEXT build/hello.rsrc

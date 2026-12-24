@@ -10,7 +10,7 @@ Existing striprtf authentic format parser, 0.0.33. Test environment: **Windows x
 
 Existing striprtf 0.0.33 parser.
 
-Comando/procedura from the directory of the example, unless explicit indications:
+Command/procedure from the directory of the example, unless explicit indications:
 
 ```text
 python verify.py

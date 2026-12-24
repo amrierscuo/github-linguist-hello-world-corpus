@@ -2,7 +2,7 @@
 
 Role: Template Gosu with parameter String, not class gs.
 
-Type: **adapted**. Starting model: examples/#264 Gosu/Hello.gs; adattato/originale content for this suffix.
+Type: **adapted**. Starting model: examples/#264 Gosu/Hello.gs; adapted/original content for this suffix.
 
 Original variable adapted to the role of the suffix; the existing main files are not modified. No verification is inherited from the model.
 
@@ -13,7 +13,7 @@ indicates an external temporary directory; dependencies and compiled products do
 part of the deliverable.
 
 ```text
-Gosu template renderer: caricare hello.gst e renderizzare con name="World".
+Gosu template renderer: load hello.gst and render with name="World".
 ```
 
 Expected result: Hello, World!

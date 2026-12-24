@@ -21,7 +21,7 @@ syntax and behavior verified.
 The .env.example file contains only an illustrative greeting, without credentials. dotenv.parse interprets quotes; populate uses a separate object and does not change the environment of the machine.
 
 Actual verification of 2026-10-08T11:56:13.144812+00:00 on Windows x64: [log](verification/result.json).
-Hash of sorgenti/checker, real versions and commands, output codes, stdout/stderr and test limits are in the log.
+Hash of sources/checker, real versions and commands, output codes, stdout/stderr and test limits are in the log.
 
 ## Primary sources and format reference
 

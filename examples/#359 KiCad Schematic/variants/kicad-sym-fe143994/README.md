@@ -9,7 +9,7 @@ Required toolchain: Required genuine toolchain not available/configured, unavail
 Proposed verification procedure, not performed, by the directory of the variant:
 
 ```text
-KiCad Symbol Editor: aprire/importare hello.kicad_sym
+KiCad Symbol Editor: open/import hello.kicad_sym
 ```
 
 Expected result: Greeting Symbol with Value Hello, World!

@@ -1,6 +1,6 @@
 # 0020 Ada: variant `.ada`
 
-Role: Textual Alias of the same format and of the same programma/dataset of the original model.
+Role: Textual Alias of the same format and of the same program/dataset of the original model.
 
 Variant type: **alias**. Byte-identical copy of examples/#020 Ada/hello.adb
 
@@ -13,7 +13,7 @@ indicates an external temporary directory; dependencies and compiled products do
 part of the deliverable.
 
 ```text
-gcc -c -x ada hello.ada -o <output>/hello.o; gnatbind/gnatlink sull’unità Hello nella directory output.
+gcc -c -x ada hello.ada -o <output>/hello.o; gnatbind/gnatlink on the Hello unit in the output directory.
 ```
 
 Expected result: stdout: Hello World followed by a boss; exit 0.

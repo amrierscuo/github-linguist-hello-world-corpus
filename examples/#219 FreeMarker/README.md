@@ -10,7 +10,7 @@ Official Apache FreeMarker template parser and engine, 2.3.34. Test environment:
 
 Apache FreeMarker 2.3.34 official from Maven Central and JDK 21. Place the JAR in .tools out of deliverable; the Java helper uses the official API Configuration and Templates.
 
-Comando/procedura from the directory of the example, unless explicit indications:
+Command/procedure from the directory of the example, unless explicit indications:
 
 ```text
 java --class-path .tools/freemarker-2.3.34.jar FreeMarkerCheck.java .

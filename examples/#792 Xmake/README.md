@@ -6,7 +6,7 @@ Canonical entry and order from reference/languages.yml. The source and fixtures 
 
 Play xmake.lua, fill in the fixture C and execute Hello, World!.
 
-Xmake interprets target, set_kind and add_files and invokes GCC. Cache/configurazione and build of the test are isolated in work.
+Xmake interprets target, set_kind and add_files and invokes GCC. Cache/configuration and build of the test are isolated in work.
 
 ## Toolchain and reproduction
 

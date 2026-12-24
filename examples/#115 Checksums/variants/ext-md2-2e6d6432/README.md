@@ -2,7 +2,7 @@
 
 Role: Manifest checksum MD2 with real digest of the original fixture bytes; .sha2 chooses SHA-256 and .sha3 chooses SHA3 - 256 explicitly.
 
-Type: **adapted**. Starting model: examples/#115 Checksums/SHA256SUMS; adattato/originale content for this suffix.
+Type: **adapted**. Starting model: examples/#115 Checksums/SHA256SUMS; adapted/original content for this suffix.
 
 Original variable adapted to the role of the suffix; the existing main files are not modified. No verification is inherited from the model.
 
@@ -13,7 +13,7 @@ indicates an external temporary directory; dependencies and compiled products do
 part of the deliverable.
 
 ```text
-Checker MD2 compatibile con formato checksum GNU: verificare hello.md2.
+MD2 checker compatible with the GNU checksum format: verify hello.md2.
 ```
 
 Expected result: Digest of the corresponding payload; greeting.txt OK.

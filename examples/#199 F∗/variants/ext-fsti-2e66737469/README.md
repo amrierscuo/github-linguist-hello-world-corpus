@@ -2,7 +2,7 @@
 
 Role: Sign F* of the main function, with FST implementation of the same name.
 
-Type: **adapted**. Departure model: examples/#199 F variable/ Hello.fst; adattato/originale content for this suffix.
+Type: **adapted**. Departure model: examples/#199 F variable/ Hello.fst; adapted/original content for this suffix.
 
 Original variable adapted to the role of the suffix; the existing main files are not modified. No verification is inherited from the model.
 
@@ -13,7 +13,7 @@ indicates an external temporary directory; dependencies and compiled products do
 part of the deliverable.
 
 ```text
-F* originale: typecheck Hello.fsti e Hello.fst; estrarre e invocare Hello.main().
+original F*: typecheck Hello.fsti and Hello.fst; extract and invoke Hello.main().
 ```
 
 Expected result: Hello, World!

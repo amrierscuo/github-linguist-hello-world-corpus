@@ -10,7 +10,7 @@ Authentic Google Starlark Go Evaluationor, go.starlark.net v0.0.0-20261005163335
 
 Google Starlark Go implementation original, exact version in go.mod / go.sum; official go 1.27.1.
 
-Comando/procedura from the directory of the example, unless explicit indications:
+Command/procedure from the directory of the example, unless explicit indications:
 
 ```text
 go run verify.go hello.star
@@ -22,7 +22,7 @@ Expected result: Hello, World! in the conformed result, according to the framewo
 
 Artifact **created**; syntax **verified**; behavior **verified**.
 
-ExecFile compila/esegue the real file; starlark.Call invokes greet with Reader and verify the value. Cache/build are in work.
+ExecFile compiles/runs the real file; starlark.Call invokes greet with Reader and verify the value. Cache/build are in work.
 
 Remaining requirements:
 

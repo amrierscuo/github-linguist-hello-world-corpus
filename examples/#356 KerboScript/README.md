@@ -21,10 +21,10 @@ Required genuine toolchain not available/configured, unavailable / not verified.
 
 Requires Kerbal Space Program with the kOS mod and an onboard CPU. Copy the file into the available volume. The program does not fly a vehicle or modify flight controls.
 
-Comando/procedura from the directory of the example, unless explicit indications:
+Command/procedure from the directory of the example, unless explicit indications:
 
 ```text
-Nel terminale kOS di KSP: RUNPATH("hello.ks").
+In the kOS terminal of KSP: RUNPATH("hello.ks").
 ```
 
 Expected result: The kOS console emits Hello, World!.
@@ -33,7 +33,7 @@ Expected result: The kOS console emits Hello, World!.
 
 Artifact **created**; syntax verification **pending**; behavioral verification **pending**.
 
-SET/TO and PRINT with terminators. are KerboScript source. gioco/runtime is not available, so the flags remain hanging.
+SET/TO and PRINT with terminators. are KerboScript source. game/runtime is not available, so the flags remain hanging.
 
 Remaining requirements:
 

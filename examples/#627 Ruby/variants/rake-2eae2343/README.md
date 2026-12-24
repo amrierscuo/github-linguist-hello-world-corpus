@@ -12,7 +12,7 @@ Control provided, from the folder of the variant:
 rake -f hello.rake hello
 ```
 
-Expected result: artefatto/risultato original greeting in the indicated consumer.
+Expected result: original greeting artifact/result in the indicated consumer.
 
 Status: created; syntax and behavior not verified.
 

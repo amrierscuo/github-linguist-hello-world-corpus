@@ -15,7 +15,7 @@ Python standard-library re regular expression engine, 3.13.9. Test environment: 
 
 Python 3.13.9 native re; declared dialect with a named group (?P<name>...).
 
-Comando/procedura from the directory of the example, unless explicit indications:
+Command/procedure from the directory of the example, unless explicit indications:
 
 ```text
 python verify.py
@@ -27,7 +27,7 @@ Expected result: Hello, World! in output or compliant data, according to the sco
 
 Artifact **created**; syntax **verified**; behavior **verified**.
 
-Fullmatch valid and Reader/punteggiatura extra controls rejected by the real engine.
+Fullmatch valid and Reader/extra punctuation controls rejected by the real engine.
 
 Remaining requirements:
 

@@ -10,7 +10,7 @@ Original Poly/ML Standard ML compiler/interpreter, Poly/ML 5.7.1 Release. Test e
 
 Authentic Ubuntu Poly/ML 5.7.1, extracted under work.
 
-Comando/procedura from the directory of the example, unless explicit indications:
+Command/procedure from the directory of the example, unless explicit indications:
 
 ```text
 poly --script hello.sml

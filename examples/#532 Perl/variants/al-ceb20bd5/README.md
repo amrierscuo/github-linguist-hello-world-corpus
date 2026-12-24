@@ -9,7 +9,7 @@ Required toolchain: Authentic Perl interpreter, This is perl 5, version 38, subv
 Proposed verification procedure, not performed, by the directory of the variant:
 
 ```text
-Perl AutoLoader: collocare greeting.al nella directory auto/Corpus/Greeting e invocare greeting via modulo host
+Perl AutoLoader: place greeting.al in the auto/Corpus/Greeting directory and invoke greeting via a host module
 ```
 
 Expected result: Hello, World! returned by the sub

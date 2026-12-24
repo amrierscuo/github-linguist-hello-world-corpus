@@ -28,7 +28,7 @@ NetLogo6.4.0 or compatible version; not prepared
 Commands from the example folder; use tools installed in PATH and a temporary copy for build/output. The test dependencies are isolated in work.
 
 ```text
-Aprire hello.nlogo in NetLogo e invocare greet.
+Open hello.nlogo in NetLogo and invoke greet.
 ```
 
 ## Expected result and status

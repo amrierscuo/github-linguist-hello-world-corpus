@@ -10,7 +10,7 @@ Existing NumPy genfromtxt fixed-width record parser, 2.3.5. Test environment: **
 
 NumPy 2.3.5 on Python 3.13.9. Original layout: full id of 3 columns, greeting of 13 columns, full length of 4 columns; each record ends with LF.
 
-Comando/procedura from the directory of the example, unless explicit indications:
+Command/procedure from the directory of the example, unless explicit indications:
 
 ```text
 python -m pip install numpy==2.3.5; python verify.py hello.for
