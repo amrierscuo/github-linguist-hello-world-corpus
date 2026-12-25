@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "ordinal": 354,
+  "language": "Kaitai Struct",
+  "timestamp_utc": "2026-12-24T22:09:12Z",
+  "platform": "GitHub-hosted runner ubuntu-24.04 (image 20261129.29.1), Ubuntu 24.04.5 LTS x86_64",
+  "scope": "Picture of the unchanged main sample. The recorded verification stays as it is.",
+  "toolchain": "Kaitai Web IDE of September 2025 with the Kaitai Struct compiler 0.11.0, and Google Chrome 158",
+  "difference_from_recorded_test": "The recorded test used the same compiler on Windows, without the Web IDE.",
+  "ci": {
+    "workflow": ".github/workflows/capture-screenshots.yml",
+    "workflow_commit": "5bbe0ae885faad0faa65b1cef79f4e11db1cf15b",
+    "workflow_commit_note": "Commit of the temporary branch screenshots-capture, which was deleted after the runs. The script of this sample was published unchanged.",
+    "script": "tools/screenshots/354.sh",
+    "script_sha256": "47675f59c6965cf613788e7c9dceb3036c2889aad89db146956e020761e15859",
+    "run_url": "https://github.com/amrierscuo/github-linguist-hello-world-corpus/actions/runs/51675652913",
+    "job_url": "https://github.com/amrierscuo/github-linguist-hello-world-corpus/actions/runs/51675652913/job/159738507405"
+  },
+  "sample_sha256": {
+    "greeting.bin": "2a3c630c55b6a08c869ffe5386b764ab2b278c4209d2d1e18cfe08047b697529",
+    "greeting.ksy": "d6c960d8c8e3d55531805e88921d389fff64a7a3e8dbcac1b030fc6457785d1d"
+  },
+  "versions": [
+    "Kaitai Web IDE commitId = \"a02d396e6a38b022db4aa74d984d3cd2ef295f5a\", copy 5ae2a3a65c07134aa52ec2cb5e6e9385e7ff18aa",
+    "kaitai-struct-compiler \"0.11.0\"",
+    "d6c960d8c8e3d55531805e88921d389fff64a7a3e8dbcac1b030fc6457785d1d  greeting.ksy",
+    "2a3c630c55b6a08c869ffe5386b764ab2b278c4209d2d1e18cfe08047b697529  greeting.bin"
+  ],
+  "screenshot": {
+    "file": "screenshot_20261224.png",
+    "sha256": "6b4cdb8f8c6661e57d593e71e3e183378f1284d30c29d5e061ceb92183adbc59",
+    "width": 1973,
+    "height": 810,
+    "content": "Kaitai Web IDE with the Kaitai Struct compiler 0.11.0, run from a local copy. The sample is at the top left, and the values that it reads from greeting.bin are below it. The bytes are at the right, and those of the message were selected. The list of files was left out.",
+    "part_of_a_window_or_page": true
+  },
+  "credit_and_license": "Kaitai Web IDE, by the Kaitai Project, GNU GPL 3.0. The image is under the same license. The IDE contains programs of other authors, named in its list of licenses.",
+  "links": {
+    "Source of the Kaitai Web IDE": "https://github.com/kaitai-io/kaitai_struct_webide",
+    "List of licenses": "https://github.com/kaitai-io/ide-kaitai-io.github.io/blob/5ae2a3a65c07134aa52ec2cb5e6e9385e7ff18aa/LICENSE-3RD-PARTY.txt"
+  }
+}

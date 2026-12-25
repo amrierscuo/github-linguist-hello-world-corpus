@@ -10,6 +10,16 @@ Run `java -cp <NetLogo jars> RunNetLogo.java hello.nlogo`.
 
 [Prior attempt](verification/native_20261118_prior_attempt.json).
 
+## Screenshot
+
+![Screenshot of the NetLogo sample](verification/screenshot_20261224.png)
+
+Complete window of NetLogo 6.4.0, enlarged with its Zoom menu. The greeting is in the Command Center at the bottom. The recorded test ran the same version without a window.
+
+NetLogo, © 1999-2023 Uri Wilensky, GNU GPL 2.0 or later. The image is under the same license. Its authors ask for this citation: Wilensky, U. (1999). NetLogo. http://ccl.northwestern.edu/netlogo/. Center for Connected Learning and Computer-Based Modeling, Northwestern University, Evanston, IL. The image is excluded from the project's MIT License. [GNU GPL 2.0](../../site/screenshots/licenses/GPL-2.0.txt), [Source of NetLogo 6.4.0](https://github.com/NetLogo/NetLogo/tree/6.4.0).
+
+Taken on December 24, 2026 on a GitHub-hosted Ubuntu 24.04 runner: [script](../../tools/screenshots/467.sh), [GitHub Actions job](https://github.com/amrierscuo/github-linguist-hello-world-corpus/actions/runs/51672094366/job/159726784321), [record with versions and SHA-256](verification/screenshot_20261224.json).
+
 <details>
 <summary>Earlier instructions and evidence</summary>
 

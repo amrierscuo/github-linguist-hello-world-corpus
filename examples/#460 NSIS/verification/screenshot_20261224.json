@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "ordinal": 460,
+  "language": "NSIS",
+  "timestamp_utc": "2026-12-24T22:08:49Z",
+  "platform": "GitHub-hosted runner ubuntu-24.04 (image 20261129.29.1), Ubuntu 24.04.5 LTS x86_64",
+  "scope": "Picture of the unchanged main sample. The recorded verification stays as it is.",
+  "toolchain": "NSIS 3.11, and Wine 9.0 (Ubuntu package)",
+  "difference_from_recorded_test": "The recorded test ran the installer on Windows 11.",
+  "ci": {
+    "workflow": ".github/workflows/capture-screenshots.yml",
+    "workflow_commit": "5bbe0ae885faad0faa65b1cef79f4e11db1cf15b",
+    "workflow_commit_note": "Commit of the temporary branch screenshots-capture, which was deleted after the runs. The script of this sample was published unchanged.",
+    "script": "tools/screenshots/460.sh",
+    "script_sha256": "f49a7fc45f287c0174ad5e92c98f6b48b7147fc37adeb07db9600371cc27aaa7",
+    "run_url": "https://github.com/amrierscuo/github-linguist-hello-world-corpus/actions/runs/51675652913",
+    "job_url": "https://github.com/amrierscuo/github-linguist-hello-world-corpus/actions/runs/51675652913/job/159738507533"
+  },
+  "sample_sha256": {
+    "hello.nsi": "53a05cc922d9656f5295e11711ff6daaf9b052f41fa51c956d05a83047fd7888"
+  },
+  "versions": [
+    "MakeNSIS v3.11 - Copyright 1999-2025 Contributors",
+    "wine-9.0 (Ubuntu 9.0~repack-4build3)",
+    "fonts-wine:all 9.0~repack-4build3",
+    "wine:all 9.0~repack-4build3",
+    "wine32:i386 9.0~repack-4build3",
+    "sample 53a05cc922d9656f5295e11711ff6daaf9b052f41fa51c956d05a83047fd7888  hello.nsi",
+    "download c7d27f780ddb6cffb4730138cd1591e841f4b7edb155856901cdf5f214394fa1  nsis-3.11.zip",
+    "installer c59104c83954c287c42f93f9cf33bccfdf4d5059bc2e540a06f2ab636f2feeb2  HelloInstaller.exe"
+  ],
+  "screenshot": {
+    "file": "screenshot_20261224.png",
+    "sha256": "aa20c471521bf25e6e1e7f4ecfeda12b90bafc3b1ed155ee77163e52322dee89",
+    "width": 210,
+    "height": 162,
+    "content": "Complete message box of the installer that NSIS 3.11 made from the sample. Wine 9.0 ran it on Linux and drew the window, at double size, so this is not a Windows window.",
+    "part_of_a_window_or_page": false
+  },
+  "credit_and_license": "Wine, © the Wine project authors, GNU LGPL 2.1 or later. The image is under the same license. NSIS is distributed under the zlib/libpng license.",
+  "links": {
+    "NSIS": "https://nsis.sourceforge.io/",
+    "Source of Wine 9.0": "https://gitlab.winehq.org/wine/wine/-/tree/wine-9.0"
+  }
+}

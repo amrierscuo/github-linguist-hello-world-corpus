@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "ordinal": 708,
+  "language": "Tape",
+  "timestamp_utc": "2026-12-24T21:45:04Z",
+  "platform": "GitHub-hosted runner ubuntu-24.04 (image 20261129.29.1), Ubuntu 24.04.5 LTS x86_64",
+  "scope": "Picture of the unchanged main sample. The recorded verification stays as it is.",
+  "toolchain": "VHS 0.12.1 with ttyd and FFmpeg (Ubuntu packages), and Google Chrome 158",
+  "difference_from_recorded_test": null,
+  "ci": {
+    "workflow": ".github/workflows/capture-screenshots.yml",
+    "workflow_commit": "b956b5620c6757180a6f5a17e319156f3e453fcf",
+    "workflow_commit_note": "Commit of the temporary branch screenshots-capture, which was deleted after the runs. The script of this sample was published unchanged.",
+    "script": "tools/screenshots/708.sh",
+    "script_sha256": "cc2ac45896921ad4d5d2396d8aa76fb3a344d50acb14c47425f095a74e7aca0f",
+    "run_url": "https://github.com/amrierscuo/github-linguist-hello-world-corpus/actions/runs/51672094366",
+    "job_url": "https://github.com/amrierscuo/github-linguist-hello-world-corpus/actions/runs/51672094366/job/159726784634"
+  },
+  "sample_sha256": {
+    "hello.tape": "9be4982a03459e01917d144ed9d6cb7a3c8206142d074a05a0e205f83d294d13"
+  },
+  "versions": [
+    "vhs version v0.12.1 (24fa225)",
+    "ttyd package 1.7.4-1build2",
+    "ffmpeg package 7:6.1.1-3ubuntu5",
+    "Google Chrome 158.0.8127.88",
+    "sample hello.tape sha256 9be4982a03459e01917d144ed9d6cb7a3c8206142d074a05a0e205f83d294d13",
+    "vhs archive sha256 eb33787a5b1cebf91fe0b18bd231e2d71d36c1ff4babd99ddac1a6ab411efd10",
+    "ttyd deb sha256 426dc264f4ead2ebc11d73d26250288b9fe81524b521519ba546b1dab16d134c"
+  ],
+  "screenshot": {
+    "file": "screenshot_20261224.png",
+    "sha256": "9b4106f968e4fb7609985d39022d6ddf96b360153a6fd328cd249657e82964ff",
+    "width": 800,
+    "height": 300,
+    "content": "Last frame of the animated GIF that the sample asks for, recorded by VHS 0.12.1.",
+    "part_of_a_window_or_page": false,
+    "recording": {
+      "file": "screenshot_20261224.gif",
+      "sha256": "8dfc839f250e76812f1c2e064b8ec4b5b7fe7fa796d5679e313ee07028ca0679",
+      "note": "The complete recording. The PNG is its last frame."
+    }
+  },
+  "credit_and_license": "The image contains only a recording of this project's tape. VHS, by Charmbracelet, is distributed under the MIT License.",
+  "links": {
+    "VHS": "https://github.com/charmbracelet/vhs"
+  }
+}

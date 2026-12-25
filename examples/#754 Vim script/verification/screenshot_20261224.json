@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "ordinal": 754,
+  "language": "Vim script",
+  "timestamp_utc": "2026-12-24T21:45:15Z",
+  "platform": "GitHub-hosted runner ubuntu-24.04 (image 20261129.29.1), Ubuntu 24.04.5 LTS x86_64",
+  "scope": "Picture of the unchanged main sample. The recorded verification stays as it is.",
+  "toolchain": "gVim 9.1 (Ubuntu package)",
+  "difference_from_recorded_test": "The recorded test used Vim 9.1 without a window.",
+  "ci": {
+    "workflow": ".github/workflows/capture-screenshots.yml",
+    "workflow_commit": "b956b5620c6757180a6f5a17e319156f3e453fcf",
+    "workflow_commit_note": "Commit of the temporary branch screenshots-capture, which was deleted after the runs. The script of this sample was published unchanged.",
+    "script": "tools/screenshots/754.sh",
+    "script_sha256": "d9446070073f325e3031d13075033074055e6f0dbcaa1051de0f254e66702c39",
+    "run_url": "https://github.com/amrierscuo/github-linguist-hello-world-corpus/actions/runs/51672094366",
+    "job_url": "https://github.com/amrierscuo/github-linguist-hello-world-corpus/actions/runs/51672094366/job/159726784664"
+  },
+  "sample_sha256": {
+    "hello.vim": "7adcf1a74d5b18197210a19039cafbe3f9af7472990ab32fac1c765f81a321a4",
+    "variants/vimrc-7b703895/hello.vimrc": "7adcf1a74d5b18197210a19039cafbe3f9af7472990ab32fac1c765f81a321a4"
+  },
+  "versions": [
+    "VIM - Vi IMproved 9.1 (2024 Jan 02, compiled Dec 16 2026 01:39:52)",
+    "Included patches: 1-16, 647, 678, 697",
+    "vim-gtk3 2:9.1.0016-1ubuntu7.22",
+    "sample sha256 7adcf1a74d5b18197210a19039cafbe3f9af7472990ab32fac1c765f81a321a4",
+    "downloads: Ubuntu 24.04 packages, verified by apt signatures"
+  ],
+  "screenshot": {
+    "file": "screenshot_20261224.png",
+    "sha256": "87056e7ff2aba0ff8171d9609a21c29adcafd85e14285fdc76012e2425416738",
+    "width": 484,
+    "height": 318,
+    "content": "Complete window of gVim 9.1 with its toolbar and scroll bars hidden, its line numbers on and its text size set to 15. The script is above, and the greeting is in the last line.",
+    "part_of_a_window_or_page": false
+  },
+  "credit_and_license": "Vim, by Bram Moolenaar and the Vim contributors, Vim License.",
+  "links": {
+    "Vim": "https://www.vim.org/"
+  }
+}

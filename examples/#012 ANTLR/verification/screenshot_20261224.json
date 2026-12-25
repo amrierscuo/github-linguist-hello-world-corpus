@@ -1,0 +1,43 @@
+{
+  "schema_version": 1,
+  "ordinal": 12,
+  "language": "ANTLR",
+  "timestamp_utc": "2026-12-24T21:43:17Z",
+  "platform": "GitHub-hosted runner ubuntu-24.04 (image 20261129.29.1), Ubuntu 24.04.5 LTS x86_64",
+  "scope": "Picture of the unchanged main sample. The recorded verification stays as it is.",
+  "toolchain": "ANTLR 4.13.2 (complete JAR) with its TestRig tool, and Java 21",
+  "difference_from_recorded_test": "The recorded test ran on Windows.",
+  "ci": {
+    "workflow": ".github/workflows/capture-screenshots.yml",
+    "workflow_commit": "b956b5620c6757180a6f5a17e319156f3e453fcf",
+    "workflow_commit_note": "Commit of the temporary branch screenshots-capture, which was deleted after the runs. The script of this sample was published unchanged.",
+    "script": "tools/screenshots/012.sh",
+    "script_sha256": "947f557a0e0d4bf326b3d8b9eec5fe94f6f55f6b40e47ceba58280e6d04fe7dc",
+    "run_url": "https://github.com/amrierscuo/github-linguist-hello-world-corpus/actions/runs/51672094366",
+    "job_url": "https://github.com/amrierscuo/github-linguist-hello-world-corpus/actions/runs/51672094366/job/159726784039"
+  },
+  "sample_sha256": {
+    "Hello.g4": "6db50ee76cef00dbefcce0f0ed9735a15f24763e3844508b83687a0447946372",
+    "hello.txt": "c98c24b677eff44860afea6f493bbaec5bb1c4cbb209c6fc2bbb47f66ff2ad31"
+  },
+  "versions": [
+    "tool: ANTLR Parser Generator  Version 4.13.2",
+    "openjdk version \"21.0.13.1\" 2026-11-17 LTS",
+    "Ghostscript 10.02.1",
+    "6db50ee76cef00dbefcce0f0ed9735a15f24763e3844508b83687a0447946372  Hello.g4",
+    "c98c24b677eff44860afea6f493bbaec5bb1c4cbb209c6fc2bbb47f66ff2ad31  hello.txt",
+    "eae2dfa119a64327444672aff63e9ec35a20180dc5b8090b7a6ab85125df4d76  antlr.jar"
+  ],
+  "screenshot": {
+    "file": "screenshot_20261224.png",
+    "sha256": "29e420250d1b151a60ead9402ca990dca043cb7a0a53f0eeaa05c94d401154d3",
+    "width": 944,
+    "height": 401,
+    "content": "Complete parse tree of the greeting, drawn by the TestRig tool of ANTLR 4.13.2.",
+    "part_of_a_window_or_page": false
+  },
+  "credit_and_license": "ANTLR, © 2012-2022 The ANTLR Project, BSD 3-Clause License. The full notice is kept with the image.",
+  "links": {
+    "ANTLR": "https://www.antlr.org/"
+  }
+}

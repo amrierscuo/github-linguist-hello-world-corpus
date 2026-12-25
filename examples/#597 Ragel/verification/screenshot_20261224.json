@@ -1,0 +1,43 @@
+{
+  "schema_version": 1,
+  "ordinal": 597,
+  "language": "Ragel",
+  "timestamp_utc": "2026-12-24T21:45:49Z",
+  "platform": "GitHub-hosted runner ubuntu-24.04 (image 20261129.29.1), Ubuntu 24.04.5 LTS x86_64",
+  "scope": "Picture of the unchanged main sample. The recorded verification stays as it is.",
+  "toolchain": "Ragel 6.10, and Graphviz (Ubuntu packages)",
+  "difference_from_recorded_test": null,
+  "ci": {
+    "workflow": ".github/workflows/capture-screenshots.yml",
+    "workflow_commit": "b956b5620c6757180a6f5a17e319156f3e453fcf",
+    "workflow_commit_note": "Commit of the temporary branch screenshots-capture, which was deleted after the runs. The script of this sample was published unchanged.",
+    "script": "tools/screenshots/597.sh",
+    "script_sha256": "c576fad3c35b229b89c54c972d0c9e83bbb30cf5227f41a18e45396f98696b79",
+    "run_url": "https://github.com/amrierscuo/github-linguist-hello-world-corpus/actions/runs/51672094366",
+    "job_url": "https://github.com/amrierscuo/github-linguist-hello-world-corpus/actions/runs/51672094366/job/159726784739"
+  },
+  "sample_sha256": {
+    "hello.rl": "526bbf70a5cdd9bae13b15daababa1cc1ccafb11a62913c979e3162caae916a9"
+  },
+  "versions": [
+    "Ragel State Machine Compiler version 6.10 March 2017",
+    "dot - graphviz version 2.43.0 (0)",
+    "graphviz 2.42.2-9ubuntu0.1",
+    "ragel 6.10-4",
+    "526bbf70a5cdd9bae13b15daababa1cc1ccafb11a62913c979e3162caae916a9  hello.rl",
+    "c2785de5f4eea64944766aae84f03daa8b4c23f63377212b2c7deea1328ddc50  hello.dot"
+  ],
+  "screenshot": {
+    "file": "screenshot_20261224.png",
+    "sha256": "33134fb11cf9bad82f4e021fc026bbb970659e13ff193002ca34e4fe4553fd5b",
+    "width": 953,
+    "height": 595,
+    "content": "Complete state machine of the sample, written by Ragel 6.10 and drawn with Graphviz. SP is the space. The states are one long line, folded here into three rows.",
+    "part_of_a_window_or_page": false
+  },
+  "credit_and_license": "The image contains only a diagram of this project's machine. Ragel is by Adrian Thurston, GNU GPL 2.0 or later.",
+  "links": {
+    "Ragel": "https://www.colm.net/open-source/ragel/",
+    "Graphviz": "https://graphviz.org/"
+  }
+}

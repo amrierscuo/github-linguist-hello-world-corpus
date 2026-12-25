@@ -1,0 +1,43 @@
+{
+  "schema_version": 1,
+  "ordinal": 50,
+  "language": "B (Formal Method)",
+  "timestamp_utc": "2026-12-24T21:43:05Z",
+  "platform": "GitHub-hosted runner ubuntu-24.04 (image 20261129.29.1), Ubuntu 24.04.5 LTS x86_64",
+  "scope": "Picture of the unchanged main sample. The recorded verification stays as it is.",
+  "toolchain": "ProB 1.16.1, and Graphviz (Ubuntu package 2.42.2)",
+  "difference_from_recorded_test": "In the recorded test ProB also ran this operation.",
+  "ci": {
+    "workflow": ".github/workflows/capture-screenshots.yml",
+    "workflow_commit": "b956b5620c6757180a6f5a17e319156f3e453fcf",
+    "workflow_commit_note": "Commit of the temporary branch screenshots-capture, which was deleted after the runs. The script of this sample was published unchanged.",
+    "script": "tools/screenshots/050.sh",
+    "script_sha256": "cb0c07816cbca758967b63b2a438dafd3f854cf604e19d2b1665427e1009c04c",
+    "run_url": "https://github.com/amrierscuo/github-linguist-hello-world-corpus/actions/runs/51672094366",
+    "job_url": "https://github.com/amrierscuo/github-linguist-hello-world-corpus/actions/runs/51672094366/job/159726784020"
+  },
+  "sample_sha256": {
+    "HelloWorld.mch": "f9aa11cace15f38f16823c2b5d97ce131a6f6ccfaf2f7905090fb075aa24f443"
+  },
+  "versions": [
+    "ProB Command Line Interface",
+    "  COMPILE TIME FLAGS: [prob_release]",
+    "graphviz package 2.42.2-9ubuntu0.1",
+    "graph: probcli -dot state_space",
+    "sample HelloWorld.mch sha256 f9aa11cace15f38f16823c2b5d97ce131a6f6ccfaf2f7905090fb075aa24f443",
+    "ProB.linux64.tar.gz sha256 e9f0c74a6bbf177c9146d01869afa1c4276f5fc8d3b670f31b0230f035753bef"
+  ],
+  "screenshot": {
+    "file": "screenshot_20261224.png",
+    "sha256": "c8f590d11f0dc1a0546ae82f3607ce511e02facf2bb7bacccdd2b782f9881120",
+    "width": 627,
+    "height": 1026,
+    "content": "State graph of the machine, computed by ProB 1.16.1 and drawn with Graphviz. The greeting is the value of a constant. The operation hello returns it and leaves the state unchanged. ProB drew no arrow for it.",
+    "part_of_a_window_or_page": false
+  },
+  "credit_and_license": "The image contains only a graph of this project's machine. ProB is distributed under the Eclipse Public License 1.0.",
+  "links": {
+    "ProB": "https://prob.hhu.de/",
+    "Graphviz": "https://graphviz.org/"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "ordinal": 506,
+  "language": "OpenSCAD",
+  "timestamp_utc": "2026-12-24T21:44:26Z",
+  "platform": "GitHub-hosted runner ubuntu-24.04 (image 20261129.29.1), Ubuntu 24.04.5 LTS x86_64",
+  "scope": "Picture of the unchanged main sample. The recorded verification stays as it is.",
+  "toolchain": "OpenSCAD 2021.01 (Ubuntu package)",
+  "difference_from_recorded_test": null,
+  "ci": {
+    "workflow": ".github/workflows/capture-screenshots.yml",
+    "workflow_commit": "b956b5620c6757180a6f5a17e319156f3e453fcf",
+    "workflow_commit_note": "Commit of the temporary branch screenshots-capture, which was deleted after the runs. The script of this sample was published unchanged.",
+    "script": "tools/screenshots/506.sh",
+    "script_sha256": "1272c762ec8be4b2a3b501bcb4e94f12e97f5d922acad70db3c4666d83e566f2",
+    "run_url": "https://github.com/amrierscuo/github-linguist-hello-world-corpus/actions/runs/51672094366",
+    "job_url": "https://github.com/amrierscuo/github-linguist-hello-world-corpus/actions/runs/51672094366/job/159726784381"
+  },
+  "sample_sha256": {
+    "hello.scad": "47726432d583c31d217340334d3ee68036565cceee001dc9480710d202f17604"
+  },
+  "versions": [
+    "OpenSCAD version 2021.01",
+    "openscad package 2021.01-6build4",
+    "sample hello.scad sha256 47726432d583c31d217340334d3ee68036565cceee001dc9480710d202f17604",
+    "openscad deb sha256 25341fb76f9c1f01619d1770cef18002d1502d6c9db11912ec6eaaf258b04a22"
+  ],
+  "screenshot": {
+    "file": "screenshot_20261224.png",
+    "sha256": "96c2f0d6bfdd01ab4eea72c897c1931374c91d6417d3041c85a74cd65c2d1cf4",
+    "width": 692,
+    "height": 298,
+    "content": "Complete image of the model, drawn by OpenSCAD 2021.01 with its Nature colors. The empty background was cut down to a small margin.",
+    "part_of_a_window_or_page": false
+  },
+  "credit_and_license": "The image contains only this project's model. OpenSCAD is distributed under the GNU GPL 2.0 or later.",
+  "links": {
+    "OpenSCAD": "https://openscad.org/"
+  }
+}

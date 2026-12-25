@@ -42,6 +42,8 @@ The counts did not change. Thirty-two verified samples ran again with the origin
 
 Fourteen evidence images were taken out of the example pages, because the published rules of the programs' makers do not clearly allow them: two of World of Warcraft Addon Data and one each for Apex, Game Maker Language, Inno Setup, Kit, LTspice Symbol, Max, NSIS, RPGLE, SAS, ShaderLab, Unity3D Asset and Wolfram Language. The evidence files keep the results as text and the hash of each image. The ActionScript, Component Pascal and Talon images now show only the part with the output. The [Glyph notes](../docs/evidence/glyph-pointwise/README.md) describe the failed start in words, because Cadence's terms also ask for permission first.
 
+The [Linguist Dex](https://amrierscuo.github.io/github-linguist-hello-world-corpus/#screenshots) has a Screenshots view with 66 images of samples that show something in a window, a page or an image of their own. Fifty-four of them are new: the unchanged samples ran on GitHub-hosted Linux runners in the program of their language or format, and the [scripts](../tools/screenshots/) are published. The image for VBScript shows a message box of `wscript.exe` on Windows 11. These runs do not replace the recorded verifications.
+
 ## Reference runs and earlier checkpoints
 
 NetLinx behavior still needs a controller. See the [Jai reference run](VERIFICATION_20261215_JAI.md), the [Stata reference run](VERIFICATION_20261215_STATA_OPENSTAT.md), the [Clarion reference run](VERIFICATION_20261215_CLARION.md), the [NetLinx check](VERIFICATION_20261213_NETLINX.md), and the [546-example checkpoint](VERIFICATION_20261105_TARGET546.md).

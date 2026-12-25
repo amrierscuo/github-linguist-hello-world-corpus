@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "ordinal": 622,
+  "language": "Rocq Prover",
+  "timestamp_utc": "2026-12-24T22:09:30Z",
+  "platform": "GitHub-hosted runner ubuntu-24.04 (image 20261129.29.1), Ubuntu 24.04.5 LTS x86_64",
+  "scope": "Picture of the unchanged main sample. The recorded verification stays as it is.",
+  "toolchain": "CoqIDE 8.18.0 (Ubuntu package)",
+  "difference_from_recorded_test": "The recorded test ran the same version without a window.",
+  "ci": {
+    "workflow": ".github/workflows/capture-screenshots.yml",
+    "workflow_commit": "5bbe0ae885faad0faa65b1cef79f4e11db1cf15b",
+    "workflow_commit_note": "Commit of the temporary branch screenshots-capture, which was deleted after the runs. The script of this sample was published unchanged.",
+    "script": "tools/screenshots/622.sh",
+    "script_sha256": "1f57515d26d3f96ac36bba2f3e6e319e1dbf1ea774925662f3748bb79b2c5328",
+    "run_url": "https://github.com/amrierscuo/github-linguist-hello-world-corpus/actions/runs/51675652913",
+    "job_url": "https://github.com/amrierscuo/github-linguist-hello-world-corpus/actions/runs/51675652913/job/159738507777"
+  },
+  "sample_sha256": {
+    "hello.v": "3b56eca36dbfc72e9f9c74b0bae81f945603533e101a5f9e2a606e2c92d715d1",
+    "variants/coq-98f35b68/hello.coq": "3b56eca36dbfc72e9f9c74b0bae81f945603533e101a5f9e2a606e2c92d715d1"
+  },
+  "versions": [
+    "The Coq Proof Assistant, version 8.18.0",
+    "compiled with OCaml 4.14.1",
+    "coq 8.18.0+dfsg-1build2",
+    "coqide 8.18.0+dfsg-1build2",
+    "3b56eca36dbfc72e9f9c74b0bae81f945603533e101a5f9e2a606e2c92d715d1  hello.v",
+    "6d081d10665bbe95fb709a02db6eebcc244eadb385ab8ff6dc8df7169d3db788  /var/cache/apt/archives/coqide_8.18.0+dfsg-1build2_amd64.deb"
+  ],
+  "screenshot": {
+    "file": "screenshot_20261224.png",
+    "sha256": "17174b6a2cbace73b5812c9cf41a502c7ccfd10e5867e346d8e6964b0c3939ad",
+    "width": 1140,
+    "height": 400,
+    "content": "Complete window of CoqIDE 8.18.0 with its toolbar hidden and its text size set to 12. Coq is now called Rocq Prover. The value of the greeting is in the Messages panel.",
+    "part_of_a_window_or_page": false
+  },
+  "credit_and_license": "CoqIDE, © INRIA, CNRS and contributors, GNU LGPL 2.1. The image is under the same license. Tab icon and widget theme: GTK and Adwaita by the GNOME Project (www.gnome.org), GNU LGPL 3.0 or CC BY-SA 3.0.",
+  "links": {
+    "Source of Coq 8.18.0": "https://github.com/rocq-prover/rocq/tree/V8.18.0",
+    "GNOME Project": "https://www.gnome.org/",
+    "CC BY-SA 3.0": "https://creativecommons.org/licenses/by-sa/3.0/"
+  }
+}

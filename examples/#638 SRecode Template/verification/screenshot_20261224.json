@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "ordinal": 638,
+  "language": "SRecode Template",
+  "timestamp_utc": "2026-12-24T21:43:39Z",
+  "platform": "GitHub-hosted runner ubuntu-24.04 (image 20261129.29.1), Ubuntu 24.04.5 LTS x86_64",
+  "scope": "Picture of the unchanged main sample. The recorded verification stays as it is.",
+  "toolchain": "GNU Emacs 29.3 (Ubuntu package) with its built-in SRecode",
+  "difference_from_recorded_test": "The recorded test ran the same version without a window.",
+  "ci": {
+    "workflow": ".github/workflows/capture-screenshots.yml",
+    "workflow_commit": "b956b5620c6757180a6f5a17e319156f3e453fcf",
+    "workflow_commit_note": "Commit of the temporary branch screenshots-capture, which was deleted after the runs. The script of this sample was published unchanged.",
+    "script": "tools/screenshots/638.sh",
+    "script_sha256": "cd517806b50b23265c4d22dfe181c00940f82c7890b3d5f8455bf83474856571",
+    "run_url": "https://github.com/amrierscuo/github-linguist-hello-world-corpus/actions/runs/51672094366",
+    "job_url": "https://github.com/amrierscuo/github-linguist-hello-world-corpus/actions/runs/51672094366/job/159726784530"
+  },
+  "sample_sha256": {
+    "hello.srt": "8246a3726cf88d6007feac5f80fea5066877173ecf87528d71db5be938691773"
+  },
+  "versions": [
+    "GNU Emacs 29.3",
+    "emacs-gtk 1:29.3+1-1ubuntu2",
+    "sample sha256 8246a3726cf88d6007feac5f80fea5066877173ecf87528d71db5be938691773",
+    "downloads: Ubuntu 24.04 packages, verified by apt signatures"
+  ],
+  "screenshot": {
+    "file": "screenshot_20261224.png",
+    "sha256": "b328afc2508e263c6180a7d2915bc5e5ed3e80e71d68cc21858e77b55413879b",
+    "width": 478,
+    "height": 416,
+    "content": "Complete window of GNU Emacs 29.3 with its toolbar and scroll bars hidden. The template is above, and the text that SRecode made from it is below.",
+    "part_of_a_window_or_page": false
+  },
+  "credit_and_license": "GNU Emacs, © Free Software Foundation, Inc., GNU GPL 3.0 or later. The image is under the same license.",
+  "links": {
+    "Source of GNU Emacs 29.3": "https://github.com/emacs-mirror/emacs/tree/emacs-29.3"
+  }
+}

@@ -42,6 +42,16 @@ Log: [alloy.json](verification/alloy.json), with commands, API output,
 version and SHA-256 of artifacts. `path_normalization` documents the normalized
 paths; the sources and results of the solver remain unchanged.
 
+## Screenshot
+
+![Screenshot of the Alloy sample](verification/screenshot_20261224.png)
+
+Complete window of the Alloy Analyzer 6.2.0 visualizer. It shows the instance that the analyzer found for the sample. A small host program solved the first command of the sample and opened this window, with its text size set to 24. The recorded test ran the same version on Windows, without a window.
+
+Alloy Analyzer, © 2006-2009 Felix Chang and later contributors, MIT License. The full notice is kept with the image. The image is excluded from the project's MIT License. [Alloy notice](../../site/screenshots/Alloy-MIT.txt), [Alloy](https://alloytools.org/).
+
+Taken on December 24, 2026 on a GitHub-hosted Ubuntu 24.04 runner: [script](../../tools/screenshots/026.sh), [GitHub Actions job](https://github.com/amrierscuo/github-linguist-hello-world-corpus/actions/runs/51675652913/job/159738507470), [record with versions and SHA-256](verification/screenshot_20261224.json).
+
 ## Official sources
 
 - [Alloy documentation and API](https://alloytools.org/documentation.html).

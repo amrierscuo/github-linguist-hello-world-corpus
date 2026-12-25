@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "ordinal": 314,
+  "language": "Inno Setup",
+  "timestamp_utc": "2026-12-24T22:08:52Z",
+  "platform": "GitHub-hosted runner ubuntu-24.04 (image 20261129.29.1), Ubuntu 24.04.5 LTS x86_64",
+  "scope": "Picture of the unchanged main sample. The recorded verification stays as it is.",
+  "toolchain": "Inno Setup 6.7.4, and Wine 9.0 (Ubuntu package)",
+  "difference_from_recorded_test": "The recorded test ran the setup program on Windows 11.",
+  "ci": {
+    "workflow": ".github/workflows/capture-screenshots.yml",
+    "workflow_commit": "5bbe0ae885faad0faa65b1cef79f4e11db1cf15b",
+    "workflow_commit_note": "Commit of the temporary branch screenshots-capture, which was deleted after the runs. The script of this sample was published unchanged.",
+    "script": "tools/screenshots/314.sh",
+    "script_sha256": "d7db8188d3a685be7453daa02694a03bdc8395cb9829477e999f1fc894fa4ba0",
+    "run_url": "https://github.com/amrierscuo/github-linguist-hello-world-corpus/actions/runs/51675652913",
+    "job_url": "https://github.com/amrierscuo/github-linguist-hello-world-corpus/actions/runs/51675652913/job/159738507334"
+  },
+  "sample_sha256": {
+    "hello.iss": "a5904edbfd0a07f73631a3442496f606ac7e0b0cb08bb1a66541cb91de4ee853"
+  },
+  "versions": [
+    "Compiler engine version: Inno Setup 6.7.4",
+    "wine-9.0 (Ubuntu 9.0~repack-4build3)",
+    "fonts-wine:all 9.0~repack-4build3",
+    "wine:all 9.0~repack-4build3",
+    "wine32:i386 9.0~repack-4build3",
+    "sample a5904edbfd0a07f73631a3442496f606ac7e0b0cb08bb1a66541cb91de4ee853  hello.iss",
+    "download a549929319f9120716677c685535ca4671e4b937b5fdc87e2585f32d8eb30e8c  innosetup-6.7.4.exe",
+    "setup 9934f121b946d39dea6036eff85009e226a9d20f38937211060a003420ce7a2d  hello-world-setup.exe"
+  ],
+  "screenshot": {
+    "file": "screenshot_20261224.png",
+    "sha256": "a9f365e3c108c2103a97796d42399ae9df1a1d3d3feb650985a6922f6daa3295",
+    "width": 274,
+    "height": 199,
+    "content": "Complete message box of the setup program that Inno Setup 6.7.4 made from the sample. Wine 9.0 ran it on Linux and drew the window, at double size, so this is not a Windows window.",
+    "part_of_a_window_or_page": false
+  },
+  "credit_and_license": "Wine, © the Wine project authors, GNU LGPL 2.1 or later. The image is under the same license. Inno Setup is by Jordan Russell and Martijn Laan.",
+  "links": {
+    "Inno Setup": "https://jrsoftware.org/isinfo.php",
+    "Source of Wine 9.0": "https://gitlab.winehq.org/wine/wine/-/tree/wine-9.0"
+  }
+}

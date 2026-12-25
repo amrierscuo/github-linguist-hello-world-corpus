@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "ordinal": 487,
+  "language": "OMNeT++ NED",
+  "timestamp_utc": "2026-12-24T21:43:01Z",
+  "platform": "GitHub-hosted runner ubuntu-24.04 (image 20261129.29.1), Ubuntu 24.04.5 LTS x86_64",
+  "scope": "Picture of the unchanged main sample. The recorded verification stays as it is.",
+  "toolchain": "OMNeT++ 6.5.0 with its Qtenv window (container of the OMNeT++ project)",
+  "difference_from_recorded_test": "The recorded test ran the same version without a window.",
+  "ci": {
+    "workflow": ".github/workflows/capture-screenshots.yml",
+    "workflow_commit": "b956b5620c6757180a6f5a17e319156f3e453fcf",
+    "workflow_commit_note": "Commit of the temporary branch screenshots-capture, which was deleted after the runs. The script of this sample was published unchanged.",
+    "script": "tools/screenshots/487.sh",
+    "script_sha256": "5ffabafffe5f7298c722c4e7f2e0a0279c808b703a02107589f8f4b27063dd13",
+    "run_url": "https://github.com/amrierscuo/github-linguist-hello-world-corpus/actions/runs/51672094366",
+    "job_url": "https://github.com/amrierscuo/github-linguist-hello-world-corpus/actions/runs/51672094366/job/159726784322"
+  },
+  "sample_sha256": {
+    "Greeting.msg": "2b71b534bfbc903323c39a0dbfac033ab00b644e60b10fd6b7f8d8a350750d30",
+    "Hello.ned": "5c978c26a87e490c7f4733b9eae5f5a028accb44d24fe5c6cd4437328ac1172f",
+    "HelloWorld.cc": "53e5de42ba5ec40bfe2f3d212025a6a567aa7d4611f8314953900534b8240f9e",
+    "omnetpp.ini": "3bc84341a2eca907b25a53cca02ec7f0de28bbf31de0ae865a886780ba123507"
+  },
+  "versions": [
+    "OMNeT++ 6.5.0 Qtenv, image ghcr.io/omnetpp/omnetpp-gui@sha256:df0b0964d0d87403d68299596f7c4d4ff91c87d18c3f0f205c1e7ef02d099845",
+    "2b71b534bfbc903323c39a0dbfac033ab00b644e60b10fd6b7f8d8a350750d30  Greeting.msg",
+    "5c978c26a87e490c7f4733b9eae5f5a028accb44d24fe5c6cd4437328ac1172f  Hello.ned",
+    "53e5de42ba5ec40bfe2f3d212025a6a567aa7d4611f8314953900534b8240f9e  HelloWorld.cc",
+    "3bc84341a2eca907b25a53cca02ec7f0de28bbf31de0ae865a886780ba123507  omnetpp.ini"
+  ],
+  "screenshot": {
+    "file": "screenshot_20261224.png",
+    "sha256": "bb1a43bd303146dfa94cce4effd70bb10aee0441b5a2cb29b9066953065519aa",
+    "width": 860,
+    "height": 560,
+    "content": "Complete Qtenv window of OMNeT++ 6.5.0, with its timeline hidden. The network of the sample is at the top, and the greeting is in the log below it.",
+    "part_of_a_window_or_page": false
+  },
+  "credit_and_license": "OMNeT++, © 1992-2017 Andras Varga and © 2006-2017 OpenSim Ltd., Academic Public License 1.1. The image is under the same license: it is free of charge, for noncommercial use only and without any warranty. Some toolbar icons: Material Icons by Google, Apache License 2.0.",
+  "links": {
+    "Source of OMNeT++ 6.5.0": "https://github.com/omnetpp/omnetpp/tree/omnetpp-6.5.0"
+  }
+}

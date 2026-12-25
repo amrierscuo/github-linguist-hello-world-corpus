@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "ordinal": 569,
+  "language": "Pyret",
+  "timestamp_utc": "2026-12-24T21:44:05Z",
+  "platform": "GitHub-hosted runner ubuntu-24.04 (image 20261129.29.1), Ubuntu 24.04.5 LTS x86_64",
+  "scope": "Picture of the unchanged main sample. The recorded verification stays as it is.",
+  "toolchain": "pyret-embed 0.1.11, a package with the editor of code.pyret.org, and Google Chrome 158",
+  "difference_from_recorded_test": "The recorded test used the Pyret command line 0.1.29.",
+  "ci": {
+    "workflow": ".github/workflows/capture-screenshots.yml",
+    "workflow_commit": "b956b5620c6757180a6f5a17e319156f3e453fcf",
+    "workflow_commit_note": "Commit of the temporary branch screenshots-capture, which was deleted after the runs. The script of this sample was published unchanged.",
+    "script": "tools/screenshots/569.sh",
+    "script_sha256": "55f54bcb0ecc493261820965b0955e07aeadf2b098f2c2aa7d2776792ba341f2",
+    "run_url": "https://github.com/amrierscuo/github-linguist-hello-world-corpus/actions/runs/51672094366",
+    "job_url": "https://github.com/amrierscuo/github-linguist-hello-world-corpus/actions/runs/51672094366/job/159726784370"
+  },
+  "sample_sha256": {
+    "hello.arr": "3c451ba317fcb19be6b42d72099d7042975ddd9129ee1bcd7958ee9ddb56d882"
+  },
+  "versions": [
+    "pyret-embed 0.1.11",
+    "Google Chrome 158.0.8127.88",
+    "sample sha256: 3c451ba317fcb19be6b42d72099d7042975ddd9129ee1bcd7958ee9ddb56d882",
+    "download https://registry.npmjs.org/pyret-embed/-/pyret-embed-0.1.11.tgz sha256: d8ace455963fc428e3fb991d09f9a1a79b7c6a178b3de4421d33b12c0df0ac38"
+  ],
+  "screenshot": {
+    "file": "screenshot_20261224.png",
+    "sha256": "f2bb52ce703c868206739a42f89d78125a6b67102fd06f154acd654fbec2666a",
+    "width": 1360,
+    "height": 920,
+    "content": "Pyret editor from the package pyret-embed 0.1.11, shown in Google Chrome after it ran the sample. Its footer was hidden. The output is at the right: the printed text and, below it, the value of the expression.",
+    "part_of_a_window_or_page": false
+  },
+  "credit_and_license": "Pyret, © 2014 Joe Gibbs Politz and others, Apache License 2.0. The notice is kept with the image. Icons: Font Awesome 4.6.3 by Dave Gandy, SIL Open Font License 1.1.",
+  "links": {
+    "Pyret": "https://pyret.org/",
+    "Font Awesome 4 licenses": "https://fontawesome.com/v4/license/"
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "ordinal": 552,
+  "language": "Praat",
+  "timestamp_utc": "2026-12-24T21:44:19Z",
+  "platform": "GitHub-hosted runner ubuntu-24.04 (image 20261129.29.1), Ubuntu 24.04.5 LTS x86_64",
+  "scope": "Picture of the unchanged main sample. The recorded verification stays as it is.",
+  "toolchain": "Praat 7.0.02 for Linux",
+  "difference_from_recorded_test": "The recorded test ran the same version on Windows.",
+  "ci": {
+    "workflow": ".github/workflows/capture-screenshots.yml",
+    "workflow_commit": "b956b5620c6757180a6f5a17e319156f3e453fcf",
+    "workflow_commit_note": "Commit of the temporary branch screenshots-capture, which was deleted after the runs. The script of this sample was published unchanged.",
+    "script": "tools/screenshots/552.sh",
+    "script_sha256": "7b047f52b60d6982e32941fbc1eef5dbab69971103a219e12af9bbe5df1ddd52",
+    "run_url": "https://github.com/amrierscuo/github-linguist-hello-world-corpus/actions/runs/51672094366",
+    "job_url": "https://github.com/amrierscuo/github-linguist-hello-world-corpus/actions/runs/51672094366/job/159726784371"
+  },
+  "sample_sha256": {
+    "hello.praat": "49db089d85cd27ede853184cccb2c26e5defc70e6ff366005aab844e8dbaaa06"
+  },
+  "versions": [
+    "Praat 7.0.02 (August 26 2026)",
+    "49db089d85cd27ede853184cccb2c26e5defc70e6ff366005aab844e8dbaaa06  hello.praat",
+    "371c309e18198026af8b82fe2a0e92827645e43682e2fa54d849d2c19de79b1e  praat.tar.gz"
+  ],
+  "screenshot": {
+    "file": "screenshot_20261224.png",
+    "sha256": "2af9a93e0135e12281be9cbf561e1c72f4a93da02f984a461f6d940c62a637c9",
+    "width": 540,
+    "height": 350,
+    "content": "Complete Info window of Praat 7.0.02 after it ran the sample, with the text of its menus enlarged.",
+    "part_of_a_window_or_page": false
+  },
+  "credit_and_license": "Praat, © 1992-2026 Paul Boersma, David Weenink and Anastasia Shchupak, GNU GPL 3.0 or later. The image is under the same license.",
+  "links": {
+    "Source of Praat 7.0.02": "https://github.com/praat/praat.github.io/tree/v7.0.02"
+  }
+}

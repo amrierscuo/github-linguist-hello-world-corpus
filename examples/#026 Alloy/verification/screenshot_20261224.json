@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "ordinal": 26,
+  "language": "Alloy",
+  "timestamp_utc": "2026-12-24T22:08:53Z",
+  "platform": "GitHub-hosted runner ubuntu-24.04 (image 20261129.29.1), Ubuntu 24.04.5 LTS x86_64",
+  "scope": "Picture of the unchanged main sample. The recorded verification stays as it is.",
+  "toolchain": "Alloy Analyzer 6.2.0 with SAT4J",
+  "difference_from_recorded_test": "The recorded test ran the same version on Windows, without a window.",
+  "ci": {
+    "workflow": ".github/workflows/capture-screenshots.yml",
+    "workflow_commit": "5bbe0ae885faad0faa65b1cef79f4e11db1cf15b",
+    "workflow_commit_note": "Commit of the temporary branch screenshots-capture, which was deleted after the runs. The script of this sample was published unchanged.",
+    "script": "tools/screenshots/026.sh",
+    "script_sha256": "04a211f461cc3b039aa53019efa07408bd5c57f5762197ce6de6d04b550281be",
+    "run_url": "https://github.com/amrierscuo/github-linguist-hello-world-corpus/actions/runs/51675652913",
+    "job_url": "https://github.com/amrierscuo/github-linguist-hello-world-corpus/actions/runs/51675652913/job/159738507470"
+  },
+  "sample_sha256": {
+    "hello.als": "20c83474e5a4f40d263462449aa71abc8b3b84f0a026114cb1dac3aa3a40233e"
+  },
+  "versions": [
+    "Alloy 6.2.0",
+    "20c83474e5a4f40d263462449aa71abc8b3b84f0a026114cb1dac3aa3a40233e  hello.als",
+    "6037cbeee0e8423c1c468447ed10f5fcf2f2743a2ffc39cb1c81f2905c0fdb9d  alloy-6.2.0.jar"
+  ],
+  "screenshot": {
+    "file": "screenshot_20261224.png",
+    "sha256": "f9c66cd312c3caba3c835479287f807b09e398fdca0674d7aabbb843cd0b081c",
+    "width": 640,
+    "height": 440,
+    "content": "Complete window of the Alloy Analyzer 6.2.0 visualizer. It shows the instance that the analyzer found for the sample. A small host program solved the first command of the sample and opened this window, with its text size set to 24.",
+    "part_of_a_window_or_page": false
+  },
+  "credit_and_license": "Alloy Analyzer, © 2006-2009 Felix Chang and later contributors, MIT License. The full notice is kept with the image.",
+  "links": {
+    "Alloy": "https://alloytools.org/"
+  }
+}

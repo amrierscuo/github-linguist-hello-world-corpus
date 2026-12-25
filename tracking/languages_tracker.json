@@ -638,7 +638,9 @@
           "examples/#012 ANTLR/Hello.g4",
           "examples/#012 ANTLR/hello.txt",
           "examples/#012 ANTLR/README.md",
-          "examples/#012 ANTLR/verification.log"
+          "examples/#012 ANTLR/verification.log",
+          "examples/#012 ANTLR/verification/screenshot_20261224.json",
+          "examples/#012 ANTLR/verification/screenshot_20261224.png"
         ],
         "build_command": "java -jar $AntlrJar -Werror -o .build Hello.g4\njavac -encoding UTF-8 -cp $AntlrJar -d .build .build/HelloLexer.java .build/HelloParser.java .build/HelloListener.java .build/HelloBaseListener.java CheckHello.java",
         "run_or_check_command": "java -cp \".build;$AntlrJar\" CheckHello hello.txt",
@@ -1477,7 +1479,9 @@
           "examples/#026 Alloy/AlloyCheck.java",
           "examples/#026 Alloy/hello.als",
           "examples/#026 Alloy/README.md",
-          "examples/#026 Alloy/verification/alloy.json"
+          "examples/#026 Alloy/verification/alloy.json",
+          "examples/#026 Alloy/verification/screenshot_20261224.json",
+          "examples/#026 Alloy/verification/screenshot_20261224.png"
         ],
         "build_command": null,
         "run_or_check_command": "java -jar .tools/alloy-6.2.0.jar commands hello.als; java -Dorg.slf4j.simpleLogger.defaultLogLevel=error --class-path .tools/alloy-6.2.0.jar AlloyCheck.java hello.als",
@@ -2865,7 +2869,9 @@
           "examples/#050 B (Formal Method)/HelloWorld.mch",
           "examples/#050 B (Formal Method)/README.md",
           "examples/#050 B (Formal Method)/verification/native.json",
-          "examples/#050 B (Formal Method)/verification/native_20261118_main.json"
+          "examples/#050 B (Formal Method)/verification/native_20261118_main.json",
+          "examples/#050 B (Formal Method)/verification/screenshot_20261224.json",
+          "examples/#050 B (Formal Method)/verification/screenshot_20261224.png"
         ],
         "build_command": null,
         "run_or_check_command": "probcli HelloWorld.mch -init -i; select hello",
@@ -3720,7 +3726,9 @@
         "files": [
           "examples/#066 Bikeshed/README.md",
           "examples/#066 Bikeshed/hello.bs",
-          "examples/#066 Bikeshed/verification/finish_native.json"
+          "examples/#066 Bikeshed/verification/finish_native.json",
+          "examples/#066 Bikeshed/verification/screenshot_20261224.json",
+          "examples/#066 Bikeshed/verification/screenshot_20261224.png"
         ],
         "build_command": "bikeshed spec hello.bs hello.html",
         "run_or_check_command": "bikeshed --die-on=everything spec hello.bs hello.html; check #greeting and the following paragraph in the generated HTML.",
@@ -4060,7 +4068,9 @@
         "files": [
           "examples/#072 Blueprint/README.md",
           "examples/#072 Blueprint/hello.blp",
-          "examples/#072 Blueprint/verification/finish.json"
+          "examples/#072 Blueprint/verification/finish.json",
+          "examples/#072 Blueprint/verification/screenshot_20261224.json",
+          "examples/#072 Blueprint/verification/screenshot_20261224.png"
         ],
         "build_command": "blueprint-compiler compile --output <output>/hello.ui hello.blp",
         "run_or_check_command": "Python/PyGObject: Gtk.init(); b = Gtk.Builder.new_from_file(\"<output>/hello.ui\"); widget = b.get_object(\"greeting\"); assert isinstance(widget, Gtk.Label); assert widget.get_label() == \"Hello, World!\"",
@@ -4540,7 +4550,9 @@
           "examples/#081 Bru/hello.bru",
           "examples/#081 Bru/hello.txt",
           "examples/#081 Bru/package.json",
-          "examples/#081 Bru/verification/result.json"
+          "examples/#081 Bru/verification/result.json",
+          "examples/#081 Bru/verification/screenshot_20261224.json",
+          "examples/#081 Bru/verification/screenshot_20261224.png"
         ],
         "build_command": null,
         "run_or_check_command": "npm install; node check.cjs; python -m http.server 8765 --bind 127.0.0.1; in another terminal: npx bru run hello.bru --noproxy --sandbox=safe",
@@ -5766,7 +5778,9 @@
         "toolchain": "CTANGLE and CWEAVE 4.8 of TeX Live 2023 (Debian package texlive-binaries), with GCC 13.3.0, on a GitHub-hosted Ubuntu 24.04 runner",
         "files": [
           "examples/#101 CWeb/hello.w",
-          "examples/#101 CWeb/verification/native_20261224_official.json"
+          "examples/#101 CWeb/verification/native_20261224_official.json",
+          "examples/#101 CWeb/verification/screenshot_20261224.json",
+          "examples/#101 CWeb/verification/screenshot_20261224.png"
         ],
         "build_command": "ctangle hello.w\ngcc -std=c11 -Wall -Wextra hello.c -o hello",
         "run_or_check_command": "./hello",
@@ -7895,7 +7909,9 @@
         "files": [
           "examples/#136 Cooklang/hello.cook",
           "examples/#136 Cooklang/README.md",
-          "examples/#136 Cooklang/verification/native.json"
+          "examples/#136 Cooklang/verification/native.json",
+          "examples/#136 Cooklang/verification/screenshot_20261224.json",
+          "examples/#136 Cooklang/verification/screenshot_20261224.png"
         ],
         "build_command": null,
         "run_or_check_command": "cook --version; cook recipe hello.cook --format json",
@@ -8832,7 +8848,9 @@
         "toolchain": "D2 0.9.0, official Linux amd64 distribution",
         "files": [
           "examples/#153 D2/README.md",
-          "examples/#153 D2/hello.d2"
+          "examples/#153 D2/hello.d2",
+          "examples/#153 D2/verification/screenshot_20261224.json",
+          "examples/#153 D2/verification/screenshot_20261224.png"
         ],
         "build_command": "d2 hello.d2 hello.svg",
         "run_or_check_command": "Check the label in the generated SVG.",
@@ -11778,7 +11796,9 @@
           "examples/#204 Factor/hello.factor",
           "examples/#204 Factor/README.md",
           "examples/#204 Factor/verification/native.json",
-          "examples/#204 Factor/verification/native_20261105_batch_main.json"
+          "examples/#204 Factor/verification/native_20261105_batch_main.json",
+          "examples/#204 Factor/verification/screenshot_20261224.json",
+          "examples/#204 Factor/verification/screenshot_20261224.png"
         ],
         "build_command": null,
         "run_or_check_command": "factor -no-user-init hello.factor",
@@ -11938,7 +11958,9 @@
           "examples/#207 Faust/hello.dsp",
           "examples/#207 Faust/README.md",
           "examples/#207 Faust/verification/native.json",
-          "examples/#207 Faust/verify.cpp"
+          "examples/#207 Faust/verify.cpp",
+          "examples/#207 Faust/verification/screenshot_20261224.json",
+          "examples/#207 Faust/verification/screenshot_20261224.png"
         ],
         "build_command": "faust -lang cpp -cn GreetingDSP -o build/GreetingDSP.h hello.dsp",
         "run_or_check_command": "faust -lang cpp -cn GreetingDSP -o build/GreetingDSP.h hello.dsp; g++ -std=c++17 -O2 -I build verify.cpp -o build/check; ./build/check",
@@ -12853,7 +12875,9 @@
         "files": [
           "examples/#223 GAML/README.md",
           "examples/#223 GAML/hello.gaml",
-          "examples/#223 GAML/verification/native_20261118_wave736_main.json"
+          "examples/#223 GAML/verification/native_20261118_wave736_main.json",
+          "examples/#223 GAML/verification/screenshot_20261224.json",
+          "examples/#223 GAML/verification/screenshot_20261224.png"
         ],
         "build_command": null,
         "run_or_check_command": "bash gama-headless.sh input.xml outputs",
@@ -14229,7 +14253,9 @@
           "examples/#245 Gherkin/steps.cjs",
           "examples/#245 Gherkin/verification/result.json",
           "examples/#245 Gherkin/variants/ext-story-2e73746f7279/hello.story",
-          "examples/#245 Gherkin/variants/ext-story-2e73746f7279/README.md"
+          "examples/#245 Gherkin/variants/ext-story-2e73746f7279/README.md",
+          "examples/#245 Gherkin/verification/screenshot_20261224.json",
+          "examples/#245 Gherkin/verification/screenshot_20261224.png"
         ],
         "build_command": null,
         "run_or_check_command": "npm install; npx cucumber-js --require steps.cjs hello.feature",
@@ -18036,7 +18062,9 @@
           "examples/#309 ImHex Pattern Language/README.md",
           "examples/#309 ImHex Pattern Language/hello.hexpat",
           "examples/#309 ImHex Pattern Language/hello.txt",
-          "examples/#309 ImHex Pattern Language/verification/native_20261118_wave736_main.json"
+          "examples/#309 ImHex Pattern Language/verification/native_20261118_wave736_main.json",
+          "examples/#309 ImHex Pattern Language/verification/screenshot_20261224.json",
+          "examples/#309 ImHex Pattern Language/verification/screenshot_20261224.png"
         ],
         "build_command": null,
         "run_or_check_command": "plcli format -p hello.hexpat -i hello.txt -o result.json -f json; URL-decode the greeting JSON field",
@@ -18091,7 +18119,9 @@
           "examples/#310 ImageJ Macro/ImageJVersion.java",
           "examples/#310 ImageJ Macro/README.md",
           "examples/#310 ImageJ Macro/hello.ijm",
-          "examples/#310 ImageJ Macro/verification/result.json"
+          "examples/#310 ImageJ Macro/verification/result.json",
+          "examples/#310 ImageJ Macro/verification/screenshot_20261224.json",
+          "examples/#310 ImageJ Macro/verification/screenshot_20261224.png"
         ],
         "build_command": null,
         "run_or_check_command": "java -Djava.awt.headless=true -jar ij.jar -batch hello.ijm",
@@ -18203,7 +18233,9 @@
           "examples/#312 Inform 7/verification/result.json",
           "examples/#312 Inform 7/variants/i7x-25250f70/Corpus Greeting.i7x",
           "examples/#312 Inform 7/variants/i7x-25250f70/hello.ni",
-          "examples/#312 Inform 7/variants/i7x-25250f70/README.md"
+          "examples/#312 Inform 7/variants/i7x-25250f70/README.md",
+          "examples/#312 Inform 7/verification/screenshot_20261224.json",
+          "examples/#312 Inform 7/verification/screenshot_20261224.png"
         ],
         "build_command": null,
         "run_or_check_command": "inform7 -internal <vendor-resources> -external build/external -transient build/transient -no-index -no-problems -no-census-update -format=Inform6/16 -source hello.ni -o build/hello.inf; inform6 -wSDv8 build/hello.inf build/hello.z8; dfrotz -m build/hello.z8 (stdin: quit plus newline)",
@@ -18255,7 +18287,9 @@
         "files": [
           "examples/#313 Ink/README.md",
           "examples/#313 Ink/hello.ink",
-          "examples/#313 Ink/verification/result.json"
+          "examples/#313 Ink/verification/result.json",
+          "examples/#313 Ink/verification/screenshot_20261224.json",
+          "examples/#313 Ink/verification/screenshot_20261224.png"
         ],
         "build_command": null,
         "run_or_check_command": "inklecate -o build/hello.json hello.ink; inklecate -p hello.ink",
@@ -18311,7 +18345,9 @@
           "examples/#314 Inno Setup/variants/isl-41200207/driver.iss",
           "examples/#314 Inno Setup/variants/isl-41200207/README.md",
           "examples/#314 Inno Setup/verification/native_20261119_wave800_main.json",
-          "examples/#314 Inno Setup/verification/native_20261218_inno_setup_674.json"
+          "examples/#314 Inno Setup/verification/native_20261218_inno_setup_674.json",
+          "examples/#314 Inno Setup/verification/screenshot_20261224.json",
+          "examples/#314 Inno Setup/verification/screenshot_20261224.png"
         ],
         "build_command": "ISCC /O<out> hello.iss",
         "run_or_check_command": "Run hello-world-setup.exe, read the message box shown by InitializeWizard, press OK and exit the wizard",
@@ -18469,7 +18505,9 @@
           "examples/#317 Isabelle/Hello.thy",
           "examples/#317 Isabelle/README.md",
           "examples/#317 Isabelle/ROOT",
-          "examples/#317 Isabelle/verification/native_20261118_wave736_main.json"
+          "examples/#317 Isabelle/verification/native_20261118_wave736_main.json",
+          "examples/#317 Isabelle/verification/screenshot_20261224.json",
+          "examples/#317 Isabelle/verification/screenshot_20261224.png"
         ],
         "build_command": null,
         "run_or_check_command": "isabelle build -v -D . Hello; isabelle build_log -v Hello",
@@ -20566,7 +20604,9 @@
           "examples/#348 Jupyter Notebook/hello.ipynb",
           "examples/#348 Jupyter Notebook/README.md",
           "examples/#348 Jupyter Notebook/verification/native.json",
-          "examples/#348 Jupyter Notebook/verify.py"
+          "examples/#348 Jupyter Notebook/verify.py",
+          "examples/#348 Jupyter Notebook/verification/screenshot_20261224.json",
+          "examples/#348 Jupyter Notebook/verification/screenshot_20261224.png"
         ],
         "build_command": null,
         "run_or_check_command": "python verify.py hello.ipynb build",
@@ -20905,7 +20945,9 @@
           "examples/#354 Kaitai Struct/greeting.ksy",
           "examples/#354 Kaitai Struct/README.md",
           "examples/#354 Kaitai Struct/verification/native.json",
-          "examples/#354 Kaitai Struct/verify.py"
+          "examples/#354 Kaitai Struct/verify.py",
+          "examples/#354 Kaitai Struct/verification/screenshot_20261224.json",
+          "examples/#354 Kaitai Struct/verification/screenshot_20261224.png"
         ],
         "build_command": null,
         "run_or_check_command": "npm install --prefix .tools kaitai-struct-compiler@0.11.0 js-yaml@4.1.0; python -m pip install kaitaistruct==0.11; node compile.cjs .tools build; python verify.py build greeting.bin",
@@ -22545,7 +22587,9 @@
           "examples/#384 LilyPond/variants/ily-225ac663/hello.ily",
           "examples/#384 LilyPond/variants/ily-225ac663/driver.ly",
           "examples/#384 LilyPond/variants/ily-225ac663/README.md",
-          "examples/#384 LilyPond/verification/native_20261118_main.json"
+          "examples/#384 LilyPond/verification/native_20261118_main.json",
+          "examples/#384 LilyPond/verification/screenshot_20261224.json",
+          "examples/#384 LilyPond/verification/screenshot_20261224.png"
         ],
         "build_command": null,
         "run_or_check_command": "lilypond -dbackend=svg -o rendered hello.ly",
@@ -22601,7 +22645,9 @@
           "examples/#385 Limbo/variants/m-f7140aa0/hello.b",
           "examples/#385 Limbo/variants/m-f7140aa0/README.md",
           "examples/#385 Limbo/verification/native_20261119_wave800_main.json",
-          "examples/#385 Limbo/verification/native_20261218_inferno_4e_limbo.json"
+          "examples/#385 Limbo/verification/native_20261218_inferno_4e_limbo.json",
+          "examples/#385 Limbo/verification/screenshot_20261224.json",
+          "examples/#385 Limbo/verification/screenshot_20261224.png"
         ],
         "build_command": "limbo hello.b, inside Inferno: emu -r <inferno root> sh -c 'cd <dir>; limbo hello.b'",
         "run_or_check_command": "emu -r <inferno root> sh -c 'cd <dir>; ./hello'",
@@ -25041,7 +25087,9 @@
           "examples/#426 Mermaid/verify.cjs",
           "examples/#426 Mermaid/variants/mermaid-4637b47f/hello.mermaid",
           "examples/#426 Mermaid/variants/mermaid-4637b47f/verify.cjs",
-          "examples/#426 Mermaid/variants/mermaid-4637b47f/README.md"
+          "examples/#426 Mermaid/variants/mermaid-4637b47f/README.md",
+          "examples/#426 Mermaid/verification/screenshot_20261224.json",
+          "examples/#426 Mermaid/verification/screenshot_20261224.png"
         ],
         "build_command": null,
         "run_or_check_command": "node verify.cjs",
@@ -26956,7 +27004,9 @@
           "examples/#460 NSIS/variants/nsh-90f0ff9b/driver.nsi",
           "examples/#460 NSIS/variants/nsh-90f0ff9b/README.md",
           "examples/#460 NSIS/verification/native_20261119_wave800_main.json",
-          "examples/#460 NSIS/verification/native_20261218_nsis311.json"
+          "examples/#460 NSIS/verification/native_20261218_nsis311.json",
+          "examples/#460 NSIS/verification/screenshot_20261224.json",
+          "examples/#460 NSIS/verification/screenshot_20261224.png"
         ],
         "build_command": "makensis /V3 hello.nsi",
         "run_or_check_command": "Run HelloInstaller.exe, read the message box and press OK",
@@ -27115,7 +27165,9 @@
           "examples/#463 Nearley/variants/nearley-659604fb/hello.nearley",
           "examples/#463 Nearley/variants/nearley-659604fb/verify.js",
           "examples/#463 Nearley/variants/nearley-659604fb/README.md",
-          "examples/#463 Nearley/verification/native_20261104_followup_2e6e6561726c6579.json"
+          "examples/#463 Nearley/verification/native_20261104_followup_2e6e6561726c6579.json",
+          "examples/#463 Nearley/verification/screenshot_20261224.json",
+          "examples/#463 Nearley/verification/screenshot_20261224.png"
         ],
         "build_command": "nearleyc hello.ne -o hello.js",
         "run_or_check_command": "node verify.js",
@@ -27333,7 +27385,9 @@
           "examples/#467 NetLogo/README.md",
           "examples/#467 NetLogo/hello.nlogo",
           "examples/#467 NetLogo/verification/native_20261118_prior_attempt.json",
-          "examples/#467 NetLogo/verification/native_20261118_main.json"
+          "examples/#467 NetLogo/verification/native_20261118_main.json",
+          "examples/#467 NetLogo/verification/screenshot_20261224.json",
+          "examples/#467 NetLogo/verification/screenshot_20261224.png"
         ],
         "build_command": null,
         "run_or_check_command": "java -cp <NetLogo jars> RunNetLogo.java hello.nlogo",
@@ -28479,7 +28533,9 @@
           "examples/#487 OMNeT++ NED/HelloWorld.cc",
           "examples/#487 OMNeT++ NED/README.md",
           "examples/#487 OMNeT++ NED/omnetpp.ini",
-          "examples/#487 OMNeT++ NED/verification/native_20261118_wave736_main.json"
+          "examples/#487 OMNeT++ NED/verification/native_20261118_wave736_main.json",
+          "examples/#487 OMNeT++ NED/verification/screenshot_20261224.json",
+          "examples/#487 OMNeT++ NED/verification/screenshot_20261224.png"
         ],
         "build_command": null,
         "run_or_check_command": "opp_makemake -f --deep -o hello; make MODE=release; ./hello -u Cmdenv -f omnetpp.ini --cmdenv-express-mode=false --cmdenv-log-level=info",
@@ -29549,7 +29605,9 @@
         "toolchain": "OpenSCAD version 2021.01",
         "files": [
           "examples/#506 OpenSCAD/hello.scad",
-          "examples/#506 OpenSCAD/verification/native_20261118_main.json"
+          "examples/#506 OpenSCAD/verification/native_20261118_main.json",
+          "examples/#506 OpenSCAD/verification/screenshot_20261224.json",
+          "examples/#506 OpenSCAD/verification/screenshot_20261224.png"
         ],
         "build_command": null,
         "run_or_check_command": "openscad -o hello.csg hello.scad; openscad -o hello.stl hello.scad",
@@ -30077,7 +30135,9 @@
         "toolchain": "Mozart Oz v2.0.1",
         "files": [
           "examples/#515 Oz/hello.oz",
-          "examples/#515 Oz/verification/native_20261118_main.json"
+          "examples/#515 Oz/verification/native_20261118_main.json",
+          "examples/#515 Oz/verification/screenshot_20261224.json",
+          "examples/#515 Oz/verification/screenshot_20261224.png"
         ],
         "build_command": null,
         "run_or_check_command": "ozc -x check.oz -o hello-oz; ozengine hello-oz",
@@ -30557,7 +30617,9 @@
           "examples/#522 POV-Ray SDL/verification/native.json",
           "examples/#522 POV-Ray SDL/variants/inc-dd126fb7/hello.inc",
           "examples/#522 POV-Ray SDL/variants/inc-dd126fb7/driver.pov",
-          "examples/#522 POV-Ray SDL/variants/inc-dd126fb7/README.md"
+          "examples/#522 POV-Ray SDL/variants/inc-dd126fb7/README.md",
+          "examples/#522 POV-Ray SDL/verification/screenshot_20261224.json",
+          "examples/#522 POV-Ray SDL/verification/screenshot_20261224.png"
         ],
         "build_command": null,
         "run_or_check_command": "povray +Ihello.pov +Obuild/hello.png +W16 +H16 -D +FN",
@@ -31084,7 +31146,9 @@
           "examples/#531 Pep8/hello.pep",
           "examples/#531 Pep8/README.md",
           "examples/#531 Pep8/verification/native.json",
-          "examples/#531 Pep8/verification/native_20261119_wave756_main.json"
+          "examples/#531 Pep8/verification/native_20261119_wave756_main.json",
+          "examples/#531 Pep8/verification/screenshot_20261224.json",
+          "examples/#531 Pep8/verification/screenshot_20261224.png"
         ],
         "build_command": null,
         "run_or_check_command": "asem8 hello.pep && pep8 (stdin: l, hello, x, q)",
@@ -32314,7 +32378,9 @@
         "toolchain": "Official Windows Praat7.0.02 x64v1",
         "files": [
           "examples/#552 Praat/README.md",
-          "examples/#552 Praat/hello.praat"
+          "examples/#552 Praat/hello.praat",
+          "examples/#552 Praat/verification/screenshot_20261224.json",
+          "examples/#552 Praat/verification/screenshot_20261224.png"
         ],
         "build_command": null,
         "run_or_check_command": "Praat.exe --run hello.praat",
@@ -32470,7 +32536,9 @@
         "files": [
           "examples/#555 Processing/Hello/Hello.pde",
           "examples/#555 Processing/README.md",
-          "examples/#555 Processing/verification/native_20261118_wave736_main.json"
+          "examples/#555 Processing/verification/native_20261118_wave736_main.json",
+          "examples/#555 Processing/verification/screenshot_20261224.json",
+          "examples/#555 Processing/verification/screenshot_20261224.png"
         ],
         "build_command": null,
         "run_or_check_command": "xvfb-run -a processing-java --sketch=<directory>/Hello --run",
@@ -33247,7 +33315,9 @@
         "files": [
           "examples/#569 Pyret/README.md",
           "examples/#569 Pyret/hello.arr",
-          "examples/#569 Pyret/verification/native_20261118_main.json"
+          "examples/#569 Pyret/verification/native_20261118_main.json",
+          "examples/#569 Pyret/verification/screenshot_20261224.json",
+          "examples/#569 Pyret/verification/screenshot_20261224.png"
         ],
         "build_command": null,
         "run_or_check_command": "pyret --port <private-socket> hello.arr --outfile greeting.jarr; node greeting.jarr with the pinned npm dependency directory",
@@ -34883,7 +34953,9 @@
           "examples/#596 Racket/variants/rktl-c9a39abc/README.md",
           "examples/#596 Racket/variants/scrbl-ba477af2/hello.scrbl",
           "examples/#596 Racket/variants/scrbl-ba477af2/README.md",
-          "examples/#596 Racket/verification/native_20261104_596_variants_result.json"
+          "examples/#596 Racket/verification/native_20261104_596_variants_result.json",
+          "examples/#596 Racket/verification/screenshot_20261224.json",
+          "examples/#596 Racket/verification/screenshot_20261224.png"
         ],
         "build_command": null,
         "run_or_check_command": "racket hello.rkt",
@@ -34937,7 +35009,9 @@
         "validation_mode": "generate_state_machine_and_assert_acceptance",
         "toolchain": "Ragel 6.10 + GCC 13.3 native Ubuntu",
         "files": [
-          "examples/#597 Ragel/hello.rl"
+          "examples/#597 Ragel/hello.rl",
+          "examples/#597 Ragel/verification/screenshot_20261224.json",
+          "examples/#597 Ragel/verification/screenshot_20261224.png"
         ],
         "build_command": "mkdir -p build\nragel -C -o build/hello.c hello.rl\ngcc build/hello.c -o build/hello",
         "run_or_check_command": "./build/hello",
@@ -35566,7 +35640,9 @@
           "examples/#607 Red/verification/native.json",
           "examples/#607 Red/variants/reds-e7c6c4d7/hello.reds",
           "examples/#607 Red/variants/reds-e7c6c4d7/README.md",
-          "examples/#607 Red/verification/native_20261118_wave736_main.json"
+          "examples/#607 Red/verification/native_20261118_wave736_main.json",
+          "examples/#607 Red/verification/screenshot_20261224.json",
+          "examples/#607 Red/verification/screenshot_20261224.png"
         ],
         "build_command": null,
         "run_or_check_command": "red-cli-066 then do %hello.red and quit 0",
@@ -35620,7 +35696,9 @@
           "examples/#608 Redcode/hello.cw",
           "examples/#608 Redcode/README.md",
           "examples/#608 Redcode/verification/native.json",
-          "examples/#608 Redcode/verification/native_20261105_batch_main.json"
+          "examples/#608 Redcode/verification/native_20261105_batch_main.json",
+          "examples/#608 Redcode/verification/screenshot_20261224.json",
+          "examples/#608 Redcode/verification/screenshot_20261224.png"
         ],
         "build_command": null,
         "run_or_check_command": "pmars -A hello.cw; pmars -b -F1000 -r1 -c50 hello.cw hello.cw (headless SERVER build)",
@@ -35853,7 +35931,9 @@
           "examples/#612 Ren'Py/game/script.rpy",
           "examples/#612 Ren'Py/README.md",
           "examples/#612 Ren'Py/verification/native.json",
-          "examples/#612 Ren'Py/verification/native_20261118_wave736_main.json"
+          "examples/#612 Ren'Py/verification/native_20261118_wave736_main.json",
+          "examples/#612 Ren'Py/verification/screenshot_20261224.json",
+          "examples/#612 Ren'Py/verification/screenshot_20261224.png"
         ],
         "build_command": null,
         "run_or_check_command": "xvfb-run -a renpy.sh <scratch project>",
@@ -36252,7 +36332,9 @@
           "examples/#619 RobotFramework/verification/native.json",
           "examples/#619 RobotFramework/variants/resource-78a02e24/hello.resource",
           "examples/#619 RobotFramework/variants/resource-78a02e24/main.robot",
-          "examples/#619 RobotFramework/variants/resource-78a02e24/README.md"
+          "examples/#619 RobotFramework/variants/resource-78a02e24/README.md",
+          "examples/#619 RobotFramework/verification/screenshot_20261224.json",
+          "examples/#619 RobotFramework/verification/screenshot_20261224.png"
         ],
         "build_command": null,
         "run_or_check_command": "python -m robot --outputdir build --log NONE --report NONE hello.robot",
@@ -36423,7 +36505,9 @@
           "examples/#622 Rocq Prover/README.md",
           "examples/#622 Rocq Prover/hello.v",
           "examples/#622 Rocq Prover/variants/coq-98f35b68/hello.coq",
-          "examples/#622 Rocq Prover/variants/coq-98f35b68/README.md"
+          "examples/#622 Rocq Prover/variants/coq-98f35b68/README.md",
+          "examples/#622 Rocq Prover/verification/screenshot_20261224.json",
+          "examples/#622 Rocq Prover/verification/screenshot_20261224.png"
         ],
         "build_command": null,
         "run_or_check_command": "coqc hello.v",
@@ -37621,7 +37705,9 @@
           "examples/#638 SRecode Template/README.md",
           "examples/#638 SRecode Template/hello.srt",
           "examples/#638 SRecode Template/verification/runtime.json",
-          "examples/#638 SRecode Template/verify.el"
+          "examples/#638 SRecode Template/verify.el",
+          "examples/#638 SRecode Template/verification/screenshot_20261224.json",
+          "examples/#638 SRecode Template/verification/screenshot_20261224.png"
         ],
         "build_command": null,
         "run_or_check_command": "emacs -Q --batch --script verify.el",
@@ -39306,7 +39392,9 @@
         "toolchain": "Slint Node native runtime 1.19.0",
         "files": [
           "examples/#667 Slint/hello.slint",
-          "examples/#667 Slint/verification/native_20261118_wave736_main.json"
+          "examples/#667 Slint/verification/native_20261118_wave736_main.json",
+          "examples/#667 Slint/verification/screenshot_20261224.json",
+          "examples/#667 Slint/verification/screenshot_20261224.png"
         ],
         "build_command": null,
         "run_or_check_command": "xvfb-run -a node check.mjs; tesseract frame.png stdout --psm 11",
@@ -39477,7 +39565,9 @@
           "examples/#670 Smalltalk/hello.st",
           "examples/#670 Smalltalk/variants/cs-a9f0f152/hello.cs",
           "examples/#670 Smalltalk/variants/cs-a9f0f152/README.md",
-          "examples/#670 Smalltalk/verification/native_20261118_main.json"
+          "examples/#670 Smalltalk/verification/native_20261118_main.json",
+          "examples/#670 Smalltalk/verification/screenshot_20261224.json",
+          "examples/#670 Smalltalk/verification/screenshot_20261224.png"
         ],
         "build_command": null,
         "run_or_check_command": "gst -I <GNU image> -q hello.st",
@@ -40535,7 +40625,9 @@
           "examples/#688 SuperCollider/variants/sc-4a5e9bf6/hello.sc",
           "examples/#688 SuperCollider/variants/sc-4a5e9bf6/README.md",
           "examples/#688 SuperCollider/verification/run_class.scd",
-          "examples/#688 SuperCollider/verification/resume_native.json"
+          "examples/#688 SuperCollider/verification/resume_native.json",
+          "examples/#688 SuperCollider/verification/screenshot_20261224.json",
+          "examples/#688 SuperCollider/verification/screenshot_20261224.png"
         ],
         "build_command": null,
         "run_or_check_command": "QT_QPA_PLATFORM=offscreen sclang -D hello.scd; sclang -D -l class-library.yaml verification/run_class.scd",
@@ -41103,7 +41195,9 @@
           "examples/#698 TLA/Hello.cfg",
           "examples/#698 TLA/Hello.tla",
           "examples/#698 TLA/README.md",
-          "examples/#698 TLA/verification/native.json"
+          "examples/#698 TLA/verification/native.json",
+          "examples/#698 TLA/verification/screenshot_20261224.json",
+          "examples/#698 TLA/verification/screenshot_20261224.png"
         ],
         "build_command": null,
         "run_or_check_command": "java -cp /path/to/tla2tools.jar tla2sany.SANY Hello.tla; java -cp /path/to/tla2tools.jar tlc2.TLC -cleanup -metadir build/states -config Hello.cfg Hello.tla",
@@ -41667,7 +41761,10 @@
         "files": [
           "examples/#708 Tape/README.md",
           "examples/#708 Tape/hello.tape",
-          "examples/#708 Tape/verification/native_20261118_wave736_main.json"
+          "examples/#708 Tape/verification/native_20261118_wave736_main.json",
+          "examples/#708 Tape/verification/screenshot_20261224.json",
+          "examples/#708 Tape/verification/screenshot_20261224.png",
+          "examples/#708 Tape/verification/screenshot_20261224.gif"
         ],
         "build_command": null,
         "run_or_check_command": "VHS_BROWSER_PATH=<portable headless shell> vhs hello.tape; OCR final frame",
@@ -43054,7 +43151,9 @@
           "examples/#732 Typst/README.md",
           "examples/#732 Typst/hello.typ",
           "examples/#732 Typst/verification/result.json",
-          "examples/#732 Typst/verify.py"
+          "examples/#732 Typst/verify.py",
+          "examples/#732 Typst/verification/screenshot_20261224.json",
+          "examples/#732 Typst/verification/screenshot_20261224.png"
         ],
         "build_command": null,
         "run_or_check_command": "typst compile hello.typ build/hello.pdf; python verify.py build/hello.pdf",
@@ -43620,7 +43719,9 @@
         "validation_mode": "compile_and_run",
         "toolchain": "Windows cscript console host + original VBScript engine",
         "files": [
-          "examples/#742 VBScript/hello.vbs"
+          "examples/#742 VBScript/hello.vbs",
+          "examples/#742 VBScript/verification/native_20261224_wscript_box.json",
+          "examples/#742 VBScript/verification/native_20261224_wscript_box.png"
         ],
         "build_command": null,
         "run_or_check_command": "cscript //nologo hello.vbs",
@@ -44280,7 +44381,9 @@
           "examples/#753 Vim Snippet/variants/snip-4fb5d1ae/README.md",
           "examples/#753 Vim Snippet/variants/snippet-29acba5e/hello.snippet",
           "examples/#753 Vim Snippet/variants/snippet-29acba5e/README.md",
-          "examples/#753 Vim Snippet/verification/native_20261118_main.json"
+          "examples/#753 Vim Snippet/verification/native_20261118_main.json",
+          "examples/#753 Vim Snippet/verification/screenshot_20261224.json",
+          "examples/#753 Vim Snippet/verification/screenshot_20261224.png"
         ],
         "build_command": null,
         "run_or_check_command": "vim -Nu NONE -n -es -S expand.vim",
@@ -44362,7 +44465,9 @@
           "examples/#754 Vim script/variants/vmb-7d7e8091/greeting.vim",
           "examples/#754 Vim script/variants/vmb-7d7e8091/hello.vmb",
           "examples/#754 Vim script/variants/vmb-7d7e8091/README.md",
-          "examples/#754 Vim script/variants/vmb-7d7e8091/verification/result.json"
+          "examples/#754 Vim script/variants/vmb-7d7e8091/verification/result.json",
+          "examples/#754 Vim script/verification/screenshot_20261224.json",
+          "examples/#754 Vim script/verification/screenshot_20261224.png"
         ],
         "build_command": null,
         "run_or_check_command": "vim -Nu NONE -n -es -S hello.vim; read the message with redir in a headless harness.",
@@ -47449,7 +47554,9 @@
           "examples/#799 YASnippet/README.md",
           "examples/#799 YASnippet/hello.yasnippet",
           "examples/#799 YASnippet/verification/runtime.json",
-          "examples/#799 YASnippet/verify.el"
+          "examples/#799 YASnippet/verify.el",
+          "examples/#799 YASnippet/verification/screenshot_20261224.json",
+          "examples/#799 YASnippet/verification/screenshot_20261224.png"
         ],
         "build_command": null,
         "run_or_check_command": "emacs -Q --batch --load <YASnippet-0.14.0>/yasnippet.el --load verify.el",
@@ -47691,7 +47798,9 @@
           "examples/#803 ZIL/hello_str.zap",
           "examples/#803 ZIL/verification/result.json",
           "examples/#803 ZIL/variants/mud-6f2646fc/hello.mud",
-          "examples/#803 ZIL/variants/mud-6f2646fc/README.md"
+          "examples/#803 ZIL/variants/mud-6f2646fc/README.md",
+          "examples/#803 ZIL/verification/screenshot_20261224.json",
+          "examples/#803 ZIL/verification/screenshot_20261224.png"
         ],
         "build_command": null,
         "run_or_check_command": "zilf build hello.zil build/hello.zap -S; zapf build/hello.zap; dfrotz -m build/hello.z3",

@@ -10,6 +10,16 @@ Run `xvfb-run -a renpy.sh <scratch project>`.
 
 [Earlier evidence](verification/native.json).
 
+## Screenshot
+
+![Screenshot of the Ren'Py sample](verification/screenshot_20261224.png)
+
+Complete game window drawn by Ren'Py 8.6.1, with the interface that it makes for a new project. Only the text size was changed, from 22 to 44.
+
+Ren'Py, by Tom Rothamel and contributors, is distributed under the MIT License. The interface that it makes for a new project is under CC0 1.0. The image is excluded from the project's MIT License. [Ren'Py](https://www.renpy.org/).
+
+Taken on December 24, 2026 on a GitHub-hosted Ubuntu 24.04 runner: [script](../../tools/screenshots/612.sh), [GitHub Actions job](https://github.com/amrierscuo/github-linguist-hello-world-corpus/actions/runs/51677551601/job/159744784094), [record with versions and SHA-256](verification/screenshot_20261224.json).
+
 <details>
 <summary>Earlier instructions and evidence</summary>
 

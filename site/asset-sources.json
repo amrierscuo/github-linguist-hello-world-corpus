@@ -54,5 +54,403 @@
       "sha256": "bba15b1137346a73ed8c35e7f20961a69e0ed842d956a50339240c3e7b08c089",
       "source": "https://registry.npmjs.org/lenis/-/lenis-1.3.26.tgz"
     }
+  ],
+  "screenshots": [
+    {
+      "file": "screenshots/012.png",
+      "source": "examples/#012 ANTLR/verification/screenshot_20261224.png",
+      "bytes": 8541,
+      "sha256": "29e420250d1b151a60ead9402ca990dca043cb7a0a53f0eeaa05c94d401154d3"
+    },
+    {
+      "file": "screenshots/019.png",
+      "source": "examples/#019 ActionScript/verification/native_20261220_adobe_air_stage.png",
+      "bytes": 2357,
+      "sha256": "8893f7dfb5a7927313089792bdb91927791d6f39b856573cd21181e9a1c1d01d"
+    },
+    {
+      "file": "screenshots/026.png",
+      "source": "examples/#026 Alloy/verification/screenshot_20261224.png",
+      "bytes": 13127,
+      "sha256": "f9c66cd312c3caba3c835479287f807b09e398fdca0674d7aabbb843cd0b081c"
+    },
+    {
+      "file": "screenshots/038.jpg",
+      "source": "examples/#038 ArkTS/verification/native-frame.jpg",
+      "bytes": 18265,
+      "sha256": "d46bfda077ccd153f118b4a0851bd44ac830c1ec68955b117945fb2afa9e47d9"
+    },
+    {
+      "file": "screenshots/050.png",
+      "source": "examples/#050 B (Formal Method)/verification/screenshot_20261224.png",
+      "bytes": 26466,
+      "sha256": "c8f590d11f0dc1a0546ae82f3607ce511e02facf2bb7bacccdd2b782f9881120"
+    },
+    {
+      "file": "screenshots/066.png",
+      "source": "examples/#066 Bikeshed/verification/screenshot_20261224.png",
+      "bytes": 49628,
+      "sha256": "3103cd8653f8d23075577b84b0d83d586c756dcb4a144d929c43f527f771b147"
+    },
+    {
+      "file": "screenshots/072.png",
+      "source": "examples/#072 Blueprint/verification/screenshot_20261224.png",
+      "bytes": 2299,
+      "sha256": "ab1511b8fcadf0a7706c241574b969b072ec41891051f833985c8a888901922a"
+    },
+    {
+      "file": "screenshots/081.png",
+      "source": "examples/#081 Bru/verification/screenshot_20261224.png",
+      "bytes": 58462,
+      "sha256": "b3f0b47b4d636dd89c7b34df248d4906eae9be2f4b3d0712a14d11e747cbd64a"
+    },
+    {
+      "file": "screenshots/101.png",
+      "source": "examples/#101 CWeb/verification/screenshot_20261224.png",
+      "bytes": 53631,
+      "sha256": "5eb57ed79457d823dd84a5a30497b139a28c78c077b6f79af97aa760cfa39217"
+    },
+    {
+      "file": "screenshots/135.png",
+      "source": "examples/#135 Component Pascal/verification/native_20261218_blackbox_log_text.png",
+      "bytes": 2774,
+      "sha256": "dbc44f941bde02832225831d3cb86817d5b021ef6483d91b27596ca50e3c60e0"
+    },
+    {
+      "file": "screenshots/136.png",
+      "source": "examples/#136 Cooklang/verification/screenshot_20261224.png",
+      "bytes": 87796,
+      "sha256": "d7fe85f7f8da156cc2d89aff2fc68b067a84457f35df3216a8c8d8140e2d309b"
+    },
+    {
+      "file": "screenshots/153.png",
+      "source": "examples/#153 D2/verification/screenshot_20261224.png",
+      "bytes": 38225,
+      "sha256": "bf8256acefe73cf0b9218d66a0f8594d8b153ecee63b9c388e349235397e3fd4"
+    },
+    {
+      "file": "screenshots/191.png",
+      "source": "examples/#191 Elm/verification/browser.png",
+      "bytes": 6725,
+      "sha256": "0a15dea447bfd0b27ecf74fb43693124842a3d54c4cc3dbaff02a35469b9b94c"
+    },
+    {
+      "file": "screenshots/204.png",
+      "source": "examples/#204 Factor/verification/screenshot_20261224.png",
+      "bytes": 16856,
+      "sha256": "9d73db91099b1497a21c855fd1694dc935cb2545be4ee0faa9751b6ce300408b"
+    },
+    {
+      "file": "screenshots/207.png",
+      "source": "examples/#207 Faust/verification/screenshot_20261224.png",
+      "bytes": 56887,
+      "sha256": "19b9392e404694e6e96055f59d2230d7616bee298673e8c92061df5b703eaba9"
+    },
+    {
+      "file": "screenshots/222.png",
+      "source": "examples/#222 G-code/verification/native_20261224_official.png",
+      "bytes": 1076,
+      "sha256": "ef4674776158e7a632f8615a769ab3b2bc6d6cfd94a7c92a097e323f3f9b8936"
+    },
+    {
+      "file": "screenshots/223.png",
+      "source": "examples/#223 GAML/verification/screenshot_20261224.png",
+      "bytes": 27008,
+      "sha256": "b88f5cfce4badc1996c2b0ed16f8da6727f97e86b4967498254296f4ed378ead"
+    },
+    {
+      "file": "screenshots/229.png",
+      "source": "examples/#229 GDShader/verification/rendered-main.png",
+      "bytes": 176,
+      "sha256": "58e4a27b3181e700476d914cd94c6fe162296aaad616ca3e7a029df1c157b1e9"
+    },
+    {
+      "file": "screenshots/245.png",
+      "source": "examples/#245 Gherkin/verification/screenshot_20261224.png",
+      "bytes": 62681,
+      "sha256": "4efd8600f5056a34d196937d724ef3cd79e8fd21ab0d2390dcca17b6205865ca"
+    },
+    {
+      "file": "screenshots/296.png",
+      "source": "examples/#296 HolyC/verification/native_20261218_templeos_qemu.png",
+      "bytes": 21725,
+      "sha256": "31c007398e79996598ce1e6bd3cea754956c69f99fb0e8d9e8dd9066ac1bc891"
+    },
+    {
+      "file": "screenshots/309.png",
+      "source": "examples/#309 ImHex Pattern Language/verification/screenshot_20261224.png",
+      "bytes": 67218,
+      "sha256": "03bd86cf10a1a5f772a675e3701593f32fd92ff59781bb04d078b528019eb83a"
+    },
+    {
+      "file": "screenshots/310.png",
+      "source": "examples/#310 ImageJ Macro/verification/screenshot_20261224.png",
+      "bytes": 9671,
+      "sha256": "d51be3c7f446b816e70bd56cc242e2510a6041e9f0585c233119d695a0cdbfe2"
+    },
+    {
+      "file": "screenshots/312.png",
+      "source": "examples/#312 Inform 7/verification/screenshot_20261224.png",
+      "bytes": 23306,
+      "sha256": "918bbad2fa0ad8bf16b9efa603daaf77da30f407140f83bb5562b8b6d13f4ca6"
+    },
+    {
+      "file": "screenshots/313.png",
+      "source": "examples/#313 Ink/verification/screenshot_20261224.png",
+      "bytes": 16051,
+      "sha256": "b2a6b5ba779668cbd35a0fd61e7caa1ad9e977fc77979b90458df2aa35278edd"
+    },
+    {
+      "file": "screenshots/314.png",
+      "source": "examples/#314 Inno Setup/verification/screenshot_20261224.png",
+      "bytes": 9669,
+      "sha256": "a9f365e3c108c2103a97796d42399ae9df1a1d3d3feb650985a6922f6daa3295"
+    },
+    {
+      "file": "screenshots/317.png",
+      "source": "examples/#317 Isabelle/verification/screenshot_20261224.png",
+      "bytes": 68393,
+      "sha256": "b54d25191220c2aaa7458603be44ed443520a9c577a98aca5e53288068df93e2"
+    },
+    {
+      "file": "screenshots/348.png",
+      "source": "examples/#348 Jupyter Notebook/verification/screenshot_20261224.png",
+      "bytes": 67805,
+      "sha256": "c77c07cf8ce5b6ebdf5b41104fc261c10edcd1a006b895f178ab6057b92c6b90"
+    },
+    {
+      "file": "screenshots/354.png",
+      "source": "examples/#354 Kaitai Struct/verification/screenshot_20261224.png",
+      "bytes": 145391,
+      "sha256": "6b4cdb8f8c6661e57d593e71e3e183378f1284d30c29d5e061ceb92183adbc59"
+    },
+    {
+      "file": "screenshots/384.png",
+      "source": "examples/#384 LilyPond/verification/screenshot_20261224.png",
+      "bytes": 9937,
+      "sha256": "983f0a264808d45ca51a308cbf6698269da6fa097363139c4cd8a68d21bb2fd7"
+    },
+    {
+      "file": "screenshots/385.png",
+      "source": "examples/#385 Limbo/verification/screenshot_20261224.png",
+      "bytes": 4992,
+      "sha256": "6846f73e4beba584f0f5dcc4ac5db0fba68edd17054e75c29c5494e435708330"
+    },
+    {
+      "file": "screenshots/426.png",
+      "source": "examples/#426 Mermaid/verification/screenshot_20261224.png",
+      "bytes": 4955,
+      "sha256": "820c385b2f153f65f080b0a66d82cf6eb114f6e17d0ab64fd6888236cce7ffc9"
+    },
+    {
+      "file": "screenshots/460.png",
+      "source": "examples/#460 NSIS/verification/screenshot_20261224.png",
+      "bytes": 7672,
+      "sha256": "aa20c471521bf25e6e1e7f4ecfeda12b90bafc3b1ed155ee77163e52322dee89"
+    },
+    {
+      "file": "screenshots/463.png",
+      "source": "examples/#463 Nearley/verification/screenshot_20261224.png",
+      "bytes": 12833,
+      "sha256": "71fa08a03fb709a9c9a1e242ae496aad739971b09edb5814a2fc170b8b26dd79"
+    },
+    {
+      "file": "screenshots/467.png",
+      "source": "examples/#467 NetLogo/verification/screenshot_20261224.png",
+      "bytes": 15986,
+      "sha256": "81b601561ec9b305f5564b619ca71552cd6e2737baf1df6e7b3eefd760b1e7ac"
+    },
+    {
+      "file": "screenshots/487.png",
+      "source": "examples/#487 OMNeT++ NED/verification/screenshot_20261224.png",
+      "bytes": 57059,
+      "sha256": "bb1a43bd303146dfa94cce4effd70bb10aee0441b5a2cb29b9066953065519aa"
+    },
+    {
+      "file": "screenshots/488.png",
+      "source": "examples/#488 Oberon/verification/native_20261219_eth_oberon.png",
+      "bytes": 5953,
+      "sha256": "5f57d0243184671a68373d8b8b58d0bf03f86497dabc5139ec04785cc3ed7d41"
+    },
+    {
+      "file": "screenshots/506.png",
+      "source": "examples/#506 OpenSCAD/verification/screenshot_20261224.png",
+      "bytes": 38854,
+      "sha256": "96c2f0d6bfdd01ab4eea72c897c1931374c91d6417d3041c85a74cd65c2d1cf4"
+    },
+    {
+      "file": "screenshots/515.png",
+      "source": "examples/#515 Oz/verification/screenshot_20261224.png",
+      "bytes": 6823,
+      "sha256": "92b278f6dab25ac1731ac485b5a7286f4af55d819d1a937669bc5bc622b8ff2d"
+    },
+    {
+      "file": "screenshots/522.png",
+      "source": "examples/#522 POV-Ray SDL/verification/screenshot_20261224.png",
+      "bytes": 42660,
+      "sha256": "bd0dd6be77591dad6b070e89b79b2415262109fbdecd7b63288e24fc311d0f61"
+    },
+    {
+      "file": "screenshots/531.png",
+      "source": "examples/#531 Pep8/verification/screenshot_20261224.png",
+      "bytes": 66585,
+      "sha256": "aad539d165c7895e033a3ce35209597149c45060299c0a02ccb9c11bed8a354d"
+    },
+    {
+      "file": "screenshots/552.png",
+      "source": "examples/#552 Praat/verification/screenshot_20261224.png",
+      "bytes": 6147,
+      "sha256": "2af9a93e0135e12281be9cbf561e1c72f4a93da02f984a461f6d940c62a637c9"
+    },
+    {
+      "file": "screenshots/555.png",
+      "source": "examples/#555 Processing/verification/screenshot_20261224.png",
+      "bytes": 24796,
+      "sha256": "56fed431e78cda743636ba01bb61ce15d3caa44f5914c6b681a8e11d0b6e135b"
+    },
+    {
+      "file": "screenshots/569.png",
+      "source": "examples/#569 Pyret/verification/screenshot_20261224.png",
+      "bytes": 34187,
+      "sha256": "f2bb52ce703c868206739a42f89d78125a6b67102fd06f154acd654fbec2666a"
+    },
+    {
+      "file": "screenshots/574.png",
+      "source": "examples/#574 QML/verification/native_20261104_frame.png",
+      "bytes": 1746,
+      "sha256": "ebb1e33f263ebaa784046ba58ab5c19c4da1bbbcb707a8a5f381fec561febc6c"
+    },
+    {
+      "file": "screenshots/596.png",
+      "source": "examples/#596 Racket/verification/screenshot_20261224.png",
+      "bytes": 37772,
+      "sha256": "9c829956540e2abca3cf3837aa172b624eb295f854abb002405159c4f807c806"
+    },
+    {
+      "file": "screenshots/597.png",
+      "source": "examples/#597 Ragel/verification/screenshot_20261224.png",
+      "bytes": 36995,
+      "sha256": "33134fb11cf9bad82f4e021fc026bbb970659e13ff193002ca34e4fe4553fd5b"
+    },
+    {
+      "file": "screenshots/607.png",
+      "source": "examples/#607 Red/verification/screenshot_20261224.png",
+      "bytes": 4602,
+      "sha256": "67c9783d830719bd1dc7dfb9ea3bcd1daf62c9393763ca743562326d4c8208c6"
+    },
+    {
+      "file": "screenshots/608.png",
+      "source": "examples/#608 Redcode/verification/screenshot_20261224.png",
+      "bytes": 3751,
+      "sha256": "0a255cce3e76f6f13d416410d2cd9bae6bf4e75bbdb1feb44078a812199cae2a"
+    },
+    {
+      "file": "screenshots/612.png",
+      "source": "examples/#612 Ren'Py/verification/screenshot_20261224.png",
+      "bytes": 6221,
+      "sha256": "2905c0e0100aa688bc69b7819c38239d2c03fbadb9c1eea590b64681bdca6413"
+    },
+    {
+      "file": "screenshots/619.png",
+      "source": "examples/#619 RobotFramework/verification/screenshot_20261224.png",
+      "bytes": 102383,
+      "sha256": "5c7e505bcfcaca349ca875d72084822d3afe334ec7956a9c3e31792cf572e225"
+    },
+    {
+      "file": "screenshots/622.png",
+      "source": "examples/#622 Rocq Prover/verification/screenshot_20261224.png",
+      "bytes": 35761,
+      "sha256": "17174b6a2cbace73b5812c9cf41a502c7ccfd10e5867e346d8e6964b0c3939ad"
+    },
+    {
+      "file": "screenshots/638.png",
+      "source": "examples/#638 SRecode Template/verification/screenshot_20261224.png",
+      "bytes": 25575,
+      "sha256": "b328afc2508e263c6180a7d2915bc5e5ed3e80e71d68cc21858e77b55413879b"
+    },
+    {
+      "file": "screenshots/667.png",
+      "source": "examples/#667 Slint/verification/screenshot_20261224.png",
+      "bytes": 6157,
+      "sha256": "5d4f814a7b5c5253076a79f26bd0bd5ec08ee97dbb979978b80e9013d532733f"
+    },
+    {
+      "file": "screenshots/670.png",
+      "source": "examples/#670 Smalltalk/verification/screenshot_20261224.png",
+      "bytes": 5489,
+      "sha256": "2c3a6d43f4234afb591ace6e128e57d606c44e3dc53d6f197f0a009176849d7c"
+    },
+    {
+      "file": "screenshots/688.png",
+      "source": "examples/#688 SuperCollider/verification/screenshot_20261224.png",
+      "bytes": 167644,
+      "sha256": "d3f6172d90c5220fab7daa91cb05dd2b34c590a476b19706dca1d811536448ec"
+    },
+    {
+      "file": "screenshots/698.png",
+      "source": "examples/#698 TLA/verification/screenshot_20261224.png",
+      "bytes": 25225,
+      "sha256": "dd2e6bbbfe5449b5360f5155870461266e2e50e96adb652a773eb3d4ac2ea009"
+    },
+    {
+      "file": "screenshots/707.png",
+      "source": "examples/#707 Talon/verification/native_20261218_talon_text.png",
+      "bytes": 622,
+      "sha256": "165868f44aee62db5a34c41970c6134f23387b0c27bcc5de053a0239523bbb9a"
+    },
+    {
+      "file": "screenshots/708.png",
+      "source": "examples/#708 Tape/verification/screenshot_20261224.png",
+      "bytes": 16325,
+      "sha256": "9b4106f968e4fb7609985d39022d6ddf96b360153a6fd328cd249657e82964ff"
+    },
+    {
+      "file": "screenshots/732.png",
+      "source": "examples/#732 Typst/verification/screenshot_20261224.png",
+      "bytes": 11148,
+      "sha256": "788491a61eebd2aad5297313a8c339e46319c7dab23623980d785c71fe66ac04"
+    },
+    {
+      "file": "screenshots/741.png",
+      "source": "examples/#741 VBA/verification/native_20261218_excel_vbe_immediate.png",
+      "bytes": 62315,
+      "sha256": "15e213d3d179617e7f9fb7c46834358a01a23bab44d720654d987a0328fea83a"
+    },
+    {
+      "file": "screenshots/742.png",
+      "source": "examples/#742 VBScript/verification/native_20261224_wscript_box.png",
+      "bytes": 3061,
+      "sha256": "5fb5d3140c11e569f28db9456e0dc06fc2925a9da59f159a4e0c4483a8cc78f0"
+    },
+    {
+      "file": "screenshots/753.png",
+      "source": "examples/#753 Vim Snippet/verification/screenshot_20261224.png",
+      "bytes": 16709,
+      "sha256": "861b79ded372ce8c7d3bc497194ce30ba05deb08749199b0ef47afa6b5844214"
+    },
+    {
+      "file": "screenshots/754.png",
+      "source": "examples/#754 Vim script/verification/screenshot_20261224.png",
+      "bytes": 11161,
+      "sha256": "87056e7ff2aba0ff8171d9609a21c29adcafd85e14285fdc76012e2425416738"
+    },
+    {
+      "file": "screenshots/799.png",
+      "source": "examples/#799 YASnippet/verification/screenshot_20261224.png",
+      "bytes": 26213,
+      "sha256": "225273f9c4c0f8f5c9530cbfe5da5b12af333ed697a664f547df756145b89083"
+    },
+    {
+      "file": "screenshots/803.png",
+      "source": "examples/#803 ZIL/verification/screenshot_20261224.png",
+      "bytes": 1492,
+      "sha256": "081b0332bc00ec4103688933036009e3b1ea669856cbda2f6a1c6e839794541f"
+    },
+    {
+      "file": "screenshots/820.png",
+      "source": "examples/#820 kvlang/verification/rendered.png",
+      "bytes": 4455,
+      "sha256": "c05303e0946f2fbf486e82f22b0333925e7e3132dbe8d612192aaf670b815087"
+    }
   ]
 }

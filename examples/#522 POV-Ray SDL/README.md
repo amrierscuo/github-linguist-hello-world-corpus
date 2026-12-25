@@ -34,6 +34,16 @@ local path substitutions; `<corpus>` identifies the final sources verified
 first in staging. Tool availability checks alone do not establish parsing or execution.
 Dependencies and build outputs stay in the working directory.
 
+## Screenshot
+
+![Screenshot of the POV-Ray SDL sample](verification/screenshot_20261224.png)
+
+Complete image of the scene, rendered by POV-Ray 3.7.0.10. The greeting is not in the image: the sample writes Hello, World! as text during the rendering.
+
+The image contains only this project's scene. POV-Ray is distributed under the GNU AGPL 3.0. The image is excluded from the project's MIT License. [POV-Ray](https://github.com/POV-Ray/povray/tree/v3.7.0.10).
+
+Taken on December 24, 2026 on a GitHub-hosted Ubuntu 24.04 runner: [script](../../tools/screenshots/522.sh), [GitHub Actions job](https://github.com/amrierscuo/github-linguist-hello-world-corpus/actions/runs/51672094366/job/159726784621), [record with versions and SHA-256](verification/screenshot_20261224.json).
+
 ## Primary sources
 
 - [https://www.povray.org/documentation/](https://www.povray.org/documentation/)

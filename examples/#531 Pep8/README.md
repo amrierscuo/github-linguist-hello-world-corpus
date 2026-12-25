@@ -10,6 +10,16 @@ Run `asem8 hello.pep && pep8 (stdin: l, hello, x, q)`.
 
 [Earlier evidence](verification/native.json).
 
+## Screenshot
+
+![Screenshot of the Pep8 sample](verification/screenshot_20261224.png)
+
+Part of the window of Pep/8 8.3 after it ran the sample: the source code, the object code, the assembler listing, the processor, the input and the output. The menu and the toolbar were left out. The recorded test used the terminal programs of Pep/8 8.1.0.
+
+Pep/8, © 2009 J. Stanley Warford, Pepperdine University, GNU GPL 3.0 or later. The image is under the same license. The image is excluded from the project's MIT License. [GNU GPL 3.0](../../site/screenshots/licenses/GPL-3.0.txt), [Source of Pep/8 8.3](https://github.com/StanWarford/pep8/tree/v8.3).
+
+Taken on December 24, 2026 on a GitHub-hosted Ubuntu 24.04 runner: [script](../../tools/screenshots/531.sh), [GitHub Actions job](https://github.com/amrierscuo/github-linguist-hello-world-corpus/actions/runs/51675652913/job/159738507418), [record with versions and SHA-256](verification/screenshot_20261224.json).
+
 <details>
 <summary>Earlier instructions and evidence</summary>
 

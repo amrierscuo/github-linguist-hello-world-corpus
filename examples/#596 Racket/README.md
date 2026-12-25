@@ -22,6 +22,16 @@ Sources:
 
 - [Racket displayln](https://docs.racket-lang.org/reference/Writing.html)
 
+## Screenshot
+
+![Screenshot of the Racket sample](verification/screenshot_20261224.png)
+
+Complete window of DrRacket 8.18 after it ran the sample, with its text size set to 14. The greeting is in the lower part. The recorded test ran the same version on Windows, without DrRacket.
+
+Racket and DrRacket, by the Racket project, MIT License or Apache License 2.0. The MIT License is kept with the image. The image is excluded from the project's MIT License. [Racket notice](../../site/screenshots/Racket-MIT.txt), [Racket](https://racket-lang.org/).
+
+Taken on December 24, 2026 on a GitHub-hosted Ubuntu 24.04 runner: [script](../../tools/screenshots/596.sh), [GitHub Actions job](https://github.com/amrierscuo/github-linguist-hello-world-corpus/actions/runs/51672094366/job/159726784452), [record with versions and SHA-256](verification/screenshot_20261224.json).
+
 ## Extension coverage
 
 Verification of the main sample and each variant is recorded separately.

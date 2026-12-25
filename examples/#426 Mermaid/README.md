@@ -29,6 +29,16 @@ Install the dependencies in a separate directory:
 npm install --ignore-scripts --no-audit --no-fund mermaid@11.12.0 jsdom@26.1.0
 ```
 
+## Screenshot
+
+![Screenshot of the Mermaid sample](verification/screenshot_20261224.png)
+
+Complete diagram drawn by Mermaid 11.12.0. The recorded test ran on Windows and read the diagram without drawing it.
+
+The image contains only this project's diagram. Mermaid is distributed under the MIT License. The image is excluded from the project's MIT License. [Mermaid](https://mermaid.js.org/).
+
+Taken on December 24, 2026 on a GitHub-hosted Ubuntu 24.04 runner: [script](../../tools/screenshots/426.sh), [GitHub Actions job](https://github.com/amrierscuo/github-linguist-hello-world-corpus/actions/runs/51672094366/job/159726784334), [record with versions and SHA-256](verification/screenshot_20261224.json).
+
 ## Extension coverage
 
 Verification of the main sample and each variant is recorded separately.

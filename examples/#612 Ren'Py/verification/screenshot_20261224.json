@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "ordinal": 612,
+  "language": "Ren'Py",
+  "timestamp_utc": "2026-12-24T22:22:28Z",
+  "platform": "GitHub-hosted runner ubuntu-24.04 (image 20261129.29.1), Ubuntu 24.04.5 LTS x86_64",
+  "scope": "Picture of the unchanged main sample. The recorded verification stays as it is.",
+  "toolchain": "Ren'Py 8.6.1.26111705",
+  "difference_from_recorded_test": null,
+  "ci": {
+    "workflow": ".github/workflows/capture-screenshots.yml",
+    "workflow_commit": "364af13e13186926096fc3f501cdfc5edc1d62c1",
+    "workflow_commit_note": "Commit of the temporary branch screenshots-capture, which was deleted after the runs. The script of this sample was published unchanged.",
+    "script": "tools/screenshots/612.sh",
+    "script_sha256": "8045de8e7c94ff7ffe1b87286a23169100ddedc1fe57ed65f2b0a88bf19bc3d8",
+    "run_url": "https://github.com/amrierscuo/github-linguist-hello-world-corpus/actions/runs/51677551601",
+    "job_url": "https://github.com/amrierscuo/github-linguist-hello-world-corpus/actions/runs/51677551601/job/159744784094"
+  },
+  "sample_sha256": {
+    "game/script.rpy": "2af828a9efd1ae351dad73917117e5ee4784e8b8c1d5a1d4874b4a5cdacb2652"
+  },
+  "versions": [
+    "8.6.1.26111705",
+    "interface: generate_gui --start, 1280x720, gui.text_size 44",
+    "sample sha256: 2af828a9efd1ae351dad73917117e5ee4784e8b8c1d5a1d4874b4a5cdacb2652",
+    "download https://github.com/renpy/renpy/releases/download/8.6.1.26111705/renpy-8.6.1-sdk.tar.bz2 sha256: 4d76d88f690ff7d600218dad3941dfddb88e2104e107367a0600a17364335509"
+  ],
+  "screenshot": {
+    "file": "screenshot_20261224.png",
+    "sha256": "2905c0e0100aa688bc69b7819c38239d2c03fbadb9c1eea590b64681bdca6413",
+    "width": 1178,
+    "height": 663,
+    "content": "Complete game window drawn by Ren'Py 8.6.1, with the interface that it makes for a new project. Only the text size was changed, from 22 to 44.",
+    "part_of_a_window_or_page": false
+  },
+  "credit_and_license": "Ren'Py, by Tom Rothamel and contributors, is distributed under the MIT License. The interface that it makes for a new project is under CC0 1.0.",
+  "links": {
+    "Ren'Py": "https://www.renpy.org/"
+  }
+}

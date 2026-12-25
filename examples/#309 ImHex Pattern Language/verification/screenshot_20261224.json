@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "ordinal": 309,
+  "language": "ImHex Pattern Language",
+  "timestamp_utc": "2026-12-24T22:09:18Z",
+  "platform": "GitHub-hosted runner ubuntu-24.04 (image 20261129.29.1), Ubuntu 24.04.5 LTS x86_64",
+  "scope": "Picture of the unchanged main sample. The recorded verification stays as it is.",
+  "toolchain": "ImHex 1.38.1",
+  "difference_from_recorded_test": "The recorded test used the pattern library of the same version, without a window.",
+  "ci": {
+    "workflow": ".github/workflows/capture-screenshots.yml",
+    "workflow_commit": "5bbe0ae885faad0faa65b1cef79f4e11db1cf15b",
+    "workflow_commit_note": "Commit of the temporary branch screenshots-capture, which was deleted after the runs. The script of this sample was published unchanged.",
+    "script": "tools/screenshots/309.sh",
+    "script_sha256": "9d43f6afe6bc050cb01ef2a7e004cab08add2326f73b26338bf387977f114827",
+    "run_url": "https://github.com/amrierscuo/github-linguist-hello-world-corpus/actions/runs/51675652913",
+    "job_url": "https://github.com/amrierscuo/github-linguist-hello-world-corpus/actions/runs/51675652913/job/159738507382"
+  },
+  "sample_sha256": {
+    "hello.hexpat": "3c86c7f7d0eae8534be6677a8179f0ce2fbd0658597c5869bf6396896a665641",
+    "hello.txt": "dffd6021bb2bd5b0af676290809ec3a53191dd81c7f70a4b28688a362182986f"
+  },
+  "versions": [
+    "imhex 1.38.1",
+    "3c86c7f7d0eae8534be6677a8179f0ce2fbd0658597c5869bf6396896a665641  hello.hexpat",
+    "dffd6021bb2bd5b0af676290809ec3a53191dd81c7f70a4b28688a362182986f  hello.txt",
+    "8e6a34efe6ca07c7c466e6bb4d9142db7a46305a600d91cac86a196d2edeb83e  imhex.deb",
+    "https://github.com/WerWolv/ImHex/releases/download/v1.38.1/imhex-1.38.1-Ubuntu-24.04-x86_64.deb"
+  ],
+  "screenshot": {
+    "file": "screenshot_20261224.png",
+    "sha256": "03bd86cf10a1a5f772a675e3701593f32fd92ff59781bb04d078b528019eb83a",
+    "width": 1720,
+    "height": 720,
+    "content": "Complete window of ImHex 1.38.1 with the pattern of the sample and the file hello.txt. The pattern marks the 13 bytes of the greeting.",
+    "part_of_a_window_or_page": false
+  },
+  "credit_and_license": "ImHex, by WerWolv and contributors, GNU GPL 2.0 only. The image is under the same license. Icons: VS Codicons by Microsoft (CC BY 4.0), Blender icons (CC BY-SA 4.0) and Tabler Icons, © 2020-2025 Paweł Kuna (MIT License).",
+  "links": {
+    "Source of ImHex 1.38.1": "https://github.com/WerWolv/ImHex/tree/v1.38.1",
+    "CC BY 4.0": "https://creativecommons.org/licenses/by/4.0/",
+    "CC BY-SA 4.0": "https://creativecommons.org/licenses/by-sa/4.0/"
+  }
+}

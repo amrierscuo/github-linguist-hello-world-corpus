@@ -21,6 +21,16 @@ Limit:
 
 - The title and the sentence in the sample were Italian. They were translated into English on this day; the C code is the same.
 
+## Screenshot
+
+![Screenshot of the CWeb sample](verification/screenshot_20261224.png)
+
+First page of the sample, typeset by CWEAVE 4.8 and pdfTeX of TeX Live 2023. The empty part of the page was cut away.
+
+The image contains only this project's typeset sample. CWEB is by Donald E. Knuth and Silvio Levy. The image is excluded from the project's MIT License. [CWEB](https://www-cs-faculty.stanford.edu/~knuth/cweb.html).
+
+Taken on December 24, 2026 on a GitHub-hosted Ubuntu 24.04 runner: [script](../../tools/screenshots/101.sh), [GitHub Actions job](https://github.com/amrierscuo/github-linguist-hello-world-corpus/actions/runs/51675652913/job/159738507333), [record with versions and SHA-256](verification/screenshot_20261224.json).
+
 ## Earlier run on October 8, 2026
 
 CTANGLE of MiKTeX and GCC 13.3.0 built and ran the version with the Italian text, with the same output. [Evidence](verification/verification.log).

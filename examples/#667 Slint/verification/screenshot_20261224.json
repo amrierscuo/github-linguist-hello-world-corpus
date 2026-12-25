@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "ordinal": 667,
+  "language": "Slint",
+  "timestamp_utc": "2026-12-24T21:45:22Z",
+  "platform": "GitHub-hosted runner ubuntu-24.04 (image 20261129.29.1), Ubuntu 24.04.5 LTS x86_64",
+  "scope": "Picture of the unchanged main sample. The recorded verification stays as it is.",
+  "toolchain": "slint-viewer 1.19.0",
+  "difference_from_recorded_test": "The recorded test used the Slint package for Node.js with the same version number.",
+  "ci": {
+    "workflow": ".github/workflows/capture-screenshots.yml",
+    "workflow_commit": "b956b5620c6757180a6f5a17e319156f3e453fcf",
+    "workflow_commit_note": "Commit of the temporary branch screenshots-capture, which was deleted after the runs. The script of this sample was published unchanged.",
+    "script": "tools/screenshots/667.sh",
+    "script_sha256": "a507b95dade4bb055456bc7d392c2f01b8e111b147682c4889f36d07573bbe2c",
+    "run_url": "https://github.com/amrierscuo/github-linguist-hello-world-corpus/actions/runs/51672094366",
+    "job_url": "https://github.com/amrierscuo/github-linguist-hello-world-corpus/actions/runs/51672094366/job/159726784639"
+  },
+  "sample_sha256": {
+    "hello.slint": "44a49a0825ece52f3fd24550f33c494977e8cd00492c6cdd8eb1a99323412268"
+  },
+  "versions": [
+    "slint-viewer 1.19.0",
+    "sample sha256: 44a49a0825ece52f3fd24550f33c494977e8cd00492c6cdd8eb1a99323412268",
+    "download https://github.com/slint-ui/slint/releases/download/v1.19.0/slint-viewer-linux.tar.gz sha256: 1ca32aeb95667d2ab22fd6e1e25e70793c0c0d9f16ba900cf6cb6619f9bc20db"
+  ],
+  "screenshot": {
+    "file": "screenshot_20261224.png",
+    "sha256": "5d4f814a7b5c5253076a79f26bd0bd5ec08ee97dbb979978b80e9013d532733f",
+    "width": 600,
+    "height": 200,
+    "content": "Complete content of the window, drawn by the viewer of Slint 1.19.0 at double size.",
+    "part_of_a_window_or_page": false
+  },
+  "credit_and_license": "The image contains only this project's text. Slint, by SixtyFPS GmbH, was used under the GNU GPL 3.0.",
+  "links": {
+    "Slint": "https://slint.dev/"
+  }
+}

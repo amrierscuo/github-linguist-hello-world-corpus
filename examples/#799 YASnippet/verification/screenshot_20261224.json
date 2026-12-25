@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "ordinal": 799,
+  "language": "YASnippet",
+  "timestamp_utc": "2026-12-24T21:45:03Z",
+  "platform": "GitHub-hosted runner ubuntu-24.04 (image 20261129.29.1), Ubuntu 24.04.5 LTS x86_64",
+  "scope": "Picture of the unchanged main sample. The recorded verification stays as it is.",
+  "toolchain": "GNU Emacs 29.3 (Ubuntu package) with YASnippet 0.14.0",
+  "difference_from_recorded_test": "The recorded test ran the same versions without a window.",
+  "ci": {
+    "workflow": ".github/workflows/capture-screenshots.yml",
+    "workflow_commit": "b956b5620c6757180a6f5a17e319156f3e453fcf",
+    "workflow_commit_note": "Commit of the temporary branch screenshots-capture, which was deleted after the runs. The script of this sample was published unchanged.",
+    "script": "tools/screenshots/799.sh",
+    "script_sha256": "558ec83c79b17dcfd8cf283e5400a5cab207ccf2351d11b112bbc9bf9fbedd7d",
+    "run_url": "https://github.com/amrierscuo/github-linguist-hello-world-corpus/actions/runs/51672094366",
+    "job_url": "https://github.com/amrierscuo/github-linguist-hello-world-corpus/actions/runs/51672094366/job/159726784555"
+  },
+  "sample_sha256": {
+    "hello.yasnippet": "1319f92c980e222ead7a6b518215a7e89d4d3ebc6a45d068976f16ba368be5e4"
+  },
+  "versions": [
+    "GNU Emacs 29.3",
+    "YASnippet 0.14.0",
+    "67e43dacb4d782b30a939e91384cc403a21d5fe125a299c750fa26b365546bf4  yasnippet.el",
+    "sample sha256 1319f92c980e222ead7a6b518215a7e89d4d3ebc6a45d068976f16ba368be5e4",
+    "other downloads: Ubuntu 24.04 packages, verified by apt signatures"
+  ],
+  "screenshot": {
+    "file": "screenshot_20261224.png",
+    "sha256": "225273f9c4c0f8f5c9530cbfe5da5b12af333ed697a664f547df756145b89083",
+    "width": 562,
+    "height": 375,
+    "content": "Complete window of GNU Emacs 29.3 with YASnippet 0.14.0, with its toolbar and scroll bars hidden. The snippet is above. The text that it wrote is below, and the word World is marked, because it can be typed over.",
+    "part_of_a_window_or_page": false
+  },
+  "credit_and_license": "GNU Emacs and YASnippet, © Free Software Foundation, Inc., GNU GPL 3.0 or later. The image is under the same license.",
+  "links": {
+    "Source of GNU Emacs 29.3": "https://github.com/emacs-mirror/emacs/tree/emacs-29.3",
+    "Source of YASnippet 0.14.0": "https://github.com/joaotavora/yasnippet/tree/0.14.0"
+  }
+}

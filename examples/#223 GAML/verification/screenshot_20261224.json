@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "ordinal": 223,
+  "language": "GAML",
+  "timestamp_utc": "2026-12-24T22:34:27Z",
+  "platform": "GitHub-hosted runner ubuntu-24.04 (image 20261129.29.1), Ubuntu 24.04.5 LTS x86_64",
+  "scope": "Picture of the unchanged main sample. The recorded verification stays as it is.",
+  "toolchain": "GAMA 2025.06.4",
+  "difference_from_recorded_test": "The recorded test ran the same version without a window.",
+  "ci": {
+    "workflow": ".github/workflows/capture-screenshots.yml",
+    "workflow_commit": "a0bb0d672aca69c6a521193975ee6ea3ec60ff42",
+    "workflow_commit_note": "Commit of the temporary branch screenshots-capture, which was deleted after the runs. The script of this sample was published unchanged.",
+    "script": "tools/screenshots/223.sh",
+    "script_sha256": "a0276cca814108b58d020798b2bc4c864e255ae10743a00bb4bb938486aa98b6",
+    "run_url": "https://github.com/amrierscuo/github-linguist-hello-world-corpus/actions/runs/51679171254",
+    "job_url": "https://github.com/amrierscuo/github-linguist-hello-world-corpus/actions/runs/51679171254/job/159750133410"
+  },
+  "sample_sha256": {
+    "hello.gaml": "de1026e65e093cadebff53908d67ae59fb4face24ab157f3077cb151b7b8314d"
+  },
+  "versions": [
+    "GAMA 2025.06.4 Linux with JDK",
+    "sample: de1026e65e093cadebff53908d67ae59fb4face24ab157f3077cb151b7b8314d",
+    "zip: 043a81de03a79e0a71055c20fc1a1d8d6d290045e8c7ea7162aa5e2be622834f"
+  ],
+  "screenshot": {
+    "file": "screenshot_20261224.png",
+    "sha256": "b88f5cfce4badc1996c2b0ed16f8da6727f97e86b4967498254296f4ed378ead",
+    "width": 1000,
+    "height": 640,
+    "content": "Complete window of GAMA 2025.06.4 after the experiment of the sample started, with its text enlarged. The greeting is in the console.",
+    "part_of_a_window_or_page": false
+  },
+  "credit_and_license": "GAMA, © 2007-2025 UMI 209 UMMISCO IRD/SU & Partners, GNU GPL 3.0. The image is under the same license. The window is built on the Eclipse platform, Eclipse Public License 2.0.",
+  "links": {
+    "Source of GAMA 2025.06.4": "https://github.com/gama-platform/gama/tree/2025.06.4"
+  }
+}

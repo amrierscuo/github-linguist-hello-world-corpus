@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "ordinal": 136,
+  "language": "Cooklang",
+  "timestamp_utc": "2026-12-24T21:43:04Z",
+  "platform": "GitHub-hosted runner ubuntu-24.04 (image 20261129.29.1), Ubuntu 24.04.5 LTS x86_64",
+  "scope": "Picture of the unchanged main sample. The recorded verification stays as it is.",
+  "toolchain": "CookCLI 0.37.0, and Google Chrome 158",
+  "difference_from_recorded_test": "The recorded test ran on Windows and printed the recipe as JSON.",
+  "ci": {
+    "workflow": ".github/workflows/capture-screenshots.yml",
+    "workflow_commit": "b956b5620c6757180a6f5a17e319156f3e453fcf",
+    "workflow_commit_note": "Commit of the temporary branch screenshots-capture, which was deleted after the runs. The script of this sample was published unchanged.",
+    "script": "tools/screenshots/136.sh",
+    "script_sha256": "f3adb900a0de0169f5ade1baf61ad833616dfaf516ec26ee2d84958942931709",
+    "run_url": "https://github.com/amrierscuo/github-linguist-hello-world-corpus/actions/runs/51672094366",
+    "job_url": "https://github.com/amrierscuo/github-linguist-hello-world-corpus/actions/runs/51672094366/job/159726784069"
+  },
+  "sample_sha256": {
+    "hello.cook": "a9c38ff70b4bec0b10b9145bfc5ee7ac322528315cf18d748b336f89676e2f5a"
+  },
+  "versions": [
+    "tool: cookcli 0.37.0 - in food we trust",
+    "Google Chrome 158.0.8127.88",
+    "a9c38ff70b4bec0b10b9145bfc5ee7ac322528315cf18d748b336f89676e2f5a  hello.cook",
+    "73366635acc24a483f566e2d3cf3ed6b31028f61a22048c6dd6066b051b2ba28  cook-x86_64-unknown-linux-musl.tar.gz"
+  ],
+  "screenshot": {
+    "file": "screenshot_20261224.png",
+    "sha256": "d7fe85f7f8da156cc2d89aff2fc68b067a84457f35df3216a8c8d8140e2d309b",
+    "width": 1648,
+    "height": 877,
+    "content": "Recipe part of the page that the local web server of CookCLI 0.37.0 made from the sample, shown in Google Chrome. The top bar was left out.",
+    "part_of_a_window_or_page": true
+  },
+  "credit_and_license": "CookCLI, © 2021-2023 Alexey Dubovskoy, MIT License. Button icons: Heroicons, © 2020 Refactoring UI Inc., MIT License. Both notices are kept with the image. Emoji: Noto Color Emoji by Google, SIL Open Font License 1.1.",
+  "links": {
+    "Cooklang": "https://cooklang.org/"
+  }
+}

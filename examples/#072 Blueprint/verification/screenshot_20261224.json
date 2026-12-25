@@ -1,0 +1,46 @@
+{
+  "schema_version": 1,
+  "ordinal": 72,
+  "language": "Blueprint",
+  "timestamp_utc": "2026-12-24T21:43:02Z",
+  "platform": "GitHub-hosted runner ubuntu-24.04 (image 20261129.29.1), Ubuntu 24.04.5 LTS x86_64",
+  "scope": "Picture of the unchanged main sample. The recorded verification stays as it is.",
+  "toolchain": "Blueprint compiler 0.12.0 and GTK 4.14.5 (Ubuntu packages)",
+  "difference_from_recorded_test": "The recorded test used a source snapshot of the compiler and opened no window.",
+  "ci": {
+    "workflow": ".github/workflows/capture-screenshots.yml",
+    "workflow_commit": "b956b5620c6757180a6f5a17e319156f3e453fcf",
+    "workflow_commit_note": "Commit of the temporary branch screenshots-capture, which was deleted after the runs. The script of this sample was published unchanged.",
+    "script": "tools/screenshots/072.sh",
+    "script_sha256": "9c757b67349589808576efcbda5e75e5648ad5a7756fbcf75aa9b98029d5cc76",
+    "run_url": "https://github.com/amrierscuo/github-linguist-hello-world-corpus/actions/runs/51672094366",
+    "job_url": "https://github.com/amrierscuo/github-linguist-hello-world-corpus/actions/runs/51672094366/job/159726784014"
+  },
+  "sample_sha256": {
+    "hello.blp": "326dddeafc06343b08fd6ba957304ea40f46066b92fff21ef1877dc9ffad53ea"
+  },
+  "versions": [
+    "blueprint-compiler 0.12.0",
+    "GTK 4.14.5",
+    "blueprint-compiler 0.12.0-1",
+    "gir1.2-gtk-4.0:amd64 4.14.5+ds-0ubuntu0.10",
+    "libgtk-4-1:amd64 4.14.5+ds-0ubuntu0.10",
+    "python3-gi 3.48.2-1",
+    "sample sha256: 326dddeafc06343b08fd6ba957304ea40f46066b92fff21ef1877dc9ffad53ea",
+    "blueprint-compiler deb SHA256: 2161490cdf4a21b7ddf8eaba6b87cfc34c1acd05f7ed9264b0242b60d5da0719",
+    "libgtk-4-1 deb SHA256: 2361861e33d34a26f3d6c4906935fd9e6241eb44ff30564cb493b5671111a24f"
+  ],
+  "screenshot": {
+    "file": "screenshot_20261224.png",
+    "sha256": "ab1511b8fcadf0a7706c241574b969b072ec41891051f833985c8a888901922a",
+    "width": 600,
+    "height": 360,
+    "content": "Complete content of a window with the label of the sample, made with the Blueprint compiler 0.12.0 and GTK 4.14.5 and shown at double size. The window comes from a small host program, not from the sample.",
+    "part_of_a_window_or_page": false
+  },
+  "credit_and_license": "GTK, by the GTK team and contributors, GNU LGPL 2.1 or later. The image is under the same license. The text of the label is this project's own. The Blueprint compiler is by James Westman, GNU LGPL 3.0 or later.",
+  "links": {
+    "Blueprint compiler": "https://gitlab.gnome.org/GNOME/blueprint-compiler",
+    "Source of GTK 4.14.5": "https://gitlab.gnome.org/GNOME/gtk/-/tree/4.14.5"
+  }
+}

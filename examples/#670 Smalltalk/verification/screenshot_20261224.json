@@ -1,0 +1,43 @@
+{
+  "schema_version": 1,
+  "ordinal": 670,
+  "language": "Smalltalk",
+  "timestamp_utc": "2026-12-24T22:37:13Z",
+  "platform": "GitHub-hosted runner ubuntu-24.04 (image 20261129.29.1), Ubuntu 24.04.5 LTS x86_64",
+  "scope": "Picture of the unchanged main sample. The recorded verification stays as it is.",
+  "toolchain": "VisualGST, the graphical browser of GNU Smalltalk 3.2.5 (Debian 11 package)",
+  "difference_from_recorded_test": "The recorded test ran the same version without this browser.",
+  "ci": {
+    "workflow": ".github/workflows/capture-screenshots.yml",
+    "workflow_commit": "d291b69076adc854a65fe0585845b6281e3795ae",
+    "workflow_commit_note": "Commit of the temporary branch screenshots-capture, which was deleted after the runs. The script of this sample was published unchanged.",
+    "script": "tools/screenshots/670.sh",
+    "script_sha256": "bb712fe15772641461ab30ff2a0313bfc02e2ce5a2788988a4aa1bb93725fd85",
+    "run_url": "https://github.com/amrierscuo/github-linguist-hello-world-corpus/actions/runs/51679504070",
+    "job_url": "https://github.com/amrierscuo/github-linguist-hello-world-corpus/actions/runs/51679504070/job/159751247945"
+  },
+  "sample_sha256": {
+    "hello.st": "4c6816d755af89780817cc765c85276ab18fe6b0a519ef7cfa0d709d736e570a"
+  },
+  "versions": [
+    "GNU Smalltalk version 3.2.5",
+    "gnu-smalltalk 3.2.5-1.3+b2",
+    "gnu-smalltalk-browser 3.2.5-1.3+b2",
+    "Debian GNU/Linux 11 (bullseye) 11.11 i386",
+    "sample sha256 4c6816d755af89780817cc765c85276ab18fe6b0a519ef7cfa0d709d736e570a",
+    "downloads: Debian 11 packages, verified by apt signatures"
+  ],
+  "screenshot": {
+    "file": "screenshot_20261224.png",
+    "sha256": "2c3a6d43f4234afb591ace6e128e57d606c44e3dc53d6f197f0a009176849d7c",
+    "width": 760,
+    "height": 155,
+    "content": "Transcript pane of VisualGST, the graphical browser of GNU Smalltalk 3.2.5, after it ran the sample. The rest of the window was left out.",
+    "part_of_a_window_or_page": true
+  },
+  "credit_and_license": "VisualGST, © Free Software Foundation, Inc. and contributors, GNU GPL 2.0 or later. The image is under the same license. Close symbol: GTK and its icons, by the GNOME Project (www.gnome.org), GNU LGPL.",
+  "links": {
+    "Source of GNU Smalltalk 3.2.5": "https://github.com/gnu-smalltalk/smalltalk/tree/3.2.5",
+    "GNOME Project": "https://www.gnome.org/"
+  }
+}

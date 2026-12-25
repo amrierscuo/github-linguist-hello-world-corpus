@@ -1,0 +1,43 @@
+{
+  "schema_version": 1,
+  "ordinal": 698,
+  "language": "TLA",
+  "timestamp_utc": "2026-12-24T21:43:38Z",
+  "platform": "GitHub-hosted runner ubuntu-24.04 (image 20261129.29.1), Ubuntu 24.04.5 LTS x86_64",
+  "scope": "Picture of the unchanged main sample. The recorded verification stays as it is.",
+  "toolchain": "TLC model checker of the TLA+ tools 1.7.4, and Graphviz (Ubuntu package)",
+  "difference_from_recorded_test": "The recorded test used a build of version 1.8.0 from October 2026, on Windows.",
+  "ci": {
+    "workflow": ".github/workflows/capture-screenshots.yml",
+    "workflow_commit": "b956b5620c6757180a6f5a17e319156f3e453fcf",
+    "workflow_commit_note": "Commit of the temporary branch screenshots-capture, which was deleted after the runs. The script of this sample was published unchanged.",
+    "script": "tools/screenshots/698.sh",
+    "script_sha256": "845def06485fc1837ef426b7a3767dd4553b55e026e96b3af8dcb2d86d06ab4b",
+    "run_url": "https://github.com/amrierscuo/github-linguist-hello-world-corpus/actions/runs/51672094366",
+    "job_url": "https://github.com/amrierscuo/github-linguist-hello-world-corpus/actions/runs/51672094366/job/159726784602"
+  },
+  "sample_sha256": {
+    "Hello.cfg": "e961a9c2feb85348f2f4adf555f6fb5f6eae233a6a667e192b57603d5da87def",
+    "Hello.tla": "bca8e75a443c70178dd624768a81a8a17c7ead2ab0a67aac6edc84d5812da3e0"
+  },
+  "versions": [
+    "TLC2 Version 2.19 of 08 August 2024 (rev: 5a47802)",
+    "dot - graphviz version 2.43.0 (0)",
+    "bca8e75a443c70178dd624768a81a8a17c7ead2ab0a67aac6edc84d5812da3e0  Hello.tla",
+    "e961a9c2feb85348f2f4adf555f6fb5f6eae233a6a667e192b57603d5da87def  Hello.cfg",
+    "936a262061c914694dfd669a543be24573c45d5aa0ff20a8b96b23d01e050e88  tla2tools.jar"
+  ],
+  "screenshot": {
+    "file": "screenshot_20261224.png",
+    "sha256": "dd2e6bbbfe5449b5360f5155870461266e2e50e96adb652a773eb3d4ac2ea009",
+    "width": 1222,
+    "height": 271,
+    "content": "Complete state graph of the specification, written by the TLC model checker of the TLA+ tools 1.7.4 and drawn with Graphviz.",
+    "part_of_a_window_or_page": false
+  },
+  "credit_and_license": "The image contains only a graph of this project's specification. The TLA+ tools are distributed under the MIT License.",
+  "links": {
+    "TLA+ tools": "https://github.com/tlaplus/tlaplus",
+    "Graphviz": "https://graphviz.org/"
+  }
+}

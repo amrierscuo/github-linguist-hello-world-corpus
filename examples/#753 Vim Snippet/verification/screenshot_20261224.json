@@ -1,0 +1,43 @@
+{
+  "schema_version": 1,
+  "ordinal": 753,
+  "language": "Vim Snippet",
+  "timestamp_utc": "2026-12-24T22:09:33Z",
+  "platform": "GitHub-hosted runner ubuntu-24.04 (image 20261129.29.1), Ubuntu 24.04.5 LTS x86_64",
+  "scope": "Picture of the unchanged main sample. The recorded verification stays as it is.",
+  "toolchain": "gVim 9.1 (Ubuntu package) with UltiSnips 3.2",
+  "difference_from_recorded_test": "The recorded test ran the same versions without a window.",
+  "ci": {
+    "workflow": ".github/workflows/capture-screenshots.yml",
+    "workflow_commit": "5bbe0ae885faad0faa65b1cef79f4e11db1cf15b",
+    "workflow_commit_note": "Commit of the temporary branch screenshots-capture, which was deleted after the runs. The script of this sample was published unchanged.",
+    "script": "tools/screenshots/753.sh",
+    "script_sha256": "a2b83a72b242dacca7e9576c78dc67f95c55e9381dc15c4919ee625889ac30ca",
+    "run_url": "https://github.com/amrierscuo/github-linguist-hello-world-corpus/actions/runs/51675652913",
+    "job_url": "https://github.com/amrierscuo/github-linguist-hello-world-corpus/actions/runs/51675652913/job/159738507731"
+  },
+  "sample_sha256": {
+    "hello.snippets": "64243cc5ca9f01d2636188d82343ddd199536979ebb0c87178b4b68df27f153c"
+  },
+  "versions": [
+    "VIM - Vi IMproved 9.1 (2024 Jan 02, compiled Dec 16 2026 01:39:52)",
+    "Included patches: 1-16, 647, 678, 697",
+    "UltiSnips 3.2",
+    "550365cdf6bf030b9e5b77e511b4e6b1427660ea6a117c4b6bb77afcb950c4ce  ultisnips.tar.gz",
+    "sample sha256 64243cc5ca9f01d2636188d82343ddd199536979ebb0c87178b4b68df27f153c",
+    "other downloads: Ubuntu 24.04 packages, verified by apt signatures"
+  ],
+  "screenshot": {
+    "file": "screenshot_20261224.png",
+    "sha256": "861b79ded372ce8c7d3bc497194ce30ba05deb08749199b0ef47afa6b5844214",
+    "width": 484,
+    "height": 342,
+    "content": "Complete window of gVim 9.1 with UltiSnips 3.2, with its toolbar and scroll bars hidden and its text size set to 15. The snippet is above, and the text that it wrote is below.",
+    "part_of_a_window_or_page": false
+  },
+  "credit_and_license": "Vim, by Bram Moolenaar and the Vim contributors, Vim License. UltiSnips, by SirVer and contributors, GNU GPL 3.0.",
+  "links": {
+    "Vim": "https://www.vim.org/",
+    "Source of UltiSnips 3.2": "https://github.com/SirVer/ultisnips/tree/3.2"
+  }
+}

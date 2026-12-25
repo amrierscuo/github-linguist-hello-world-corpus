@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "ordinal": 426,
+  "language": "Mermaid",
+  "timestamp_utc": "2026-12-24T21:45:01Z",
+  "platform": "GitHub-hosted runner ubuntu-24.04 (image 20261129.29.1), Ubuntu 24.04.5 LTS x86_64",
+  "scope": "Picture of the unchanged main sample. The recorded verification stays as it is.",
+  "toolchain": "Mermaid 11.12.0 with mermaid-cli 11.12.0, and Google Chrome 158",
+  "difference_from_recorded_test": "The recorded test ran on Windows and read the diagram without drawing it.",
+  "ci": {
+    "workflow": ".github/workflows/capture-screenshots.yml",
+    "workflow_commit": "b956b5620c6757180a6f5a17e319156f3e453fcf",
+    "workflow_commit_note": "Commit of the temporary branch screenshots-capture, which was deleted after the runs. The script of this sample was published unchanged.",
+    "script": "tools/screenshots/426.sh",
+    "script_sha256": "2c04eb63b8f31fd716e8f28c7145d8c62dd49f3d1455c5b76f6ed18c3c6ce3d4",
+    "run_url": "https://github.com/amrierscuo/github-linguist-hello-world-corpus/actions/runs/51672094366",
+    "job_url": "https://github.com/amrierscuo/github-linguist-hello-world-corpus/actions/runs/51672094366/job/159726784334"
+  },
+  "sample_sha256": {
+    "hello.mmd": "81d7210bdc34658684885842d1f77c662eddbd92474995475e1df6c91fd7aa5c",
+    "variants/mermaid-4637b47f/hello.mermaid": "81d7210bdc34658684885842d1f77c662eddbd92474995475e1df6c91fd7aa5c"
+  },
+  "versions": [
+    "mermaid 11.12.0",
+    "mermaid-cli 11.12.0",
+    "Google Chrome 158.0.8127.88",
+    "sample hello.mmd sha256 81d7210bdc34658684885842d1f77c662eddbd92474995475e1df6c91fd7aa5c",
+    "mermaid 11.12.0 sha512-ZudVx73BwrMJfCFmSSJT84y6u5brEoV8DOItdHomNLz32uBjNrelm7mg95X7g+C6UoQH/W6mBLGDEDv73JdxBg==",
+    "@mermaid-js/mermaid-cli 11.12.0 sha512-a0swOS6PByXKi0dZnLQQIhbtUEu7ubc6bojmIqXqvUPq7mIJukCNEvVBTv6IAbuEWqB3Ti8QntupoGdz3ej+kg==",
+    "puppeteer 23.11.1 sha512-53uIX3KR5en8l7Vd8n5DUv90Ae9QDQsyIthaUFVzwV6yU750RjqRznEtNMBT20VthqAdemnJN+hxVdmMHKt7Zw=="
+  ],
+  "screenshot": {
+    "file": "screenshot_20261224.png",
+    "sha256": "820c385b2f153f65f080b0a66d82cf6eb114f6e17d0ab64fd6888236cce7ffc9",
+    "width": 792,
+    "height": 400,
+    "content": "Complete diagram drawn by Mermaid 11.12.0.",
+    "part_of_a_window_or_page": false
+  },
+  "credit_and_license": "The image contains only this project's diagram. Mermaid is distributed under the MIT License.",
+  "links": {
+    "Mermaid": "https://mermaid.js.org/"
+  }
+}

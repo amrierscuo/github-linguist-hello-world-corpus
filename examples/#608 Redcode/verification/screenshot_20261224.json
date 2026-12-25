@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "ordinal": 608,
+  "language": "Redcode",
+  "timestamp_utc": "2026-12-24T22:08:57Z",
+  "platform": "GitHub-hosted runner ubuntu-24.04 (image 20261129.29.1), Ubuntu 24.04.5 LTS x86_64",
+  "scope": "Picture of the unchanged main sample. The recorded verification stays as it is.",
+  "toolchain": "pMARS 0.9.4 (Ubuntu package) with its own window and debugger",
+  "difference_from_recorded_test": "The recorded test used the same version, built without its window.",
+  "ci": {
+    "workflow": ".github/workflows/capture-screenshots.yml",
+    "workflow_commit": "5bbe0ae885faad0faa65b1cef79f4e11db1cf15b",
+    "workflow_commit_note": "Commit of the temporary branch screenshots-capture, which was deleted after the runs. The script of this sample was published unchanged.",
+    "script": "tools/screenshots/608.sh",
+    "script_sha256": "a583112e3da6ad4c8c8d6b737d5f04039ef8917db61318340b69e37e2af4f8b7",
+    "run_url": "https://github.com/amrierscuo/github-linguist-hello-world-corpus/actions/runs/51675652913",
+    "job_url": "https://github.com/amrierscuo/github-linguist-hello-world-corpus/actions/runs/51675652913/job/159738507431"
+  },
+  "sample_sha256": {
+    "hello.cw": "4b6608c2dcac15cadb2c66ba4abd61a12f7f6b83d84bd5cdff65f1748d63cce1"
+  },
+  "versions": [
+    "pmars 0.9.4-1",
+    "sample sha256 4b6608c2dcac15cadb2c66ba4abd61a12f7f6b83d84bd5cdff65f1748d63cce1",
+    "downloads: Ubuntu 24.04 packages, verified by apt signatures"
+  ],
+  "screenshot": {
+    "file": "screenshot_20261224.png",
+    "sha256": "0a255cce3e76f6f13d416410d2cd9bae6bf4e75bbdb1feb44078a812199cae2a",
+    "width": 640,
+    "height": 560,
+    "content": "Complete window of pMARS 0.9.4. Its debugger lists the 13 data cells of the sample. The number before each comma is the code of one character of Hello, World!: 72 is H, 101 is e.",
+    "part_of_a_window_or_page": false
+  },
+  "credit_and_license": "pMARS, by Albert Ma, Nándor Sieben, Stefan Strack, Mintardjo Wangsawidjaja and contributors, GNU GPL 2.0 or later. The image is under the same license.",
+  "links": {
+    "Source of pMARS 0.9.4": "https://launchpad.net/ubuntu/+source/pmars/0.9.4-1"
+  }
+}

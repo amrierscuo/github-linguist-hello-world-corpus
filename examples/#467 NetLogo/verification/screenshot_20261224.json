@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "ordinal": 467,
+  "language": "NetLogo",
+  "timestamp_utc": "2026-12-24T21:44:53Z",
+  "platform": "GitHub-hosted runner ubuntu-24.04 (image 20261129.29.1), Ubuntu 24.04.5 LTS x86_64",
+  "scope": "Picture of the unchanged main sample. The recorded verification stays as it is.",
+  "toolchain": "NetLogo 6.4.0",
+  "difference_from_recorded_test": "The recorded test ran the same version without a window.",
+  "ci": {
+    "workflow": ".github/workflows/capture-screenshots.yml",
+    "workflow_commit": "b956b5620c6757180a6f5a17e319156f3e453fcf",
+    "workflow_commit_note": "Commit of the temporary branch screenshots-capture, which was deleted after the runs. The script of this sample was published unchanged.",
+    "script": "tools/screenshots/467.sh",
+    "script_sha256": "e19142d73a9df69a334884ffa1d8dfad44e73c5287506e359c4c3b7648968b88",
+    "run_url": "https://github.com/amrierscuo/github-linguist-hello-world-corpus/actions/runs/51672094366",
+    "job_url": "https://github.com/amrierscuo/github-linguist-hello-world-corpus/actions/runs/51672094366/job/159726784321"
+  },
+  "sample_sha256": {
+    "hello.nlogo": "1ebf5482dfd46914f91094a67058dddc93d3102d2c1fd20de94191bf226bb8ae"
+  },
+  "versions": [
+    "NetLogo 6.4.0",
+    "1ebf5482dfd46914f91094a67058dddc93d3102d2c1fd20de94191bf226bb8ae  hello.nlogo",
+    "8647223b4282e0be3e62dc9c45207f82410ba63dd2892b08af2940cbaa6ad1de  netlogo.tgz"
+  ],
+  "screenshot": {
+    "file": "screenshot_20261224.png",
+    "sha256": "81b601561ec9b305f5564b619ca71552cd6e2737baf1df6e7b3eefd760b1e7ac",
+    "width": 720,
+    "height": 480,
+    "content": "Complete window of NetLogo 6.4.0, enlarged with its Zoom menu. The greeting is in the Command Center at the bottom.",
+    "part_of_a_window_or_page": false
+  },
+  "credit_and_license": "NetLogo, © 1999-2023 Uri Wilensky, GNU GPL 2.0 or later. The image is under the same license. Its authors ask for this citation: Wilensky, U. (1999). NetLogo. http://ccl.northwestern.edu/netlogo/. Center for Connected Learning and Computer-Based Modeling, Northwestern University, Evanston, IL.",
+  "links": {
+    "Source of NetLogo 6.4.0": "https://github.com/NetLogo/NetLogo/tree/6.4.0"
+  }
+}

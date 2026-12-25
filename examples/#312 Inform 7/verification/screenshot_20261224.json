@@ -1,0 +1,43 @@
+{
+  "schema_version": 1,
+  "ordinal": 312,
+  "language": "Inform 7",
+  "timestamp_utc": "2026-12-24T22:22:31Z",
+  "platform": "GitHub-hosted runner ubuntu-24.04 (image 20261129.29.1), Ubuntu 24.04.5 LTS x86_64",
+  "scope": "Picture of the unchanged main sample. The recorded verification stays as it is.",
+  "toolchain": "Inform 7 10.1.2, and Gargoyle 2023.1 (Ubuntu package)",
+  "difference_from_recorded_test": "The recorded test played the story in the text-only version of Frotz 2.54.",
+  "ci": {
+    "workflow": ".github/workflows/capture-screenshots.yml",
+    "workflow_commit": "364af13e13186926096fc3f501cdfc5edc1d62c1",
+    "workflow_commit_note": "Commit of the temporary branch screenshots-capture, which was deleted after the runs. The script of this sample was published unchanged.",
+    "script": "tools/screenshots/312.sh",
+    "script_sha256": "5705b560fef72c05e1ad84ec0fcbc54197e2c1f37c0e35f163fd510d3071cf20",
+    "run_url": "https://github.com/amrierscuo/github-linguist-hello-world-corpus/actions/runs/51677551601",
+    "job_url": "https://github.com/amrierscuo/github-linguist-hello-world-corpus/actions/runs/51677551601/job/159744783986"
+  },
+  "sample_sha256": {
+    "hello.ni": "0bfb05ebf5122725e1acbdb891bebb19cdf5fb57912e9af8c15f4befb0739c1a"
+  },
+  "versions": [
+    "inform7 version 10.1.2 'Krypton' (29 August 2022)",
+    "Inform 6.41 for Linux (22nd July 2022)",
+    "gargoyle-free 2023.1+dfsg-4build4",
+    "sample: 0bfb05ebf5122725e1acbdb891bebb19cdf5fb57912e9af8c15f4befb0739c1a",
+    "inform7-ide deb: 2a238e3d2da7b583334cc2cfa4fd88eda6d44b83d8ba8117c0664e0740b6ac40",
+    "hello.z8: e33f83aab2634203c36ac6e719f656ac69c3edb8ed2a372d116a2a9b22183b04"
+  ],
+  "screenshot": {
+    "file": "screenshot_20261224.png",
+    "sha256": "918bbad2fa0ad8bf16b9efa603daaf77da30f407140f83bb5562b8b6d13f4ca6",
+    "width": 538,
+    "height": 668,
+    "content": "Complete window of the story player Gargoyle 2023.1. It plays the story that Inform 7 10.1.2 made from the sample. The window was made smaller and its text larger.",
+    "part_of_a_window_or_page": false
+  },
+  "credit_and_license": "Gargoyle, by Tor Andersson and contributors, GNU GPL 3.0 in this Ubuntu package. The image is under the same license. Inform 7 is by Graham Nelson, Artistic License 2.0.",
+  "links": {
+    "Inform 7": "https://ganelson.github.io/inform-website/",
+    "Source of Gargoyle 2023.1": "https://github.com/garglk/garglk/tree/2023.1"
+  }
+}

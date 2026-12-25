@@ -30,6 +30,16 @@ Artifact created: yes. syntax verified: yes. behavior verified: yes.
 
 The `verification/toolchain.json` log records versions and provenance, SHA-256 of the source, actual commands, exit, stdout and stderr normalized.
 
+## Screenshot
+
+![Screenshot of the D2 sample](verification/screenshot_20261224.png)
+
+Complete diagram drawn by D2 0.9.0.
+
+The image contains only this project's diagram. D2 is distributed under the Mozilla Public License 2.0. The image is excluded from the project's MIT License. [D2](https://d2lang.com/).
+
+Taken on December 24, 2026 on a GitHub-hosted Ubuntu 24.04 runner: [script](../../tools/screenshots/153.sh), [GitHub Actions job](https://github.com/amrierscuo/github-linguist-hello-world-corpus/actions/runs/51672094366/job/159726784126), [record with versions and SHA-256](verification/screenshot_20261224.json).
+
 ## Primary sources
 
 - https://d2lang.com/tour/hello-world/

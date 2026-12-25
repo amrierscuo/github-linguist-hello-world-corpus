@@ -23,6 +23,16 @@ The rules in natural language are compiled by Inform 7, translated into the Info
 Actual verification of 2026-10-08T12:34:30.772531+00:00 on WSL Ubuntu 24.04.3 x86_64: [log](verification/result.json).
 The log keeps the SHA-256 of sources and checker, the actual versions and commands, exit codes, stdout/stderr and test limits.
 
+## Screenshot
+
+![Screenshot of the Inform 7 sample](verification/screenshot_20261224.png)
+
+Complete window of the story player Gargoyle 2023.1. It plays the story that Inform 7 10.1.2 made from the sample. The window was made smaller and its text larger. The recorded test played the story in the text-only version of Frotz 2.54.
+
+Gargoyle, by Tor Andersson and contributors, GNU GPL 3.0 in this Ubuntu package. The image is under the same license. Inform 7 is by Graham Nelson, Artistic License 2.0. The image is excluded from the project's MIT License. [GNU GPL 3.0](../../site/screenshots/licenses/GPL-3.0.txt), [Inform 7](https://ganelson.github.io/inform-website/), [Source of Gargoyle 2023.1](https://github.com/garglk/garglk/tree/2023.1).
+
+Taken on December 24, 2026 on a GitHub-hosted Ubuntu 24.04 runner: [script](../../tools/screenshots/312.sh), [GitHub Actions job](https://github.com/amrierscuo/github-linguist-hello-world-corpus/actions/runs/51677551601/job/159744783986), [record with versions and SHA-256](verification/screenshot_20261224.json).
+
 ## Primary sources
 
 - [https://github.com/ganelson/inform/releases/tag/v10.1.2](https://github.com/ganelson/inform/releases/tag/v10.1.2)

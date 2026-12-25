@@ -8,6 +8,16 @@ Run `xvfb-run -a node check.mjs; tesseract frame.png stdout --psm 11`.
 
 [Commands, toolchain, output and SHA-256](verification/native_20261118_wave736_main.json).
 
+## Screenshot
+
+![Screenshot of the Slint sample](verification/screenshot_20261224.png)
+
+Complete content of the window, drawn by the viewer of Slint 1.19.0 at double size. The recorded test used the Slint package for Node.js with the same version number.
+
+The image contains only this project's text. Slint, by SixtyFPS GmbH, was used under the GNU GPL 3.0. The image is excluded from the project's MIT License. [Slint](https://slint.dev/).
+
+Taken on December 24, 2026 on a GitHub-hosted Ubuntu 24.04 runner: [script](../../tools/screenshots/667.sh), [GitHub Actions job](https://github.com/amrierscuo/github-linguist-hello-world-corpus/actions/runs/51672094366/job/159726784639), [record with versions and SHA-256](verification/screenshot_20261224.json).
+
 <details>
 <summary>Earlier instructions and evidence</summary>
 

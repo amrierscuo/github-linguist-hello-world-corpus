@@ -36,6 +36,16 @@ The sources remain those identified by checksums. Availability checks of the
 tools alone do not attest parsing or execution.
 Dependencies and products stay in the work directory and are not included in the corpus.
 
+## Screenshot
+
+![Screenshot of the Cooklang sample](verification/screenshot_20261224.png)
+
+Recipe part of the page that the local web server of CookCLI 0.37.0 made from the sample, shown in Google Chrome. The top bar was left out. The recorded test ran on Windows and printed the recipe as JSON.
+
+CookCLI, © 2021-2023 Alexey Dubovskoy, MIT License. Button icons: Heroicons, © 2020 Refactoring UI Inc., MIT License. Both notices are kept with the image. Emoji: Noto Color Emoji by Google, SIL Open Font License 1.1. The image is excluded from the project's MIT License. [CookCLI notice](../../site/screenshots/CookCLI-MIT.txt), [Heroicons notice](../../site/screenshots/Heroicons-MIT.txt), [Cooklang](https://cooklang.org/).
+
+Taken on December 24, 2026 on a GitHub-hosted Ubuntu 24.04 runner: [script](../../tools/screenshots/136.sh), [GitHub Actions job](https://github.com/amrierscuo/github-linguist-hello-world-corpus/actions/runs/51672094366/job/159726784069), [record with versions and SHA-256](verification/screenshot_20261224.json).
+
 ## Primary sources
 
 - [https://cooklang.org/docs/spec/](https://cooklang.org/docs/spec/)

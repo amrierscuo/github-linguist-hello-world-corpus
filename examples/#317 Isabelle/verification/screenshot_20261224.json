@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "ordinal": 317,
+  "language": "Isabelle",
+  "timestamp_utc": "2026-12-24T22:09:02Z",
+  "platform": "GitHub-hosted runner ubuntu-24.04 (image 20261129.29.1), Ubuntu 24.04.5 LTS x86_64",
+  "scope": "Picture of the unchanged main sample. The recorded verification stays as it is.",
+  "toolchain": "Isabelle2025-1 with its jEdit editor",
+  "difference_from_recorded_test": "The recorded test ran the same version without a window.",
+  "ci": {
+    "workflow": ".github/workflows/capture-screenshots.yml",
+    "workflow_commit": "5bbe0ae885faad0faa65b1cef79f4e11db1cf15b",
+    "workflow_commit_note": "Commit of the temporary branch screenshots-capture, which was deleted after the runs. The script of this sample was published unchanged.",
+    "script": "tools/screenshots/317.sh",
+    "script_sha256": "ff416846bde4a9afd3c1cdce725ac21b8ec0486e25d57425ef0339d4e61ea397",
+    "run_url": "https://github.com/amrierscuo/github-linguist-hello-world-corpus/actions/runs/51675652913",
+    "job_url": "https://github.com/amrierscuo/github-linguist-hello-world-corpus/actions/runs/51675652913/job/159738507395"
+  },
+  "sample_sha256": {
+    "Hello.thy": "2ccb39c725ea096bc02eac3abc99f8ab9ef3911f0a486480a966bb1729e5a86e"
+  },
+  "versions": [
+    "Isabelle2025-1",
+    "2ccb39c725ea096bc02eac3abc99f8ab9ef3911f0a486480a966bb1729e5a86e  Hello.thy",
+    "d12036f17ddf20a315df066d949bc1c6af4c66423a19ebd5b9237382a278c505  Isabelle2025-1_linux.tar.gz",
+    "https://isabelle.in.tum.de/website-Isabelle2025-1/dist/Isabelle2025-1_linux.tar.gz"
+  ],
+  "screenshot": {
+    "file": "screenshot_20261224.png",
+    "sha256": "b54d25191220c2aaa7458603be44ed443520a9c577a98aca5e53288068df93e2",
+    "width": 920,
+    "height": 640,
+    "content": "Complete window of Isabelle2025-1 with its jEdit editor. The Output panel at the bottom shows the value of the greeting. The other panels were closed.",
+    "part_of_a_window_or_page": false
+  },
+  "credit_and_license": "Isabelle, © 1986-2025 University of Cambridge, Technische Universität München and contributors, BSD 3-Clause License. The full notice is kept with the image. The jEdit editor is under the GNU GPL 2.0 or later. Icons: Tango (public domain) and IntelliJ IDEA (Apache License 2.0).",
+  "links": {
+    "Isabelle": "https://isabelle.in.tum.de/",
+    "jEdit and its source": "https://www.jedit.org/"
+  }
+}

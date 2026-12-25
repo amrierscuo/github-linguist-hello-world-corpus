@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "ordinal": 207,
+  "language": "Faust",
+  "timestamp_utc": "2026-12-24T21:43:02Z",
+  "platform": "GitHub-hosted runner ubuntu-24.04 (image 20261129.29.1), Ubuntu 24.04.5 LTS x86_64",
+  "scope": "Picture of the unchanged main sample. The recorded verification stays as it is.",
+  "toolchain": "Faust 2.70.3 (Ubuntu package)",
+  "difference_from_recorded_test": null,
+  "ci": {
+    "workflow": ".github/workflows/capture-screenshots.yml",
+    "workflow_commit": "b956b5620c6757180a6f5a17e319156f3e453fcf",
+    "workflow_commit_note": "Commit of the temporary branch screenshots-capture, which was deleted after the runs. The script of this sample was published unchanged.",
+    "script": "tools/screenshots/207.sh",
+    "script_sha256": "a2c83d3c3a8521829adeb6391e1d0c8c91c513e4c5e3e0c709f402eaa7f57a5f",
+    "run_url": "https://github.com/amrierscuo/github-linguist-hello-world-corpus/actions/runs/51672094366",
+    "job_url": "https://github.com/amrierscuo/github-linguist-hello-world-corpus/actions/runs/51672094366/job/159726784193"
+  },
+  "sample_sha256": {
+    "hello.dsp": "ac57838a94c1592d57ad7095afe29e1741252126dd29126ca4af0474996fce65"
+  },
+  "versions": [
+    "tool: FAUST Version 2.70.3",
+    "faust 2.70.3+ds-1.1build2",
+    "ac57838a94c1592d57ad7095afe29e1741252126dd29126ca4af0474996fce65  hello.dsp"
+  ],
+  "screenshot": {
+    "file": "screenshot_20261224.png",
+    "sha256": "19b9392e404694e6e96055f59d2230d7616bee298673e8c92061df5b703eaba9",
+    "width": 761,
+    "height": 2621,
+    "content": "Complete block diagram drawn by the Faust 2.70.3 compiler. Each number is the code of one character of Hello, World!: 72 is H, 101 is e.",
+    "part_of_a_window_or_page": false
+  },
+  "credit_and_license": "The image contains only a diagram of this project's program. Faust is made by GRAME and distributed under the GNU GPL 2.0 or later.",
+  "links": {
+    "Faust": "https://faust.grame.fr/"
+  }
+}

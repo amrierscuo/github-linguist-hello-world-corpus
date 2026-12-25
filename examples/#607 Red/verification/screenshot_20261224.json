@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "ordinal": 607,
+  "language": "Red",
+  "timestamp_utc": "2026-12-24T21:45:32Z",
+  "platform": "GitHub-hosted runner ubuntu-24.04 (image 20261129.29.1), Ubuntu 24.04.5 LTS x86_64",
+  "scope": "Picture of the unchanged main sample. The recorded verification stays as it is.",
+  "toolchain": "Red 0.6.6 for Linux with its graphical console",
+  "difference_from_recorded_test": "The recorded test used the text console of the same version.",
+  "ci": {
+    "workflow": ".github/workflows/capture-screenshots.yml",
+    "workflow_commit": "b956b5620c6757180a6f5a17e319156f3e453fcf",
+    "workflow_commit_note": "Commit of the temporary branch screenshots-capture, which was deleted after the runs. The script of this sample was published unchanged.",
+    "script": "tools/screenshots/607.sh",
+    "script_sha256": "03e5803a3314c0bf325a0e285fa8b03e552fd2b7118b4cb712c75d9473e2fe35",
+    "run_url": "https://github.com/amrierscuo/github-linguist-hello-world-corpus/actions/runs/51672094366",
+    "job_url": "https://github.com/amrierscuo/github-linguist-hello-world-corpus/actions/runs/51672094366/job/159726784620"
+  },
+  "sample_sha256": {
+    "hello.red": "2ee4f13e01b2e06c5b331521880dba8cdfe790cf920ecd8a50f404fc2e70bb86"
+  },
+  "versions": [
+    "Red 0.6.6 (red-view-066, version from the official file name)",
+    "3d0ecbf42105ab81a987689d1f9c25a43975f310cbbd76935ef5fc67a2dd4587  red-view-066",
+    "sample sha256 2ee4f13e01b2e06c5b331521880dba8cdfe790cf920ecd8a50f404fc2e70bb86",
+    "other downloads: Ubuntu 24.04 packages, verified by apt signatures"
+  ],
+  "screenshot": {
+    "file": "screenshot_20261224.png",
+    "sha256": "67c9783d830719bd1dc7dfb9ea3bcd1daf62c9393763ca743562326d4c8208c6",
+    "width": 420,
+    "height": 300,
+    "content": "Complete graphical console of Red 0.6.6 after it ran the sample, with its text enlarged.",
+    "part_of_a_window_or_page": false
+  },
+  "credit_and_license": "Red, © 2011-2019 Red Foundation, Boost Software License 1.0 for the console and BSD 3-Clause License for the rest. Both notices are kept with the image.",
+  "links": {
+    "Red": "https://www.red-lang.org/"
+  }
+}

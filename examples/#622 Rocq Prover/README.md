@@ -26,6 +26,16 @@ Artifact created: yes. syntax verified: yes. behavior verified: yes.
 
 The verification/toolchain.json log records SHA-256 of the sources, provenance and versions, actual commands, exit/stdout/stderr and test scope.
 
+## Screenshot
+
+![Screenshot of the Rocq Prover sample](verification/screenshot_20261224.png)
+
+Complete window of CoqIDE 8.18.0 with its toolbar hidden and its text size set to 12. Coq is now called Rocq Prover. The value of the greeting is in the Messages panel. The recorded test ran the same version without a window.
+
+CoqIDE, © INRIA, CNRS and contributors, GNU LGPL 2.1. The image is under the same license. Tab icon and widget theme: GTK and Adwaita by the GNOME Project (www.gnome.org), GNU LGPL 3.0 or CC BY-SA 3.0. The image is excluded from the project's MIT License. [GNU LGPL 2.1](../../site/screenshots/licenses/LGPL-2.1.txt), [Source of Coq 8.18.0](https://github.com/rocq-prover/rocq/tree/V8.18.0), [GNOME Project](https://www.gnome.org/), [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/).
+
+Taken on December 24, 2026 on a GitHub-hosted Ubuntu 24.04 runner: [script](../../tools/screenshots/622.sh), [GitHub Actions job](https://github.com/amrierscuo/github-linguist-hello-world-corpus/actions/runs/51675652913/job/159738507777), [record with versions and SHA-256](verification/screenshot_20261224.json).
+
 ## Primary sources
 
 - https://rocq-prover.org/doc/V8.19.2/refman/language/core/definitions.html

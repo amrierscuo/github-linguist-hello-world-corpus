@@ -8,6 +8,16 @@ The genuine pMARS assembler accepted the original warrior. Its generated load li
 
 [Native commands, versions, outputs and SHA-256](verification/native_20261105_batch_main.json). [Earlier evidence](verification/native.json).
 
+## Screenshot
+
+![Screenshot of the Redcode sample](verification/screenshot_20261224.png)
+
+Complete window of pMARS 0.9.4. Its debugger lists the 13 data cells of the sample. The number before each comma is the code of one character of Hello, World!: 72 is H, 101 is e. The recorded test used the same version, built without its window.
+
+pMARS, by Albert Ma, Nándor Sieben, Stefan Strack, Mintardjo Wangsawidjaja and contributors, GNU GPL 2.0 or later. The image is under the same license. The image is excluded from the project's MIT License. [GNU GPL 2.0](../../site/screenshots/licenses/GPL-2.0.txt), [Source of pMARS 0.9.4](https://launchpad.net/ubuntu/+source/pmars/0.9.4-1).
+
+Taken on December 24, 2026 on a GitHub-hosted Ubuntu 24.04 runner: [script](../../tools/screenshots/608.sh), [GitHub Actions job](https://github.com/amrierscuo/github-linguist-hello-world-corpus/actions/runs/51675652913/job/159738507431), [record with versions and SHA-256](verification/screenshot_20261224.json).
+
 ## Extension results
 
 - `.cw`: syntax and behavior verified.

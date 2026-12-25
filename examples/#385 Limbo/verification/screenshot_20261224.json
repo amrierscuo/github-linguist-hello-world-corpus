@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "ordinal": 385,
+  "language": "Limbo",
+  "timestamp_utc": "2026-12-24T22:08:54Z",
+  "platform": "GitHub-hosted runner ubuntu-24.04 (image 20261129.29.1), Ubuntu 24.04.5 LTS x86_64",
+  "scope": "Picture of the unchanged main sample. The recorded verification stays as it is.",
+  "toolchain": "Inferno as a program on Linux, built from its source of April 2026 (commit 36616fe)",
+  "difference_from_recorded_test": "The recorded test used the Inferno Fourth Edition of 2009 on Windows 11.",
+  "ci": {
+    "workflow": ".github/workflows/capture-screenshots.yml",
+    "workflow_commit": "5bbe0ae885faad0faa65b1cef79f4e11db1cf15b",
+    "workflow_commit_note": "Commit of the temporary branch screenshots-capture, which was deleted after the runs. The script of this sample was published unchanged.",
+    "script": "tools/screenshots/385.sh",
+    "script_sha256": "bdb89e27d1b84d4908868bfd694791616e06f0b132bad6dc36c36178e701c763",
+    "run_url": "https://github.com/amrierscuo/github-linguist-hello-world-corpus/actions/runs/51675652913",
+    "job_url": "https://github.com/amrierscuo/github-linguist-hello-world-corpus/actions/runs/51675652913/job/159738507565"
+  },
+  "sample_sha256": {
+    "hello.b": "aad0676a4f4d15fc631c51c3543141e77763337b62eebf8763392a9650791c28",
+    "variants/m-f7140aa0/hello.b": "aad0676a4f4d15fc631c51c3543141e77763337b62eebf8763392a9650791c28"
+  },
+  "versions": [
+    "Inferno source commit 36616fe590c21a8d04981dcce15db66639f7bbd7",
+    "#define VERSION \"Fourth Edition (20151010)\"",
+    "sample: aad0676a4f4d15fc631c51c3543141e77763337b62eebf8763392a9650791c28",
+    "source archive: f211e1eb3b035d4d4ce472ea0ea5b2f353fd8e76f8d071a77c76d079751deedf",
+    "FreeType commit 546237e1bbbb1269b5f76a878ea5eed3c8e268b5",
+    "hello.dis: 4993ab62e5a48852ee6bd5012a44d3c3867cf3ed49b151636ac947804f4b7036",
+    "fonts: Bitstream Vera"
+  ],
+  "screenshot": {
+    "file": "screenshot_20261224.png",
+    "sha256": "6846f73e4beba584f0f5dcc4ac5db0fba68edd17054e75c29c5494e435708330",
+    "width": 500,
+    "height": 290,
+    "content": "Complete display of Inferno, which ran as a program on Linux and was built from its source of April 2026. In the Shell window the sample was compiled and run.",
+    "part_of_a_window_or_page": false
+  },
+  "credit_and_license": "Inferno, © Lucent Technologies, Vita Nuova Holdings and others, MIT License. The full notice is kept with the image.",
+  "trademark": "Inferno and Limbo are registered trademarks of Vita Nuova Holdings Limited in the USA and other countries.",
+  "links": {
+    "Inferno": "https://github.com/inferno-os/inferno-os"
+  }
+}

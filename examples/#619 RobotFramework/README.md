@@ -34,6 +34,16 @@ local path substitutions; `<corpus>` identifies the final sources verified
 first in staging. Tool availability checks alone do not establish parsing or execution.
 Dependencies and build outputs stay in the working directory.
 
+## Screenshot
+
+![Screenshot of the RobotFramework sample](verification/screenshot_20261224.png)
+
+Test of the sample in the log that Robot Framework® 7.5 wrote, shown in Google Chrome. The first step is open and shows the greeting. The title, the statistics and the entry of the suite were left out. The recorded test ran the same version on Windows.
+
+Robot Framework is distributed under the Apache License 2.0. Icons: Open Iconic, © 2014 Waybury, MIT License. Their notice is kept with the image. Robot Framework® and its visual identity are registered trademarks of the Robot Framework ry (Robot Framework Foundation), used with permission. The image is excluded from the project's MIT License. [Open Iconic notice](../../site/screenshots/OpenIconic-MIT.txt), [Apache License 2.0](../../site/screenshots/licenses/Apache-2.0.txt), [Robot Framework](https://robotframework.org/), [License of its visual identity](https://github.com/robotframework/visual-identity).
+
+Taken on December 24, 2026 on a GitHub-hosted Ubuntu 24.04 runner: [script](../../tools/screenshots/619.sh), [GitHub Actions job](https://github.com/amrierscuo/github-linguist-hello-world-corpus/actions/runs/51675652913/job/159738507732), [record with versions and SHA-256](verification/screenshot_20261224.json).
+
 ## Primary sources
 
 - [https://robotframework.org/robotframework/latest/RobotFrameworkUserGuide.html](https://robotframework.org/robotframework/latest/RobotFrameworkUserGuide.html)

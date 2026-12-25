@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "ordinal": 555,
+  "language": "Processing",
+  "timestamp_utc": "2026-12-24T22:22:30Z",
+  "platform": "GitHub-hosted runner ubuntu-24.04 (image 20261129.29.1), Ubuntu 24.04.5 LTS x86_64",
+  "scope": "Picture of the unchanged main sample. The recorded verification stays as it is.",
+  "toolchain": "Processing 4.5.7",
+  "difference_from_recorded_test": "The recorded test ran the same version without the editor.",
+  "ci": {
+    "workflow": ".github/workflows/capture-screenshots.yml",
+    "workflow_commit": "364af13e13186926096fc3f501cdfc5edc1d62c1",
+    "workflow_commit_note": "Commit of the temporary branch screenshots-capture, which was deleted after the runs. The script of this sample was published unchanged.",
+    "script": "tools/screenshots/555.sh",
+    "script_sha256": "7854000e6d044c6a4bb8609ff6840802f826e04aca783202e3a354441bde9cd1",
+    "run_url": "https://github.com/amrierscuo/github-linguist-hello-world-corpus/actions/runs/51677551601",
+    "job_url": "https://github.com/amrierscuo/github-linguist-hello-world-corpus/actions/runs/51677551601/job/159744783929"
+  },
+  "sample_sha256": {
+    "Hello/Hello.pde": "506b773351e769384409c35dae9f25df4e8188976e35b9215b729c0df7203111"
+  },
+  "versions": [
+    "processing-4.5.7-1435",
+    "506b773351e769384409c35dae9f25df4e8188976e35b9215b729c0df7203111  Hello/Hello.pde",
+    "b3f04e18f5b3012662663c49558bf05504fcfb7fc73db7e6f558196c00fe92e0  processing.zip"
+  ],
+  "screenshot": {
+    "file": "screenshot_20261224.png",
+    "sha256": "56fed431e78cda743636ba01bb61ce15d3caa44f5914c6b681a8e11d0b6e135b",
+    "width": 640,
+    "height": 600,
+    "content": "Complete editor window of Processing 4.5.7 after it ran the sample, with its text size set to 16. The sketch draws nothing: it only writes the greeting to the console at the bottom.",
+    "part_of_a_window_or_page": false
+  },
+  "credit_and_license": "Processing editor, © 2012-2023 The Processing Foundation, © 2004-2012 Ben Fry and Casey Reas, © 2001-2004 Massachusetts Institute of Technology, GNU GPL 2.0 only. The image is under the same license.",
+  "links": {
+    "Source of Processing 4.5.7": "https://github.com/processing/processing4/tree/processing-1435-4.5.7"
+  }
+}

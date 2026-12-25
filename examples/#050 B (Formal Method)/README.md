@@ -10,6 +10,16 @@ Run `probcli HelloWorld.mch -init -i; select hello`.
 
 [Earlier evidence](verification/native.json).
 
+## Screenshot
+
+![Screenshot of the B (Formal Method) sample](verification/screenshot_20261224.png)
+
+State graph of the machine, computed by ProB 1.16.1 and drawn with Graphviz. The greeting is the value of a constant. The operation hello returns it and leaves the state unchanged. ProB drew no arrow for it. In the recorded test ProB also ran this operation.
+
+The image contains only a graph of this project's machine. ProB is distributed under the Eclipse Public License 1.0. The image is excluded from the project's MIT License. [ProB](https://prob.hhu.de/), [Graphviz](https://graphviz.org/).
+
+Taken on December 24, 2026 on a GitHub-hosted Ubuntu 24.04 runner: [script](../../tools/screenshots/050.sh), [GitHub Actions job](https://github.com/amrierscuo/github-linguist-hello-world-corpus/actions/runs/51672094366/job/159726784020), [record with versions and SHA-256](verification/screenshot_20261224.json).
+
 <details>
 <summary>Earlier instructions and evidence</summary>
 

@@ -8,6 +8,16 @@ Run `xvfb-run -a processing-java --sketch=<directory>/Hello --run`.
 
 [Commands, toolchain, output and SHA-256](verification/native_20261118_wave736_main.json).
 
+## Screenshot
+
+![Screenshot of the Processing sample](verification/screenshot_20261224.png)
+
+Complete editor window of Processing 4.5.7 after it ran the sample, with its text size set to 16. The sketch draws nothing: it only writes the greeting to the console at the bottom. The recorded test ran the same version without the editor.
+
+Processing editor, © 2012-2023 The Processing Foundation, © 2004-2012 Ben Fry and Casey Reas, © 2001-2004 Massachusetts Institute of Technology, GNU GPL 2.0 only. The image is under the same license. The image is excluded from the project's MIT License. [GNU GPL 2.0](../../site/screenshots/licenses/GPL-2.0.txt), [Source of Processing 4.5.7](https://github.com/processing/processing4/tree/processing-1435-4.5.7).
+
+Taken on December 24, 2026 on a GitHub-hosted Ubuntu 24.04 runner: [script](../../tools/screenshots/555.sh), [GitHub Actions job](https://github.com/amrierscuo/github-linguist-hello-world-corpus/actions/runs/51677551601/job/159744783929), [record with versions and SHA-256](verification/screenshot_20261224.json).
+
 <details>
 <summary>Earlier instructions and evidence</summary>
 

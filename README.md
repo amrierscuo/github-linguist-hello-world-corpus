@@ -1,6 +1,6 @@
 # GitHub Linguist Hello World Corpus
 
-[Open Linguist Dex](https://amrierscuo.github.io/github-linguist-hello-world-corpus/)
+[Open Linguist Dex](https://amrierscuo.github.io/github-linguist-hello-world-corpus/) · [Screenshots](https://amrierscuo.github.io/github-linguist-hello-world-corpus/#screenshots)
 
 Explore GitHub Linguist through small examples and recorded verification evidence. The dashboard lists **578 names**, numbered **#001 through #578**, with search, language colors, and detail views that work on phones. It opens in the full list by default; Compact view shows 60 names per page.
 
@@ -116,6 +116,6 @@ GitHub's language statistics count recognized example bytes. The dashboard, docu
 
 The [MIT license](LICENSE) covers original project material. The [license scope](docs/LICENSING.md) distinguishes original material, imports, and trademarks. The Linguist reference retains its MIT license. Third party adaptations retain their licenses and notices in the relevant directories.
 
-The dashboard includes **16 original logos with documented permissions**. The [attribution page](https://amrierscuo.github.io/github-linguist-hello-world-corpus/attributions.html) records their sources and conditions, along with the font and library licenses. The project MIT license does not cover logos, trademarks, or other third party material.
+The dashboard includes **16 original logos with documented permissions** and screenshots of sample output, shown under the terms of the makers of the programs. The [attribution page](https://amrierscuo.github.io/github-linguist-hello-world-corpus/attributions.html) records the sources and conditions of the logos and the screenshots, along with the font and library licenses. The project MIT license does not cover logos, screenshots, trademarks, or other third party material.
 
 This project is independent of GitHub and the language authors. Names and logos identify the technologies and do not imply endorsement.

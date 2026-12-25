@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "ordinal": 204,
+  "language": "Factor",
+  "timestamp_utc": "2026-12-24T22:08:55Z",
+  "platform": "GitHub-hosted runner ubuntu-24.04 (image 20261129.29.1), Ubuntu 24.04.5 LTS x86_64",
+  "scope": "Picture of the unchanged main sample. The recorded verification stays as it is.",
+  "toolchain": "Factor 0.102",
+  "difference_from_recorded_test": "The recorded test ran the same version without a window.",
+  "ci": {
+    "workflow": ".github/workflows/capture-screenshots.yml",
+    "workflow_commit": "5bbe0ae885faad0faa65b1cef79f4e11db1cf15b",
+    "workflow_commit_note": "Commit of the temporary branch screenshots-capture, which was deleted after the runs. The script of this sample was published unchanged.",
+    "script": "tools/screenshots/204.sh",
+    "script_sha256": "f43cd12187afccfcedd8840059c91aeb0311ba5475bf9313287495c47ad4c401",
+    "run_url": "https://github.com/amrierscuo/github-linguist-hello-world-corpus/actions/runs/51675652913",
+    "job_url": "https://github.com/amrierscuo/github-linguist-hello-world-corpus/actions/runs/51675652913/job/159738507324"
+  },
+  "sample_sha256": {
+    "hello.factor": "7f14e13bb98dcae21a64734005f023b90c6315d59d705db8e0a29b0c86968ff1"
+  },
+  "versions": [
+    "Factor 0.102 x86.64 (2336, heads/master-6f604bb0fa, Oct 13 2026 17:38:48)",
+    "[Clang (GCC Ubuntu Clang 14.0.0)] on linux",
+    "7f14e13bb98dcae21a64734005f023b90c6315d59d705db8e0a29b0c86968ff1  hello.factor",
+    "567239b0b5fe4222d26bb871ad4c6b6f00f7dc885e149191d4fef7197e280551  factor.tar.gz"
+  ],
+  "screenshot": {
+    "file": "screenshot_20261224.png",
+    "sha256": "9d73db91099b1497a21c855fd1694dc935cb2545be4ee0faa9751b6ce300408b",
+    "width": 560,
+    "height": 258,
+    "content": "Listener window of Factor 0.102 after it ran the sample, with its text size set to 22. The status bar at the bottom was left out.",
+    "part_of_a_window_or_page": true
+  },
+  "credit_and_license": "Factor, © Slava Pestov and others, BSD 2-Clause License. The full notice is kept with the image.",
+  "links": {
+    "Factor": "https://factorcode.org/"
+  }
+}

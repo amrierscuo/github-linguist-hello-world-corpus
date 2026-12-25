@@ -25,6 +25,16 @@ Sources:
 
 - [Ragel manual](https://www.colm.net/files/ragel/ragel-guide-6.10.pdf)
 
+## Screenshot
+
+![Screenshot of the Ragel sample](verification/screenshot_20261224.png)
+
+Complete state machine of the sample, written by Ragel 6.10 and drawn with Graphviz. SP is the space. The states are one long line, folded here into three rows.
+
+The image contains only a diagram of this project's machine. Ragel is by Adrian Thurston, GNU GPL 2.0 or later. The image is excluded from the project's MIT License. [Ragel](https://www.colm.net/open-source/ragel/), [Graphviz](https://graphviz.org/).
+
+Taken on December 24, 2026 on a GitHub-hosted Ubuntu 24.04 runner: [script](../../tools/screenshots/597.sh), [GitHub Actions job](https://github.com/amrierscuo/github-linguist-hello-world-corpus/actions/runs/51672094366/job/159726784739), [record with versions and SHA-256](verification/screenshot_20261224.json).
+
 ## Extension coverage
 
 Verification of the main sample and each variant is recorded separately.

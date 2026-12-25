@@ -24,7 +24,7 @@ Limits:
 
 ![Status screen of Marlin with the greeting](verification/native_20261224_official.png)
 
-Complete status screen of Marlin Firmware 2.1.3 in MarlinSimUI 26.11.21, enlarged five times. Marlin Firmware, © MarlinFirmware and contributors, GNU GPL 3.0 or later. The image is under the same license and is excluded from the project's MIT License. MarlinSimUI is under the GNU GPL 2.0 or later. [Source of Marlin 2.1.3](https://github.com/MarlinFirmware/Marlin/tree/2.1.3), [source of MarlinSimUI 26.11.21](https://github.com/MarlinFirmware/MarlinSimUI/tree/v26.11.21).
+Complete status screen of Marlin Firmware 2.1.3 in MarlinSimUI 26.11.21, enlarged five times. Marlin Firmware, © MarlinFirmware and contributors, GNU GPL 3.0 or later. The image is under the same license and is excluded from the project's MIT License. MarlinSimUI is under the GNU GPL 2.0 or later. [GNU GPL 3.0](../../site/screenshots/licenses/GPL-3.0.txt), [GNU GPL 2.0](../../site/screenshots/licenses/GPL-2.0.txt), [Source of Marlin 2.1.3](https://github.com/MarlinFirmware/Marlin/tree/2.1.3), [source of MarlinSimUI 26.11.21](https://github.com/MarlinFirmware/MarlinSimUI/tree/v26.11.21).
 
 ## Reference run on November 18, 2026 (unofficial, not counted)
 

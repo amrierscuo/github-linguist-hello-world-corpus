@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "ordinal": 310,
+  "language": "ImageJ Macro",
+  "timestamp_utc": "2026-12-24T21:43:59Z",
+  "platform": "GitHub-hosted runner ubuntu-24.04 (image 20261129.29.1), Ubuntu 24.04.5 LTS x86_64",
+  "scope": "Picture of the unchanged main sample. The recorded verification stays as it is.",
+  "toolchain": "ImageJ 1.54g with Java 21",
+  "difference_from_recorded_test": "The recorded test ran the same version on Windows, without a window.",
+  "ci": {
+    "workflow": ".github/workflows/capture-screenshots.yml",
+    "workflow_commit": "b956b5620c6757180a6f5a17e319156f3e453fcf",
+    "workflow_commit_note": "Commit of the temporary branch screenshots-capture, which was deleted after the runs. The script of this sample was published unchanged.",
+    "script": "tools/screenshots/310.sh",
+    "script_sha256": "9001b1de6efa9bb5a6e80dc1f43eb4cd0f69546a1dff138576bf806c9731e9cb",
+    "run_url": "https://github.com/amrierscuo/github-linguist-hello-world-corpus/actions/runs/51672094366",
+    "job_url": "https://github.com/amrierscuo/github-linguist-hello-world-corpus/actions/runs/51672094366/job/159726784239"
+  },
+  "sample_sha256": {
+    "hello.ijm": "dfed36a1f32f9d18ddbe5ae1bdc2c507879953c18ff35f02f684656e67ddc7b3"
+  },
+  "versions": [
+    "ImageJ 1.54g (net.imagej:ij:1.54g)",
+    "openjdk version \"21.0.13.1\" 2026-11-17 LTS",
+    "dfed36a1f32f9d18ddbe5ae1bdc2c507879953c18ff35f02f684656e67ddc7b3  hello.ijm",
+    "2d5cebe89b2b99faadd9e9700d7358efaa9cdefea307d043f5ac1af8dcde86ed  ij.jar",
+    "https://repo1.maven.org/maven2/net/imagej/ij/1.54g/ij-1.54g.jar"
+  ],
+  "screenshot": {
+    "file": "screenshot_20261224.png",
+    "sha256": "d51be3c7f446b816e70bd56cc242e2510a6041e9f0585c233119d695a0cdbfe2",
+    "width": 609,
+    "height": 266,
+    "content": "Main window of ImageJ 1.54g and, directly below it, the Log window with the greeting. Both are complete.",
+    "part_of_a_window_or_page": false
+  },
+  "credit_and_license": "ImageJ, by Wayne Rasband at the U.S. National Institutes of Health, is in the public domain. NIH does not endorse this project.",
+  "links": {
+    "ImageJ": "https://imagej.net/ij/"
+  }
+}

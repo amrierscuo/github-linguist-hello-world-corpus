@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "ordinal": 463,
+  "language": "Nearley",
+  "timestamp_utc": "2026-12-24T21:44:46Z",
+  "platform": "GitHub-hosted runner ubuntu-24.04 (image 20261129.29.1), Ubuntu 24.04.5 LTS x86_64",
+  "scope": "Picture of the unchanged main sample. The recorded verification stays as it is.",
+  "toolchain": "nearley-railroad of nearley 2.20.1 with railroad-diagrams 1.0.0, and Google Chrome 158",
+  "difference_from_recorded_test": "The recorded test ran on Windows.",
+  "ci": {
+    "workflow": ".github/workflows/capture-screenshots.yml",
+    "workflow_commit": "b956b5620c6757180a6f5a17e319156f3e453fcf",
+    "workflow_commit_note": "Commit of the temporary branch screenshots-capture, which was deleted after the runs. The script of this sample was published unchanged.",
+    "script": "tools/screenshots/463.sh",
+    "script_sha256": "a6bbcdf7e00c2a821c13db7bc5900fa5f1667c9252a7125767c618ce4b7d9368",
+    "run_url": "https://github.com/amrierscuo/github-linguist-hello-world-corpus/actions/runs/51672094366",
+    "job_url": "https://github.com/amrierscuo/github-linguist-hello-world-corpus/actions/runs/51672094366/job/159726784344"
+  },
+  "sample_sha256": {
+    "hello.ne": "3a88908ad98babe930774529f396d9e79b5d6e41f37dc2ad6f91f13d6851901a",
+    "variants/nearley-659604fb/hello.nearley": "3a88908ad98babe930774529f396d9e79b5d6e41f37dc2ad6f91f13d6851901a"
+  },
+  "versions": [
+    "nearley-railroad 2.20.1",
+    "3a88908ad98babe930774529f396d9e79b5d6e41f37dc2ad6f91f13d6851901a  hello.ne",
+    "nearley 2.20.1 sha512-+Mc8UaAebFzgV+KpI5n7DasuuQCHA89dmwm7JXw3TV43ukfNQ9DnBH3Mdb2g/I4Fdxc26pwimBWvjIw0UAILSQ==",
+    "railroad-diagrams 1.0.0 sha512-cz93DjNeLY0idrCNOH6PviZGRN9GJhsdm9hpn1YCS879fj4W+x5IFJhhkRZcwVgMmFF7R82UA/7Oh+R8lLZg6A=="
+  ],
+  "screenshot": {
+    "file": "screenshot_20261224.png",
+    "sha256": "71fa08a03fb709a9c9a1e242ae496aad739971b09edb5814a2fc170b8b26dd79",
+    "width": 1413,
+    "height": 270,
+    "content": "Complete railroad diagram of the grammar, drawn by the nearley-railroad tool of nearley 2.20.1. The heading above the diagram was left out.",
+    "part_of_a_window_or_page": false
+  },
+  "credit_and_license": "The image contains only a diagram of this project's grammar. nearley is distributed under the MIT License, and the style of the diagram comes from railroad-diagrams (CC0 1.0).",
+  "links": {
+    "nearley": "https://nearley.js.org/"
+  }
+}

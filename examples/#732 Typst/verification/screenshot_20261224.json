@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "ordinal": 732,
+  "language": "Typst",
+  "timestamp_utc": "2026-12-24T21:44:16Z",
+  "platform": "GitHub-hosted runner ubuntu-24.04 (image 20261129.29.1), Ubuntu 24.04.5 LTS x86_64",
+  "scope": "Picture of the unchanged main sample. The recorded verification stays as it is.",
+  "toolchain": "Typst 0.15.1",
+  "difference_from_recorded_test": "The recorded test ran on Windows and made a PDF file.",
+  "ci": {
+    "workflow": ".github/workflows/capture-screenshots.yml",
+    "workflow_commit": "b956b5620c6757180a6f5a17e319156f3e453fcf",
+    "workflow_commit_note": "Commit of the temporary branch screenshots-capture, which was deleted after the runs. The script of this sample was published unchanged.",
+    "script": "tools/screenshots/732.sh",
+    "script_sha256": "f0dd3e17662a71e569479d04197d3fcc7a3b97defef170f708fcaf4d9965e57c",
+    "run_url": "https://github.com/amrierscuo/github-linguist-hello-world-corpus/actions/runs/51672094366",
+    "job_url": "https://github.com/amrierscuo/github-linguist-hello-world-corpus/actions/runs/51672094366/job/159726784585"
+  },
+  "sample_sha256": {
+    "hello.typ": "b9f1481830c8af022a52fcb456b7a403d6e7b414c6fcb20f4e0036c60388d851"
+  },
+  "versions": [
+    "typst 0.15.1 (9dfd3a08)",
+    "sample hello.typ sha256 b9f1481830c8af022a52fcb456b7a403d6e7b414c6fcb20f4e0036c60388d851",
+    "typst archive sha256 a6d077d0a95eed5a2eba715b2dae06be954f624ccbf85758a03f389ded33118c"
+  ],
+  "screenshot": {
+    "file": "screenshot_20261224.png",
+    "sha256": "788491a61eebd2aad5297313a8c339e46319c7dab23623980d785c71fe66ac04",
+    "width": 1039,
+    "height": 303,
+    "content": "Complete page, typeset by Typst 0.15.1 at the size that the sample sets.",
+    "part_of_a_window_or_page": false
+  },
+  "credit_and_license": "The image contains only this project's page. Typst is distributed under the Apache License 2.0. The font is Libertinus Serif, SIL Open Font License 1.1.",
+  "links": {
+    "Typst": "https://typst.app/"
+  }
+}

@@ -34,6 +34,16 @@ The verifier checks errors of both the lexer and the parser; the content of
 the generated files and the JAR remain outside the corpus;
 see `verification.log` for commands, origin and toolchain footprint.
 
+## Screenshot
+
+![Screenshot of the ANTLR sample](verification/screenshot_20261224.png)
+
+Complete parse tree of the greeting, drawn by the TestRig tool of ANTLR 4.13.2. The recorded test ran on Windows.
+
+ANTLR, © 2012-2022 The ANTLR Project, BSD 3-Clause License. The full notice is kept with the image. The image is excluded from the project's MIT License. [ANTLR notice](../../site/screenshots/ANTLR-BSD-3-Clause.txt), [ANTLR](https://www.antlr.org/).
+
+Taken on December 24, 2026 on a GitHub-hosted Ubuntu 24.04 runner: [script](../../tools/screenshots/012.sh), [GitHub Actions job](https://github.com/amrierscuo/github-linguist-hello-world-corpus/actions/runs/51672094366/job/159726784039), [record with versions and SHA-256](verification/screenshot_20261224.json).
+
 ## Primary sources
 
 - [ANTLR: official 4.13.2 download](https://www.antlr.org/download.html)

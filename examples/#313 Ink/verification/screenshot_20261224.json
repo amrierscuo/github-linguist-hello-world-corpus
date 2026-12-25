@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "ordinal": 313,
+  "language": "Ink",
+  "timestamp_utc": "2026-12-24T22:09:58Z",
+  "platform": "GitHub-hosted runner ubuntu-24.04 (image 20261129.29.1), Ubuntu 24.04.5 LTS x86_64",
+  "scope": "Picture of the unchanged main sample. The recorded verification stays as it is.",
+  "toolchain": "Inky 0.15.2, the editor for ink, with its own copy of the inklecate compiler",
+  "difference_from_recorded_test": "The recorded test used inklecate 1.2.1, the compiler without a window, on Windows.",
+  "ci": {
+    "workflow": ".github/workflows/capture-screenshots.yml",
+    "workflow_commit": "5bbe0ae885faad0faa65b1cef79f4e11db1cf15b",
+    "workflow_commit_note": "Commit of the temporary branch screenshots-capture, which was deleted after the runs. The script of this sample was published unchanged.",
+    "script": "tools/screenshots/313.sh",
+    "script_sha256": "afec154a29e91a5896641c75b11d78bf8ce223350bee424ce018a584f52266d6",
+    "run_url": "https://github.com/amrierscuo/github-linguist-hello-world-corpus/actions/runs/51675652913",
+    "job_url": "https://github.com/amrierscuo/github-linguist-hello-world-corpus/actions/runs/51675652913/job/159738507429"
+  },
+  "sample_sha256": {
+    "hello.ink": "ef96c23807aa87c41abc89bbbadd268728da1efbeb261fad93ba1b078afcdd53"
+  },
+  "versions": [
+    "Inky 0.15.2 (release tag), Linux x64, inkle Ltd.",
+    "sample: ef96c23807aa87c41abc89bbbadd268728da1efbeb261fad93ba1b078afcdd53",
+    "Inky_linux.zip: 7ed1d70760fa689d25aec851df49c9343d134946e30c9378f07067da9d942876",
+    "313.png PNG 800x440 800x440+0+0 8-bit sRGB 16051B 0.000u 0:00.000"
+  ],
+  "screenshot": {
+    "file": "screenshot_20261224.png",
+    "sha256": "b2a6b5ba779668cbd35a0fd61e7caa1ad9e977fc77979b90458df2aa35278edd",
+    "width": 800,
+    "height": 440,
+    "content": "Complete window of Inky 0.15.2, the editor for ink, with its text size set to 150%. The sample is at the left and its output at the right.",
+    "part_of_a_window_or_page": false
+  },
+  "credit_and_license": "Inky, © 2016 inkle Ltd., MIT License. The full notice is kept with the image. Toolbar icons: one from Inky's own icon font, and Entypo pictograms by Daniel Bruce, www.entypo.com, CC BY-SA 3.0.",
+  "links": {
+    "ink": "https://www.inklestudios.com/ink/",
+    "Entypo": "https://www.entypo.com/",
+    "CC BY-SA 3.0": "https://creativecommons.org/licenses/by-sa/3.0/"
+  }
+}

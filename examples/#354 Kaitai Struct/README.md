@@ -34,6 +34,16 @@ local path substitutions; `<corpus>` identifies the final sources verified
 first in staging. Tool availability checks alone do not establish parsing or execution.
 Dependencies and build outputs stay in the working directory.
 
+## Screenshot
+
+![Screenshot of the Kaitai Struct sample](verification/screenshot_20261224.png)
+
+Kaitai Web IDE with the Kaitai Struct compiler 0.11.0, run from a local copy. The sample is at the top left, and the values that it reads from greeting.bin are below it. The bytes are at the right, and those of the message were selected. The list of files was left out. The recorded test used the same compiler on Windows, without the Web IDE.
+
+Kaitai Web IDE, by the Kaitai Project, GNU GPL 3.0. The image is under the same license. The IDE contains programs of other authors, named in its list of licenses. The image is excluded from the project's MIT License. [GNU GPL 3.0](../../site/screenshots/licenses/GPL-3.0.txt), [Source of the Kaitai Web IDE](https://github.com/kaitai-io/kaitai_struct_webide), [List of licenses](https://github.com/kaitai-io/ide-kaitai-io.github.io/blob/5ae2a3a65c07134aa52ec2cb5e6e9385e7ff18aa/LICENSE-3RD-PARTY.txt).
+
+Taken on December 24, 2026 on a GitHub-hosted Ubuntu 24.04 runner: [script](../../tools/screenshots/354.sh), [GitHub Actions job](https://github.com/amrierscuo/github-linguist-hello-world-corpus/actions/runs/51675652913/job/159738507405), [record with versions and SHA-256](verification/screenshot_20261224.json).
+
 ## Primary sources
 
 - [https://doc.kaitai.io/user_guide.html](https://doc.kaitai.io/user_guide.html)

@@ -1,0 +1,46 @@
+{
+  "schema_version": 1,
+  "ordinal": 245,
+  "language": "Gherkin",
+  "timestamp_utc": "2026-12-24T22:08:50Z",
+  "platform": "GitHub-hosted runner ubuntu-24.04 (image 20261129.29.1), Ubuntu 24.04.5 LTS x86_64",
+  "scope": "Picture of the unchanged main sample. The recorded verification stays as it is.",
+  "toolchain": "Cucumber.js 13.3.0 with its HTML report (html-formatter 24.2.0), and Google Chrome 158",
+  "difference_from_recorded_test": "The recorded test ran on Windows and wrote its report as JSON.",
+  "ci": {
+    "workflow": ".github/workflows/capture-screenshots.yml",
+    "workflow_commit": "5bbe0ae885faad0faa65b1cef79f4e11db1cf15b",
+    "workflow_commit_note": "Commit of the temporary branch screenshots-capture, which was deleted after the runs. The script of this sample was published unchanged.",
+    "script": "tools/screenshots/245.sh",
+    "script_sha256": "a69049550c41df6dadbe33e170b75648302ce1fc7fc59950d8b7bccd6f8f979e",
+    "run_url": "https://github.com/amrierscuo/github-linguist-hello-world-corpus/actions/runs/51675652913",
+    "job_url": "https://github.com/amrierscuo/github-linguist-hello-world-corpus/actions/runs/51675652913/job/159738507349"
+  },
+  "sample_sha256": {
+    "hello.feature": "fd419ecb3cbddecdcdd4a3ea5fb32d58a9c2ee8df6c61b3e123b0d75aea1f034",
+    "package.json": "7bba773b41588681bc15f29b416e58be04de5bdc0d525ace883d88cf3d173d44",
+    "steps.cjs": "e4d23b8cc2cd6ffd0df7fe57e217bc34e7219c976f27694b9cf8409c3d4a1543"
+  },
+  "versions": [
+    "cucumber-js 13.3.0",
+    "html-formatter 24.2.0",
+    "fd419ecb3cbddecdcdd4a3ea5fb32d58a9c2ee8df6c61b3e123b0d75aea1f034  hello.feature",
+    "e4d23b8cc2cd6ffd0df7fe57e217bc34e7219c976f27694b9cf8409c3d4a1543  steps.cjs",
+    "7bba773b41588681bc15f29b416e58be04de5bdc0d525ace883d88cf3d173d44  package.json",
+    "npm integrity: sha512-6OSoj/SQogJwEjoNrPZ5gtyTDwbmtCDuzJ/hc81nOVhwEBAO6ypgdWd+qCScOdyZxgtQvUWG534LBWb5h9/Y8Q=="
+  ],
+  "screenshot": {
+    "file": "screenshot_20261224.png",
+    "sha256": "4efd8600f5056a34d196937d724ef3cd79e8fd21ab0d2390dcca17b6205865ca",
+    "width": 1032,
+    "height": 694,
+    "content": "Scenarios part of the HTML report that Cucumber.js 13.3.0 wrote, shown in Google Chrome. The feature was opened with its own button. The summary above it was left out.",
+    "part_of_a_window_or_page": true
+  },
+  "credit_and_license": "Cucumber.js, © Julien Biezemans and contributors, with an HTML report © 2022 SmartBear Software and contributors and © Cucumber Ltd. All are under the MIT License, and the notices are kept with the image. Icons: Font Awesome Free by Fonticons, Inc., CC BY 4.0.",
+  "links": {
+    "Cucumber": "https://cucumber.io/",
+    "Font Awesome": "https://fontawesome.com/",
+    "CC BY 4.0": "https://creativecommons.org/licenses/by/4.0/"
+  }
+}

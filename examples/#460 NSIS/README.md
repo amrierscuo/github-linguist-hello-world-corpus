@@ -4,6 +4,16 @@
 
 makensis 3.11 compiled the unchanged `hello.nsi`. The installer it produced, run on Windows 11, showed a message box with the text Hello, World! and an OK button, and quit after OK. [Evidence, with the text of the box](verification/native_20261218_nsis311.json).
 
+## Screenshot
+
+![Screenshot of the NSIS sample](verification/screenshot_20261224.png)
+
+Complete message box of the installer that NSIS 3.11 made from the sample. Wine 9.0 ran it on Linux and drew the window, at double size, so this is not a Windows window. The recorded test ran the installer on Windows 11.
+
+Wine, © the Wine project authors, GNU LGPL 2.1 or later. The image is under the same license. NSIS is distributed under the zlib/libpng license. The image is excluded from the project's MIT License. [GNU LGPL 2.1](../../site/screenshots/licenses/LGPL-2.1.txt), [NSIS](https://nsis.sourceforge.io/), [Source of Wine 9.0](https://gitlab.winehq.org/wine/wine/-/tree/wine-9.0).
+
+Taken on December 24, 2026 on a GitHub-hosted Ubuntu 24.04 runner: [script](../../tools/screenshots/460.sh), [GitHub Actions job](https://github.com/amrierscuo/github-linguist-hello-world-corpus/actions/runs/51675652913/job/159738507533), [record with versions and SHA-256](verification/screenshot_20261224.json).
+
 ## Earlier run on November 19, 2026 (makensis 3.09 build with a 7-Zip decompile, superseded)
 
 The released compiler built the unchanged installer script. The independently decoded VM section has the message instruction with its exact string and MB_OK flag followed by Quit. Scope is generated installer behavior at the instruction level.

@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "ordinal": 66,
+  "language": "Bikeshed",
+  "timestamp_utc": "2026-12-24T21:43:23Z",
+  "platform": "GitHub-hosted runner ubuntu-24.04 (image 20261129.29.1), Ubuntu 24.04.5 LTS x86_64",
+  "scope": "Picture of the unchanged main sample. The recorded verification stays as it is.",
+  "toolchain": "Bikeshed 7.1.3, and Google Chrome 158",
+  "difference_from_recorded_test": "The recorded test ran on Windows.",
+  "ci": {
+    "workflow": ".github/workflows/capture-screenshots.yml",
+    "workflow_commit": "b956b5620c6757180a6f5a17e319156f3e453fcf",
+    "workflow_commit_note": "Commit of the temporary branch screenshots-capture, which was deleted after the runs. The script of this sample was published unchanged.",
+    "script": "tools/screenshots/066.sh",
+    "script_sha256": "fa51c0568076947431302466ebbdc65b151483e6485351c3bf7d7e17178cb9f9",
+    "run_url": "https://github.com/amrierscuo/github-linguist-hello-world-corpus/actions/runs/51672094366",
+    "job_url": "https://github.com/amrierscuo/github-linguist-hello-world-corpus/actions/runs/51672094366/job/159726784090"
+  },
+  "sample_sha256": {
+    "hello.bs": "805285f85a8102381d48aeea65b85cfec8d8a1962082ebc10ff1ccf489fa3714"
+  },
+  "versions": [
+    "tool: Bikeshed 7.1.3",
+    "Google Chrome 158.0.8127.88",
+    "805285f85a8102381d48aeea65b85cfec8d8a1962082ebc10ff1ccf489fa3714  hello.bs",
+    "9daf6bfd25aeae6a7ccf76b81b15ae1bfabad73cf25f7186004f3d8dfc9a07c0  hello.html",
+    "78cedba5e33dc8c3ade6d60ad30574ee5ecb4bafb33e7bf4bf771c1cabd7ac44  bikeshed-7.1.3.tar.gz"
+  ],
+  "screenshot": {
+    "file": "screenshot_20261224.png",
+    "sha256": "3103cd8653f8d23075577b84b0d83d586c756dcb4a144d929c43f527f771b147",
+    "width": 1068,
+    "height": 975,
+    "content": "Part of the page that Bikeshed 7.1.3 made from the sample, shown in Google Chrome. The head of the page and the sections after the greeting were left out.",
+    "part_of_a_window_or_page": true
+  },
+  "credit_and_license": "Bikeshed is released under CC0 1.0. The page is not a W3C document.",
+  "links": {
+    "Bikeshed": "https://speced.github.io/bikeshed/",
+    "CC0 1.0": "https://creativecommons.org/publicdomain/zero/1.0/"
+  }
+}

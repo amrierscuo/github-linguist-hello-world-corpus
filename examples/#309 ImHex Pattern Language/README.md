@@ -8,6 +8,16 @@ Run `plcli format -p hello.hexpat -i hello.txt -o result.json -f json; URL-decod
 
 [Commands, toolchain, output and SHA-256](verification/native_20261118_wave736_main.json).
 
+## Screenshot
+
+![Screenshot of the ImHex Pattern Language sample](verification/screenshot_20261224.png)
+
+Complete window of ImHex 1.38.1 with the pattern of the sample and the file hello.txt. The pattern marks the 13 bytes of the greeting. The recorded test used the pattern library of the same version, without a window.
+
+ImHex, by WerWolv and contributors, GNU GPL 2.0 only. The image is under the same license. Icons: VS Codicons by Microsoft (CC BY 4.0), Blender icons (CC BY-SA 4.0) and Tabler Icons, © 2020-2025 Paweł Kuna (MIT License). The image is excluded from the project's MIT License. [Tabler Icons notice](../../site/screenshots/Tabler-MIT-2025.txt), [GNU GPL 2.0](../../site/screenshots/licenses/GPL-2.0.txt), [Source of ImHex 1.38.1](https://github.com/WerWolv/ImHex/tree/v1.38.1), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
+
+Taken on December 24, 2026 on a GitHub-hosted Ubuntu 24.04 runner: [script](../../tools/screenshots/309.sh), [GitHub Actions job](https://github.com/amrierscuo/github-linguist-hello-world-corpus/actions/runs/51675652913/job/159738507382), [record with versions and SHA-256](verification/screenshot_20261224.json).
+
 <details>
 <summary>Earlier instructions and evidence</summary>
 

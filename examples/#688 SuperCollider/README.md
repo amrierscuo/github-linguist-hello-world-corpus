@@ -41,6 +41,16 @@ syntax and behavior verified separately for `.scd` and `.sc`.
 
 The WSL warnings about realtime scheduling and about the permissions of the XDG runtime directory do not prevent the programs from exiting with 0. The test covers strings and class methods; it does not certify audio synthesis or device access. The [previous probes](verification/native.json) are kept as historical evidence.
 
+## Screenshot
+
+![Screenshot of the SuperCollider sample](verification/screenshot_20261224.png)
+
+Complete window of the SuperCollider IDE 3.13.0 after it ran the sample, with its text size set to 13. The greeting is in the post window at the right. The help panel was closed. The recorded test ran the same version without a window.
+
+SuperCollider, by its developers, GNU GPL 3.0. The image is under the same license. The image is excluded from the project's MIT License. [GNU GPL 3.0](../../site/screenshots/licenses/GPL-3.0.txt), [Source of SuperCollider 3.13.0](https://github.com/supercollider/supercollider/tree/Version-3.13.0).
+
+Taken on December 24, 2026 on a GitHub-hosted Ubuntu 24.04 runner: [script](../../tools/screenshots/688.sh), [GitHub Actions job](https://github.com/amrierscuo/github-linguist-hello-world-corpus/actions/runs/51672094366/job/159726784536), [record with versions and SHA-256](verification/screenshot_20261224.json).
+
 ## Primary sources
 
 - [String in SuperCollider](https://doc.sccode.org/Classes/String.html)

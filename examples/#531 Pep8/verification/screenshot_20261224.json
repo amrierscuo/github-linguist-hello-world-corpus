@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "ordinal": 531,
+  "language": "Pep8",
+  "timestamp_utc": "2026-12-24T22:09:08Z",
+  "platform": "GitHub-hosted runner ubuntu-24.04 (image 20261129.29.1), Ubuntu 24.04.5 LTS x86_64",
+  "scope": "Picture of the unchanged main sample. The recorded verification stays as it is.",
+  "toolchain": "Pep/8 8.3, the graphical program, built from its source",
+  "difference_from_recorded_test": "The recorded test used the terminal programs of Pep/8 8.1.0.",
+  "ci": {
+    "workflow": ".github/workflows/capture-screenshots.yml",
+    "workflow_commit": "5bbe0ae885faad0faa65b1cef79f4e11db1cf15b",
+    "workflow_commit_note": "Commit of the temporary branch screenshots-capture, which was deleted after the runs. The script of this sample was published unchanged.",
+    "script": "tools/screenshots/531.sh",
+    "script_sha256": "23e0188125236d5c0b451ff996801fc0dac70f9ce02e5e5073094c293a433b3e",
+    "run_url": "https://github.com/amrierscuo/github-linguist-hello-world-corpus/actions/runs/51675652913",
+    "job_url": "https://github.com/amrierscuo/github-linguist-hello-world-corpus/actions/runs/51675652913/job/159738507418"
+  },
+  "sample_sha256": {
+    "hello.pep": "4c59cf76c58ec0738b1addfccf4e77cdfe14fa40784afbcd04859e509af61261"
+  },
+  "versions": [
+    "Pep/8 8.3, commit 1fd697cebdeceb29ed3884a67deb247f10913f7b",
+    "5.15.13",
+    "4c59cf76c58ec0738b1addfccf4e77cdfe14fa40784afbcd04859e509af61261  hello.pep"
+  ],
+  "screenshot": {
+    "file": "screenshot_20261224.png",
+    "sha256": "aad539d165c7895e033a3ce35209597149c45060299c0a02ccb9c11bed8a354d",
+    "width": 900,
+    "height": 508,
+    "content": "Part of the window of Pep/8 8.3 after it ran the sample: the source code, the object code, the assembler listing, the processor, the input and the output. The menu and the toolbar were left out.",
+    "part_of_a_window_or_page": true
+  },
+  "credit_and_license": "Pep/8, © 2009 J. Stanley Warford, Pepperdine University, GNU GPL 3.0 or later. The image is under the same license.",
+  "links": {
+    "Source of Pep/8 8.3": "https://github.com/StanWarford/pep8/tree/v8.3"
+  }
+}

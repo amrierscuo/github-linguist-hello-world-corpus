@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "ordinal": 348,
+  "language": "Jupyter Notebook",
+  "timestamp_utc": "2026-12-24T22:08:54Z",
+  "platform": "GitHub-hosted runner ubuntu-24.04 (image 20261129.29.1), Ubuntu 24.04.5 LTS x86_64",
+  "scope": "Picture of the unchanged main sample. The recorded verification stays as it is.",
+  "toolchain": "Jupyter Notebook 7.7.0 with ipykernel 7.1.0 and nbformat 5.10.4, and Google Chrome 158",
+  "difference_from_recorded_test": "The recorded test ran the same cell on Windows, without a browser.",
+  "ci": {
+    "workflow": ".github/workflows/capture-screenshots.yml",
+    "workflow_commit": "5bbe0ae885faad0faa65b1cef79f4e11db1cf15b",
+    "workflow_commit_note": "Commit of the temporary branch screenshots-capture, which was deleted after the runs. The script of this sample was published unchanged.",
+    "script": "tools/screenshots/348.sh",
+    "script_sha256": "3fc00ac2e5fac14af34f8dbd8b7ca14329be84fad01d6876c80c2fd71e2c50a2",
+    "run_url": "https://github.com/amrierscuo/github-linguist-hello-world-corpus/actions/runs/51675652913",
+    "job_url": "https://github.com/amrierscuo/github-linguist-hello-world-corpus/actions/runs/51675652913/job/159738507385"
+  },
+  "sample_sha256": {
+    "hello.ipynb": "7a7e7f0b58c4e436e64e497e1ac2f8f3ef060da6eed9ac38b9d90ea846062a2d"
+  },
+  "versions": [
+    "notebook 7.7.0",
+    "ipykernel 7.1.0 nbformat 5.10.4 jupyterlab 4.7.0",
+    "7a7e7f0b58c4e436e64e497e1ac2f8f3ef060da6eed9ac38b9d90ea846062a2d  hello.ipynb",
+    "763b5ec6c5b7776f6a8d7ce09b267693b4e5ce75cb50ae696aaefb3c85e1ea4c  ipykernel-7.1.0-py3-none-any.whl",
+    "57101923d0a2e5ab437b8debfecc4c9b5226e3b1b876c0fe7a35fc140e0043ef  notebook-7.7.0-py3-none-any.whl"
+  ],
+  "screenshot": {
+    "file": "screenshot_20261224.png",
+    "sha256": "c77c07cf8ce5b6ebdf5b41104fc261c10edcd1a006b895f178ab6057b92c6b90",
+    "width": 1440,
+    "height": 776,
+    "content": "Page of the sample in Jupyter Notebook 7.7.0 after its cell ran. The header above the menu was left out.",
+    "part_of_a_window_or_page": true
+  },
+  "credit_and_license": "Jupyter Notebook, © 2001-2015 IPython Development Team and © 2015 Jupyter Development Team, BSD 3-Clause License. The full notice is kept with the image.",
+  "trademark": "Jupyter is a registered trademark of LF Charities.",
+  "links": {
+    "Jupyter": "https://jupyter.org/"
+  }
+}

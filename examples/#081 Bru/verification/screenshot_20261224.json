@@ -1,0 +1,46 @@
+{
+  "schema_version": 1,
+  "ordinal": 81,
+  "language": "Bru",
+  "timestamp_utc": "2026-12-24T22:08:54Z",
+  "platform": "GitHub-hosted runner ubuntu-24.04 (image 20261129.29.1), Ubuntu 24.04.5 LTS x86_64",
+  "scope": "Picture of the unchanged main sample. The recorded verification stays as it is.",
+  "toolchain": "Bruno 4.2.1, the desktop program",
+  "difference_from_recorded_test": "The recorded test used the command-line program with the same version number, on Windows.",
+  "ci": {
+    "workflow": ".github/workflows/capture-screenshots.yml",
+    "workflow_commit": "5bbe0ae885faad0faa65b1cef79f4e11db1cf15b",
+    "workflow_commit_note": "Commit of the temporary branch screenshots-capture, which was deleted after the runs. The script of this sample was published unchanged.",
+    "script": "tools/screenshots/081.sh",
+    "script_sha256": "3cecd66ae0ea5d70f8fa8aa5ad1994e24b3c6d1c309de2510f9e19bf3c5adca9",
+    "run_url": "https://github.com/amrierscuo/github-linguist-hello-world-corpus/actions/runs/51675652913",
+    "job_url": "https://github.com/amrierscuo/github-linguist-hello-world-corpus/actions/runs/51675652913/job/159738507329"
+  },
+  "sample_sha256": {
+    "bruno.json": "e0f95bdcbb1917ddd6c45237e847c783b2e0c6cdffa04c9a3693658799e8a72c",
+    "hello.bru": "217379f0f9ce151a7ba961959da7d73372807db4d4ccfb1f60a442a0a057d5ef",
+    "hello.txt": "c98c24b677eff44860afea6f493bbaec5bb1c4cbb209c6fc2bbb47f66ff2ad31"
+  },
+  "versions": [
+    "Bruno desktop 4.2.1, playwright-core 1.62.1",
+    "217379f0f9ce151a7ba961959da7d73372807db4d4ccfb1f60a442a0a057d5ef  hello.bru",
+    "c98c24b677eff44860afea6f493bbaec5bb1c4cbb209c6fc2bbb47f66ff2ad31  hello.txt",
+    "e0f95bdcbb1917ddd6c45237e847c783b2e0c6cdffa04c9a3693658799e8a72c  bruno.json",
+    "7c36f0d7f15899bb48ab298d362da2741edc392c702faf13dd96ee12afd47a88  bruno.deb"
+  ],
+  "screenshot": {
+    "file": "screenshot_20261224.png",
+    "sha256": "b3f0b47b4d636dd89c7b34df248d4906eae9be2f4b3d0712a14d11e747cbd64a",
+    "width": 1200,
+    "height": 620,
+    "content": "Complete window of Bruno 4.2.1 after it sent the request of the sample. The answer is at the right. It came from a small test server on the same computer, which held the file hello.txt of this example.",
+    "part_of_a_window_or_page": false
+  },
+  "credit_and_license": "Bruno, © 2022 Anoop M D, Anusree P S and Contributors, MIT License. Icons: Tabler Icons, © 2020-2022 Paweł Kuna, MIT License. Both notices are kept with the image. Dog logo: OpenMoji, CC BY-SA 4.0.",
+  "trademark": "Bruno is a trademark of Anoop M D.",
+  "links": {
+    "Bruno": "https://www.usebruno.com/",
+    "OpenMoji": "https://openmoji.org/",
+    "CC BY-SA 4.0": "https://creativecommons.org/licenses/by-sa/4.0/"
+  }
+}

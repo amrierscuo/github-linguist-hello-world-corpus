@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "ordinal": 153,
+  "language": "D2",
+  "timestamp_utc": "2026-12-24T21:43:39Z",
+  "platform": "GitHub-hosted runner ubuntu-24.04 (image 20261129.29.1), Ubuntu 24.04.5 LTS x86_64",
+  "scope": "Picture of the unchanged main sample. The recorded verification stays as it is.",
+  "toolchain": "D2 0.9.0",
+  "difference_from_recorded_test": null,
+  "ci": {
+    "workflow": ".github/workflows/capture-screenshots.yml",
+    "workflow_commit": "b956b5620c6757180a6f5a17e319156f3e453fcf",
+    "workflow_commit_note": "Commit of the temporary branch screenshots-capture, which was deleted after the runs. The script of this sample was published unchanged.",
+    "script": "tools/screenshots/153.sh",
+    "script_sha256": "490f7917af1783a1670bd75215c973011b9ab3588400d2f35155310e7929f826",
+    "run_url": "https://github.com/amrierscuo/github-linguist-hello-world-corpus/actions/runs/51672094366",
+    "job_url": "https://github.com/amrierscuo/github-linguist-hello-world-corpus/actions/runs/51672094366/job/159726784126"
+  },
+  "sample_sha256": {
+    "hello.d2": "c594b1aece94d1599c0322472cfc68614e8c5f6596d040391f89993b16ac5fcb"
+  },
+  "versions": [
+    "tool: D2 v0.9.0",
+    "c594b1aece94d1599c0322472cfc68614e8c5f6596d040391f89993b16ac5fcb  hello.d2",
+    "5669ddc46b99e942cc96078f4a4e36d5e62103348f4c05179ede27802fdd87a9  d2-v0.9.0-linux-amd64.tar.gz"
+  ],
+  "screenshot": {
+    "file": "screenshot_20261224.png",
+    "sha256": "bf8256acefe73cf0b9218d66a0f8594d8b153ecee63b9c388e349235397e3fd4",
+    "width": 1432,
+    "height": 864,
+    "content": "Complete diagram drawn by D2 0.9.0.",
+    "part_of_a_window_or_page": false
+  },
+  "credit_and_license": "The image contains only this project's diagram. D2 is distributed under the Mozilla Public License 2.0.",
+  "links": {
+    "D2": "https://d2lang.com/"
+  }
+}

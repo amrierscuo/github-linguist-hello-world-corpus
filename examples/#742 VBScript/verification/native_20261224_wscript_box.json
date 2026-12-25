@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "ordinal": 742,
+  "language": "VBScript",
+  "timestamp_utc": "2026-12-24T20:23:10Z",
+  "platform": "Microsoft Windows 11 Home 26H2, build 26300.10251, x64, standard user, interactive desktop",
+  "scope": "Main sample hello.vbs opened unchanged with the windowed script host. The console run of 2026-10-08 keeps its own record in result.json.",
+  "toolchain": "Microsoft Windows Script Host, wscript.exe 10.0.26100.4768, with vbscript.dll 10.0.26100.8457",
+  "procedure": "wscript.exe opened hello.vbs; the message box was moved in front of a plain white form, its text was read with WM_GETTEXT, the box was captured from the screen inside its visible frame, and it was closed with WM_CLOSE.",
+  "cases": [
+    {
+      "extension": ".vbs",
+      "folder": ".",
+      "files": [
+        "hello.vbs"
+      ],
+      "sha256": {
+        "hello.vbs": "6d85ffe6e7a154a70ba38d4d9472884c418e262e1a54393f7d81cf1c6008a29f"
+      },
+      "box_title": "Windows Script Host",
+      "box_text": "Hello, World!",
+      "exit_code": 0,
+      "expected": "WScript.Echo shows Hello, World! in a message box.",
+      "match": true
+    }
+  ],
+  "screenshot": {
+    "file": "native_20261224_wscript_box.png",
+    "sha256": "5fb5d3140c11e569f28db9456e0dc06fc2925a9da59f159a4e0c4483a8cc78f0",
+    "note": "Complete message box of Microsoft Windows Script Host on Microsoft Windows 11, not changed. Used with permission from Microsoft."
+  },
+  "path_normalization": "No user paths are recorded."
+}

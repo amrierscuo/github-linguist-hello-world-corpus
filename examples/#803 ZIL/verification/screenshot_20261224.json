@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "ordinal": 803,
+  "language": "ZIL",
+  "timestamp_utc": "2026-12-24T22:34:27Z",
+  "platform": "GitHub-hosted runner ubuntu-24.04 (image 20261129.29.1), Ubuntu 24.04.5 LTS x86_64",
+  "scope": "Picture of the unchanged main sample. The recorded verification stays as it is.",
+  "toolchain": "ZILF and ZAPF 1.9, and Frotz 2.55 with its SDL window, built from its source",
+  "difference_from_recorded_test": "The recorded test made the story on Windows and played it in the text-only version of Frotz 2.54.",
+  "ci": {
+    "workflow": ".github/workflows/capture-screenshots.yml",
+    "workflow_commit": "a0bb0d672aca69c6a521193975ee6ea3ec60ff42",
+    "workflow_commit_note": "Commit of the temporary branch screenshots-capture, which was deleted after the runs. The script of this sample was published unchanged.",
+    "script": "tools/screenshots/803.sh",
+    "script_sha256": "e1c1ec1ec1d20358adccac0324241573b95631ada1672ade945c328be69d847a",
+    "run_url": "https://github.com/amrierscuo/github-linguist-hello-world-corpus/actions/runs/51679171254",
+    "job_url": "https://github.com/amrierscuo/github-linguist-hello-world-corpus/actions/runs/51679171254/job/159750133459"
+  },
+  "sample_sha256": {
+    "hello.zil": "73f05f00a02490d45f853ea6e66964ed6346f9ec5e9620ab0cd9cadb1fbb6dc6",
+    "variants/mud-6f2646fc/hello.mud": "73f05f00a02490d45f853ea6e66964ed6346f9ec5e9620ab0cd9cadb1fbb6dc6"
+  },
+  "versions": [
+    "ZILF 1.9",
+    "FROTZ V2.55     SDL interface.",
+    "Commit date:    2025-02-01 14:36:37 -0800",
+    "Git commit:     acf205585a9472d27c07c0fe62da4b8bc89d1ec7",
+    "Notes:          Official release.",
+    "  Frotz was originally written by Stefan Jokisch.",
+    "  It complies with standard 1.1 of the Z-Machine Standard.",
+    "  It was ported to Unix by Galen Hazelwood.",
+    "  It is distributed under the GNU General Public License version 2 or",
+    "frotz source: https://gitlab.com/DavidGriffith/frotz tag 2.55 commit acf205585a9472d27c07c0fe62da4b8bc89d1ec7",
+    "06ff0e59eff6e6896fd9ce71d16c100365abbc537cf030f2bd31beb9384d0155  zilf.tar.gz",
+    "hello.z3 sha256 6d3af4c8d8d48be699049f6d2fecf85d788de7c2e713af25d61a17b09ec2c34b",
+    "sample sha256 73f05f00a02490d45f853ea6e66964ed6346f9ec5e9620ab0cd9cadb1fbb6dc6"
+  ],
+  "screenshot": {
+    "file": "screenshot_20261224.png",
+    "sha256": "081b0332bc00ec4103688933036009e3b1ea669856cbda2f6a1c6e839794541f",
+    "width": 640,
+    "height": 400,
+    "content": "Complete window of the story player Frotz 2.55. It plays the story that ZILF and ZAPF 1.9 made from the sample.",
+    "part_of_a_window_or_page": false
+  },
+  "credit_and_license": "Frotz, by Stefan Jokisch, Aldo Cumani, David Griffith and contributors, GNU GPL 2.0 or later. The image is under the same license.",
+  "links": {
+    "Source of Frotz 2.55": "https://gitlab.com/DavidGriffith/frotz/-/tree/2.55",
+    "ZILF": "https://github.com/taradinoc/zilf"
+  }
+}

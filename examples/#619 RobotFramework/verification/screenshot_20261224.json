@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "ordinal": 619,
+  "language": "RobotFramework",
+  "timestamp_utc": "2026-12-24T22:09:59Z",
+  "platform": "GitHub-hosted runner ubuntu-24.04 (image 20261129.29.1), Ubuntu 24.04.5 LTS x86_64",
+  "scope": "Picture of the unchanged main sample. The recorded verification stays as it is.",
+  "toolchain": "Robot Framework 7.5, and Google Chrome 158",
+  "difference_from_recorded_test": "The recorded test ran the same version on Windows.",
+  "ci": {
+    "workflow": ".github/workflows/capture-screenshots.yml",
+    "workflow_commit": "5bbe0ae885faad0faa65b1cef79f4e11db1cf15b",
+    "workflow_commit_note": "Commit of the temporary branch screenshots-capture, which was deleted after the runs. The script of this sample was published unchanged.",
+    "script": "tools/screenshots/619.sh",
+    "script_sha256": "0cf8385b73ca510d360e5efacbc865b929bf9f561d4151abc7cd5a00ebdaf446",
+    "run_url": "https://github.com/amrierscuo/github-linguist-hello-world-corpus/actions/runs/51675652913",
+    "job_url": "https://github.com/amrierscuo/github-linguist-hello-world-corpus/actions/runs/51675652913/job/159738507732"
+  },
+  "sample_sha256": {
+    "hello.robot": "0814dd30d5b9a76ad959eb2a7d7bee843c24433aaa267f3f6423321dcaf0ee81"
+  },
+  "versions": [
+    "Robot Framework 7.5 (Python 3.12.3 on linux)",
+    "0814dd30d5b9a76ad959eb2a7d7bee843c24433aaa267f3f6423321dcaf0ee81  hello.robot",
+    "5a194db36524604fafa1da89adebc837db9a95adf15ffd746e09ce98251e6c68  robotframework-7.5-py3-none-any.whl"
+  ],
+  "screenshot": {
+    "file": "screenshot_20261224.png",
+    "sha256": "5c7e505bcfcaca349ca875d72084822d3afe334ec7956a9c3e31792cf572e225",
+    "width": 1216,
+    "height": 455,
+    "content": "Test of the sample in the log that Robot Framework® 7.5 wrote, shown in Google Chrome. The first step is open and shows the greeting. The title, the statistics and the entry of the suite were left out.",
+    "part_of_a_window_or_page": true
+  },
+  "credit_and_license": "Robot Framework is distributed under the Apache License 2.0. Icons: Open Iconic, © 2014 Waybury, MIT License. Their notice is kept with the image.",
+  "trademark": "Robot Framework® and its visual identity are registered trademarks of the Robot Framework ry (Robot Framework Foundation), used with permission.",
+  "links": {
+    "Robot Framework": "https://robotframework.org/",
+    "License of its visual identity": "https://github.com/robotframework/visual-identity"
+  }
+}

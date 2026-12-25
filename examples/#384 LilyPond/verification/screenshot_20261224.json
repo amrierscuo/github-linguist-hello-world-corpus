@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "ordinal": 384,
+  "language": "LilyPond",
+  "timestamp_utc": "2026-12-24T21:45:26Z",
+  "platform": "GitHub-hosted runner ubuntu-24.04 (image 20261129.29.1), Ubuntu 24.04.5 LTS x86_64",
+  "scope": "Picture of the unchanged main sample. The recorded verification stays as it is.",
+  "toolchain": "GNU LilyPond 2.24.4",
+  "difference_from_recorded_test": null,
+  "ci": {
+    "workflow": ".github/workflows/capture-screenshots.yml",
+    "workflow_commit": "b956b5620c6757180a6f5a17e319156f3e453fcf",
+    "workflow_commit_note": "Commit of the temporary branch screenshots-capture, which was deleted after the runs. The script of this sample was published unchanged.",
+    "script": "tools/screenshots/384.sh",
+    "script_sha256": "c66cef8355a1d7993860c427ab6c7066ac680ef4f4db74ed19b7f94bcbbcb223",
+    "run_url": "https://github.com/amrierscuo/github-linguist-hello-world-corpus/actions/runs/51672094366",
+    "job_url": "https://github.com/amrierscuo/github-linguist-hello-world-corpus/actions/runs/51672094366/job/159726784178"
+  },
+  "sample_sha256": {
+    "hello.ly": "443141bf743ab8936eb72b0fcd4394ecbb390d5cec42e5ac78d59013761a33a3"
+  },
+  "versions": [
+    "GNU LilyPond 2.24.4 (running Guile 2.2)",
+    "443141bf743ab8936eb72b0fcd4394ecbb390d5cec42e5ac78d59013761a33a3  hello.ly",
+    "53bc1df875ee56dabe56ae1f0b4550237e0c9acc837b60f0ef8c42fc35a68641  lilypond-2.24.4-linux-x86_64.tar.gz"
+  ],
+  "screenshot": {
+    "file": "screenshot_20261224.png",
+    "sha256": "983f0a264808d45ca51a308cbf6698269da6fa097363139c4cd8a68d21bb2fd7",
+    "width": 714,
+    "height": 364,
+    "content": "Complete score that GNU LilyPond 2.24.4 made from the sample, with its paper size set to A7. The empty part of the page was cut away.",
+    "part_of_a_window_or_page": false
+  },
+  "credit_and_license": "The image contains only this project's score. LilyPond is distributed under the GNU GPL 3.0 or later.",
+  "links": {
+    "LilyPond": "https://lilypond.org/"
+  }
+}

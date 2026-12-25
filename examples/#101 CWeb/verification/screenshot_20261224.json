@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "ordinal": 101,
+  "language": "CWeb",
+  "timestamp_utc": "2026-12-24T22:08:54Z",
+  "platform": "GitHub-hosted runner ubuntu-24.04 (image 20261129.29.1), Ubuntu 24.04.5 LTS x86_64",
+  "scope": "Picture of the unchanged main sample. The recorded verification stays as it is.",
+  "toolchain": "CWEAVE 4.8 and pdfTeX of TeX Live 2023 (Ubuntu packages)",
+  "difference_from_recorded_test": null,
+  "ci": {
+    "workflow": ".github/workflows/capture-screenshots.yml",
+    "workflow_commit": "5bbe0ae885faad0faa65b1cef79f4e11db1cf15b",
+    "workflow_commit_note": "Commit of the temporary branch screenshots-capture, which was deleted after the runs. The script of this sample was published unchanged.",
+    "script": "tools/screenshots/101.sh",
+    "script_sha256": "1524e621a8deaf6cc1d88a39f3da731704f18b8d4d534973941f918a997ebbe7",
+    "run_url": "https://github.com/amrierscuo/github-linguist-hello-world-corpus/actions/runs/51675652913",
+    "job_url": "https://github.com/amrierscuo/github-linguist-hello-world-corpus/actions/runs/51675652913/job/159738507333"
+  },
+  "sample_sha256": {
+    "hello.w": "08492451af9812c7cf931adb717099d6d2dcd3e3fe622d1052b4f6719e433f33"
+  },
+  "versions": [
+    "tool: CWEAVE 4.8 (TeX Live 2023/Debian)",
+    "pdfTeX 3.141592653-2.6-1.40.25 (TeX Live 2023/Debian)",
+    "texlive-base 2023.20240207-1",
+    "texlive-binaries 2023.20230311.66589-9build3",
+    "texlive-extra-utils 2023.20240207-1",
+    "08492451af9812c7cf931adb717099d6d2dcd3e3fe622d1052b4f6719e433f33  hello.w"
+  ],
+  "screenshot": {
+    "file": "screenshot_20261224.png",
+    "sha256": "5eb57ed79457d823dd84a5a30497b139a28c78c077b6f79af97aa760cfa39217",
+    "width": 1508,
+    "height": 495,
+    "content": "First page of the sample, typeset by CWEAVE 4.8 and pdfTeX of TeX Live 2023. The empty part of the page was cut away.",
+    "part_of_a_window_or_page": false
+  },
+  "credit_and_license": "The image contains only this project's typeset sample. CWEB is by Donald E. Knuth and Silvio Levy.",
+  "links": {
+    "CWEB": "https://www-cs-faculty.stanford.edu/~knuth/cweb.html"
+  }
+}

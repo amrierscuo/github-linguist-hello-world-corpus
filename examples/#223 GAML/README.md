@@ -8,6 +8,16 @@ Run `bash gama-headless.sh input.xml outputs`.
 
 [Commands, toolchain, output and SHA-256](verification/native_20261118_wave736_main.json).
 
+## Screenshot
+
+![Screenshot of the GAML sample](verification/screenshot_20261224.png)
+
+Complete window of GAMA 2025.06.4 after the experiment of the sample started, with its text enlarged. The greeting is in the console. The recorded test ran the same version without a window.
+
+GAMA, © 2007-2025 UMI 209 UMMISCO IRD/SU & Partners, GNU GPL 3.0. The image is under the same license. The window is built on the Eclipse platform, Eclipse Public License 2.0. The image is excluded from the project's MIT License. [GNU GPL 3.0](../../site/screenshots/licenses/GPL-3.0.txt), [Source of GAMA 2025.06.4](https://github.com/gama-platform/gama/tree/2025.06.4).
+
+Taken on December 24, 2026 on a GitHub-hosted Ubuntu 24.04 runner: [script](../../tools/screenshots/223.sh), [GitHub Actions job](https://github.com/amrierscuo/github-linguist-hello-world-corpus/actions/runs/51679171254/job/159750133410), [record with versions and SHA-256](verification/screenshot_20261224.json).
+
 <details>
 <summary>Earlier instructions and evidence</summary>
 

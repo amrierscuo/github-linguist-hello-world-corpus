@@ -34,6 +34,16 @@ local path substitutions; `<corpus>` identifies the final sources verified
 first in staging. Tool availability checks alone do not establish parsing or execution.
 Dependencies and build outputs stay in the working directory.
 
+## Screenshot
+
+![Screenshot of the Jupyter Notebook sample](verification/screenshot_20261224.png)
+
+Page of the sample in Jupyter Notebook 7.7.0 after its cell ran. The header above the menu was left out. The recorded test ran the same cell on Windows, without a browser.
+
+Jupyter Notebook, © 2001-2015 IPython Development Team and © 2015 Jupyter Development Team, BSD 3-Clause License. The full notice is kept with the image. Jupyter is a registered trademark of LF Charities. The image is excluded from the project's MIT License. [Jupyter notice](../../site/screenshots/Jupyter-BSD-3-Clause.txt), [Jupyter](https://jupyter.org/).
+
+Taken on December 24, 2026 on a GitHub-hosted Ubuntu 24.04 runner: [script](../../tools/screenshots/348.sh), [GitHub Actions job](https://github.com/amrierscuo/github-linguist-hello-world-corpus/actions/runs/51675652913/job/159738507385), [record with versions and SHA-256](verification/screenshot_20261224.json).
+
 ## Primary sources
 
 - [https://nbformat.readthedocs.io/en/latest/](https://nbformat.readthedocs.io/en/latest/)

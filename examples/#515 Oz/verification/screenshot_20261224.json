@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "ordinal": 515,
+  "language": "Oz",
+  "timestamp_utc": "2026-12-24T21:44:29Z",
+  "platform": "GitHub-hosted runner ubuntu-24.04 (image 20261129.29.1), Ubuntu 24.04.5 LTS x86_64",
+  "scope": "Picture of the unchanged main sample. The recorded verification stays as it is.",
+  "toolchain": "Mozart 2.0.1 with its Browser",
+  "difference_from_recorded_test": "The recorded test ran the same version without a window.",
+  "ci": {
+    "workflow": ".github/workflows/capture-screenshots.yml",
+    "workflow_commit": "b956b5620c6757180a6f5a17e319156f3e453fcf",
+    "workflow_commit_note": "Commit of the temporary branch screenshots-capture, which was deleted after the runs. The script of this sample was published unchanged.",
+    "script": "tools/screenshots/515.sh",
+    "script_sha256": "137007d532676080f6e5b0766ba950908477aba249e3bc88c3adbeb3e87df271",
+    "run_url": "https://github.com/amrierscuo/github-linguist-hello-world-corpus/actions/runs/51672094366",
+    "job_url": "https://github.com/amrierscuo/github-linguist-hello-world-corpus/actions/runs/51672094366/job/159726784539"
+  },
+  "sample_sha256": {
+    "hello.oz": "35c832485a18cf475ff7c294714c13b1f4164ffac125181793b75ab21d7a5bf2"
+  },
+  "versions": [
+    "Mozart package version: 2.0.1",
+    "ozwish from the package",
+    "35c832485a18cf475ff7c294714c13b1f4164ffac125181793b75ab21d7a5bf2  hello.oz",
+    "e9a956a43246cac61073d9bb5b6e5d35beeb256df124aa161137fa1636cc9e53  mozart2.deb"
+  ],
+  "screenshot": {
+    "file": "screenshot_20261224.png",
+    "sha256": "92b278f6dab25ac1731ac485b5a7286f4af55d819d1a937669bc5bc622b8ff2d",
+    "width": 460,
+    "height": 220,
+    "content": "Complete Browser window of Mozart 2.0.1, with its text size set to 24. The Strings option is on, so the greeting appears as text and not as a list of numbers.",
+    "part_of_a_window_or_page": false
+  },
+  "credit_and_license": "Mozart, © 2011-2012 Université catholique de Louvain, BSD 2-Clause License. The full notice is kept with the image.",
+  "links": {
+    "Mozart": "https://github.com/mozart/mozart2"
+  }
+}

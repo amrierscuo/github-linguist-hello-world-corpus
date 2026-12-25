@@ -10,6 +10,16 @@ Run `red-cli-066 then do %hello.red and quit 0`.
 
 [Earlier evidence](verification/native.json).
 
+## Screenshot
+
+![Screenshot of the Red sample](verification/screenshot_20261224.png)
+
+Complete graphical console of Red 0.6.6 after it ran the sample, with its text enlarged. The recorded test used the text console of the same version.
+
+Red, © 2011-2019 Red Foundation, Boost Software License 1.0 for the console and BSD 3-Clause License for the rest. Both notices are kept with the image. The image is excluded from the project's MIT License. [Red console notice](../../site/screenshots/Red-BSL-BSD.txt), [Red notice](../../site/screenshots/Red-BSD-3.txt), [Red](https://www.red-lang.org/).
+
+Taken on December 24, 2026 on a GitHub-hosted Ubuntu 24.04 runner: [script](../../tools/screenshots/607.sh), [GitHub Actions job](https://github.com/amrierscuo/github-linguist-hello-world-corpus/actions/runs/51672094366/job/159726784620), [record with versions and SHA-256](verification/screenshot_20261224.json).
+
 <details>
 <summary>Earlier instructions and evidence</summary>
 

@@ -1,0 +1,8 @@
+741.png: complete window of the Microsoft Visual Basic for Applications editor in Microsoft Excel for Microsoft 365, on Microsoft Windows 11.
+742.png: complete message box of Microsoft Windows Script Host on Microsoft Windows 11.
+
+Used with permission from Microsoft.
+
+These images contain Microsoft copyrighted content. They are excluded from the MIT License of this project, and this project grants no further rights to them.
+
+Rules: https://www.microsoft.com/en-us/legal/intellectualproperty/copyright/permissions

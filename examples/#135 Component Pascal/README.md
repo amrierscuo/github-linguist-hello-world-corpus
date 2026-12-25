@@ -2,7 +2,7 @@
 
 ## Verified on December 18, 2026 with BlackBox Component Builder 1.7.2
 
-BlackBox Component Builder 1.7.2 (BlackBox Framework Center) compiled the unchanged `Hello.cp` (Dev > Compile) on Windows 11, and executing the exported command `Hello.Say` (Dev > Execute) wrote Hello, World! to the BlackBox Log. [Evidence](verification/native_20261218_blackbox_172.json), [screenshot of the Log text](verification/native_20261218_blackbox_log_text.png). The screenshot shows text drawn by BlackBox, whose BSD 2-Clause License applies.
+BlackBox Component Builder 1.7.2 (BlackBox Framework Center) compiled the unchanged `Hello.cp` (Dev > Compile) on Windows 11, and executing the exported command `Hello.Say` (Dev > Execute) wrote Hello, World! to the BlackBox Log. [Evidence](verification/native_20261218_blackbox_172.json), [screenshot of the Log text](verification/native_20261218_blackbox_log_text.png). The screenshot shows text of BlackBox, whose [BSD 2-Clause notice](../../site/screenshots/BlackBox-BSD-2-Clause.txt) applies.
 
 ## Earlier run on November 18, 2026 (Gardens Point Component Pascal JVM v1.4.07, unofficial, superseded)
 

@@ -4,6 +4,16 @@
 
 Inno Setup 6.7.4 (ISCC) compiled the unchanged `hello.iss` on Windows 11. The setup it produced showed a message box with the text Hello, World! and an OK button as soon as the wizard initialized; after OK the wizard opened and was closed with Exit Setup. Nothing was installed. [Evidence, with the text of the box](verification/native_20261218_inno_setup_674.json).
 
+## Screenshot
+
+![Screenshot of the Inno Setup sample](verification/screenshot_20261224.png)
+
+Complete message box of the setup program that Inno Setup 6.7.4 made from the sample. Wine 9.0 ran it on Linux and drew the window, at double size, so this is not a Windows window. The recorded test ran the setup program on Windows 11.
+
+Wine, © the Wine project authors, GNU LGPL 2.1 or later. The image is under the same license. Inno Setup is by Jordan Russell and Martijn Laan. The image is excluded from the project's MIT License. [GNU LGPL 2.1](../../site/screenshots/licenses/LGPL-2.1.txt), [Inno Setup](https://jrsoftware.org/isinfo.php), [Source of Wine 9.0](https://gitlab.winehq.org/wine/wine/-/tree/wine-9.0).
+
+Taken on December 24, 2026 on a GitHub-hosted Ubuntu 24.04 runner: [script](../../tools/screenshots/314.sh), [GitHub Actions job](https://github.com/amrierscuo/github-linguist-hello-world-corpus/actions/runs/51675652913/job/159738507334), [record with versions and SHA-256](verification/screenshot_20261224.json).
+
 ## Earlier run on November 19, 2026 (Inno Setup 6.2.2 ISCC with the Binary Refinery IFPS decoder, superseded)
 
 The official compiler accepted the exact source. The independent decoder read the genuine compiled InitializeWizard bytecode and resolved the greeting argument and MsgBox call.

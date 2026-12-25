@@ -34,6 +34,16 @@ local path substitutions; `<corpus>` identifies the final location of the
 sources verified in staging. Tool availability checks alone do not establish parsing
 or execution. Dependencies and build outputs stay in the working directory.
 
+## Screenshot
+
+![Screenshot of the Faust sample](verification/screenshot_20261224.png)
+
+Complete block diagram drawn by the Faust 2.70.3 compiler. Each number is the code of one character of Hello, World!: 72 is H, 101 is e.
+
+The image contains only a diagram of this project's program. Faust is made by GRAME and distributed under the GNU GPL 2.0 or later. The image is excluded from the project's MIT License. [Faust](https://faust.grame.fr/).
+
+Taken on December 24, 2026 on a GitHub-hosted Ubuntu 24.04 runner: [script](../../tools/screenshots/207.sh), [GitHub Actions job](https://github.com/amrierscuo/github-linguist-hello-world-corpus/actions/runs/51672094366/job/159726784193), [record with versions and SHA-256](verification/screenshot_20261224.json).
+
 ## Primary sources
 
 - [https://faustdoc.grame.fr/manual/syntax/](https://faustdoc.grame.fr/manual/syntax/)

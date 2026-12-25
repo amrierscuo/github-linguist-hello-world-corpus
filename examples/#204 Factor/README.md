@@ -8,6 +8,16 @@ Authentic Factor VM loaded the unchanged script, concatenated the two stack stri
 
 [Native commands, versions, outputs and SHA-256](verification/native_20261105_batch_main.json). [Earlier evidence](verification/native.json).
 
+## Screenshot
+
+![Screenshot of the Factor sample](verification/screenshot_20261224.png)
+
+Listener window of Factor 0.102 after it ran the sample, with its text size set to 22. The status bar at the bottom was left out. The recorded test ran the same version without a window.
+
+Factor, © Slava Pestov and others, BSD 2-Clause License. The full notice is kept with the image. The image is excluded from the project's MIT License. [Factor notice](../../site/screenshots/Factor-BSD-2-Clause.txt), [Factor](https://factorcode.org/).
+
+Taken on December 24, 2026 on a GitHub-hosted Ubuntu 24.04 runner: [script](../../tools/screenshots/204.sh), [GitHub Actions job](https://github.com/amrierscuo/github-linguist-hello-world-corpus/actions/runs/51675652913/job/159738507324), [record with versions and SHA-256](verification/screenshot_20261224.json).
+
 ## Extension results
 
 - `.factor`: syntax and behavior verified.
