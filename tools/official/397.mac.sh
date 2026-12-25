@@ -14,8 +14,8 @@ TWEAK_NAME := hello
 hello_FILES := hello.xm
 include $(THEOS_MAKE_PATH)/tweak.mk
 END
-  make -C "$1" TARGET_CODESIGN_FLAGS='--sign -' 2>&1 | sed 's/\x1b\[[0-9;]*m//g' | tail -25; ls "$1"/.theos/obj/debug/hello.dylib; }
-mkdir t; cp "$D/hello.xm" t; tweak t; lib=$W/t/.theos/obj/debug/hello.dylib; file "$lib"; nm "$lib" | grep -i 'logos' || true
+  make -C "$1" TARGET_CODESIGN_FLAGS='--sign -' 2>&1 | sed 's/\x1b\[[0-9;]*m//g' | tail -25; lib=$(find "$W/$1/.theos/obj" -name hello.dylib -not -path '*/arm64/*' | head -1); [ -f "$lib" ]; }
+mkdir t; cp "$D/hello.xm" t; tweak t; file "$lib" | sed "s|$W/||"; nm "$lib" | grep -i 'logos' || true
 id=$(xcrun simctl list devices available -j | python3 -c "import json,sys; d=json.load(sys.stdin)['devices']; print(next(x['udid'] for k in sorted(d, reverse=True) if '.iOS-' in k for x in d[k] if 'iPhone' in x['name']))")
 xcrun simctl list devices available | grep "$id" | sed "s/($id)//"
 xcrun simctl boot "$id"; xcrun simctl bootstatus "$id" -b | tail -1

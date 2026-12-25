@@ -4,7 +4,7 @@
 sample hello.cy; sw_vers | xargs; uname -m
 curl -fsSL --retry 3 --max-time 180 -o c.zip https://cache.saurik.com/cycript/mac/cycript_0.9.594.zip; shasum -a 256 c.zip; mkdir c; ( cd c && unzip -q ../c.zip )
 echo "greeting known to Cycript's own list of C functions: $(sqlite3 c/Cycript.lib/libcycript.db "select code from cache where name='puts' and system=511")"
-show() { "$@" 2>&1 | head -c 1800; echo "[exit code ${PIPESTATUS[0]}]"; }
+show() { { "$@" 2>&1 || echo "[exit code $?]"; } | head -c 1800; }
 echo '=== the package as it is'; show c/cycript "$D/hello.cy"
 F=/System/Library/Frameworks; ls -l $F/Ruby.framework/Versions/*/usr/lib $F/Python.framework/Versions 2>&1 | head -20 || true
 can() { python3 -c "import ctypes, sys; ctypes.CDLL(sys.argv[1])" "$1" 2>/dev/null && echo "loads: $1" || echo "missing: $1"; }

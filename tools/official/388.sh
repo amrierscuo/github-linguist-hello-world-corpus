@@ -9,7 +9,7 @@ load() { sudo dmesg -C; sudo insmod "$1/hello.ko"; }
 mkdir m; cp "$D/Kbuild" "$D/hello.c" m; build m; modinfo m/hello.ko | grep -v '^filename'
 echo "hello.mod written by the build: $(cat m/hello.mod)" | sed "s|$W/||"
 sed 's|.*/||' m/hello.mod | cmp - "$D/hello.mod" && echo "PASS: hello.mod is the one of the sample"
-load m; grep '^hello ' /proc/modules | cut -d' ' -f1-5
+load m; grep '^hello ' /proc/modules | cut -d' ' -f1-5; echo "--- kernel log"; sudo dmesg --notime
 same "$(sudo dmesg --notime | grep -v 'module verification failed\|taint')" 'Hello, World!'
 sudo rmmod hello; grep -q '^hello ' /proc/modules && exit 1; echo "PASS: module removed"
 mkdir c1; cp "$D/Kbuild" c1; sed 's/World!\\n");/World!\\n")/' "$D/hello.c" > c1/hello.c; refused build c1

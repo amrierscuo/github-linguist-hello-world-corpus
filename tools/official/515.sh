@@ -13,22 +13,27 @@ install -m755 ozwish.new "$OZHOME/bin/ozwish"
 emacs --version | head -1; ls "$OZHOME/share/mozart/elisp"
 screen :97 1200x760x24; openbox >/dev/null 2>&1 &
 sleep 2
-opi() { # NAME: opens NAME.oz as the oz command does, feeds the buffer (C-. C-b) and saves what the windows and the two Oz buffers show
+# opi NAME: opens NAME.oz as the oz command does, feeds the buffer (C-. C-b) and saves what the windows and the two Oz buffers show.
+# view.oz, fed first, only sets the size of the Browser window and of its letters, for the picture
+printf '%s\n' '{Browser.object option(special xSize:460 ySize:220)}' '{Browser.object option(layout size:24)}' > view.oz
+opi() {
   cat > "$1.el" <<END
 (setq inhibit-startup-screen t make-backup-files nil)
-(run-with-timer 15 nil (lambda () (with-current-buffer "$1.oz" (oz-feed-buffer))))
-(run-with-timer 40 nil (lambda ()
-  (dolist (b '("*Oz Compiler*" "*Oz Emulator*" "*Messages*"))
+(run-with-timer 12 nil (lambda () (oz-feed-file "$W/view.oz")))
+(run-with-timer 18 nil (lambda () (with-current-buffer "$1.oz" (oz-feed-buffer))))
+(run-with-timer 36 nil (lambda ()
+  (dolist (b '("*Oz Compiler*" "*Oz Emulator*"))
     (when (get-buffer b) (with-current-buffer b (append-to-file (concat "--- " b "\n" (buffer-string) "\n") nil "$W/$1.txt"))))
   (let ((kill-emacs-hook nil) (kill-emacs-query-functions nil)) (kill-emacs))))
 END
   echo "=== $1.oz: $(cat "$1.oz")"
   timeout 100 oz "$1.oz" -l "$W/$1.el" > "$1.log" 2>&1 & e=$!
-  sleep 32; import -window root "$OUT/515-$1-screen.png"; id=$(xdotool search --onlyvisible --name '^Oz Browser$' | head -1) || true
+  sleep 30; import -window root "$OUT/515-$1-screen.png"; id=$(xdotool search --onlyvisible --name '^Oz Browser$' | head -1) || true
   if [ -n "$id" ]; then import -window "$id" +repage "$OUT/515-$1.png"; echo "the Browser window is open"; else echo "no Browser window"; fi
-  wait $e || echo "emacs ended with $?"; cat "$1.log" "$1.txt" || true; pkill -f OPI.ozf || true; sleep 1; }
+  wait $e || echo "emacs ended with $?"; cat "$1.txt"; pkill -f OPI.ozf || true; sleep 1; }
 cp "$D/hello.oz" .
-echo "{Browse 'Hello, World!'}" > atom.oz
-printf '%s\n' '{Browser.object option(representation strings:true)}' '{Browse "Hello, World!"}' > option.oz
-echo '{Browse "Hello, World!"' > bad.oz
-for n in hello atom option bad; do opi $n; done
+echo '{Browse "Hello, World!"}' > former.oz
+echo "{Browse 'Hello, World!'" > bad.oz
+for n in hello former bad; do opi $n; done
+grep -q 'accepted' hello.txt && [ -f "$OUT/515-hello.png" ] && echo "PASS: the compiler accepted the sample and the Browser window opened"
+grep -q 'parse error' bad.txt && grep -q 'rejected' bad.txt && echo "PASS: broken copy refused"

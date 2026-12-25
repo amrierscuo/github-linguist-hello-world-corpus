@@ -73,9 +73,25 @@ Invoke-Check '007' {
   'package sha256: ' + (Get-FileHash ags.zip).Hash.ToLower()
   Invoke-WebRequest -UseBasicParsing 'https://github.com/adventuregamestudio/ags-template-source/archive/85723c130caeff8964a33a6ceabee6468662514a.zip' -OutFile t.zip; Expand-Archive t.zip t
   $template = (Get-ChildItem t -Directory).FullName + '\Sierra-style'
+  # for the picture: a black room, without the graphics of the template
+  $empty = @'
+
+function on_event(EventType event, int data)
+{
+  if (event == eEventEnterRoomBeforeFadein)
+  {
+    DrawingSurface *surface = Room.GetDrawingSurfaceForBackground();
+    surface.Clear(Game.GetColorFromRGB(0, 0, 0));
+    surface.Release();
+    player.Transparency = 100;
+    gStatusline.Visible = false;
+    mouse.Visible = false; EXTRA
+  }
+}
+'@
   # the template with our room script, compiled by the editor itself; $built is its exit code
-  function Build-Game([string]$name, [string]$text) {
-    Copy-Item $template $name -Recurse; python -I "$PSScriptRoot\agsroom.py" "$PWD\$name\room1.crm"
+  function Build-Game([string]$name, [string]$text, [string]$extra) {
+    Copy-Item $template $name -Recurse; Add-Content "$name\GlobalScript.asc" $empty.Replace('EXTRA', $extra); python -I "$PSScriptRoot\agsroom.py" "$PWD\$name\room1.crm"
     (Get-Item "$name\room1.crm").LastWriteTime = (Get-Date).AddHours(-2); [IO.File]::WriteAllText("$PWD\$name\room1.asc", $text)
     $p = Start-Process "$PWD\ags\AGSEditor.exe" -ArgumentList '/compile', "`"$PWD\$name\Game.agf`"" -PassThru -RedirectStandardOutput "$name.txt" -RedirectStandardError "$name.err"; $null = $p.Handle
     if (-not $p.WaitForExit(240000)) { 'the editor did not end'; Stop-Process -Id $p.Id }
@@ -83,8 +99,8 @@ Invoke-Check '007' {
     "$name, exit code of the editor: $built"; Get-ChildItem "$name\Compiled" -Recurse -File -ErrorAction SilentlyContinue | ForEach-Object { '  ' + $_.FullName.Replace("$PWD\", '') + ' ' + $_.Length }
   }
   $text = [IO.File]::ReadAllText("$PWD\room1.asc")
-  foreach ($try in @(@('now', $text), @('usual', $text.Replace('void room_AfterFadeIn', 'function room_AfterFadeIn')))) {
-    Build-Game $try[0] $try[1]
+  foreach ($try in @(@('frame', $text, ''), @('plain', $text, 'SetTextWindowGUI(-1);'))) {
+    Build-Game $try[0] $try[1] $try[2]
     $exe = Get-ChildItem "$($try[0])\Compiled\Windows" -Filter *.exe -ErrorAction SilentlyContinue | Where-Object { $_.Name -ne 'winsetup.exe' } | Select-Object -First 1
     if (-not $exe) { 'no game'; continue }
     $p = Start-Shown "007-$($try[0])" $exe.FullName @('--windowed', '--gfxdriver', 'software', '--log-stdout=all:info', '--script-log') 15
@@ -137,10 +153,14 @@ Invoke-Check '070' {
   foreach ($name in 'hello', 'wait') {
     "=== $name.bb"; Get-Content "$name.bb"; Invoke-Tool "`"$c`" -o $name.exe $name.bb"
     if (-not (Test-Path "$name.exe")) { 'no program'; continue }
+    Copy-Item "$env:blitzpath\bin\*.dll" .
     $p = Start-Shown "070-$name" "$PWD\$name.exe" @() 10; if (-not $p.HasExited) { Stop-Process -Id $p.Id }
     Get-Content "070-$name.txt", "070-$name.err" -ErrorAction SilentlyContinue | Select-Object -Last 8
+    '--- run by the 32-bit compiler itself, as the command Run Program of the editor does'
+    $p = Start-Shown "070-$name-32" "$env:blitzpath\bin\blitzcc.exe" @("`"$PWD\$name.bb`"") 10; if (-not $p.HasExited) { Stop-Process -Id $p.Id }
+    Get-Content "070-$name-32.txt", "070-$name-32.err" -ErrorAction SilentlyContinue | Select-Object -Last 8
   }
-  [IO.File]::WriteAllText("$PWD\bad.bb", $text.Replace('World!"', 'World!')); $bad = Invoke-Tool "`"$c`" -c bad.bb"; $bad
+  [IO.File]::WriteAllText("$PWD\bad.bb", $text.Replace('Print', 'Prnt')); $bad = Invoke-Tool "`"$c`" -c bad.bb"; $bad
   if ($bad -match 'exit code 0') { throw 'CONTROL ACCEPTED, it should have been refused' }; 'PASS: broken copy refused'
 }
 

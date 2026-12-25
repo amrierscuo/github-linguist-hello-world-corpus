@@ -7,7 +7,7 @@ get() { mkdir "$2"; curl -fsSL --retry 3 --max-time 180 "https://codeload.github
 get tinyos/nesc/tar.gz/ce8484f3dd44357db465f35924c5f5c282180618 nesc; get tinyos/tinyos-main/tar.gz/a59dd13dde8192ee06c004bc90167213acec56ea tinyos
 export PATH="$W/usr/bin:$PATH" TINYOS_ROOT_DIR="$W/tinyos"
 step() { if ! "$@" > step.log 2>&1; then echo "FAILED: $*"; tail -40 step.log; exit 1; fi; }
-cd nesc; step sh Bootstrap; step ./configure --prefix="$W/usr"; step make -j4; step make install; cd ..
+cd nesc; step sh Bootstrap; step ./configure --prefix="$W/usr"; step make; step make install; cd ..
 { nescc --version 2>&1 | head -2; } || true; avr-gcc --version | head -1
 cd tinyos/tools; step bash Bootstrap; step ./configure --prefix="$W/usr"; step make -C tinyos/misc install; cd ../..
 build() { ( cd "$1" && rm -rf build && make micaz ) 2>&1 | sed 's/\x1b\[[0-9;]*m//g' > "$1.log" || true; tail -"${2:-12}" "$1.log" | cut -c1-400; [ -f "$1/build/micaz/main.exe" ]; }

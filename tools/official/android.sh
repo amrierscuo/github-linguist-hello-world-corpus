@@ -2,6 +2,10 @@
 # Google's Android emulator with the Android 11 image of the Android Open Source Project. Only packages whose license is already accepted
 # in GitHub's image are installed: sdkmanager gets no answers.
 S=${ANDROID_HOME:?}; B=$S/build-tools/34.0.0; T=$S/cmdline-tools/latest/bin; IMAGE='system-images;android-30;default;x86_64'
+# the compiler was built for an older Linux: Ubuntu 22.04's libncurses 5
+for f in libtinfo5 libncurses5; do curl -fsSL --retry 3 --max-time 60 -o $f.deb "https://launchpad.net/ubuntu/+archive/primary/+files/${f}_6.3-2ubuntu0.4_amd64.deb"; done
+printf '%s  %s\n' ced0914b02b9ea9b1a221c1d273eb454dbb2630a9a2976043044a99be5495a28 libtinfo5.deb 8f6b2c20b89e6e55bb3592cba2eab77fcb654a8f1485ed595bebc697863de9fc libncurses5.deb | sha256sum -c -
+sudo dpkg -i libtinfo5.deb libncurses5.deb >/dev/null
 rscc() { "$B/llvm-rs-cc" -I "$B/renderscript/include" -I "$B/renderscript/clang-include" -target-api 24 -O 3 -embed-bitcode-in-java -o "$1/raw" -p "$1/gen" "$2"; }
 app() { # FILE: builds app.apk around FILE; Main.java comes from the standard input
   mkdir -p a/raw a/gen a/classes a/src; cat > a/src/Main.java; rscc a "$1"; find a/gen a/raw -type f
