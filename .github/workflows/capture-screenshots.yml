@@ -17,7 +17,7 @@ on:
         required: false
         default: ""
       others:
-        description: "More checks: macos (507 and 786), windows (015, 017, 167, 616 and 772; add numbers to run only those), codeowners (094, see its job)"
+        description: "More checks: macos (scripts NNN.mac.sh), windows (the numbers in windows.ps1), codeowners (094, see its job). Add numbers to run only those"
         required: false
         default: ""
 
@@ -30,6 +30,7 @@ jobs:
     outputs:
       items: ${{ steps.read.outputs.items }}
       linux: ${{ steps.read.outputs.linux }}
+      macos: ${{ steps.read.outputs.macos }}
     steps:
       - uses: actions/checkout@v6
         with:
@@ -38,10 +39,8 @@ jobs:
         env:
           SCREENSHOTS: ${{ inputs.screenshots }}
           LINUX: ${{ inputs.linux }}
-        run: |
-          want=$(printf %s "$SCREENSHOTS" | tr -cs '0-9' ' ')
-          { echo "items=$(jq -c --arg want "$want" '($want | split(" ")) as $w | [.[] | select(.id | IN($w[]))]' tools/screenshots/list.json)"
-            echo "linux=$(printf %s "$LINUX" | tr -cs '0-9' ' ' | xargs)"; } >> "$GITHUB_OUTPUT"
+          OTHERS: ${{ inputs.others }}
+        run: python3 tools/official/pick.py | tee -a "$GITHUB_OUTPUT"
 
   capture:
     needs: list
@@ -77,36 +76,47 @@ jobs:
 
   official-linux:
     needs: list
-    if: needs.list.outputs.linux != ''
+    if: needs.list.outputs.linux != '[]'
     continue-on-error: true
+    strategy:
+      fail-fast: false
+      matrix:
+        id: ${{ fromJSON(needs.list.outputs.linux) }}
+    name: "${{ matrix.id }} on Linux"
     runs-on: ubuntu-24.04
-    timeout-minutes: 45
+    timeout-minutes: 35
     steps:
       - uses: actions/checkout@v6
         with:
           persist-credentials: false
-      - run: bash tools/official/run.sh ${{ needs.list.outputs.linux }}
+      - run: bash tools/official/run.sh ${{ matrix.id }}
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: official-linux
+          name: official-linux-${{ matrix.id }}
           path: ${{ runner.temp }}/official
           retention-days: 1
 
   official-macos:
-    if: contains(inputs.others, 'macos')
+    needs: list
+    if: needs.list.outputs.macos != '[]'
     continue-on-error: true
-    runs-on: macos-15
-    timeout-minutes: 15
+    strategy:
+      fail-fast: false
+      matrix:
+        item: ${{ fromJSON(needs.list.outputs.macos) }}
+    name: "${{ matrix.item.id }} on macOS"
+    runs-on: ${{ matrix.item.runner }}
+    timeout-minutes: 25
     steps:
       - uses: actions/checkout@v6
         with:
           persist-credentials: false
-      - run: bash tools/official/run.sh
+      - run: bash tools/official/run.sh ${{ matrix.item.id }}
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: official-macos
+          name: official-macos-${{ matrix.item.id }}
           path: ${{ runner.temp }}/official
           retention-days: 1
 
