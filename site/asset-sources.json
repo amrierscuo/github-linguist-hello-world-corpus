@@ -1,40 +1,57 @@
 {
   "assets": [
     {
-      "file": "fonts/Basteleur-Bold.woff2",
-      "source": "https://gitlab.com/velvetyne/basteleur/-/raw/f32302d63d46e9b996f329648b0f2df01c9190f5/fonts/webfonts/Basteleur-Bold.woff2",
-      "bytes": 48040,
-      "sha256": "2a43b63af007450e81a19fb184a8bb19f4a72e9a9d8461694fd495087ce3d4af"
+      "file": "fonts/Tinos-Regular.woff2",
+      "source": "https://registry.npmjs.org/@fontsource/tinos/-/tinos-5.3.1.tgz",
+      "bytes": 17848,
+      "sha256": "18505b57c8a016326da164a1e9a14e8d1c5081ae78e9fe7b57bb66a330ea4ef9"
     },
     {
-      "file": "fonts/Basteleur-Moonlight.woff2",
-      "source": "https://gitlab.com/velvetyne/basteleur/-/raw/f32302d63d46e9b996f329648b0f2df01c9190f5/fonts/webfonts/Basteleur-Moonlight.woff2",
-      "bytes": 44820,
-      "sha256": "9517a47c65fcdb75c82fa138130593f86deda1b977b98f5bd9738a352802e64a"
+      "file": "fonts/Tinos-Italic.woff2",
+      "source": "https://registry.npmjs.org/@fontsource/tinos/-/tinos-5.3.1.tgz",
+      "bytes": 18756,
+      "sha256": "55fe58e551b07fc6586e4e632d10ebf50339fe1f0f4ec97cb55a2abc7d18ff79"
     },
     {
-      "file": "fonts/Basteleur-OFL.txt",
-      "source": "https://gitlab.com/velvetyne/basteleur/-/raw/f32302d63d46e9b996f329648b0f2df01c9190f5/LICENSE.txt",
-      "bytes": 4495,
-      "sha256": "bf7e42d235d42957d4d081f3416c49354cc1fb21580d86ee0cf0136a58199b51"
+      "file": "fonts/Tinos-Bold.woff2",
+      "source": "https://registry.npmjs.org/@fontsource/tinos/-/tinos-5.3.1.tgz",
+      "bytes": 18900,
+      "sha256": "4132bff0c1156d037289c3372cab59f16e4b0967b71d6cd219ce67619d02de73"
     },
     {
-      "file": "fonts/AzeretMono-Regular.woff2",
-      "source": "https://raw.githubusercontent.com/displaay/Azeret/3d45a6c3e094f08bfc70551b525bd2037cac51ba/fonts/webfonts/AzeretMono-Regular.woff2",
-      "bytes": 30080,
-      "sha256": "f0d847a45bbc123cecbb816402d1a7d9bbadcfe5f4e0a522978b9724486c7cf0"
+      "file": "fonts/Tinos-OFL.txt",
+      "source": "https://registry.npmjs.org/@fontsource/tinos/-/tinos-5.3.1.tgz",
+      "bytes": 4678,
+      "sha256": "af8e3086059110e7ae067c503ffa5394be76d72a68990d096629a0ad72898d54"
     },
     {
-      "file": "fonts/AzeretMono-Medium.woff2",
-      "source": "https://raw.githubusercontent.com/displaay/Azeret/3d45a6c3e094f08bfc70551b525bd2037cac51ba/fonts/webfonts/AzeretMono-Medium.woff2",
-      "bytes": 30188,
-      "sha256": "426e16aabc531defd3929eb947d3e9a788a95080261da86b8136e7fd3cb9516d"
+      "file": "textures/cloth.webp",
+      "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/book_pattern/book_pattern_col2_1k.jpg",
+      "bytes": 133670,
+      "sha256": "abb558a933ff7339d5a0e0182e631d361a39258a88cc5b822261bef511fc4bf8",
+      "source_sha256": "e80170b5179d12a68c149437cb47b8e3e5d740c14b9ebc7db7447a60d498e552",
+      "license": "CC0-1.0",
+      "changes": "recolored, scaled down, saved as WebP"
     },
     {
-      "file": "fonts/AzeretMono-OFL.txt",
-      "source": "https://raw.githubusercontent.com/displaay/Azeret/3d45a6c3e094f08bfc70551b525bd2037cac51ba/OFL.txt",
-      "bytes": 4383,
-      "sha256": "2a0fd31798d131b38a9fe730a260bc9a1d85452e36cdf79e5fcaf937bf4d9f86"
+      "file": "textures/card.webp",
+      "source": "https://ambientcg.com/get?file=Paper001_1K-JPG.zip",
+      "bytes": 11394,
+      "sha256": "515a7177111500d4419e5f4d6f7ab82e94607392d994e6bcb415a4c57f0ecc9a",
+      "source_file": "Paper001_1K-JPG_Displacement.jpg",
+      "source_sha256": "b84db2a627401482fc471ea4df8038ca7da34b2b05e096c12c3728fa311ae8e2",
+      "license": "CC0-1.0",
+      "changes": "recolored, scaled down, saved as WebP"
+    },
+    {
+      "file": "textures/paper.webp",
+      "source": "https://ambientcg.com/get?file=Paper001_1K-JPG.zip",
+      "bytes": 2356,
+      "sha256": "a2c011d32283cacf41721edbc489569646fdf1185434f3a3dd466a8454b13027",
+      "source_file": "Paper001_1K-JPG_Displacement.jpg",
+      "source_sha256": "b84db2a627401482fc471ea4df8038ca7da34b2b05e096c12c3728fa311ae8e2",
+      "license": "CC0-1.0",
+      "changes": "recolored, scaled down, saved as WebP"
     },
     {
       "file": "vendor/lenis.min.js",

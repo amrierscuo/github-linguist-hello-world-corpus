@@ -108,7 +108,7 @@ The query tool lists commands without running them. Verification of the main sam
 
 ## Dashboard and GitHub language statistics
 
-GitHub Pages serves the static `site/` directory through the [Pages workflow](.github/workflows/pages.yml). The dashboard serves its fonts and scrolling library locally, requires no installation, and respects reduced motion preferences.
+GitHub Pages serves the static `site/` directory through the [Pages workflow](.github/workflows/pages.yml). The dashboard serves its fallback font, textures and scrolling library locally, requires no installation, and respects reduced motion preferences.
 
 GitHub's language statistics count recognized example bytes. The dashboard, documentation, trackers, logs, and support tools are excluded through `.gitattributes`. Data and prose keep their default Linguist behavior. Only Hello World samples are counted: helper scripts next to samples are excluded too, and the former Lean share experiment was removed on 2026-12-17.
 

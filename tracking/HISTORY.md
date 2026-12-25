@@ -44,6 +44,10 @@ Fourteen evidence images were taken out of the example pages, because the publis
 
 The [Linguist Dex](https://amrierscuo.github.io/github-linguist-hello-world-corpus/#screenshots) has a Screenshots view with 66 images of samples that show something in a window, a page or an image of their own. Fifty-four of them are new: the unchanged samples ran on GitHub-hosted Linux runners in the program of their language or format, and the [scripts](../tools/screenshots/) are published. The image for VBScript shows a message box of `wscript.exe` on Windows 11. These runs do not replace the recorded verifications.
 
+## 2026-12-25
+
+The counts did not change. The [Linguist Dex](https://amrierscuo.github.io/github-linguist-hello-world-corpus/) has a new design: a stamp album with its text in Times New Roman. Each language is a stamp in its GitHub color, with its main file extension and a pattern drawn from its Linguist ID. The names, numbers, colors, logos and screenshots are the same as before. Devices without Times New Roman load Tinos, and the [attribution page](../site/attributions.html#fonts) lists the sources of the font and of the textures.
+
 ## Reference runs and earlier checkpoints
 
 NetLinx behavior still needs a controller. See the [Jai reference run](VERIFICATION_20261215_JAI.md), the [Stata reference run](VERIFICATION_20261215_STATA_OPENSTAT.md), the [Clarion reference run](VERIFICATION_20261215_CLARION.md), the [NetLinx check](VERIFICATION_20261213_NETLINX.md), and the [546-example checkpoint](VERIFICATION_20261105_TARGET546.md).
