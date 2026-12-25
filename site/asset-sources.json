@@ -128,6 +128,12 @@
       "sha256": "5eb57ed79457d823dd84a5a30497b139a28c78c077b6f79af97aa760cfa39217"
     },
     {
+      "file": "screenshots/111.png",
+      "source": "examples/#111 CartoCSS/verification/native_20261225_official.png",
+      "bytes": 7938,
+      "sha256": "8ed2a00457432e5e21e4d3f5333aabcc86702b5d0b500845a95252b1a2087cc2"
+    },
+    {
       "file": "screenshots/135.png",
       "source": "examples/#135 Component Pascal/verification/native_20261218_blackbox_log_text.png",
       "bytes": 2774,
@@ -336,6 +342,12 @@
       "source": "examples/#574 QML/verification/native_20261104_frame.png",
       "bytes": 1746,
       "sha256": "ebb1e33f263ebaa784046ba58ab5c19c4da1bbbcb707a8a5f381fec561febc6c"
+    },
+    {
+      "file": "screenshots/578.png",
+      "source": "examples/#578 QuakeC/verification/native_20261225_official.png",
+      "bytes": 49284,
+      "sha256": "527656d95d95242c77f6aa4cea8542793b5ccfe013f647dea6db8430c736cbfd"
     },
     {
       "file": "screenshots/596.png",

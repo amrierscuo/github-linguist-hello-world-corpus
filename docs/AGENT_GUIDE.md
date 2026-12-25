@@ -59,7 +59,7 @@ The imported baseline has 836 entries with artifacts or drafts, 518 syntax-verif
 | `blockers` | Missing runtime, host, license, resources or unresolved validation |
 | `obstacle` | One short sentence for the README pending table; required while behavior is pending, removed once it is verified |
 
-Read `validation_mode` and `semantic_goal`: a data format may have a parse/render goal rather than print to a console. A container or projectional model is not interchangeable with a textual program. Verification scope and platform matter.
+Read `validation_mode` and `semantic_goal`: a data format may have a parse/render goal rather than print to a console. A container or projectional model is not interchangeable with a textual program. Verification scope and platform matter. A check runs the sample as it is: if the check itself adds a function or a declaration that the sample needs, it does not count.
 
 ### Files that differ only in whitespace
 

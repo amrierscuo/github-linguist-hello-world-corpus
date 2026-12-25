@@ -1,2 +1,1 @@
-# Original corpus greeting
-alert "Hello, World!"
+puts "Hello, World!"

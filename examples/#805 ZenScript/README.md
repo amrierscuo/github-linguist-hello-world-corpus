@@ -1,12 +1,28 @@
 # #805 ZenScript
 
-## Verified on November 19, 2026
+## Verification status
 
-The upstream ZenScript compiler emitted and loaded JVM bytecode for the original script. Executing it called the host println global with the exact greeting.
+Syntax and behavior: **verified** on December 25, 2026 with CraftTweaker 4.1.20.718 for Minecraft 1.12.2.
 
-Run `javac -cp <ZenScript dependencies> -d classes @upstream-sources.txt ZenCheck.java && java -cp classes:<ZenScript dependencies> stanhebben.zenscript.ZenCheck hello.zs`.
+## Official run on December 25, 2026
 
-[Commands, toolchain, output and SHA-256](verification/native_20261119_wave756_main.json).
+CraftTweaker is the Minecraft mod that runs ZenScript files. Its own script loader took the unchanged file from the `scripts` folder and wrote this into its log:
+
+```text
+INFO: [crafttweaker | SIDE_SERVER]: Loading Script: {[0:crafttweaker]: hello.zs}
+INFO: Hello, World!
+```
+
+CraftTweaker refused the former version of the sample: could not find println. It also refused a copy without the closing bracket: ) expected. Complete record: [GitHub Actions job](https://github.com/amrierscuo/github-linguist-hello-world-corpus/actions/runs/51847866975/job/160293575225) and [commands, output and SHA-256](verification/native_20261225_official.json).
+
+Limits:
+
+- Minecraft was not started. A small program of this project called the loader in the same way as the mod does, and added nothing to the script.
+- The sample was corrected on this day. It called `println`, which CraftTweaker for Minecraft 1.12 does not have. The check of November 19 had added that function itself.
+
+## Earlier run on November 19, 2026 (not counted)
+
+The ZenScript compiler ran the former version of the sample, with a `println` function that the check had added. [Evidence](verification/native_20261119_wave756_main.json).
 
 <details>
 <summary>Earlier instructions and evidence</summary>
@@ -38,12 +54,12 @@ Remaining requirements:
 
 - [https://docs.blamejared.com/1.12/en/Getting_Started/](https://docs.blamejared.com/1.12/en/Getting_Started/)
 
+</details>
+
 ## Extension coverage
 
 Verification of the main sample and each variant is recorded separately.
 
 | Extension | File / status |
 | --- | --- |
-| `.zs` | [hello.zs](hello.zs) Syntax and behavior verified |
-
-</details>
+| `.zs` | [hello.zs](hello.zs) verified |

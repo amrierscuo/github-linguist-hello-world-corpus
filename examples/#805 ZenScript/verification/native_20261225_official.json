@@ -1,0 +1,88 @@
+{
+  "schema_version": 1,
+  "ordinal": 805,
+  "language": "ZenScript",
+  "timestamp_utc": "2026-12-25T21:06:32Z",
+  "platform": "GitHub-hosted runner ubuntu-24.04 (image 20261129.29.1), Ubuntu 24.04.5 LTS x86_64",
+  "scope": "Main sample, unchanged, with the official or reference program of its language or format.",
+  "toolchain": "CraftTweaker 4.1.20.718 for Minecraft 1.12.2: the script loader and the ZenScript compiler from the project's own Maven repository, with Java 8",
+  "toolchain_detail": {
+    "source": "https://github.com/CraftTweaker/CraftTweaker/tree/1.12",
+    "license": "MIT",
+    "limits": [
+      "Minecraft was not started. A small program of this project called the loader in the same way as the mod does, and added nothing to the script.",
+      "The sample was corrected on this day. It called println, which CraftTweaker for Minecraft 1.12 does not have. The check of November 19 had added that function itself."
+    ]
+  },
+  "ci": {
+    "workflow": ".github/workflows/capture-screenshots.yml",
+    "workflow_commit": "854ed6b3720084c1c6d35b0132deb0eb0d614a15",
+    "workflow_commit_note": "Commit of the temporary branch trial-four-samples, which was deleted after the runs. The script of this sample was published unchanged.",
+    "script": "tools/official/805.sh",
+    "script_sha256": "f0a57eb8e0fa92ec8bf3913564684defeef4ca436f2c90de5589970ade5d7f66",
+    "run_url": "https://github.com/amrierscuo/github-linguist-hello-world-corpus/actions/runs/51847866975",
+    "job_url": "https://github.com/amrierscuo/github-linguist-hello-world-corpus/actions/runs/51847866975/job/160293575225"
+  },
+  "cases": [
+    {
+      "extension": ".zs",
+      "folder": ".",
+      "files": [
+        "hello.zs"
+      ],
+      "sha256": {
+        "hello.zs": "614cc4604d418fe4e4ae5ba5d8055d13136897a77da1bf9e6475ada80d74ea23"
+      },
+      "commands": [
+        "java -cp \"lib/*:.\" Start"
+      ],
+      "exit_code": 0,
+      "output": [
+        "INFO: [crafttweaker | SIDE_SERVER]: Loading Script: {[0:crafttweaker]: hello.zs}",
+        "INFO: Hello, World!"
+      ],
+      "control": "CraftTweaker refused the former version of the sample: could not find println. It also refused a copy without the closing bracket: ) expected.",
+      "expected": "crafttweaker.log contains INFO: Hello, World! and no error.",
+      "result": "verified"
+    }
+  ],
+  "log": [
+    "8ab181f4607a460cf59d38d243e51c1880b58d48c0b7dca37c61023fd7fa62a7  ./CraftTweaker2-API-4.1.20.718.jar",
+    "49b4cffc631a374e66a000d06a0fa4fb999cf426f49642a9a9b4409b9e865a87  ./ZenScript-4.1.20.718.jar",
+    "254b82bec9da4f8efbc8b1f93ab2b87f7465227a82b36cf3d05d9e77a0e8dd2e  ./asm-debug-all-5.2.jar",
+    "2d43eb5ea9e133d2ee2405cc14f5ee08951b8361302fdd93494a3a997b508d32  ./gson-2.7.jar",
+    "openjdk version \"1.8.0_514\"",
+    "sample sha256: 614cc4604d418fe4e4ae5ba5d8055d13136897a77da1bf9e6475ada80d74ea23  hello.zs",
+    "INFO: Current loaders after merging: [[recipeevent | crafttweaker]]",
+    "INFO: Loading scripts for loader with names [crafttweaker | recipeevent]",
+    "INFO: [crafttweaker | SIDE_SERVER]: Loading Script: {[0:crafttweaker]: hello.zs}",
+    "INFO: Hello, World!",
+    "INFO: Completed script loading in: 148ms",
+    "PASS: exactly the expected output",
+    "---- control 1: the sample as it was before December 25, 2026, with println",
+    "INFO: Current loaders after merging: [[recipeevent | crafttweaker]]",
+    "INFO: Loading scripts for loader with names [crafttweaker | recipeevent]",
+    "INFO: [crafttweaker | SIDE_SERVER]: Loading Script: {[0:crafttweaker]: hello.zs}",
+    "ERROR: hello.zs:1 > could not find println",
+    "ERROR: [crafttweaker]: Error executing {[0:crafttweaker]: hello.zs}: null",
+    "java.lang.NullPointerException",
+    "\tat Hello.__script__(hello.zs:1)",
+    "\tat __ZenMain__.run(Hello)",
+    "\tat crafttweaker.runtime.CrTTweaker.loadScript(CrTTweaker.java:240)",
+    "\tat crafttweaker.runtime.CrTTweaker.loadScript(CrTTweaker.java:105)",
+    "\tat Start.main(Start.java:14)",
+    "INFO: Completed script loading in: 100ms",
+    "PASS: broken copy refused, exit code 1",
+    "---- control 2: without the closing bracket",
+    "INFO: Current loaders after merging: [[recipeevent | crafttweaker]]",
+    "INFO: Loading scripts for loader with names [crafttweaker | recipeevent]",
+    "INFO: [crafttweaker | SIDE_SERVER]: Loading Script: {[0:crafttweaker]: hello.zs}",
+    "ERROR: [crafttweaker | SIDE_SERVER]: Error parsing hello.zs:1 -- ) expected",
+    "INFO: Completed script loading in: 107ms",
+    "PASS: broken copy refused, exit code 1"
+  ],
+  "log_note": "Complete output of the check script.",
+  "syntax_verified": true,
+  "semantic_verified": true,
+  "screenshot": null
+}

@@ -5401,15 +5401,17 @@
       "artifact_created": true,
       "syntax_verified": true,
       "semantic_verified": true,
-      "verification_log": "examples/#111 CartoCSS/verification/verification.log",
+      "verification_log": "examples/#111 CartoCSS/verification/native_20261225_official.json",
       "verified_artifact_sha256": {
-        "examples/#111 CartoCSS/hello.mss": "dbe3fa9c7165c95d4f486826c73b23b3907ea47717a5b106556d51058fe7ea4a"
+        "examples/#111 CartoCSS/hello.mss": "fcc408d4c63874c91ffd729ef76655d655ae3c194949891510a42c46290a1c06"
       },
       "based_on": null,
       "documentation": "examples/#111 CartoCSS/README.md",
-      "supporting_files": [],
-      "validation_command": "node verify.cjs",
-      "expected_result": "Mapnik XML accepted by the CartoCSS compiler with TextSymbolizer, expected greeting and font.",
+      "supporting_files": [
+        "examples/#111 CartoCSS/project.mml"
+      ],
+      "validation_command": "carto project.mml > map.xml; mapnik-render --xml map.xml --img hello.png --scale-factor 4; tesseract hello.png -",
+      "expected_result": "Mapnik draws a white map with the label Hello, World!, and Tesseract reads exactly that text in the picture.",
       "sources": [
         {
           "title": "CartoCSS original implementation",
@@ -5418,10 +5420,14 @@
         {
           "title": "CARTO text properties",
           "url": "https://cartodb.github.io/developers/styling/cartocss/"
+        },
+        {
+          "title": "Mapnik TextSymbolizer",
+          "url": "https://github.com/mapnik/mapnik/wiki/TextSymbolizer"
         }
       ],
       "blockers": [],
-      "notes": "The check concerns the translation of the style into XML and the presence of the text; rendering a map and the actual availability of the font in Mapnik are further verifications."
+      "notes": "Verified on 2026-12-25 with carto 1.2.0 and Mapnik 3.1.0: Mapnik drew the label and Tesseract read Hello, World! in the picture. Mapnik refused the former version of the label: Failed to parse expression. carto refused a copy with a misspelled property: Unrecognized rule: text-nome. The sample was corrected on this day. Mapnik reads a label as an expression, so the text needs quotes of its own. Without them, no map could be drawn. project.mml is new. It gives the style a map with one point, where the label goes. The picture is drawn four times larger than normal, with the DejaVu Sans font. The run of 2026-10-08 only read the text in the compiled style, so it no longer counts."
     },
     {
       "language_ordinal": 112,
@@ -27191,21 +27197,23 @@
       "artifact_created": true,
       "syntax_verified": true,
       "semantic_verified": true,
-      "verification_log": "examples/#498 Opal/verification/native_20261119_wave800_main.json",
+      "verification_log": "examples/#498 Opal/verification/native_20261225_official.json",
       "verified_artifact_sha256": {
-        "examples/#498 Opal/hello.opal": "a4450e9188773a74f5f99af16c1d652f9861ee112f3e5a38f99006b493924998"
+        "examples/#498 Opal/hello.opal": "5e583dbb3510288cd1c5795c5524c5f9821a56078e5d27d48d26d256b06258d4"
       },
       "based_on": null,
       "documentation": "examples/#498 Opal/README.md",
       "supporting_files": [],
-      "validation_command": "Load hello.opal in the runtime compatible with the upstream sample; record the actual compiler and procedure.",
-      "expected_result": "Alert window with Hello, World!.",
+      "validation_command": "opal hello.opal",
+      "expected_result": "stdout Hello, World! and a newline; exit 0.",
       "sources": [
-        "https://github.com/StoneCypher/DeepakChopra_Opal",
+        "https://opalrb.com/",
+        "https://github.com/opal/opal/tree/v1.8.3",
+        "https://github.com/github-linguist/linguist/pull/1475",
         "https://github.com/github-linguist/linguist/blob/main/samples/Opal/DeepakChopra.opal"
       ],
       "blockers": [],
-      "notes": "For the Ruby-to-JavaScript dialect used by the referenced Linguist sample, Opal compiled the corpus source to JavaScript. The compiled code called the browser alert bridge with the exact greeting, which the headless host captured as text."
+      "notes": "Verified on 2026-12-25 with Opal 1.8.3: printed Hello, World!. Opal refused the former version of the sample with a NoMethodError: there is no method alert. It also refused a copy without the closing quote: unterminated string meets end of file. The sample was corrected on this day. It called alert, which Opal alone does not have. The check of November 19 had added that function itself. Linguist's entry means this compiler: it was proposed in 2014 with the projects of Opal as examples. OPAL, a language of the Technical University of Berlin, is a different one. The run of 2026-11-19 used a function added by the check, so it no longer counts."
     },
     {
       "language_ordinal": 499,
@@ -31766,27 +31774,33 @@
       "language_name": "QuakeC",
       "extension": ".qc",
       "files": [
+        "examples/#578 QuakeC/defs.qc",
         "examples/#578 QuakeC/hello.qc"
       ],
       "creation_status": "existing",
       "artifact_created": true,
       "syntax_verified": true,
       "semantic_verified": true,
-      "verification_log": "examples/#578 QuakeC/verification/native_20261119_wave756_main.json",
+      "verification_log": "examples/#578 QuakeC/verification/native_20261225_official.json",
       "verified_artifact_sha256": {
-        "examples/#578 QuakeC/hello.qc": "c7850dad4664d33d60c460612433c2e994e65af949db79442ceedb88b9e83a60"
+        "examples/#578 QuakeC/defs.qc": "d7822fc4c66f657b7a97ee9a6b25244357b2185e426d65a442965a0917c843c8",
+        "examples/#578 QuakeC/hello.qc": "205dd87e69b08ad7f2a30dcc6a562fb0a24dc073be3c416efa68191859d0705e"
       },
       "based_on": null,
       "documentation": "examples/#578 QuakeC/README.md",
-      "supporting_files": [],
-      "validation_command": "fteqcc; load progs.dat into a compatible Quake VM and call worldspawn.",
-      "expected_result": "Compilation without errors; worldspawn emits Hello, World! in the Quake runtime.",
+      "supporting_files": [
+        "examples/#578 QuakeC/progs.src"
+      ],
+      "validation_command": "qcc; quake.x11 -mem 64 -game hello +exec greet.cfg",
+      "expected_result": "qcc writes progs.dat without errors. In the game, Hello, World! appears at the top of the screen one second after the player enters.",
       "sources": [
-        "https://github.com/fte-team/fteqw",
-        "https://github.com/id-Software/Quake/blob/master/WinQuake/pr_cmds.c"
+        "https://github.com/id-Software/Quake-Tools",
+        "https://github.com/id-Software/Quake",
+        "https://github.com/id-Software/Quake/blob/master/WinQuake/pr_cmds.c",
+        "https://github.com/lavenderdotpet/LibreQuake/tree/v0.09-beta"
       ],
       "blockers": [],
-      "notes": "The native compiler loaded the original progs.src and hello.qc. The upstream VM executed worldspawn from the generated program. The test host bound Quake builtin number 23 to the VM console print implementation and captured the exact broadcast argument."
+      "notes": "Verified on 2026-12-25 with id Software's qcc and Quake 1.09: the player saw Hello, World! at the top of the screen. The engine refused the former version of the sample: progs.dat system vars have been modified, progdefs.h is out of date. The compiler refused a copy without a semicolon: expected ;, found }. In a copy that greets at once, without the second of waiting, the greeting did not arrive. The sample was corrected on this day. The former version greeted before any player was connected, and it did not have the system variables that the engine requires. defs.qc is new. It declares the variables that the engine shares with every game. The start map, the graphics and the player model come from LibreQuake, a free replacement for Quake's own files. The engine's C code was built without its assembly parts, its sound and its network. greet.cfg belongs to the check: it starts the map, keeps the greeting on the screen longer than the usual three seconds and saves the picture. The run with GMQCC 0.3.6 (2026-11-19) stays as reference."
     },
     {
       "language_ordinal": 579,
@@ -48066,20 +48080,21 @@
       "artifact_created": true,
       "syntax_verified": true,
       "semantic_verified": true,
-      "verification_log": "examples/#805 ZenScript/verification/native_20261119_wave756_main.json",
+      "verification_log": "examples/#805 ZenScript/verification/native_20261225_official.json",
       "verified_artifact_sha256": {
-        "examples/#805 ZenScript/hello.zs": "6867a07f1d52fff37f3fc0d15d654f9d22959402b6f737cd404e798e6771295f"
+        "examples/#805 ZenScript/hello.zs": "614cc4604d418fe4e4ae5ba5d8055d13136897a77da1bf9e6475ada80d74ea23"
       },
       "based_on": null,
       "documentation": "examples/#805 ZenScript/README.md",
       "supporting_files": [],
-      "validation_command": "Put hello.zs in the scripts folder of the test Minecraft/CraftTweaker profile; reload and read the log.",
-      "expected_result": "Hello, World!",
+      "validation_command": "java -cp \"lib/*:.\" Start",
+      "expected_result": "crafttweaker.log contains INFO: Hello, World! and no error.",
       "sources": [
-        "https://docs.blamejared.com/1.12/en/Getting_Started/"
+        "https://docs.blamejared.com/1.12/en/Getting_Started/",
+        "https://github.com/CraftTweaker/CraftTweaker/tree/1.12"
       ],
       "blockers": [],
-      "notes": "The upstream ZenScript compiler emitted and loaded JVM bytecode for the original script. Executing it called the host println global with the exact greeting."
+      "notes": "Verified on 2026-12-25 with CraftTweaker 4.1.20.718 for Minecraft 1.12.2: the log contained Hello, World!. CraftTweaker refused the former version of the sample: could not find println. It also refused a copy without the closing bracket: ) expected. Minecraft was not started. A small program of this project called the loader in the same way as the mod does, and added nothing to the script. The sample was corrected on this day. It called println, which CraftTweaker for Minecraft 1.12 does not have. The check of November 19 had added that function itself. The run of 2026-11-19 used a function added by the check, so it no longer counts."
     },
     {
       "language_ordinal": 806,

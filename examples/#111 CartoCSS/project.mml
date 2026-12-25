@@ -1,0 +1,10 @@
+srs: "+proj=longlat +datum=WGS84 +no_defs"
+Stylesheet:
+  - hello.mss
+Layer:
+  - id: greeting
+    srs: "+proj=longlat +datum=WGS84 +no_defs"
+    Datasource:
+      type: csv
+      inline: "x,y\n0,0"
+      extent: "-3,-2,3,2"

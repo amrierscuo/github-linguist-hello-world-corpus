@@ -401,7 +401,7 @@ The checks ran on GitHub-hosted runners: [Linux](https://github.com/amrierscuo/g
 - **Broken copies:** most programs refused a broken copy. For Brainfuck, Markdown, Org, Textile and Wikitext every text is valid, so a changed copy had to give another result. The GEDCOM library and the Rich Edit control accept damaged files without a message; both did not find the greeting in the broken copy. No broken copy was tried in the G-code simulator.
 - **pkg-config:** the program recorded before calls itself pkg-config 1.8.1, but it is pkgconf, a replacement.
 
-### Entries that keep an independent program (15)
+### Entries that keep an independent program (14)
 
 **Rule, now written down:** an established independent program counts as the reference when it follows the published description of the language or format. The original program is preferred where it can reasonably be used. The table gives the reason for each entry.
 
@@ -417,8 +417,26 @@ The checks ran on GitHub-hosted runners: [Linux](https://github.com/amrierscuo/g
 | #493 [Objective-C++](../examples/%23493%20Objective-C%2B%2B/README.md) | GCC 13.3.0 | The same as #492. |
 | #533 [Pic](../examples/%23533%20Pic/README.md) | GNU pic 1.23.0 | Brian Kernighan's pic comes with Unix and Plan 9. It was not tried. GNU pic is the version in use on today's Linux systems. |
 | #548 [PostScript](../examples/%23548%20PostScript/README.md) | Ghostscript 10.02.1 | Adobe's interpreters run inside printers and paid programs. |
-| #578 [QuakeC](../examples/%23578%20QuakeC/README.md) | GMQCC 0.3.6 | The sample prints before a player is connected, so in the original game nobody would see the greeting. It needs a changed sample first. |
 | #595 [RUNOFF](../examples/%23595%20RUNOFF/README.md) | rnotroff and groff | DIGITAL Standard Runoff is a part of OpenVMS. It was not tried in the OpenVMS run of 2026-12-23. |
 | #686 [SubRip Text](../examples/%23686%20SubRip%20Text/README.md) | PySRT 1.1.2 | The format comes from SubRip, a Windows program that takes subtitles out of videos. Video players read the files. |
 | #746 [Valve Data Format](../examples/%23746%20Valve%20Data%20Format/README.md) | vdf 3.4 for Python | Valve reads this format in Steam and in its games, which need an account. |
 | #802 [ZAP](../examples/%23802%20ZAP/README.md) | ZAPF 1.9 | Infocom's own assembler, ZAP, was an internal tool for the company's DEC computers. ZAPF is the one in use today, from the same project as the compiler used for #803 ZIL. |
+
+## Nineteenth pass: corrected samples, 2026-12-25
+
+A review of the recorded evidence found four samples that their own programs refuse, although their behavior was recorded as verified. For two of them, the check itself had added the function that the sample called. A check like that says nothing about the sample, so it [no longer counts](../docs/AGENT_GUIDE.md#understand-the-states).
+
+All four samples are corrected. They ran on GitHub-hosted runners: [CartoCSS, Opal and QuakeC](https://github.com/amrierscuo/github-linguist-hello-world-corpus/actions/runs/51847328682/job/160291895938) in one job and [ZenScript](https://github.com/amrierscuo/github-linguist-hello-world-corpus/actions/runs/51847866975/job/160293575225) in another. The [script of each sample](../tools/official/) is published as it ran.
+
+| Entry | Program that ran the sample | What was wrong | Result now |
+| --- | --- | --- | --- |
+| #111 [CartoCSS](../examples/%23111%20CartoCSS/README.md) | carto 1.2.0 and Mapnik 3.1.0 | The label had no quotes of its own, so Mapnik refused the style. The former check only looked for the text in the compiled style. | Mapnik drew Hello, World! |
+| #498 [Opal](../examples/%23498%20Opal/README.md) | Opal 1.8.3 | The sample called alert, which Opal alone does not have. The former check had added it. | Printed Hello, World! |
+| #578 [QuakeC](../examples/%23578%20QuakeC/README.md) | id Software's qcc and Quake 1.09 | The sample did not have the system variables that the engine requires, and it greeted before any player was connected. The former check used an independent compiler and its virtual machine. | The player saw Hello, World! |
+| #805 [ZenScript](../examples/%23805%20ZenScript/README.md) | CraftTweaker 4.1.20.718 for Minecraft 1.12.2 | The sample called println, which this version does not have. The former check had added it. | The log contained Hello, World! |
+
+Each program refused the former version of its sample and a broken copy. QuakeC was one of the entries that keep an independent program; the table above no longer lists it.
+
+The same review found 16 more entries whose recorded check is incomplete: for example, the greeting was not seen in the final program, or another program stood in for the real one. They have not run again yet.
+
+Main samples after the nineteenth pass: **813 / 836** with verified syntax and **809 / 836** with verified behavior, as before.

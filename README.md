@@ -83,7 +83,7 @@ Every one of the 1749 language and extension pairs now has a file. Three of them
 
 Since **2026-12-17**, only a language's official or reference toolchain counts as verification. Runs with independent, unofficial implementations stay in the evidence logs as reference. An [audit of every recorded toolchain](tracking/AUDIT_20261218_OFFICIAL_TOOLCHAINS.md) applied this rule to the whole corpus and reopened the entries that did not meet it. Many have since been verified with vendor tools, hosted services, GitHub-hosted runners and a contributor's run.
 
-Latest verification batch: **2026-12-24**, when 32 verified samples ran again with the original program of their language or format, in place of an independent one ([list](tracking/AUDIT_20261218_OFFICIAL_TOOLCHAINS.md#eighteenth-pass-original-programs-2026-12-24)). The counts did not change. The [verification history](tracking/HISTORY.md) lists every batch by date.
+Latest verification batch: **2026-12-25**, when four samples that their own programs refused were corrected and ran again: CartoCSS, Opal, QuakeC and ZenScript ([list](tracking/AUDIT_20261218_OFFICIAL_TOOLCHAINS.md#nineteenth-pass-corrected-samples-2026-12-25)). The counts did not change. The [verification history](tracking/HISTORY.md) lists every batch by date.
 
 The [Verse example](examples/%23750%20Verse/README.md), previously closed by documentary evidence, now has a direct UEFN and Fortnite run. The [progress tracker](tracking/progress.json) records the resolved total.
 

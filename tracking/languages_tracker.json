@@ -6347,16 +6347,18 @@
         "ace_mode": "text"
       },
       "example": {
-        "semantic_goal": "Compile a CartoCSS style into a Mapnik TextSymbolizer containing the label Hello, World!.",
-        "validation_mode": "compile_style_and_assert_output",
-        "toolchain": "Node.js 22.20.0 + carto 1.2.0",
+        "semantic_goal": "Compile a CartoCSS style into a Mapnik map file and draw the label Hello, World! with Mapnik.",
+        "validation_mode": "native_tool_or_format_consumer",
+        "toolchain": "carto 1.2.0, the original CartoCSS compiler, with Node.js 22.23.5, and Mapnik 3.1.0 (Ubuntu package mapnik-utils), on a GitHub-hosted Ubuntu 24.04 runner",
         "files": [
           "examples/#111 CartoCSS/hello.mss",
-          "examples/#111 CartoCSS/verify.cjs"
+          "examples/#111 CartoCSS/project.mml",
+          "examples/#111 CartoCSS/verification/native_20261225_official.json",
+          "examples/#111 CartoCSS/verification/native_20261225_official.png"
         ],
-        "build_command": null,
-        "run_or_check_command": "node verify.cjs",
-        "expected_result": "Mapnik XML accepted by the CartoCSS compiler with TextSymbolizer, expected greeting and font.",
+        "build_command": "npm install --ignore-scripts --no-audit --no-fund carto@1.2.0\ncarto project.mml > map.xml",
+        "run_or_check_command": "mapnik-render --xml map.xml --img hello.png --scale-factor 4",
+        "expected_result": "Mapnik draws a white map with the label Hello, World!, and Tesseract reads exactly that text in the picture.",
         "sources": [
           {
             "title": "CartoCSS original implementation",
@@ -6365,6 +6367,10 @@
           {
             "title": "CARTO text properties",
             "url": "https://cartodb.github.io/developers/styling/cartocss/"
+          },
+          {
+            "title": "Mapnik TextSymbolizer",
+            "url": "https://github.com/mapnik/mapnik/wiki/TextSymbolizer"
           }
         ]
       },
@@ -6375,14 +6381,14 @@
         "syntax_verified": true,
         "semantic_verified": true,
         "verification_status": "verified",
-        "verification_platform": "Windows 11 x64; WSL Ubuntu 24.04 for Linux-native commands",
-        "verification_timestamp_utc": "2026-10-08T11:42:07.517472+00:00",
-        "verification_log": "examples/#111 CartoCSS/verification/verification.log",
+        "verification_platform": "GitHub-hosted runner ubuntu-24.04 (image 20261129.29.1), Ubuntu 24.04.5 LTS x86_64",
+        "verification_timestamp_utc": "2026-12-25T21:02:38Z",
+        "verification_log": "examples/#111 CartoCSS/verification/native_20261225_official.json",
         "blockers": [],
-        "notes": "The check concerns the translation of the style into XML and the presence of the text; rendering a map and the actual availability of the font in Mapnik are further verifications.",
+        "notes": "Verified on 2026-12-25 with carto 1.2.0 and Mapnik 3.1.0: Mapnik drew the label and Tesseract read Hello, World! in the picture. Mapnik refused the former version of the label: Failed to parse expression. carto refused a copy with a misspelled property: Unrecognized rule: text-nome. The sample was corrected on this day. Mapnik reads a label as an expression, so the text needs quotes of its own. Without them, no map could be drawn. project.mml is new. It gives the style a map with one point, where the label goes. The picture is drawn four times larger than normal, with the DejaVu Sans font. The run of 2026-10-08 only read the text in the compiled style, so it no longer counts.",
         "verified_artifact_sha256": {
-          "examples/#111 CartoCSS/hello.mss": "dbe3fa9c7165c95d4f486826c73b23b3907ea47717a5b106556d51058fe7ea4a",
-          "examples/#111 CartoCSS/verify.cjs": "0d75bb225ccc571169fc6453698c8677f2a97471eadae6d9ce5f0ffca0883b9d"
+          "examples/#111 CartoCSS/hello.mss": "fcc408d4c63874c91ffd729ef76655d655ae3c194949891510a42c46290a1c06",
+          "examples/#111 CartoCSS/project.mml": "fafd8d5658c4ded36558501aec433f1e77a2ee8df46d9a7dbc2f67ededa3050b"
         }
       }
     },
@@ -29125,19 +29131,22 @@
         "ace_mode": "text"
       },
       "example": {
-        "semantic_goal": "Show the greeting with alert in the .opal dialect of the baseline.",
-        "validation_mode": "native_tool_or_format_consumer",
-        "toolchain": "Official Opal 1.8.3 Ruby-to-JavaScript compiler and headless Node.js",
+        "semantic_goal": "Compile the file from Ruby to JavaScript with Opal and print Hello, World!.",
+        "validation_mode": "compile_and_run",
+        "toolchain": "Opal 1.8.3, the Ruby-to-JavaScript compiler (official gem), with Ruby 3.2.3 and Node.js 22.23.5, on a GitHub-hosted Ubuntu 24.04 runner",
         "files": [
           "examples/#498 Opal/README.md",
           "examples/#498 Opal/hello.opal",
-          "examples/#498 Opal/verification/native_20261119_wave800_main.json"
+          "examples/#498 Opal/verification/native_20261119_wave800_main.json",
+          "examples/#498 Opal/verification/native_20261225_official.json"
         ],
-        "build_command": null,
-        "run_or_check_command": "opal -I . -r browser_bridge --compile hello.opal > greeting.js; node check.js",
-        "expected_result": "Alert window with Hello, World!.",
+        "build_command": "gem install opal -v 1.8.3",
+        "run_or_check_command": "opal hello.opal",
+        "expected_result": "stdout Hello, World! and a newline; exit 0.",
         "sources": [
-          "https://github.com/StoneCypher/DeepakChopra_Opal",
+          "https://opalrb.com/",
+          "https://github.com/opal/opal/tree/v1.8.3",
+          "https://github.com/github-linguist/linguist/pull/1475",
           "https://github.com/github-linguist/linguist/blob/main/samples/Opal/DeepakChopra.opal"
         ]
       },
@@ -29148,13 +29157,13 @@
         "syntax_verified": true,
         "semantic_verified": true,
         "verification_status": "verified",
-        "verification_platform": "Linux-6.6.87.2-microsoft-standard-WSL2-x86_64-with-glibc2.39",
-        "verification_timestamp_utc": "2026-11-19T18:18:33.976195+00:00",
-        "verification_log": "examples/#498 Opal/verification/native_20261119_wave800_main.json",
+        "verification_platform": "GitHub-hosted runner ubuntu-24.04 (image 20261129.29.1), Ubuntu 24.04.5 LTS x86_64",
+        "verification_timestamp_utc": "2026-12-25T21:02:38Z",
+        "verification_log": "examples/#498 Opal/verification/native_20261225_official.json",
         "blockers": [],
-        "notes": "For the Ruby-to-JavaScript dialect used by the referenced Linguist sample, Opal compiled the corpus source to JavaScript. The compiled code called the browser alert bridge with the exact greeting, which the headless host captured as text.",
+        "notes": "Verified on 2026-12-25 with Opal 1.8.3: printed Hello, World!. Opal refused the former version of the sample with a NoMethodError: there is no method alert. It also refused a copy without the closing quote: unterminated string meets end of file. The sample was corrected on this day. It called alert, which Opal alone does not have. The check of November 19 had added that function itself. Linguist's entry means this compiler: it was proposed in 2014 with the projects of Opal as examples. OPAL, a language of the Technical University of Berlin, is a different one. The run of 2026-11-19 used a function added by the check, so it no longer counts.",
         "verified_artifact_sha256": {
-          "examples/#498 Opal/hello.opal": "a4450e9188773a74f5f99af16c1d652f9861ee112f3e5a38f99006b493924998"
+          "examples/#498 Opal/hello.opal": "5e583dbb3510288cd1c5795c5524c5f9821a56078e5d27d48d26d256b06258d4"
         }
       }
     },
@@ -33877,22 +33886,27 @@
         "ace_mode": "text"
       },
       "example": {
-        "semantic_goal": "Compile QuakeC and invoke worldspawn in a compatible VM.",
+        "semantic_goal": "Compile the program with id Software's compiler and show Hello, World! to the player in the original Quake engine.",
         "validation_mode": "native_tool_or_format_consumer",
-        "toolchain": "GMQCC 0.3.6 Built Nov 19 2026 00:05:06 and its QCVM with Quake server host bindings",
+        "toolchain": "id Software's QuakeC compiler qcc and its Quake engine 1.09, both built from the published source with GCC 13.3.0; free map and graphics from LibreQuake 0.09 beta, on a GitHub-hosted Ubuntu 24.04 runner",
         "files": [
           "examples/#578 QuakeC/README.md",
           "examples/#578 QuakeC/hello.qc",
           "examples/#578 QuakeC/progs.src",
           "examples/#578 QuakeC/verification/result.json",
-          "examples/#578 QuakeC/verification/native_20261119_wave756_main.json"
+          "examples/#578 QuakeC/verification/native_20261119_wave756_main.json",
+          "examples/#578 QuakeC/defs.qc",
+          "examples/#578 QuakeC/verification/native_20261225_official.json",
+          "examples/#578 QuakeC/verification/native_20261225_official.png"
         ],
-        "build_command": null,
-        "run_or_check_command": "gmqcc && qcvm progs.dat (build QCVM with the recorded dedicated-host.py adapter)",
-        "expected_result": "Compilation without errors; worldspawn emits Hello, World! in the Quake runtime.",
+        "build_command": "qcc",
+        "run_or_check_command": "quake.x11 -mem 64 -game hello +exec greet.cfg",
+        "expected_result": "qcc writes progs.dat without errors. In the game, Hello, World! appears at the top of the screen one second after the player enters.",
         "sources": [
-          "https://github.com/fte-team/fteqw",
-          "https://github.com/id-Software/Quake/blob/master/WinQuake/pr_cmds.c"
+          "https://github.com/id-Software/Quake-Tools",
+          "https://github.com/id-Software/Quake",
+          "https://github.com/id-Software/Quake/blob/master/WinQuake/pr_cmds.c",
+          "https://github.com/lavenderdotpet/LibreQuake/tree/v0.09-beta"
         ]
       },
       "tracking": {
@@ -33902,14 +33916,15 @@
         "syntax_verified": true,
         "semantic_verified": true,
         "verification_status": "verified",
-        "verification_platform": "Linux-6.6.87.2-microsoft-standard-WSL2-x86_64-with-glibc2.39",
-        "verification_timestamp_utc": "2026-11-18T23:05:04.213680+00:00",
-        "verification_log": "examples/#578 QuakeC/verification/native_20261119_wave756_main.json",
+        "verification_platform": "GitHub-hosted runner ubuntu-24.04 (image 20261129.29.1), Ubuntu 24.04.5 LTS x86_64",
+        "verification_timestamp_utc": "2026-12-25T21:02:38Z",
+        "verification_log": "examples/#578 QuakeC/verification/native_20261225_official.json",
         "blockers": [],
-        "notes": "The native compiler loaded the original progs.src and hello.qc. The upstream VM executed worldspawn from the generated program. The test host bound Quake builtin number 23 to the VM console print implementation and captured the exact broadcast argument.",
+        "notes": "Verified on 2026-12-25 with id Software's qcc and Quake 1.09: the player saw Hello, World! at the top of the screen. The engine refused the former version of the sample: progs.dat system vars have been modified, progdefs.h is out of date. The compiler refused a copy without a semicolon: expected ;, found }. In a copy that greets at once, without the second of waiting, the greeting did not arrive. The sample was corrected on this day. The former version greeted before any player was connected, and it did not have the system variables that the engine requires. defs.qc is new. It declares the variables that the engine shares with every game. The start map, the graphics and the player model come from LibreQuake, a free replacement for Quake's own files. The engine's C code was built without its assembly parts, its sound and its network. greet.cfg belongs to the check: it starts the map, keeps the greeting on the screen longer than the usual three seconds and saves the picture. The run with GMQCC 0.3.6 (2026-11-19) stays as reference.",
         "verified_artifact_sha256": {
-          "examples/#578 QuakeC/progs.src": "a5f55e6cfbfa1f9bfe6b534bed53125b1bb7a6f404094510ea4438380e28667a",
-          "examples/#578 QuakeC/hello.qc": "c7850dad4664d33d60c460612433c2e994e65af949db79442ceedb88b9e83a60"
+          "examples/#578 QuakeC/defs.qc": "d7822fc4c66f657b7a97ee9a6b25244357b2185e426d65a442965a0917c843c8",
+          "examples/#578 QuakeC/hello.qc": "205dd87e69b08ad7f2a30dcc6a562fb0a24dc073be3c416efa68191859d0705e",
+          "examples/#578 QuakeC/progs.src": "4b8824becf8a56d53189a98cc0793baec02bc88ee337558b67585a84cdc5012c"
         }
       }
     },
@@ -47911,19 +47926,21 @@
         "ace_mode": "text"
       },
       "example": {
-        "semantic_goal": "Load the greeting ZenScript script into CraftTweaker.",
+        "semantic_goal": "Load the script with CraftTweaker's own loader and write Hello, World! into its log.",
         "validation_mode": "native_tool_or_format_consumer",
-        "toolchain": "CraftTweaker ZenScript JVM compiler; ASM 5.2, Gson 2.7",
+        "toolchain": "CraftTweaker 4.1.20.718 for Minecraft 1.12.2: the script loader and the ZenScript compiler from the project's own Maven repository, with Java 8, on a GitHub-hosted Ubuntu 24.04 runner",
         "files": [
           "examples/#805 ZenScript/README.md",
           "examples/#805 ZenScript/hello.zs",
-          "examples/#805 ZenScript/verification/native_20261119_wave756_main.json"
+          "examples/#805 ZenScript/verification/native_20261119_wave756_main.json",
+          "examples/#805 ZenScript/verification/native_20261225_official.json"
         ],
         "build_command": null,
-        "run_or_check_command": "javac -cp <ZenScript dependencies> -d classes @upstream-sources.txt ZenCheck.java && java -cp classes:<ZenScript dependencies> stanhebben.zenscript.ZenCheck hello.zs",
-        "expected_result": "Hello, World!",
+        "run_or_check_command": "Put hello.zs in the scripts folder of Minecraft 1.12.2 with CraftTweaker, start the game and read crafttweaker.log.",
+        "expected_result": "crafttweaker.log contains INFO: Hello, World! and no error.",
         "sources": [
-          "https://docs.blamejared.com/1.12/en/Getting_Started/"
+          "https://docs.blamejared.com/1.12/en/Getting_Started/",
+          "https://github.com/CraftTweaker/CraftTweaker/tree/1.12"
         ]
       },
       "tracking": {
@@ -47933,13 +47950,13 @@
         "syntax_verified": true,
         "semantic_verified": true,
         "verification_status": "verified",
-        "verification_platform": "Linux-6.6.87.2-microsoft-standard-WSL2-x86_64-with-glibc2.39",
-        "verification_timestamp_utc": "2026-11-18T23:02:21.262830+00:00",
-        "verification_log": "examples/#805 ZenScript/verification/native_20261119_wave756_main.json",
+        "verification_platform": "GitHub-hosted runner ubuntu-24.04 (image 20261129.29.1), Ubuntu 24.04.5 LTS x86_64",
+        "verification_timestamp_utc": "2026-12-25T21:06:32Z",
+        "verification_log": "examples/#805 ZenScript/verification/native_20261225_official.json",
         "blockers": [],
-        "notes": "The upstream ZenScript compiler emitted and loaded JVM bytecode for the original script. Executing it called the host println global with the exact greeting.",
+        "notes": "Verified on 2026-12-25 with CraftTweaker 4.1.20.718 for Minecraft 1.12.2: the log contained Hello, World!. CraftTweaker refused the former version of the sample: could not find println. It also refused a copy without the closing bracket: ) expected. Minecraft was not started. A small program of this project called the loader in the same way as the mod does, and added nothing to the script. The sample was corrected on this day. It called println, which CraftTweaker for Minecraft 1.12 does not have. The check of November 19 had added that function itself. The run of 2026-11-19 used a function added by the check, so it no longer counts.",
         "verified_artifact_sha256": {
-          "examples/#805 ZenScript/hello.zs": "6867a07f1d52fff37f3fc0d15d654f9d22959402b6f737cd404e798e6771295f"
+          "examples/#805 ZenScript/hello.zs": "614cc4604d418fe4e4ae5ba5d8055d13136897a77da1bf9e6475ada80d74ea23"
         }
       }
     },
