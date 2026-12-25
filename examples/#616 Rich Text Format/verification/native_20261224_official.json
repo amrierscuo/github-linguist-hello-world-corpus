@@ -1,0 +1,60 @@
+{
+  "schema_version": 1,
+  "ordinal": 616,
+  "language": "Rich Text Format",
+  "timestamp_utc": "2026-12-24T21:43:08Z",
+  "platform": "GitHub-hosted runner windows-2025 (image 20261213.340.1), Windows Server 2025 x64",
+  "scope": "Main sample, unchanged, with the official or reference program of its language or format.",
+  "toolchain": "Microsoft Rich Edit control (RichEd20.dll 5.31.23.1231) on Windows Server 2025",
+  "toolchain_detail": {
+    "source": "https://learn.microsoft.com/en-us/windows/win32/controls/about-rich-edit-controls",
+    "license": "part of Windows",
+    "limits": [
+      "Rich Edit accepts most damaged files, and it gave no error message for the broken copy."
+    ]
+  },
+  "ci": {
+    "workflow": ".github/workflows/capture-screenshots.yml",
+    "workflow_commit": "b956b5620c6757180a6f5a17e319156f3e453fcf",
+    "workflow_commit_note": "Commit of the temporary branch screenshots-capture, which was deleted after the runs. The script of this sample was published unchanged.",
+    "script": "tools/official/windows.ps1",
+    "script_sha256": "4bff73004e1c1d894165ad78f75a9dff1f89fb57d37731892bf8c57d1dd7e220",
+    "run_url": "https://github.com/amrierscuo/github-linguist-hello-world-corpus/actions/runs/51672094366",
+    "job_url": "https://github.com/amrierscuo/github-linguist-hello-world-corpus/actions/runs/51672094366/job/159726783167"
+  },
+  "cases": [
+    {
+      "extension": ".rtf",
+      "folder": ".",
+      "files": [
+        "hello.rtf"
+      ],
+      "sha256": {
+        "hello.rtf": "ad68e3a19c22c0f937b6efeda4059e7432f39e814c056f57ecfb6aeaf0e30260"
+      },
+      "commands": [
+        "$box = New-Object System.Windows.Forms.RichTextBox; $box.LoadFile('hello.rtf'); $box.Text"
+      ],
+      "exit_code": 0,
+      "output": [
+        "Hello, World!"
+      ],
+      "control": "A copy whose first group closes too early gave an empty text.",
+      "expected": "The control reads the text Hello, World!.",
+      "result": "verified"
+    }
+  ],
+  "log": [
+    "sample sha256: ad68e3a19c22c0f937b6efeda4059e7432f39e814c056f57ecfb6aeaf0e30260  hello.rtf",
+    "RichEd20.DLL 5.31.23.1231 (Microsoft Corporation)",
+    "text: Hello, World!",
+    "font: Arial",
+    "PASS: the text is the greeting",
+    "text of the broken copy: []",
+    "PASS: the Rich Edit control reads no greeting from the broken copy"
+  ],
+  "log_note": "Complete output of the check script. Temporary paths and the name of a container were replaced by words in angle brackets.",
+  "syntax_verified": true,
+  "semantic_verified": true,
+  "screenshot": null
+}

@@ -1,5 +1,27 @@
 # #815 edn
 
+## Verification status
+
+Syntax and behavior: **verified** on December 24, 2026 with Clojure 1.12.0.
+
+## Official run on December 24, 2026
+
+edn is the data format of Clojure. Clojure's own edn reader read the unchanged file:
+
+```text
+$ clojure.main -e '(clojure.edn/read-string (slurp "hello.edn"))'
+{:greeting "Hello, World!", :language :edn}
+```
+
+A copy without the closing brace was refused: EOF while reading. Complete record: [GitHub Actions job](https://github.com/amrierscuo/github-linguist-hello-world-corpus/actions/runs/51672094366/job/159726783156) and [commands, output and SHA-256](verification/native_20261224_official.json).
+
+## Reference run on October 8, 2026 (unofficial, not counted)
+
+edn-format 0.8.0, an independent Python parser, read the same map. [Evidence](verification/result.json).
+
+<details>
+<summary>Earlier instructions and evidence</summary>
+
 Read an EDN map with a keyword and a greeting string.
 
 ## Toolchain
@@ -27,6 +49,8 @@ The log includes SHA-256 of sources/checker, versions, commands, exit codes, std
 
 - [https://github.com/edn-format/edn](https://github.com/edn-format/edn)
 - [https://github.com/swaroopch/edn_format](https://github.com/swaroopch/edn_format)
+
+</details>
 
 ## Extension coverage
 

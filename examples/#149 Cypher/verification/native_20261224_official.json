@@ -1,0 +1,67 @@
+{
+  "schema_version": 1,
+  "ordinal": 149,
+  "language": "Cypher",
+  "timestamp_utc": "2026-12-24T21:43:55Z",
+  "platform": "GitHub-hosted runner ubuntu-24.04 (image 20261129.29.1), Ubuntu 24.04.5 LTS x86_64",
+  "scope": "Main sample, unchanged, with the official or reference program of its language or format.",
+  "toolchain": "Neo4j Community Edition 5.26.35 with Cypher Shell 5.26.35, from Neo4j's official container image",
+  "toolchain_detail": {
+    "source": "https://hub.docker.com/_/neo4j",
+    "license": "GPL-3.0",
+    "limits": [
+      "The query reads no stored data."
+    ]
+  },
+  "ci": {
+    "workflow": ".github/workflows/capture-screenshots.yml",
+    "workflow_commit": "b956b5620c6757180a6f5a17e319156f3e453fcf",
+    "workflow_commit_note": "Commit of the temporary branch screenshots-capture, which was deleted after the runs. The script of this sample was published unchanged.",
+    "script": "tools/official/149.sh",
+    "script_sha256": "e7e87f3abc05c777c83ff8057531015a30c0270ae09a0e6006c7248b1bc69096",
+    "run_url": "https://github.com/amrierscuo/github-linguist-hello-world-corpus/actions/runs/51672094366",
+    "job_url": "https://github.com/amrierscuo/github-linguist-hello-world-corpus/actions/runs/51672094366/job/159726783156"
+  },
+  "cases": [
+    {
+      "extension": ".cypher",
+      "folder": ".",
+      "files": [
+        "hello.cypher"
+      ],
+      "sha256": {
+        "hello.cypher": "7a7466ab449a9fdaf85234f1339b0d162b0b5ffd59cc5ce9fdab41f38e4024d3"
+      },
+      "commands": [
+        "cypher-shell --format plain < hello.cypher"
+      ],
+      "exit_code": 0,
+      "output": [
+        "greeting",
+        "\"Hello, World!\""
+      ],
+      "control": "A copy without its second string was refused: Invalid input 'greeting'.",
+      "expected": "One row: greeting = Hello, World!; exit 0.",
+      "result": "verified"
+    }
+  ],
+  "log": [
+    "docker.io/library/neo4j:5.26-community",
+    "neo4j@sha256:1d8d184679210c332c1ce719bc6b4d17dbed03ee80c419d0c10296fe6ecf3fd5",
+    "5.26.35",
+    "Cypher-Shell 5.26.35",
+    "sample sha256: 7a7466ab449a9fdaf85234f1339b0d162b0b5ffd59cc5ce9fdab41f38e4024d3  hello.cypher",
+    "greeting",
+    "\"Hello, World!\"",
+    "PASS: exactly the expected output",
+    "RETURN 'Hello, ' + AS greeting;",
+    "Invalid input 'greeting': expected an expression, 'FOREACH', ',', 'AS', 'ORDER BY', 'CALL', 'CREATE', 'LOAD CSV', 'DELETE', 'DETACH', 'FINISH', 'INSERT', 'LIMIT', 'MATCH', 'MERGE', 'NODETACH', 'OFFSET', 'OPTIONAL', 'REMOVE', 'RETURN', 'SET', 'SKIP', 'UNION', 'UNWIND', 'USE', 'WITH' or <EOF> (line 1, column 23 (offset: 22))",
+    "\"RETURN 'Hello, ' + AS greeting\"",
+    "                       ^",
+    "PASS: broken copy refused, exit code 1"
+  ],
+  "log_note": "Complete output of the check script. Messages of the package manager were left out. Temporary paths and the name of a container were replaced by words in angle brackets.",
+  "syntax_verified": true,
+  "semantic_verified": true,
+  "screenshot": null
+}

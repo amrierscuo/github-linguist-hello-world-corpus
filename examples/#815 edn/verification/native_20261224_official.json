@@ -1,0 +1,62 @@
+{
+  "schema_version": 1,
+  "ordinal": 815,
+  "language": "edn",
+  "timestamp_utc": "2026-12-24T21:46:24Z",
+  "platform": "GitHub-hosted runner ubuntu-24.04 (image 20261129.29.1), Ubuntu 24.04.5 LTS x86_64",
+  "scope": "Main sample, unchanged, with the official or reference program of its language or format.",
+  "toolchain": "clojure.edn of Clojure 1.12.0",
+  "toolchain_detail": {
+    "source": "https://clojure.org/",
+    "license": "EPL-1.0",
+    "limits": []
+  },
+  "ci": {
+    "workflow": ".github/workflows/capture-screenshots.yml",
+    "workflow_commit": "b956b5620c6757180a6f5a17e319156f3e453fcf",
+    "workflow_commit_note": "Commit of the temporary branch screenshots-capture, which was deleted after the runs. The script of this sample was published unchanged.",
+    "script": "tools/official/815.sh",
+    "script_sha256": "ac72ece70a72e6179961fde04149ad662bdab534deb1984063a3cbebf65b39f3",
+    "run_url": "https://github.com/amrierscuo/github-linguist-hello-world-corpus/actions/runs/51672094366",
+    "job_url": "https://github.com/amrierscuo/github-linguist-hello-world-corpus/actions/runs/51672094366/job/159726783156"
+  },
+  "cases": [
+    {
+      "extension": ".edn",
+      "folder": ".",
+      "files": [
+        "hello.edn"
+      ],
+      "sha256": {
+        "hello.edn": "ffb040767836016e8e237d347e9f155a52fe23f4b65fedace08f0f44a2924a43"
+      },
+      "commands": [
+        "clojure.main -e '(clojure.edn/read-string (slurp \"hello.edn\"))'"
+      ],
+      "exit_code": 0,
+      "output": [
+        "{:greeting \"Hello, World!\", :language :edn}"
+      ],
+      "control": "A copy without the closing brace was refused: EOF while reading.",
+      "expected": ":greeting is Hello, World!; exit 0.",
+      "result": "verified"
+    }
+  ],
+  "log": [
+    "sample sha256: ffb040767836016e8e237d347e9f155a52fe23f4b65fedace08f0f44a2924a43  hello.edn",
+    "Clojure 1.12.0",
+    "{:greeting \"Hello, World!\", :language :edn}",
+    "Hello, World!",
+    "PASS: exactly the expected output",
+    "Execution error at user/eval136 (REPL:1).",
+    "EOF while reading",
+    "",
+    "Full report at:",
+    "<work>/broken.edn",
+    "PASS: broken copy refused, exit code 1"
+  ],
+  "log_note": "Complete output of the check script. Messages of the package manager were left out. Temporary paths and the name of a container were replaced by words in angle brackets.",
+  "syntax_verified": true,
+  "semantic_verified": true,
+  "screenshot": null
+}

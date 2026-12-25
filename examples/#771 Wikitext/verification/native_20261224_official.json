@@ -1,0 +1,72 @@
+{
+  "schema_version": 1,
+  "ordinal": 771,
+  "language": "Wikitext",
+  "timestamp_utc": "2026-12-24T21:45:53Z",
+  "platform": "GitHub-hosted runner ubuntu-24.04 (image 20261129.29.1), Ubuntu 24.04.5 LTS x86_64",
+  "scope": "Main sample, unchanged, with the official or reference program of its language or format.",
+  "toolchain": "MediaWiki 1.47.1 LTS, from its official container image",
+  "toolchain_detail": {
+    "source": "https://hub.docker.com/_/mediawiki",
+    "license": "GPL-2.0-or-later",
+    "limits": []
+  },
+  "ci": {
+    "workflow": ".github/workflows/capture-screenshots.yml",
+    "workflow_commit": "b956b5620c6757180a6f5a17e319156f3e453fcf",
+    "workflow_commit_note": "Commit of the temporary branch screenshots-capture, which was deleted after the runs. The script of this sample was published unchanged.",
+    "script": "tools/official/771.sh",
+    "script_sha256": "898e5681903f17b0498a02362389374bff68c1d3133ecc7c776850dfbb3c583d",
+    "run_url": "https://github.com/amrierscuo/github-linguist-hello-world-corpus/actions/runs/51672094366",
+    "job_url": "https://github.com/amrierscuo/github-linguist-hello-world-corpus/actions/runs/51672094366/job/159726783156"
+  },
+  "cases": [
+    {
+      "extension": ".mediawiki",
+      "folder": ".",
+      "files": [
+        "hello.mediawiki"
+      ],
+      "sha256": {
+        "hello.mediawiki": "0c5439c44e70738091090a1793d06cc4c8756cb652021c68690959fd1d01aae0"
+      },
+      "commands": [
+        "php maintenance/run.php parse < hello.mediawiki"
+      ],
+      "exit_code": 0,
+      "output": [
+        "<h1 id=\"Greeting\">Greeting</h1>",
+        "<p>Hello, World!",
+        "</p>"
+      ],
+      "control": "Every text is valid Wikitext, so no copy can be refused. A copy without the equals signs had no heading.",
+      "expected": "Heading Greeting and paragraph Hello, World!; exit 0.",
+      "result": "verified"
+    }
+  ],
+  "log": [
+    "docker.io/library/mediawiki:1.47",
+    "mediawiki@sha256:e2e3e9db737b3a24720bd381ebcca2952b211a1637f32a546e426ff4af40efae",
+    "sample sha256: 0c5439c44e70738091090a1793d06cc4c8756cb652021c68690959fd1d01aae0  hello.mediawiki",
+    "MediaWiki version: 1.47.1 LTS (built: 21:45, 24 December 2026)",
+    "----",
+    "parse.php: warning: reading wikitext from STDIN. Press CTRL+D to parse.",
+    "",
+    "<div class=\"mw-heading mw-heading1\"><h1 id=\"Greeting\">Greeting</h1><span class=\"mw-editsection\"><span class=\"mw-editsection-bracket\">[</span><a href=\"/w/index.php?title=CLIParser&amp;action=edit&amp;section=1\" title=\"Edit section: Greeting\"><span>edit</span></a><span class=\"mw-editsection-bracket\">]</span></span></div>",
+    "<p>Hello, World!",
+    "</p>",
+    "----",
+    "parse.php: warning: reading wikitext from STDIN. Press CTRL+D to parse.",
+    "",
+    "<pre>Greeting",
+    "</pre>",
+    "<p>Hello, World!",
+    "</p>PASS: heading Greeting and paragraph Hello, World!",
+    "every text is valid Wikitext, so the control is the copy without the equals signs:",
+    "PASS: no heading in the control"
+  ],
+  "log_note": "Complete output of the check script. Messages of the package manager were left out. Temporary paths and the name of a container were replaced by words in angle brackets.",
+  "syntax_verified": true,
+  "semantic_verified": true,
+  "screenshot": null
+}

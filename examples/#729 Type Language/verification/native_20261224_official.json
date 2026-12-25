@@ -1,0 +1,92 @@
+{
+  "schema_version": 1,
+  "ordinal": 729,
+  "language": "Type Language",
+  "timestamp_utc": "2026-12-24T22:22:48Z",
+  "platform": "GitHub-hosted runner ubuntu-24.04 (image 20261129.29.1), Ubuntu 24.04.5 LTS x86_64",
+  "scope": "Main sample, unchanged, with the official or reference program of its language or format.",
+  "toolchain": "tl-parser of TDLib (tdlib/td commit efc8bd0)",
+  "toolchain_detail": {
+    "source": "https://github.com/tdlib/td",
+    "license": "GPL-2.0-or-later",
+    "limits": [
+      "The sample was changed on this day. Its first line now declares the string type, as Telegram's own schemas do. Without that line tl-parser refuses the file.",
+      "The compiler turns the schema into a binary schema. It sends no data, so this run built no message with the text Hello, World!. The earlier run did."
+    ]
+  },
+  "ci": {
+    "workflow": ".github/workflows/capture-screenshots.yml",
+    "workflow_commit": "364af13e13186926096fc3f501cdfc5edc1d62c1",
+    "workflow_commit_note": "Commit of the temporary branch screenshots-capture, which was deleted after the runs. The script of this sample was published unchanged.",
+    "script": "tools/official/729.sh",
+    "script_sha256": "6a9dbfaf655e3c71445dbf266bd8a8d873e1e6cd9c09b2e7c37ec56cb2c25fec",
+    "run_url": "https://github.com/amrierscuo/github-linguist-hello-world-corpus/actions/runs/51677551601",
+    "job_url": "https://github.com/amrierscuo/github-linguist-hello-world-corpus/actions/runs/51677551601/job/159744783881"
+  },
+  "cases": [
+    {
+      "extension": ".tl",
+      "folder": ".",
+      "files": [
+        "hello.tl"
+      ],
+      "sha256": {
+        "hello.tl": "ca53d99172e6313aebfe00d9bc9541fc8e3e2221498890ad074e5474abd7857f"
+      },
+      "commands": [
+        "tl-parser -v -E -e hello.tlo hello.tl"
+      ],
+      "exit_code": 0,
+      "output": [
+        "Parse ok",
+        "string#b5286e24 ? = String",
+        "corpus.greeting#31a801fc text:string = corpus.Greeting",
+        "Ok"
+      ],
+      "control": "A copy without the equals sign was refused, and so was a copy without the line that declares the string type.",
+      "expected": "The compiled schema holds corpus.greeting with constructor number 0x31a801fc; exit 0.",
+      "result": "verified"
+    }
+  ],
+  "log": [
+    "tdlib/td efc8bd090f5e26358dab9019714202c79ce5723e 2026-12-21T20:54:36+03:00",
+    "sample sha256: ca53d99172e6313aebfe00d9bc9541fc8e3e2221498890ad074e5474abd7857f  hello.tl",
+    "string ? = String;",
+    "corpus.greeting text:string = corpus.Greeting;",
+    "Parse ok",
+    "string#b5286e24 ? = String",
+    "corpus.greeting#31a801fc text:string = corpus.Greeting",
+    "Ok",
+    "00000000: e29b 2f3a 0000 0000 0000 0000 0400 0000  ../:............",
+    "00000010: 8643 eb12 ff9e 6570 0123 0000 0000 0000  .C....ep.#......",
+    "00000020: 0000 0000 0000 0000 0000 0000 0000 0000  ................",
+    "00000030: 8643 eb12 246e 28b5 0653 7472 696e 6700  .C..$n(..String.",
+    "00000040: 0100 0000 0100 0000 0000 0000 0000 0000  ................",
+    "00000050: 0000 0000 8643 eb12 17f8 ec2c 0454 7970  .....C.....,.Typ",
+    "00000060: 6500 0000 0000 0000 0000 0000 0000 0000  e...............",
+    "00000070: 0000 0000 0000 0000 8643 eb12 fc01 a831  .........C.....1",
+    "00000080: 0f63 6f72 7075 732e 4772 6565 7469 6e67  .corpus.Greeting",
+    "00000090: 0100 0000 0000 0000 0000 0000 0000 0000  ................",
+    "000000a0: 0000 0000 0200 0000 d51e 0a5c 246e 28b5  ...........\\$n(.",
+    "000000b0: 0673 7472 696e 6700 246e 28b5 631f 21cd  .string.$n(.c.!.",
+    "000000c0: 7243 062c 083d 86c1 246e 28b5 0000 0000  rC.,.=..$n(.....",
+    "000000d0: 0000 0000 d51e 0a5c fc01 a831 0f63 6f72  .......\\...1.cor",
+    "000000e0: 7075 732e 6772 6565 7469 6e67 fc01 a831  pus.greeting...1",
+    "000000f0: d9c6 124c 0100 0000 1be6 df29 0474 6578  ...L.......).tex",
+    "00000100: 7400 0000 0000 0000 083d 86c1 246e 28b5  t........=..$n(.",
+    "00000110: 0100 0000 0000 0000 7243 062c 083d 86c1  ........rC.,.=..",
+    "00000120: fc01 a831 0000 0000 0000 0000 0000 0000  ...1............",
+    "PASS: the compiled schema holds corpus.greeting with constructor number 0x31a801fc",
+    "the copy without an equals sign:",
+    "Error in parse:",
+    "Error near line 3 pos 1: `Expected (`",
+    "PASS: broken copy refused, exit code 1",
+    "the copy without the line that declares the string type:",
+    "Not a type/var ident `string`",
+    "PASS: broken copy refused, exit code 1"
+  ],
+  "log_note": "Complete output of the check script. Messages of the package manager were left out. Temporary paths and the name of a container were replaced by words in angle brackets.",
+  "syntax_verified": true,
+  "semantic_verified": true,
+  "screenshot": null
+}

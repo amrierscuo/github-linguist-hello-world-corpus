@@ -1,0 +1,87 @@
+{
+  "schema_version": 1,
+  "ordinal": 276,
+  "language": "HCL",
+  "timestamp_utc": "2026-12-24T21:45:07Z",
+  "platform": "GitHub-hosted runner ubuntu-24.04 (image 20261129.29.1), Ubuntu 24.04.5 LTS x86_64",
+  "scope": "Main sample, unchanged, with the official or reference program of its language or format.",
+  "toolchain": "HashiCorp hcldec from HCL 2.26.0, built with Go 1.26.11",
+  "toolchain_detail": {
+    "source": "https://github.com/hashicorp/hcl",
+    "license": "MPL-2.0",
+    "limits": [
+      "The file was decoded. No HashiCorp product, such as Terraform, was run."
+    ]
+  },
+  "ci": {
+    "workflow": ".github/workflows/capture-screenshots.yml",
+    "workflow_commit": "b956b5620c6757180a6f5a17e319156f3e453fcf",
+    "workflow_commit_note": "Commit of the temporary branch screenshots-capture, which was deleted after the runs. The script of this sample was published unchanged.",
+    "script": "tools/official/276.sh",
+    "script_sha256": "6c411a25371f9f784b250078c8ec4f935da7f7bac5927853230559c1711bcb76",
+    "run_url": "https://github.com/amrierscuo/github-linguist-hello-world-corpus/actions/runs/51672094366",
+    "job_url": "https://github.com/amrierscuo/github-linguist-hello-world-corpus/actions/runs/51672094366/job/159726783156"
+  },
+  "cases": [
+    {
+      "extension": ".hcl",
+      "folder": ".",
+      "files": [
+        "hello.hcl"
+      ],
+      "sha256": {
+        "hello.hcl": "d1785d00c34676261b01b4fd1de4e145a842dd149926ac9e719d5e38bd530fab"
+      },
+      "commands": [
+        "hcldec --spec=spec.hcldec hello.hcl"
+      ],
+      "exit_code": 0,
+      "output": [
+        "{\"message\":\"Hello, World!\"}"
+      ],
+      "control": "A copy without the closing quote was refused with exit code 2.",
+      "expected": "{\"message\":\"Hello, World!\"}; exit 0.",
+      "result": "verified"
+    }
+  ],
+  "log": [
+    "go: downloading github.com/hashicorp/hcl/v2 v2.26.0",
+    "go: downloading github.com/hashicorp/hcl v1.0.0",
+    "go: downloading github.com/spf13/pflag v1.0.2",
+    "go: downloading github.com/zclconf/go-cty v1.19.0",
+    "go: downloading golang.org/x/term v0.37.0",
+    "go: downloading github.com/agext/levenshtein v1.2.1",
+    "go: downloading github.com/mitchellh/go-wordwrap v1.0.1",
+    "go: downloading github.com/apparentlymart/go-textseg/v15 v15.0.0",
+    "go: downloading github.com/google/go-cmp v0.6.0",
+    "go: downloading golang.org/x/sys v0.38.0",
+    "go: downloading golang.org/x/text v0.31.0",
+    "<work>/go/bin/hcldec: go1.26.11",
+    "\tpath\tgithub.com/hashicorp/hcl/v2/cmd/hcldec",
+    "\tmod\tgithub.com/hashicorp/hcl/v2\tv2.26.0\th1:pTmpt49wfv20+9bsG9xdKsVNI6JNfvoZ/zlPN7c6UXI=",
+    "sample sha256: d1785d00c34676261b01b4fd1de4e145a842dd149926ac9e719d5e38bd530fab  hello.hcl",
+    "{\"message\":\"Hello, World!\"}",
+    "PASS: exactly the expected output",
+    "Error: Invalid multi-line string",
+    "",
+    "  on bad.hcl line 1:",
+    "   1: message = \"Hello, World!",
+    "",
+    "Quoted strings may not be split over multiple lines. To produce a multi-line",
+    "string, either use the \\n escape to represent a newline character or use the",
+    "\"heredoc\" multi-line template syntax.",
+    "",
+    "Error: Unterminated template string",
+    "",
+    "  on bad.hcl line 1:",
+    "   1: message = \"Hello, World!",
+    "",
+    "No closing marker was found for the string.",
+    "",
+    "PASS: broken copy refused, exit code 2"
+  ],
+  "log_note": "Complete output of the check script. Messages of the package manager were left out. Temporary paths and the name of a container were replaced by words in angle brackets.",
+  "syntax_verified": true,
+  "semantic_verified": true,
+  "screenshot": null
+}

@@ -3497,20 +3497,21 @@
       "artifact_created": true,
       "syntax_verified": true,
       "semantic_verified": true,
-      "verification_log": "examples/#077 Brainfuck/verification/toolchain.json",
+      "verification_log": "examples/#077 Brainfuck/verification/native_20261224_official.json",
       "verified_artifact_sha256": {
         "examples/#077 Brainfuck/hello.bf": "cb10f906f106b8e136bc132ad9d7a0d2836db72b291bc23b52321806cfb4d52f"
       },
       "based_on": null,
       "documentation": "examples/#077 Brainfuck/README.md",
       "supporting_files": [],
-      "validation_command": "brainfuck hello.bf",
-      "expected_result": "exact stdout Hello, World! followed by newline; exit 0.",
+      "validation_command": "gcc -std=gnu99 -w -o bfi bfi.c chkabort.c; ./bfi hello.bf",
+      "expected_result": "stdout Hello, World! and a newline.",
       "sources": [
-        "https://github.com/fabianishere/brainfuck"
+        "https://github.com/fabianishere/brainfuck",
+        "https://aminet.net/package/dev/lang/brainfuck-2"
       ],
       "blockers": [],
-      "notes": "The program uses one cell and arithmetic changes between successive ASCII codes. The verification uses the native parser and interpreter of the upstream project; it does not use an interpreter written for this corpus."
+      "notes": "Verified on 2026-12-24 with Urban Müller's interpreter bfi: Printed Hello, World!. Every sequence of characters is valid Brainfuck, so no copy can be refused. A copy without the first plus sign printed Gdkkn+Vnqkc instead, each character one place lower. The program calls chkabort, an Amiga function that looks for Ctrl-C. Linux has none, so the check script adds an empty one. The run with fabianishere/brainfuck 2.7.3 (2026-10-08) stays as reference."
     },
     {
       "language_ordinal": 78,
@@ -5087,15 +5088,15 @@
       "artifact_created": true,
       "syntax_verified": true,
       "semantic_verified": true,
-      "verification_log": "examples/#101 CWeb/verification/verification.log",
+      "verification_log": "examples/#101 CWeb/verification/native_20261224_official.json",
       "verified_artifact_sha256": {
-        "examples/#101 CWeb/hello.w": "be5ee05747ffe2251ed189b4f2374d89bb73815f0c88d6cea94eae4049ae80ca"
+        "examples/#101 CWeb/hello.w": "08492451af9812c7cf931adb717099d6d2dcd3e3fe622d1052b4f6719e433f33"
       },
       "based_on": null,
       "documentation": "examples/#101 CWeb/README.md",
       "supporting_files": [],
-      "validation_command": "./hello",
-      "expected_result": "exact stdout `Hello, World!\\n`, exit code 0.",
+      "validation_command": "ctangle hello.w; gcc -std=c11 -Wall -Wextra hello.c -o hello; ./hello",
+      "expected_result": "stdout Hello, World! and a newline; exit 0. CWEAVE and pdfTeX set the same file as a document.",
       "sources": [
         {
           "title": "CWEB Knuth and Levy",
@@ -5107,7 +5108,7 @@
         }
       ],
       "blockers": [],
-      "notes": "The ctangle check concerns the .w source; C compilation checks the extracted code. Typesetting with cweave/TeX is a separate step."
+      "notes": "Verified on 2026-12-24 with CTANGLE 4.8 and GCC 13.3.0: Compiled; printed Hello, World!. A copy without a closing quote was refused: String didn't end. The title and the sentence in the sample were Italian. They were translated into English on this day; the C code is the same. The run with CTANGLE of MiKTeX with GCC 13.3.0 (2026-10-08) stays as reference."
     },
     {
       "language_ordinal": 102,
@@ -7787,22 +7788,22 @@
       "artifact_created": true,
       "syntax_verified": true,
       "semantic_verified": true,
-      "verification_log": "examples/#149 Cypher/verification/toolchain.json",
+      "verification_log": "examples/#149 Cypher/verification/native_20261224_official.json",
       "verified_artifact_sha256": {
         "examples/#149 Cypher/hello.cypher": "7a7466ab449a9fdaf85234f1339b0d162b0b5ffd59cc5ce9fdab41f38e4024d3"
       },
       "based_on": null,
       "documentation": "examples/#149 Cypher/README.md",
       "supporting_files": [],
-      "validation_command": "python verify.py",
-      "expected_result": "PASS: one row, greeting = Hello, World!; exit 0.",
+      "validation_command": "cypher-shell --format plain < hello.cypher",
+      "expected_result": "One row: greeting = Hello, World!; exit 0.",
       "sources": [
         "https://neo4j.com/docs/cypher-manual/4.4/clauses/return/",
         "https://kuzudb.github.io/docs/client-apis/python/",
         "https://github.com/kuzudb/kuzu"
       ],
       "blockers": [],
-      "notes": "The query uses RETURN, string concatenation and an alias. verify.py opens a temporary local database in the working copy, runs hello.cypher with the Kuzu engine and checks columns and rows. The verification concerns the Cypher dialect implemented by Kuzu; it does not require a Neo4j server or external connections."
+      "notes": "Verified on 2026-12-24 with Neo4j Community Edition 5.26.35: One row, greeting = Hello, World!. A copy without its second string was refused: Invalid input 'greeting'. The query reads no stored data. The run with Kuzu 0.11.3 (2026-10-08) stays as reference."
     },
     {
       "language_ordinal": 150,
@@ -8457,22 +8458,23 @@
       "artifact_created": true,
       "syntax_verified": true,
       "semantic_verified": true,
-      "verification_log": "examples/#167 DirectX 3D File/verification/result.json",
+      "verification_log": "examples/#167 DirectX 3D File/verification/native_20261224_official.json",
       "verified_artifact_sha256": {
         "examples/#167 DirectX 3D File/hello.x": "72bc42dc17806998a97e1cf634cd65a7aba99089dd6db586cf4a84036feb8fc1"
       },
       "based_on": null,
       "documentation": "examples/#167 DirectX 3D File/README.md",
       "supporting_files": [],
-      "validation_command": "assimp version; assimp info hello.x",
-      "expected_result": "Import exit 0; HelloWorld node, one mesh, 3 vertices and one face.",
+      "validation_command": "xinfo hello.x",
+      "expected_result": "D3DX9 loads the frame HelloWorld with one mesh of 3 vertices and one face; exit 0.",
       "sources": [
         "https://learn.microsoft.com/en-us/windows/win32/direct3d9/x-files--legacy-",
         "https://github.com/assimp/assimp",
-        "https://learn.microsoft.com/en-us/windows/win32/direct3d9/mesh"
+        "https://learn.microsoft.com/en-us/windows/win32/direct3d9/mesh",
+        "https://www.nuget.org/packages/Microsoft.DXSDK.D3DX/9.29.952.8"
       ],
       "blockers": [],
-      "notes": "The greeting is represented by the node name; this format contains geometry and does not print text. FrameTransformMatrix is identity. Assimp's native DirectX importer actually loads the file; the test covers model and counts, without claiming a graphical rendering."
+      "notes": "Verified on 2026-12-24 with Microsoft D3DX9 9.29.952.3111: Frame HelloWorld with one triangle loaded. A copy without the opening brace of the mesh was refused with error 0x88760390. The format holds shapes and prints no text: the greeting is the name of the frame. The model was loaded, not drawn. The run with Assimp 5.3 (2026-10-08) stays as reference."
     },
     {
       "language_ordinal": 168,
@@ -9360,15 +9362,15 @@
       "artifact_created": true,
       "syntax_verified": true,
       "semantic_verified": true,
-      "verification_log": "examples/#189 Eiffel/verification/native_20261118_wave736_main.json",
+      "verification_log": "examples/#189 Eiffel/verification/native_20261224_official.json",
       "verified_artifact_sha256": {
         "examples/#189 Eiffel/hello_world.e": "a94fe4a4351f61fe1e6598e34ce4e1f0fd6c900756be4a32f507f96cb163581c"
       },
       "based_on": null,
       "documentation": "examples/#189 Eiffel/README.md",
       "supporting_files": [],
-      "validation_command": "Compile hello_world.e as root class HELLO_WORLD, creation make; run the resulting program.",
-      "expected_result": "stdout `Hello, World!` followed by a newline.",
+      "validation_command": "ec -batch -clean -finalize -c_compile -config hello.ecf -target hello; ./hello",
+      "expected_result": "stdout Hello, World! and a newline; exit 0.",
       "sources": [
         {
           "title": "Eiffel Hello World and compilation",
@@ -9380,7 +9382,7 @@
         }
       ],
       "blockers": [],
-      "notes": "Gobo Eiffel compiled and linked the original class. The resulting executable printed the exact greeting."
+      "notes": "Verified on 2026-12-24 with ISE EiffelStudio 26.09: Compiled; printed Hello, World!. A copy with an unclosed text was refused with a syntax error on line 9, and no program was built. EiffelStudio needs a project file. The check script writes it: it names the root class, its make feature and the base library. The run with Gobo Eiffel 26.10 (2026-11-18) stays as reference."
     },
     {
       "language_ordinal": 190,
@@ -10092,15 +10094,15 @@
       "artifact_created": true,
       "syntax_verified": true,
       "semantic_verified": true,
-      "verification_log": "examples/#200 FIGlet Font/verification/verification.log",
+      "verification_log": "examples/#200 FIGlet Font/verification/native_20261224_official.json",
       "verified_artifact_sha256": {
         "examples/#200 FIGlet Font/greeting.flf": "65d787d4f43c1e4ead40a0e791b8504fee17074f56c5609ffd51ac2553a94456"
       },
       "based_on": null,
       "documentation": "examples/#200 FIGlet Font/README.md",
       "supporting_files": [],
-      "validation_command": "python verify.py",
-      "expected_result": "font loaded, height 1, exact rendering `Hello, World!\\n`.",
+      "validation_command": "figlet -w 200 -d . -f greeting 'Hello, World!'",
+      "expected_result": "The font loads and draws Hello, World!; exit 0.",
       "sources": [
         {
           "title": "FIGfont original specification",
@@ -10112,7 +10114,7 @@
         }
       ],
       "blockers": [],
-      "notes": "The glyphs and the font comment are original: no external font is redistributed. The 95 mandatory ASCII characters and the seven German characters required by the format are present; full-width layout without smushing."
+      "notes": "Verified on 2026-12-24 with FIGlet 2.2.5: Drew Hello, World! with the font. A copy with another signature on its first line was refused: Not a FIGlet 2 font file. Spaces at the end of the line were left out of the comparison. The run with pyfiglet 1.0.4 (2026-10-08) stays as reference."
     },
     {
       "language_ordinal": 201,
@@ -11331,21 +11333,23 @@
       "artifact_created": true,
       "syntax_verified": true,
       "semantic_verified": true,
-      "verification_log": "examples/#222 G-code/verification/native_20261118_wave736_main.json",
+      "verification_log": "examples/#222 G-code/verification/native_20261224_official.json",
       "verified_artifact_sha256": {
         "examples/#222 G-code/hello.gcode": "51134fe4f9d24d0f56057a638e292166390ce19ab94a593809aed8e420d2be87"
       },
       "based_on": null,
       "documentation": "examples/#222 G-code/README.md",
       "supporting_files": [],
-      "validation_command": "Offline only: analyze hello.gcode with a parser that supports Marlin M117 free text.",
-      "expected_result": "The M117 command has the message Hello, World!; it contains no movement instructions.",
+      "validation_command": "pio run -e simulator_linux_debug; MarlinSimulator --agent-port 8100 --no-audio; cat hello.gcode > /dev/tcp/127.0.0.1/8099",
+      "expected_result": "The status screen shows Hello, World!.",
       "sources": [
         "https://marlinfw.org/docs/gcode/M117.html",
-        "https://github.com/AndyEveritt/GcodeParser"
+        "https://github.com/AndyEveritt/GcodeParser",
+        "https://github.com/MarlinFirmware/Marlin",
+        "https://github.com/MarlinFirmware/MarlinSimUI"
       ],
       "blockers": [],
-      "notes": "Klipper’s actual G-code dispatcher invoked the M117 display command from the original file. Its display-status module stored the exact message in a fixture without a printer or motion."
+      "notes": "Verified on 2026-12-24 with Marlin 2.1.3 in its simulator: The simulated display showed Hello, World!. This was a simulator, not a printer. Nothing moved and nothing was heated. One line of Marlin's example configuration for the simulator was changed, to open a serial port over the local network. The result is a picture of the display, checked by eye. No broken copy was tried. The run with Klipper 0.13.0 (2026-11-18) stays as reference."
     },
     {
       "language_ordinal": 223,
@@ -11734,21 +11738,22 @@
       "artifact_created": true,
       "syntax_verified": true,
       "semantic_verified": true,
-      "verification_log": "examples/#230 GEDCOM/verification/toolchain.json",
+      "verification_log": "examples/#230 GEDCOM/verification/native_20261224_official.json",
       "verified_artifact_sha256": {
         "examples/#230 GEDCOM/hello.ged": "b18086a4e492cfb573fea90be479ce4b1616b78da4bfa2fb4feab00d51e5b9a2"
       },
       "based_on": null,
       "documentation": "examples/#230 GEDCOM/README.md",
       "supporting_files": [],
-      "validation_command": "python verify.py",
-      "expected_result": "PASS: GEDCOM NOTE = Hello, World!; exit 0.",
+      "validation_command": "java Check.java hello.ged",
+      "expected_result": "GEDCOM 5.5.1 with one note: Hello, World!; exit 0.",
       "sources": [
         "https://gedcom.io/specifications/ged551.pdf",
-        "https://github.com/nickreynke/python-gedcom"
+        "https://github.com/nickreynke/python-gedcom",
+        "https://github.com/FamilySearch/gedcom5-java"
       ],
       "blockers": [],
-      "notes": "HEAD declares version, format and UTF-8; the top-level NOTE has an identifier and TRLR ends the document. The verification uses Parser.parse_file(strict=True) from the original library and checks the resulting NOTE. It is not a complete validation of all the genealogical rules of the standard."
+      "notes": "Verified on 2026-12-24 with FamilySearch gedcom5-java 1.14.0: Note N1 = Hello, World!. In a copy whose note had no level number, the library found no such note. The library reads files with some tolerance and gave no error message for the broken copy. It does not check every rule of the standard. The run with python-gedcom 1.1.0 (2026-10-08) stays as reference."
     },
     {
       "language_ordinal": 231,
@@ -13580,22 +13585,22 @@
       "artifact_created": true,
       "syntax_verified": true,
       "semantic_verified": true,
-      "verification_log": "examples/#254 Glyph Bitmap Distribution Format/verification/result.json",
+      "verification_log": "examples/#254 Glyph Bitmap Distribution Format/verification/native_20261224_official.json",
       "verified_artifact_sha256": {
         "examples/#254 Glyph Bitmap Distribution Format/hello.bdf": "2e40f89cddb293721006607a9b4014c08dc360055dd6809993241a25c8376258"
       },
       "based_on": null,
       "documentation": "examples/#254 Glyph Bitmap Distribution Format/README.md",
       "supporting_files": [],
-      "validation_command": "python -m pip install -r requirements.txt; python verify.py build/hello.png",
-      "expected_result": "FreeType loads the BDF; every character of the string has a correct 5×7 bitmap; the PNG reads the greeting.",
+      "validation_command": "bdftopcf -o hello.pcf hello.bdf; xmessage -fn -corpus-original-medium-r-normal--7-70-72-72-c-60-iso10646-1 -buttons '' 'Hello, World!'",
+      "expected_result": "bdftopcf accepts the font, the X server lists it, and xmessage draws Hello, World! with it.",
       "sources": [
         "https://www.x.org/releases/X11R7.0/doc/PDF/bdf.pdf",
         "https://freetype.org/freetype2/docs/reference/ft2-bdf_fonts.html",
         "https://github.com/rougier/freetype-py"
       ],
       "blockers": [],
-      "notes": "hello.bdf defines ten original 5×7 glyphs, including space and punctuation. glyphs.json spells out the drawing for comparison. The FreeType BDF driver returns the real bitmaps, compared pixel by pixel for each letter; the result was also inspected. No font redistributed; derived PNG only in work."
+      "notes": "Verified on 2026-12-24 with X.Org bdftopcf 1.1 and X server 21.1.12: Font compiled; xmessage drew Hello, World! with it. A copy with a misspelled BITMAP line was refused: missing 'BITMAP'. The picture is enlarged four times, without smoothing. The run with FreeType through freetype-py 2.5.1 (2026-10-08) stays as reference."
     },
     {
       "language_ordinal": 255,
@@ -14725,21 +14730,22 @@
       "artifact_created": true,
       "syntax_verified": true,
       "semantic_verified": true,
-      "verification_log": "examples/#276 HCL/verification/native.json",
+      "verification_log": "examples/#276 HCL/verification/native_20261224_official.json",
       "verified_artifact_sha256": {
         "examples/#276 HCL/hello.hcl": "d1785d00c34676261b01b4fd1de4e145a842dd149926ac9e719d5e38bd530fab"
       },
       "based_on": null,
       "documentation": "examples/#276 HCL/README.md",
       "supporting_files": [],
-      "validation_command": "python -m pip install python-hcl2==7.3.1; python verify.py hello.hcl",
-      "expected_result": "Exact dictionary {message: Hello, World!}; PASS.",
+      "validation_command": "hcldec --spec=spec.hcldec hello.hcl",
+      "expected_result": "{\"message\":\"Hello, World!\"}; exit 0.",
       "sources": [
         "https://github.com/hashicorp/hcl/blob/main/hclsyntax/spec.md",
-        "https://github.com/amplify-education/python-hcl2"
+        "https://github.com/amplify-education/python-hcl2",
+        "https://github.com/hashicorp/hcl"
       ],
       "blockers": [],
-      "notes": "The verification concerns HCL2 syntax and decoding of the literal value message. No execution with Terraform providers or evaluation of expressions that are not present is claimed."
+      "notes": "Verified on 2026-12-24 with HashiCorp hcldec 2.26.0: message = Hello, World!. A copy without the closing quote was refused with exit code 2. The file was decoded. No HashiCorp product, such as Terraform, was run. The run with python-hcl2 7.3.1 (2026-10-08) stays as reference."
     },
     {
       "language_ordinal": 276,
@@ -18643,15 +18649,15 @@
       "artifact_created": true,
       "syntax_verified": true,
       "semantic_verified": true,
-      "verification_log": "examples/#326 JSON5/verification/result.json",
+      "verification_log": "examples/#326 JSON5/verification/native_20261224_official.json",
       "verified_artifact_sha256": {
         "examples/#326 JSON5/hello.json5": "9a148c6dfa6d1d4e0a4bed1e5afd362b58aee7ccc291f5ad4ef802321bdc2f2a"
       },
       "based_on": null,
       "documentation": "examples/#326 JSON5/README.md",
       "supporting_files": [],
-      "validation_command": "python verify.py",
-      "expected_result": "Hello, World! and LF; object with correct greeting.",
+      "validation_command": "json5 hello.json5",
+      "expected_result": "{\"greeting\":\"Hello, World!\"}; exit 0.",
       "sources": [
         {
           "title": "JSON5 specification",
@@ -18660,10 +18666,14 @@
         {
           "title": "pyjson5 implementation",
           "url": "https://github.com/dpranke/pyjson5"
+        },
+        {
+          "title": "json5 2.2.3",
+          "url": "https://github.com/json5/json5"
         }
       ],
       "blockers": [],
-      "notes": "The artifact uses actual JSON5 features."
+      "notes": "Verified on 2026-12-24 with json5 2.2.3: greeting = Hello, World!. A copy without the colon was refused on line 3. The run with json5 for Python 0.16.0 (2026-10-08) stays as reference."
     },
     {
       "language_ordinal": 327,
@@ -23479,15 +23489,15 @@
       "artifact_created": true,
       "syntax_verified": true,
       "semantic_verified": true,
-      "verification_log": "examples/#418 Markdown/verification/result.json",
+      "verification_log": "examples/#418 Markdown/verification/native_20261224_official.json",
       "verified_artifact_sha256": {
         "examples/#418 Markdown/hello.md": "0b4fdcfa10c709d9ab7d679fed4eb63742b2f51d8b073ec9016e5c5165d148ae"
       },
       "based_on": null,
       "documentation": "examples/#418 Markdown/README.md",
       "supporting_files": [],
-      "validation_command": "python verify.py",
-      "expected_result": "HTML <h1>Hello, World!</h1> and LF; stdout greeting and LF.",
+      "validation_command": "markdown hello.md; cmark hello.md",
+      "expected_result": "<h1>Hello, World!</h1> from both programs; exit 0.",
       "sources": [
         {
           "title": "CommonMark specification",
@@ -23496,10 +23506,18 @@
         {
           "title": "markdown-it-py engine",
           "url": "https://github.com/executablebooks/markdown-it-py"
+        },
+        {
+          "title": "Markdown.pl 1.0.1 and cmark 0.30.2",
+          "url": "https://daringfireball.net/projects/markdown/"
+        },
+        {
+          "title": "Markdown.pl 1.0.1 and cmark 0.30.2",
+          "url": "https://github.com/commonmark/cmark"
         }
       ],
       "blockers": [],
-      "notes": "The README is documentation; hello.md is the separate primary Markdown artifact."
+      "notes": "Verified on 2026-12-24 with Markdown.pl 1.0.1 and cmark 0.30.2: <h1>Hello, World!</h1> from both. Every text is valid Markdown, so no copy can be refused. A copy without the heading mark became a paragraph. The run with markdown-it-py 4.2.0 (2026-10-08) stays as reference."
     },
     {
       "language_ordinal": 418,
@@ -25237,21 +25255,22 @@
       "artifact_created": true,
       "syntax_verified": true,
       "semantic_verified": true,
-      "verification_log": "examples/#452 Mustache/verification/native.json",
+      "verification_log": "examples/#452 Mustache/verification/native_20261224_official.json",
       "verified_artifact_sha256": {
         "examples/#452 Mustache/hello.mustache": "25361d56fa848703cce466c45b1ef87d0394d1a46a1a6138f7cca9531a682bb6"
       },
       "based_on": null,
       "documentation": "examples/#452 Mustache/README.md",
       "supporting_files": [],
-      "validation_command": "python verify.py hello.mustache",
-      "expected_result": "Hello, World! and PASS of the engine checks.",
+      "validation_command": "ruby -e 'require \"mustache\"; print Mustache.render(File.read(ARGV[0]), name: \"World\")' hello.mustache",
+      "expected_result": "Hello, World! for name World; exit 0.",
       "sources": [
         "https://mustache.github.io/mustache.5.html",
-        "https://pypi.org/project/pystache/"
+        "https://pypi.org/project/pystache/",
+        "https://github.com/mustache/mustache"
       ],
       "blockers": [],
-      "notes": "The real renderer produces the greeting and the <Reader> variant is escaped as expected; missing_tags strict."
+      "notes": "Verified on 2026-12-24 with mustache 1.1.2 (Ruby gem): Rendered Hello, World!. A copy with one closing brace missing was refused: Unclosed tag. The run with Pystache 0.6.8 (2026-10-08) stays as reference."
     },
     {
       "language_ordinal": 453,
@@ -27462,23 +27481,27 @@
       "artifact_created": true,
       "syntax_verified": true,
       "semantic_verified": true,
-      "verification_log": "examples/#507 OpenStep Property List/verification/result.json",
+      "verification_log": "examples/#507 OpenStep Property List/verification/native_20261224_official.json",
       "verified_artifact_sha256": {
         "examples/#507 OpenStep Property List/hello.plist": "8678428ef9ea78cc046fe33a353098e90fdbd7349030c1836559ebcfd5a4bda5"
       },
       "based_on": null,
       "documentation": "examples/#507 OpenStep Property List/README.md",
       "supporting_files": [],
-      "validation_command": "python verify.py",
-      "expected_result": "dictionary with value Hello, World!.",
+      "validation_command": "plutil -lint hello.plist; plutil -convert json -o - hello.plist",
+      "expected_result": "plutil accepts the file and reads greeting = Hello, World!; exit 0.",
       "sources": [
         {
           "title": "OpenStep parser",
           "url": "https://github.com/kronenthaler/openstep-parser"
+        },
+        {
+          "title": "plutil of macOS 15.8.3",
+          "url": "https://developer.apple.com/library/archive/documentation/Cocoa/Conceptual/PropertyLists/OldStylePlists/OldStylePLists.html"
         }
       ],
       "blockers": [],
-      "notes": "The format with braces and semicolons is distinct from XML and binary plist."
+      "notes": "Verified on 2026-12-24 with plutil of macOS 15.8.3: greeting = Hello, World!. A copy without the closing brace was refused. The run with openstep-parser 2.0.3 (2026-10-08) stays as reference."
     },
     {
       "language_ordinal": 507,
@@ -27520,15 +27543,15 @@
       "artifact_created": true,
       "syntax_verified": true,
       "semantic_verified": true,
-      "verification_log": "examples/#508 OpenType Feature File/verification/result.json",
+      "verification_log": "examples/#508 OpenType Feature File/verification/native_20261224_official.json",
       "verified_artifact_sha256": {
         "examples/#508 OpenType Feature File/hello.fea": "fbe209b6c3ca42e75760797beee4ad54473b5366abc1c5d9f0c029708bf40dd4"
       },
       "based_on": null,
       "documentation": "examples/#508 OpenType Feature File/README.md",
       "supporting_files": [],
-      "validation_command": "python verify.py",
-      "expected_result": "name ID 4 built by the compiler and equal to the greeting.",
+      "validation_command": "makeotf -overrideMenuNames -f base.pfa -ff hello.fea -o out.otf",
+      "expected_result": "name 4 of the compiled font is Hello, World!; exit 0.",
       "sources": [
         {
           "title": "fontTools feaLib",
@@ -27537,10 +27560,14 @@
         {
           "title": "Adobe feature file specification",
           "url": "https://adobe-type-tools.github.io/afdko/OpenTypeFeatureFileSpecification.html"
+        },
+        {
+          "title": "Adobe AFDKO 5.0.1",
+          "url": "https://github.com/adobe-type-tools/afdko"
         }
       ],
       "blockers": [],
-      "notes": "The greeting is the full font name; the fixture does not claim to be a font with drawn glyphs."
+      "notes": "Verified on 2026-12-24 with Adobe AFDKO 5.0.1: Full name of the compiled font = Hello, World!. A copy without the end of its name table was refused with exit code 2. The greeting is the full name of the font. The font has no drawn letters. makeotf takes a full name from a feature file only with the option -overrideMenuNames. The run with fontTools feaLib 4.66.1 (2026-10-08) stays as reference."
     },
     {
       "language_ordinal": 510,
@@ -27553,15 +27580,15 @@
       "artifact_created": true,
       "syntax_verified": true,
       "semantic_verified": true,
-      "verification_log": "examples/#510 Org/verification/result.json",
+      "verification_log": "examples/#510 Org/verification/native_20261224_official.json",
       "verified_artifact_sha256": {
         "examples/#510 Org/hello.org": "a23a3485490a6b7745ebfec146a88adc06c6e66a997c200959c544be6bec2f80"
       },
       "based_on": null,
       "documentation": "examples/#510 Org/README.md",
       "supporting_files": [],
-      "validation_command": "python verify.py",
-      "expected_result": "a heading with text Hello, World!.",
+      "validation_command": "emacs --batch -l org hello.org --eval …   (complete line in the check script)",
+      "expected_result": "One headline of level 1: Hello, World!; exit 0.",
       "sources": [
         {
           "title": "Org syntax",
@@ -27570,10 +27597,14 @@
         {
           "title": "orgparse",
           "url": "https://github.com/karlicoss/orgparse"
+        },
+        {
+          "title": "Org 9.6.15 in GNU Emacs 29.3",
+          "url": "https://orgmode.org/"
         }
       ],
       "blockers": [],
-      "notes": "The verification certifies the parsing of the Org structure, without claiming an Emacs export."
+      "notes": "Verified on 2026-12-24 with Org 9.6.15 in GNU Emacs 29.3: Headline Hello, World!. Every text is valid Org, so no copy can be refused. A copy without the star had no headline. The run with orgparse 0.5 (2026-10-08) stays as reference."
     },
     {
       "language_ordinal": 511,
@@ -29934,21 +29965,22 @@
       "artifact_created": true,
       "syntax_verified": true,
       "semantic_verified": true,
-      "verification_log": "examples/#546 Portugol/verification/native_20261118_wave736_main.json",
+      "verification_log": "examples/#546 Portugol/verification/native_20261224_official.json",
       "verified_artifact_sha256": {
         "examples/#546 Portugol/hello.por": "6c218aa16019352ea57de3d5d609438584ff6b1668662695248db89f13f2fd85"
       },
       "based_on": null,
       "documentation": "examples/#546 Portugol/README.md",
       "supporting_files": [],
-      "validation_command": "Open hello.por in Portugol Studio and run inicio.",
-      "expected_result": "Hello, World! followed by a newline; exit0.",
+      "validation_command": "java -jar aplicacao/portugol-console.jar hello.por -no-wait",
+      "expected_result": "stdout Hello, World! and a newline.",
       "sources": [
         "https://github.com/UNIVALI-LITE/Portugol-Studio",
-        "https://univali-lite.github.io/Portugol-Studio/"
+        "https://univali-lite.github.io/Portugol-Studio/",
+        "https://github.com/UNIVALI-LITE/Portugol-Studio/releases/tag/v2.7.4"
       ],
       "blockers": [],
-      "notes": "The published Portugol Studio JS tokenizer and bytecode compiler processed the original input. Its standalone VM executed the original program and the text output contained the exact greeting."
+      "notes": "Verified on 2026-12-24 with Portugol Studio 2.7.4: Printed Hello, World!. A copy with a misspelled function was refused: the function escrevaa is not declared (line 6). The run with Portugol Studio JS (2026-11-18) stays as reference."
     },
     {
       "language_ordinal": 547,
@@ -33823,20 +33855,21 @@
       "artifact_created": true,
       "syntax_verified": true,
       "semantic_verified": true,
-      "verification_log": "examples/#616 Rich Text Format/verification/native.json",
+      "verification_log": "examples/#616 Rich Text Format/verification/native_20261224_official.json",
       "verified_artifact_sha256": {
         "examples/#616 Rich Text Format/hello.rtf": "ad68e3a19c22c0f937b6efeda4059e7432f39e814c056f57ecfb6aeaf0e30260"
       },
       "based_on": null,
       "documentation": "examples/#616 Rich Text Format/README.md",
       "supporting_files": [],
-      "validation_command": "python verify.py",
-      "expected_result": "Hello, World! in the output or in the conforming data, according to the described scope.",
+      "validation_command": "$box = New-Object System.Windows.Forms.RichTextBox; $box.LoadFile('hello.rtf'); $box.Text",
+      "expected_result": "The control reads the text Hello, World!.",
       "sources": [
-        "https://learn.microsoft.com/en-us/previous-versions/office/developer/office2007/aa338117(v=office.12)"
+        "https://learn.microsoft.com/en-us/previous-versions/office/developer/office2007/aa338117(v=office.12)",
+        "https://learn.microsoft.com/en-us/windows/win32/controls/about-rich-edit-controls"
       ],
       "blockers": [],
-      "notes": "The real parser interprets rtf1, font table, f0 and par: comparison of the decoded body. The goal is text extraction, not graphical layout."
+      "notes": "Verified on 2026-12-24 with Microsoft Rich Edit 5.31.23.1231: Text Hello, World! in Arial. A copy whose first group closes too early gave an empty text. Rich Edit accepts most damaged files, and it gave no error message for the broken copy. The run with striprtf 0.0.33 (2026-10-08) stays as reference."
     },
     {
       "language_ordinal": 617,
@@ -40571,20 +40604,21 @@
       "artifact_created": true,
       "syntax_verified": true,
       "semantic_verified": true,
-      "verification_log": "examples/#720 Textile/verification/toolchain.json",
+      "verification_log": "examples/#720 Textile/verification/native_20261224_official.json",
       "verified_artifact_sha256": {
         "examples/#720 Textile/hello.textile": "b902b0d375ed2940259b972de3b9574f5a50faeeebee27d35ed27a980a3f2301"
       },
       "based_on": null,
       "documentation": "examples/#720 Textile/README.md",
       "supporting_files": [],
-      "validation_command": "python verify.py",
-      "expected_result": "HTML <p>Hello, <strong>World</strong>!</p>, text Hello, World!.",
+      "validation_command": "php -r '…(new \\Netcarver\\Textile\\Parser())->parse(…)' hello.textile",
+      "expected_result": "<p>Hello, <strong>World</strong>!</p>; exit 0.",
       "sources": [
-        "https://github.com/textile/python-textile"
+        "https://github.com/textile/python-textile",
+        "https://github.com/textile/php-textile"
       ],
       "blockers": [],
-      "notes": "The authentic Textile renderer evaluates the paragraph and the bold. HTMLParser reads the text from the result; it does not replace the Textile parser."
+      "notes": "Verified on 2026-12-24 with PHP-Textile 4.1.20: <p>Hello, <strong>World</strong>!</p>. Every text is valid Textile, so no copy can be refused. A copy without the asterisks had no bold text. The run with python-textile 4.0.4 (2026-10-08) stays as reference."
     },
     {
       "language_ordinal": 721,
@@ -40810,20 +40844,21 @@
       "artifact_created": true,
       "syntax_verified": true,
       "semantic_verified": true,
-      "verification_log": "examples/#729 Type Language/verification/native_20261118_wave736_main.json",
+      "verification_log": "examples/#729 Type Language/verification/native_20261224_official.json",
       "verified_artifact_sha256": {
-        "examples/#729 Type Language/hello.tl": "e90aaf894b2d6fd94981f51553651df3fd766adfa853cdd1d20a1b4abd8a0557"
+        "examples/#729 Type Language/hello.tl": "ca53d99172e6313aebfe00d9bc9541fc8e3e2221498890ad074e5474abd7857f"
       },
       "based_on": null,
       "documentation": "examples/#729 Type Language/README.md",
       "supporting_files": [],
-      "validation_command": "Compile hello.tl with a compatible TL tool; construct Greeting(text=\"Hello, World!\") and verify roundtrip.",
-      "expected_result": "Hello, World!",
+      "validation_command": "tl-parser -v -E -e hello.tlo hello.tl",
+      "expected_result": "The compiled schema holds corpus.greeting with constructor number 0x31a801fc; exit 0.",
       "sources": [
-        "https://core.telegram.org/mtproto/TL"
+        "https://core.telegram.org/mtproto/TL",
+        "https://github.com/tdlib/td/tree/master/td/generate/tl-parser"
       ],
       "blockers": [],
-      "notes": "Telethon compiled the unchanged Telegram TL schema into its real serializer class, then wrote and read back the exact greeting with the correct constructor identifier."
+      "notes": "Verified on 2026-12-24 with tl-parser of TDLib: Compiled; constructor corpus.greeting#31a801fc. A copy without the equals sign was refused, and so was a copy without the line that declares the string type. The sample was changed on this day. Its first line now declares the string type, as Telegram's own schemas do. Without that line tl-parser refuses the file. The compiler turns the schema into a binary schema. It sends no data, so this run built no message with the text Hello, World!. The earlier run did. The run with Telethon 1.42.0 (2026-11-18) stays as reference."
     },
     {
       "language_ordinal": 730,
@@ -41308,20 +41343,21 @@
       "artifact_created": true,
       "syntax_verified": true,
       "semantic_verified": true,
-      "verification_log": "examples/#738 Untyped Plutus Core/verification/native_20261105_target546_main.json",
+      "verification_log": "examples/#738 Untyped Plutus Core/verification/native_20261224_official.json",
       "verified_artifact_sha256": {
         "examples/#738 Untyped Plutus Core/hello.uplc": "3d7ba6a6e67fecf83965c065d1fc6792e3b8c4bceae5df7e51d5e8a3937fcefe"
       },
       "based_on": null,
       "documentation": "examples/#738 Untyped Plutus Core/README.md",
       "supporting_files": [],
-      "validation_command": "Use the official UPLC parser/evaluator of the compatible version to evaluate hello.uplc.",
-      "expected_result": "Hello, World!",
+      "validation_command": "uplc evaluate --input hello.uplc",
+      "expected_result": "(con string \"Hello, World!\"); exit 0.",
       "sources": [
-        "https://plutus.cardano.intersectmbo.org/docs/"
+        "https://plutus.cardano.intersectmbo.org/docs/",
+        "https://github.com/IntersectMBO/plutus/releases/tag/1.73.0.0"
       ],
       "blockers": [],
-      "notes": "The maintained Aiken native UPLC parser and CEK evaluator loaded the exact original program and evaluated it to (con string \"Hello, World!\") with recorded positive CPU/memory budget usage. This verifies the pure UPLC constant only; no blockchain, wallet, deployment or transaction was involved."
+      "notes": "Verified on 2026-12-24 with uplc 1.73.0.0: (con string \"Hello, World!\"). A copy without the last parenthesis was refused with exit code 1. The program is one constant. No blockchain, wallet or transaction was involved. The run with Aiken 1.1.24 (2026-11-05) stays as reference."
     },
     {
       "language_ordinal": 739,
@@ -42894,21 +42930,22 @@
       "artifact_created": true,
       "syntax_verified": true,
       "semantic_verified": true,
-      "verification_log": "examples/#768 WebVTT/verification/native.json",
+      "verification_log": "examples/#768 WebVTT/verification/native_20261224_official.json",
       "verified_artifact_sha256": {
         "examples/#768 WebVTT/hello.vtt": "a05fe5173847d5987f3d63222776d72d476f4a95955c8068a0ce2236a9c4eaff"
       },
       "based_on": null,
       "documentation": "examples/#768 WebVTT/README.md",
       "supporting_files": [],
-      "validation_command": "python verify.py",
-      "expected_result": "Hello, World! and PASS for the cue from 0 to 2 seconds.",
+      "validation_command": "node check.cjs hello.vtt",
+      "expected_result": "One cue from 0 to 2 seconds with the text Hello, World! and no errors; exit 0.",
       "sources": [
         "https://www.w3.org/TR/webvtt1/",
-        "https://github.com/glut23/webvtt-py"
+        "https://github.com/glut23/webvtt-py",
+        "https://github.com/w3c/webvtt.js"
       ],
       "blockers": [],
-      "notes": "The existing WebVTT decoder reads the cue; the driver checks the timings and the text. The test concerns the caption data model, without attesting the rendering of a player."
+      "notes": "Verified on 2026-12-24 with W3C webvtt.js: Cue greeting, 0 to 2 s: Hello, World!. A copy with a broken arrow between the times was refused with three errors. The subtitle was read, not shown over a video. check.cjs is a few lines in the check script that print what the parser returns. The run with webvtt-py 0.5.1 (2026-10-08) stays as reference."
     },
     {
       "language_ordinal": 770,
@@ -42948,21 +42985,22 @@
       "artifact_created": true,
       "syntax_verified": true,
       "semantic_verified": true,
-      "verification_log": "examples/#771 Wikitext/verification/native.json",
+      "verification_log": "examples/#771 Wikitext/verification/native_20261224_official.json",
       "verified_artifact_sha256": {
         "examples/#771 Wikitext/hello.mediawiki": "0c5439c44e70738091090a1793d06cc4c8756cb652021c68690959fd1d01aae0"
       },
       "based_on": null,
       "documentation": "examples/#771 Wikitext/README.md",
       "supporting_files": [],
-      "validation_command": "python verify.py",
-      "expected_result": "Title Greeting, text Hello, World! and PASS.",
+      "validation_command": "php maintenance/run.php parse < hello.mediawiki",
+      "expected_result": "Heading Greeting and paragraph Hello, World!; exit 0.",
       "sources": [
         "https://www.mediawiki.org/wiki/Help:Formatting",
-        "https://mwparserfromhell.readthedocs.io/en/latest/"
+        "https://mwparserfromhell.readthedocs.io/en/latest/",
+        "https://www.mediawiki.org/wiki/MediaWiki"
       ],
       "blockers": [],
-      "notes": "The existing Wikitext parser builds the AST; the driver checks the title and the text obtained from strip_code. The goal is the source page and its text view, without claiming an HTML rendering by the MediaWiki server."
+      "notes": "Verified on 2026-12-24 with MediaWiki 1.47.1: Heading Greeting, paragraph Hello, World!. Every text is valid Wikitext, so no copy can be refused. A copy without the equals signs had no heading. The run with mwparserfromhell 0.7.2 (2026-10-08) stays as reference."
     },
     {
       "language_ordinal": 771,
@@ -43033,22 +43071,23 @@
       "artifact_created": true,
       "syntax_verified": true,
       "semantic_verified": true,
-      "verification_log": "examples/#772 Win32 Message File/verification/native.json",
+      "verification_log": "examples/#772 Win32 Message File/verification/native_20261224_official.json",
       "verified_artifact_sha256": {
         "examples/#772 Win32 Message File/hello.mc": "989b2c08558aca9548eb473045509dad4f397f24efee13fe43178ec05116afab"
       },
       "based_on": null,
       "documentation": "examples/#772 Win32 Message File/README.md",
       "supporting_files": [],
-      "validation_command": "Linux, from the external output directory: windmc -h . -r . <example>/hello.mc\nwindres --preprocessor=cpp --input hello.rc --output messages.o --output-format coff\nld --dll --entry=0 --output messages.dll messages.o\nWindows: powershell -NoProfile -File verify.ps1 -LibraryPath <output>/messages.dll",
-      "expected_result": "Hello, World! read by FormatMessageW and PASS.",
+      "validation_command": "mc -h . -r . hello.mc; rc /nologo /fo hello.res hello.rc; link /nologo /DLL /NOENTRY /MACHINE:X64 /OUT:messages.dll hello.res; powershell -File verify.ps1 -LibraryPath messages.dll",
+      "expected_result": "FormatMessageW reads Hello, World! from the compiled library; exit 0.",
       "sources": [
         "https://learn.microsoft.com/en-us/windows/win32/eventlog/message-text-files",
         "https://sourceware.org/binutils/docs/binutils/windmc.html",
-        "https://learn.microsoft.com/en-us/windows/win32/api/winbase/nf-winbase-formatmessagew"
+        "https://learn.microsoft.com/en-us/windows/win32/api/winbase/nf-winbase-formatmessagew",
+        "https://learn.microsoft.com/en-us/windows/win32/wes/message-compiler--mc-exe-"
       ],
       "blockers": [],
-      "notes": "windmc compiles the .mc format, windres generates COFF and ld links a DLL containing only resources. Windows loads the DLL as data and FormatMessageW reads the English MessageId: the actual result is compared with the greeting. The DLL is not installed."
+      "notes": "Verified on 2026-12-24 with Microsoft mc.exe 10.0.26100.0: FormatMessageW returned Hello, World!. A copy with a word in place of the message number was refused: expected keyword - one. The run with GNU windmc 2.41.90 (2026-10-08) stays as reference."
     },
     {
       "language_ordinal": 773,
@@ -43473,21 +43512,22 @@
       "artifact_created": true,
       "syntax_verified": true,
       "semantic_verified": true,
-      "verification_log": "examples/#779 X BitMap/verification/native.json",
+      "verification_log": "examples/#779 X BitMap/verification/native_20261224_official.json",
       "verified_artifact_sha256": {
         "examples/#779 X BitMap/hello.xbm": "89bebaa00caf442ce49c6ada311175e2cd5787195be963b42911fae5ab81b9d6"
       },
       "based_on": null,
       "documentation": "examples/#779 X BitMap/README.md",
       "supporting_files": [],
-      "validation_command": "python verify.py",
-      "expected_result": "104×1 XBM image loaded, payload Hello, World! and PASS.",
+      "validation_command": "bmtoa hello.xbm",
+      "expected_result": "bmtoa prints 104 pixels that spell Hello, World!; exit 0.",
       "sources": [
         "https://pillow.readthedocs.io/en/stable/handbook/image-file-formats.html#xbm",
-        "https://www.x.org/releases/current/doc/libX11/libX11/libX11.html"
+        "https://www.x.org/releases/current/doc/libX11/libX11/libX11.html",
+        "https://gitlab.freedesktop.org/xorg/app/bitmap"
       ],
       "blockers": [],
-      "notes": "Pillow actually interprets XBM and loads the image. The driver reassembles the bytes from the loaded pixels and checks the payload. The goal is a binary encoding in the pixels, not the graphical rendering of visible letters."
+      "notes": "Verified on 2026-12-24 with X.Org bmtoa: 104 pixels that spell Hello, World!. A copy with a misspelled width line was refused: unable to read bitmap. The pixels are the character codes of the greeting, not drawn letters. The check script turned them back into text. The run with Pillow 12.0.0 (2026-10-08) stays as reference."
     },
     {
       "language_ordinal": 781,
@@ -43500,20 +43540,21 @@
       "artifact_created": true,
       "syntax_verified": true,
       "semantic_verified": true,
-      "verification_log": "examples/#781 X PixMap/verification/toolchain.json",
+      "verification_log": "examples/#781 X PixMap/verification/native_20261224_official.json",
       "verified_artifact_sha256": {
         "examples/#781 X PixMap/hello.xpm": "c008f5002162f22e104714fdf0d2a9c1e21249076b326aa4bca324c14fcc7585"
       },
       "based_on": null,
       "documentation": "examples/#781 X PixMap/README.md",
       "supporting_files": [],
-      "validation_command": "python verify.py",
-      "expected_result": "Image with black glyphs Hello, World! on a white background; preview only in the temporary build.",
+      "validation_command": "cxpm hello.xpm; sxpm hello.xpm",
+      "expected_result": "cxpm accepts the file (exit 0) and sxpm draws Hello, World!.",
       "sources": [
-        "https://www.x.org/docs/XPM/xpm.pdf"
+        "https://www.x.org/docs/XPM/xpm.pdf",
+        "https://gitlab.freedesktop.org/xorg/lib/libxpm"
       ],
       "blockers": [],
-      "notes": "The greeting string is drawn in the pixels, not in a comment. Pillow decoded the file82×9; the assistant then inspected the original preview enlarged with nearest-neighbor and read Hello, World!. The log distinguishes the native read from the visual review."
+      "notes": "Verified on 2026-12-24 with libXpm 3.5.17: Accepted by cxpm; sxpm drew Hello, World!. A copy with a letter in place of the height was refused: Invalid XPM file. The picture is enlarged eight times, without smoothing. The run with Pillow 12.3.0 (2026-10-08) stays as reference."
     },
     {
       "language_ordinal": 781,
@@ -46640,20 +46681,20 @@
       "artifact_created": true,
       "syntax_verified": true,
       "semantic_verified": true,
-      "verification_log": "examples/#786 XML Property List/verification/toolchain.json",
+      "verification_log": "examples/#786 XML Property List/verification/native_20261224_official.json",
       "verified_artifact_sha256": {
         "examples/#786 XML Property List/hello.plist": "317b29a876837d1a4e21af66fcc5a30709a27cf720624af39325bf379c69b9ab"
       },
       "based_on": null,
       "documentation": "examples/#786 XML Property List/README.md",
       "supporting_files": [],
-      "validation_command": "python verify.py",
-      "expected_result": "Dictionary {greeting: Hello, World!}.",
+      "validation_command": "plutil -lint hello.plist; plutil -extract greeting raw -o - hello.plist",
+      "expected_result": "plutil accepts the file and reads greeting = Hello, World!; exit 0.",
       "sources": [
         "https://developer.apple.com/library/archive/documentation/Cocoa/Conceptual/PropertyLists/Introduction/Introduction.html"
       ],
       "blockers": [],
-      "notes": "plist1.0 document with a dictionary and a string. The plistlib decoder reads the value without downloading the external DTD."
+      "notes": "Verified on 2026-12-24 with plutil of macOS 15.8.3: greeting = Hello, World!. A copy without a closing tag was refused. The run with plistlib of Python (2026-10-08) stays as reference."
     },
     {
       "language_ordinal": 786,
@@ -48368,21 +48409,22 @@
       "artifact_created": true,
       "syntax_verified": true,
       "semantic_verified": true,
-      "verification_log": "examples/#815 edn/verification/result.json",
+      "verification_log": "examples/#815 edn/verification/native_20261224_official.json",
       "verified_artifact_sha256": {
         "examples/#815 edn/hello.edn": "ffb040767836016e8e237d347e9f155a52fe23f4b65fedace08f0f44a2924a43"
       },
       "based_on": null,
       "documentation": "examples/#815 edn/README.md",
       "supporting_files": [],
-      "validation_command": "pip install edn-format; python verify.py",
-      "expected_result": "Hello, World!",
+      "validation_command": "clojure.main -e '(clojure.edn/read-string (slurp \"hello.edn\"))'",
+      "expected_result": ":greeting is Hello, World!; exit 0.",
       "sources": [
         "https://github.com/edn-format/edn",
-        "https://github.com/swaroopch/edn_format"
+        "https://github.com/swaroopch/edn_format",
+        "https://clojure.org/"
       ],
       "blockers": [],
-      "notes": "Genuine community EDN parser; the checker reads real keywords and does not use a parser written for the corpus."
+      "notes": "Verified on 2026-12-24 with Clojure 1.12.0: :greeting = Hello, World!. A copy without the closing brace was refused: EOF while reading. The run with edn-format 0.8.0 (2026-10-08) stays as reference."
     },
     {
       "language_ordinal": 816,
@@ -48750,20 +48792,21 @@
       "artifact_created": true,
       "syntax_verified": true,
       "semantic_verified": true,
-      "verification_log": "examples/#828 pkg-config/verification/result.json",
+      "verification_log": "examples/#828 pkg-config/verification/native_20261224_official.json",
       "verified_artifact_sha256": {
         "examples/#828 pkg-config/hello.pc": "02a0214b9a687bdee91c7dcd211ffb43ff3d0f6a42409a2ea63b0f41f269b95d"
       },
       "based_on": null,
       "documentation": "examples/#828 pkg-config/README.md",
       "supporting_files": [],
-      "validation_command": "PKG_CONFIG_PATH=<cartella-assoluta> pkg-config --validate hello; pkg-config --variable=greeting hello",
-      "expected_result": "Hello, World!",
+      "validation_command": "pkg-config --validate hello; pkg-config --variable=greeting hello",
+      "expected_result": "The file is valid and its variable greeting is Hello, World!; exit 0.",
       "sources": [
-        "https://people.freedesktop.org/~dbn/pkg-config-guide.html"
+        "https://people.freedesktop.org/~dbn/pkg-config-guide.html",
+        "https://pkgconfig.freedesktop.org/releases/"
       ],
       "blockers": [],
-      "notes": "The library is illustrative: Libs/Cflags empty. pkg-config checks the file and actually resolves the greeting variable; no invented library is searched for."
+      "notes": "Verified on 2026-12-24 with pkg-config 0.29.2: greeting = Hello, World!. A copy without its version line was refused. The run with pkgconf 1.8.1 (2026-10-08) stays as reference."
     },
     {
       "language_ordinal": 828,

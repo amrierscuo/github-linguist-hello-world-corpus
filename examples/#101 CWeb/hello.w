@@ -1,5 +1,5 @@
-@* Un saluto in un programma letterato.
-Il codice C scrive un saluto e termina con successo.
+@* A greeting in a literate program.
+The C code writes a greeting and returns success.
 
 @c
 #include <stdio.h>

@@ -84,6 +84,8 @@ Extension coverage is separately tracked: the baseline has 1737 artifact-bearing
 5. Update the affected language and extension records consistently. Regenerate the relevant derived files, then the agent index and checksum manifest.
 6. Run the audits and review the diff, including attribution, privacy and statistics exclusions.
 
+The workflow [capture-screenshots.yml](../.github/workflows/capture-screenshots.yml), started by hand, runs the scripts of two folders on GitHub. The ones in [tools/official](../tools/official/) check main samples with the original program of their language or format. The ones in [tools/screenshots](../tools/screenshots/) run them in a graphical program and save a picture. Every script names the download, its version and its license. Read the terms of the program's maker before you publish a picture.
+
 When extension records have changed, refresh their counters first:
 
 ```sh

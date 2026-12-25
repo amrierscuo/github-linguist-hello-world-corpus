@@ -1,0 +1,66 @@
+{
+  "schema_version": 1,
+  "ordinal": 418,
+  "language": "Markdown",
+  "timestamp_utc": "2026-12-24T21:45:08Z",
+  "platform": "GitHub-hosted runner ubuntu-24.04 (image 20261129.29.1), Ubuntu 24.04.5 LTS x86_64",
+  "scope": "Main sample, unchanged, with the official or reference program of its language or format.",
+  "toolchain": "Markdown.pl 1.0.1 by John Gruber (Ubuntu package 1.0.1-12) and cmark 0.30.2, the CommonMark reference implementation",
+  "toolchain_detail": {
+    "source": "https://daringfireball.net/projects/markdown/",
+    "license": "BSD-3-Clause (Markdown.pl), BSD-2-Clause (cmark)",
+    "limits": []
+  },
+  "ci": {
+    "workflow": ".github/workflows/capture-screenshots.yml",
+    "workflow_commit": "b956b5620c6757180a6f5a17e319156f3e453fcf",
+    "workflow_commit_note": "Commit of the temporary branch screenshots-capture, which was deleted after the runs. The script of this sample was published unchanged.",
+    "script": "tools/official/418.sh",
+    "script_sha256": "ec696fc089d710a55a9f55e91f9b4e0a2020add0ca5858f0018c782315e4b3bc",
+    "run_url": "https://github.com/amrierscuo/github-linguist-hello-world-corpus/actions/runs/51672094366",
+    "job_url": "https://github.com/amrierscuo/github-linguist-hello-world-corpus/actions/runs/51672094366/job/159726783156"
+  },
+  "cases": [
+    {
+      "extension": ".md",
+      "folder": ".",
+      "files": [
+        "hello.md"
+      ],
+      "sha256": {
+        "hello.md": "0b4fdcfa10c709d9ab7d679fed4eb63742b2f51d8b073ec9016e5c5165d148ae"
+      },
+      "commands": [
+        "markdown hello.md",
+        "cmark hello.md"
+      ],
+      "exit_code": 0,
+      "output": [
+        "<h1>Hello, World!</h1>"
+      ],
+      "control": "Every text is valid Markdown, so no copy can be refused. A copy without the heading mark became a paragraph.",
+      "expected": "<h1>Hello, World!</h1> from both programs; exit 0.",
+      "result": "verified"
+    }
+  ],
+  "log": [
+    "cmark\t0.30.2-6build1",
+    "markdown\t1.0.1-12",
+    "",
+    "This is Markdown, version 1.0.1.",
+    "Copyright 2004 John Gruber",
+    "cmark 0.30.2 - CommonMark converter",
+    "sample sha256: 0b4fdcfa10c709d9ab7d679fed4eb63742b2f51d8b073ec9016e5c5165d148ae  hello.md",
+    "<h1>Hello, World!</h1>",
+    "PASS: exactly the expected output",
+    "<h1>Hello, World!</h1>",
+    "PASS: exactly the expected output",
+    "every text is valid Markdown, so the control is a copy without the heading mark:",
+    "<p>Hello, World!</p>",
+    "PASS: exactly the expected output"
+  ],
+  "log_note": "Complete output of the check script. Messages of the package manager were left out. Temporary paths and the name of a container were replaced by words in angle brackets.",
+  "syntax_verified": true,
+  "semantic_verified": true,
+  "screenshot": null
+}

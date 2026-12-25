@@ -1,0 +1,62 @@
+{
+  "schema_version": 1,
+  "ordinal": 200,
+  "language": "FIGlet Font",
+  "timestamp_utc": "2026-12-24T21:44:41Z",
+  "platform": "GitHub-hosted runner ubuntu-24.04 (image 20261129.29.1), Ubuntu 24.04.5 LTS x86_64",
+  "scope": "Main sample, unchanged, with the official or reference program of its language or format.",
+  "toolchain": "FIGlet 2.2.5 (Ubuntu package 2.2.5-3)",
+  "toolchain_detail": {
+    "source": "http://www.figlet.org/",
+    "license": "BSD-3-Clause",
+    "limits": [
+      "Spaces at the end of the line were left out of the comparison."
+    ]
+  },
+  "ci": {
+    "workflow": ".github/workflows/capture-screenshots.yml",
+    "workflow_commit": "b956b5620c6757180a6f5a17e319156f3e453fcf",
+    "workflow_commit_note": "Commit of the temporary branch screenshots-capture, which was deleted after the runs. The script of this sample was published unchanged.",
+    "script": "tools/official/200.sh",
+    "script_sha256": "ae37ff039dfa08c4719bfa1020cfa9e4d142de9dbce2e717d0137183429e3520",
+    "run_url": "https://github.com/amrierscuo/github-linguist-hello-world-corpus/actions/runs/51672094366",
+    "job_url": "https://github.com/amrierscuo/github-linguist-hello-world-corpus/actions/runs/51672094366/job/159726783156"
+  },
+  "cases": [
+    {
+      "extension": ".flf",
+      "folder": ".",
+      "files": [
+        "greeting.flf"
+      ],
+      "sha256": {
+        "greeting.flf": "65d787d4f43c1e4ead40a0e791b8504fee17074f56c5609ffd51ac2553a94456"
+      },
+      "commands": [
+        "figlet -w 200 -d . -f greeting 'Hello, World!'"
+      ],
+      "exit_code": 0,
+      "output": [
+        "Hello, World!"
+      ],
+      "control": "A copy with another signature on its first line was refused: Not a FIGlet 2 font file.",
+      "expected": "The font loads and draws Hello, World!; exit 0.",
+      "result": "verified"
+    }
+  ],
+  "log": [
+    "figlet\t2.2.5-3",
+    "FIGlet Copyright (C) 1991-2012 Glenn Chappell, Ian Chai, John Cowan,",
+    "Christiaan Keet and Claudio Matsuoka",
+    "Internet: <info@figlet.org> Version: 2.2.5, date: 31 May 2012",
+    "sample sha256: 65d787d4f43c1e4ead40a0e791b8504fee17074f56c5609ffd51ac2553a94456  greeting.flf",
+    "Hello, World!",
+    "PASS: exactly the expected output",
+    "figlet: bad: Not a FIGlet 2 font file",
+    "PASS: broken copy refused, exit code 1"
+  ],
+  "log_note": "Complete output of the check script. Messages of the package manager were left out. Temporary paths and the name of a container were replaced by words in angle brackets.",
+  "syntax_verified": true,
+  "semantic_verified": true,
+  "screenshot": null
+}

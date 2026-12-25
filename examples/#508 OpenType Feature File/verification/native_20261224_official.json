@@ -1,0 +1,86 @@
+{
+  "schema_version": 1,
+  "ordinal": 508,
+  "language": "OpenType Feature File",
+  "timestamp_utc": "2026-12-24T21:45:20Z",
+  "platform": "GitHub-hosted runner ubuntu-24.04 (image 20261129.29.1), Ubuntu 24.04.5 LTS x86_64",
+  "scope": "Main sample, unchanged, with the official or reference program of its language or format.",
+  "toolchain": "makeotf of Adobe AFDKO 5.0.1",
+  "toolchain_detail": {
+    "source": "https://github.com/adobe-type-tools/afdko",
+    "license": "Apache-2.0",
+    "limits": [
+      "The greeting is the full name of the font. The font has no drawn letters.",
+      "makeotf takes a full name from a feature file only with the option -overrideMenuNames."
+    ]
+  },
+  "ci": {
+    "workflow": ".github/workflows/capture-screenshots.yml",
+    "workflow_commit": "b956b5620c6757180a6f5a17e319156f3e453fcf",
+    "workflow_commit_note": "Commit of the temporary branch screenshots-capture, which was deleted after the runs. The script of this sample was published unchanged.",
+    "script": "tools/official/508.sh",
+    "script_sha256": "f01c8e7e0622a435906d5ebefa8aa8a942f7b5cf3b96c5960d4432e9f544c8a1",
+    "run_url": "https://github.com/amrierscuo/github-linguist-hello-world-corpus/actions/runs/51672094366",
+    "job_url": "https://github.com/amrierscuo/github-linguist-hello-world-corpus/actions/runs/51672094366/job/159726783156"
+  },
+  "cases": [
+    {
+      "extension": ".fea",
+      "folder": ".",
+      "files": [
+        "hello.fea"
+      ],
+      "sha256": {
+        "hello.fea": "fbe209b6c3ca42e75760797beee4ad54473b5366abc1c5d9f0c029708bf40dd4"
+      },
+      "commands": [
+        "makeotf -overrideMenuNames -f base.pfa -ff hello.fea -o out.otf"
+      ],
+      "exit_code": 0,
+      "output": [
+        "3 4 Hello, World!"
+      ],
+      "control": "A copy without the end of its name table was refused with exit code 2.",
+      "expected": "name 4 of the compiled font is Hello, World!; exit 0.",
+      "result": "verified"
+    }
+  ],
+  "log": [
+    "Name: afdko",
+    "Version: 5.0.1",
+    "sample sha256: fbe209b6c3ca42e75760797beee4ad54473b5366abc1c5d9f0c029708bf40dd4  hello.fea",
+    "<work>/v/bin/makeotf",
+    "<work>/v/bin/tx",
+    "makeotf [Warning] Could not find FontMenuNameDB file. Font will be built with menu names derived from PostScript name.",
+    "addfeatures processing font <CorpusBase-Regular>",
+    "WARNING: FontMenuNameDB file was not specified or not found. [CorpusBase-Regular]",
+    "WARNING: Negative internal leading: win.ascent + win.descent < unitsPerEm",
+    "Built development mode font '<work>/out.otf'.",
+    "1 1 CorpusBase",
+    "1 2 Regular",
+    "1 3 1.000;UKWN;CorpusBase-Regular",
+    "1 4 CorpusBase",
+    "1 5 Version 1.000;addfeatures 5.0.1",
+    "1 6 CorpusBase-Regular",
+    "3 1 CorpusBase",
+    "3 2 Regular",
+    "3 3 1.000;UKWN;CorpusBase-Regular",
+    "3 4 Hello, World!",
+    "3 5 Version 1.000;addfeatures 5.0.1",
+    "3 6 CorpusBase-Regular",
+    "PASS: name 4 of the compiled font is the greeting",
+    "makeotf [Warning] Could not find FontMenuNameDB file. Font will be built with menu names derived from PostScript name.",
+    "addfeatures processing font <CorpusBase-Regular>",
+    "WARNING: FontMenuNameDB file was not specified or not found. [CorpusBase-Regular]",
+    "in top-level feature file '<work>/bad.fea' :",
+    "  ERROR: [line     4 char   1] extraneous input '<EOF>' expecting {'include', 'nameid', '}'}",
+    "  FATAL: aborting because of errors",
+    "Error executing command 'addfeatures -f <work>/temporary -o <work>/bad.otf -overrideMenuNames -ff <work>/bad.fea'",
+    "makeotf [Error] Failed to build output font file '<work>/bad.otf'.",
+    "PASS: broken copy refused, exit code 2"
+  ],
+  "log_note": "Complete output of the check script. Messages of the package manager were left out. Temporary paths and the name of a container were replaced by words in angle brackets.",
+  "syntax_verified": true,
+  "semantic_verified": true,
+  "screenshot": null
+}

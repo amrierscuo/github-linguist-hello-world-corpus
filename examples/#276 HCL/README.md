@@ -1,5 +1,31 @@
 # #276 HCL
 
+## Verification status
+
+Syntax and behavior: **verified** on December 24, 2026 with HashiCorp hcldec 2.26.0.
+
+## Official run on December 24, 2026
+
+HashiCorp makes HCL, and hcldec is its own decoder. A short specification asked for one required text named message:
+
+```text
+$ hcldec --spec=spec.hcldec hello.hcl
+{"message":"Hello, World!"}
+```
+
+A copy without the closing quote was refused with exit code 2. Complete record: [GitHub Actions job](https://github.com/amrierscuo/github-linguist-hello-world-corpus/actions/runs/51672094366/job/159726783156) and [commands, output and SHA-256](verification/native_20261224_official.json).
+
+Limit:
+
+- The file was decoded. No HashiCorp product, such as Terraform, was run.
+
+## Reference run on October 8, 2026 (unofficial, not counted)
+
+python-hcl2 7.3.1, an independent parser, read the same value. [Evidence](verification/native.json).
+
+<details>
+<summary>Earlier instructions and evidence</summary>
+
 Canonical entry `HCL`, type `programming`, language_id `144`.
 
 Read an HCL2 string attribute that contains the greeting.
@@ -38,6 +64,8 @@ Dependencies and build outputs stay in the working directory.
 
 - [https://github.com/hashicorp/hcl/blob/main/hclsyntax/spec.md](https://github.com/hashicorp/hcl/blob/main/hclsyntax/spec.md)
 - [https://github.com/amplify-education/python-hcl2](https://github.com/amplify-education/python-hcl2)
+
+</details>
 
 ## Extension coverage
 

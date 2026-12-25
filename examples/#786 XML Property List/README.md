@@ -1,5 +1,29 @@
 # #786 XML Property List
 
+## Verification status
+
+Syntax and behavior: **verified** on December 24, 2026 with plutil of macOS 15.8.3.
+
+## Official run on December 24, 2026
+
+Apple created this format, and plutil is its own program for it:
+
+```text
+$ plutil -lint hello.plist
+$ plutil -extract greeting raw -o - hello.plist
+hello.plist: OK
+Hello, World!
+```
+
+A copy without a closing tag was refused. Complete record: [GitHub Actions job](https://github.com/amrierscuo/github-linguist-hello-world-corpus/actions/runs/51672094366/job/159726783158) and [commands, output and SHA-256](verification/native_20261224_official.json).
+
+## Reference run on October 8, 2026 (unofficial, not counted)
+
+plistlib of Python's standard library read the same value. [Evidence](verification/toolchain.json).
+
+<details>
+<summary>Earlier instructions and evidence</summary>
+
 Canonical entry and order from reference/languages.yml. The source and fixtures are original.
 
 ## Goal
@@ -29,6 +53,8 @@ The verification/toolchain.json log records SHA-256 of the sources, provenance a
 ## Primary sources
 
 - https://developer.apple.com/library/archive/documentation/Cocoa/Conceptual/PropertyLists/Introduction/Introduction.html
+
+</details>
 
 ## Extension coverage
 

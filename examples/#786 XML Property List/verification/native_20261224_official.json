@@ -1,0 +1,60 @@
+{
+  "schema_version": 1,
+  "ordinal": 786,
+  "language": "XML Property List",
+  "timestamp_utc": "2026-12-24T21:47:53Z",
+  "platform": "GitHub-hosted runner macos-15 (image 20261215.0602.1), macOS 15.8.3 arm64",
+  "scope": "Main sample, unchanged, with the official or reference program of its language or format.",
+  "toolchain": "plutil of macOS 15.8.3 (24H241)",
+  "toolchain_detail": {
+    "source": "https://www.apple.com/macos/",
+    "license": "part of macOS",
+    "limits": []
+  },
+  "ci": {
+    "workflow": ".github/workflows/capture-screenshots.yml",
+    "workflow_commit": "b956b5620c6757180a6f5a17e319156f3e453fcf",
+    "workflow_commit_note": "Commit of the temporary branch screenshots-capture, which was deleted after the runs. The script of this sample was published unchanged.",
+    "script": "tools/official/786.mac.sh",
+    "script_sha256": "79e3e5b505584e1a303b587c9f0564b441e95cac10a6fb7c3c0e650b73e05b59",
+    "run_url": "https://github.com/amrierscuo/github-linguist-hello-world-corpus/actions/runs/51672094366",
+    "job_url": "https://github.com/amrierscuo/github-linguist-hello-world-corpus/actions/runs/51672094366/job/159726783158"
+  },
+  "cases": [
+    {
+      "extension": ".plist",
+      "folder": ".",
+      "files": [
+        "hello.plist"
+      ],
+      "sha256": {
+        "hello.plist": "317b29a876837d1a4e21af66fcc5a30709a27cf720624af39325bf379c69b9ab"
+      },
+      "commands": [
+        "plutil -lint hello.plist",
+        "plutil -extract greeting raw -o - hello.plist"
+      ],
+      "exit_code": 0,
+      "output": [
+        "hello.plist: OK",
+        "Hello, World!"
+      ],
+      "control": "A copy without a closing tag was refused.",
+      "expected": "plutil accepts the file and reads greeting = Hello, World!; exit 0.",
+      "result": "verified"
+    }
+  ],
+  "log": [
+    "macOS 15.8.3 (24H241), /usr/bin/plutil",
+    "sample sha256: 317b29a876837d1a4e21af66fcc5a30709a27cf720624af39325bf379c69b9ab  hello.plist",
+    "<repository>/examples/#786 XML Property List/hello.plist: OK",
+    "Hello, World!",
+    "PASS: exactly the expected output",
+    "bad.plist: Close tag on line 8 does not match open tag dict",
+    "PASS: broken copy refused, exit code 1"
+  ],
+  "log_note": "Complete output of the check script. Temporary paths and the name of a container were replaced by words in angle brackets.",
+  "syntax_verified": true,
+  "semantic_verified": true,
+  "screenshot": null
+}

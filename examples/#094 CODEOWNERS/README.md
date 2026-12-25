@@ -1,6 +1,29 @@
 # #094 CODEOWNERS
 
-## Verified on November 18, 2026
+## Verification status
+
+Syntax and behavior: **verified** on December 24, 2026 with GitHub's own check of CODEOWNERS files.
+
+## Official run on December 24, 2026
+
+GitHub created this file format and reads it itself. An unchanged copy was placed at .github/CODEOWNERS on a temporary branch, and GitHub was asked for the errors it found there:
+
+```text
+$ gh api "repos/<owner>/<repository>/codeowners/errors?ref=<commit>"
+errors: 0
+```
+
+In a copy without the @ sign GitHub reported one error: Invalid owner on line 2. Complete record: [GitHub Actions job](https://github.com/amrierscuo/github-linguist-hello-world-corpus/actions/runs/51675652913/job/159738506802) and [commands, output and SHA-256](verification/native_20261224_official.json).
+
+Limits:
+
+- The sample was changed on this day. It named an invented e-mail address before, and GitHub reports that as an invalid owner. It now names the account that owns this repository.
+- The answer of GitHub is about the whole file and does not say which path belongs to whom. The independent parser codeowners 0.9.0 checked that part: /hello.txt belongs to @amrierscuo, and other.txt to nobody.
+- The corpus has no .github/CODEOWNERS of its own, so nobody is asked for a review.
+
+## Reference run on November 18, 2026 (unofficial, not counted)
+
+codeowners 0.9.0, an independent parser, read the earlier version of this file, which named an invented e-mail address.
 
 The original local ownership matcher applied the exact repository path rule and found the illustrative email for hello.txt. The unmatched path returned no owners. The example uses a deliberately illustrative address.
 

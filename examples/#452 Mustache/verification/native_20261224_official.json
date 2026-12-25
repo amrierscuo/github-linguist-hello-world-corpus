@@ -1,0 +1,71 @@
+{
+  "schema_version": 1,
+  "ordinal": 452,
+  "language": "Mustache",
+  "timestamp_utc": "2026-12-24T21:45:11Z",
+  "platform": "GitHub-hosted runner ubuntu-24.04 (image 20261129.29.1), Ubuntu 24.04.5 LTS x86_64",
+  "scope": "Main sample, unchanged, with the official or reference program of its language or format.",
+  "toolchain": "mustache 1.1.2, the original Ruby gem, on Ruby 3.2.3",
+  "toolchain_detail": {
+    "source": "https://github.com/mustache/mustache",
+    "license": "MIT",
+    "limits": []
+  },
+  "ci": {
+    "workflow": ".github/workflows/capture-screenshots.yml",
+    "workflow_commit": "b956b5620c6757180a6f5a17e319156f3e453fcf",
+    "workflow_commit_note": "Commit of the temporary branch screenshots-capture, which was deleted after the runs. The script of this sample was published unchanged.",
+    "script": "tools/official/452.sh",
+    "script_sha256": "7be1f0eab3ec48c0177339fa88b21458eb147b4a6d83508ab1c1a9eae3f5c3f9",
+    "run_url": "https://github.com/amrierscuo/github-linguist-hello-world-corpus/actions/runs/51672094366",
+    "job_url": "https://github.com/amrierscuo/github-linguist-hello-world-corpus/actions/runs/51672094366/job/159726783156"
+  },
+  "cases": [
+    {
+      "extension": ".mustache",
+      "folder": ".",
+      "files": [
+        "hello.mustache"
+      ],
+      "sha256": {
+        "hello.mustache": "25361d56fa848703cce466c45b1ef87d0394d1a46a1a6138f7cca9531a682bb6"
+      },
+      "commands": [
+        "ruby -e 'require \"mustache\"; print Mustache.render(File.read(ARGV[0]), name: \"World\")' hello.mustache"
+      ],
+      "exit_code": 0,
+      "output": [
+        "Hello, World!"
+      ],
+      "control": "A copy with one closing brace missing was refused: Unclosed tag.",
+      "expected": "Hello, World! for name World; exit 0.",
+      "result": "verified"
+    }
+  ],
+  "log": [
+    "sample sha256: 25361d56fa848703cce466c45b1ef87d0394d1a46a1a6138f7cca9531a682bb6  hello.mustache",
+    "Mustache 1.1.2, Ruby 3.2.3",
+    "Hello, World!",
+    "PASS: exactly the expected output",
+    "<work>/gems/gems/mustache-1.1.2/lib/mustache/parser.rb:286:in `error': Unclosed tag (Mustache::Parser::SyntaxError)",
+    "  Line 1",
+    "    Hello, {{name}!",
+    "                ^",
+    "",
+    "\tfrom <work>/gems/gems/mustache-1.1.2/lib/mustache/parser.rb:164:in `find_closing_tag'",
+    "\tfrom <work>/gems/gems/mustache-1.1.2/lib/mustache/parser.rb:212:in `scan_tags'",
+    "\tfrom <work>/gems/gems/mustache-1.1.2/lib/mustache/parser.rb:134:in `compile'",
+    "\tfrom <work>/gems/gems/mustache-1.1.2/lib/mustache/template.rb:59:in `tokens'",
+    "\tfrom <work>/gems/gems/mustache-1.1.2/lib/mustache/template.rb:50:in `compile'",
+    "\tfrom <work>/gems/gems/mustache-1.1.2/lib/mustache/template.rb:36:in `render'",
+    "\tfrom <work>/gems/gems/mustache-1.1.2/lib/mustache.rb:137:in `render'",
+    "\tfrom <work>/gems/gems/mustache-1.1.2/lib/mustache.rb:97:in `render'",
+    "\tfrom -e:1:in `<main>'",
+    "Mustache 1.1.2, Ruby 3.2.3",
+    "PASS: broken copy refused, exit code 1"
+  ],
+  "log_note": "Complete output of the check script. Messages of the package manager were left out. Temporary paths and the name of a container were replaced by words in angle brackets.",
+  "syntax_verified": true,
+  "semantic_verified": true,
+  "screenshot": null
+}

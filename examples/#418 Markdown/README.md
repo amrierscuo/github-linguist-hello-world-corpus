@@ -1,14 +1,36 @@
 # #418 Markdown
 
-## Latest recorded verification
+## Verification status
 
-Latest extension checks:
+Syntax and behavior: **verified** on December 24, 2026 with Markdown.pl 1.0.1 and cmark 0.30.2.
+
+## Official run on December 24, 2026
+
+John Gruber created Markdown, and Markdown.pl is his own program. cmark is the reference implementation of the CommonMark specification. Both gave the same result:
+
+```text
+$ markdown hello.md
+$ cmark hello.md
+<h1>Hello, World!</h1>
+```
+
+Every text is valid Markdown, so no copy can be refused. A copy without the heading mark became a paragraph. Complete record: [GitHub Actions job](https://github.com/amrierscuo/github-linguist-hello-world-corpus/actions/runs/51672094366/job/159726783156) and [commands, output and SHA-256](verification/native_20261224_official.json).
+
+## Reference run on October 8, 2026 (unofficial, not counted)
+
+markdown-it-py 4.2.0, an independent converter, gave the same HTML. [Evidence](verification/result.json).
+
+## Checks of the other extensions
+
 - `.markdown`: Original suffix variant; main example unchanged. [Evidence](verification/native_20261104_followup_2e6d61726b646f776e.json).
 - `.mdown`: Original suffix variant; main example unchanged. [Evidence](verification/native_20261104_followup_2e6d646f776e.json).
 - `.mdwn`: Original suffix variant; main example unchanged. [Evidence](verification/native_20261104_followup_2e6d64776e.json).
 - `.mkd`: Unchanged suffix variant; main example status unchanged. [Evidence](verification/native_20261104_followup_2e6d6b64.json).
 - `.mkdn`: Unchanged suffix variant; main example status unchanged. [Evidence](verification/native_20261104_followup_2e6d6b646e.json).
 - `.mkdown`: Unchanged suffix variant; main example status unchanged. [Evidence](verification/native_20261104_followup_2e6d6b646f776e.json).
+
+<details>
+<summary>Earlier instructions and evidence</summary>
 
 Parse CommonMark Markdown and render the greeting as an HTML heading.
 
@@ -38,6 +60,8 @@ Install the dependencies in a separate directory:
 ```sh
 python -m pip install markdown-it-py==4.2.0
 ```
+
+</details>
 
 ## Extension coverage
 

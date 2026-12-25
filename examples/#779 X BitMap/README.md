@@ -1,5 +1,31 @@
 # #779 X BitMap
 
+## Verification status
+
+Syntax and behavior: **verified** on December 24, 2026 with X.Org bmtoa.
+
+## Official run on December 24, 2026
+
+The format belongs to the X Window System. X.Org's bmtoa printed the unchanged image as text, one sign for each pixel, and its 104 pixels give the 13 characters of the greeting:
+
+```text
+$ bmtoa hello.xbm
+---#--#-#-#--##---##-##---##-##-####-##---##-#-------#--###-#-#-####-##--#--###---##-##---#--##-#----#--
+```
+
+A copy with a misspelled width line was refused: unable to read bitmap. Complete record: [GitHub Actions job](https://github.com/amrierscuo/github-linguist-hello-world-corpus/actions/runs/51672094366/job/159726783156) and [commands, output and SHA-256](verification/native_20261224_official.json).
+
+Limit:
+
+- The pixels are the character codes of the greeting, not drawn letters. The [check script](../../tools/official/779.sh) turned them back into text.
+
+## Reference run on October 8, 2026 (unofficial, not counted)
+
+Pillow 12.0.0, an independent image library, read the same pixels. [Evidence](verification/native.json).
+
+<details>
+<summary>Earlier instructions and evidence</summary>
+
 Canonical entry `X BitMap`, type `data`, language_id `782911107`.
 
 Original 104×1 pixel XBM image: the bits of the row encode the 13 ASCII bytes of `Hello, World!`, in the LSB order required by the X bitmap format.
@@ -38,6 +64,8 @@ Dependencies and build outputs stay in the working directory.
 
 - [https://pillow.readthedocs.io/en/stable/handbook/image-file-formats.html#xbm](https://pillow.readthedocs.io/en/stable/handbook/image-file-formats.html#xbm)
 - [https://www.x.org/releases/current/doc/libX11/libX11/libX11.html](https://www.x.org/releases/current/doc/libX11/libX11/libX11.html)
+
+</details>
 
 ## Extension coverage
 

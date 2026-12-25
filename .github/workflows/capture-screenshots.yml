@@ -1,0 +1,159 @@
+name: Capture screenshots and run official tools
+
+# capture: runs unchanged main samples in the graphical program of their language and saves a picture of the result (tools/screenshots/).
+# official-*: runs unchanged main samples with the official or reference tool of their language or format (tools/official/).
+# Manual trigger only. Each script names the download, its version and its license. Running a job accepts, for that run, the license of
+# the program it downloads. The second line of a capture script names the owners of what the picture shows: read their terms before publishing.
+
+on:
+  workflow_dispatch:
+    inputs:
+      screenshots:
+        description: "Samples to photograph, for example: 012 153 (all are in tools/screenshots/list.json)"
+        required: false
+        default: ""
+      linux:
+        description: "Samples to check on Linux, for example: 200 452 (scripts NNN.sh in tools/official)"
+        required: false
+        default: ""
+      others:
+        description: "More checks: macos (507 and 786), windows (167, 616 and 772), codeowners (094, see its job)"
+        required: false
+        default: ""
+
+permissions:
+  contents: read
+
+jobs:
+  list:
+    runs-on: ubuntu-24.04
+    outputs:
+      items: ${{ steps.read.outputs.items }}
+      linux: ${{ steps.read.outputs.linux }}
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - id: read
+        env:
+          SCREENSHOTS: ${{ inputs.screenshots }}
+          LINUX: ${{ inputs.linux }}
+        run: |
+          want=$(printf %s "$SCREENSHOTS" | tr -cs '0-9' ' ')
+          { echo "items=$(jq -c --arg want "$want" '($want | split(" ")) as $w | [.[] | select(.id | IN($w[]))]' tools/screenshots/list.json)"
+            echo "linux=$(printf %s "$LINUX" | tr -cs '0-9' ' ' | xargs)"; } >> "$GITHUB_OUTPUT"
+
+  capture:
+    needs: list
+    if: needs.list.outputs.items != '[]'
+    continue-on-error: true
+    strategy:
+      fail-fast: false
+      matrix:
+        item: ${{ fromJSON(needs.list.outputs.items) }}
+    name: "${{ matrix.item.id }} ${{ matrix.item.name }}"
+    runs-on: ${{ matrix.item.runner }}
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - if: runner.os != 'Windows'
+        run: bash tools/screenshots/run.sh ${{ matrix.item.id }}
+      - if: runner.os == 'Windows'
+        shell: powershell
+        run: |
+          $env:OUT = "$env:RUNNER_TEMP\out"; New-Item -ItemType Directory -Force $env:OUT | Out-Null
+          $code = 0
+          try { & "tools\screenshots\${{ matrix.item.id }}.ps1" *>&1 | Tee-Object "$env:OUT\${{ matrix.item.id }}.log" } catch { "$_" | Tee-Object -Append "$env:OUT\${{ matrix.item.id }}.log"; $code = 1 }
+          "$code" | Out-File "$env:OUT\${{ matrix.item.id }}.code" -Encoding ascii
+          exit 0
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: shot-${{ matrix.item.id }}
+          path: ${{ runner.temp }}/out
+          retention-days: 1
+
+  official-linux:
+    needs: list
+    if: needs.list.outputs.linux != ''
+    continue-on-error: true
+    runs-on: ubuntu-24.04
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - run: bash tools/official/run.sh ${{ needs.list.outputs.linux }}
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: official-linux
+          path: ${{ runner.temp }}/official
+          retention-days: 1
+
+  official-macos:
+    if: contains(inputs.others, 'macos')
+    continue-on-error: true
+    runs-on: macos-15
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - run: bash tools/official/run.sh
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: official-macos
+          path: ${{ runner.temp }}/official
+          retention-days: 1
+
+  official-windows:
+    if: contains(inputs.others, 'windows')
+    continue-on-error: true
+    runs-on: windows-2025
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - shell: powershell
+        run: '& "tools\official\windows.ps1"'
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: official-windows
+          path: ${{ runner.temp }}/official
+          retention-days: 1
+
+  # #094 CODEOWNERS: GitHub itself reads the file. This works only on a temporary branch where .github/CODEOWNERS is a copy of the sample
+  # and the parent commit holds a broken copy as the control, as on 2026-12-24.
+  official-github:
+    if: contains(inputs.others, 'codeowners')
+    continue-on-error: true
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+          fetch-depth: 2
+      - env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          mkdir -p "$RUNNER_TEMP/official"
+          ask() { gh api "repos/$GITHUB_REPOSITORY/codeowners/errors?ref=$1" --jq '.errors | length as $n | "errors: \($n)", (.[] | "line \(.line): \(.kind): \(.message)")' || true; }
+          { cmp .github/CODEOWNERS "examples/#094 CODEOWNERS/CODEOWNERS" && sha256sum .github/CODEOWNERS
+            echo '--- unchanged sample'; ask "$(git rev-parse HEAD)"
+            echo '--- broken copy'; git show HEAD~1:.github/CODEOWNERS | tail -1; ask "$(git rev-parse HEAD~1)"
+            echo '--- independent parser, for the path'; cd "examples/#094 CODEOWNERS"
+            python3 -m venv "$RUNNER_TEMP/v" && "$RUNNER_TEMP/v/bin/pip" -q install -r requirements.txt && "$RUNNER_TEMP/v/bin/python" verify.py; } 2>&1 | tee "$RUNNER_TEMP/official/094.log"
+          echo 0 > "$RUNNER_TEMP/official/094.code"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: official-github
+          path: ${{ runner.temp }}/official
+          retention-days: 1

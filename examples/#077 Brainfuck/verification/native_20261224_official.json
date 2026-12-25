@@ -1,0 +1,74 @@
+{
+  "schema_version": 1,
+  "ordinal": 77,
+  "language": "Brainfuck",
+  "timestamp_utc": "2026-12-24T22:09:27Z",
+  "platform": "GitHub-hosted runner ubuntu-24.04 (image 20261129.29.1), Ubuntu 24.04.5 LTS x86_64",
+  "scope": "Main sample, unchanged, with the official or reference program of its language or format.",
+  "toolchain": "bfi, the portable interpreter by Urban Müller, author of Brainfuck, from brainfuck-2 on Aminet, built with GCC 13.3.0",
+  "toolchain_detail": {
+    "source": "https://aminet.net/package/dev/lang/brainfuck-2",
+    "license": "no license text in the archive; the program is not copied here",
+    "limits": [
+      "The program calls chkabort, an Amiga function that looks for Ctrl-C. Linux has none, so the check script adds an empty one."
+    ]
+  },
+  "ci": {
+    "workflow": ".github/workflows/capture-screenshots.yml",
+    "workflow_commit": "5bbe0ae885faad0faa65b1cef79f4e11db1cf15b",
+    "workflow_commit_note": "Commit of the temporary branch screenshots-capture, which was deleted after the runs. The script of this sample was published unchanged.",
+    "script": "tools/official/077.sh",
+    "script_sha256": "2b89396986b26d868974c5cb6511ca2a06750dec40af8d6f9dd0776c0103c335",
+    "run_url": "https://github.com/amrierscuo/github-linguist-hello-world-corpus/actions/runs/51675652913",
+    "job_url": "https://github.com/amrierscuo/github-linguist-hello-world-corpus/actions/runs/51675652913/job/159738506521"
+  },
+  "cases": [
+    {
+      "extension": ".bf",
+      "folder": ".",
+      "files": [
+        "hello.bf"
+      ],
+      "sha256": {
+        "hello.bf": "cb10f906f106b8e136bc132ad9d7a0d2836db72b291bc23b52321806cfb4d52f"
+      },
+      "commands": [
+        "gcc -std=gnu99 -w -o bfi bfi.c chkabort.c",
+        "./bfi hello.bf"
+      ],
+      "exit_code": 0,
+      "output": [
+        "Hello, World!"
+      ],
+      "control": "Every sequence of characters is valid Brainfuck, so no copy can be refused. A copy without the first plus sign printed Gdkkn+Vnqkc instead, each character one place lower.",
+      "expected": "stdout Hello, World! and a newline.",
+      "result": "verified"
+    }
+  ],
+  "log": [
+    "download sha256: 7faaf379b18726bd269a526bb8c002fd21838797ad830597e591df776f90277b  b.lha",
+    "./b.lha",
+    "./bfc",
+    "./bfc.asm",
+    "./bfi",
+    "./bfi.c",
+    "./readme",
+    "./src/atoi.b",
+    "./src/div10.b",
+    "./src/hello.b",
+    "./src/mul10.b",
+    "./src/prime.b",
+    "./src/varia.b",
+    "gcc (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0",
+    "7fea41cbc4eb844b316788b7fce2bf44e4e7f41df34d34e05bb5042a64172e7c  bfi.c",
+    "sample sha256: cb10f906f106b8e136bc132ad9d7a0d2836db72b291bc23b52321806cfb4d52f  hello.bf",
+    "Hello, World!",
+    "PASS: exactly the expected output",
+    "the control is a copy without the first plus sign:",
+    "Gdkkn+\u001fVnqkc \tPASS: exactly the expected output"
+  ],
+  "log_note": "Complete output of the check script. Messages of the package manager were left out. Temporary paths and the name of a container were replaced by words in angle brackets.",
+  "syntax_verified": true,
+  "semantic_verified": true,
+  "screenshot": null
+}

@@ -1,0 +1,60 @@
+{
+  "schema_version": 1,
+  "ordinal": 507,
+  "language": "OpenStep Property List",
+  "timestamp_utc": "2026-12-24T21:47:53Z",
+  "platform": "GitHub-hosted runner macos-15 (image 20261215.0602.1), macOS 15.8.3 arm64",
+  "scope": "Main sample, unchanged, with the official or reference program of its language or format.",
+  "toolchain": "plutil of macOS 15.8.3 (24H241)",
+  "toolchain_detail": {
+    "source": "https://www.apple.com/macos/",
+    "license": "part of macOS",
+    "limits": []
+  },
+  "ci": {
+    "workflow": ".github/workflows/capture-screenshots.yml",
+    "workflow_commit": "b956b5620c6757180a6f5a17e319156f3e453fcf",
+    "workflow_commit_note": "Commit of the temporary branch screenshots-capture, which was deleted after the runs. The script of this sample was published unchanged.",
+    "script": "tools/official/507.mac.sh",
+    "script_sha256": "fea67be75091cf8e414661a665fda487f0a53d86925b0ac182264fb5690c062d",
+    "run_url": "https://github.com/amrierscuo/github-linguist-hello-world-corpus/actions/runs/51672094366",
+    "job_url": "https://github.com/amrierscuo/github-linguist-hello-world-corpus/actions/runs/51672094366/job/159726783158"
+  },
+  "cases": [
+    {
+      "extension": ".plist",
+      "folder": ".",
+      "files": [
+        "hello.plist"
+      ],
+      "sha256": {
+        "hello.plist": "8678428ef9ea78cc046fe33a353098e90fdbd7349030c1836559ebcfd5a4bda5"
+      },
+      "commands": [
+        "plutil -lint hello.plist",
+        "plutil -convert json -o - hello.plist"
+      ],
+      "exit_code": 0,
+      "output": [
+        "hello.plist: OK",
+        "{\"greeting\":\"Hello, World!\"}"
+      ],
+      "control": "A copy without the closing brace was refused.",
+      "expected": "plutil accepts the file and reads greeting = Hello, World!; exit 0.",
+      "result": "verified"
+    }
+  ],
+  "log": [
+    "macOS 15.8.3 (24H241), /usr/bin/plutil",
+    "sample sha256: 8678428ef9ea78cc046fe33a353098e90fdbd7349030c1836559ebcfd5a4bda5  hello.plist",
+    "<repository>/examples/#507 OpenStep Property List/hello.plist: OK",
+    "{\"greeting\":\"Hello, World!\"}",
+    "PASS: exactly the expected output",
+    "bad.plist: Unexpected character { at line 1",
+    "PASS: broken copy refused, exit code 1"
+  ],
+  "log_note": "Complete output of the check script. Temporary paths and the name of a container were replaced by words in angle brackets.",
+  "syntax_verified": true,
+  "semantic_verified": true,
+  "screenshot": null
+}

@@ -1,0 +1,70 @@
+{
+  "schema_version": 1,
+  "ordinal": 254,
+  "language": "Glyph Bitmap Distribution Format",
+  "timestamp_utc": "2026-12-24T21:44:54Z",
+  "platform": "GitHub-hosted runner ubuntu-24.04 (image 20261129.29.1), Ubuntu 24.04.5 LTS x86_64",
+  "scope": "Main sample, unchanged, with the official or reference program of its language or format.",
+  "toolchain": "X.Org bdftopcf 1.1 and X server 21.1.12 (Xvfb), from Ubuntu packages",
+  "toolchain_detail": {
+    "source": "https://www.x.org/",
+    "license": "MIT",
+    "limits": [
+      "The picture is enlarged four times, without smoothing."
+    ]
+  },
+  "ci": {
+    "workflow": ".github/workflows/capture-screenshots.yml",
+    "workflow_commit": "b956b5620c6757180a6f5a17e319156f3e453fcf",
+    "workflow_commit_note": "Commit of the temporary branch screenshots-capture, which was deleted after the runs. The script of this sample was published unchanged.",
+    "script": "tools/official/254.sh",
+    "script_sha256": "853bdb28675d715aca8be9d5c0ed0fd78b6b50003b4b1b3ce9d294ba69c587cd",
+    "run_url": "https://github.com/amrierscuo/github-linguist-hello-world-corpus/actions/runs/51672094366",
+    "job_url": "https://github.com/amrierscuo/github-linguist-hello-world-corpus/actions/runs/51672094366/job/159726783156"
+  },
+  "cases": [
+    {
+      "extension": ".bdf",
+      "folder": ".",
+      "files": [
+        "hello.bdf"
+      ],
+      "sha256": {
+        "hello.bdf": "2e40f89cddb293721006607a9b4014c08dc360055dd6809993241a25c8376258"
+      },
+      "commands": [
+        "bdftopcf -o hello.pcf hello.bdf",
+        "xmessage -fn -corpus-original-medium-r-normal--7-70-72-72-c-60-iso10646-1 -buttons '' 'Hello, World!'"
+      ],
+      "exit_code": 0,
+      "output": null,
+      "control": "A copy with a misspelled BITMAP line was refused: missing 'BITMAP'.",
+      "expected": "bdftopcf accepts the font, the X server lists it, and xmessage draws Hello, World! with it.",
+      "result": "verified"
+    }
+  ],
+  "log": [
+    "x11-utils\t7.7+6build2",
+    "xfonts-utils\t1:7.7+6build3",
+    "xvfb\t2:21.1.12-1ubuntu1.9",
+    "bdftopcf 1.1",
+    "sample sha256: 2e40f89cddb293721006607a9b4014c08dc360055dd6809993241a25c8376258  hello.bdf",
+    "-rw-r--r-- 1 runner runner 1444 Dec 24 21:44 hello.pcf",
+    "BDF Error on line 19: missing 'BITMAP'",
+    "bdftopcf: bdf input, bad.bdf, corrupt",
+    "PASS: broken copy refused, exit code 1",
+    "1",
+    "hello.bdf -corpus-original-medium-r-normal--7-70-72-72-c-60-iso10646-1",
+    "-corpus-original-medium-r-normal--0-0-72-72-c-0-iso10646-1",
+    "-corpus-original-medium-r-normal--7-70-72-72-c-60-iso10646-1",
+    "PASS: the X server offers the font",
+    "Warning: Missing charsets in String to FontSet conversion",
+    "-rw-r--r-- 1 runner runner 301 Dec 24 21:44 <out>/254.png"
+  ],
+  "log_note": "Complete output of the check script. Messages of the package manager were left out. Temporary paths and the name of a container were replaced by words in angle brackets.",
+  "syntax_verified": true,
+  "semantic_verified": true,
+  "screenshot": "native_20261224_official.png",
+  "screenshot_sha256": "cb71591088f2cc5e9876c825819cf683c106d7e00749b52e08fb52dfc8e791cf",
+  "screenshot_note": "Complete xmessage window, enlarged four times without smoothing. xmessage and the X server are X.Org programs under the MIT License."
+}

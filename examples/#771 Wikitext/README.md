@@ -1,10 +1,33 @@
 # #771 Wikitext
 
-## Latest recorded verification
+## Verification status
 
-Latest extension checks:
+Syntax and behavior: **verified** on December 24, 2026 with MediaWiki 1.47.1.
+
+## Official run on December 24, 2026
+
+Wikitext is the format of MediaWiki. A new, empty MediaWiki turned the unchanged page into HTML, shortened here:
+
+```text
+$ php maintenance/run.php parse < hello.mediawiki
+<h1 id="Greeting">Greeting</h1>
+<p>Hello, World!
+</p>
+```
+
+Every text is valid Wikitext, so no copy can be refused. A copy without the equals signs had no heading. Complete record: [GitHub Actions job](https://github.com/amrierscuo/github-linguist-hello-world-corpus/actions/runs/51672094366/job/159726783156) and [commands, output and SHA-256](verification/native_20261224_official.json).
+
+## Reference run on October 8, 2026 (unofficial, not counted)
+
+mwparserfromhell 0.7.2, an independent Python parser, read the same title and text. [Evidence](verification/native.json).
+
+## Checks of the other extensions
+
 - `.wiki`: mwparserfromhell: heading AST and extracted plain-text greeting, not full MediaWiki rendering. [Evidence](verification/native_20261104_followup_2e77696b69.json).
 - `.wikitext`: mwparserfromhell: heading AST and extracted plain-text greeting, not full MediaWiki rendering. [Evidence](verification/native_20261104_followup_2e77696b6974657874.json).
+
+<details>
+<summary>Earlier instructions and evidence</summary>
 
 Canonical entry `Wikitext`, type `prose`, language_id `228`.
 
@@ -44,6 +67,8 @@ Dependencies and build outputs stay in the working directory.
 
 - [https://www.mediawiki.org/wiki/Help:Formatting](https://www.mediawiki.org/wiki/Help:Formatting)
 - [https://mwparserfromhell.readthedocs.io/en/latest/](https://mwparserfromhell.readthedocs.io/en/latest/)
+
+</details>
 
 ## Extension coverage
 

@@ -1,0 +1,61 @@
+{
+  "schema_version": 1,
+  "ordinal": 720,
+  "language": "Textile",
+  "timestamp_utc": "2026-12-24T21:45:29Z",
+  "platform": "GitHub-hosted runner ubuntu-24.04 (image 20261129.29.1), Ubuntu 24.04.5 LTS x86_64",
+  "scope": "Main sample, unchanged, with the official or reference program of its language or format.",
+  "toolchain": "PHP-Textile 4.1.20 (netcarver/textile) on PHP 8.3.6",
+  "toolchain_detail": {
+    "source": "https://github.com/textile/php-textile",
+    "license": "BSD-3-Clause",
+    "limits": []
+  },
+  "ci": {
+    "workflow": ".github/workflows/capture-screenshots.yml",
+    "workflow_commit": "b956b5620c6757180a6f5a17e319156f3e453fcf",
+    "workflow_commit_note": "Commit of the temporary branch screenshots-capture, which was deleted after the runs. The script of this sample was published unchanged.",
+    "script": "tools/official/720.sh",
+    "script_sha256": "3d8ba6ac3b08ca63f7abc5073cd3f13d5aa0d2c3bc0b762ccdb3b25339275e93",
+    "run_url": "https://github.com/amrierscuo/github-linguist-hello-world-corpus/actions/runs/51672094366",
+    "job_url": "https://github.com/amrierscuo/github-linguist-hello-world-corpus/actions/runs/51672094366/job/159726783156"
+  },
+  "cases": [
+    {
+      "extension": ".textile",
+      "folder": ".",
+      "files": [
+        "hello.textile"
+      ],
+      "sha256": {
+        "hello.textile": "b902b0d375ed2940259b972de3b9574f5a50faeeebee27d35ed27a980a3f2301"
+      },
+      "commands": [
+        "php -r '…(new \\Netcarver\\Textile\\Parser())->parse(…)' hello.textile"
+      ],
+      "exit_code": 0,
+      "output": [
+        "<p>Hello, <strong>World</strong>!</p>"
+      ],
+      "control": "Every text is valid Textile, so no copy can be refused. A copy without the asterisks had no bold text.",
+      "expected": "<p>Hello, <strong>World</strong>!</p>; exit 0.",
+      "result": "verified"
+    }
+  ],
+  "log": [
+    "name     : netcarver/textile",
+    "versions : * v4.1.20",
+    "names    : netcarver/textile",
+    "PHP 8.3.6",
+    "sample sha256: b902b0d375ed2940259b972de3b9574f5a50faeeebee27d35ed27a980a3f2301  hello.textile",
+    "<p>Hello, <strong>World</strong>!</p>",
+    "PASS: exactly the expected output",
+    "every text is valid Textile, so the control is a copy without the asterisks:",
+    "<p>Hello, World!</p>",
+    "PASS: exactly the expected output"
+  ],
+  "log_note": "Complete output of the check script. Messages of the package manager were left out. Temporary paths and the name of a container were replaced by words in angle brackets.",
+  "syntax_verified": true,
+  "semantic_verified": true,
+  "screenshot": null
+}

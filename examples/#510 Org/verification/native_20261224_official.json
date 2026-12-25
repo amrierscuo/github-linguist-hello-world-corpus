@@ -1,0 +1,84 @@
+{
+  "schema_version": 1,
+  "ordinal": 510,
+  "language": "Org",
+  "timestamp_utc": "2026-12-24T21:45:22Z",
+  "platform": "GitHub-hosted runner ubuntu-24.04 (image 20261129.29.1), Ubuntu 24.04.5 LTS x86_64",
+  "scope": "Main sample, unchanged, with the official or reference program of its language or format.",
+  "toolchain": "Org 9.6.15 in GNU Emacs 29.3",
+  "toolchain_detail": {
+    "source": "https://orgmode.org/",
+    "license": "GPL-3.0-or-later",
+    "limits": []
+  },
+  "ci": {
+    "workflow": ".github/workflows/capture-screenshots.yml",
+    "workflow_commit": "b956b5620c6757180a6f5a17e319156f3e453fcf",
+    "workflow_commit_note": "Commit of the temporary branch screenshots-capture, which was deleted after the runs. The script of this sample was published unchanged.",
+    "script": "tools/official/510.sh",
+    "script_sha256": "ca5dc1682b75d80457e72f277df470f36937699e452689bfc513468ba6b4090e",
+    "run_url": "https://github.com/amrierscuo/github-linguist-hello-world-corpus/actions/runs/51672094366",
+    "job_url": "https://github.com/amrierscuo/github-linguist-hello-world-corpus/actions/runs/51672094366/job/159726783156"
+  },
+  "cases": [
+    {
+      "extension": ".org",
+      "folder": ".",
+      "files": [
+        "hello.org"
+      ],
+      "sha256": {
+        "hello.org": "a23a3485490a6b7745ebfec146a88adc06c6e66a997c200959c544be6bec2f80"
+      },
+      "commands": [
+        "emacs --batch -l org hello.org --eval …   (complete line in the check script)"
+      ],
+      "exit_code": 0,
+      "output": [
+        "headline of level 1: Hello, World!"
+      ],
+      "control": "Every text is valid Org, so no copy can be refused. A copy without the star had no headline.",
+      "expected": "One headline of level 1: Hello, World!; exit 0.",
+      "result": "verified"
+    }
+  ],
+  "log": [
+    "GNU Emacs 29.3",
+    "sample sha256: a23a3485490a6b7745ebfec146a88adc06c6e66a997c200959c544be6bec2f80  hello.org",
+    "Loading /etc/emacs/site-start.d/00debian.el (source)...",
+    "Loading /etc/emacs/site-start.d/50autoconf.el (source)...",
+    "Loading /etc/emacs/site-start.d/50dictionaries-common.el (source)...",
+    "Loading debian-ispell...",
+    "Loading /var/cache/dictionaries-common/emacsen-ispell-default.el (source)...",
+    "Loading /var/cache/dictionaries-common/emacsen-ispell-dicts.el (source)...",
+    "Loading /etc/emacs/site-start.d/50figlet.el (source)...",
+    "Org 9.6.15",
+    "headline of level 1: Hello, World!",
+    "PASS: exactly the expected output",
+    "text export:",
+    "Loading /etc/emacs/site-start.d/00debian.el (source)...",
+    "Loading /etc/emacs/site-start.d/50autoconf.el (source)...",
+    "Loading /etc/emacs/site-start.d/50dictionaries-common.el (source)...",
+    "Loading debian-ispell...",
+    "Loading /var/cache/dictionaries-common/emacsen-ispell-default.el (source)...",
+    "Loading /var/cache/dictionaries-common/emacsen-ispell-dicts.el (source)...",
+    "Loading /etc/emacs/site-start.d/50figlet.el (source)...",
+    "1 Hello, World!",
+    "===============",
+    "",
+    "every text is valid Org, so the control is a copy without the star:",
+    "Loading /etc/emacs/site-start.d/00debian.el (source)...",
+    "Loading /etc/emacs/site-start.d/50autoconf.el (source)...",
+    "Loading /etc/emacs/site-start.d/50dictionaries-common.el (source)...",
+    "Loading debian-ispell...",
+    "Loading /var/cache/dictionaries-common/emacsen-ispell-default.el (source)...",
+    "Loading /var/cache/dictionaries-common/emacsen-ispell-dicts.el (source)...",
+    "Loading /etc/emacs/site-start.d/50figlet.el (source)...",
+    "Org 9.6.15",
+    "PASS: exactly the expected output"
+  ],
+  "log_note": "Complete output of the check script. Messages of the package manager were left out. Temporary paths and the name of a container were replaced by words in angle brackets.",
+  "syntax_verified": true,
+  "semantic_verified": true,
+  "screenshot": null
+}

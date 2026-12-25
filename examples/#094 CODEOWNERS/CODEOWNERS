@@ -1,3 +1,2 @@
-# Illustrative email only: example.invalid cannot identify a real owner.
-# Match a greeting document in a hypothetical repository.
-/hello.txt hello@example.invalid
+# The greeting document belongs to the owner of this repository.
+/hello.txt @amrierscuo

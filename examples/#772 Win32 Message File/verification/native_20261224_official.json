@@ -1,0 +1,64 @@
+{
+  "schema_version": 1,
+  "ordinal": 772,
+  "language": "Win32 Message File",
+  "timestamp_utc": "2026-12-24T21:43:10Z",
+  "platform": "GitHub-hosted runner windows-2025 (image 20261213.340.1), Windows Server 2025 x64",
+  "scope": "Main sample, unchanged, with the official or reference program of its language or format.",
+  "toolchain": "Microsoft Message Compiler (mc.exe) of the Windows SDK 10.0.26100.0, with FormatMessageW on Windows Server 2025",
+  "toolchain_detail": {
+    "source": "https://learn.microsoft.com/en-us/windows/win32/wes/message-compiler--mc-exe-",
+    "license": "Microsoft Windows SDK license",
+    "limits": []
+  },
+  "ci": {
+    "workflow": ".github/workflows/capture-screenshots.yml",
+    "workflow_commit": "b956b5620c6757180a6f5a17e319156f3e453fcf",
+    "workflow_commit_note": "Commit of the temporary branch screenshots-capture, which was deleted after the runs. The script of this sample was published unchanged.",
+    "script": "tools/official/windows.ps1",
+    "script_sha256": "4bff73004e1c1d894165ad78f75a9dff1f89fb57d37731892bf8c57d1dd7e220",
+    "run_url": "https://github.com/amrierscuo/github-linguist-hello-world-corpus/actions/runs/51672094366",
+    "job_url": "https://github.com/amrierscuo/github-linguist-hello-world-corpus/actions/runs/51672094366/job/159726783167"
+  },
+  "cases": [
+    {
+      "extension": ".mc",
+      "folder": ".",
+      "files": [
+        "hello.mc"
+      ],
+      "sha256": {
+        "hello.mc": "989b2c08558aca9548eb473045509dad4f397f24efee13fe43178ec05116afab"
+      },
+      "commands": [
+        "mc -h . -r . hello.mc",
+        "rc /nologo /fo hello.res hello.rc",
+        "link /nologo /DLL /NOENTRY /MACHINE:X64 /OUT:messages.dll hello.res",
+        "powershell -File verify.ps1 -LibraryPath messages.dll"
+      ],
+      "exit_code": 0,
+      "output": [
+        "Hello, World!"
+      ],
+      "control": "A copy with a word in place of the message number was refused: expected keyword - one.",
+      "expected": "FormatMessageW reads Hello, World! from the compiled library; exit 0.",
+      "result": "verified"
+    }
+  ],
+  "log": [
+    "sample sha256: 989b2c08558aca9548eb473045509dad4f397f24efee13fe43178ec05116afab  hello.mc",
+    "C:\\Program Files (x86)\\Windows Kits\\10\\bin\\10.0.26100.0\\x64\\mc.exe",
+    "MC: Compiling hello.mc",
+    "exit code 0",
+    "Hello, World!",
+    "PASS: Windows FormatMessageW loads the original compiled English message resource",
+    "MC: Compiling bad.mc",
+    "bad.mc(4) : error : expected keyword - one",
+    "exit code 1",
+    "PASS: broken copy refused"
+  ],
+  "log_note": "Complete output of the check script. Temporary paths and the name of a container were replaced by words in angle brackets.",
+  "syntax_verified": true,
+  "semantic_verified": true,
+  "screenshot": null
+}

@@ -1,0 +1,72 @@
+{
+  "schema_version": 1,
+  "ordinal": 230,
+  "language": "GEDCOM",
+  "timestamp_utc": "2026-12-24T21:44:51Z",
+  "platform": "GitHub-hosted runner ubuntu-24.04 (image 20261129.29.1), Ubuntu 24.04.5 LTS x86_64",
+  "scope": "Main sample, unchanged, with the official or reference program of its language or format.",
+  "toolchain": "FamilySearch gedcom5-java 1.14.0 on OpenJDK 17.0.21",
+  "toolchain_detail": {
+    "source": "https://github.com/FamilySearch/gedcom5-java",
+    "license": "Apache-2.0",
+    "limits": [
+      "The library reads files with some tolerance and gave no error message for the broken copy. It does not check every rule of the standard."
+    ]
+  },
+  "ci": {
+    "workflow": ".github/workflows/capture-screenshots.yml",
+    "workflow_commit": "b956b5620c6757180a6f5a17e319156f3e453fcf",
+    "workflow_commit_note": "Commit of the temporary branch screenshots-capture, which was deleted after the runs. The script of this sample was published unchanged.",
+    "script": "tools/official/230.sh",
+    "script_sha256": "b9bac8f5aab3b094313580a32ad6688fb40964324dd09cbe6aed2b5295c6a5ef",
+    "run_url": "https://github.com/amrierscuo/github-linguist-hello-world-corpus/actions/runs/51672094366",
+    "job_url": "https://github.com/amrierscuo/github-linguist-hello-world-corpus/actions/runs/51672094366/job/159726783156"
+  },
+  "cases": [
+    {
+      "extension": ".ged",
+      "folder": ".",
+      "files": [
+        "hello.ged"
+      ],
+      "sha256": {
+        "hello.ged": "b18086a4e492cfb573fea90be479ce4b1616b78da4bfa2fb4feab00d51e5b9a2"
+      },
+      "commands": [
+        "java Check.java hello.ged"
+      ],
+      "exit_code": 0,
+      "output": [
+        "GEDCOM 5.5.1, LINEAGE-LINKED",
+        "note N1: Hello, World!"
+      ],
+      "control": "In a copy whose note had no level number, the library found no such note.",
+      "expected": "GEDCOM 5.5.1 with one note: Hello, World!; exit 0.",
+      "result": "verified"
+    }
+  ],
+  "log": [
+    "args4j-2.0.16.jar",
+    "gedcom-1.14.0.jar",
+    "gson-2.1.jar",
+    "slf4j-api-1.6.4.jar",
+    "openjdk version \"17.0.21.1\" 2026-11-17",
+    "sample sha256: b18086a4e492cfb573fea90be479ce4b1616b78da4bfa2fb4feab00d51e5b9a2  hello.ged",
+    "SLF4J: Failed to load class \"org.slf4j.impl.StaticLoggerBinder\".",
+    "SLF4J: Defaulting to no-operation (NOP) logger implementation",
+    "SLF4J: See http://www.slf4j.org/codes.html#StaticLoggerBinder for further details.",
+    "GEDCOM 5.5.1, LINEAGE-LINKED",
+    "note N1: Hello, World!",
+    "PASS: exactly the expected output",
+    "the control is a copy whose note record has no level number:",
+    "SLF4J: Failed to load class \"org.slf4j.impl.StaticLoggerBinder\".",
+    "SLF4J: Defaulting to no-operation (NOP) logger implementation",
+    "SLF4J: See http://www.slf4j.org/codes.html#StaticLoggerBinder for further details.",
+    "GEDCOM 5.5.1, LINEAGE-LINKED",
+    "PASS: no such note in the broken copy"
+  ],
+  "log_note": "Complete output of the check script. Messages of the package manager were left out. Temporary paths and the name of a container were replaced by words in angle brackets.",
+  "syntax_verified": true,
+  "semantic_verified": true,
+  "screenshot": null
+}

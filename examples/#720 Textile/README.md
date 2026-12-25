@@ -1,5 +1,27 @@
 # #720 Textile
 
+## Verification status
+
+Syntax and behavior: **verified** on December 24, 2026 with PHP-Textile 4.1.20.
+
+## Official run on December 24, 2026
+
+PHP-Textile continues the original program by Dean Allen, who created the format:
+
+```text
+$ php -r '…(new \Netcarver\Textile\Parser())->parse(…)' hello.textile
+<p>Hello, <strong>World</strong>!</p>
+```
+
+Every text is valid Textile, so no copy can be refused. A copy without the asterisks had no bold text. Complete record: [GitHub Actions job](https://github.com/amrierscuo/github-linguist-hello-world-corpus/actions/runs/51672094366/job/159726783156) and [commands, output and SHA-256](verification/native_20261224_official.json).
+
+## Reference run on October 8, 2026 (unofficial, not counted)
+
+python-textile 4.0.4, an independent Python version, gave the same HTML. [Evidence](verification/toolchain.json).
+
+<details>
+<summary>Earlier instructions and evidence</summary>
+
 Canonical entry and order from reference/languages.yml. The source and fixtures are original.
 
 ## Goal
@@ -29,6 +51,8 @@ The verification/toolchain.json log records SHA-256 of the sources, provenance a
 ## Primary sources
 
 - https://github.com/textile/python-textile
+
+</details>
 
 ## Extension coverage
 

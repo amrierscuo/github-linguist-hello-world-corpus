@@ -38,7 +38,9 @@ VSI OpenVMS V9.2-3, from the vendor's free Community License Package, ran the DI
 
 ## 2026-12-24
 
-No sample was run, so the counts did not change. Fourteen evidence images were taken out of the example pages, because the published rules of the programs' makers do not clearly allow them: two of World of Warcraft Addon Data and one each for Apex, Game Maker Language, Inno Setup, Kit, LTspice Symbol, Max, NSIS, RPGLE, SAS, ShaderLab, Unity3D Asset and Wolfram Language. The evidence files keep the results as text and the hash of each image. The ActionScript, Component Pascal and Talon images now show only the part with the output. The [Glyph notes](../docs/evidence/glyph-pointwise/README.md) describe the failed start in words, because Cadence's terms also ask for permission first.
+The counts did not change. Thirty-two verified samples ran again with the original program of their language or format, because the recorded check had used an independent one: Neo4j for Cypher, Marlin for G-code, MediaWiki for Wikitext, X.Org's own tools for its image, font and key files, and others. The [eighteenth pass](AUDIT_20261218_OFFICIAL_TOOLCHAINS.md#eighteenth-pass-original-programs-2026-12-24) lists them all, with the 15 entries that keep an independent program and the reason for each. The CODEOWNERS and Type Language samples were corrected, and the text in the CWeb sample is now in English.
+
+Fourteen evidence images were taken out of the example pages, because the published rules of the programs' makers do not clearly allow them: two of World of Warcraft Addon Data and one each for Apex, Game Maker Language, Inno Setup, Kit, LTspice Symbol, Max, NSIS, RPGLE, SAS, ShaderLab, Unity3D Asset and Wolfram Language. The evidence files keep the results as text and the hash of each image. The ActionScript, Component Pascal and Talon images now show only the part with the output. The [Glyph notes](../docs/evidence/glyph-pointwise/README.md) describe the failed start in words, because Cadence's terms also ask for permission first.
 
 ## Reference runs and earlier checkpoints
 

@@ -1,0 +1,63 @@
+{
+  "schema_version": 1,
+  "ordinal": 222,
+  "language": "G-code",
+  "timestamp_utc": "2026-12-24T22:11:33Z",
+  "platform": "GitHub-hosted runner ubuntu-24.04 (image 20261129.29.1), Ubuntu 24.04.5 LTS x86_64",
+  "scope": "Main sample, unchanged, with the official or reference program of its language or format.",
+  "toolchain": "Marlin 2.1.3 in its own simulator, MarlinSimUI 26.11.21",
+  "toolchain_detail": {
+    "source": "https://github.com/MarlinFirmware/Marlin",
+    "license": "GPL-3.0-or-later",
+    "limits": [
+      "This was a simulator, not a printer. Nothing moved and nothing was heated.",
+      "One line of Marlin's example configuration for the simulator was changed, to open a serial port over the local network.",
+      "The result is a picture of the display, checked by eye. No broken copy was tried."
+    ]
+  },
+  "ci": {
+    "workflow": ".github/workflows/capture-screenshots.yml",
+    "workflow_commit": "5bbe0ae885faad0faa65b1cef79f4e11db1cf15b",
+    "workflow_commit_note": "Commit of the temporary branch screenshots-capture, which was deleted after the runs. The script of this sample was published unchanged.",
+    "script": "tools/screenshots/222.sh",
+    "script_sha256": "9243f62d67be0b0a5d6c4b05843a2096b0cdb49ab44b4ef89aa71513cfe7a28d",
+    "run_url": "https://github.com/amrierscuo/github-linguist-hello-world-corpus/actions/runs/51675652913",
+    "job_url": "https://github.com/amrierscuo/github-linguist-hello-world-corpus/actions/runs/51675652913/job/159738507310"
+  },
+  "cases": [
+    {
+      "extension": ".gcode",
+      "folder": ".",
+      "files": [
+        "hello.gcode"
+      ],
+      "sha256": {
+        "hello.gcode": "51134fe4f9d24d0f56057a638e292166390ce19ab94a593809aed8e420d2be87"
+      },
+      "commands": [
+        "pio run -e simulator_linux_debug",
+        "MarlinSimulator --agent-port 8100 --no-audio",
+        "cat hello.gcode > /dev/tcp/127.0.0.1/8099"
+      ],
+      "exit_code": 0,
+      "output": null,
+      "control": null,
+      "expected": "The status screen shows Hello, World!.",
+      "result": "verified"
+    }
+  ],
+  "log": [
+    "Marlin 2.1.3, MarlinSimUI v26.11.21, PlatformIO PlatformIO Core, version 6.2.0",
+    "sample: 51134fe4f9d24d0f56057a638e292166390ce19ab94a593809aed8e420d2be87",
+    "Marlin archive: 6aebaabd705e3bdf6fc62b82b559c27ca639878fc59a911614024769af65fdf8",
+    "Configurations archive: 56f256a2bbabe3b971d2ea21675a1ab8dbb58c4543fbe0301c6fe1be263d1c17",
+    "config change: SERIAL_PORT_2 3 enabled",
+    "lcd.png PNG 128x64 128x64+0+0 8-bit sRGB 24708B 0.000u 0:00.000"
+  ],
+  "log_note": "Versions, hashes and settings printed by the capture script. Temporary paths and the name of a container were replaced by words in angle brackets.",
+  "syntax_verified": true,
+  "semantic_verified": true,
+  "screenshot": "native_20261224_official.png",
+  "screenshot_sha256": "ef4674776158e7a632f8615a769ab3b2bc6d6cfd94a7c92a097e323f3f9b8936",
+  "screenshot_note": "Complete status screen of Marlin Firmware 2.1.3 in MarlinSimUI 26.11.21, enlarged five times. Marlin Firmware, © MarlinFirmware and contributors, GNU GPL 3.0 or later. The image is under the same license and is excluded from the project's MIT License. MarlinSimUI is under the GNU GPL 2.0 or later. Source of Marlin 2.1.3: https://github.com/MarlinFirmware/Marlin/tree/2.1.3, source of MarlinSimUI 26.11.21: https://github.com/MarlinFirmware/MarlinSimUI/tree/v26.11.21."
+}

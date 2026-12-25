@@ -1,0 +1,62 @@
+{
+  "schema_version": 1,
+  "ordinal": 781,
+  "language": "X PixMap",
+  "timestamp_utc": "2026-12-24T21:45:57Z",
+  "platform": "GitHub-hosted runner ubuntu-24.04 (image 20261129.29.1), Ubuntu 24.04.5 LTS x86_64",
+  "scope": "Main sample, unchanged, with the official or reference program of its language or format.",
+  "toolchain": "cxpm and sxpm of libXpm 3.5.17 (Ubuntu package xpmutils)",
+  "toolchain_detail": {
+    "source": "https://gitlab.freedesktop.org/xorg/lib/libxpm",
+    "license": "MIT",
+    "limits": [
+      "The picture is enlarged eight times, without smoothing."
+    ]
+  },
+  "ci": {
+    "workflow": ".github/workflows/capture-screenshots.yml",
+    "workflow_commit": "b956b5620c6757180a6f5a17e319156f3e453fcf",
+    "workflow_commit_note": "Commit of the temporary branch screenshots-capture, which was deleted after the runs. The script of this sample was published unchanged.",
+    "script": "tools/official/781.sh",
+    "script_sha256": "780137b6118c4b91b2e4b04922cdc2ca2d86a1e888c16943a852fd2c3028e2cc",
+    "run_url": "https://github.com/amrierscuo/github-linguist-hello-world-corpus/actions/runs/51672094366",
+    "job_url": "https://github.com/amrierscuo/github-linguist-hello-world-corpus/actions/runs/51672094366/job/159726783156"
+  },
+  "cases": [
+    {
+      "extension": ".xpm",
+      "folder": ".",
+      "files": [
+        "hello.xpm"
+      ],
+      "sha256": {
+        "hello.xpm": "c008f5002162f22e104714fdf0d2a9c1e21249076b326aa4bca324c14fcc7585"
+      },
+      "commands": [
+        "cxpm hello.xpm",
+        "sxpm hello.xpm"
+      ],
+      "exit_code": 0,
+      "output": null,
+      "control": "A copy with a letter in place of the height was refused: Invalid XPM file.",
+      "expected": "cxpm accepts the file (exit 0) and sxpm draws Hello, World!.",
+      "result": "verified"
+    }
+  ],
+  "log": [
+    "xpmutils\t1:3.5.17-1ubuntu0.24.04.2",
+    "sample sha256: c008f5002162f22e104714fdf0d2a9c1e21249076b326aa4bca324c14fcc7585  hello.xpm",
+    "cxpm exit code 0",
+    "Xpm Error: Invalid XPM file.",
+    "Error found line 3 near character 6",
+    "PASS: broken copy refused, exit code 1",
+    "shot.png PNG 82x9 82x9+0+0 8-bit Grayscale Gray 2c 200B 0.000u 0:00.000",
+    "-rw-r--r-- 1 runner runner 275 Dec 24 21:45 <out>/781.png"
+  ],
+  "log_note": "Complete output of the check script. Messages of the package manager were left out. Temporary paths and the name of a container were replaced by words in angle brackets.",
+  "syntax_verified": true,
+  "semantic_verified": true,
+  "screenshot": "native_20261224_official.png",
+  "screenshot_sha256": "46afdc56e154918b94f7246f895b32f2056f8df99b65da4a7a31b35bf7b4fb3b",
+  "screenshot_note": "Complete image as sxpm of libXpm drew it, enlarged eight times without smoothing. It shows only this project's sample."
+}

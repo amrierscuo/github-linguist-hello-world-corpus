@@ -1,5 +1,31 @@
 # #616 Rich Text Format
 
+## Verification status
+
+Syntax and behavior: **verified** on December 24, 2026 with Microsoft Rich Edit 5.31.23.1231.
+
+## Official run on December 24, 2026
+
+Microsoft wrote the format, and its Rich Edit control reads it in Windows programs. A PowerShell script loaded the unchanged file and read the text back:
+
+```text
+> $box = New-Object System.Windows.Forms.RichTextBox; $box.LoadFile('hello.rtf'); $box.Text
+Hello, World!
+```
+
+A copy whose first group closes too early gave an empty text. Complete record: [GitHub Actions job](https://github.com/amrierscuo/github-linguist-hello-world-corpus/actions/runs/51672094366/job/159726783167) and [commands, output and SHA-256](verification/native_20261224_official.json).
+
+Limit:
+
+- Rich Edit accepts most damaged files, and it gave no error message for the broken copy.
+
+## Reference run on October 8, 2026 (unofficial, not counted)
+
+striprtf 0.0.33, an independent Python converter, read the same text. [Evidence](verification/native.json).
+
+<details>
+<summary>Earlier instructions and evidence</summary>
+
 Canonical entry `Rich Text Format`, type `markup`, language_id `51601661`.
 
 Decode an original Rich Text Format document into the greeting in plain text.
@@ -37,6 +63,8 @@ Dependencies and build outputs stay in the working directory.
 ## Primary sources
 
 - [https://learn.microsoft.com/en-us/previous-versions/office/developer/office2007/aa338117(v=office.12)](https://learn.microsoft.com/en-us/previous-versions/office/developer/office2007/aa338117(v=office.12))
+
+</details>
 
 ## Extension coverage
 

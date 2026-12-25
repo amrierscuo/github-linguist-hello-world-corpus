@@ -1,0 +1,61 @@
+{
+  "schema_version": 1,
+  "ordinal": 546,
+  "language": "Portugol",
+  "timestamp_utc": "2026-12-24T21:45:27Z",
+  "platform": "GitHub-hosted runner ubuntu-24.04 (image 20261129.29.1), Ubuntu 24.04.5 LTS x86_64",
+  "scope": "Main sample, unchanged, with the official or reference program of its language or format.",
+  "toolchain": "Portugol Studio 2.7.4 (portugol-console.jar) by LITE, UNIVALI, with its own Java 1.8.0_181",
+  "toolchain_detail": {
+    "source": "https://github.com/UNIVALI-LITE/Portugol-Studio/releases/tag/v2.7.4",
+    "license": "LGPL-3.0",
+    "limits": []
+  },
+  "ci": {
+    "workflow": ".github/workflows/capture-screenshots.yml",
+    "workflow_commit": "b956b5620c6757180a6f5a17e319156f3e453fcf",
+    "workflow_commit_note": "Commit of the temporary branch screenshots-capture, which was deleted after the runs. The script of this sample was published unchanged.",
+    "script": "tools/official/546.sh",
+    "script_sha256": "43b04d05ce9f567e159bf35257bad407d38c1abd2948792c547edaaae6313edc",
+    "run_url": "https://github.com/amrierscuo/github-linguist-hello-world-corpus/actions/runs/51672094366",
+    "job_url": "https://github.com/amrierscuo/github-linguist-hello-world-corpus/actions/runs/51672094366/job/159726783156"
+  },
+  "cases": [
+    {
+      "extension": ".por",
+      "folder": ".",
+      "files": [
+        "hello.por"
+      ],
+      "sha256": {
+        "hello.por": "6c218aa16019352ea57de3d5d609438584ff6b1668662695248db89f13f2fd85"
+      },
+      "commands": [
+        "java -jar aplicacao/portugol-console.jar hello.por -no-wait"
+      ],
+      "exit_code": 0,
+      "output": [
+        "Hello, World!"
+      ],
+      "control": "A copy with a misspelled function was refused: the function escrevaa is not declared (line 6).",
+      "expected": "stdout Hello, World! and a newline.",
+      "result": "verified"
+    }
+  ],
+  "log": [
+    "download sha256: 989e2ea47116880748f0200434bd40f9ebb7b18a63311a76a782a39822a92296  p.zip",
+    "java version \"1.8.0_181\"",
+    "Java(TM) SE Runtime Environment (build 1.8.0_181-b13)",
+    "Java HotSpot(TM) 64-Bit Server VM (build 25.181-b13, mixed mode)",
+    "9271fe6f921bceb54080c9506503a83924ea6f16cd6705413df07ffe75287609  portugol-studio/aplicacao/portugol-console.jar",
+    "sample sha256: 6c218aa16019352ea57de3d5d609438584ff6b1668662695248db89f13f2fd85  hello.por",
+    "Hello, World!",
+    "PASS: the greeting is a line of its own",
+    "ERRO: A função \"escrevaa\" não foi declarada no programa. Linha: 6, Coluna: 8",
+    "PASS: broken copy refused"
+  ],
+  "log_note": "Complete output of the check script. Messages of the package manager were left out. Temporary paths and the name of a container were replaced by words in angle brackets.",
+  "syntax_verified": true,
+  "semantic_verified": true,
+  "screenshot": null
+}

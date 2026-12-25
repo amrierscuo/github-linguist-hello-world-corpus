@@ -1,5 +1,33 @@
 # #101 CWeb
 
+## Verification status
+
+Syntax and behavior: **verified** on December 24, 2026 with CTANGLE 4.8 and GCC 13.3.0.
+
+## Official run on December 24, 2026
+
+CWEB is by Donald E. Knuth and Silvio Levy. CTANGLE took the C program out of the unchanged file, GCC compiled it, and the program ran:
+
+```text
+$ ctangle hello.w
+$ gcc -std=c11 -Wall -Wextra hello.c -o hello
+$ ./hello
+Hello, World!
+```
+
+A copy without a closing quote was refused: String didn't end. Complete record: [GitHub Actions job](https://github.com/amrierscuo/github-linguist-hello-world-corpus/actions/runs/51675652913/job/159738506521) and [commands, output and SHA-256](verification/native_20261224_official.json).
+
+Limit:
+
+- The title and the sentence in the sample were Italian. They were translated into English on this day; the C code is the same.
+
+## Earlier run on October 8, 2026
+
+CTANGLE of MiKTeX and GCC 13.3.0 built and ran the version with the Italian text, with the same output. [Evidence](verification/verification.log).
+
+<details>
+<summary>Earlier instructions and evidence</summary>
+
 Extract a C program from the CWEB source, compile it and print Hello, World! followed by LF.
 
 Canonical type: `programming`; `language_id`: `657332628`.
@@ -24,6 +52,8 @@ Primary sources or original references of the project:
 
 - [CWEB — Knuth and Levy](https://www-cs-faculty.stanford.edu/~knuth/cweb.html)
 - [CWEB implementation](https://github.com/ascherer/cweb)
+
+</details>
 
 ## Extension coverage
 

@@ -1,5 +1,27 @@
 # #510 Org
 
+## Verification status
+
+Syntax and behavior: **verified** on December 24, 2026 with Org 9.6.15 in GNU Emacs 29.3.
+
+## Official run on December 24, 2026
+
+Org is a part of GNU Emacs, and its own parser read the unchanged file:
+
+```text
+$ emacs --batch -l org hello.org --eval …   (complete line in the check script)
+headline of level 1: Hello, World!
+```
+
+Every text is valid Org, so no copy can be refused. A copy without the star had no headline. Complete record: [GitHub Actions job](https://github.com/amrierscuo/github-linguist-hello-world-corpus/actions/runs/51672094366/job/159726783156) and [commands, output and SHA-256](verification/native_20261224_official.json).
+
+## Reference run on October 8, 2026 (unofficial, not counted)
+
+orgparse 0.5.20260926, an independent Python parser, read the same headline. [Evidence](verification/result.json).
+
+<details>
+<summary>Earlier instructions and evidence</summary>
+
 Parse an Org document and retrieve the title of the first node.
 
 Canonical type `prose`, language_id `267`.
@@ -34,6 +56,8 @@ Install the dependencies in a separate directory:
 ```sh
 python -m pip install orgparse==0.5.20260926
 ```
+
+</details>
 
 ## Extension coverage
 

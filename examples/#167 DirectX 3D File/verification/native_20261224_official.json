@@ -1,0 +1,67 @@
+{
+  "schema_version": 1,
+  "ordinal": 167,
+  "language": "DirectX 3D File",
+  "timestamp_utc": "2026-12-24T21:43:07Z",
+  "platform": "GitHub-hosted runner windows-2025 (image 20261213.340.1), Windows Server 2025 x64",
+  "scope": "Main sample, unchanged, with the official or reference program of its language or format.",
+  "toolchain": "Microsoft D3DX9 9.29.952.3111, from Microsoft's NuGet package Microsoft.DXSDK.D3DX 9.29.952.8",
+  "toolchain_detail": {
+    "source": "https://www.nuget.org/packages/Microsoft.DXSDK.D3DX/9.29.952.8",
+    "license": "Microsoft DirectX SDK license",
+    "limits": [
+      "The format holds shapes and prints no text: the greeting is the name of the frame.",
+      "The model was loaded, not drawn."
+    ]
+  },
+  "ci": {
+    "workflow": ".github/workflows/capture-screenshots.yml",
+    "workflow_commit": "b956b5620c6757180a6f5a17e319156f3e453fcf",
+    "workflow_commit_note": "Commit of the temporary branch screenshots-capture, which was deleted after the runs. The script of this sample was published unchanged.",
+    "script": "tools/official/windows.ps1",
+    "script_sha256": "4bff73004e1c1d894165ad78f75a9dff1f89fb57d37731892bf8c57d1dd7e220",
+    "run_url": "https://github.com/amrierscuo/github-linguist-hello-world-corpus/actions/runs/51672094366",
+    "job_url": "https://github.com/amrierscuo/github-linguist-hello-world-corpus/actions/runs/51672094366/job/159726783167"
+  },
+  "cases": [
+    {
+      "extension": ".x",
+      "folder": ".",
+      "files": [
+        "hello.x"
+      ],
+      "sha256": {
+        "hello.x": "72bc42dc17806998a97e1cf634cd65a7aba99089dd6db586cf4a84036feb8fc1"
+      },
+      "commands": [
+        "xinfo hello.x"
+      ],
+      "exit_code": 0,
+      "output": [
+        "frame HelloWorld",
+        "  mesh GreetingTriangle: 3 vertices, 1 faces"
+      ],
+      "control": "A copy without the opening brace of the mesh was refused with error 0x88760390.",
+      "expected": "D3DX9 loads the frame HelloWorld with one mesh of 3 vertices and one face; exit 0.",
+      "result": "verified"
+    }
+  ],
+  "log": [
+    "sample sha256: 72bc42dc17806998a97e1cf634cd65a7aba99089dd6db586cf4a84036feb8fc1  hello.x",
+    "package sha256: ead0906ae8a26c18a7525da7490127a2110f7c58f18293738283e30e97c6ea4b",
+    "D3DX9D.dll 9.29.952.3111 (Microsoft Corporation)",
+    "xinfo.cpp",
+    "exit code 0",
+    "frame HelloWorld",
+    "  mesh GreetingTriangle: 3 vertices, 1 faces",
+    "exit code 0",
+    "PASS: Microsoft D3DX9 loaded the frame HelloWorld and its triangle",
+    "D3DXLoadMeshHierarchyFromX refused the file: 0x88760390",
+    "exit code 1",
+    "PASS: broken copy refused"
+  ],
+  "log_note": "Complete output of the check script. Temporary paths and the name of a container were replaced by words in angle brackets.",
+  "syntax_verified": true,
+  "semantic_verified": true,
+  "screenshot": null
+}

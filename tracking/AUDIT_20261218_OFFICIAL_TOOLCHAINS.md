@@ -2,7 +2,7 @@
 
 Since 2026-12-17 the corpus counts only a language's official or reference toolchain as verification. That rule had been applied only to Jai, Stata and Clarion. This audit read the recorded toolchain and evidence log of every verified main sample and applied the rule to all of them.
 
-Main samples after the audit: **776 / 836** with verified syntax (was 831) and **773 / 836** with verified behavior (was 830). After the [second pass](#second-pass-later-on-2026-12-18): **788 / 836** and **778 / 836**. After the [third pass](#third-pass-github-actions-later-on-2026-12-18): **793 / 836** and **786 / 836**. After the [fourth pass](#fourth-pass-free-online-services-2026-12-19): **798 / 836** and **791 / 836**. After the [fifth pass](#fifth-pass-air-and-soong-on-github-hosted-runners-2026-12-20): **798 / 836** and **793 / 836**. After the [sixth pass](#sixth-pass-tools-that-need-no-account-2026-12-20): **800 / 836** and **797 / 836**. After the [seventh pass](#seventh-pass-cadsoft-eagle-2026-12-21): **800 / 836** and **798 / 836**. After the [eighth pass](#eighth-pass-salesforce-2026-12-21): **801 / 836** and **799 / 836**. After the [ninth pass](#ninth-pass-gamemaker-2026-12-21): **802 / 836** and **800 / 836**. After the [tenth pass](#tenth-pass-unity-2026-12-21): **804 / 836** and **802 / 836**. After the [eleventh pass](#eleventh-pass-a-contributors-clarion-run-2026-12-22): **805 / 836** and **803 / 836**. After the [twelfth pass](#twelfth-pass-world-of-warcraft-2026-12-22): **806 / 836** and **804 / 836**. After the [thirteenth pass](#thirteenth-pass-ibm-i-2026-12-22): **807 / 836** and **805 / 836**. After the [fourteenth pass](#fourteenth-pass-linden-lab-slua-2026-12-22): **808 / 836** and **806 / 836**. After the [fifteenth pass](#fifteenth-pass-vendor-parsers-2026-12-22): **810 / 836** and **806 / 836**. After the [sixteenth pass](#sixteenth-pass-bohemia-interactives-engine-source-2026-12-22): **811 / 836** and **807 / 836**. After the [seventeenth pass](#seventeenth-pass-vsi-openvms-2026-12-23): **813 / 836** and **809 / 836**.
+Main samples after the audit: **776 / 836** with verified syntax (was 831) and **773 / 836** with verified behavior (was 830). After the [second pass](#second-pass-later-on-2026-12-18): **788 / 836** and **778 / 836**. After the [third pass](#third-pass-github-actions-later-on-2026-12-18): **793 / 836** and **786 / 836**. After the [fourth pass](#fourth-pass-free-online-services-2026-12-19): **798 / 836** and **791 / 836**. After the [fifth pass](#fifth-pass-air-and-soong-on-github-hosted-runners-2026-12-20): **798 / 836** and **793 / 836**. After the [sixth pass](#sixth-pass-tools-that-need-no-account-2026-12-20): **800 / 836** and **797 / 836**. After the [seventh pass](#seventh-pass-cadsoft-eagle-2026-12-21): **800 / 836** and **798 / 836**. After the [eighth pass](#eighth-pass-salesforce-2026-12-21): **801 / 836** and **799 / 836**. After the [ninth pass](#ninth-pass-gamemaker-2026-12-21): **802 / 836** and **800 / 836**. After the [tenth pass](#tenth-pass-unity-2026-12-21): **804 / 836** and **802 / 836**. After the [eleventh pass](#eleventh-pass-a-contributors-clarion-run-2026-12-22): **805 / 836** and **803 / 836**. After the [twelfth pass](#twelfth-pass-world-of-warcraft-2026-12-22): **806 / 836** and **804 / 836**. After the [thirteenth pass](#thirteenth-pass-ibm-i-2026-12-22): **807 / 836** and **805 / 836**. After the [fourteenth pass](#fourteenth-pass-linden-lab-slua-2026-12-22): **808 / 836** and **806 / 836**. After the [fifteenth pass](#fifteenth-pass-vendor-parsers-2026-12-22): **810 / 836** and **806 / 836**. After the [sixteenth pass](#sixteenth-pass-bohemia-interactives-engine-source-2026-12-22): **811 / 836** and **807 / 836**. After the [seventeenth pass](#seventeenth-pass-vsi-openvms-2026-12-23): **813 / 836** and **809 / 836**. The [eighteenth pass](#eighteenth-pass-original-programs-2026-12-24) did not change the counts.
 
 ## How to tell what ran a sample
 
@@ -350,3 +350,75 @@ Main samples after the seventeenth pass: **813 / 836** with verified syntax and 
 - **Transfer:** the samples were typed on the console and stored as stream_LF files. The SHA-256 computed on OpenVMS matches the published files.
 - **Limit:** DCL continues after an error warning, so the final status of a broken copy can still be a success value. The recorded output shows the warnings.
 - **Virtual machine:** QEMU's WHPX accelerator needed `hyperv=off`. With software emulation OpenVMS stopped during startup, and mounting an emulated CD crashed it, so no CD was used.
+
+## Eighteenth pass: original programs, 2026-12-24
+
+A new reading of the recorded toolchains found 47 verified entries whose program was established but independent: it was not made by the author of the language or format. The first audit had not said so. Two of them were even called official or original by mistake: Portugol Studio JS for Portugol and fabianishere/brainfuck for Brainfuck.
+
+This pass ran 32 of the 47 again, unchanged, with the original program: the one made by the author or owner of the language or format, its reference implementation, or the software the format belongs to. All 32 gave the expected result. CWeb also ran again, because the text in its sample was translated into English.
+
+Main samples after the eighteenth pass: **813 / 836** with verified syntax and **809 / 836** with verified behavior, as before.
+
+The checks ran on GitHub-hosted runners: [Linux](https://github.com/amrierscuo/github-linguist-hello-world-corpus/actions/runs/51672094366/job/159726783156), [macOS](https://github.com/amrierscuo/github-linguist-hello-world-corpus/actions/runs/51672094366/job/159726783158) and [Windows](https://github.com/amrierscuo/github-linguist-hello-world-corpus/actions/runs/51672094366/job/159726783167). The [script of each sample](../tools/official/) is published as it ran.
+
+| Entry | Original program | Result | Earlier program |
+| --- | --- | --- | --- |
+| #077 [Brainfuck](../examples/%23077%20Brainfuck/README.md) | Urban Müller's interpreter bfi | Printed Hello, World! | fabianishere/brainfuck 2.7.3 |
+| #094 [CODEOWNERS](../examples/%23094%20CODEOWNERS/README.md) | GitHub's own check of CODEOWNERS files | No errors; a copy without the @ sign had one | codeowners 0.9.0 |
+| #101 [CWeb](../examples/%23101%20CWeb/README.md) | CTANGLE 4.8 and GCC 13.3.0 | Compiled; printed Hello, World! | CTANGLE of MiKTeX with GCC 13.3.0 |
+| #149 [Cypher](../examples/%23149%20Cypher/README.md) | Neo4j Community Edition 5.26.35 | One row, greeting = Hello, World! | Kuzu 0.11.3 |
+| #167 [DirectX 3D File](../examples/%23167%20DirectX%203D%20File/README.md) | Microsoft D3DX9 9.29.952.3111 | Frame HelloWorld with one triangle loaded | Assimp 5.3 |
+| #189 [Eiffel](../examples/%23189%20Eiffel/README.md) | ISE EiffelStudio 26.09 | Compiled; printed Hello, World! | Gobo Eiffel 26.10 |
+| #200 [FIGlet Font](../examples/%23200%20FIGlet%20Font/README.md) | FIGlet 2.2.5 | Drew Hello, World! with the font | pyfiglet 1.0.4 |
+| #222 [G-code](../examples/%23222%20G-code/README.md) | Marlin 2.1.3 in its simulator | The simulated display showed Hello, World! | Klipper 0.13.0 |
+| #230 [GEDCOM](../examples/%23230%20GEDCOM/README.md) | FamilySearch gedcom5-java 1.14.0 | Note N1 = Hello, World! | python-gedcom 1.1.0 |
+| #254 [Glyph Bitmap Distribution Format](../examples/%23254%20Glyph%20Bitmap%20Distribution%20Format/README.md) | X.Org bdftopcf 1.1 and X server 21.1.12 | Font compiled; xmessage drew Hello, World! with it | FreeType through freetype-py 2.5.1 |
+| #276 [HCL](../examples/%23276%20HCL/README.md) | HashiCorp hcldec 2.26.0 | message = Hello, World! | python-hcl2 7.3.1 |
+| #297 [Hosts File](../examples/%23297%20Hosts%20File/README.md) | GNU C Library 2.39 | hello-world.example.invalid resolves to 192.0.2.1 | python-hosts 1.1.3 |
+| #326 [JSON5](../examples/%23326%20JSON5/README.md) | json5 2.2.3 | greeting = Hello, World! | json5 for Python 0.16.0 |
+| #418 [Markdown](../examples/%23418%20Markdown/README.md) | Markdown.pl 1.0.1 and cmark 0.30.2 | <h1>Hello, World!</h1> from both | markdown-it-py 4.2.0 |
+| #452 [Mustache](../examples/%23452%20Mustache/README.md) | mustache 1.1.2 (Ruby gem) | Rendered Hello, World! | Pystache 0.6.8 |
+| #507 [OpenStep Property List](../examples/%23507%20OpenStep%20Property%20List/README.md) | plutil of macOS 15.8.3 | greeting = Hello, World! | openstep-parser 2.0.3 |
+| #508 [OpenType Feature File](../examples/%23508%20OpenType%20Feature%20File/README.md) | Adobe AFDKO 5.0.1 | Full name of the compiled font = Hello, World! | fontTools feaLib 4.66.1 |
+| #510 [Org](../examples/%23510%20Org/README.md) | Org 9.6.15 in GNU Emacs 29.3 | Headline Hello, World! | orgparse 0.5 |
+| #546 [Portugol](../examples/%23546%20Portugol/README.md) | Portugol Studio 2.7.4 | Printed Hello, World! | Portugol Studio JS |
+| #616 [Rich Text Format](../examples/%23616%20Rich%20Text%20Format/README.md) | Microsoft Rich Edit 5.31.23.1231 | Text Hello, World! in Arial | striprtf 0.0.33 |
+| #720 [Textile](../examples/%23720%20Textile/README.md) | PHP-Textile 4.1.20 | <p>Hello, <strong>World</strong>!</p> | python-textile 4.0.4 |
+| #729 [Type Language](../examples/%23729%20Type%20Language/README.md) | tl-parser of TDLib | Compiled; constructor corpus.greeting#31a801fc | Telethon 1.42.0 |
+| #738 [Untyped Plutus Core](../examples/%23738%20Untyped%20Plutus%20Core/README.md) | uplc 1.73.0.0 | (con string "Hello, World!") | Aiken 1.1.24 |
+| #768 [WebVTT](../examples/%23768%20WebVTT/README.md) | W3C webvtt.js | Cue greeting, 0 to 2 s: Hello, World! | webvtt-py 0.5.1 |
+| #771 [Wikitext](../examples/%23771%20Wikitext/README.md) | MediaWiki 1.47.1 | Heading Greeting, paragraph Hello, World! | mwparserfromhell 0.7.2 |
+| #772 [Win32 Message File](../examples/%23772%20Win32%20Message%20File/README.md) | Microsoft mc.exe 10.0.26100.0 | FormatMessageW returned Hello, World! | GNU windmc 2.41.90 |
+| #779 [X BitMap](../examples/%23779%20X%20BitMap/README.md) | X.Org bmtoa | 104 pixels that spell Hello, World! | Pillow 12.0.0 |
+| #781 [X PixMap](../examples/%23781%20X%20PixMap/README.md) | libXpm 3.5.17 | Accepted by cxpm; sxpm drew Hello, World! | Pillow 12.3.0 |
+| #784 [XCompose](../examples/%23784%20XCompose/README.md) | libX11 1.8.7 | Compose, h, w gave Hello, World! | libxkbcommon 1.6.0 |
+| #786 [XML Property List](../examples/%23786%20XML%20Property%20List/README.md) | plutil of macOS 15.8.3 | greeting = Hello, World! | plistlib of Python |
+| #811 [crontab](../examples/%23811%20crontab/README.md) | Vixie cron 3.0pl1 | cron ran the job at 09:00; its mail contained Hello, World! | python-crontab 3.4.0 |
+| #815 [edn](../examples/%23815%20edn/README.md) | Clojure 1.12.0 | :greeting = Hello, World! | edn-format 0.8.0 |
+| #828 [pkg-config](../examples/%23828%20pkg-config/README.md) | pkg-config 0.29.2 | greeting = Hello, World! | pkgconf 1.8.1 |
+
+- **Changed samples:** GitHub refused the [CODEOWNERS](../examples/%23094%20CODEOWNERS/README.md) sample, because it named an invented e-mail address. It now names a real account. Telegram's compiler refused the [Type Language](../examples/%23729%20Type%20Language/README.md) sample, because it did not declare its string type. It now does.
+- **Broken copies:** most programs refused a broken copy. For Brainfuck, Markdown, Org, Textile and Wikitext every text is valid, so a changed copy had to give another result. The GEDCOM library and the Rich Edit control accept damaged files without a message; both did not find the greeting in the broken copy. No broken copy was tried in the G-code simulator.
+- **pkg-config:** the program recorded before calls itself pkg-config 1.8.1, but it is pkgconf, a replacement.
+
+### Entries that keep an independent program (15)
+
+**Rule, now written down:** an established independent program counts as the reference when it follows the published description of the language or format. The original program is preferred where it can reasonably be used. The table gives the reason for each entry.
+
+| Entry | Program that ran the sample | About the original program |
+| --- | --- | --- |
+| #049 [B](../examples/%23049%20B/README.md) | BCause, a present-day B compiler | Bell Labs' own compilers ran on computers of around 1970. |
+| #050 [B (Formal Method)](../examples/%23050%20B%20%28Formal%20Method%29/README.md) | ProB 1.16.1 | Atelier B, the industrial tool of the method, proves machines and translates them into code. The greeting appears only when the machine runs, and that is what ProB does. |
+| #145 [Cue Sheet](../examples/%23145%20Cue%20Sheet/README.md) | cuetools 1.4.1 | The format comes from CDRWIN, a shareware program of the 1990s for writing discs on Windows. |
+| #243 [Gerber Image](../examples/%23243%20Gerber%20Image/README.md) | PyGerber 2.4.3 | Ucamco's reference viewer is an online service, and the file would have to be uploaded to it. |
+| #269 [Graph Modeling Language](../examples/%23269%20Graph%20Modeling%20Language/README.md) | NetworkX 3.5 | The format comes from Graphlet, a program of the University of Passau that is no longer available. |
+| #386 [Linear Programming](../examples/%23386%20Linear%20Programming/README.md) | GLPK 5.0 | The format comes from CPLEX, a commercial product now owned by IBM. |
+| #492 [Objective-C](../examples/%23492%20Objective-C/README.md) | GCC 13.3.0 | The sample uses the class Object of GCC's own runtime. Apple's runtime no longer offers it, so Apple's compiler would need another sample. |
+| #493 [Objective-C++](../examples/%23493%20Objective-C%2B%2B/README.md) | GCC 13.3.0 | The same as #492. |
+| #533 [Pic](../examples/%23533%20Pic/README.md) | GNU pic 1.23.0 | Brian Kernighan's pic comes with Unix and Plan 9. It was not tried. GNU pic is the version in use on today's Linux systems. |
+| #548 [PostScript](../examples/%23548%20PostScript/README.md) | Ghostscript 10.02.1 | Adobe's interpreters run inside printers and paid programs. |
+| #578 [QuakeC](../examples/%23578%20QuakeC/README.md) | GMQCC 0.3.6 | The sample prints before a player is connected, so in the original game nobody would see the greeting. It needs a changed sample first. |
+| #595 [RUNOFF](../examples/%23595%20RUNOFF/README.md) | rnotroff and groff | DIGITAL Standard Runoff is a part of OpenVMS. It was not tried in the OpenVMS run of 2026-12-23. |
+| #686 [SubRip Text](../examples/%23686%20SubRip%20Text/README.md) | PySRT 1.1.2 | The format comes from SubRip, a Windows program that takes subtitles out of videos. Video players read the files. |
+| #746 [Valve Data Format](../examples/%23746%20Valve%20Data%20Format/README.md) | vdf 3.4 for Python | Valve reads this format in Steam and in its games, which need an account. |
+| #802 [ZAP](../examples/%23802%20ZAP/README.md) | ZAPF 1.9 | Infocom's own assembler, ZAP, was an internal tool for the company's DEC computers. ZAPF is the one in use today, from the same project as the compiler used for #803 ZIL. |

@@ -1,5 +1,31 @@
 # #200 FIGlet Font
 
+## Verification status
+
+Syntax and behavior: **verified** on December 24, 2026 with FIGlet 2.2.5.
+
+## Official run on December 24, 2026
+
+FIGlet is the program the font format was made for. It drew the greeting with the unchanged font:
+
+```text
+$ figlet -w 200 -d . -f greeting 'Hello, World!'
+Hello, World!
+```
+
+A copy with another signature on its first line was refused: Not a FIGlet 2 font file. Complete record: [GitHub Actions job](https://github.com/amrierscuo/github-linguist-hello-world-corpus/actions/runs/51672094366/job/159726783156) and [commands, output and SHA-256](verification/native_20261224_official.json).
+
+Limit:
+
+- Spaces at the end of the line were left out of the comparison.
+
+## Reference run on October 8, 2026 (unofficial, not counted)
+
+pyfiglet 1.0.4, an independent Python version, drew the same line. [Evidence](verification/verification.log).
+
+<details>
+<summary>Earlier instructions and evidence</summary>
+
 Parse an original one-line FIGlet font and render Hello, World! while keeping the individual glyphs.
 
 Canonical type `data`, language_id `686129783`.
@@ -28,6 +54,8 @@ Install the dependencies in a separate directory:
 ```sh
 python -m pip install pyfiglet==1.0.4
 ```
+
+</details>
 
 ## Extension coverage
 

@@ -1,0 +1,68 @@
+{
+  "schema_version": 1,
+  "ordinal": 94,
+  "language": "CODEOWNERS",
+  "timestamp_utc": "2026-12-24T22:08:45Z",
+  "platform": "GitHub-hosted runner ubuntu-24.04 (image 20261129.29.1), Ubuntu 24.04.5 LTS x86_64",
+  "scope": "Main sample, unchanged, with the official or reference program of its language or format.",
+  "toolchain": "GitHub's own check of CODEOWNERS files (REST API, repository CODEOWNERS errors)",
+  "toolchain_detail": {
+    "source": "https://docs.github.com/en/rest/repos/repos#list-codeowners-errors",
+    "license": "service of GitHub",
+    "limits": [
+      "The sample was changed on this day. It named an invented e-mail address before, and GitHub reports that as an invalid owner. It now names the account that owns this repository.",
+      "The answer of GitHub is about the whole file and does not say which path belongs to whom. The independent parser codeowners 0.9.0 checked that part: /hello.txt belongs to @amrierscuo, and other.txt to nobody.",
+      "The corpus has no .github/CODEOWNERS of its own, so nobody is asked for a review."
+    ]
+  },
+  "ci": {
+    "workflow": ".github/workflows/capture-screenshots.yml",
+    "workflow_commit": "5bbe0ae885faad0faa65b1cef79f4e11db1cf15b",
+    "workflow_commit_note": "Commit of the temporary branch screenshots-capture, which was deleted after the runs. The script of this sample was published unchanged.",
+    "script": ".github/workflows/capture-screenshots.yml, job official-github",
+    "run_url": "https://github.com/amrierscuo/github-linguist-hello-world-corpus/actions/runs/51675652913",
+    "job_url": "https://github.com/amrierscuo/github-linguist-hello-world-corpus/actions/runs/51675652913/job/159738506802"
+  },
+  "cases": [
+    {
+      "extension": null,
+      "folder": ".",
+      "files": [
+        "CODEOWNERS",
+        "hello.txt"
+      ],
+      "sha256": {
+        "CODEOWNERS": "dea630f72e0775d591b7902c739340d1caff09b36d5b8d65cad09e64b40ff1e1",
+        "hello.txt": "c98c24b677eff44860afea6f493bbaec5bb1c4cbb209c6fc2bbb47f66ff2ad31"
+      },
+      "commands": [
+        "gh api \"repos/<owner>/<repository>/codeowners/errors?ref=<commit>\""
+      ],
+      "exit_code": 0,
+      "output": [
+        "errors: 0"
+      ],
+      "control": "In a copy without the @ sign GitHub reported one error: Invalid owner on line 2.",
+      "expected": "GitHub reports no errors; /hello.txt belongs to @amrierscuo and other.txt to nobody.",
+      "result": "verified"
+    }
+  ],
+  "log": [
+    "dea630f72e0775d591b7902c739340d1caff09b36d5b8d65cad09e64b40ff1e1  .github/CODEOWNERS",
+    "--- unchanged sample",
+    "errors: 0",
+    "--- broken copy",
+    "/hello.txt amrierscuo",
+    "errors: 1",
+    "line 2: Invalid owner: Invalid owner on line 2:",
+    "",
+    "  /hello.txt amrierscuo",
+    "             ^",
+    "--- independent parser, for the path",
+    "codeowners 0.9.0: local path match PASS: [('USERNAME', '@amrierscuo')]"
+  ],
+  "log_note": "Complete output of the check script. Temporary paths and the name of a container were replaced by words in angle brackets.",
+  "syntax_verified": true,
+  "semantic_verified": true,
+  "screenshot": null
+}

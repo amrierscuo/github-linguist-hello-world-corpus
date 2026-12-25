@@ -1,0 +1,72 @@
+{
+  "schema_version": 1,
+  "ordinal": 101,
+  "language": "CWeb",
+  "timestamp_utc": "2026-12-24T22:09:54Z",
+  "platform": "GitHub-hosted runner ubuntu-24.04 (image 20261129.29.1), Ubuntu 24.04.5 LTS x86_64",
+  "scope": "Main sample, unchanged, with the official or reference program of its language or format.",
+  "toolchain": "CTANGLE and CWEAVE 4.8 of TeX Live 2023 (Debian package texlive-binaries), with GCC 13.3.0",
+  "toolchain_detail": {
+    "source": "https://www-cs-faculty.stanford.edu/~knuth/cweb.html",
+    "license": "free license of CWEB",
+    "limits": [
+      "The title and the sentence in the sample were Italian. They were translated into English on this day; the C code is the same."
+    ]
+  },
+  "ci": {
+    "workflow": ".github/workflows/capture-screenshots.yml",
+    "workflow_commit": "5bbe0ae885faad0faa65b1cef79f4e11db1cf15b",
+    "workflow_commit_note": "Commit of the temporary branch screenshots-capture, which was deleted after the runs. The script of this sample was published unchanged.",
+    "script": "tools/official/101.sh",
+    "script_sha256": "b502d59015409b7962bcd717dd625165b6b2e6c033caf175a5ca4e11daec460c",
+    "run_url": "https://github.com/amrierscuo/github-linguist-hello-world-corpus/actions/runs/51675652913",
+    "job_url": "https://github.com/amrierscuo/github-linguist-hello-world-corpus/actions/runs/51675652913/job/159738506521"
+  },
+  "cases": [
+    {
+      "extension": ".w",
+      "folder": ".",
+      "files": [
+        "hello.w"
+      ],
+      "sha256": {
+        "hello.w": "08492451af9812c7cf931adb717099d6d2dcd3e3fe622d1052b4f6719e433f33"
+      },
+      "commands": [
+        "ctangle hello.w",
+        "gcc -std=c11 -Wall -Wextra hello.c -o hello",
+        "./hello"
+      ],
+      "exit_code": 0,
+      "output": [
+        "Hello, World!"
+      ],
+      "control": "A copy without a closing quote was refused: String didn't end.",
+      "expected": "stdout Hello, World! and a newline; exit 0. CWEAVE and pdfTeX set the same file as a document.",
+      "result": "verified"
+    }
+  ],
+  "log": [
+    "texlive-binaries\t2023.20230311.66589-9build3",
+    "CTANGLE 4.8 (TeX Live 2023/Debian)",
+    "gcc (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0",
+    "sample sha256: 08492451af9812c7cf931adb717099d6d2dcd3e3fe622d1052b4f6719e433f33  hello.w",
+    "----",
+    "Hello, World!",
+    "----",
+    "PASS: exactly the expected output",
+    "typesetting the same file:",
+    "Output written on hello.pdf (2 pages, 80968 bytes).",
+    "Transcript written on hello.log.",
+    "the control has no closing quote:",
+    "",
+    "! String didn't end. (l. 8)",
+    "    puts(\"Hello, World!);",
+    "                          (Pardon me, but I think I spotted something wrong.)",
+    "PASS: broken copy refused, exit code 10"
+  ],
+  "log_note": "Complete output of the check script. Messages of the package manager were left out. Temporary paths and the name of a container were replaced by words in angle brackets.",
+  "syntax_verified": true,
+  "semantic_verified": true,
+  "screenshot": null
+}

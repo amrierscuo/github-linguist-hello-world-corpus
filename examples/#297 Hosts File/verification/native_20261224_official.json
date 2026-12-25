@@ -1,0 +1,58 @@
+{
+  "schema_version": 1,
+  "ordinal": 297,
+  "language": "Hosts File",
+  "timestamp_utc": "2026-12-24T21:45:07Z",
+  "platform": "GitHub-hosted runner ubuntu-24.04 (image 20261129.29.1), Ubuntu 24.04.5 LTS x86_64",
+  "scope": "Main sample, unchanged, with the official or reference program of its language or format.",
+  "toolchain": "getent of the GNU C Library 2.39 (Ubuntu 2.39-0ubuntu8.12)",
+  "toolchain_detail": {
+    "source": "https://www.gnu.org/software/libc/",
+    "license": "LGPL-2.1-or-later",
+    "limits": [
+      "A host name cannot hold a space or an exclamation mark, so the greeting is the name hello-world."
+    ]
+  },
+  "ci": {
+    "workflow": ".github/workflows/capture-screenshots.yml",
+    "workflow_commit": "b956b5620c6757180a6f5a17e319156f3e453fcf",
+    "workflow_commit_note": "Commit of the temporary branch screenshots-capture, which was deleted after the runs. The script of this sample was published unchanged.",
+    "script": "tools/official/297.sh",
+    "script_sha256": "038072bc2143de5f0595877c311b33d793a8e21b91854c79582b966bc1ae9430",
+    "run_url": "https://github.com/amrierscuo/github-linguist-hello-world-corpus/actions/runs/51672094366",
+    "job_url": "https://github.com/amrierscuo/github-linguist-hello-world-corpus/actions/runs/51672094366/job/159726783156"
+  },
+  "cases": [
+    {
+      "extension": null,
+      "folder": ".",
+      "files": [
+        "hosts"
+      ],
+      "sha256": {
+        "hosts": "2e4d542454107e147eef6724e86b84959743944ccf1343dddf719abfb7911e2b"
+      },
+      "commands": [
+        "getent -s files hosts hello-world.example.invalid"
+      ],
+      "exit_code": 0,
+      "output": [
+        "192.0.2.1       hello-world.example.invalid"
+      ],
+      "control": "With an impossible address in a copy, the resolver found no entry and getent ended with 2.",
+      "expected": "192.0.2.1 for hello-world.example.invalid; exit 0.",
+      "result": "verified"
+    }
+  ],
+  "log": [
+    "getent (Ubuntu GLIBC 2.39-0ubuntu8.12) 2.39",
+    "sample sha256: 2e4d542454107e147eef6724e86b84959743944ccf1343dddf719abfb7911e2b  hosts",
+    "192.0.2.1       hello-world.example.invalid",
+    "PASS: exactly the expected output",
+    "PASS: broken copy refused, exit code 2"
+  ],
+  "log_note": "Complete output of the check script. Messages of the package manager were left out. Temporary paths and the name of a container were replaced by words in angle brackets.",
+  "syntax_verified": true,
+  "semantic_verified": true,
+  "screenshot": null
+}

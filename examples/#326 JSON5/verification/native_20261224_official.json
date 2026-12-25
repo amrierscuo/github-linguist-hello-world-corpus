@@ -1,0 +1,57 @@
+{
+  "schema_version": 1,
+  "ordinal": 326,
+  "language": "JSON5",
+  "timestamp_utc": "2026-12-24T21:45:08Z",
+  "platform": "GitHub-hosted runner ubuntu-24.04 (image 20261129.29.1), Ubuntu 24.04.5 LTS x86_64",
+  "scope": "Main sample, unchanged, with the official or reference program of its language or format.",
+  "toolchain": "json5 2.2.3, the reference implementation of the JSON5 project, on Node.js 22.23.5",
+  "toolchain_detail": {
+    "source": "https://github.com/json5/json5",
+    "license": "MIT",
+    "limits": []
+  },
+  "ci": {
+    "workflow": ".github/workflows/capture-screenshots.yml",
+    "workflow_commit": "b956b5620c6757180a6f5a17e319156f3e453fcf",
+    "workflow_commit_note": "Commit of the temporary branch screenshots-capture, which was deleted after the runs. The script of this sample was published unchanged.",
+    "script": "tools/official/326.sh",
+    "script_sha256": "a48b1411320983df4c8c552e4f553e0e7e0e7eb9d6b120ad2467daf80e6eddd8",
+    "run_url": "https://github.com/amrierscuo/github-linguist-hello-world-corpus/actions/runs/51672094366",
+    "job_url": "https://github.com/amrierscuo/github-linguist-hello-world-corpus/actions/runs/51672094366/job/159726783156"
+  },
+  "cases": [
+    {
+      "extension": ".json5",
+      "folder": ".",
+      "files": [
+        "hello.json5"
+      ],
+      "sha256": {
+        "hello.json5": "9a148c6dfa6d1d4e0a4bed1e5afd362b58aee7ccc291f5ad4ef802321bdc2f2a"
+      },
+      "commands": [
+        "json5 hello.json5"
+      ],
+      "exit_code": 0,
+      "output": [
+        "{\"greeting\":\"Hello, World!\"}"
+      ],
+      "control": "A copy without the colon was refused on line 3.",
+      "expected": "{\"greeting\":\"Hello, World!\"}; exit 0.",
+      "result": "verified"
+    }
+  ],
+  "log": [
+    "json5 2.2.3, Node.js v22.23.5",
+    "sample sha256: 9a148c6dfa6d1d4e0a4bed1e5afd362b58aee7ccc291f5ad4ef802321bdc2f2a  hello.json5",
+    "{\"greeting\":\"Hello, World!\"}",
+    "PASS: exactly the expected output",
+    "JSON5: invalid character '\\'' at 3:12",
+    "PASS: broken copy refused, exit code 1"
+  ],
+  "log_note": "Complete output of the check script. Messages of the package manager were left out. Temporary paths and the name of a container were replaced by words in angle brackets.",
+  "syntax_verified": true,
+  "semantic_verified": true,
+  "screenshot": null
+}
