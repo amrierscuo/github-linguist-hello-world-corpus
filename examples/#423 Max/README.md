@@ -2,7 +2,7 @@
 
 ## Verified on December 19, 2026 with Max 9.2.2
 
-The official Cycling '74 Max 9.2.2 opened the unchanged `hello.maxpat`. After one click on the message box, the Max Console showed `greeting` with `Hello, World!`. The variants were not part of this run. [Evidence](verification/native_20261219_max.json), [screenshot](verification/native_20261219_max.png) and [public run](https://github.com/amrierscuo/github-linguist-hello-world-corpus/actions/runs/50476698455).
+The official Cycling '74 Max 9.2.2 opened the unchanged `hello.maxpat`. After one click on the message box, the Max Console showed `greeting` with `Hello, World!`. The variants were not part of this run. [Evidence, with the text of the console](verification/native_20261219_max.json) and [public run](https://github.com/amrierscuo/github-linguist-hello-world-corpus/actions/runs/50476698455).
 
 ## Earlier run on November 19, 2026 (Pure Data with an adapter, unofficial, superseded)
 

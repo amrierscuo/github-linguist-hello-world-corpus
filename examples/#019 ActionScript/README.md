@@ -2,7 +2,7 @@
 
 ## Verified on December 20, 2026 with Adobe AIR 51.5.1
 
-The official Adobe AIR SDK 51.5.1.3 compiled the unchanged `HelloWorld.as` with no errors. Run in the AIR runtime, it showed `Hello World` on the stage. [Evidence](verification/native_20261220_adobe_air.json), [screenshot](verification/native_20261220_adobe_air.png) and [public run](https://github.com/amrierscuo/github-linguist-hello-world-corpus/actions/runs/50608828869).
+The official Adobe AIR SDK 51.5.1.3 compiled the unchanged `HelloWorld.as` with no errors. Run in the AIR runtime, it showed `Hello World` on the stage. [Evidence](verification/native_20261220_adobe_air.json), [screenshot of the stage](verification/native_20261220_adobe_air_stage.png) and [public run](https://github.com/amrierscuo/github-linguist-hello-world-corpus/actions/runs/50608828869).
 
 ## Earlier run on November 18, 2026 (Apache Flex for syntax; Ruffle for behavior, unofficial, superseded)
 

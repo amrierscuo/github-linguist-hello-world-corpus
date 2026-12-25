@@ -12,7 +12,7 @@
     "package_sha256": "c7d27f780ddb6cffb4730138cd1591e841f4b7edb155856901cdf5f214394fa1",
     "makensis_sha256": "f497e92deb9f179f7b8f7553fcb3bd04f511bb2949e5e4a2aee80a10f7b20431"
   },
-  "procedure": "makensis /V3 hello.nsi in a scratch copy of the sample (byte-identical); HelloInstaller.exe started without parameters; the message box owned by the installer process read through Win32 (class, title, control texts), captured to native_20261218_nsis_msgbox.png and closed with its OK button; the installer then quit by itself. NSIS reports exit code 2 for an installer that the script ends with Quit.",
+  "procedure": "makensis /V3 hello.nsi in a scratch copy of the sample (byte-identical); HelloInstaller.exe started without parameters; the message box owned by the installer process read through Win32 (class, title, control texts), captured and closed with its OK button; the installer then quit by itself. NSIS reports exit code 2 for an installer that the script ends with Quit.",
   "cases": [
     {
       "extension": ".nsi",
@@ -63,7 +63,11 @@
       "title": "Corpus Greeting Setup: Installing"
     }
   ],
-  "screenshot": "native_20261218_nsis_msgbox.png",
+  "screenshot": {
+    "published": false,
+    "sha256": "86c8b9730e15f504481f24efdc62f1c9d0b02714e3dce711e1a9f8f4bd1cd554",
+    "note": "Taken out on 2026-12-24. Microsoft allows screenshots of Windows only without third-party content, and the title bar shows the NSIS icon. The box, the text in it and its button are listed above."
+  },
   "cleanup": "The installer exited by itself; the scratch build folder was removed.",
   "path_normalization": "Scratch paths are shown as <work> and the account name as <user>; nothing else was changed."
 }

@@ -1086,7 +1086,7 @@
           "examples/#019 ActionScript/README.md",
           "examples/#019 ActionScript/verification/native_20261118_wave736_main.json",
           "examples/#019 ActionScript/verification/native_20261220_adobe_air.json",
-          "examples/#019 ActionScript/verification/native_20261220_adobe_air.png"
+          "examples/#019 ActionScript/verification/native_20261220_adobe_air_stage.png"
         ],
         "build_command": "mxmlc -strict=true +configname=air -output=HelloWorld.swf HelloWorld.as",
         "run_or_check_command": "Run the SWF with adl and an application descriptor whose content is HelloWorld.swf, then read the stage.",
@@ -1950,8 +1950,7 @@
           "examples/#034 Apex/variants/ext-trigger-2e74726967676572/hello.trigger",
           "examples/#034 Apex/variants/ext-trigger-2e74726967676572/README.md",
           "examples/#034 Apex/verification/native_20261118_wave736_main.json",
-          "examples/#034 Apex/verification/native_20261221_salesforce_anonymous.json",
-          "examples/#034 Apex/verification/native_20261221_salesforce_log.png"
+          "examples/#034 Apex/verification/native_20261221_salesforce_anonymous.json"
         ],
         "build_command": null,
         "run_or_check_command": "Developer Console > Debug > Open Execute Anonymous Window: run the source of hello.apex with Open Log",
@@ -7839,7 +7838,7 @@
           "examples/#135 Component Pascal/variants/ext-cps-2e637073/README.md",
           "examples/#135 Component Pascal/verification/native_20261118_wave736_main.json",
           "examples/#135 Component Pascal/verification/native_20261218_blackbox_172.json",
-          "examples/#135 Component Pascal/verification/native_20261218_blackbox_log.png"
+          "examples/#135 Component Pascal/verification/native_20261218_blackbox_log_text.png"
         ],
         "build_command": "BlackBox Dev > Compile on Hello.cp",
         "run_or_check_command": "BlackBox: open Hello.cp, Dev > Compile, then execute Hello.Say (Dev > Execute) and read the Log",
@@ -13555,8 +13554,7 @@
           "examples/#234 Game Maker Language/hello.gml",
           "examples/#234 Game Maker Language/verification/native_20261119_wave800_prior_attempt.json",
           "examples/#234 Game Maker Language/verification/native_20261119_wave800_main.json",
-          "examples/#234 Game Maker Language/verification/native_20261221_gamemaker_lts2026.json",
-          "examples/#234 Game Maker Language/verification/native_20261221_gamemaker_output.jpg"
+          "examples/#234 Game Maker Language/verification/native_20261221_gamemaker_lts2026.json"
         ],
         "build_command": null,
         "run_or_check_command": "GameMaker IDE: Run (F5), target Test | GMS2 VM, with hello.gml as the Create event of an object placed in the first room",
@@ -14699,7 +14697,7 @@
         "blockers": [
           "Cadence Fidelity Pointwise with PWI_Glyph 2 not run: the academic Cadence OnCloud subscription starts no application."
         ],
-        "notes": "Glyph is the Tcl interface of the Pointwise mesher, as documented by the vendor. package require PWI_Glyph 2 keeps a generic tclsh from being mistaken for the Glyph runtime. No server was contacted and no license was used.",
+        "notes": "Glyph is the Tcl interface of the Pointwise mesher, as documented by the vendor. package require PWI_Glyph 2 keeps a generic tclsh from being mistaken for the Glyph runtime.",
         "obstacle": "The academic Cadence subscription starts no application ([details](#help-wanted-routes-for-five-entries))"
       }
     },
@@ -18291,8 +18289,7 @@
           "examples/#314 Inno Setup/variants/isl-41200207/driver.iss",
           "examples/#314 Inno Setup/variants/isl-41200207/README.md",
           "examples/#314 Inno Setup/verification/native_20261119_wave800_main.json",
-          "examples/#314 Inno Setup/verification/native_20261218_inno_setup_674.json",
-          "examples/#314 Inno Setup/verification/native_20261218_inno_msgbox.png"
+          "examples/#314 Inno Setup/verification/native_20261218_inno_setup_674.json"
         ],
         "build_command": "ISCC /O<out> hello.iss",
         "run_or_check_command": "Run hello-world-setup.exe, read the message box shown by InitializeWizard, press OK and exit the wizard",
@@ -21274,8 +21271,7 @@
           "examples/#361 Kit/README.md",
           "examples/#361 Kit/hello.kit",
           "examples/#361 Kit/verification/native_20261118_wave736_main.json",
-          "examples/#361 Kit/verification/native_20261219_codekit.json",
-          "examples/#361 Kit/verification/native_20261219_codekit.png"
+          "examples/#361 Kit/verification/native_20261219_codekit.json"
         ],
         "build_command": null,
         "run_or_check_command": "Add the folder to CodeKit and run codekit-cli process hello.kit, then read build/hello.html.",
@@ -21806,8 +21802,7 @@
           "examples/#371 LTspice Symbol/README.md",
           "examples/#371 LTspice Symbol/hello.asy",
           "examples/#371 LTspice Symbol/verification/native_20261118_main.json",
-          "examples/#371 LTspice Symbol/verification/native_20261218_ltspice.json",
-          "examples/#371 LTspice Symbol/verification/native_20261218_ltspice_symbol.png"
+          "examples/#371 LTspice Symbol/verification/native_20261218_ltspice.json"
         ],
         "build_command": null,
         "run_or_check_command": "LTspice.exe -netlist fixture.asc (a schematic that places hello.asy), then open hello.asy in LTspice",
@@ -24833,8 +24828,7 @@
           "examples/#423 Max/variants/pat-b636baf1/hello.pat",
           "examples/#423 Max/variants/pat-b636baf1/README.md",
           "examples/#423 Max/verification/native_20261119_wave800_main.json",
-          "examples/#423 Max/verification/native_20261219_max.json",
-          "examples/#423 Max/verification/native_20261219_max.png"
+          "examples/#423 Max/verification/native_20261219_max.json"
         ],
         "build_command": null,
         "run_or_check_command": "Open hello.maxpat in Max, click the message box and read the Max Console.",
@@ -26924,8 +26918,7 @@
           "examples/#460 NSIS/variants/nsh-90f0ff9b/driver.nsi",
           "examples/#460 NSIS/variants/nsh-90f0ff9b/README.md",
           "examples/#460 NSIS/verification/native_20261119_wave800_main.json",
-          "examples/#460 NSIS/verification/native_20261218_nsis311.json",
-          "examples/#460 NSIS/verification/native_20261218_nsis_msgbox.png"
+          "examples/#460 NSIS/verification/native_20261218_nsis311.json"
         ],
         "build_command": "makensis /V3 hello.nsi",
         "run_or_check_command": "Run HelloInstaller.exe, read the message box and press OK",
@@ -34663,8 +34656,7 @@
           "examples/#593 RPGLE/variants/sqlrpgle-34018e4d/README.md",
           "examples/#593 RPGLE/verification/native_20261119_wave800_prior_attempt.json",
           "examples/#593 RPGLE/verification/native_20261119_wave800_main.json",
-          "examples/#593 RPGLE/verification/native_20261222_ibm_i_7_5.json",
-          "examples/#593 RPGLE/verification/native_20261222_ibm_i_7_5.png"
+          "examples/#593 RPGLE/verification/native_20261222_ibm_i_7_5.json"
         ],
         "build_command": "CRTBNDRPG PGM(MYLIB/HELLO) SRCSTMF('hello.rpgle') TGTCCSID(37)",
         "run_or_check_command": "CALL PGM(MYLIB/HELLO)",
@@ -37042,8 +37034,7 @@
           "examples/#629 SAS/hello.sas",
           "examples/#629 SAS/verification/native_20261119_wave800_prior_attempt.json",
           "examples/#629 SAS/verification/native_20261119_wave800_main.json",
-          "examples/#629 SAS/verification/native_20261219_sas_ondemand.json",
-          "examples/#629 SAS/verification/native_20261219_sas_studio_log.png"
+          "examples/#629 SAS/verification/native_20261219_sas_ondemand.json"
         ],
         "build_command": null,
         "run_or_check_command": "Run the source of hello.sas in SAS Studio (or run sas hello.sas) and read the log.",
@@ -38513,7 +38504,6 @@
           "examples/#655 ShaderLab/hello.shader",
           "examples/#655 ShaderLab/verification/native_20261119_wave800_main.json",
           "examples/#655 ShaderLab/verification/native_20261221_unity_6000_7.json",
-          "examples/#655 ShaderLab/verification/native_20261221_unity_editor.png",
           "examples/#655 ShaderLab/verification/CorpusVerify.cs.txt"
         ],
         "build_command": null,
@@ -41567,7 +41557,7 @@
           "examples/#707 Talon/hello.talon",
           "examples/#707 Talon/verification/native_20261119_wave800_main.json",
           "examples/#707 Talon/verification/native_20261218_talon.json",
-          "examples/#707 Talon/verification/native_20261218_talon.png"
+          "examples/#707 Talon/verification/native_20261218_talon_text.png"
         ],
         "build_command": null,
         "run_or_check_command": "Copy hello.talon into Talon's user folder and start Talon; with a text box focused, run sim(\"hello world\"); mimic(\"hello world\") in Talon's REPL.",
@@ -43132,8 +43122,7 @@
           "examples/#734 Unity3D Asset/variants/mask-6a9aba18/LICENSE_UPSTREAM.md",
           "examples/#734 Unity3D Asset/variants/mask-6a9aba18/verification/provenance.json",
           "examples/#734 Unity3D Asset/verification/native_20261118_wave736_main.json",
-          "examples/#734 Unity3D Asset/verification/native_20261221_unity_6000_7.json",
-          "examples/#734 Unity3D Asset/verification/native_20261221_unity_editor.png"
+          "examples/#734 Unity3D Asset/verification/native_20261221_unity_6000_7.json"
         ],
         "build_command": null,
         "run_or_check_command": "Unity Editor menu: Corpus > Verify Hello World (Editor script in examples/#655 ShaderLab/verification/CorpusVerify.cs.txt)",
@@ -45615,8 +45604,7 @@
           "examples/#775 Wolfram Language/variants/wls-852bcca4/README.md",
           "examples/#775 Wolfram Language/variants/wlt-5420c4e1/hello.wlt",
           "examples/#775 Wolfram Language/variants/wlt-5420c4e1/README.md",
-          "examples/#775 Wolfram Language/verification/native_20261219_wolfram_cloud.json",
-          "examples/#775 Wolfram Language/verification/native_20261219_wolfram_cloud.png"
+          "examples/#775 Wolfram Language/verification/native_20261219_wolfram_cloud.json"
         ],
         "build_command": null,
         "run_or_check_command": "Evaluate the source of hello.wl in a Wolfram Cloud notebook (or run wolframscript -file hello.wl).",
@@ -45734,8 +45722,6 @@
           "examples/#777 World of Warcraft Addon Data/README.md",
           "examples/#777 World of Warcraft Addon Data/verification/native.json",
           "examples/#777 World of Warcraft Addon Data/verification/native_20261118_wave736_main.json",
-          "examples/#777 World of Warcraft Addon Data/verification/native_20261222_wow_addon_list.png",
-          "examples/#777 World of Warcraft Addon Data/verification/native_20261222_wow_chat.png",
           "examples/#777 World of Warcraft Addon Data/verification/native_20261222_wow_retail_12_1_7.json"
         ],
         "build_command": null,

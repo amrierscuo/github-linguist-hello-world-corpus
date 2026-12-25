@@ -4,8 +4,6 @@
 
 The Unity Editor imported and compiled the unchanged `hello.shader` without errors. A material that uses it shows the color property as `Hello, World!`, and drawing with the pass gives exactly the color set in the file. A broken copy was rejected by the shader compiler. [Evidence](verification/native_20261221_unity_6000_7.json).
 
-![Unity Editor with the material in the Inspector](verification/native_20261221_unity_editor.png)
-
 To repeat it, put `hello.shader` in the `Assets` folder of a Unity project, create a material with the shader `Corpus/Hello World` and select it. The Inspector shows the property. The [check script](verification/CorpusVerify.cs.txt) used here also draws with it.
 
 ## Earlier run on November 19, 2026 (ShaderLabParser with glslang, unofficial, superseded)

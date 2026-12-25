@@ -48,9 +48,9 @@
     }
   ],
   "screenshot": {
-    "file": "native_20261221_gamemaker_output.jpg",
+    "published": false,
     "sha256": "ddc688beebe59bd4997f462a8117f23112d8022561bca81a73d1933391093624",
-    "note": "Cropped to the Output window."
+    "note": "Cropped to the Output window. Taken out on 2026-12-24. GameMaker allows screenshots of its editor only when they are not changed, and this one is cropped. The log above gives the text that matters."
   },
   "syntax_verified": true,
   "semantic_verified": true,

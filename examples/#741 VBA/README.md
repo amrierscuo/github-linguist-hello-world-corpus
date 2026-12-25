@@ -2,7 +2,7 @@
 
 ## Verified on December 18, 2026 with Excel's VBA editor
 
-The VBA 7.1 editor of Microsoft Excel for Microsoft 365 (EXCEL.EXE 16.0.20625.20232, VBE7.DLL 7.01.1164) imported the unchanged `hello.bas` with File > Import File on Windows 11. Running `HelloWorld` from the Immediate window printed Hello, World! there. [Evidence](verification/native_20261218_excel_vbe_hello_bas.json), [screenshot](verification/native_20261218_excel_vbe_immediate.png).
+The VBA 7.1 editor of Microsoft Excel for Microsoft 365 (EXCEL.EXE 16.0.20625.20232, VBE7.DLL 7.01.1164) imported the unchanged `hello.bas` with File > Import File on Windows 11. Running `HelloWorld` from the Immediate window printed Hello, World! there. [Evidence](verification/native_20261218_excel_vbe_hello_bas.json), [screenshot](verification/native_20261218_excel_vbe_immediate.png). The screenshot shows the complete Microsoft Visual Basic for Applications editor window. Used with permission from Microsoft. It contains Microsoft copyrighted content, is excluded from the project's MIT License, and no further rights to it are granted.
 
 ## Earlier run on November 18, 2026 (VBScript cscript.exe with a Debug fixture, unofficial, superseded)
 

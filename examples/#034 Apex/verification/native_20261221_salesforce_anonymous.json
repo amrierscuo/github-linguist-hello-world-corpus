@@ -41,11 +41,11 @@
     }
   ],
   "screenshot": {
-    "file": "native_20261221_salesforce_log.png",
+    "published": false,
     "sha256": "17bcd8338661a65d7e76e563206b9086dfd862a5dfea06077debec3f9ed6b16a",
-    "note": "Cropped to the log rows from CODE_UNIT_STARTED to USER_DEBUG; the row with the user name is left out."
+    "note": "Cropped to the log rows from CODE_UNIT_STARTED to USER_DEBUG; the row with the user name is left out. Taken out on 2026-12-24. Salesforce allows screenshots of its software only in tutorials or to show an integration, with no change except resizing and redaction. This one is cropped and documents a test. The log above gives its main rows."
   },
   "syntax_verified": true,
   "semantic_verified": true,
-  "notes": "The log is an excerpt: the USER_INFO row, memory rows and limit rows are omitted. Line 2 is the assertion; execution continued to line 3, so it passed. No control with a wrong value was run. The SHA-256 is that of the repository file; Salesforce did not compute it."
+  "notes": "The log is an excerpt: the USER_INFO row, the memory and limit rows, the VARIABLE_SCOPE_BEGIN row and a repeated STATEMENT_EXECUTE|[1] row are omitted. Line 2 is the assertion; execution continued to line 3, so it passed. No control with a wrong value was run. The SHA-256 is that of the repository file; Salesforce did not compute it."
 }

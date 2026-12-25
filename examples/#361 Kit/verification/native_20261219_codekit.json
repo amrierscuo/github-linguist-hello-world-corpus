@@ -47,9 +47,9 @@
     }
   ],
   "screenshot": {
-    "file": "native_20261219_codekit.png",
+    "published": false,
     "sha256": "ed1449a35e23aad8bfefb1c1d29aa384d9ab160e5bda962bf1ff86bce18efd36",
-    "note": "Cropped to the application."
+    "note": "Cropped to the application. Taken out on 2026-12-24. The CodeKit license does not say whether images of the program may be published. The log and the output above give the result."
   },
   "syntax_verified": true,
   "semantic_verified": true,

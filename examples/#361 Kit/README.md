@@ -2,7 +2,7 @@
 
 ## Verified on December 19, 2026 with CodeKit 3.38
 
-The official CodeKit 3.38 compiled the unchanged `hello.kit` with 0 errors and 0 warnings and wrote `<p>Hello, World!</p>`. [Evidence](verification/native_20261219_codekit.json), [screenshot](verification/native_20261219_codekit.png) and [public run](https://github.com/amrierscuo/github-linguist-hello-world-corpus/actions/runs/50476698089).
+The official CodeKit 3.38 compiled the unchanged `hello.kit` with 0 errors and 0 warnings and wrote `<p>Hello, World!</p>`. [Evidence, with the log and the output](verification/native_20261219_codekit.json) and [public run](https://github.com/amrierscuo/github-linguist-hello-world-corpus/actions/runs/50476698089).
 
 ## Earlier run on November 18, 2026 (grunt-codekit 1.2.1, unofficial, superseded)
 

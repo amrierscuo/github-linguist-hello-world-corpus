@@ -33,7 +33,7 @@
         "Copy Greeting.toc and Greeting.lua to World of Warcraft/_retail_/Interface/AddOns/Greeting, start the client, enable the add-on in the AddOn List, enter the world and read the chat window."
       ],
       "log": [
-        "AddOn List: Hello, World! is enabled, with no Incompatible label",
+        "AddOn List, with Load out of date AddOns enabled: Hello, World! is enabled and has no Incompatible label",
         "AddOn tooltip: Hello, World! 0.0.1, Original corpus greeting addon",
         "Chat window, General tab: Hello, World!"
       ],
@@ -57,14 +57,14 @@
   },
   "screenshots": [
     {
-      "file": "native_20261222_wow_addon_list.png",
+      "published": false,
       "sha256": "46cc7e56a95f963b92846a6ad0382c88683bd993f452907f45e5c5e919b0928e",
-      "note": "Two crops of the AddOn List, with captions added: the earlier file refused and the current file accepted."
+      "note": "Two crops of the AddOn List, with captions added: the earlier file refused and the current file accepted. Taken out on 2026-12-24. Blizzard allows in-game screenshots only when they are not altered, and this one is cropped. The log and the control above give the text of the image."
     },
     {
-      "file": "native_20261222_wow_chat.png",
+      "published": false,
       "sha256": "4d19fd32e2138614170f9940470d19d73325be5201f548d5f3553be8221cf1b3",
-      "note": "Cropped to the chat window. The other lines come from the game."
+      "note": "Cropped to the chat window. The other lines come from the game. Taken out on 2026-12-24. Blizzard allows in-game screenshots only when they are not altered, and this one is cropped. The log above gives the line that the sample printed."
     }
   ],
   "limits": [

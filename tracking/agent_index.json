@@ -2,8 +2,8 @@
   "schema_version": 1,
   "canonical_reference_sha256": "183243e30496ba53f5f8743b0e39c9f0e0bccc5a32639f7b541cc2285db0e043",
   "source_files_sha256": {
-    "tracking/languages_tracker.json": "b20a28211832b9207c5e0092d3187567f26a1932133aba07929065b21634b769",
-    "tracking/extensions_tracker.json": "77011feabb217a8727495aa06167531dc15a47a0adc91b7541a17efa5b44da05",
+    "tracking/languages_tracker.json": "9f070ce11d63077dade801973185786b842d96b20c6c0f82564dce98d8e0729f",
+    "tracking/extensions_tracker.json": "87e8731bd4f61f6c205592d4da11d821f5ced6d7abbe10525d63ba144f89bed7",
     "tracking/extensions_baseline.json": "c628b8b39a4ed424e768cd1e67a63bba88de6b2ca7d65d48c4408641762e400b",
     "reference/languages.csv": "8a0aa50bd1ae03e2d08fd26a69585d856faf1f4fa867eda3e8dbc4cec2c161e5"
   },
@@ -934,7 +934,7 @@
       "semantic_verified": true,
       "verification_status": "verified",
       "blocker_count": 0,
-      "declared_file_count": 12,
+      "declared_file_count": 11,
       "extension_pairs_with_artifacts": 3,
       "missing_extensions": []
     },
@@ -6380,7 +6380,7 @@
       "semantic_verified": true,
       "verification_status": "verified",
       "blocker_count": 0,
-      "declared_file_count": 6,
+      "declared_file_count": 5,
       "extension_pairs_with_artifacts": 1,
       "missing_extensions": []
     },
@@ -8640,7 +8640,7 @@
       "semantic_verified": true,
       "verification_status": "verified",
       "blocker_count": 0,
-      "declared_file_count": 8,
+      "declared_file_count": 7,
       "extension_pairs_with_artifacts": 2,
       "missing_extensions": []
     },
@@ -10006,7 +10006,7 @@
       "semantic_verified": true,
       "verification_status": "verified",
       "blocker_count": 0,
-      "declared_file_count": 5,
+      "declared_file_count": 4,
       "extension_pairs_with_artifacts": 1,
       "missing_extensions": []
     },
@@ -10266,7 +10266,7 @@
       "semantic_verified": true,
       "verification_status": "verified",
       "blocker_count": 0,
-      "declared_file_count": 5,
+      "declared_file_count": 4,
       "extension_pairs_with_artifacts": 1,
       "missing_extensions": []
     },
@@ -11694,7 +11694,7 @@
       "semantic_verified": true,
       "verification_status": "verified",
       "blocker_count": 0,
-      "declared_file_count": 13,
+      "declared_file_count": 12,
       "extension_pairs_with_artifacts": 5,
       "missing_extensions": []
     },
@@ -12658,7 +12658,7 @@
       "semantic_verified": true,
       "verification_status": "verified",
       "blocker_count": 0,
-      "declared_file_count": 9,
+      "declared_file_count": 8,
       "extension_pairs_with_artifacts": 2,
       "missing_extensions": []
     },
@@ -16313,7 +16313,7 @@
       "semantic_verified": true,
       "verification_status": "verified",
       "blocker_count": 0,
-      "declared_file_count": 7,
+      "declared_file_count": 6,
       "extension_pairs_with_artifacts": 2,
       "missing_extensions": []
     },
@@ -17403,7 +17403,7 @@
       "semantic_verified": true,
       "verification_status": "verified",
       "blocker_count": 0,
-      "declared_file_count": 6,
+      "declared_file_count": 5,
       "extension_pairs_with_artifacts": 1,
       "missing_extensions": []
     },
@@ -18126,7 +18126,7 @@
       "semantic_verified": true,
       "verification_status": "verified",
       "blocker_count": 0,
-      "declared_file_count": 6,
+      "declared_file_count": 5,
       "extension_pairs_with_artifacts": 1,
       "missing_extensions": []
     },
@@ -20354,7 +20354,7 @@
       "semantic_verified": true,
       "verification_status": "verified",
       "blocker_count": 0,
-      "declared_file_count": 25,
+      "declared_file_count": 24,
       "extension_pairs_with_artifacts": 7,
       "missing_extensions": []
     },
@@ -21497,7 +21497,7 @@
       "semantic_verified": true,
       "verification_status": "verified",
       "blocker_count": 0,
-      "declared_file_count": 26,
+      "declared_file_count": 25,
       "extension_pairs_with_artifacts": 10,
       "missing_extensions": []
     },
@@ -21547,7 +21547,7 @@
       "semantic_verified": true,
       "verification_status": "verified",
       "blocker_count": 0,
-      "declared_file_count": 8,
+      "declared_file_count": 6,
       "extension_pairs_with_artifacts": 1,
       "missing_extensions": []
     },

@@ -4,8 +4,6 @@
 
 GameMaker compiled the unchanged `hello.gml` as the Create event of an object and ran it on Windows. The Output window shows `Hello, World!`. A broken copy was rejected by the compiler. [Evidence](verification/native_20261221_gamemaker_lts2026.json).
 
-![GameMaker Output window](verification/native_20261221_gamemaker_output.jpg)
-
 No account was needed. To repeat it, install [GameMaker](https://gamemaker.io/en/download), create an object, paste `hello.gml` into its Create event, place the object in the room and choose Run (F5).
 
 ## Earlier run on November 19, 2026 (OpenGMK grammar, unofficial, superseded)

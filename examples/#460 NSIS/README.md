@@ -2,7 +2,7 @@
 
 ## Verified on December 18, 2026 with NSIS 3.11
 
-makensis 3.11 compiled the unchanged `hello.nsi`. The installer it produced, run on Windows 11, showed a message box with the text Hello, World! and an OK button, and quit after OK. [Evidence](verification/native_20261218_nsis311.json), [screenshot](verification/native_20261218_nsis_msgbox.png).
+makensis 3.11 compiled the unchanged `hello.nsi`. The installer it produced, run on Windows 11, showed a message box with the text Hello, World! and an OK button, and quit after OK. [Evidence, with the text of the box](verification/native_20261218_nsis311.json).
 
 ## Earlier run on November 19, 2026 (makensis 3.09 build with a 7-Zip decompile, superseded)
 

@@ -33,6 +33,7 @@
         "PASS property type | Color",
         "PASS rendered colour | got RGBA(0.100, 0.300, 0.500, 1.000) want RGBA(0.100, 0.300, 0.500, 1.000) Gamma"
       ],
+      "seen": "Inspector with HelloMaterial selected: shader Corpus/Hello World and one color property labelled Hello, World!. Dialog of the check script: RESULT PASS.",
       "expected": "Unity imports and compiles the shader without errors, the material shows the color property as Hello, World!, and the pass draws that color.",
       "result": "verified"
     }
@@ -49,9 +50,9 @@
     "sha256": "42b4a8f1cc02792b22070d83be83e52cbad5cc74c73af7ba2129b7a37d165cf4"
   },
   "screenshot": {
-    "file": "native_20261221_unity_editor.png",
+    "published": false,
     "sha256": "3f51f92fa242bd21f11211901fcaaf1fd71951e8ff88cfc31bc9e43aac656e8e",
-    "note": "Cropped to the Hierarchy, Scene and Inspector panels. One run covers #655 and #734."
+    "note": "Cropped to the Hierarchy, Scene and Inspector panels. One run covers #655 and #734. Taken out on 2026-12-24. Unity's terms reserve every use they do not list, and images of the Editor are not listed. The log above gives the result, and the seen field says what the image showed."
   },
   "syntax_verified": true,
   "semantic_verified": true,

@@ -30,6 +30,7 @@
         "PASS scene root object | [Hello, World!]",
         "PASS scene transform | active, position (0.00, 0.00, 0.00)"
       ],
+      "seen": "Hierarchy: the scene hello with one object, Hello, World!. Dialog of the check script: RESULT PASS.",
       "expected": "The scene opens with one root GameObject named Hello, World! and its Transform.",
       "result": "verified"
     }
@@ -51,9 +52,9 @@
     "sha256": "42b4a8f1cc02792b22070d83be83e52cbad5cc74c73af7ba2129b7a37d165cf4"
   },
   "screenshot": {
-    "file": "native_20261221_unity_editor.png",
+    "published": false,
     "sha256": "3f51f92fa242bd21f11211901fcaaf1fd71951e8ff88cfc31bc9e43aac656e8e",
-    "note": "Cropped to the Hierarchy, Scene and Inspector panels. One run covers #655 and #734."
+    "note": "Cropped to the Hierarchy, Scene and Inspector panels. One run covers #655 and #734. Taken out on 2026-12-24. Unity's terms reserve every use they do not list, and images of the Editor are not listed. The log above gives the result, and the seen field says what the image showed."
   },
   "sample_change": {
     "reason": "The first run, at 2026-12-21T13:05:24Z, opened the earlier file but the GameObject had no name.",

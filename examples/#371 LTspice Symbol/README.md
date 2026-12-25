@@ -2,7 +2,7 @@
 
 ## Verified on December 18, 2026 with LTspice 26.2.1
 
-LTspice 26.2.1 netlisted a schematic that places the unchanged `hello.asy` (`XX1 in out Hello, World! ;pnba A)B`) and opened the symbol itself, drawing its rectangle, pins A and B and the visible value Hello, World!. [Evidence](verification/native_20261218_ltspice.json), [screenshot](verification/native_20261218_ltspice_symbol.png).
+LTspice 26.2.1 netlisted a schematic that places the unchanged `hello.asy` (`XX1 in out Hello, World! ;pnba A)B`) and opened the symbol itself, drawing its rectangle, pins A and B and the visible value Hello, World!. [Evidence, with the netlist](verification/native_20261218_ltspice.json).
 
 ## Earlier run on November 18, 2026 (spicelib 1.6.4, unofficial, superseded)
 

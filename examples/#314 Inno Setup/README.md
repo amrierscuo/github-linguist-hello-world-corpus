@@ -2,7 +2,7 @@
 
 ## Verified on December 18, 2026 with Inno Setup 6.7.4
 
-Inno Setup 6.7.4 (ISCC) compiled the unchanged `hello.iss` on Windows 11. The setup it produced showed a message box with the text Hello, World! and an OK button as soon as the wizard initialized; after OK the wizard opened and was closed with Exit Setup. Nothing was installed. [Evidence](verification/native_20261218_inno_setup_674.json), [screenshot](verification/native_20261218_inno_msgbox.png).
+Inno Setup 6.7.4 (ISCC) compiled the unchanged `hello.iss` on Windows 11. The setup it produced showed a message box with the text Hello, World! and an OK button as soon as the wizard initialized; after OK the wizard opened and was closed with Exit Setup. Nothing was installed. [Evidence, with the text of the box](verification/native_20261218_inno_setup_674.json).
 
 ## Earlier run on November 19, 2026 (Inno Setup 6.2.2 ISCC with the Binary Refinery IFPS decoder, superseded)
 

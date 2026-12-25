@@ -55,5 +55,5 @@
   },
   "syntax_verified": true,
   "semantic_verified": true,
-  "notes": "The runner's user and machine name are masked in the log. ETH Oberon reports Windows Server 2022 as Windows Vista 6.2.9200."
+  "notes": "The runner's user and machine name are masked in the log and visible in the screenshot. Both belong to a temporary GitHub-hosted runner. ETH Oberon reports Windows Server 2022 as Windows Vista 6.2.9200."
 }

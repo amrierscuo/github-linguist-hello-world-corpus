@@ -4,8 +4,6 @@
 
 The Unity Editor opened `hello.unity` and shows one object named `Hello, World!`, with its Transform. [Evidence](verification/native_20261221_unity_6000_7.json).
 
-![Unity Editor with the scene in the Hierarchy](verification/native_20261221_unity_editor.png)
-
 This run corrected the sample. The earlier file did not state a format version, so Unity read the object as version 1, below the minimum it supports (6), and dropped its name. The line `serializedVersion: 6` fixes it. The earlier file was kept as a control and still loses its name.
 
 To repeat it, put `hello.unity` in the `Assets` folder of a Unity project and open it. The Hierarchy shows the object.

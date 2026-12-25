@@ -51,8 +51,12 @@
       ],
       "text_box_text": "Hello, World!",
       "text_box_utf8_hex": "48656c6c6f2c20576f726c6421",
-      "screenshot": "native_20261218_talon.png",
-      "screenshot_sha256": "e65522a8b42bda29cb2cd579a2024bc36dfa8ecb2492896440bc993db5b8608a",
+      "screenshot": {
+        "file": "native_20261218_talon_text.png",
+        "sha256": "165868f44aee62db5a34c41970c6134f23387b0c27bcc5de053a0239523bbb9a",
+        "note": "Cropped to the text that Talon typed: 138 x 25 pixels from x 10, y 33. Until 2026-12-24 the image showed the whole test window; previous_sha256 is its hash.",
+        "previous_sha256": "e65522a8b42bda29cb2cd579a2024bc36dfa8ecb2492896440bc993db5b8608a"
+      },
       "expected": "Talon matches the phrase hello world to the rule in hello.talon, and its insert action types Hello, World! into the focused window",
       "match": true
     }

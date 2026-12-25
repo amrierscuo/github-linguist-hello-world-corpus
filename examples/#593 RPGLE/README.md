@@ -4,8 +4,6 @@
 
 Syntax and behavior: **verified** on 2026-12-22 with IBM ILE RPG V7R5M0 (5770WDS) on IBM i 7.5. The run used [PUB400.COM](https://pub400.com/), a public IBM i server with free accounts. The unchanged sample compiles with severity 00 and the job log shows `DSPLY  Hello, World!`.
 
-![Compile and run in Command Entry](verification/native_20261222_ibm_i_7_5.png)
-
 To repeat the check, copy `hello.rpgle` to the server and run these commands in a 5250 session, with your own library and path:
 
 ```text

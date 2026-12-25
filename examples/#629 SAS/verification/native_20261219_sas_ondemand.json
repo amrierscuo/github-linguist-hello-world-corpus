@@ -42,9 +42,9 @@
     }
   ],
   "screenshot": {
-    "file": "native_20261219_sas_studio_log.png",
+    "published": false,
     "sha256": "9109d8d359b3d54bdf4f7ec8b254fd666c5d5f5577f796de691db9fecdc050f2",
-    "note": "Cropped to the log area."
+    "note": "Cropped to the log area. Taken out on 2026-12-24. SAS asks for written permission before screen captures of its software are published. The log above gives the text of the image."
   },
   "syntax_verified": true,
   "semantic_verified": true,

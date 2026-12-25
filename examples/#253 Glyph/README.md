@@ -18,10 +18,10 @@ The PWI_Glyph package loads; `puts` writes the greeting and a newline.
 
 Syntax and behavior verification pending.
 
-Glyph is the Tcl interface of the Pointwise mesher, as documented by the vendor. `package require PWI_Glyph 2` keeps a generic `tclsh` from being mistaken for the Glyph runtime. No server was contacted and no license was used.
+Glyph is the Tcl interface of the Pointwise mesher, as documented by the vendor. `package require PWI_Glyph 2` keeps a generic `tclsh` from being mistaken for the Glyph runtime.
 
 Remaining requirements:
-- A working Cadence Fidelity Pointwise with PWI_Glyph 2. An academic Cadence OnCloud subscription is active, but no application starts from it ([screenshots and details](../../docs/evidence/glyph-pointwise/README.md)).
+- A working Cadence Fidelity Pointwise with PWI_Glyph 2. An academic Cadence OnCloud subscription is active, but no application starts from it ([details](../../docs/evidence/glyph-pointwise/README.md)).
 
 ## Primary sources
 

@@ -47,9 +47,9 @@
     }
   ],
   "screenshot": {
-    "file": "native_20261219_max.png",
+    "published": false,
     "sha256": "ebd8183111e044b38ae3f45a225e72389015629599c129505baca290d4a7aca5",
-    "note": "Cropped to the application."
+    "note": "Cropped to the application. Taken out on 2026-12-24. The Max 9 license allows displaying the program only as it states, and it does not mention images of it. The console lines above give the result."
   },
   "syntax_verified": true,
   "semantic_verified": true,

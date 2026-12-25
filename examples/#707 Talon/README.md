@@ -2,7 +2,7 @@
 
 ## Verified on December 18, 2026 with Talon 1.0.0
 
-Talon 1.0.0 loaded the unchanged `hello.talon` from its user folder on Windows 11, with its Conformer D2 speech engine. It came from the official Windows installer on talonvoice.com, which installed version 0.4.0; that version updated itself to 1.0.0 at its first start. In Talon's REPL, `sim("hello world")` reported that the phrase matches the `hello world` rule in `user\hello.talon`. `mimic("hello world")`, which hands the words to Talon as if they had been spoken, then made Talon type Hello, World! into a focused text box ([screenshot](verification/native_20261218_talon.png)). No microphone was used. [Evidence](verification/native_20261218_talon.json).
+Talon 1.0.0 loaded the unchanged `hello.talon` from its user folder on Windows 11, with its Conformer D2 speech engine. It came from the official Windows installer on talonvoice.com, which installed version 0.4.0; that version updated itself to 1.0.0 at its first start. In Talon's REPL, `sim("hello world")` reported that the phrase matches the `hello world` rule in `user\hello.talon`. `mimic("hello world")`, which hands the words to Talon as if they had been spoken, then made Talon type Hello, World! into a focused text box ([screenshot of the text](verification/native_20261218_talon_text.png)). No microphone was used. [Evidence](verification/native_20261218_talon.json).
 
 ## Earlier run on November 19, 2026 (community tree-sitter grammar, unofficial, superseded)
 

@@ -38,8 +38,12 @@
       "log_text_source": "Log window saved by BlackBox as plain text (File > Save Copy As) to <work>\\Log.txt",
       "expected": "The compiler accepts the module and Hello.Say writes Hello, World! and a line break to the Log.",
       "match": true,
-      "screenshot": "native_20261218_blackbox_log.png",
-      "screenshot_sha256": "c1f0caad6eb9d5942aa68e07a46098feefcb8c57e941af7cba397de90b8fd880"
+      "screenshot": {
+        "file": "native_20261218_blackbox_log_text.png",
+        "sha256": "dbc44f941bde02832225831d3cb86817d5b021ef6483d91b27596ca50e3c60e0",
+        "note": "Cropped to the text of the Log window: 602 x 438 pixels from x 1286, y 76. Until 2026-12-24 the image showed the whole BlackBox window; previous_sha256 is its hash.",
+        "previous_sha256": "c1f0caad6eb9d5942aa68e07a46098feefcb8c57e941af7cba397de90b8fd880"
+      }
     }
   ],
   "files_written_during_run": [

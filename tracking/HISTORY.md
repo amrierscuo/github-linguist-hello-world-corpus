@@ -36,6 +36,10 @@ A contributor's run in SoftVelocity Clarion 11.1 verified the Clarion sample; th
 
 VSI OpenVMS V9.2-3, from the vendor's free Community License Package, ran the DIGITAL Command Language and Module Management System samples.
 
+## 2026-12-24
+
+No sample was run, so the counts did not change. Fourteen evidence images were taken out of the example pages, because the published rules of the programs' makers do not clearly allow them: two of World of Warcraft Addon Data and one each for Apex, Game Maker Language, Inno Setup, Kit, LTspice Symbol, Max, NSIS, RPGLE, SAS, ShaderLab, Unity3D Asset and Wolfram Language. The evidence files keep the results as text and the hash of each image. The ActionScript, Component Pascal and Talon images now show only the part with the output. The [Glyph notes](../docs/evidence/glyph-pointwise/README.md) describe the failed start in words, because Cadence's terms also ask for permission first.
+
 ## Reference runs and earlier checkpoints
 
 NetLinx behavior still needs a controller. See the [Jai reference run](VERIFICATION_20261215_JAI.md), the [Stata reference run](VERIFICATION_20261215_STATA_OPENSTAT.md), the [Clarion reference run](VERIFICATION_20261215_CLARION.md), the [NetLinx check](VERIFICATION_20261213_NETLINX.md), and the [546-example checkpoint](VERIFICATION_20261105_TARGET546.md).

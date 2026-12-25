@@ -45,9 +45,10 @@
     }
   ],
   "screenshot": {
-    "file": "native_20261220_adobe_air.png",
-    "sha256": "9425d6035a1b937ac22d5a6282d628d79484b6a66b7486fce5a470c84cd7c2f5",
-    "note": "Cropped to the AIR window and enlarged to 200%."
+    "file": "native_20261220_adobe_air_stage.png",
+    "sha256": "8893f7dfb5a7927313089792bdb91927791d6f39b856573cd21181e9a1c1d01d",
+    "note": "Cropped to the stage of the program and enlarged to 200%. The title bar with the AIR icon is left out. Until 2026-12-24 the image showed the whole AIR window; previous_sha256 is its hash.",
+    "previous_sha256": "9425d6035a1b937ac22d5a6282d628d79484b6a66b7486fce5a470c84cd7c2f5"
   },
   "syntax_verified": true,
   "semantic_verified": true,

@@ -13567,7 +13567,7 @@
       "blockers": [
         "Cadence Pointwise/PWI_Glyph 2 runtime not available; package load and puts not executed."
       ],
-      "notes": "Original identification: Glyph is the Tcl interface of the Pointwise mesher, as documented by the vendor. package require PWI_Glyph 2 prevents confusing a generic tclsh with the Glyph runtime. No server is contacted and no license is consumed."
+      "notes": "Original identification: Glyph is the Tcl interface of the Pointwise mesher, as documented by the vendor. package require PWI_Glyph 2 prevents confusing a generic tclsh with the Glyph runtime."
     },
     {
       "language_ordinal": 254,

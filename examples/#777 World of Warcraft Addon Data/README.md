@@ -4,11 +4,7 @@
 
 Syntax and behavior: **verified** on 2026-12-22 in the World of Warcraft 12.1.7.71586 retail client on Windows 11, with a free trial account. The client accepts `Greeting.toc`, loads `Greeting.lua` and shows `Hello, World!` in the chat window.
 
-![Chat window with Hello, World!](verification/native_20261222_wow_chat.png)
-
 The sample was updated for this run. The client marked the earlier file, with `## Interface: 110200`, as Incompatible, even with **Load out of date AddOns** enabled. The line is now `## Interface: 120107`, the number for version 12.1.7; nothing else changed.
-
-![AddOn List with the earlier and the current file](verification/native_20261222_wow_addon_list.png)
 
 To repeat the check:
 

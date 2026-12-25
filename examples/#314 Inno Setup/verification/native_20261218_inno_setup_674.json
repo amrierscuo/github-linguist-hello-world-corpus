@@ -70,7 +70,11 @@
     "setup_exit_code": 2,
     "setup_exit_code_meaning": "Inno Setup exit code 2: the wizard was cancelled before installation started."
   },
-  "screenshot": "native_20261218_inno_msgbox.png",
+  "screenshot": {
+    "published": false,
+    "sha256": "fba2ce0433c68ca774359a6dfbec27a5dfbf43f4028ee6d01ecf8b81793eae78",
+    "note": "Taken out on 2026-12-24. Microsoft's rules for screenshots of Windows do not say whether they cover a message box that another program opens. The box, the text in it and its button are listed above."
+  },
   "cleanup": "The setup exited by itself and removed its own temporary folder; nothing was installed (CreateAppDir=no, Uninstallable=no). The per-user Inno Setup install and the scratch build were removed afterwards.",
   "path_normalization": "Scratch paths are shown as <kit> and <inno>, the account name as <user>; nothing else was changed."
 }

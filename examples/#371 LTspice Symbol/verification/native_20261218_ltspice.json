@@ -14,7 +14,7 @@
     "ltspice_exe_sha256": "df55998a759798712b74552d126255320e3555fbaac38b6b65f4994be7ee703f",
     "authenticode": "CN=Analog Devices International UC (Valid)"
   },
-  "procedure": "hello.asy copied unchanged next to fixture.asc; LTspice.exe -netlist fixture.asc; then LTspice.exe hello.asy, window captured to native_20261218_ltspice_symbol.png.",
+  "procedure": "hello.asy copied unchanged next to fixture.asc; LTspice.exe -netlist fixture.asc; then LTspice.exe hello.asy, window captured.",
   "fixture_asc": "Version 4\nSHEET 1 880 680\nFLAG 80 96 in\nFLAG 176 96 out\nSYMBOL hello 128 96 R0\nSYMATTR InstName X1\n",
   "cases": [
     {
@@ -45,11 +45,14 @@
   "render_check": {
     "command": "LTspice.exe hello.asy (symbol editor)",
     "window_title": "LTspice - [hello.asy]",
-    "screenshot": "ltspice_symbol.png",
     "first_run_prompt": "Share usage data with Analog Devices? answered with Don't send usage data, then OK; the change-log window that LTspice opens on first run was closed",
     "seen": "a rectangle, pins A and B on its left and right sides, and the visible Value attribute Hello, World! below the body"
   },
-  "screenshot": "native_20261218_ltspice_symbol.png",
+  "screenshot": {
+    "published": false,
+    "sha256": "a0c68a652992fda19357d11d847517a36398643687411b24fea9f677a75578b8",
+    "note": "Taken out on 2026-12-24. The LTspice license that Analog Devices publishes (20191031) allows only the uses it lists, and images of the program are not among them. The render check above describes what the window showed."
+  },
   "cleanup": "LTspice closed with WM_CLOSE (exit normally); first-run files %LOCALAPPDATA%\\LTspice, %APPDATA%\\LTspice.ini and Documents\\LTspice, all created at 2026-12-18 14:14, removed",
   "path_normalization": "Scratch paths are shown as <work> and the account name as <user>; nothing else was changed."
 }

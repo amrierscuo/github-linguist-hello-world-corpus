@@ -4,8 +4,6 @@
 
 Execute Anonymous ran the unchanged `hello.apex` in a free Trailhead Playground, a Salesforce Developer Edition org. `System.assertEquals` passed and the debug log shows `USER_DEBUG|[3]|DEBUG|Hello, World!`. [Evidence](verification/native_20261221_salesforce_anonymous.json).
 
-![Debug log rows from the Developer Console](verification/native_20261221_salesforce_log.png)
-
 To repeat it, open the Developer Console, choose Debug > Open Execute Anonymous Window, paste `hello.apex`, select Open Log and choose Execute. A free Salesforce account is required.
 
 ## Earlier run on November 18, 2026 (epex interpreter, unofficial, superseded)

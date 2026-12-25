@@ -49,9 +49,9 @@
     "explanation": "The compiler stored the text in CCSID 500, where the exclamation mark is X'4F'. In CCSID 37, X'4F' is the vertical bar. Compiling the same source for CCSID 37 fixed the display. The source was not changed."
   },
   "screenshot": {
-    "file": "native_20261222_ibm_i_7_5.png",
+    "published": false,
     "sha256": "3017ec3ae0b6bbe1729d96166bfd707a9684d025c2bf1ff448bd11e6d0e34197",
-    "note": "Three parts of one Command Entry screen, joined. The library name is replaced with MYLIB."
+    "note": "Three parts of one Command Entry screen, joined. The library name is replaced with MYLIB. Taken out on 2026-12-24. IBM's trademark page allows others to refer to its products in text only and does not mention screen images. The log above gives the text of the image."
   },
   "limits": [
     "The file was hashed on the server before the first compile, not again before the second.",
