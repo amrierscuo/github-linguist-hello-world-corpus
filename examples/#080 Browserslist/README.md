@@ -15,7 +15,7 @@ Browserslist 4.29.3; Node.js 22.20.0
 Command from the example folder, with the toolchain indicated available in the PATH. Run the build in a temporary copy to keep the generated files out of the corpus.
 
 ```text
-node verify.cjs <directory-node_modules-con-browserslist>
+node verify.cjs <node_modules-directory-with-browserslist>
 ```
 
 ## Expected result and status

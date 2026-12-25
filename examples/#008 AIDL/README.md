@@ -1,16 +1,34 @@
 # #008 AIDL
 
-## Latest recorded verification
+## Verification status
 
-**Syntax and behavior verified** on November 4, 2026.
+Syntax and behavior: **verified** on December 25, 2026 with Google's aidl of Android SDK Build Tools 37.0.0.
 
-Native AOSP compiler generated the intended Binder constant, method signature, Stub and Proxy. No Android IPC or service execution was tested.
+## Official run on December 25, 2026
 
-[Native commands, versions, outputs and SHA-256](verification/native_20261104_followup_main.json). [Earlier evidence](verification.log).
+Google makes AIDL and this compiler. It made the Java interface from the unchanged file, `javac` compiled it, and `javap` showed what is in it:
 
-## Extension results
+```text
+$ aidl --lang=java -I. -o .build corpus/hello/IHello.aidl
+$ javac -d classes -cp android.jar .build/corpus/hello/IHello.java
+$ javap -constants -cp classes corpus.hello.IHello
+public interface corpus.hello.IHello extends android.os.IInterface {
+  public static final java.lang.String DESCRIPTOR = "corpus.hello.IHello";
+  public static final java.lang.String GREETING = "Hello, World!";
+  public abstract java.lang.String getGreeting() throws android.os.RemoteException;
+}
+```
 
-- `.aidl`: syntax and behavior verified.
+A copy without the semicolon after the constant was refused: syntax error, unexpected identifier. Complete record: [GitHub Actions job](https://github.com/amrierscuo/github-linguist-hello-world-corpus/actions/runs/51840617014/job/160270354682) and [commands, output and SHA-256](verification/native_20261225_official.json).
+
+Limits:
+
+- The comment in the sample was Italian. It was translated into English on this day; the contract is the same.
+- An AIDL file is a contract. No Android service was started.
+
+## Earlier run on November 4, 2026
+
+The `aidl` compiler of Ubuntu 24.04, an older build of the same program, made the interface from the version with the Italian comment. [Evidence](verification/native_20261104_followup_main.json).
 
 <details>
 <summary>Original instructions and earlier status</summary>
@@ -47,12 +65,12 @@ counted as validation of the language. See `verification.log`.
 - [Android Developers: AIDL definition and implementation](https://developer.android.com/develop/background-work/services/aidl)
 - [Android SDK Build Tools](https://developer.android.com/tools/releases/build-tools)
 
+</details>
+
 ## Extension coverage
 
 Verification of the main sample and each variant is recorded separately.
 
 | Extension | File / status |
 | --- | --- |
-| `.aidl` | [IHello.aidl](corpus/hello/IHello.aidl) syntax and behavior verified |
-
-</details>
+| `.aidl` | [IHello.aidl](corpus/hello/IHello.aidl) verified |

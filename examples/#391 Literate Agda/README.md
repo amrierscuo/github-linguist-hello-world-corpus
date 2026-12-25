@@ -1,15 +1,31 @@
 # #391 Literate Agda
 
-## Verified on November 18, 2026
+## Verification status
 
-Agda selected the literate code block, typechecked the original source against the standard IO library and compiled it with the native GHC backend. The executable printed the greeting.
+Syntax and behavior: **verified** on December 25, 2026 with Agda 2.6.3 and GHC 9.4.7.
 
-Run `agda --guardedness -i /usr/share/agda-stdlib --compile Hello.lagda; ./Hello`.
+## Official run on December 25, 2026
 
-[Commands, toolchain, output and SHA-256](verification/native_20261118_main.json).
+Agda took the program out of the unchanged file, checked it against its standard library and compiled it with GHC:
+
+```text
+$ agda --guardedness -i /usr/share/agda-stdlib -i . --compile Hello.lagda
+$ ./Hello
+Hello, World!
+```
+
+A copy with the sentence inside the code block was refused: Parse error. Complete record: [GitHub Actions job](https://github.com/amrierscuo/github-linguist-hello-world-corpus/actions/runs/51840617014/job/160270354682) and [commands, output and SHA-256](verification/native_20261225_official.json).
+
+Limit:
+
+- The sentence in the sample was Italian. It was translated into English on this day; the code is the same.
+
+## Earlier run on November 18, 2026
+
+The same versions of Agda and GHC ran the file with the Italian sentence. The output was the same. [Evidence](verification/native_20261118_main.json).
 
 <details>
-<summary>Earlier instructions and evidence</summary>
+<summary>Original instructions and earlier status</summary>
 
 Compile a literate Agda program that uses IO.Main to print the greeting.
 
@@ -39,12 +55,12 @@ Remaining requirements:
 - [https://agda.readthedocs.io/en/latest/tools/literate-programming.html](https://agda.readthedocs.io/en/latest/tools/literate-programming.html)
 - [https://agda.github.io/agda-stdlib/v2.0/IO.html](https://agda.github.io/agda-stdlib/v2.0/IO.html)
 
+</details>
+
 ## Extension coverage
 
 Verification of the main sample and each variant is recorded separately.
 
 | Extension | File / status |
 | --- | --- |
-| `.lagda` | [Hello.lagda](Hello.lagda) Syntax and behavior verified |
-
-</details>
+| `.lagda` | [Hello.lagda](Hello.lagda) verified |

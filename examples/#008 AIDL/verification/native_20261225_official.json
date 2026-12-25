@@ -1,0 +1,90 @@
+{
+  "schema_version": 1,
+  "ordinal": 8,
+  "language": "AIDL",
+  "timestamp_utc": "2026-12-25T20:05:22Z",
+  "platform": "GitHub-hosted runner ubuntu-24.04 (image 20261129.29.1), Ubuntu 24.04.5 LTS x86_64",
+  "scope": "Main sample, unchanged, with the official or reference program of its language or format.",
+  "toolchain": "Google's aidl compiler from Android SDK Build Tools 37.0.0, with javac 17.0.21.1 and Android SDK Platform 16",
+  "toolchain_detail": {
+    "source": "https://developer.android.com/develop/background-work/services/aidl",
+    "license": "Android Software Development Kit License Agreement",
+    "limits": [
+      "The comment in the sample was Italian. It was translated into English on this day; the contract is the same.",
+      "An AIDL file is a contract. No Android service was started."
+    ]
+  },
+  "ci": {
+    "workflow": ".github/workflows/capture-screenshots.yml",
+    "workflow_commit": "a6d7cef2e427e989455b1dbc14e02306a3a2d969",
+    "workflow_commit_note": "Commit of the temporary branch english-samples-check, which was deleted after the runs. The script of this sample was published unchanged.",
+    "script": "tools/official/008.sh",
+    "script_sha256": "b61fde4fd0c50d74d86f2d890677e572b1b3b770d76490a888944b8d13d88b74",
+    "run_url": "https://github.com/amrierscuo/github-linguist-hello-world-corpus/actions/runs/51840617014",
+    "job_url": "https://github.com/amrierscuo/github-linguist-hello-world-corpus/actions/runs/51840617014/job/160270354682"
+  },
+  "cases": [
+    {
+      "extension": ".aidl",
+      "folder": ".",
+      "files": [
+        "corpus/hello/IHello.aidl"
+      ],
+      "sha256": {
+        "corpus/hello/IHello.aidl": "57dfe950ba9c9d305a2127a5c7dc24286bd0a1c43a4335e6de96f703de4f82f6"
+      },
+      "commands": [
+        "aidl --lang=java -I. -o .build corpus/hello/IHello.aidl",
+        "javac -d classes -cp android.jar .build/corpus/hello/IHello.java",
+        "javap -constants -cp classes corpus.hello.IHello"
+      ],
+      "exit_code": 0,
+      "output": [
+        "public interface corpus.hello.IHello extends android.os.IInterface {",
+        "  public static final java.lang.String DESCRIPTOR = \"corpus.hello.IHello\";",
+        "  public static final java.lang.String GREETING = \"Hello, World!\";",
+        "  public abstract java.lang.String getGreeting() throws android.os.RemoteException;",
+        "}"
+      ],
+      "control": "A copy without the semicolon after the constant was refused: syntax error, unexpected identifier.",
+      "expected": "A Java interface IHello with GREETING = \"Hello, World!\", getGreeting(), Stub and Proxy, which javac compiles.",
+      "result": "verified"
+    }
+  ],
+  "log": [
+    "Pkg.Revision=37.0.0",
+    "Pkg.Desc=Android SDK Platform 16",
+    "Pkg.Revision=2",
+    "a4ad150a7cf6ea297c299cb779da7a58c537cfc07923d1e15ccbc554a30cd4ba  <android-sdk>/build-tools/37.0.0/aidl",
+    "javac 17.0.21.1",
+    "sample sha256: 57dfe950ba9c9d305a2127a5c7dc24286bd0a1c43a4335e6de96f703de4f82f6  corpus/hello/IHello.aidl",
+    "generated Java interface:",
+    "16:    @Override public java.lang.String getGreeting() throws android.os.RemoteException",
+    "26:  public static abstract class Stub extends android.os.Binder implements corpus.hello.IHello",
+    "62:          java.lang.String _result = this.getGreeting();",
+    "74:    private static final class Proxy implements corpus.hello.IHello",
+    "89:      @Override public java.lang.String getGreeting() throws android.os.RemoteException",
+    "111:  public static final String GREETING = \"Hello, World!\";",
+    "112:  public java.lang.String getGreeting() throws android.os.RemoteException;",
+    "----",
+    "Compiled from \"IHello.java\"",
+    "public interface corpus.hello.IHello extends android.os.IInterface {",
+    "  public static final java.lang.String DESCRIPTOR = \"corpus.hello.IHello\";",
+    "  public static final java.lang.String GREETING = \"Hello, World!\";",
+    "  public abstract java.lang.String getGreeting() throws android.os.RemoteException;",
+    "}",
+    "IHello$Default.class",
+    "IHello$Stub$Proxy.class",
+    "IHello$Stub.class",
+    "IHello.class",
+    "----",
+    "PASS: the compiled Binder interface holds the greeting, getGreeting(), Stub and Proxy",
+    "the control has no semicolon after the constant:",
+    "ERROR: bad/corpus/hello/IHello.aidl:6.1-11: syntax error, unexpected identifier",
+    "PASS: broken copy refused, exit code 1"
+  ],
+  "log_note": "Complete output of the check script.",
+  "syntax_verified": true,
+  "semantic_verified": true,
+  "screenshot": null
+}

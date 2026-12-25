@@ -1,5 +1,34 @@
 # #013 API Blueprint
 
+## Verification status
+
+Syntax and behavior: **verified** on December 25, 2026 with Drafter.js 3.2.0.
+
+## Official run on December 25, 2026
+
+Apiary made API Blueprint, and Drafter is its own parser. It read the unchanged file without warnings, and `verify.cjs` compared the result with the contract:
+
+```text
+$ npm install --prefix .tools --ignore-scripts --no-audit --no-fund drafter.js@3.2.0
+$ node verify.cjs .tools/node_modules/drafter.js
+Drafter: valid, no warnings
+AST: GET /hello -> 200 text/plain; body = Hello, World! + LF
+```
+
+A copy without the API name was refused: expected API name. Complete record: [GitHub Actions job](https://github.com/amrierscuo/github-linguist-hello-world-corpus/actions/runs/51840617014/job/160270354682) and [commands, output and SHA-256](verification/native_20261225_official.json).
+
+Limits:
+
+- Two names in the sample were Italian. They were translated into English on this day; the contract is the same.
+- The sample describes an API. No server was started.
+
+## Earlier run on October 8, 2026
+
+The same parser ran on Windows with the Italian names in the file and gave the same result. [Evidence](verification.log).
+
+<details>
+<summary>Earlier instructions and evidence</summary>
+
 `hello.apib` describes a `GET /hello` resource with an HTTP 200 response, type
 `text/plain` and body `Hello, World!` followed by a line break.
 It is an API contract; it does not start an HTTP server.
@@ -37,6 +66,8 @@ origin, SHA-256 and executed command are recorded in `verification.log`.
 - [API Blueprint: specification](https://apiblueprint.org/documentation/specification.html)
 - [API Blueprint: parsing tools](https://apiblueprint.org/developers.html)
 - [Official Drafter.js repository and parseSync/validateSync API](https://github.com/apiaryio/drafter.js)
+
+</details>
 
 ## Extension coverage
 

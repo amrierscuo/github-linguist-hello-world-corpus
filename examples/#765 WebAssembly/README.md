@@ -8,12 +8,12 @@ WebAssembly module in WAT text format, with memory containing the greeting and e
 
 wabt / Node.js 22.20.0, 1.0.39. Test environment: **Windows x64, Ubuntu 24.04 WSL2 for Linux tools**.
 
-Node.js 22.20.0 and the npm package wabt, version in the log. `<prefisso-npm>/node_modules/wabt` must exist; the second argument is an already created external directory, where hello.wasm is to be written.
+Node.js 22.20.0 and the npm package wabt, version in the log. `<npm-prefix>/node_modules/wabt` must exist; the second argument is an already created external directory, where hello.wasm is to be written.
 
 Command/procedure from the directory of the example, unless explicitly indicated otherwise:
 
 ```text
-node verify.cjs <prefisso-npm> <directory-output-esterna>
+node verify.cjs <npm-prefix> <external-output-directory>
 ```
 
 Expected result: Hello, World! and PASS after compilation, instantiation and memory read.

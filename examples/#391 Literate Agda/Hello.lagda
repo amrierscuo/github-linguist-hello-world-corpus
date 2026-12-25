@@ -1,6 +1,6 @@
 \documentclass{article}
 \begin{document}
-Questo programma letterato usa il tipo Main della libreria standard Agda.
+This literate program uses the Main type of the Agda standard library.
 \begin{code}
 module Hello where
 open import IO using (Main; run; putStrLn)

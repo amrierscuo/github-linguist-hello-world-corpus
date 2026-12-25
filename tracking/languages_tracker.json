@@ -414,16 +414,17 @@
       "example": {
         "semantic_goal": "Binder contract containing the constant Hello, World! and the signature String getGreeting().",
         "validation_mode": "interface_generation",
-        "toolchain": "aidl 1:10.0.0+r36-4, android-libbase 1:34.0.4-1build3, android-libcutils 1:34.0.4-1build3",
+        "toolchain": "Google's aidl compiler from Android SDK Build Tools 37.0.0, with javac 17.0.21.1 and Android SDK Platform 16, on a GitHub-hosted Ubuntu 24.04 runner",
         "files": [
           "examples/#008 AIDL/corpus/hello/IHello.aidl",
           "examples/#008 AIDL/README.md",
           "examples/#008 AIDL/verification.log",
-          "examples/#008 AIDL/verification/native_20261104_followup_main.json"
+          "examples/#008 AIDL/verification/native_20261104_followup_main.json",
+          "examples/#008 AIDL/verification/native_20261225_official.json"
         ],
-        "build_command": "aidl --lang=java -I. -o .build corpus/hello/IHello.aidl",
-        "run_or_check_command": "Run the native AOSP aidl compiler with the Java target and verify the generated Binder interface, as recorded in the receipt.",
-        "expected_result": "Java IHello interface generated with GREETING, getGreeting(), Stub and Proxy.",
+        "build_command": "aidl --lang=java -I. -o .build corpus/hello/IHello.aidl\njavac -d classes -cp android.jar .build/corpus/hello/IHello.java",
+        "run_or_check_command": "javap -constants -cp classes corpus.hello.IHello",
+        "expected_result": "A Java interface IHello with GREETING = \"Hello, World!\", getGreeting(), Stub and Proxy, which javac compiles.",
         "sources": [
           "https://developer.android.com/develop/background-work/services/aidl",
           "https://developer.android.com/tools/releases/build-tools"
@@ -436,13 +437,13 @@
         "syntax_verified": true,
         "semantic_verified": true,
         "verification_status": "verified",
-        "verification_platform": "Linux 6.6.87.2-microsoft-standard-WSL2 x86_64",
-        "verification_timestamp_utc": "2026-11-04T19:57:27.223083+00:00",
-        "verification_log": "examples/#008 AIDL/verification/native_20261104_followup_main.json",
+        "verification_platform": "GitHub-hosted runner ubuntu-24.04 (image 20261129.29.1), Ubuntu 24.04.5 LTS x86_64",
+        "verification_timestamp_utc": "2026-12-25T20:05:22Z",
+        "verification_log": "examples/#008 AIDL/verification/native_20261225_official.json",
         "blockers": [],
-        "notes": "Native AOSP compiler generated the intended Binder constant, method signature, Stub and Proxy. No Android IPC or service execution was tested.",
+        "notes": "Verified on 2026-12-25 with Google's aidl of Android SDK Build Tools 37.0.0: the Java interface holds GREETING, getGreeting(), Stub and Proxy. A copy without the semicolon after the constant was refused: syntax error, unexpected identifier. The comment in the sample was Italian. It was translated into English on this day; the contract is the same. An AIDL file is a contract. No Android service was started. The run with aidl 10.0.0 of Ubuntu 24.04 (2026-11-04) stays as reference.",
         "verified_artifact_sha256": {
-          "examples/#008 AIDL/corpus/hello/IHello.aidl": "a0fad647aa362d1e95aa180aef328a9d3e27d8597ec0a5e2d07f0b331772fbe1"
+          "examples/#008 AIDL/corpus/hello/IHello.aidl": "57dfe950ba9c9d305a2127a5c7dc24286bd0a1c43a4335e6de96f703de4f82f6"
         }
       }
     },
@@ -690,16 +691,17 @@
       "example": {
         "semantic_goal": "Describe and validate the contract GET /hello, HTTP 200 text/plain, body Hello, World! + LF.",
         "validation_mode": "reference_parser_and_ast_assertions",
-        "toolchain": "Official Drafter.js 3.2.0 reference parser; Node.js (verified 22.20.0)",
+        "toolchain": "Drafter.js 3.2.0, the JavaScript build of the official API Blueprint parser, with Node.js 22.23.5, on a GitHub-hosted Ubuntu 24.04 runner",
         "files": [
           "examples/#013 API Blueprint/hello.apib",
           "examples/#013 API Blueprint/README.md",
           "examples/#013 API Blueprint/verification.log",
-          "examples/#013 API Blueprint/verify.cjs"
+          "examples/#013 API Blueprint/verify.cjs",
+          "examples/#013 API Blueprint/verification/native_20261225_official.json"
         ],
         "build_command": "npm install --prefix .tools --ignore-scripts --no-audit --no-fund drafter.js@3.2.0",
         "run_or_check_command": "node verify.cjs .tools/node_modules/drafter.js",
-        "expected_result": "No parser diagnostics; AST matches GET /hello -> 200 text/plain and exact greeting body. No live endpoint.",
+        "expected_result": "No parser diagnostics; the AST holds GET /hello -> 200 text/plain with the body Hello, World! and a newline. No server is started.",
         "sources": [
           "https://apiblueprint.org/documentation/specification.html",
           "https://apiblueprint.org/developers.html",
@@ -713,13 +715,13 @@
         "syntax_verified": true,
         "semantic_verified": true,
         "verification_status": "verified",
-        "verification_platform": "Windows x64",
-        "verification_timestamp_utc": "2026-10-08T09:33:59+00:00",
-        "verification_log": "examples/#013 API Blueprint/verification.log",
+        "verification_platform": "GitHub-hosted runner ubuntu-24.04 (image 20261129.29.1), Ubuntu 24.04.5 LTS x86_64",
+        "verification_timestamp_utc": "2026-12-25T20:05:22Z",
+        "verification_log": "examples/#013 API Blueprint/verification/native_20261225_official.json",
         "blockers": [],
-        "notes": "Authentic toolchain run: details and provenance in the log; semantics verified only within the stated goal.",
+        "notes": "Verified on 2026-12-25 with Drafter.js 3.2.0: no warnings; the AST holds GET /hello -> 200 text/plain with the greeting. A copy without the API name was refused: expected API name. Two names in the sample were Italian. They were translated into English on this day; the contract is the same. The sample describes an API. No server was started. The run on Windows (2026-10-08) stays as reference.",
         "verified_artifact_sha256": {
-          "examples/#013 API Blueprint/hello.apib": "d35eb2a499f0efc2cd3a73849a13350a5943be1dd6f054a3023fedfe00f827e2",
+          "examples/#013 API Blueprint/hello.apib": "76b9bcc1b8c78618bc341fe787ed9e0fc2fc4732aa63c9f69fbb4980473edab8",
           "examples/#013 API Blueprint/verify.cjs": "afd1abffe9174c467092878a9d57df44ce2a93bd1b4559cef44c728bd3b1f009"
         }
       }
@@ -808,18 +810,19 @@
       "example": {
         "semantic_goal": "Execute the ACPI method HWLD: write Hello World to the Debug object and return the same string.",
         "validation_mode": "compile_and_interpret",
-        "toolchain": "ACPICA iasl/acpiexec 20250807 (Windows x64)",
+        "toolchain": "ACPICA iasl and acpiexec 20250807 for Windows, on a GitHub-hosted Windows Server 2025 runner",
         "files": [
           "examples/#015 ASL/hello.asl",
           "examples/#015 ASL/README.md",
           "examples/#015 ASL/verification.log",
           "examples/#015 ASL/verify.ps1",
           "examples/#015 ASL/variants/ext-dsl-2e64736c/hello.dsl",
-          "examples/#015 ASL/variants/ext-dsl-2e64736c/README.md"
+          "examples/#015 ASL/variants/ext-dsl-2e64736c/README.md",
+          "examples/#015 ASL/verification/native_20261225_official.json"
         ],
         "build_command": "iasl hello.asl",
         "run_or_check_command": "acpiexec -b \"execute HWLD\" hello.aml",
-        "expected_result": "0 errors; ACPI Debug: \"Hello World\"; string return Hello World.",
+        "expected_result": "0 errors; ACPI Debug: \"Hello World\"; the method returns the string Hello World.",
         "sources": [
           "https://uefi.org/htmlspecs/ACPI_Spec_6_4_html/19_ASL_Reference/ACPI_Source_Language_Reference.html",
           "https://github.com/open-acpica/acpica/releases/tag/20250807"
@@ -832,14 +835,14 @@
         "syntax_verified": true,
         "semantic_verified": true,
         "verification_status": "verified",
-        "verification_platform": "Windows 11 x64 (10.0.26300)",
-        "verification_timestamp_utc": "2026-10-08T09:30:59+00:00",
-        "verification_log": "examples/#015 ASL/verification.log",
+        "verification_platform": "GitHub-hosted runner windows-2025 (image 20261213.340.1), Windows Server 2025 x64",
+        "verification_timestamp_utc": "2026-12-25T20:18:47Z",
+        "verification_log": "examples/#015 ASL/verification/native_20261225_official.json",
         "blockers": [],
-        "notes": "Real verification with the toolchain, log attached; primary documentation in the README.",
+        "notes": "Verified on 2026-12-25 with ACPICA iasl and acpiexec 20250807: HWLD printed and returned Hello World. A copy without a closing quote was refused: ASL compilation failed. A copy with another greeting and a copy that sleeps for 40 seconds were refused too. The messages of verify.ps1 were Italian. They were translated into English on this day; hello.asl did not change. verify.ps1 was also corrected. With a broken file, Windows PowerShell stopped at the first line that iasl wrote to its error stream, before the message of the script. The method ran in the ACPICA simulator, not in the firmware of a computer. The run on Windows 11 (2026-10-08) stays as reference.",
         "verified_artifact_sha256": {
           "examples/#015 ASL/hello.asl": "ed7a981550edb7914807b3c432f3f752fd9c5f834c2d130577472e5542e91282",
-          "examples/#015 ASL/verify.ps1": "4a9db34b57ad70d52f3804e177737ab7559d7aae44e82a2156b8ff9dacb746b2"
+          "examples/#015 ASL/verify.ps1": "aa4b66e785dd51b3dd5e35cb7162b314016889760815749b7a20974a5432d78a"
         },
         "verification_evidence": {
           "source": "hello.asl",
@@ -939,7 +942,7 @@
       "example": {
         "semantic_goal": "Compile and run hello.aspx in the ASP.NET Web Forms runtime; text response Hello World.",
         "validation_mode": "compile_and_server_render",
-        "toolchain": ".NET Framework 4.8; aspnet_compiler 4.8.9221.0; CLR 4.0.30319.42000; System.Web 4.0.0.0",
+        "toolchain": "Microsoft's aspnet_compiler 4.8.9221.0 and System.Web 4.0.0.0 of .NET Framework 4.8, CLR 4.0.30319.42000, on a GitHub-hosted Windows Server 2025 runner",
         "files": [
           "examples/#017 ASP.NET/hello.aspx",
           "examples/#017 ASP.NET/README.md",
@@ -958,7 +961,8 @@
           "examples/#017 ASP.NET/variants/ext-axd-2e617864/App_Code/CorpusGreetingHandler.cs",
           "examples/#017 ASP.NET/variants/ext-axd-2e617864/hello.axd",
           "examples/#017 ASP.NET/variants/ext-axd-2e617864/README.md",
-          "examples/#017 ASP.NET/variants/ext-axd-2e617864/Web.config"
+          "examples/#017 ASP.NET/variants/ext-axd-2e617864/Web.config",
+          "examples/#017 ASP.NET/verification/native_20261225_official.json"
         ],
         "build_command": "aspnet_compiler -v / -p <site-directory> <precompiled-directory>",
         "run_or_check_command": "powershell -NoProfile -File verify.ps1 -BuildDirectory <new-build-directory>",
@@ -976,15 +980,15 @@
         "syntax_verified": true,
         "semantic_verified": true,
         "verification_status": "verified",
-        "verification_platform": "Windows 11 x64 (10.0.26300)",
-        "verification_timestamp_utc": "2026-10-08T09:31:01+00:00",
-        "verification_log": "examples/#017 ASP.NET/verification.log",
+        "verification_platform": "GitHub-hosted runner windows-2025 (image 20261213.340.1), Windows Server 2025 x64",
+        "verification_timestamp_utc": "2026-12-25T20:04:04Z",
+        "verification_log": "examples/#017 ASP.NET/verification/native_20261225_official.json",
         "blockers": [],
-        "notes": "Real verification with the toolchain, log attached; primary documentation in the README.",
+        "notes": "Verified on 2026-12-25 with Microsoft's ASP.NET compiler 4.8.9221.0: the page rendered Hello World. A page without a closing quote was refused: error CS1010: Newline in constant. A page with another greeting was refused too. The messages of verify.ps1 were Italian. They were translated into English on this day; hello.aspx and VerifyHost.cs did not change. The page ran inside VerifyHost.exe. No web server was started and no network port was opened. The run on Windows 11 (2026-10-08) stays as reference.",
         "verified_artifact_sha256": {
           "examples/#017 ASP.NET/hello.aspx": "b5e97a40dd5754a99296fc60cef909466b7f14067d8bca577ee51956f58521dd",
-          "examples/#017 ASP.NET/verify.ps1": "112364c37be133b7ccb82e448fce69652f4765830f2ea1b3b7ffa38efdcb1214",
-          "examples/#017 ASP.NET/VerifyHost.cs": "203dea16d0ad5312820930d6c07394b0823e802b24a235ca8fad5274ea67e642"
+          "examples/#017 ASP.NET/VerifyHost.cs": "203dea16d0ad5312820930d6c07394b0823e802b24a235ca8fad5274ea67e642",
+          "examples/#017 ASP.NET/verify.ps1": "8009cf2aea9e905c46b7b6fa8c163de3d87ecd61393b0be4c3577869483391ea"
         },
         "verification_evidence": {
           "source": "hello.aspx",
@@ -4498,7 +4502,7 @@
           "examples/#080 Browserslist/verify.cjs"
         ],
         "build_command": null,
-        "run_or_check_command": "node verify.cjs <directory-node_modules-con-browserslist>",
+        "run_or_check_command": "node verify.cjs <node_modules-directory-with-browserslist>",
         "expected_result": "chrome 100\nfirefox 100\nPASS: expected explicit browser targets",
         "sources": [
           "https://github.com/browserslist/browserslist"
@@ -22972,15 +22976,16 @@
       "example": {
         "semantic_goal": "Compile a literate Agda program that uses IO.Main to print the greeting.",
         "validation_mode": "agda_literate_parse_typecheck_compile_run",
-        "toolchain": "Agda version 2.6.3 / Ubuntu agda-stdlib / GHC",
+        "toolchain": "Agda 2.6.3 with agda-stdlib 1.7.3 and GHC 9.4.7 (Ubuntu packages), on a GitHub-hosted Ubuntu 24.04 runner",
         "files": [
           "examples/#391 Literate Agda/Hello.lagda",
           "examples/#391 Literate Agda/README.md",
-          "examples/#391 Literate Agda/verification/native_20261118_main.json"
+          "examples/#391 Literate Agda/verification/native_20261118_main.json",
+          "examples/#391 Literate Agda/verification/native_20261225_official.json"
         ],
-        "build_command": null,
-        "run_or_check_command": "agda --guardedness -i /usr/share/agda-stdlib --compile Hello.lagda; ./Hello",
-        "expected_result": "Code blocks selected; Main type accepted; the runtime prints Hello, World!.",
+        "build_command": "agda --guardedness -i /usr/share/agda-stdlib -i . --compile Hello.lagda",
+        "run_or_check_command": "./Hello",
+        "expected_result": "stdout Hello, World! and a newline; exit 0.",
         "sources": [
           "https://agda.readthedocs.io/en/latest/tools/literate-programming.html",
           "https://agda.github.io/agda-stdlib/v2.0/IO.html"
@@ -22993,13 +22998,13 @@
         "syntax_verified": true,
         "semantic_verified": true,
         "verification_status": "verified",
-        "verification_platform": "Linux-6.6.87.2-microsoft-standard-WSL2-x86_64-with-glibc2.39",
-        "verification_timestamp_utc": "2026-11-18T16:29:44.300849+00:00",
-        "verification_log": "examples/#391 Literate Agda/verification/native_20261118_main.json",
+        "verification_platform": "GitHub-hosted runner ubuntu-24.04 (image 20261129.29.1), Ubuntu 24.04.5 LTS x86_64",
+        "verification_timestamp_utc": "2026-12-25T20:05:22Z",
+        "verification_log": "examples/#391 Literate Agda/verification/native_20261225_official.json",
         "blockers": [],
-        "notes": "Agda selected the literate code block, typechecked the original source against the standard IO library and compiled it with the native GHC backend. The executable printed the greeting.",
+        "notes": "Verified on 2026-12-25 with Agda 2.6.3 and GHC 9.4.7: compiled; printed Hello, World!. A copy with the sentence inside the code block was refused: Parse error. The sentence in the sample was Italian. It was translated into English on this day; the code is the same. The run on WSL Ubuntu (2026-11-18) stays as reference.",
         "verified_artifact_sha256": {
-          "examples/#391 Literate Agda/Hello.lagda": "e803398e68cc3a6e513d337f92fae21627b8c76330dbb4699242f055be8a4ad2"
+          "examples/#391 Literate Agda/Hello.lagda": "a3f597765bc63a2b92c564420bea1f1f043d67e3072e86d19c29892db187ab41"
         }
       }
     },
@@ -23026,7 +23031,7 @@
       "example": {
         "semantic_goal": "Compile indented code in a Literate CoffeeScript document and print the greeting.",
         "validation_mode": "official_coffeescript_literate_compile_node_execute",
-        "toolchain": "coffeescript 2.7.0; Node 22.20.0",
+        "toolchain": "CoffeeScript 2.7.0 with Node.js 22.23.5, on a GitHub-hosted Ubuntu 24.04 runner",
         "files": [
           "examples/#392 Literate CoffeeScript/README.md",
           "examples/#392 Literate CoffeeScript/hello.litcoffee",
@@ -23034,11 +23039,12 @@
           "examples/#392 Literate CoffeeScript/verification/result.json",
           "examples/#392 Literate CoffeeScript/variants/coffee-md-862b0193/hello.coffee.md",
           "examples/#392 Literate CoffeeScript/variants/coffee-md-862b0193/package.json",
-          "examples/#392 Literate CoffeeScript/variants/coffee-md-862b0193/README.md"
+          "examples/#392 Literate CoffeeScript/variants/coffee-md-862b0193/README.md",
+          "examples/#392 Literate CoffeeScript/verification/native_20261225_official.json"
         ],
-        "build_command": null,
-        "run_or_check_command": "npm install; npx coffee hello.litcoffee",
-        "expected_result": "Prose ignored, indented code compiled; stdout Hello, World! plus newline.",
+        "build_command": "npm install",
+        "run_or_check_command": "npx coffee hello.litcoffee",
+        "expected_result": "stdout Hello, World! and a newline; exit 0. The text around the code is not run.",
         "sources": [
           "https://coffeescript.org/#literate",
           "https://github.com/jashkenas/coffeescript"
@@ -23051,13 +23057,13 @@
         "syntax_verified": true,
         "semantic_verified": true,
         "verification_status": "verified",
-        "verification_platform": "Windows x64",
-        "verification_timestamp_utc": "2026-10-08T12:48:17.110423+00:00",
-        "verification_log": "examples/#392 Literate CoffeeScript/verification/result.json",
+        "verification_platform": "GitHub-hosted runner ubuntu-24.04 (image 20261129.29.1), Ubuntu 24.04.5 LTS x86_64",
+        "verification_timestamp_utc": "2026-12-25T20:05:22Z",
+        "verification_log": "examples/#392 Literate CoffeeScript/verification/native_20261225_official.json",
         "blockers": [],
-        "notes": "The .litcoffee format is recognized by the official compiler; execution on the Node runtime is real. The block is not extracted manually to count the verification.",
+        "notes": "Verified on 2026-12-25 with CoffeeScript 2.7.0: printed Hello, World!. A copy without the closing quote was refused (error: missing \"), and so was a copy with the sentence indented like code. The sentence in the sample was Italian. It was translated into English on this day; the code is the same. The run on Windows (2026-10-08) stays as reference.",
         "verified_artifact_sha256": {
-          "examples/#392 Literate CoffeeScript/hello.litcoffee": "47a98ff081bd84d8e6256f4931fd20d4e684fa704b1042f6e75b25b01a62a084",
+          "examples/#392 Literate CoffeeScript/hello.litcoffee": "17377baaa6aac2acbc092b78362f62f031795f2a701b6529252f64d474ac6794",
           "examples/#392 Literate CoffeeScript/package.json": "f4996b9974b12a80f0c6b5a867c49809c02a052f28a0b98bb1b68dc023e5bfeb"
         }
       }
@@ -23085,15 +23091,16 @@
       "example": {
         "semantic_goal": "Interpret a Bird-style literate Haskell program that prints the greeting.",
         "validation_mode": "hugs98_native_literate_parse_typecheck_io",
-        "toolchain": "Genuine Hugs98 September 2006; Ubuntu package 98.200609.21-6build3 Haskell98 mode",
+        "toolchain": "GHC 9.14.1, and Hugs 98 of September 2006 (Ubuntu package 98.200609.21-6build3), on a GitHub-hosted Ubuntu 24.04 runner",
         "files": [
           "examples/#393 Literate Haskell/README.md",
           "examples/#393 Literate Haskell/hello.lhs",
-          "examples/#393 Literate Haskell/verification/result.json"
+          "examples/#393 Literate Haskell/verification/result.json",
+          "examples/#393 Literate Haskell/verification/native_20261225_official.json"
         ],
-        "build_command": null,
-        "run_or_check_command": "HUGSDIR=<libreria-hugs> runhugs +98 -P<percorsi-librerie-bundled> hello.lhs",
-        "expected_result": "> lines recognized; main : IO (); output Hello, World! plus newline.",
+        "build_command": "ghc -v0 hello.lhs -o hello",
+        "run_or_check_command": "./hello; runhugs +98 hello.lhs",
+        "expected_result": "stdout Hello, World! and a newline from both programs; exit 0.",
         "sources": [
           "https://www.haskell.org/onlinereport/literate.html",
           "https://www.haskell.org/hugs/"
@@ -23106,13 +23113,13 @@
         "syntax_verified": true,
         "semantic_verified": true,
         "verification_status": "verified",
-        "verification_platform": "WSL Ubuntu 24.04.3 x86_64",
-        "verification_timestamp_utc": "2026-10-08T12:51:44.086941+00:00",
-        "verification_log": "examples/#393 Literate Haskell/verification/result.json",
+        "verification_platform": "GitHub-hosted runner ubuntu-24.04 (image 20261129.29.1), Ubuntu 24.04.5 LTS x86_64",
+        "verification_timestamp_utc": "2026-12-25T20:05:22Z",
+        "verification_log": "examples/#393 Literate Haskell/verification/native_20261225_official.json",
         "blockers": [],
-        "notes": "The original Hugs98 interpreter parses .lhs directly and checks types; it was not converted to .hs by a custom parser. The Haskell98 and base libraries are those of the tool. It is a check against the Haskell98 standard, with no modern GHC claim.",
+        "notes": "Verified on 2026-12-25 with GHC 9.14.1 and Hugs 98: both printed Hello, World!. A copy with the sentence marked as code was refused by both programs: a syntax error in Hugs, a parse error in GHC. The sentence in the sample was Italian. It was translated into English on this day; the code is the same. The run with Hugs 98 on WSL Ubuntu (2026-10-08) stays as reference.",
         "verified_artifact_sha256": {
-          "examples/#393 Literate Haskell/hello.lhs": "93bd34207a3ba1164dee9b44b99b518c7e6d7c63995b39535bda63a27f13d0f1"
+          "examples/#393 Literate Haskell/hello.lhs": "d33f15515f387cafcf6bcd22fe7b435de3f3577214cf4d2905a8dfd01dde95f4"
         }
       }
     },
@@ -45142,7 +45149,7 @@
           "examples/#765 WebAssembly/variants/wast-39778c33/README.md"
         ],
         "build_command": null,
-        "run_or_check_command": "node verify.cjs <prefisso-npm> <directory-output-esterna>",
+        "run_or_check_command": "node verify.cjs <npm-prefix> <external-output-directory>",
         "expected_result": "Hello, World! and PASS after compilation, instantiation and memory read.",
         "primary_artifacts": [
           "examples/#765 WebAssembly/hello.wat"
@@ -45261,7 +45268,7 @@
           "examples/#767 WebIDL/verify.cjs"
         ],
         "build_command": null,
-        "run_or_check_command": "node verify.cjs <prefisso-npm>",
+        "run_or_check_command": "node verify.cjs <npm-prefix>",
         "expected_result": "Hello, World! and PASS for enum and contract signature.",
         "primary_artifacts": [
           "examples/#767 WebIDL/hello.webidl"
@@ -46081,7 +46088,7 @@
           "examples/#780 X Font Directory Index/verify.py"
         ],
         "build_command": null,
-        "run_or_check_command": "python3 verify.py <directory-font-output-esterna>",
+        "run_or_check_command": "python3 verify.py <external-font-output-directory>",
         "expected_result": "Generated index equal to fonts.dir, alias Hello, World! resolved by Xvfb and PASS.",
         "primary_artifacts": [
           "examples/#780 X Font Directory Index/fonts.alias",

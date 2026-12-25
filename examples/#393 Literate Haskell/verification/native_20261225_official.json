@@ -1,0 +1,80 @@
+{
+  "schema_version": 1,
+  "ordinal": 393,
+  "language": "Literate Haskell",
+  "timestamp_utc": "2026-12-25T20:05:22Z",
+  "platform": "GitHub-hosted runner ubuntu-24.04 (image 20261129.29.1), Ubuntu 24.04.5 LTS x86_64",
+  "scope": "Main sample, unchanged, with the official or reference program of its language or format.",
+  "toolchain": "GHC 9.14.1, and Hugs 98 of September 2006 (Ubuntu package 98.200609.21-6build3)",
+  "toolchain_detail": {
+    "source": "https://www.haskell.org/onlinereport/literate.html",
+    "license": "BSD",
+    "limits": [
+      "The sentence in the sample was Italian. It was translated into English on this day; the code is the same."
+    ]
+  },
+  "ci": {
+    "workflow": ".github/workflows/capture-screenshots.yml",
+    "workflow_commit": "a6d7cef2e427e989455b1dbc14e02306a3a2d969",
+    "workflow_commit_note": "Commit of the temporary branch english-samples-check, which was deleted after the runs. The script of this sample was published unchanged.",
+    "script": "tools/official/393.sh",
+    "script_sha256": "9a3a3047bb22abab920fd324e4bfd27f1f8ea02e363a15a2499cfd8769d9e9c8",
+    "run_url": "https://github.com/amrierscuo/github-linguist-hello-world-corpus/actions/runs/51840617014",
+    "job_url": "https://github.com/amrierscuo/github-linguist-hello-world-corpus/actions/runs/51840617014/job/160270354682"
+  },
+  "cases": [
+    {
+      "extension": ".lhs",
+      "folder": ".",
+      "files": [
+        "hello.lhs"
+      ],
+      "sha256": {
+        "hello.lhs": "d33f15515f387cafcf6bcd22fe7b435de3f3577214cf4d2905a8dfd01dde95f4"
+      },
+      "commands": [
+        "runhugs +98 hello.lhs",
+        "ghc -v0 hello.lhs -o hello",
+        "./hello"
+      ],
+      "exit_code": 0,
+      "output": [
+        "Hello, World!",
+        "Hello, World!"
+      ],
+      "control": "A copy with the sentence marked as code was refused by both programs: a syntax error in Hugs, a parse error in GHC.",
+      "expected": "stdout Hello, World! and a newline from both programs; exit 0.",
+      "result": "verified"
+    }
+  ],
+  "log": [
+    "hugs\t98.200609.21-6build3",
+    "Version: September 2006",
+    "The Glorious Glasgow Haskell Compilation System, version 9.14.1",
+    "sample sha256: d33f15515f387cafcf6bcd22fe7b435de3f3577214cf4d2905a8dfd01dde95f4  hello.lhs",
+    "---- Hugs",
+    "Hello, World!",
+    "PASS: exactly the expected output",
+    "---- GHC",
+    "Hello, World!",
+    "PASS: exactly the expected output",
+    "the control has the sentence marked as code:",
+    "> The lines that start with > are the program.",
+    "runhugs: Error occurred",
+    "ERROR \"bad.lhs\":3 - Syntax error in declaration (unexpected symbol \"the\")",
+    "",
+    "",
+    "PASS: broken copy refused, exit code 1",
+    "bad.lhs:5:3: error: [GHC-58481]",
+    "    parse error (possibly incorrect indentation or mismatched brackets)",
+    "  |",
+    "5 | > module Main where",
+    "  |   ^",
+    "",
+    "PASS: broken copy refused, exit code 1"
+  ],
+  "log_note": "Complete output of the check script. Messages of the package manager were left out.",
+  "syntax_verified": true,
+  "semantic_verified": true,
+  "screenshot": null
+}

@@ -1,6 +1,6 @@
 Hello, World! in Literate Haskell
 
-Le righe introdotte da > costituiscono il programma.
+The lines that start with > are the program.
 
 > module Main where
 >

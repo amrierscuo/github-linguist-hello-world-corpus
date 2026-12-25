@@ -13,7 +13,7 @@ indicates an external temporary directory; dependencies and compiled products ar
 part of the deliverable.
 
 ```text
-codeql query compile consumer.ql; codeql query run consumer.ql --database=<database-C-piccolo-esterno>
+codeql query compile consumer.ql; codeql query run consumer.ql --database=<small-external-C-database>
 ```
 
 Expected result: Hello, World!

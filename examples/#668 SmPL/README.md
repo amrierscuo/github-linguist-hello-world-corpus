@@ -20,8 +20,8 @@ gcc -std=c11 -Wall -Wextra -pedantic <output>/build/hello.c -o <output>/build/he
 <output>/build/hello
 ```
 
-For the extracted package, use the `<prefisso>/usr/bin/spatch` path and set
-`COCCINELLE_HOME=<prefisso>/usr/lib/coccinelle`, as in the real log.
+For the extracted package, use the `<prefix>/usr/bin/spatch` path and set
+`COCCINELLE_HOME=<prefix>/usr/lib/coccinelle`, as in the real log.
 Result: patch applied, successful compilation and `Hello, World!` followed by LF,
 exit code 0. The generated source contains the replacement and no longer contains
 the previous call.

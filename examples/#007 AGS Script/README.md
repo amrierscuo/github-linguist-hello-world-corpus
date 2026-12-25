@@ -30,8 +30,8 @@ link for a room event. If the template already has the handler,
 add the `Display` call without defining two functions.
 
 Actual compilation command: `Build > Build EXE` in the AGS Editor. Command to
-run the compiled game on Windows: `Compiled/Windows/<nome_gioco>.exe`,
-where `<nome_gioco>` is the Game file name of the host project.
+run the compiled game on Windows: `Compiled/Windows/<game_name>.exe`,
+where `<game_name>` is the Game file name of the host project.
 A window with `Hello, World!` appears on entering the room, after the fade-in.
 
 The `.asc` file is the source unit of the example; this folder does not contain

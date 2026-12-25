@@ -13,7 +13,7 @@ indicates an external temporary directory; dependencies and compiled products ar
 part of the deliverable.
 
 ```text
-docker build -f hello.containerfile -t corpus-greeting <contesto-temporaneo>; docker run --rm corpus-greeting
+docker build -f hello.containerfile -t corpus-greeting <temporary-context>; docker run --rm corpus-greeting
 ```
 
 Expected result: Parser: FROM alpine:3.22.2 and exec-form CMD correct; expected runtime stdout Hello, World! plus newline, exit 0.

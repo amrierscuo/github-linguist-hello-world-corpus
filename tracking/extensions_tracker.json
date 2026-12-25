@@ -272,21 +272,21 @@
       "artifact_created": true,
       "syntax_verified": true,
       "semantic_verified": true,
-      "verification_log": "examples/#008 AIDL/verification/native_20261104_followup_main.json",
+      "verification_log": "examples/#008 AIDL/verification/native_20261225_official.json",
       "verified_artifact_sha256": {
-        "examples/#008 AIDL/corpus/hello/IHello.aidl": "a0fad647aa362d1e95aa180aef328a9d3e27d8597ec0a5e2d07f0b331772fbe1"
+        "examples/#008 AIDL/corpus/hello/IHello.aidl": "57dfe950ba9c9d305a2127a5c7dc24286bd0a1c43a4335e6de96f703de4f82f6"
       },
       "based_on": null,
       "documentation": "examples/#008 AIDL/README.md",
       "supporting_files": [],
-      "validation_command": "aidl --lang=java -I. -o .build corpus/hello/IHello.aidl",
-      "expected_result": "Java IHello interface generated with GREETING, getGreeting(), Stub and Proxy.",
+      "validation_command": "aidl --lang=java -I. -o .build corpus/hello/IHello.aidl; javac -d classes -cp android.jar .build/corpus/hello/IHello.java; javap -constants -cp classes corpus.hello.IHello",
+      "expected_result": "A Java interface IHello with GREETING = \"Hello, World!\", getGreeting(), Stub and Proxy, which javac compiles.",
       "sources": [
         "https://developer.android.com/develop/background-work/services/aidl",
         "https://developer.android.com/tools/releases/build-tools"
       ],
       "blockers": [],
-      "notes": "Native AOSP compiler generated the intended Binder constant, method signature, Stub and Proxy. No Android IPC or service execution was tested."
+      "notes": "Verified on 2026-12-25 with Google's aidl of Android SDK Build Tools 37.0.0: the Java interface holds GREETING, getGreeting(), Stub and Proxy. A copy without the semicolon after the constant was refused: syntax error, unexpected identifier. The comment in the sample was Italian. It was translated into English on this day; the contract is the same. An AIDL file is a contract. No Android service was started. The run with aidl 10.0.0 of Ubuntu 24.04 (2026-11-04) stays as reference."
     },
     {
       "language_ordinal": 9,
@@ -442,22 +442,22 @@
       "artifact_created": true,
       "syntax_verified": true,
       "semantic_verified": true,
-      "verification_log": "examples/#013 API Blueprint/verification.log",
+      "verification_log": "examples/#013 API Blueprint/verification/native_20261225_official.json",
       "verified_artifact_sha256": {
-        "examples/#013 API Blueprint/hello.apib": "d35eb2a499f0efc2cd3a73849a13350a5943be1dd6f054a3023fedfe00f827e2"
+        "examples/#013 API Blueprint/hello.apib": "76b9bcc1b8c78618bc341fe787ed9e0fc2fc4732aa63c9f69fbb4980473edab8"
       },
       "based_on": null,
       "documentation": "examples/#013 API Blueprint/README.md",
       "supporting_files": [],
-      "validation_command": "node verify.cjs .tools/node_modules/drafter.js",
-      "expected_result": "No parser diagnostics; AST matches GET /hello -> 200 text/plain and exact greeting body. No live endpoint.",
+      "validation_command": "npm install --prefix .tools --ignore-scripts --no-audit --no-fund drafter.js@3.2.0; node verify.cjs .tools/node_modules/drafter.js",
+      "expected_result": "No parser diagnostics; the AST holds GET /hello -> 200 text/plain with the body Hello, World! and a newline. No server is started.",
       "sources": [
         "https://apiblueprint.org/documentation/specification.html",
         "https://apiblueprint.org/developers.html",
         "https://github.com/apiaryio/drafter.js"
       ],
       "blockers": [],
-      "notes": "Authentic toolchain run: details and provenance in the log; semantics verified only within the stated goal."
+      "notes": "Verified on 2026-12-25 with Drafter.js 3.2.0: no warnings; the AST holds GET /hello -> 200 text/plain with the greeting. A copy without the API name was refused: expected API name. Two names in the sample were Italian. They were translated into English on this day; the contract is the same. The sample describes an API. No server was started. The run on Windows (2026-10-08) stays as reference."
     },
     {
       "language_ordinal": 14,
@@ -529,21 +529,21 @@
       "artifact_created": true,
       "syntax_verified": true,
       "semantic_verified": true,
-      "verification_log": "examples/#015 ASL/verification.log",
+      "verification_log": "examples/#015 ASL/verification/native_20261225_official.json",
       "verified_artifact_sha256": {
         "examples/#015 ASL/hello.asl": "ed7a981550edb7914807b3c432f3f752fd9c5f834c2d130577472e5542e91282"
       },
       "based_on": null,
       "documentation": "examples/#015 ASL/README.md",
       "supporting_files": [],
-      "validation_command": "acpiexec -b \"execute HWLD\" hello.aml",
-      "expected_result": "0 errors; ACPI Debug: \"Hello World\"; string return Hello World.",
+      "validation_command": "powershell -NoProfile -File verify.ps1 -AcpicaDirectory <acpica-directory> -BuildDirectory <new-build-directory>",
+      "expected_result": "0 errors; ACPI Debug: \"Hello World\"; the method returns the string Hello World.",
       "sources": [
         "https://uefi.org/htmlspecs/ACPI_Spec_6_4_html/19_ASL_Reference/ACPI_Source_Language_Reference.html",
         "https://github.com/open-acpica/acpica/releases/tag/20250807"
       ],
       "blockers": [],
-      "notes": "Real verification with the toolchain, log attached; primary documentation in the README."
+      "notes": "Verified on 2026-12-25 with ACPICA iasl and acpiexec 20250807: HWLD printed and returned Hello World. A copy without a closing quote was refused: ASL compilation failed. A copy with another greeting and a copy that sleeps for 40 seconds were refused too. The messages of verify.ps1 were Italian. They were translated into English on this day; hello.asl did not change. verify.ps1 was also corrected. With a broken file, Windows PowerShell stopped at the first line that iasl wrote to its error stream, before the message of the script. The method ran in the ACPICA simulator, not in the firmware of a computer. The run on Windows 11 (2026-10-08) stays as reference."
     },
     {
       "language_ordinal": 15,
@@ -6617,7 +6617,7 @@
         "examples/#129 CodeQL/variants/ext-qll-2e716c6c/consumer.ql",
         "examples/#129 CodeQL/variants/ext-qll-2e716c6c/qlpack.yml"
       ],
-      "validation_command": "codeql query compile consumer.ql; codeql query run consumer.ql --database=<database-C-piccolo-esterno>",
+      "validation_command": "codeql query compile consumer.ql; codeql query run consumer.ql --database=<small-external-C-database>",
       "expected_result": "Hello, World!",
       "sources": [
         "https://codeql.github.com/docs/ql-language-reference/queries/",
@@ -8492,7 +8492,7 @@
       "based_on": "examples/#168 Dockerfile/Dockerfile",
       "documentation": "examples/#168 Dockerfile/variants/ext-dockerfile-2e646f636b657266696c65/README.md",
       "supporting_files": [],
-      "validation_command": "docker build -f hello.dockerfile -t corpus-greeting <contesto-temporaneo>; docker run --rm corpus-greeting",
+      "validation_command": "docker build -f hello.dockerfile -t corpus-greeting <temporary-context>; docker run --rm corpus-greeting",
       "expected_result": "Parser: FROM alpine:3.22.2 and exec-form CMD correct; expected runtime stdout Hello, World! plus newline, exit 0.",
       "sources": [
         "https://docs.docker.com/reference/dockerfile/",
@@ -8520,7 +8520,7 @@
       "based_on": "examples/#168 Dockerfile/Dockerfile",
       "documentation": "examples/#168 Dockerfile/variants/ext-containerfile-2e636f6e7461696e657266696c65/README.md",
       "supporting_files": [],
-      "validation_command": "docker build -f hello.containerfile -t corpus-greeting <contesto-temporaneo>; docker run --rm corpus-greeting",
+      "validation_command": "docker build -f hello.containerfile -t corpus-greeting <temporary-context>; docker run --rm corpus-greeting",
       "expected_result": "Parser: FROM alpine:3.22.2 and exec-form CMD correct; expected runtime stdout Hello, World! plus newline, exit 0.",
       "sources": [
         "https://docs.docker.com/reference/dockerfile/",
@@ -14710,7 +14710,7 @@
       "based_on": null,
       "documentation": "examples/#275 HAProxy/README.md",
       "supporting_files": [],
-      "validation_command": "haproxy -c -f haproxy.cfg; python3 verify.py <prefix-pacchetti-haproxy> haproxy.cfg",
+      "validation_command": "haproxy -c -f haproxy.cfg; python3 verify.py <haproxy-package-prefix> haproxy.cfg",
       "expected_result": "HTTP 200; body Hello, World!; PASS; process terminated.",
       "sources": [
         "https://www.haproxy.org/download/2.8/doc/configuration.txt",
@@ -21950,21 +21950,21 @@
       "artifact_created": true,
       "syntax_verified": true,
       "semantic_verified": true,
-      "verification_log": "examples/#391 Literate Agda/verification/native_20261118_main.json",
+      "verification_log": "examples/#391 Literate Agda/verification/native_20261225_official.json",
       "verified_artifact_sha256": {
-        "examples/#391 Literate Agda/Hello.lagda": "e803398e68cc3a6e513d337f92fae21627b8c76330dbb4699242f055be8a4ad2"
+        "examples/#391 Literate Agda/Hello.lagda": "a3f597765bc63a2b92c564420bea1f1f043d67e3072e86d19c29892db187ab41"
       },
       "based_on": null,
       "documentation": "examples/#391 Literate Agda/README.md",
       "supporting_files": [],
-      "validation_command": "agda -i <agda-stdlib/src> --compile Hello.lagda; run the main compiled by the Agda/GHC toolchain",
-      "expected_result": "Code blocks selected; Main type accepted; the runtime prints Hello, World!.",
+      "validation_command": "agda --guardedness -i /usr/share/agda-stdlib -i . --compile Hello.lagda; ./Hello",
+      "expected_result": "stdout Hello, World! and a newline; exit 0.",
       "sources": [
         "https://agda.readthedocs.io/en/latest/tools/literate-programming.html",
         "https://agda.github.io/agda-stdlib/v2.0/IO.html"
       ],
       "blockers": [],
-      "notes": "Agda selected the literate code block, typechecked the original source against the standard IO library and compiled it with the native GHC backend. The executable printed the greeting."
+      "notes": "Verified on 2026-12-25 with Agda 2.6.3 and GHC 9.4.7: compiled; printed Hello, World!. A copy with the sentence inside the code block was refused: Parse error. The sentence in the sample was Italian. It was translated into English on this day; the code is the same. The run on WSL Ubuntu (2026-11-18) stays as reference."
     },
     {
       "language_ordinal": 392,
@@ -21977,21 +21977,21 @@
       "artifact_created": true,
       "syntax_verified": true,
       "semantic_verified": true,
-      "verification_log": "examples/#392 Literate CoffeeScript/verification/result.json",
+      "verification_log": "examples/#392 Literate CoffeeScript/verification/native_20261225_official.json",
       "verified_artifact_sha256": {
-        "examples/#392 Literate CoffeeScript/hello.litcoffee": "47a98ff081bd84d8e6256f4931fd20d4e684fa704b1042f6e75b25b01a62a084"
+        "examples/#392 Literate CoffeeScript/hello.litcoffee": "17377baaa6aac2acbc092b78362f62f031795f2a701b6529252f64d474ac6794"
       },
       "based_on": null,
       "documentation": "examples/#392 Literate CoffeeScript/README.md",
       "supporting_files": [],
       "validation_command": "npm install; npx coffee hello.litcoffee",
-      "expected_result": "Prose ignored, indented code compiled; stdout Hello, World! plus newline.",
+      "expected_result": "stdout Hello, World! and a newline; exit 0. The text around the code is not run.",
       "sources": [
         "https://coffeescript.org/#literate",
         "https://github.com/jashkenas/coffeescript"
       ],
       "blockers": [],
-      "notes": "The .litcoffee format is recognized by the official compiler; execution on the Node runtime is real. The block is not extracted manually to count the verification."
+      "notes": "Verified on 2026-12-25 with CoffeeScript 2.7.0: printed Hello, World!. A copy without the closing quote was refused (error: missing \"), and so was a copy with the sentence indented like code. The sentence in the sample was Italian. It was translated into English on this day; the code is the same. The run on Windows (2026-10-08) stays as reference."
     },
     {
       "language_ordinal": 392,
@@ -22033,21 +22033,21 @@
       "artifact_created": true,
       "syntax_verified": true,
       "semantic_verified": true,
-      "verification_log": "examples/#393 Literate Haskell/verification/result.json",
+      "verification_log": "examples/#393 Literate Haskell/verification/native_20261225_official.json",
       "verified_artifact_sha256": {
-        "examples/#393 Literate Haskell/hello.lhs": "93bd34207a3ba1164dee9b44b99b518c7e6d7c63995b39535bda63a27f13d0f1"
+        "examples/#393 Literate Haskell/hello.lhs": "d33f15515f387cafcf6bcd22fe7b435de3f3577214cf4d2905a8dfd01dde95f4"
       },
       "based_on": null,
       "documentation": "examples/#393 Literate Haskell/README.md",
       "supporting_files": [],
-      "validation_command": "HUGSDIR=<libreria-hugs> runhugs +98 -P<percorsi-librerie-bundled> hello.lhs",
-      "expected_result": "> lines recognized; main : IO (); output Hello, World! plus newline.",
+      "validation_command": "runhugs +98 hello.lhs; ghc -v0 hello.lhs -o hello; ./hello",
+      "expected_result": "stdout Hello, World! and a newline from both programs; exit 0.",
       "sources": [
         "https://www.haskell.org/onlinereport/literate.html",
         "https://www.haskell.org/hugs/"
       ],
       "blockers": [],
-      "notes": "The original Hugs98 interpreter parses .lhs directly and checks types; it was not converted to .hs by a custom parser. The Haskell98 and base libraries are those of the tool. It is a check against the Haskell98 standard, with no modern GHC claim."
+      "notes": "Verified on 2026-12-25 with GHC 9.14.1 and Hugs 98: both printed Hello, World!. A copy with the sentence marked as code was refused by both programs: a syntax error in Hugs, a parse error in GHC. The sentence in the sample was Italian. It was translated into English on this day; the code is the same. The run with Hugs 98 on WSL Ubuntu (2026-10-08) stays as reference."
     },
     {
       "language_ordinal": 394,
@@ -42856,7 +42856,7 @@
       "based_on": null,
       "documentation": "examples/#765 WebAssembly/README.md",
       "supporting_files": [],
-      "validation_command": "node verify.cjs <prefisso-npm> <directory-output-esterna>",
+      "validation_command": "node verify.cjs <npm-prefix> <external-output-directory>",
       "expected_result": "Hello, World! and PASS after compilation, instantiation and memory read.",
       "sources": [
         "https://webassembly.github.io/spec/core/text/modules.html",
@@ -42910,7 +42910,7 @@
       "based_on": null,
       "documentation": "examples/#767 WebIDL/README.md",
       "supporting_files": [],
-      "validation_command": "node verify.cjs <prefisso-npm>",
+      "validation_command": "node verify.cjs <npm-prefix>",
       "expected_result": "Hello, World! and PASS for enum and contract signature.",
       "sources": [
         "https://webidl.spec.whatwg.org/",
@@ -43626,7 +43626,7 @@
       "based_on": null,
       "documentation": "examples/#783 XC/README.md",
       "supporting_files": [],
-      "validation_command": "xcc -target=<target-XMOS-di-prova> hello.xc -o hello.xe; xsim hello.xe",
+      "validation_command": "xcc -target=<XMOS-test-target> hello.xc -o hello.xe; xsim hello.xe",
       "expected_result": "Hello, World!",
       "sources": [
         "https://www.xmos.com/download/XMOS-Programming-Guide-%28documentation%29%28F%29.pdf"

@@ -1,22 +1,74 @@
-# windows.ps1: runs unchanged main samples with Microsoft's own tools for their format. It always ends with 0.
+# windows.ps1 [NNN ...]: runs unchanged main samples on Windows with the original program of their language or format, all of them without numbers.
+# It always ends with 0.
+param([string[]]$only)
 $ErrorActionPreference = 'Stop'; $ProgressPreference = 'SilentlyContinue'
 $out = "$env:RUNNER_TEMP\official"; New-Item -ItemType Directory -Force $out | Out-Null
-$vs = & "${env:ProgramFiles(x86)}\Microsoft Visual Studio\Installer\vswhere.exe" -latest -products '*' -property installationPath
-function Copy-Sample([string]$id, [string]$file) {
+function Copy-Sample([string]$id, [string[]]$files) {
   $dir = (Get-ChildItem 'examples' -Directory | Where-Object { $_.Name.StartsWith("#$id ") }).FullName
   $work = "$env:RUNNER_TEMP\w$id"; New-Item -ItemType Directory -Force $work | Out-Null
-  Copy-Item -LiteralPath "$dir\$file" "$work\$file"; Set-Location $work
-  'sample sha256: ' + (Get-FileHash $file).Hash.ToLower() + "  $file"
+  foreach ($file in $files) { Copy-Item -LiteralPath "$dir\$file" "$work\$file" }; Set-Location $work
+  foreach ($file in $files) { 'sample sha256: ' + (Get-FileHash $file).Hash.ToLower() + "  $file" }
 }
 # native tools run from a command file, so their messages do not count as PowerShell errors
 function Invoke-Tool([string[]]$lines) {
+  $vs = & "${env:ProgramFiles(x86)}\Microsoft Visual Studio\Installer\vswhere.exe" -latest -products '*' -property installationPath
   @('@echo off', "call `"$vs\VC\Auxiliary\Build\vcvars64.bat`" >nul") + ($lines | ForEach-Object { "$_ || exit /b 1" }) | Out-File run.cmd -Encoding ascii
   cmd /c '.\run.cmd 2>&1'; "exit code $LASTEXITCODE"
 }
+# verify.ps1 of a sample in a new PowerShell, as its README says; $verifyExit is its exit code
+function Invoke-Verify([string]$folder, [string[]]$arguments) {
+  $ErrorActionPreference = 'Continue'
+  & "$PSHOME\powershell.exe" -NoProfile -ExecutionPolicy Bypass -File "$folder\verify.ps1" @arguments 2>&1 | ForEach-Object { "$_" }
+  $script:verifyExit = $LASTEXITCODE
+}
+# a control: verify.ps1 must fail with exactly this message
+function Test-Refusal([string]$what, [string]$folder, [string[]]$arguments, [string]$message) {
+  $lines = @(Invoke-Verify $folder $arguments)
+  if ($verifyExit -eq 0 -or $lines -cnotcontains $message) { $lines; throw "CONTROL, ${what}: the message '$message' did not come" }
+  $lines | Where-Object { $_ -match 'error|^FAIL|^Hello' -and $_ -notmatch '^\s*\+' } | ForEach-Object { '  ' + ($_.Trim() -replace [regex]::Escape("$PWD\"), '') } | Select-Object -First 3
+  "PASS: $what, refused: $message"
+}
+# a copy of the working folder with one text replaced
+function New-Copy([string]$name, [string]$file, [string]$old, [string]$new) {
+  New-Item -ItemType Directory $name | Out-Null; Get-ChildItem -File | Copy-Item -Destination $name
+  $text = [IO.File]::ReadAllText("$PWD\$file"); if (-not $text.Contains($old)) { throw "nothing to replace in $file" }
+  [IO.File]::WriteAllText("$PWD\$name\$file", $text.Replace($old, $new)); "$PWD\$name"
+}
 function Invoke-Check([string]$id, [scriptblock]$body) {
+  if ($only -and $only -notcontains $id) { return }
   "::group::$id"; $code = 0; $back = Get-Location
   try { & $body *>&1 | Tee-Object "$out\$id.log" } catch { "FAILED: $_"; "FAILED: $_" | Out-File -Append "$out\$id.log"; $code = 1 }
   Set-Location $back; "$code" | Out-File "$out\$id.code" -Encoding ascii; '::endgroup::'; "$id ended with $code"
+}
+
+# #015 ASL: iasl and acpiexec 20250807 for Windows, from ACPICA, the reference implementation of ACPI by Intel (its license, or BSD, or GPL-2.0)
+Invoke-Check '015' {
+  Copy-Sample '015' 'hello.asl', 'verify.ps1'
+  $u = 'https://github.com/open-acpica/acpica/releases/download/20250807/iasl-win-20250807.zip'
+  Invoke-WebRequest -UseBasicParsing $u -OutFile "$env:RUNNER_TEMP\acpica.zip"; Expand-Archive "$env:RUNNER_TEMP\acpica.zip" "$env:RUNNER_TEMP\acpica"
+  'package sha256: ' + (Get-FileHash "$env:RUNNER_TEMP\acpica.zip").Hash.ToLower()
+  $tool = Split-Path (Get-ChildItem "$env:RUNNER_TEMP\acpica" -Recurse -Filter acpiexec.exe | Select-Object -First 1).FullName
+  '----'; Invoke-Verify "$PWD" '-AcpicaDirectory', $tool, '-BuildDirectory', "$PWD\build"; '----'
+  if ($verifyExit -ne 0) { throw 'unexpected output' }
+  Test-Refusal 'no ACPICA tools' "$PWD" ('-AcpicaDirectory', "$PWD\none", '-BuildDirectory', "$PWD\b1") 'iasl.exe and acpiexec.exe from the ACPICA toolchain are required.'
+  Test-Refusal 'folder that exists' "$PWD" ('-AcpicaDirectory', $tool, '-BuildDirectory', "$PWD\build") 'Use a new build folder: the check does not overwrite existing folders.'
+  Test-Refusal 'copy without a closing quote' (New-Copy 'c1' 'hello.asl' '("Hello World")' '("Hello World)') ('-AcpicaDirectory', $tool, '-BuildDirectory', "$PWD\b2") 'ASL compilation failed.'
+  Test-Refusal 'copy with another greeting' (New-Copy 'c2' 'hello.asl' 'Hello World' 'Hello Moon') ('-AcpicaDirectory', $tool, '-BuildDirectory', "$PWD\b3") 'The HWLD method did not give the expected result.'
+  # one Sleep waits two seconds at most, so twenty of them pass the limit of 30 seconds
+  Test-Refusal 'copy that sleeps 40 seconds' (New-Copy 'c3' 'hello.asl' 'Store (' (('Sleep (2000) ' * 20) + 'Store (')) ('-AcpicaDirectory', $tool, '-BuildDirectory', "$PWD\b4") 'acpiexec did not finish within 30 seconds.'
+}
+
+# #017 ASP.NET: aspnet_compiler and the ASP.NET runtime of the .NET Framework 4.8 in Windows, by Microsoft (part of Windows)
+Invoke-Check '017' {
+  Copy-Sample '017' 'hello.aspx', 'VerifyHost.cs', 'verify.ps1'
+  '----'; Invoke-Verify "$PWD" '-BuildDirectory', "$PWD\build"; '----'
+  if ($verifyExit -ne 0) { throw 'unexpected output' }
+  $windir = $env:WINDIR; $env:WINDIR = "$PWD\none"
+  try { Test-Refusal 'no .NET Framework' "$PWD" ('-BuildDirectory', "$PWD\b1") '.NET Framework 4.x for Windows is required; ASP.NET Core does not compile Web Forms.' } finally { $env:WINDIR = $windir }
+  Test-Refusal 'folder that exists' "$PWD" ('-BuildDirectory', "$PWD\build") 'Use a new build folder: the check does not overwrite existing folders.'
+  Test-Refusal 'VerifyHost.cs without a semicolon' (New-Copy 'c1' 'VerifyHost.cs' 'return 0;' 'return 0') ('-BuildDirectory', "$PWD\b2") 'Compilation of VerifyHost.cs failed.'
+  Test-Refusal 'page without a closing quote' (New-Copy 'c2' 'hello.aspx' '"Hello World" %>' '"Hello World %>') ('-BuildDirectory', "$PWD\b3") 'ASP.NET compilation failed.'
+  Test-Refusal 'page with another greeting' (New-Copy 'c3' 'hello.aspx' 'Hello World' 'Hello Moon') ('-BuildDirectory', "$PWD\b4") 'ASP.NET execution failed.'
 }
 
 # #167 DirectX 3D File: D3DX9 from Microsoft's NuGet package Microsoft.DXSDK.D3DX (DirectX SDK license), which defined and loads the .x format

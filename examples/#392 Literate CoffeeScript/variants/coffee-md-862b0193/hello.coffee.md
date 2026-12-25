@@ -1,6 +1,6 @@
 Hello, World! in Literate CoffeeScript
 ===================================
 
-Il blocco indentato viene compilato come codice; il resto è documentazione.
+The indented block is compiled as code; the rest is documentation.
 
     console.log "Hello, World!"

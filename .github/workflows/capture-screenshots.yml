@@ -17,7 +17,7 @@ on:
         required: false
         default: ""
       others:
-        description: "More checks: macos (507 and 786), windows (167, 616 and 772), codeowners (094, see its job)"
+        description: "More checks: macos (507 and 786), windows (015, 017, 167, 616 and 772; add numbers to run only those), codeowners (094, see its job)"
         required: false
         default: ""
 
@@ -120,7 +120,11 @@ jobs:
         with:
           persist-credentials: false
       - shell: powershell
-        run: '& "tools\official\windows.ps1"'
+        env:
+          OTHERS: ${{ inputs.others }}
+        run: |
+          $ids = [regex]::Matches($env:OTHERS, '\d{3}') | ForEach-Object { $_.Value }
+          & 'tools\official\windows.ps1' $ids
       - uses: actions/upload-artifact@v4
         if: always()
         with:

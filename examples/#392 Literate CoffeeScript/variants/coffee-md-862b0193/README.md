@@ -22,7 +22,7 @@ Blockers:
 
 SHA-256 of variant files:
 
-- `hello.coffee.md`: `47a98ff081bd84d8e6256f4931fd20d4e684fa704b1042f6e75b25b01a62a084`
+- `hello.coffee.md`: `17377baaa6aac2acbc092b78362f62f031795f2a701b6529252f64d474ac6794`
 - `package.json`: `f4996b9974b12a80f0c6b5a867c49809c02a052f28a0b98bb1b68dc023e5bfeb`
 
 Primary sources:

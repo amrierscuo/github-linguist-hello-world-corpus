@@ -13,7 +13,7 @@ Linux: xfonts-utils 1:7.7+6build3, x11-utils 7.7+6build2, Xvfb 2:21.1.12-1ubuntu
 Command/procedure from the directory of the example, unless explicitly indicated otherwise:
 
 ```text
-python3 verify.py <directory-font-output-esterna>
+python3 verify.py <external-font-output-directory>
 ```
 
 Expected result: Generated index equal to fonts.dir, alias Hello, World! resolved by Xvfb and PASS.

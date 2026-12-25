@@ -8,12 +8,12 @@ Original WebIDL contract: enum GreetingText with value `Hello, World!` and names
 
 webidl2 / Node.js 22.20.0, 24.5.0. Test environment: **Windows x64, Ubuntu 24.04 WSL2 for Linux tools**.
 
-Node.js 22.20.0 and webidl2, version in the log. `<prefisso-npm>/node_modules/webidl2` must be the original package.
+Node.js 22.20.0 and webidl2, version in the log. `<npm-prefix>/node_modules/webidl2` must be the original package.
 
 Command/procedure from the directory of the example, unless explicitly indicated otherwise:
 
 ```text
-node verify.cjs <prefisso-npm>
+node verify.cjs <npm-prefix>
 ```
 
 Expected result: Hello, World! and PASS for enum and contract signature.

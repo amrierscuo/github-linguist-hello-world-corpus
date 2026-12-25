@@ -1,0 +1,75 @@
+{
+  "schema_version": 1,
+  "ordinal": 13,
+  "language": "API Blueprint",
+  "timestamp_utc": "2026-12-25T20:05:22Z",
+  "platform": "GitHub-hosted runner ubuntu-24.04 (image 20261129.29.1), Ubuntu 24.04.5 LTS x86_64",
+  "scope": "Main sample, unchanged, with the official or reference program of its language or format.",
+  "toolchain": "Drafter.js 3.2.0, the JavaScript build of the official API Blueprint parser, with Node.js 22.23.5",
+  "toolchain_detail": {
+    "source": "https://github.com/apiaryio/drafter.js",
+    "license": "MIT",
+    "limits": [
+      "Two names in the sample were Italian. They were translated into English on this day; the contract is the same.",
+      "The sample describes an API. No server was started."
+    ]
+  },
+  "ci": {
+    "workflow": ".github/workflows/capture-screenshots.yml",
+    "workflow_commit": "a6d7cef2e427e989455b1dbc14e02306a3a2d969",
+    "workflow_commit_note": "Commit of the temporary branch english-samples-check, which was deleted after the runs. The script of this sample was published unchanged.",
+    "script": "tools/official/013.sh",
+    "script_sha256": "5204aef45996424924d49ae1a1b78cf28c8109bed14832b27fc5172514270f91",
+    "run_url": "https://github.com/amrierscuo/github-linguist-hello-world-corpus/actions/runs/51840617014",
+    "job_url": "https://github.com/amrierscuo/github-linguist-hello-world-corpus/actions/runs/51840617014/job/160270354682"
+  },
+  "cases": [
+    {
+      "extension": ".apib",
+      "folder": ".",
+      "files": [
+        "hello.apib",
+        "verify.cjs"
+      ],
+      "sha256": {
+        "hello.apib": "76b9bcc1b8c78618bc341fe787ed9e0fc2fc4732aa63c9f69fbb4980473edab8",
+        "verify.cjs": "afd1abffe9174c467092878a9d57df44ce2a93bd1b4559cef44c728bd3b1f009"
+      },
+      "commands": [
+        "npm install --prefix .tools --ignore-scripts --no-audit --no-fund drafter.js@3.2.0",
+        "node verify.cjs .tools/node_modules/drafter.js"
+      ],
+      "exit_code": 0,
+      "output": [
+        "Drafter: valid, no warnings",
+        "AST: GET /hello -> 200 text/plain; body = Hello, World! + LF"
+      ],
+      "control": "A copy without the API name was refused: expected API name.",
+      "expected": "No parser diagnostics; the AST holds GET /hello -> 200 text/plain with the body Hello, World! and a newline. No server is started.",
+      "result": "verified"
+    }
+  ],
+  "log": [
+    "v22.23.5",
+    "873d137f3057a875ab4c632995357ecb34d19a81e1cc460ef7863c71b8985e9a  drafter.js-3.2.0.tgz",
+    "sample sha256: 76b9bcc1b8c78618bc341fe787ed9e0fc2fc4732aa63c9f69fbb4980473edab8  hello.apib",
+    "sample sha256: afd1abffe9174c467092878a9d57df44ce2a93bd1b4559cef44c728bd3b1f009  verify.cjs",
+    "----",
+    "Drafter: valid, no warnings",
+    "AST: GET /hello -> 200 text/plain; body = Hello, World! + LF",
+    "----",
+    "names that Drafter read:",
+    "category: Corpus Hello API",
+    "resource: Greeting",
+    "transition: Read the greeting",
+    "PASS: Drafter read both English names",
+    "the control has no API name:",
+    "message of Drafter: expected API name, e.g. '# <API Name>'",
+    "  throw new AssertionError(obj);",
+    "PASS: broken copy refused, exit code 1"
+  ],
+  "log_note": "Complete output of the check script.",
+  "syntax_verified": true,
+  "semantic_verified": true,
+  "screenshot": null
+}

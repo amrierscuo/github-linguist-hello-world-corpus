@@ -1,0 +1,84 @@
+{
+  "schema_version": 1,
+  "ordinal": 17,
+  "language": "ASP.NET",
+  "timestamp_utc": "2026-12-25T20:04:04Z",
+  "platform": "GitHub-hosted runner windows-2025 (image 20261213.340.1), Windows Server 2025 x64",
+  "scope": "Main sample, unchanged, with the official or reference program of its language or format.",
+  "toolchain": "Microsoft's aspnet_compiler 4.8.9221.0 and System.Web 4.0.0.0 of .NET Framework 4.8, CLR 4.0.30319.42000",
+  "toolchain_detail": {
+    "source": "https://learn.microsoft.com/en-us/aspnet/web-forms/what-is-web-forms",
+    "license": "part of Windows",
+    "limits": [
+      "The messages of verify.ps1 were Italian. They were translated into English on this day; hello.aspx and VerifyHost.cs did not change.",
+      "The page ran inside VerifyHost.exe. No web server was started and no network port was opened."
+    ]
+  },
+  "ci": {
+    "workflow": ".github/workflows/capture-screenshots.yml",
+    "workflow_commit": "a6d7cef2e427e989455b1dbc14e02306a3a2d969",
+    "workflow_commit_note": "Commit of the temporary branch english-samples-check, which was deleted after the runs. The script of this sample was published unchanged.",
+    "script": "tools/official/windows.ps1",
+    "script_sha256": "fe3dd458503e58622e2da8c544273c568663f86a92e78d4ba342b2452b43861a",
+    "run_url": "https://github.com/amrierscuo/github-linguist-hello-world-corpus/actions/runs/51840617014",
+    "job_url": "https://github.com/amrierscuo/github-linguist-hello-world-corpus/actions/runs/51840617014/job/160270287766"
+  },
+  "cases": [
+    {
+      "extension": ".aspx",
+      "folder": ".",
+      "files": [
+        "hello.aspx",
+        "VerifyHost.cs",
+        "verify.ps1"
+      ],
+      "sha256": {
+        "hello.aspx": "b5e97a40dd5754a99296fc60cef909466b7f14067d8bca577ee51956f58521dd",
+        "VerifyHost.cs": "203dea16d0ad5312820930d6c07394b0823e802b24a235ca8fad5274ea67e642",
+        "verify.ps1": "8009cf2aea9e905c46b7b6fa8c163de3d87ecd61393b0be4c3577869483391ea"
+      },
+      "commands": [
+        "powershell -NoProfile -File verify.ps1 -BuildDirectory <new-build-directory>"
+      ],
+      "exit_code": 0,
+      "output": [
+        "Microsoft (R) ASP.NET Compilation Tool version 4.8.9221.0",
+        "CLR: 4.0.30319.42000",
+        "System.Web: 4.0.0.0",
+        "Rendered: Hello World",
+        "PASS: ASP.NET compiled and executed hello.aspx"
+      ],
+      "control": "A page without a closing quote was refused: error CS1010: Newline in constant. A page with another greeting was refused too.",
+      "expected": "Rendered: Hello World; PASS: ASP.NET compiled and executed hello.aspx.",
+      "result": "verified"
+    }
+  ],
+  "log": [
+    "sample sha256: b5e97a40dd5754a99296fc60cef909466b7f14067d8bca577ee51956f58521dd  hello.aspx",
+    "sample sha256: 203dea16d0ad5312820930d6c07394b0823e802b24a235ca8fad5274ea67e642  VerifyHost.cs",
+    "sample sha256: 8009cf2aea9e905c46b7b6fa8c163de3d87ecd61393b0be4c3577869483391ea  verify.ps1",
+    "----",
+    "Microsoft (R) ASP.NET Compilation Tool version 4.8.9221.0",
+    "Utility to precompile an ASP.NET application",
+    "Copyright (C) Microsoft Corporation. All rights reserved.",
+    "",
+    "CLR: 4.0.30319.42000",
+    "System.Web: 4.0.0.0",
+    "Rendered: Hello World",
+    "PASS: ASP.NET compiled and executed hello.aspx",
+    "----",
+    "PASS: no .NET Framework, refused: .NET Framework 4.x for Windows is required; ASP.NET Core does not compile Web Forms.",
+    "PASS: folder that exists, refused: Use a new build folder: the check does not overwrite existing folders.",
+    "  c1\\VerifyHost.cs(58,21): error CS1002: ; expected",
+    "PASS: VerifyHost.cs without a semicolon, refused: Compilation of VerifyHost.cs failed.",
+    "  b3\\site\\hello.aspx(2): error CS1010: Newline in constant",
+    "PASS: page without a closing quote, refused: ASP.NET compilation failed.",
+    "  FAIL: unexpected ASP.NET response",
+    "  Hello Moon",
+    "PASS: page with another greeting, refused: ASP.NET execution failed."
+  ],
+  "log_note": "Complete output of the check script.",
+  "syntax_verified": true,
+  "semantic_verified": true,
+  "screenshot": null
+}

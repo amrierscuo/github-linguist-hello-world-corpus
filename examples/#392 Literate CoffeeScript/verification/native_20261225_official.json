@@ -1,0 +1,82 @@
+{
+  "schema_version": 1,
+  "ordinal": 392,
+  "language": "Literate CoffeeScript",
+  "timestamp_utc": "2026-12-25T20:05:22Z",
+  "platform": "GitHub-hosted runner ubuntu-24.04 (image 20261129.29.1), Ubuntu 24.04.5 LTS x86_64",
+  "scope": "Main sample, unchanged, with the official or reference program of its language or format.",
+  "toolchain": "CoffeeScript 2.7.0 with Node.js 22.23.5",
+  "toolchain_detail": {
+    "source": "https://coffeescript.org/#literate",
+    "license": "MIT",
+    "limits": [
+      "The sentence in the sample was Italian. It was translated into English on this day; the code is the same."
+    ]
+  },
+  "ci": {
+    "workflow": ".github/workflows/capture-screenshots.yml",
+    "workflow_commit": "a6d7cef2e427e989455b1dbc14e02306a3a2d969",
+    "workflow_commit_note": "Commit of the temporary branch english-samples-check, which was deleted after the runs. The script of this sample was published unchanged.",
+    "script": "tools/official/392.sh",
+    "script_sha256": "91827bdd2b0a03e83db5cc39527fe9748dde1b97ec32d656195f9fd558769ad4",
+    "run_url": "https://github.com/amrierscuo/github-linguist-hello-world-corpus/actions/runs/51840617014",
+    "job_url": "https://github.com/amrierscuo/github-linguist-hello-world-corpus/actions/runs/51840617014/job/160270354682"
+  },
+  "cases": [
+    {
+      "extension": ".litcoffee",
+      "folder": ".",
+      "files": [
+        "hello.litcoffee",
+        "package.json"
+      ],
+      "sha256": {
+        "hello.litcoffee": "17377baaa6aac2acbc092b78362f62f031795f2a701b6529252f64d474ac6794",
+        "package.json": "f4996b9974b12a80f0c6b5a867c49809c02a052f28a0b98bb1b68dc023e5bfeb"
+      },
+      "commands": [
+        "npm install",
+        "npx coffee hello.litcoffee"
+      ],
+      "exit_code": 0,
+      "output": [
+        "Hello, World!"
+      ],
+      "control": "A copy without the closing quote was refused (error: missing \"), and so was a copy with the sentence indented like code.",
+      "expected": "stdout Hello, World! and a newline; exit 0. The text around the code is not run.",
+      "result": "verified"
+    }
+  ],
+  "log": [
+    "sample sha256: 17377baaa6aac2acbc092b78362f62f031795f2a701b6529252f64d474ac6794  hello.litcoffee",
+    "sample sha256: f4996b9974b12a80f0c6b5a867c49809c02a052f28a0b98bb1b68dc023e5bfeb  package.json",
+    "v22.23.5",
+    "CoffeeScript version 2.7.0",
+    "----",
+    "Hello, World!",
+    "----",
+    "PASS: exactly the expected output",
+    "JavaScript made from the same file:",
+    "(function() {",
+    "  // Hello, World! in Literate CoffeeScript",
+    "  // ===================================",
+    "",
+    "  // The indented block is compiled as code; the rest is documentation.",
+    "  console.log(\"Hello, World!\");",
+    "",
+    "}).call(this);",
+    "the control has no closing quote:",
+    "<work>/bad.litcoffee:6:17: error: missing \"",
+    "    console.log \"Hello, World!",
+    "                ^",
+    "PASS: broken copy refused, exit code 1",
+    "the control has the sentence indented like code:",
+    "    The indented block is compiled as code; the rest is documentation.",
+    "ReferenceError: The is not defined",
+    "PASS: broken copy refused, exit code 1"
+  ],
+  "log_note": "Complete output of the check script. Temporary paths were replaced by words in angle brackets.",
+  "syntax_verified": true,
+  "semantic_verified": true,
+  "screenshot": null
+}

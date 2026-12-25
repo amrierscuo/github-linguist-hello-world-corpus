@@ -19,7 +19,7 @@ rhash -c hello.sfv
 For an external prefix, the equivalent command is:
 
 ```sh
-LD_LIBRARY_PATH=<prefisso>/usr/lib/x86_64-linux-gnu <prefisso>/usr/bin/rhash -c hello.sfv
+LD_LIBRARY_PATH=<prefix>/usr/lib/x86_64-linux-gnu <prefix>/usr/bin/rhash -c hello.sfv
 ```
 
 Real result: `greeting.txt OK`, `Everything OK`, exit code 0.
