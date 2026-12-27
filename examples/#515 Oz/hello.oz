@@ -1,1 +1,1 @@
-{Browse "Hello, World!"}
+{Browse 'Hello, World!'}

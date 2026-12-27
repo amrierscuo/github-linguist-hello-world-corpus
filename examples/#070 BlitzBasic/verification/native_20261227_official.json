@@ -1,0 +1,103 @@
+{
+  "schema_version": 1,
+  "ordinal": 70,
+  "language": "BlitzBasic",
+  "timestamp_utc": "2026-12-27T14:05:54Z",
+  "platform": "GitHub-hosted runner windows-2025, Windows Server 2025 x86_64",
+  "scope": "Main sample, unchanged, with the official or reference program of its language or format.",
+  "toolchain": "Blitz3D NG V2.00 for Windows (64-bit compiler and runtime), the maintained open-source continuation of Blitz Research's Blitz3D",
+  "toolchain_detail": {
+    "source": "https://github.com/blitz3d-ng/blitz3d-ng",
+    "license": "zlib License",
+    "limits": [
+      "The greeting was read by eye in the picture: Print writes only into the window.",
+      "The sample was corrected on this day. It ended right after Print, so its window closed in about a fifth of a second. It now waits for a key with WaitKey, as the examples of the Blitz3D manual do.",
+      "Blitz3D NG is not the original program. Blitz Research's own Blitz3D is a free download that needs a click on its page, and it was not tried.",
+      "The check also sent a key to the window, but the program did not end. It was then stopped."
+    ]
+  },
+  "ci": {
+    "workflow": ".github/workflows/capture-screenshots.yml",
+    "workflow_commit": "0231e44f86b6cff46a1c955ba533a1dc22fb5d64",
+    "workflow_commit_note": "Commit of the temporary branch trial-sixteen-samples, which was deleted after the runs. The script of this sample was published unchanged.",
+    "script": "tools/official/windows.ps1",
+    "script_sha256": "105b156d4189ad2315d2bd5e37229afbfa43a8419bafe6eca94953aad2b8cd98",
+    "run_url": "https://github.com/amrierscuo/github-linguist-hello-world-corpus/actions/runs/52119836674",
+    "job_url": "https://github.com/amrierscuo/github-linguist-hello-world-corpus/actions/runs/52119836674/job/161161894593"
+  },
+  "cases": [
+    {
+      "extension": ".bb",
+      "folder": ".",
+      "files": [
+        "hello.bb"
+      ],
+      "sha256": {
+        "hello.bb": "75cdbaefd2c57ae640eb22613dfda9c3f1c3c6ca95f065ab8d66eb45208c6c3e"
+      },
+      "commands": [
+        "blitzcc64.exe -o hello.exe hello.bb",
+        "hello.exe"
+      ],
+      "exit_code": 0,
+      "output": [
+        "Blitz3D-NG V2.00",
+        "Creating executable \"hello.exe\"...",
+        "window ' ' after 429 ms"
+      ],
+      "control": "The compiler refused a copy with a misspelled command: Function 'prnt' not found.",
+      "expected": "The program opens a window that shows Hello, World! and waits for a key.",
+      "result": "verified"
+    }
+  ],
+  "log": [
+    "sample sha256: 75cdbaefd2c57ae640eb22613dfda9c3f1c3c6ca95f065ab8d66eb45208c6c3e  hello.bb",
+    "package sha256: fcc6df91c9f1332ed72cfae2eb7fc07e1430f34aa00addcc71f215f8385fa420",
+    "Compiler version:2.0",
+    "Runtime version:2.0",
+    "Debugger version:0.0",
+    "Linker version:2.0",
+    "exit code 0",
+    "=== hello.bb",
+    "Print \"Hello, World!\"",
+    "WaitKey",
+    "End",
+    "Blitz3D-NG V2.00",
+    "Compiling \"hello.bb\"",
+    "Parsing...",
+    "Generating...",
+    "Translating...",
+    "Assembling...",
+    "Creating executable \"hello.exe\"...",
+    "linker: warning: ignoring unknown argument '--error-limit=0'",
+    "exit code 0",
+    "window ' ' after 429 ms",
+    "still running after 8 seconds; ended after a key: False",
+    "=== former.bb",
+    "Print \"Hello, World!\"",
+    "End",
+    "Blitz3D-NG V2.00",
+    "Compiling \"former.bb\"",
+    "Parsing...",
+    "Generating...",
+    "Translating...",
+    "Assembling...",
+    "Creating executable \"former.exe\"...",
+    "linker: warning: ignoring unknown argument '--error-limit=0'",
+    "exit code 0",
+    "program ended by itself after 219 ms, exit code 0, window seen: False",
+    "Blitz3D-NG V2.00",
+    "Compiling \"bad.bb\"",
+    "Parsing...",
+    "Generating...",
+    "\"bad.bb\":1:1:1:1:Function 'prnt' not found",
+    "exit code 1",
+    "PASS: broken copy refused"
+  ],
+  "log_note": "Complete output of the check script.",
+  "syntax_verified": true,
+  "semantic_verified": true,
+  "screenshot": "native_20261227_official.png",
+  "screenshot_sha256": "b32a762b3a945d6ad5af94f4e352a2e514ed8df62feff34be21fc6fa2d7b8d2e",
+  "screenshot_note": "Window of the program that Blitz3D NG 2.00 made from the sample, without the window frame. The image contains only this project's text, drawn by the Blitz3D NG runtime. Blitz3D NG is distributed under the zlib License."
+}

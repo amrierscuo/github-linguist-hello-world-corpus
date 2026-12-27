@@ -1,12 +1,28 @@
 # #147 Cycript
 
-## Verified on November 22, 2026
+## Verification status
 
-The standalone Cycript compiler accepted the original hello.cy and emitted JavaScript. The native runtime ran the original file with JavaScriptCore and the C FFI in an offline WSL sandbox. A copy of the native bridge database declared the libc puts symbol for this standalone build. The invocation returned 0 and printed exactly Hello, World! followed by one newline.
+Syntax and behavior: **verified** on December 27, 2026 with Cycript 0.9.594, the author's package for the Mac.
 
-Run `export LD_LIBRARY_PATH="<private-ffi-library>:$LD_LIBRARY_PATH" && cycript -c hello.cy && cycript hello.cy`.
+## Official run on December 27, 2026
 
-[Commands, toolchain, output and SHA-256](verification/native_20261122_wave800_main.json).
+Cycript's official package for the Mac ran the unchanged file on an Intel Mac:
+
+```text
+$ cycript hello.cy
+Hello, World!
+```
+
+Cycript refused a copy without the closing quote: syntax error, invalid newline. The run was on a GitHub-hosted macOS 15 runner with an Intel processor. Complete record: [GitHub Actions job](https://github.com/amrierscuo/github-linguist-hello-world-corpus/actions/runs/52119836674/job/161161956244), [check script](../../tools/official/147.mac.sh) and [commands, output and SHA-256](verification/native_20261227_official.json).
+
+Limits:
+
+- The package of 2016 asks for Python 2.7 and Ruby 2.0 inside macOS, and macOS 15 no longer has them. The check pointed the two programs of the package to Python 2.7.18 from python.org and to the Ruby 2.6 of macOS, and signed them again. Their code is unchanged.
+- The package's own list of C functions already knows `puts`. The earlier check had to add it.
+
+## Earlier run on November 22, 2026 (not counted)
+
+A build of Cycript for Linux ran the file, with a copy of the function list where the check had declared `puts`. [Evidence](verification/native_20261122_wave800_main.json).
 
 <details>
 <summary>Earlier instructions and evidence</summary>
@@ -44,6 +60,8 @@ Blockers: Cycript/JavaScriptCore with C binding not available in the current env
 - https://www.cycript.org/manual/
 - https://www.cycript.org/
 
+</details>
+
 ## Extension coverage
 
 Verification of the main sample and each variant is recorded separately.
@@ -51,5 +69,3 @@ Verification of the main sample and each variant is recorded separately.
 | Extension | File / status |
 | --- | --- |
 | `.cy` | [hello.cy](hello.cy) Syntax and behavior verified |
-
-</details>

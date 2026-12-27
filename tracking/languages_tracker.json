@@ -356,7 +356,7 @@
       "example": {
         "semantic_goal": "Show Hello, World! in the AGS message window after the fade-in of the initial room.",
         "validation_mode": "compile_run_gui",
-        "toolchain": "AGS 3.6.3.17 native agscc CLI and agsutils agsdisas",
+        "toolchain": "Adventure Game Studio 3.6.3.17: the editor compiled the game and the engine played it, with the project's own Sierra-style template, on a GitHub-hosted Windows Server 2025 runner",
         "files": [
           "examples/#007 AGS Script/room1.asc",
           "examples/#007 AGS Script/README.md",
@@ -364,15 +364,18 @@
           "examples/#007 AGS Script/variants/ext-ash-2e617368/hello.ash",
           "examples/#007 AGS Script/variants/ext-ash-2e617368/README.md",
           "examples/#007 AGS Script/verification/native_20261119_wave800_prior_attempt.json",
-          "examples/#007 AGS Script/verification/native_20261119_wave800_main.json"
+          "examples/#007 AGS Script/verification/native_20261119_wave800_main.json",
+          "examples/#007 AGS Script/verification/native_20261227_official.json",
+          "examples/#007 AGS Script/verification/native_20261227_official.png"
         ],
-        "build_command": "AGS Editor: Build > Build EXE after integrating room1.asc and linking Enters room after fade-in event",
-        "run_or_check_command": "agscc -H minimal-display.ash -o room1.o room1.asc && agsdisas room1.o room1.s",
-        "expected_result": "AGS compilation succeeds; entering the initial room shows the blocking message Hello, World! after fade-in",
+        "build_command": "AGSEditor.exe /compile Game.agf",
+        "run_or_check_command": "Compiled\\Windows\\Sierra-style.exe",
+        "expected_result": "The editor compiles the game without errors. On entering the first room, after the fade-in, a message box shows Hello, World!.",
         "sources": [
           "https://adventuregamestudio.github.io/ags-manual/Globalfunctions_Message.html",
           "https://adventuregamestudio.github.io/ags-manual/EventTypes.html",
-          "https://adventuregamestudio.github.io/ags-manual/DistGame.html"
+          "https://adventuregamestudio.github.io/ags-manual/DistGame.html",
+          "https://github.com/adventuregamestudio/ags/releases/tag/v3.6.3.17"
         ]
       },
       "tracking": {
@@ -382,11 +385,11 @@
         "syntax_verified": true,
         "semantic_verified": true,
         "verification_status": "verified",
-        "verification_platform": "Linux-6.6.87.2-microsoft-standard-WSL2-x86_64-with-glibc2.39",
-        "verification_timestamp_utc": "2026-11-19T13:19:52.980075+00:00",
-        "verification_log": "examples/#007 AGS Script/verification/native_20261119_wave800_main.json",
+        "verification_platform": "GitHub-hosted runner windows-2025, Windows Server 2025 x86_64",
+        "verification_timestamp_utc": "2026-12-27T14:05:54Z",
+        "verification_log": "examples/#007 AGS Script/verification/native_20261227_official.json",
         "blockers": [],
-        "notes": "The native AGS compiler compiled the room event with an explicit return type. The AGS disassembler confirmed that the event passes the exact greeting to its imported Display call.",
+        "notes": "Verified on 2026-12-27 with the editor and engine of Adventure Game Studio 3.6.3.17: the game showed Hello, World! in its message box. The editor refused a copy without a semicolon: Error (line 3): Expected ';' at line 3 in room1.asc. The greeting was read by eye in the picture: the engine writes it only on the screen. A room script runs only when the room's event table names its function. The editor's Events panel writes that link into the room file; here tools/official/agsroom.py writes the same link. The template's pictures have no license. For the picture, the check adds a few lines to the template's global script that make the room black and hide its panels. They do not touch the room script. The run of 2026-11-19 only compiled the script.",
         "verified_artifact_sha256": {
           "examples/#007 AGS Script/room1.asc": "5f70e4a3270adea3fad3ebc0e82b0f776f5e6216cea8e3d65d312dffabe95f1c"
         }
@@ -3959,21 +3962,24 @@
       "example": {
         "semantic_goal": "Run Print in BlitzBasic and display Hello, World!.",
         "validation_mode": "native_compile_run",
-        "toolchain": "Blitz3D NG V2.00 Windows compiler and LLVM backend, isolated Wine 11.10",
+        "toolchain": "Blitz3D NG V2.00 for Windows (64-bit compiler and runtime), the maintained open-source continuation of Blitz Research's Blitz3D, on a GitHub-hosted Windows Server 2025 runner",
         "files": [
           "examples/#070 BlitzBasic/README.md",
           "examples/#070 BlitzBasic/hello.bb",
           "examples/#070 BlitzBasic/variants/ext-decls-2e6465636c73/consumer.bb",
           "examples/#070 BlitzBasic/variants/ext-decls-2e6465636c73/hello.decls",
           "examples/#070 BlitzBasic/variants/ext-decls-2e6465636c73/README.md",
-          "examples/#070 BlitzBasic/verification/native_20261119_wave800_main.json"
+          "examples/#070 BlitzBasic/verification/native_20261119_wave800_main.json",
+          "examples/#070 BlitzBasic/verification/native_20261227_official.json",
+          "examples/#070 BlitzBasic/verification/native_20261227_official.png"
         ],
-        "build_command": "Open hello.bb in the Blitz3D IDE and use Build and Run (F5).",
-        "run_or_check_command": "blitzcc64.exe -a -c hello.bb",
-        "expected_result": "The output window shows Hello, World!; program terminated with End.",
+        "build_command": "blitzcc64.exe -o hello.exe hello.bb",
+        "run_or_check_command": "hello.exe",
+        "expected_result": "The program opens a window that shows Hello, World! and waits for a key.",
         "sources": [
           "https://blitzresearch.itch.io/blitz3d",
-          "https://github.com/blitz-research/blitz3d"
+          "https://github.com/blitz-research/blitz3d",
+          "https://github.com/blitz3d-ng/blitz3d-ng"
         ]
       },
       "tracking": {
@@ -3983,13 +3989,13 @@
         "syntax_verified": true,
         "semantic_verified": true,
         "verification_status": "verified",
-        "verification_platform": "Linux-6.6.87.2-microsoft-standard-WSL2-x86_64-with-glibc2.39",
-        "verification_timestamp_utc": "2026-11-19T18:15:17.750050+00:00",
-        "verification_log": "examples/#070 BlitzBasic/verification/native_20261119_wave800_main.json",
+        "verification_platform": "GitHub-hosted runner windows-2025, Windows Server 2025 x86_64",
+        "verification_timestamp_utc": "2026-12-27T14:05:54Z",
+        "verification_log": "examples/#070 BlitzBasic/verification/native_20261227_official.json",
         "blockers": [],
-        "notes": "The native compiler accepted the unchanged .bb. Its generated LLVM IR passes the exact greeting constant to bbPrint and then calls bbEnd.",
+        "notes": "Verified on 2026-12-27 with Blitz3D NG 2.00: the window showed Hello, World!. The compiler refused a copy with a misspelled command: Function 'prnt' not found. The greeting was read by eye in the picture: Print writes only into the window. The sample was corrected on this day. It ended right after Print, so its window closed in about a fifth of a second. It now waits for a key with WaitKey, as the examples of the Blitz3D manual do. Blitz3D NG is not the original program. Blitz Research's own Blitz3D is a free download that needs a click on its page, and it was not tried. The check also sent a key to the window, but the program did not end. It was then stopped. The run of 2026-11-19 only compiled the file.",
         "verified_artifact_sha256": {
-          "examples/#070 BlitzBasic/hello.bb": "7a2f28c680292be04431502207cd33663b297b7989a592ac333177fdcc0df05f"
+          "examples/#070 BlitzBasic/hello.bb": "75cdbaefd2c57ae640eb22613dfda9c3f1c3c6ca95f065ab8d66eb45208c6c3e"
         }
       }
     },
@@ -8520,14 +8526,15 @@
       "example": {
         "semantic_goal": "Use Cycript's C interoperability to pass the greeting to puts.",
         "validation_mode": "native_cycript_ffi_run",
-        "toolchain": "Cycript 0.9 at revision 97bec96 with attach disabled, GNU Bison 3.0.4, JavaScriptCoreGTK 4.1 and libffi",
+        "toolchain": "Cycript 0.9.594, the author's official package for the Mac, with Python 2.7.18 from python.org and the Ruby 2.6 of macOS in place of two libraries that macOS no longer has, on a GitHub-hosted macOS 15 runner with an Intel processor",
         "files": [
           "examples/#147 Cycript/README.md",
           "examples/#147 Cycript/hello.cy",
-          "examples/#147 Cycript/verification/native_20261122_wave800_main.json"
+          "examples/#147 Cycript/verification/native_20261122_wave800_main.json",
+          "examples/#147 Cycript/verification/native_20261227_official.json"
         ],
         "build_command": null,
-        "run_or_check_command": "export LD_LIBRARY_PATH=\"<private-ffi-library>:$LD_LIBRARY_PATH\" && cycript -c hello.cy && cycript hello.cy",
+        "run_or_check_command": "cycript hello.cy",
         "expected_result": "puts emits Hello, World! and a newline.",
         "sources": [
           "https://www.cycript.org/manual/",
@@ -8541,11 +8548,11 @@
         "syntax_verified": true,
         "semantic_verified": true,
         "verification_status": "verified",
-        "verification_platform": "Linux-6.6.87.2-microsoft-standard-WSL2-x86_64-with-glibc2.39",
-        "verification_timestamp_utc": "2026-11-22T21:25:49.265713+00:00",
-        "verification_log": "examples/#147 Cycript/verification/native_20261122_wave800_main.json",
+        "verification_platform": "GitHub-hosted runner macos-15-intel, macOS 15.8.3 (24H241) x86_64",
+        "verification_timestamp_utc": "2026-12-27T14:04:52Z",
+        "verification_log": "examples/#147 Cycript/verification/native_20261227_official.json",
         "blockers": [],
-        "notes": "The standalone Cycript compiler accepted the original hello.cy and emitted JavaScript. The native runtime ran the original file with JavaScriptCore and the C FFI in an offline WSL sandbox. A copy of the native bridge database declared the libc puts symbol for this standalone build. The invocation returned 0 and printed exactly Hello, World! followed by one newline.",
+        "notes": "Verified on 2026-12-27 with Cycript 0.9.594, the author's package for the Mac: printed Hello, World!. Cycript refused a copy without the closing quote: syntax error, invalid newline. The package of 2016 asks for Python 2.7 and Ruby 2.0 inside macOS, and macOS 15 no longer has them. The check pointed the two programs of the package to Python 2.7.18 from python.org and to the Ruby 2.6 of macOS, and signed them again. Their code is unchanged. The package's own list of C functions already knows puts. The earlier check had to add it. The run of 2026-11-22 used a declaration added by the check, so it no longer counts.",
         "verified_artifact_sha256": {
           "examples/#147 Cycript/hello.cy": "f1b6565385b0e2c93a3f26e6a9cc845d7a27b344e0f5fb7760f82042b4adeb50"
         }
@@ -12122,18 +12129,20 @@
         "ace_mode": "text"
       },
       "example": {
-        "semantic_goal": "Describe an Android FilterScript kernel that writes the ASCII character corresponding to each index of a U8 allocation of thirteen elements.",
-        "validation_mode": "historical_android_filterscript_compile_device",
-        "toolchain": "AOSP RenderScript Clang 3289846 and LLVM host execution",
+        "semantic_goal": "Fill an allocation of thirteen bytes on Android with a Filterscript kernel, so that the bytes read Hello, World!.",
+        "validation_mode": "compile_and_run",
+        "toolchain": "llvm-rs-cc of the Android SDK build-tools 34.0.0 and Android 11 (image of the Android Open Source Project, x86_64) in Google's Android emulator, on a GitHub-hosted Ubuntu 24.04 runner",
         "files": [
           "examples/#210 Filterscript/hello.fs",
           "examples/#210 Filterscript/README.md",
           "examples/#210 Filterscript/verification/native.json",
-          "examples/#210 Filterscript/verification/native_20261118_wave736_main.json"
+          "examples/#210 Filterscript/verification/native_20261118_wave736_main.json",
+          "examples/#210 Filterscript/verification/native_20261227_official.json",
+          "examples/#210 Filterscript/verification/native_20261227_official.png"
         ],
-        "build_command": null,
-        "run_or_check_command": "llvm-rs-cc -I <AOSP RS headers> -target-api 23 -o obj -d obj hello.fs; compile emitted bitcode; link and run the recorded host",
-        "expected_result": "Kernel compiled; reconstructed allocation equal to Hello, World!.",
+        "build_command": "llvm-rs-cc -target-api 24 -O 3 -bitcode-storage jc -o raw -p gen hello.fs",
+        "run_or_check_command": "Call forEach_root on an allocation of thirteen U8 elements in an Android app.",
+        "expected_result": "The thirteen bytes that the kernel returns read Hello, World!.",
         "sources": [
           "https://developer.android.com/guide/topics/renderscript/compute",
           "https://source.android.com/docs/core/architecture/graphics/renderscript"
@@ -12146,11 +12155,11 @@
         "syntax_verified": true,
         "semantic_verified": true,
         "verification_status": "verified",
-        "verification_platform": "Linux-6.6.87.2-microsoft-standard-WSL2-x86_64-with-glibc2.39",
-        "verification_timestamp_utc": "2026-11-18T21:28:51.874877+00:00",
-        "verification_log": "examples/#210 Filterscript/verification/native_20261118_wave736_main.json",
+        "verification_platform": "GitHub-hosted runner ubuntu-24.04, Ubuntu 24.04 LTS x86_64",
+        "verification_timestamp_utc": "2026-12-27T14:10:02Z",
+        "verification_log": "examples/#210 Filterscript/verification/native_20261227_official.json",
         "blockers": [],
-        "notes": "The authentic Android frontend compiled the original source. Its emitted function executed with a recorded headless fixture and produced the exact greeting data.",
+        "notes": "Verified on 2026-12-27 with Android's RenderScript compiler and Android 11 in the Android emulator: the bytes of the kernel read Hello, World!. The compiler refused a copy without a semicolon: expected ';' after return statement. It also refused a copy with a pointer: Pointers are forbidden in Filterscript. A kernel cannot run alone. The app of the check (tools/official/210.sh) creates the thirteen bytes, calls the kernel and shows the result. It adds nothing to the kernel. Android compiled the bitcode again on the device, for its x86_64 processor. The emulator and the Android image were installed under the license of the Android SDK that GitHub's runner had already accepted. The run of 2026-11-18 ran the kernel on Linux, outside Android.",
         "verified_artifact_sha256": {
           "examples/#210 Filterscript/hello.fs": "b0fb2754c2cf9c225818ecca548cf8bc1cd6828d2ac1c47ffc4a6c323cfd7ea0"
         }
@@ -22818,19 +22827,20 @@
         "ace_mode": "text"
       },
       "example": {
-        "semantic_goal": "Associate .mod and Kbuild metadata with the original module that contains the greeting.",
-        "validation_mode": "linux_kbuild_offline_module_compile_metadata",
-        "toolchain": "linux-headers-6.8.0-31-generic 6.8.0-31.31, linux-headers-6.8.0-31 6.8.0-31.31",
+        "semantic_goal": "Build the module that hello.mod lists, load it into a running Linux kernel and read Hello, World! in the kernel log.",
+        "validation_mode": "compile_and_run",
+        "toolchain": "Linux 7.0.0-1020-azure with its own build system (Kbuild) and module loader, and GCC 13.3.0, on a GitHub-hosted Ubuntu 24.04 runner",
         "files": [
           "examples/#388 Linux Kernel Module/Kbuild",
           "examples/#388 Linux Kernel Module/README.md",
           "examples/#388 Linux Kernel Module/hello.c",
           "examples/#388 Linux Kernel Module/hello.mod",
-          "examples/#388 Linux Kernel Module/verification/native_20261105_batch_main.json"
+          "examples/#388 Linux Kernel Module/verification/native_20261105_batch_main.json",
+          "examples/#388 Linux Kernel Module/verification/native_20261227_official.json"
         ],
-        "build_command": null,
-        "run_or_check_command": "Build the original external module using native Kbuild in a scratch directory; inspect the generated .mod and .ko as recorded. Do not load the module.",
-        "expected_result": "Kbuild generates hello.mod referring to hello.o; offline build accepted; module contains the message and the MODULE_DESCRIPTION of the greeting.",
+        "build_command": "make -C /lib/modules/$(uname -r)/build M=$PWD modules",
+        "run_or_check_command": "sudo insmod hello.ko; sudo dmesg --notime; sudo rmmod hello",
+        "expected_result": "Kbuild writes hello.mod with the line ./hello.o. After insmod, the kernel log contains Hello, World!.",
         "sources": [
           "https://docs.kernel.org/kbuild/modules.html",
           "https://docs.kernel.org/kbuild/makefiles.html",
@@ -22844,11 +22854,11 @@
         "syntax_verified": true,
         "semantic_verified": true,
         "verification_status": "verified",
-        "verification_platform": "Linux 6.6.87.2-microsoft-standard-WSL2 x86_64",
-        "verification_timestamp_utc": "2026-11-05T12:30:40.702359+00:00",
-        "verification_log": "examples/#388 Linux Kernel Module/verification/native_20261105_batch_main.json",
+        "verification_platform": "GitHub-hosted runner ubuntu-24.04, Ubuntu 24.04 LTS x86_64",
+        "verification_timestamp_utc": "2026-12-27T14:04:56Z",
+        "verification_log": "examples/#388 Linux Kernel Module/verification/native_20261227_official.json",
         "blockers": [],
-        "notes": "Native Kbuild compiled the original external module, regenerated the canonical .mod object list modulo its temporary directory prefix, and embedded both greeting and module description. No module was loaded or kernel init executed.",
+        "notes": "Verified on 2026-12-27 with the build system and the module loader of Linux 7.0.0: the kernel log contained Hello, World!. The build refused a copy without a semicolon. A copy whose start function returns an error was not loaded: insmod answered Invalid parameters. hello.mod is a file that the build writes: the list of the objects of the module. The build wrote ./hello.o, with the folder in front, and the sample has the same line. The two other lines of the kernel log are the usual warnings for a module that is not part of the kernel and is not signed. The run of 2026-11-05 built the module without loading it.",
         "verified_artifact_sha256": {
           "examples/#388 Linux Kernel Module/Kbuild": "8d37b44311bad63e24789df83efa1f1e0b030a79b65ac6c5532d5347bec86e4d",
           "examples/#388 Linux Kernel Module/hello.c": "8f9be30b5124f3067f760f1a08c4f277b6963abc2b85c1f2cc045f112b83c6e7",
@@ -30148,20 +30158,24 @@
       "example": {
         "semantic_goal": "Show the greeting in the Mozart Oz Browser.",
         "validation_mode": "oz_browser_display",
-        "toolchain": "Mozart Oz v2.0.1",
+        "toolchain": "Mozart 2.0.1 (official package for Ubuntu) with its programming interface in GNU Emacs 29.3, on a GitHub-hosted Ubuntu 24.04 runner",
         "files": [
           "examples/#515 Oz/hello.oz",
           "examples/#515 Oz/verification/native_20261118_main.json",
-          "examples/#515 Oz/verification/screenshot_20261224.json",
-          "examples/#515 Oz/verification/screenshot_20261224.png"
+          "examples/#515 Oz/verification/native_20261227_official.json",
+          "examples/#515 Oz/verification/native_20261227_official.png"
         ],
         "build_command": null,
-        "run_or_check_command": "ozc -x check.oz -o hello-oz; ozengine hello-oz",
-        "expected_result": "Browser shows the string Hello, World!.",
+        "run_or_check_command": "Open hello.oz with the oz command and use Feed Buffer.",
+        "expected_result": "The compiler accepts the file, and the Browser window shows 'Hello, World!'.",
         "sources": [
           {
             "title": "Mozart Oz tutorial",
             "url": "https://mozart.github.io/mozart-v1/doc-1.4.0/tutorial/index.html"
+          },
+          {
+            "title": "Mozart 2.0.1",
+            "url": "https://github.com/mozart/mozart2/releases/tag/v2.0.1"
           }
         ]
       },
@@ -30172,13 +30186,13 @@
         "syntax_verified": true,
         "semantic_verified": true,
         "verification_status": "verified",
-        "verification_platform": "Linux-6.6.87.2-microsoft-standard-WSL2-x86_64-with-glibc2.39",
-        "verification_timestamp_utc": "2026-11-18T17:13:58.344019+00:00",
-        "verification_log": "examples/#515 Oz/verification/native_20261118_main.json",
+        "verification_platform": "GitHub-hosted runner ubuntu-24.04, Ubuntu 24.04 LTS x86_64",
+        "verification_timestamp_utc": "2026-12-27T14:06:56Z",
+        "verification_log": "examples/#515 Oz/verification/native_20261227_official.json",
         "blockers": [],
-        "notes": "Mozart evaluated the exact expression in a headless harness. The harness sent Browse’s actual argument to the standard console reporter and observed the greeting.",
+        "notes": "Verified on 2026-12-27 with Mozart 2.0.1 and its programming interface: the Browser showed 'Hello, World!'. The compiler refused a copy without the closing brace: parse error. The greeting was read by eye in the picture: the Browser writes only into its window. The sample was corrected on this day. It gave the Browser a string in double quotes. In Oz that is a list of numbers, and the Browser showed thirteen numbers. The greeting is now an atom, in single quotes, and the Browser shows it with its quotes. For the picture, the check first set the size of the Browser window and of its letters. The run of 2026-11-18 did not use the Browser, so it no longer counts.",
         "verified_artifact_sha256": {
-          "examples/#515 Oz/hello.oz": "35c832485a18cf475ff7c294714c13b1f4164ffac125181793b75ab21d7a5bf2"
+          "examples/#515 Oz/hello.oz": "e5d4bbd43cbdc44a019a71e7b366a7ad250c92e9bf477ce9dd15bc5d1ea60edc"
         }
       }
     },
@@ -35769,25 +35783,27 @@
         "ace_mode": "text"
       },
       "example": {
-        "semantic_goal": "Read a Netlify rule that rewrites the hello path to a local file with the greeting.",
-        "validation_mode": "genuine_native_tool_or_pending",
-        "toolchain": "Official Netlify Redirect Parser — 16.1.1",
+        "semantic_goal": "Serve a site with a Netlify rule that rewrites the path /hello to a file with the greeting.",
+        "validation_mode": "native_tool_or_format_consumer",
+        "toolchain": "netlify-cli 27.33.0, Netlify's own command line tool: its local development server, offline and without an account, with Node.js 22, on a GitHub-hosted Ubuntu 24.04 runner",
         "files": [
           "examples/#609 Redirect Rules/_redirects",
           "examples/#609 Redirect Rules/hello.txt",
           "examples/#609 Redirect Rules/README.md",
           "examples/#609 Redirect Rules/verification/native.json",
-          "examples/#609 Redirect Rules/verify.cjs"
+          "examples/#609 Redirect Rules/verify.cjs",
+          "examples/#609 Redirect Rules/verification/native_20261227_official.json"
         ],
         "build_command": null,
-        "run_or_check_command": "npm install --prefix .tools @netlify/redirect-parser@16.1.1; node verify.cjs .tools",
-        "expected_result": "Hello, World! in the output or in the conforming data, according to the described scope.",
+        "run_or_check_command": "netlify dev --offline --dir . ; curl http://localhost:8888/hello",
+        "expected_result": "GET /hello answers 200 with the body Hello, World!.",
         "primary_artifacts": [
           "examples/#609 Redirect Rules/_redirects",
           "examples/#609 Redirect Rules/hello.txt"
         ],
         "sources": [
-          "https://docs.netlify.com/manage/routing/redirects/overview/"
+          "https://docs.netlify.com/manage/routing/redirects/overview/",
+          "https://docs.netlify.com/api-and-cli-guides/cli-guides/local-development/"
         ]
       },
       "tracking": {
@@ -35797,15 +35813,14 @@
         "syntax_verified": true,
         "semantic_verified": true,
         "verification_status": "verified",
-        "verification_platform": "Windows x64, Ubuntu 24.04 WSL2 for Linux tools",
-        "verification_timestamp_utc": "2026-10-08T13:28:00.618074+00:00",
-        "verification_log": "examples/#609 Redirect Rules/verification/native.json",
+        "verification_platform": "GitHub-hosted runner ubuntu-24.04, Ubuntu 24.04 LTS x86_64",
+        "verification_timestamp_utc": "2026-12-27T14:05:36Z",
+        "verification_log": "examples/#609 Redirect Rules/verification/native_20261227_official.json",
         "blockers": [],
-        "notes": "parseAllRedirects validates and normalizes _redirects; the helper checks from/to/status and the target data. Scope: parsing and local resolution, without deploy or HTTP serving.",
+        "notes": "Verified on 2026-12-27 with Netlify's command line tool 27.33.0: GET /hello answered 200 with Hello, World!. Without the rule the server answered 404. It also answered 404 with a rule that has no destination, and with a rule for another path. The site was not published on Netlify. The local server is the tool that Netlify gives for trying rules before publishing. The earlier run only parsed the rule.",
         "verified_artifact_sha256": {
           "examples/#609 Redirect Rules/_redirects": "20090f7679bb1fee17485848c01dbe973c8cf0440d0e0ee9f45b9118cf085720",
-          "examples/#609 Redirect Rules/hello.txt": "c98c24b677eff44860afea6f493bbaec5bb1c4cbb209c6fc2bbb47f66ff2ad31",
-          "examples/#609 Redirect Rules/verify.cjs": "b21dead06cbac60b53e1dc8920a4ec279bdb6c3135368486b9e42a8caf40d47d"
+          "examples/#609 Redirect Rules/hello.txt": "c98c24b677eff44860afea6f493bbaec5bb1c4cbb209c6fc2bbb47f66ff2ad31"
         }
       }
     },
@@ -36003,9 +36018,9 @@
         "ace_mode": "text"
       },
       "example": {
-        "semantic_goal": "Write the greeting via rsDebug in an Android RenderScript kernel/script.",
-        "validation_mode": "genuine_native_tool_or_pending",
-        "toolchain": "AOSP RenderScript Clang 3289846 and LLVM host execution",
+        "semantic_goal": "Write the greeting to the Android system log with rsDebug.",
+        "validation_mode": "compile_and_run",
+        "toolchain": "llvm-rs-cc of the Android SDK build-tools 34.0.0 and Android 11 (image of the Android Open Source Project, x86_64) in Google's Android emulator, on a GitHub-hosted Ubuntu 24.04 runner",
         "files": [
           "examples/#613 RenderScript/hello.rs",
           "examples/#613 RenderScript/README.md",
@@ -36013,16 +36028,18 @@
           "examples/#613 RenderScript/variants/rsh-e00ceaaf/hello.rsh",
           "examples/#613 RenderScript/variants/rsh-e00ceaaf/main.rs",
           "examples/#613 RenderScript/variants/rsh-e00ceaaf/README.md",
-          "examples/#613 RenderScript/verification/native_20261118_wave736_main.json"
+          "examples/#613 RenderScript/verification/native_20261118_wave736_main.json",
+          "examples/#613 RenderScript/verification/native_20261227_official.json"
         ],
-        "build_command": null,
-        "run_or_check_command": "llvm-rs-cc -I <AOSP RS headers> -target-api 23 -o obj -d obj hello.rs; compile emitted bitcode; link and run the recorded host",
-        "expected_result": "Hello, World! in the output or in the conforming data, according to the described scope.",
+        "build_command": "llvm-rs-cc -target-api 24 -O 3 -bitcode-storage jc -o raw -p gen hello.rs",
+        "run_or_check_command": "Call invoke_hello in an Android app and read the system log.",
+        "expected_result": "The system log contains the line Hello, World! 0  0x0 with the tag RenderScript.",
         "primary_artifacts": [
           "examples/#613 RenderScript/hello.rs"
         ],
         "sources": [
-          "https://developer.android.com/guide/topics/renderscript/reference/rs_debug"
+          "https://developer.android.com/guide/topics/renderscript/reference/rs_debug",
+          "https://developer.android.com/guide/topics/renderscript/compute"
         ]
       },
       "tracking": {
@@ -36032,11 +36049,11 @@
         "syntax_verified": true,
         "semantic_verified": true,
         "verification_status": "verified",
-        "verification_platform": "Linux-6.6.87.2-microsoft-standard-WSL2-x86_64-with-glibc2.39",
-        "verification_timestamp_utc": "2026-11-18T21:28:51.874389+00:00",
-        "verification_log": "examples/#613 RenderScript/verification/native_20261118_wave736_main.json",
+        "verification_platform": "GitHub-hosted runner ubuntu-24.04, Ubuntu 24.04 LTS x86_64",
+        "verification_timestamp_utc": "2026-12-27T14:07:06Z",
+        "verification_log": "examples/#613 RenderScript/verification/native_20261227_official.json",
         "blockers": [],
-        "notes": "The authentic Android frontend compiled the original source. Its emitted function executed with a recorded headless fixture and produced the exact greeting data.",
+        "notes": "Verified on 2026-12-27 with Android's RenderScript compiler and Android 11 in the Android emulator: the system log contained Hello, World! 0  0x0. The compiler refused a copy without a semicolon: expected ';' after expression. rsDebug always writes a value after the text: here the number 0, in decimal and in hexadecimal. A script cannot run alone. The app of the check (tools/official/613.sh) only creates the RenderScript context and calls hello. The emulator and the Android image were installed under the license of the Android SDK that GitHub's runner had already accepted. The run of 2026-11-18 ran the script on Linux, outside Android.",
         "verified_artifact_sha256": {
           "examples/#613 RenderScript/hello.rs": "37d4b2bc5141a6beeeb3d4a32c86e5233c6a89dad24a32467ad0e340542dd3f6"
         }

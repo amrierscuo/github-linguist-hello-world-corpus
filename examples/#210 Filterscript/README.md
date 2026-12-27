@@ -1,14 +1,34 @@
 # #210 Filterscript
 
-## Verified on November 18, 2026
+## Verification status
 
-The authentic Android frontend compiled the original source. Its emitted function executed with a recorded headless fixture and produced the exact greeting data.
+Syntax and behavior: **verified** on December 27, 2026 with Android's RenderScript compiler and Android 11 in the Android emulator.
 
-Run `llvm-rs-cc -I <AOSP RS headers> -target-api 23 -o obj -d obj hello.fs; compile emitted bitcode; link and run the recorded host`.
+## Official run on December 27, 2026
 
-[Commands, toolchain, output and SHA-256](verification/native_20261118_wave736_main.json).
+Android's own compiler turned the unchanged kernel into bitcode. A small app, written for the check, ran the kernel on Android 11 over thirteen bytes and showed them as text. The app wrote to the system log:
 
-[Earlier evidence](verification/native.json).
+```text
+I/Greeting: Hello, World!
+```
+
+The compiler refused a copy without a semicolon: expected ';' after return statement. It also refused a copy with a pointer: Pointers are forbidden in Filterscript. The run was on a GitHub-hosted Ubuntu 24.04 runner. Complete record: [GitHub Actions job](https://github.com/amrierscuo/github-linguist-hello-world-corpus/actions/runs/52119836674/job/161161956363), [check script](../../tools/official/210.sh) and [commands, output and SHA-256](verification/native_20261227_official.json).
+
+Limits:
+
+- A kernel cannot run alone. The app of the check (`tools/official/210.sh`) creates the thirteen bytes, calls the kernel and shows the result. It adds nothing to the kernel.
+- Android compiled the bitcode again on the device, for its x86_64 processor.
+- The emulator and the Android image were installed under the license of the Android SDK that GitHub's runner had already accepted.
+
+![An Android screen with Hello, World! in large gray letters under the title bar of the app](verification/native_20261227_official.png)
+
+Complete screen of Android 11 in the Android emulator. The app of the check shows as text the thirteen bytes that the kernel of the sample returned.
+
+Android, © The Android Open Source Project, Apache License 2.0. The image is excluded from the project's MIT License.
+
+## Earlier run on November 18, 2026
+
+An older build of the same compiler compiled the kernel, and its code ran on Linux inside a test program, not on Android. [Evidence](verification/native_20261118_wave736_main.json), [earlier evidence](verification/native.json).
 
 <details>
 <summary>Earlier instructions and evidence</summary>
@@ -52,6 +72,8 @@ or execution. Dependencies and build outputs stay in the working directory.
 - [https://developer.android.com/guide/topics/renderscript/compute](https://developer.android.com/guide/topics/renderscript/compute)
 - [https://source.android.com/docs/core/architecture/graphics/renderscript](https://source.android.com/docs/core/architecture/graphics/renderscript)
 
+</details>
+
 ## Extension coverage
 
 Verification of the main sample and each variant is recorded separately.
@@ -59,5 +81,3 @@ Verification of the main sample and each variant is recorded separately.
 | Extension | File / status |
 | --- | --- |
 | `.fs` | [hello.fs](hello.fs) Syntax and behavior verified |
-
-</details>

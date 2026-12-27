@@ -74,6 +74,12 @@
   ],
   "screenshots": [
     {
+      "file": "screenshots/007.png",
+      "source": "examples/#007 AGS Script/verification/native_20261227_official.png",
+      "bytes": 5244,
+      "sha256": "bdb7212c9bad61180cb01a8d302b8ac33d683a1cbed16212fbd0730c1387f96a"
+    },
+    {
       "file": "screenshots/012.png",
       "source": "examples/#012 ANTLR/verification/screenshot_20261224.png",
       "bytes": 8541,
@@ -108,6 +114,12 @@
       "source": "examples/#066 Bikeshed/verification/screenshot_20261224.png",
       "bytes": 49628,
       "sha256": "3103cd8653f8d23075577b84b0d83d586c756dcb4a144d929c43f527f771b147"
+    },
+    {
+      "file": "screenshots/070.png",
+      "source": "examples/#070 BlitzBasic/verification/native_20261227_official.png",
+      "bytes": 1441,
+      "sha256": "b32a762b3a945d6ad5af94f4e352a2e514ed8df62feff34be21fc6fa2d7b8d2e"
     },
     {
       "file": "screenshots/072.png",
@@ -168,6 +180,12 @@
       "source": "examples/#207 Faust/verification/screenshot_20261224.png",
       "bytes": 56887,
       "sha256": "19b9392e404694e6e96055f59d2230d7616bee298673e8c92061df5b703eaba9"
+    },
+    {
+      "file": "screenshots/210.png",
+      "source": "examples/#210 Filterscript/verification/native_20261227_official.png",
+      "bytes": 30382,
+      "sha256": "8d131b11df4ed2983b9653a84911514d3aa2842e5f9e0dd4d4eac9e1280653c3"
     },
     {
       "file": "screenshots/222.png",
@@ -303,9 +321,9 @@
     },
     {
       "file": "screenshots/515.png",
-      "source": "examples/#515 Oz/verification/screenshot_20261224.png",
-      "bytes": 6823,
-      "sha256": "92b278f6dab25ac1731ac485b5a7286f4af55d819d1a937669bc5bc622b8ff2d"
+      "source": "examples/#515 Oz/verification/native_20261227_official.png",
+      "bytes": 6724,
+      "sha256": "8c730c09943f5a5b4b69400d65451d7fda910620aa82498c14b7bd979beffb88"
     },
     {
       "file": "screenshots/522.png",

@@ -1,0 +1,100 @@
+{
+  "schema_version": 1,
+  "ordinal": 613,
+  "language": "RenderScript",
+  "timestamp_utc": "2026-12-27T14:07:06Z",
+  "platform": "GitHub-hosted runner ubuntu-24.04, Ubuntu 24.04 LTS x86_64",
+  "scope": "Main sample, unchanged, with the official or reference program of its language or format.",
+  "toolchain": "llvm-rs-cc of the Android SDK build-tools 34.0.0 and Android 11 (image of the Android Open Source Project, x86_64) in Google's Android emulator",
+  "toolchain_detail": {
+    "source": "https://developer.android.com/guide/topics/renderscript/reference/rs_debug",
+    "license": "Android SDK License Agreement; Android itself: Apache-2.0",
+    "limits": [
+      "rsDebug always writes a value after the text: here the number 0, in decimal and in hexadecimal.",
+      "A script cannot run alone. The app of the check (tools/official/613.sh) only creates the RenderScript context and calls hello.",
+      "The emulator and the Android image were installed under the license of the Android SDK that GitHub's runner had already accepted."
+    ]
+  },
+  "ci": {
+    "workflow": ".github/workflows/capture-screenshots.yml",
+    "workflow_commit": "0231e44f86b6cff46a1c955ba533a1dc22fb5d64",
+    "workflow_commit_note": "Commit of the temporary branch trial-sixteen-samples, which was deleted after the runs. The script of this sample was published unchanged.",
+    "script": "tools/official/613.sh",
+    "script_sha256": "3347da7be4ac5980523d4fda6cee7d3675828d1e82486def44630a1811a50dab",
+    "helper_sha256": {
+      "tools/official/android.sh": "41d348085545e9c762d2d6d43e27ec637e1dce95535c3e1b2f3293dad7220867"
+    },
+    "run_url": "https://github.com/amrierscuo/github-linguist-hello-world-corpus/actions/runs/52119836674",
+    "job_url": "https://github.com/amrierscuo/github-linguist-hello-world-corpus/actions/runs/52119836674/job/161161956395"
+  },
+  "cases": [
+    {
+      "extension": ".rs",
+      "folder": ".",
+      "files": [
+        "hello.rs"
+      ],
+      "sha256": {
+        "hello.rs": "37d4b2bc5141a6beeeb3d4a32c86e5233c6a89dad24a32467ad0e340542dd3f6"
+      },
+      "commands": [
+        "llvm-rs-cc -target-api 24 -O 3 -bitcode-storage jc -o a/raw -p a/gen hello.rs",
+        "adb install app.apk",
+        "adb shell am start -W -n org.corpus.greeting/.Main"
+      ],
+      "exit_code": 0,
+      "output": [
+        "D/RenderScript: Hello, World! 0  0x0"
+      ],
+      "control": "The compiler refused a copy without a semicolon: expected ';' after expression.",
+      "expected": "The system log contains the line Hello, World! 0  0x0 with the tag RenderScript.",
+      "result": "verified"
+    }
+  ],
+  "log": [
+    "libtinfo5.deb: OK",
+    "libncurses5.deb: OK",
+    "sample sha256: 37d4b2bc5141a6beeeb3d4a32c86e5233c6a89dad24a32467ad0e340542dd3f6  hello.rs",
+    "warning: Renderscript is deprecated: Please refer to the migration guide (https://developer.android.com/guide/topics/renderscript/migration-guide) for the proposed alternatives.",
+    "a/gen/org/corpus/greeting/helloBitCode.java",
+    "a/gen/org/corpus/greeting/ScriptC_hello.java",
+    "a/raw/bc64/hello.bc",
+    "a/raw/bc32/hello.bc",
+    "12701",
+    "warning: Renderscript is deprecated: Please refer to the migration guide (https://developer.android.com/guide/topics/renderscript/migration-guide) for the proposed alternatives.",
+    "bad.rs:6:32: error: expected ';' after expression",
+    "PASS: broken copy refused, exit code 1",
+    "Loading package information...",
+    "Loading local repository...",
+    "* daemon not running; starting now at tcp:5037",
+    "* daemon started successfully",
+    "Android SDK built for x86_64, Android 11, Android/sdk_phone_x86_64/generic_x86_64:11/RSR1.210722.013.A2/10067904:userdebug/test-keys",
+    "Serving...",
+    "All files should be loaded. Notifying the device.",
+    "Performing Incremental Install",
+    "Success",
+    "Install command complete in 1385 ms",
+    "Starting: Intent { cmp=org.corpus.greeting/.Main }",
+    "Status: ok",
+    "LaunchState: COLD",
+    "Activity: org.corpus.greeting/.Main",
+    "TotalTime: 2112",
+    "WaitTime: 2170",
+    "Complete",
+    "--------- beginning of kernel",
+    "--------- beginning of system",
+    "--------- beginning of main",
+    "D/RenderScript: Setting cache dir: /data/user_de/0/org.corpus.greeting/code_cache",
+    "E/RenderScript: Unable to open shared library (/data/user_de/0/org.corpus.greeting/code_cache/com.android.renderscript.cache/librs.hello.so): (null)",
+    "V/RenderScript: Invoking /system/bin/bcc with args '/system/bin/bcc -unroll-runtime -scalarize-load-store -rs-global-info -rs-global-info-skip-constant -o hello -output_path /data/user_de/0/org.corpus.greeting/code_cache/com.android.renderscript.cache -bclib /system/lib64/libclcore_x86.bc -mtriple x86_64-unknown-linux -O 3 -fPIC -embedRSInfo /data/user_de/0/org.corpus.greeting/code_cache/com.android.renderscript.cache/hello.bc -build-checksum afa1fd91'",
+    "W/bcc     : type=1400 audit(0.0:22): avc: denied { use } for path=\"socket:[30823]\" dev=\"sockfs\" ino=30823 scontext=u:r:rs:s0:c130,c256,c512,c768 tcontext=u:r:surfaceflinger:s0 tclass=fd permissive=0 app=org.corpus.greeting",
+    "V/RenderScript: Invoking /system/bin/ld.mc with args '/system/bin/ld.mc -shared -nostdlib /system/lib64/libcompiler_rt.so -mtriple=x86_64-unknown-linux --library-path=/system/vendor/lib64  --library-path=/system/lib64 -lRSDriver -lm -lc /data/user_de/0/org.corpus.greeting/code_cache/com.android.renderscript.cache/hello.o -o /data/user_de/0/org.corpus.greeting/code_cache/com.android.renderscript.cache/librs.hello.so'",
+    "D/RenderScript: Hello, World! 0  0x0",
+    "I/Greeting: end of the app",
+    "PASS: rsDebug wrote the greeting to the system log"
+  ],
+  "log_note": "Complete output of the check script.",
+  "syntax_verified": true,
+  "semantic_verified": true,
+  "screenshot": null
+}

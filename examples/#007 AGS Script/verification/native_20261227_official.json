@@ -1,0 +1,87 @@
+{
+  "schema_version": 1,
+  "ordinal": 7,
+  "language": "AGS Script",
+  "timestamp_utc": "2026-12-27T14:05:54Z",
+  "platform": "GitHub-hosted runner windows-2025, Windows Server 2025 x86_64",
+  "scope": "Main sample, unchanged, with the official or reference program of its language or format.",
+  "toolchain": "Adventure Game Studio 3.6.3.17: the editor compiled the game and the engine played it, with the project's own Sierra-style template",
+  "toolchain_detail": {
+    "source": "https://github.com/adventuregamestudio/ags/releases/tag/v3.6.3.17",
+    "license": "Artistic License 2.0",
+    "limits": [
+      "The greeting was read by eye in the picture: the engine writes it only on the screen.",
+      "A room script runs only when the room's event table names its function. The editor's Events panel writes that link into the room file; here tools/official/agsroom.py writes the same link.",
+      "The template's pictures have no license. For the picture, the check adds a few lines to the template's global script that make the room black and hide its panels. They do not touch the room script."
+    ]
+  },
+  "ci": {
+    "workflow": ".github/workflows/capture-screenshots.yml",
+    "workflow_commit": "0231e44f86b6cff46a1c955ba533a1dc22fb5d64",
+    "workflow_commit_note": "Commit of the temporary branch trial-sixteen-samples, which was deleted after the runs. The script of this sample was published unchanged.",
+    "script": "tools/official/windows.ps1",
+    "script_sha256": "105b156d4189ad2315d2bd5e37229afbfa43a8419bafe6eca94953aad2b8cd98",
+    "helper_sha256": {
+      "tools/official/agsroom.py": "1b213e4b3af0718948854ff7f2b93e7cc22f5a5154a93f0fa8694cd5c6d5c7ec"
+    },
+    "run_url": "https://github.com/amrierscuo/github-linguist-hello-world-corpus/actions/runs/52119836674",
+    "job_url": "https://github.com/amrierscuo/github-linguist-hello-world-corpus/actions/runs/52119836674/job/161161894593"
+  },
+  "cases": [
+    {
+      "extension": ".asc",
+      "folder": ".",
+      "files": [
+        "room1.asc"
+      ],
+      "sha256": {
+        "room1.asc": "5f70e4a3270adea3fad3ebc0e82b0f776f5e6216cea8e3d65d312dffabe95f1c"
+      },
+      "commands": [
+        "AGSEditor.exe /compile Game.agf",
+        "Sierra-style.exe --windowed --gfxdriver software"
+      ],
+      "exit_code": 0,
+      "output": [
+        "AGS: The game compiled successfully",
+        "hello, exit code of the editor: 0"
+      ],
+      "control": "The editor refused a copy without a semicolon: Error (line 3): Expected ';' at line 3 in room1.asc.",
+      "expected": "The editor compiles the game without errors. On entering the first room, after the fade-in, a message box shows Hello, World!.",
+      "result": "verified"
+    }
+  ],
+  "log": [
+    "sample sha256: 5f70e4a3270adea3fad3ebc0e82b0f776f5e6216cea8e3d65d312dffabe95f1c  room1.asc",
+    "package sha256: a47e3f2da489d8980d35e9e7ef59f27d92844136a8eebab93499d31172613f7d",
+    "room format 0x8dd2, 50 hotspots, 16 regions",
+    "handlers before: ['hGlowingOrb_Look']",
+    "handlers now: ['room_AfterFadeIn']",
+    "  AGS: This game was last saved with version 3.6.3.13 of AGS. If you save it now, the game will be upgraded and previous versions of AGS will be unable to open it.",
+    "  AGS: The game compiled successfully",
+    "hello, exit code of the editor: 0",
+    "  hello\\Compiled\\Data\\acsetup.cfg 540",
+    "  hello\\Compiled\\Data\\Sierra-style.ags 198144",
+    "  hello\\Compiled\\Windows\\acsetup.cfg 540",
+    "  hello\\Compiled\\Windows\\SDL2.dll 1364480",
+    "  hello\\Compiled\\Windows\\Sierra-style.ags 198144",
+    "  hello\\Compiled\\Windows\\Sierra-style.exe 3530752",
+    "  hello\\Compiled\\Windows\\winsetup.exe 53277",
+    "window '' after 8428 ms",
+    "room format 0x8dd2, 50 hotspots, 16 regions",
+    "handlers before: ['hGlowingOrb_Look']",
+    "handlers now: ['room_AfterFadeIn']",
+    "  AGS: This game was last saved with version 3.6.3.13 of AGS. If you save it now, the game will be upgraded and previous versions of AGS will be unable to open it.",
+    "  AGS: Failed to save room room1.crm; details below",
+    "  AGS: Error (line 3): Expected ';' at line 3 in room1.asc.",
+    "  AGS: The game compiled with errors. See the output window for details.",
+    "bad, exit code of the editor: 1",
+    "PASS: broken copy refused"
+  ],
+  "log_note": "Complete output of the check script.",
+  "syntax_verified": true,
+  "semantic_verified": true,
+  "screenshot": "native_20261227_official.png",
+  "screenshot_sha256": "bdb7212c9bad61180cb01a8d302b8ac33d683a1cbed16212fbd0730c1387f96a",
+  "screenshot_note": "Game screen of the Adventure Game Studio engine 3.6.3.17, without the window frame. The room is black on purpose, and the message box shows the greeting of the sample. Adventure Game Studio, © 1999-2011 Chris Jones and 2011-2026 various contributors, Artistic License 2.0."
+}

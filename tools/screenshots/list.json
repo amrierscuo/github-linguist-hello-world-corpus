@@ -29,7 +29,6 @@
   {"id": "467", "name": "NetLogo", "runner": "ubuntu-24.04"},
   {"id": "487", "name": "OMNeT++ NED", "runner": "ubuntu-24.04"},
   {"id": "506", "name": "OpenSCAD", "runner": "ubuntu-24.04"},
-  {"id": "515", "name": "Oz", "runner": "ubuntu-24.04"},
   {"id": "522", "name": "POV-Ray SDL", "runner": "ubuntu-24.04"},
   {"id": "531", "name": "Pep8", "runner": "ubuntu-24.04"},
   {"id": "552", "name": "Praat", "runner": "ubuntu-24.04"},

@@ -7711,7 +7711,7 @@
       "artifact_created": true,
       "syntax_verified": true,
       "semantic_verified": true,
-      "verification_log": "examples/#147 Cycript/verification/native_20261122_wave800_main.json",
+      "verification_log": "examples/#147 Cycript/verification/native_20261227_official.json",
       "verified_artifact_sha256": {
         "examples/#147 Cycript/hello.cy": "f1b6565385b0e2c93a3f26e6a9cc845d7a27b344e0f5fb7760f82042b4adeb50"
       },
@@ -7725,7 +7725,7 @@
         "https://www.cycript.org/"
       ],
       "blockers": [],
-      "notes": "The standalone Cycript compiler accepted the original hello.cy and emitted JavaScript. The native runtime ran the original file with JavaScriptCore and the C FFI in an offline WSL sandbox. A copy of the native bridge database declared the libc puts symbol for this standalone build. The invocation returned 0 and printed exactly Hello, World! followed by one newline."
+      "notes": "Verified on 2026-12-27 with Cycript 0.9.594, the author's package for the Mac: printed Hello, World!. Cycript refused a copy without the closing quote: syntax error, invalid newline. The package of 2016 asks for Python 2.7 and Ruby 2.0 inside macOS, and macOS 15 no longer has them. The check pointed the two programs of the package to Python 2.7.18 from python.org and to the Ruby 2.6 of macOS, and signed them again. Their code is unchanged. The package's own list of C functions already knows puts. The earlier check had to add it. The run of 2026-11-22 used a declaration added by the check, so it no longer counts."
     },
     {
       "language_ordinal": 148,
@@ -10472,21 +10472,21 @@
       "artifact_created": true,
       "syntax_verified": true,
       "semantic_verified": true,
-      "verification_log": "examples/#210 Filterscript/verification/native_20261118_wave736_main.json",
+      "verification_log": "examples/#210 Filterscript/verification/native_20261227_official.json",
       "verified_artifact_sha256": {
         "examples/#210 Filterscript/hello.fs": "b0fb2754c2cf9c225818ecca548cf8bc1cd6828d2ac1c47ffc4a6c323cfd7ea0"
       },
       "based_on": null,
       "documentation": "examples/#210 Filterscript/README.md",
       "supporting_files": [],
-      "validation_command": "Android project with historical SDK/Build Tools that support FilterScript: compile hello.fs; invoke ScriptC_hello.forEach_root on a U8 allocation of length 13 and copy its bytes on the Java side",
-      "expected_result": "Kernel compiled; reconstructed allocation equal to Hello, World!.",
+      "validation_command": "llvm-rs-cc -target-api 24 -O 3 -bitcode-storage jc -o a/raw -p a/gen hello.fs; adb install app.apk; adb shell am start -W -n org.corpus.greeting/.Main",
+      "expected_result": "The thirteen bytes that the kernel returns read Hello, World!.",
       "sources": [
         "https://developer.android.com/guide/topics/renderscript/compute",
         "https://source.android.com/docs/core/architecture/graphics/renderscript"
       ],
       "blockers": [],
-      "notes": "The authentic Android frontend compiled the original source. Its emitted function executed with a recorded headless fixture and produced the exact greeting data."
+      "notes": "Verified on 2026-12-27 with Android's RenderScript compiler and Android 11 in the Android emulator: the bytes of the kernel read Hello, World!. The compiler refused a copy without a semicolon: expected ';' after return statement. It also refused a copy with a pointer: Pointers are forbidden in Filterscript. A kernel cannot run alone. The app of the check (tools/official/210.sh) creates the thirteen bytes, calls the kernel and shows the result. It adds nothing to the kernel. Android compiled the bitcode again on the device, for its x86_64 processor. The emulator and the Android image were installed under the license of the Android SDK that GitHub's runner had already accepted. The run of 2026-11-18 ran the kernel on Linux, outside Android."
     },
     {
       "language_ordinal": 211,
@@ -21873,22 +21873,25 @@
       "artifact_created": true,
       "syntax_verified": true,
       "semantic_verified": true,
-      "verification_log": "examples/#388 Linux Kernel Module/verification/native_20261105_batch_main.json",
+      "verification_log": "examples/#388 Linux Kernel Module/verification/native_20261227_official.json",
       "verified_artifact_sha256": {
         "examples/#388 Linux Kernel Module/hello.mod": "c1eb68c13e6b69af508026489a0cba88ea64f32650109fd9b00c3e9b66915820"
       },
       "based_on": null,
       "documentation": "examples/#388 Linux Kernel Module/README.md",
-      "supporting_files": [],
-      "validation_command": "Copy Kbuild/hello.c into build; make -C <kernel-headers> M=<absolute-build-path> modules; compare hello.mod, normalizing the object folder prefix",
-      "expected_result": "Kbuild generates hello.mod referring to hello.o; offline build accepted; module contains the message and the MODULE_DESCRIPTION of the greeting.",
+      "supporting_files": [
+        "examples/#388 Linux Kernel Module/Kbuild",
+        "examples/#388 Linux Kernel Module/hello.c"
+      ],
+      "validation_command": "make -C /lib/modules/$(uname -r)/build M=$PWD modules; sudo insmod hello.ko; sudo dmesg --notime; sudo rmmod hello",
+      "expected_result": "Kbuild writes hello.mod with the line ./hello.o. After insmod, the kernel log contains Hello, World!.",
       "sources": [
         "https://docs.kernel.org/kbuild/modules.html",
         "https://docs.kernel.org/kbuild/makefiles.html",
         "https://github.com/torvalds/linux/blob/master/scripts/Makefile.build"
       ],
       "blockers": [],
-      "notes": "Native Kbuild compiled the original external module, regenerated the canonical .mod object list modulo its temporary directory prefix, and embedded both greeting and module description. No module was loaded or kernel init executed."
+      "notes": "Verified on 2026-12-27 with the build system and the module loader of Linux 7.0.0: the kernel log contained Hello, World!. The build refused a copy without a semicolon. A copy whose start function returns an error was not loaded: insmod answered Invalid parameters. hello.mod is a file that the build writes: the list of the objects of the module. The build wrote ./hello.o, with the folder in front, and the sample has the same line. The two other lines of the kernel log are the usual warnings for a module that is not part of the kernel and is not signed. The run of 2026-11-05 built the module without loading it."
     },
     {
       "language_ordinal": 389,
@@ -27803,23 +27806,27 @@
       "artifact_created": true,
       "syntax_verified": true,
       "semantic_verified": true,
-      "verification_log": "examples/#515 Oz/verification/native_20261118_main.json",
+      "verification_log": "examples/#515 Oz/verification/native_20261227_official.json",
       "verified_artifact_sha256": {
-        "examples/#515 Oz/hello.oz": "35c832485a18cf475ff7c294714c13b1f4164ffac125181793b75ab21d7a5bf2"
+        "examples/#515 Oz/hello.oz": "e5d4bbd43cbdc44a019a71e7b366a7ad250c92e9bf477ce9dd15bc5d1ea60edc"
       },
       "based_on": null,
       "documentation": "examples/#515 Oz/README.md",
       "supporting_files": [],
-      "validation_command": "ozengine hello.oz",
-      "expected_result": "Browser shows the string Hello, World!.",
+      "validation_command": "oz hello.oz; Feed Buffer (C-. C-b)",
+      "expected_result": "The compiler accepts the file, and the Browser window shows 'Hello, World!'.",
       "sources": [
         {
           "title": "Mozart Oz tutorial",
           "url": "https://mozart.github.io/mozart-v1/doc-1.4.0/tutorial/index.html"
+        },
+        {
+          "title": "Mozart 2.0.1",
+          "url": "https://github.com/mozart/mozart2/releases/tag/v2.0.1"
         }
       ],
       "blockers": [],
-      "notes": "Mozart evaluated the exact expression in a headless harness. The harness sent Browse’s actual argument to the standard console reporter and observed the greeting."
+      "notes": "Verified on 2026-12-27 with Mozart 2.0.1 and its programming interface: the Browser showed 'Hello, World!'. The compiler refused a copy without the closing brace: parse error. The greeting was read by eye in the picture: the Browser writes only into its window. The sample was corrected on this day. It gave the Browser a string in double quotes. In Oz that is a list of numbers, and the Browser showed thirteen numbers. The greeting is now an atom, in single quotes, and the Browser shows it with its quotes. For the picture, the check first set the size of the Browser window and of its letters. The run of 2026-11-18 did not use the Browser, so it no longer counts."
     },
     {
       "language_ordinal": 516,

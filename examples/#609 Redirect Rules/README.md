@@ -1,5 +1,32 @@
 # #609 Redirect Rules
 
+## Verification status
+
+Syntax and behavior: **verified** on December 27, 2026 with Netlify's command line tool 27.33.0.
+
+## Official run on December 27, 2026
+
+Netlify's own development server served the folder of the sample on the computer of the check. It applied the rule and answered the path `/hello` with the greeting:
+
+```text
+$ curl -i http://localhost:8888/hello
+HTTP/1.1 200 OK
+Hello, World!
+```
+
+Without the rule the server answered 404. It also answered 404 with a rule that has no destination, and with a rule for another path. The run was on a GitHub-hosted Ubuntu 24.04 runner. Complete record: [GitHub Actions job](https://github.com/amrierscuo/github-linguist-hello-world-corpus/actions/runs/52119836674/job/161161956327), [check script](../../tools/official/609.sh) and [commands, output and SHA-256](verification/native_20261227_official.json).
+
+Limits:
+
+- The site was not published on Netlify. The local server is the tool that Netlify gives for trying rules before publishing.
+
+## Earlier run (parser only)
+
+Netlify's redirect parser 16.1.1 read the rule, and a script, `verify.cjs`, compared its parts. No server answered. [Evidence](verification/native.json).
+
+<details>
+<summary>Earlier instructions and evidence</summary>
+
 Canonical entry `Redirect Rules`, type `data`, language_id `1020148948`.
 
 Read a Netlify rule that rewrites the hello path to a local file with the greeting.
@@ -37,3 +64,5 @@ Dependencies and build outputs stay in the working directory.
 ## Primary sources
 
 - [https://docs.netlify.com/manage/routing/redirects/overview/](https://docs.netlify.com/manage/routing/redirects/overview/)
+
+</details>

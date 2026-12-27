@@ -1,14 +1,37 @@
 # #007 AGS Script
 
-## Verified on November 19, 2026
+## Verification status
 
-The native AGS compiler compiled the room event with an explicit return type. The AGS disassembler confirmed that the event passes the exact greeting to its imported Display call.
+Syntax and behavior: **verified** on December 27, 2026 with the editor and engine of Adventure Game Studio 3.6.3.17.
 
-Run `agscc -H minimal-display.ash -o room1.o room1.asc && agsdisas room1.o room1.s`.
+## Official run on December 27, 2026
 
-[Commands, toolchain, output and SHA-256](verification/native_20261119_wave800_main.json).
+Adventure Game Studio's own editor compiled a game made of its Sierra-style template and the unchanged room script. The engine then played it, and the message box with Hello, World! appeared after the fade-in, as the picture shows. The editor wrote:
 
-[Prior attempt](verification/native_20261119_wave800_prior_attempt.json).
+```text
+$ AGSEditor.exe /compile Game.agf
+$ Sierra-style.exe --windowed --gfxdriver software
+AGS: The game compiled successfully
+hello, exit code of the editor: 0
+```
+
+The editor refused a copy without a semicolon: Error (line 3): Expected ';' at line 3 in room1.asc. The run was on a GitHub-hosted Windows Server 2025 runner. Complete record: [GitHub Actions job](https://github.com/amrierscuo/github-linguist-hello-world-corpus/actions/runs/52119836674/job/161161894593), [check script](../../tools/official/windows.ps1) and [commands, output and SHA-256](verification/native_20261227_official.json).
+
+Limits:
+
+- The greeting was read by eye in the picture: the engine writes it only on the screen.
+- A room script runs only when the room's event table names its function. The editor's Events panel writes that link into the room file; here `tools/official/agsroom.py` writes the same link.
+- The template's pictures have no license. For the picture, the check adds a few lines to the template's global script that make the room black and hide its panels. They do not touch the room script.
+
+![A black game screen with Hello, World! in a white message box](verification/native_20261227_official.png)
+
+Game screen of the Adventure Game Studio engine 3.6.3.17, without the window frame. The room is black on purpose, and the message box shows the greeting of the sample.
+
+Adventure Game Studio, © 1999-2011 Chris Jones and 2011-2026 various contributors, Artistic License 2.0. The image is excluded from the project's MIT License.
+
+## Earlier run on November 19, 2026
+
+The compiler of AGS alone compiled the room script, and a disassembler showed the call of Display. No game ran. [Evidence](verification/native_20261119_wave800_main.json), [prior attempt](verification/native_20261119_wave800_prior_attempt.json).
 
 <details>
 <summary>Earlier instructions and evidence</summary>
@@ -49,6 +72,8 @@ session.
 - [AGS, room events and `room_AfterFadeIn`](https://adventuregamestudio.github.io/ags-manual/EventTypes.html).
 - [AGS, distribution and `Build EXE`](https://adventuregamestudio.github.io/ags-manual/DistGame.html).
 
+</details>
+
 ## Extension coverage
 
 Verification of the main sample and each variant is recorded separately.
@@ -57,5 +82,3 @@ Verification of the main sample and each variant is recorded separately.
 | --- | --- |
 | `.asc` | [room1.asc](room1.asc), [greeting.asc](variants/ext-ash-2e617368/greeting.asc) created; verification pending |
 | `.ash` | [hello.ash](variants/ext-ash-2e617368/hello.ash) created; verification pending |
-
-</details>

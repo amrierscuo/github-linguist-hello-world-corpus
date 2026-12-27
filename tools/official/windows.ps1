@@ -41,6 +41,71 @@ function Invoke-Check([string]$id, [scriptblock]$body) {
   Set-Location $back; "$code" | Out-File "$out\$id.code" -Encoding ascii; '::endgroup::'; "$id ended with $code"
 }
 
+# starts a graphical program, waits and saves a picture of its window as $out\NAME.png; the caller stops the program
+function Start-Shown([string]$name, [string]$exe, [string[]]$arguments, [int]$seconds) {
+  Add-Type -AssemblyName System.Windows.Forms, System.Drawing
+  if (-not ('Win.Api' -as [type])) { Add-Type -Namespace Win -Name Api -MemberDefinition @'
+[StructLayout(LayoutKind.Sequential)] public struct Rect { public int L, T, R, B; }
+[DllImport("user32.dll")] public static extern bool SetForegroundWindow(IntPtr window);
+[DllImport("dwmapi.dll")] public static extern int DwmGetWindowAttribute(IntPtr window, int what, out Rect area, int size);
+'@ }
+  $start = @{ FilePath = $exe; PassThru = $true; WorkingDirectory = (Split-Path $exe); RedirectStandardOutput = "$PWD\$name.txt"; RedirectStandardError = "$PWD\$name.err" }
+  if ($arguments) { $start.ArgumentList = $arguments }
+  $p = Start-Process @start; $null = $p.Handle; $clock = [Diagnostics.Stopwatch]::StartNew(); $seen = $false
+  while ($clock.Elapsed.TotalSeconds -lt $seconds -and -not $p.HasExited) { $p.Refresh(); if (-not $seen -and $p.MainWindowHandle -ne 0) { $seen = $true; Write-Host "window '$($p.MainWindowTitle)' after $([int]$clock.Elapsed.TotalMilliseconds) ms" }; Start-Sleep -Milliseconds 100 }
+  $all = [Windows.Forms.SystemInformation]::VirtualScreen; $area = New-Object Drawing.Rectangle $all.X, $all.Y, $all.Width, $all.Height
+  if ($p.HasExited) { Write-Host "program ended by itself after $([int]$clock.Elapsed.TotalMilliseconds) ms, exit code $($p.ExitCode), window seen: $seen" }
+  else {
+    $rect = New-Object Win.Api+Rect; $null = [Win.Api]::SetForegroundWindow($p.MainWindowHandle); Start-Sleep 1
+    if ([Win.Api]::DwmGetWindowAttribute($p.MainWindowHandle, 9, [ref]$rect, 16) -eq 0) { $area = [Drawing.Rectangle]::FromLTRB($rect.L, $rect.T, $rect.R, $rect.B) }
+  }
+  foreach ($shot in @(@($name, $area), @("$name-screen", $all))) {
+    $image = New-Object Drawing.Bitmap $shot[1].Width, $shot[1].Height; $g = [Drawing.Graphics]::FromImage($image)
+    $g.CopyFromScreen($shot[1].Location, [Drawing.Point]::Empty, $shot[1].Size); $g.Dispose(); $image.Save("$out\$($shot[0]).png"); $image.Dispose()
+  }
+  $p
+}
+
+# #007 AGS Script: editor and engine of Adventure Game Studio 3.6.3.17 (Artistic License 2.0), with the project's own Sierra-style template
+Invoke-Check '007' {
+  Copy-Sample '007' 'room1.asc'
+  Invoke-WebRequest -UseBasicParsing 'https://github.com/adventuregamestudio/ags/releases/download/v3.6.3.17/AGS-3.6.3.17.zip' -OutFile ags.zip; Expand-Archive ags.zip ags
+  'package sha256: ' + (Get-FileHash ags.zip).Hash.ToLower()
+  Invoke-WebRequest -UseBasicParsing 'https://github.com/adventuregamestudio/ags-template-source/archive/85723c130caeff8964a33a6ceabee6468662514a.zip' -OutFile t.zip; Expand-Archive t.zip t
+  $template = (Get-ChildItem t -Directory).FullName + '\Sierra-style'
+  # for the picture: a black room, without the graphics of the template
+  $empty = @'
+
+function on_event(EventType event, int data)
+{
+  if (event == eEventEnterRoomBeforeFadein)
+  {
+    DrawingSurface *surface = Room.GetDrawingSurfaceForBackground();
+    surface.Clear(Game.GetColorFromRGB(0, 0, 0));
+    surface.Release();
+    player.Transparency = 100;
+    gStatusline.Visible = false;
+    mouse.Visible = false;
+    SetTextWindowGUI(-1);
+  }
+}
+'@
+  # the template with our room script, compiled by the editor itself; $built is its exit code
+  function Build-Game([string]$name, [string]$text) {
+    Copy-Item $template $name -Recurse; Add-Content "$name\GlobalScript.asc" $empty; python -I "$PSScriptRoot\agsroom.py" "$PWD\$name\room1.crm"
+    (Get-Item "$name\room1.crm").LastWriteTime = (Get-Date).AddHours(-2); [IO.File]::WriteAllText("$PWD\$name\room1.asc", $text)
+    $p = Start-Process "$PWD\ags\AGSEditor.exe" -ArgumentList '/compile', "`"$PWD\$name\Game.agf`"" -PassThru -RedirectStandardOutput "$name.txt" -RedirectStandardError "$name.err"; $null = $p.Handle
+    if (-not $p.WaitForExit(240000)) { 'the editor did not end'; Stop-Process -Id $p.Id }
+    $script:built = $p.ExitCode; Get-Content "$name.txt", "$name.err" | Where-Object { $_.Trim() } | ForEach-Object { '  ' + $_.Replace("$PWD\", '') } | Select-Object -Last 25
+    "$name, exit code of the editor: $built"; Get-ChildItem "$name\Compiled" -Recurse -File -ErrorAction SilentlyContinue | ForEach-Object { '  ' + $_.FullName.Replace("$PWD\", '') + ' ' + $_.Length }
+  }
+  $text = [IO.File]::ReadAllText("$PWD\room1.asc")
+  Build-Game 'hello' $text; if ($built -ne 0) { throw 'the editor did not compile the game' }
+  $exe = Get-ChildItem 'hello\Compiled\Windows' -Filter *.exe | Where-Object { $_.Name -ne 'winsetup.exe' } | Select-Object -First 1
+  $p = Start-Shown '007' $exe.FullName @('--windowed', '--gfxdriver', 'software') 15; if ($p.HasExited) { throw 'the game ended' }; Stop-Process -Id $p.Id
+  Build-Game 'bad' $text.Replace('World!");', 'World!")'); if ($built -eq 0) { throw 'CONTROL ACCEPTED, it should have been refused' }; 'PASS: broken copy refused'
+}
+
 # #015 ASL: iasl and acpiexec 20250807 for Windows, from ACPICA, the reference implementation of ACPI by Intel (its license, or BSD, or GPL-2.0)
 Invoke-Check '015' {
   Copy-Sample '015' 'hello.asl', 'verify.ps1'
@@ -69,6 +134,24 @@ Invoke-Check '017' {
   Test-Refusal 'VerifyHost.cs without a semicolon' (New-Copy 'c1' 'VerifyHost.cs' 'return 0;' 'return 0') ('-BuildDirectory', "$PWD\b2") 'Compilation of VerifyHost.cs failed.'
   Test-Refusal 'page without a closing quote' (New-Copy 'c2' 'hello.aspx' '"Hello World" %>' '"Hello World %>') ('-BuildDirectory', "$PWD\b3") 'ASP.NET compilation failed.'
   Test-Refusal 'page with another greeting' (New-Copy 'c3' 'hello.aspx' 'Hello World' 'Hello Moon') ('-BuildDirectory', "$PWD\b4") 'ASP.NET execution failed.'
+}
+
+# #070 BlitzBasic: Blitz3D NG (zlib license), the maintained continuation of Blitz Research's Blitz3D
+Invoke-Check '070' {
+  Copy-Sample '070' 'hello.bb'
+  Invoke-WebRequest -UseBasicParsing 'https://github.com/blitz3d-ng/package/releases/download/edge/blitz3d-ng-edge-windows.zip' -OutFile b.zip; Expand-Archive b.zip b
+  'package sha256: ' + (Get-FileHash b.zip).Hash.ToLower()
+  $env:blitzpath = "$PWD\b\blitz3d-ng"; $c = "$env:blitzpath\bin\blitzcc64.exe"; if (-not (Test-Path $c)) { $c = "$env:blitzpath\bin\blitzcc.exe" }
+  Invoke-Tool "`"$c`" -v"
+  $text = [IO.File]::ReadAllText("$PWD\hello.bb"); [IO.File]::WriteAllText("$PWD\former.bb", $text.Replace("WaitKey`n", ''))
+  Copy-Item "$env:blitzpath\bin\*.dll" .
+  foreach ($name in 'hello', 'former') {
+    "=== $name.bb"; Get-Content "$name.bb"; Invoke-Tool "`"$c`" -o $name.exe $name.bb"
+    $p = Start-Shown "070-$name" "$PWD\$name.exe" @() 8
+    if (-not $p.HasExited) { [Windows.Forms.SendKeys]::SendWait(' '); 'still running after 8 seconds; ended after a key: ' + $p.WaitForExit(5000); if (-not $p.HasExited) { Stop-Process -Id $p.Id } }
+  }
+  [IO.File]::WriteAllText("$PWD\bad.bb", $text.Replace('Print', 'Prnt')); $bad = Invoke-Tool "`"$c`" -c bad.bb"; $bad
+  if ($bad -match 'exit code 0') { throw 'CONTROL ACCEPTED, it should have been refused' }; 'PASS: broken copy refused'
 }
 
 # #167 DirectX 3D File: D3DX9 from Microsoft's NuGet package Microsoft.DXSDK.D3DX (DirectX SDK license), which defined and loads the .x format

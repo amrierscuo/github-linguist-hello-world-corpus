@@ -1,22 +1,35 @@
 # #515 Oz
 
-## Verified on November 18, 2026
+## Verification status
 
-Mozart evaluated the exact expression in a headless harness. The harness sent Browse’s actual argument to the standard console reporter and observed the greeting.
+Syntax and behavior: **verified** on December 27, 2026 with Mozart 2.0.1 and its programming interface.
 
-Run `ozc -x check.oz -o hello-oz; ozengine hello-oz`.
+## Official run on December 27, 2026
 
-[Commands, toolchain, output and SHA-256](verification/native_20261118_main.json).
+Mozart's own programming interface opened the unchanged file and fed it to the compiler, as a person does with the command Feed Buffer. The Browser window opened and showed 'Hello, World!', as the picture shows. The compiler wrote:
 
-## Screenshot
+```text
+\insert 'hello.oz'
+% -------------------- accepted
+```
 
-![Screenshot of the Oz sample](verification/screenshot_20261224.png)
+The compiler refused a copy without the closing brace: parse error. The run was on a GitHub-hosted Ubuntu 24.04 runner. Complete record: [GitHub Actions job](https://github.com/amrierscuo/github-linguist-hello-world-corpus/actions/runs/52119836674/job/161161956325), [check script](../../tools/official/515.sh) and [commands, output and SHA-256](verification/native_20261227_official.json).
 
-Complete Browser window of Mozart 2.0.1, with its text size set to 24. The Strings option is on, so the greeting appears as text and not as a list of numbers. The recorded test ran the same version without a window.
+Limits:
 
-Mozart, © 2011-2012 Université catholique de Louvain, BSD 2-Clause License. The full notice is kept with the image. The image is excluded from the project's MIT License. [Mozart notice](../../site/screenshots/Mozart-BSD-2-Clause.txt), [Mozart](https://github.com/mozart/mozart2).
+- The greeting was read by eye in the picture: the Browser writes only into its window.
+- The sample was corrected on this day. It gave the Browser a string in double quotes. In Oz that is a list of numbers, and the Browser showed thirteen numbers. The greeting is now an atom, in single quotes, and the Browser shows it with its quotes.
+- For the picture, the check first set the size of the Browser window and of its letters.
 
-Taken on December 24, 2026 on a GitHub-hosted Ubuntu 24.04 runner: [script](../../tools/screenshots/515.sh), [GitHub Actions job](https://github.com/amrierscuo/github-linguist-hello-world-corpus/actions/runs/51672094366/job/159726784539), [record with versions and SHA-256](verification/screenshot_20261224.json).
+!['Hello, World!' in the Oz Browser window](verification/native_20261227_official.png)
+
+Complete Browser window of Mozart 2.0.1, with its text size set to 24. It shows the greeting of the sample as an atom, in single quotes.
+
+Mozart, © 2011-2012 Université catholique de Louvain, BSD 2-Clause License. The full notice is kept with the image. The image is excluded from the project's MIT License. [Mozart notice](../../site/screenshots/Mozart-BSD-2-Clause.txt).
+
+## Earlier run on November 18, 2026 (not counted)
+
+Mozart ran the former version of the sample inside a test program that sent the text to the console, so nobody saw what the Browser shows. [Evidence](verification/native_20261118_main.json).
 
 <details>
 <summary>Earlier instructions and evidence</summary>
@@ -43,6 +56,8 @@ Sources:
 
 - [Mozart Oz tutorial](https://mozart.github.io/mozart-v1/doc-1.4.0/tutorial/index.html)
 
+</details>
+
 ## Extension coverage
 
 Verification of the main sample and each variant is recorded separately.
@@ -50,5 +65,3 @@ Verification of the main sample and each variant is recorded separately.
 | Extension | File / status |
 | --- | --- |
 | `.oz` | [hello.oz](hello.oz) Syntax and behavior verified |
-
-</details>

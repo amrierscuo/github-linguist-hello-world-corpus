@@ -401,7 +401,7 @@ The checks ran on GitHub-hosted runners: [Linux](https://github.com/amrierscuo/g
 - **Broken copies:** most programs refused a broken copy. For Brainfuck, Markdown, Org, Textile and Wikitext every text is valid, so a changed copy had to give another result. The GEDCOM library and the Rich Edit control accept damaged files without a message; both did not find the greeting in the broken copy. No broken copy was tried in the G-code simulator.
 - **pkg-config:** the program recorded before calls itself pkg-config 1.8.1, but it is pkgconf, a replacement.
 
-### Entries that keep an independent program (14)
+### Entries that keep an independent program (15)
 
 **Rule, now written down:** an established independent program counts as the reference when it follows the published description of the language or format. The original program is preferred where it can reasonably be used. The table gives the reason for each entry.
 
@@ -409,6 +409,7 @@ The checks ran on GitHub-hosted runners: [Linux](https://github.com/amrierscuo/g
 | --- | --- | --- |
 | #049 [B](../examples/%23049%20B/README.md) | BCause, a present-day B compiler | Bell Labs' own compilers ran on computers of around 1970. |
 | #050 [B (Formal Method)](../examples/%23050%20B%20%28Formal%20Method%29/README.md) | ProB 1.16.1 | Atelier B, the industrial tool of the method, proves machines and translates them into code. The greeting appears only when the machine runs, and that is what ProB does. |
+| #070 [BlitzBasic](../examples/%23070%20BlitzBasic/README.md) | Blitz3D NG 2.00 | Blitz Research's own Blitz3D is a free download that needs a click on its page. It was not tried. Blitz3D NG is its maintained open-source continuation. |
 | #145 [Cue Sheet](../examples/%23145%20Cue%20Sheet/README.md) | cuetools 1.4.1 | The format comes from CDRWIN, a shareware program of the 1990s for writing discs on Windows. |
 | #243 [Gerber Image](../examples/%23243%20Gerber%20Image/README.md) | PyGerber 2.4.3 | Ucamco's reference viewer is an online service, and the file would have to be uploaded to it. |
 | #269 [Graph Modeling Language](../examples/%23269%20Graph%20Modeling%20Language/README.md) | NetworkX 3.5 | The format comes from Graphlet, a program of the University of Passau that is no longer available. |
@@ -440,3 +441,37 @@ Each program refused the former version of its sample and a broken copy. QuakeC 
 The same review found 16 more entries whose recorded check is incomplete: for example, the greeting was not seen in the final program, or another program stood in for the real one. They have not run again yet.
 
 Main samples after the nineteenth pass: **813 / 836** with verified syntax and **809 / 836** with verified behavior, as before.
+
+## Twentieth pass: the entries with an incomplete check, 2026-12-27
+
+The nineteenth pass named 16 entries whose recorded check was incomplete. Eleven of them could run without an account or a license to accept, and they ran on GitHub-hosted runners in [one workflow run](https://github.com/amrierscuo/github-linguist-hello-world-corpus/actions/runs/52119836674). Eight passed. The [script of each sample](../tools/official/) is published as it ran.
+
+| Entry | Program that ran the sample | What the former check lacked | Result now |
+| --- | --- | --- | --- |
+| #007 [AGS Script](../examples/%23007%20AGS%20Script/README.md) | Editor and engine of Adventure Game Studio 3.6.3.17 | Only the compiler ran; no game was played. | The game showed Hello, World! in its message box ([job](https://github.com/amrierscuo/github-linguist-hello-world-corpus/actions/runs/52119836674/job/161161894593)) |
+| #070 [BlitzBasic](../examples/%23070%20BlitzBasic/README.md) | Blitz3D NG 2.00 | The program was compiled but did not run. The sample also closed its window at once; it now waits for a key. | The window showed Hello, World! ([job](https://github.com/amrierscuo/github-linguist-hello-world-corpus/actions/runs/52119836674/job/161161894593)) |
+| #147 [Cycript](../examples/%23147%20Cycript/README.md) | Cycript 0.9.594, the author's package for the Mac | A Linux build ran the file with a declaration of puts that the check had added. | Printed Hello, World! ([job](https://github.com/amrierscuo/github-linguist-hello-world-corpus/actions/runs/52119836674/job/161161956244)) |
+| #210 [Filterscript](../examples/%23210%20Filterscript/README.md) | Android's RenderScript compiler and Android 11 in the Android emulator | The kernel ran on Linux inside a test program. | The bytes of the kernel read Hello, World! on Android ([job](https://github.com/amrierscuo/github-linguist-hello-world-corpus/actions/runs/52119836674/job/161161956363)) |
+| #388 [Linux Kernel Module](../examples/%23388%20Linux%20Kernel%20Module/README.md) | Build system and module loader of Linux 7.0.0 | The module was built but not loaded. | The kernel log contained Hello, World! ([job](https://github.com/amrierscuo/github-linguist-hello-world-corpus/actions/runs/52119836674/job/161161956370)) |
+| #515 [Oz](../examples/%23515%20Oz/README.md) | Mozart 2.0.1 and its programming interface | A test program sent the text to the console. In the Browser, the former sample showed thirteen numbers; the greeting is now an atom. | The Browser showed 'Hello, World!' ([job](https://github.com/amrierscuo/github-linguist-hello-world-corpus/actions/runs/52119836674/job/161161956325)) |
+| #609 [Redirect Rules](../examples/%23609%20Redirect%20Rules/README.md) | Netlify's command line tool 27.33.0 | Only the parser read the rule; no server answered. | GET /hello answered 200 with Hello, World! ([job](https://github.com/amrierscuo/github-linguist-hello-world-corpus/actions/runs/52119836674/job/161161956327)) |
+| #613 [RenderScript](../examples/%23613%20RenderScript/README.md) | Android's RenderScript compiler and Android 11 in the Android emulator | The script ran on Linux inside a test program. | The system log contained Hello, World! 0  0x0 ([job](https://github.com/amrierscuo/github-linguist-hello-world-corpus/actions/runs/52119836674/job/161161956395)) |
+
+Each program also refused a broken copy of its sample. For AGS Script, BlitzBasic and Oz the greeting appears only in a window, so it was read by eye in the picture that is kept with the evidence. BlitzBasic ran with Blitz3D NG, not with the original program, and joins the entries that keep an independent program.
+
+### Entries whose check is still incomplete (8)
+
+These entries stay recorded as verified, with the limits that their pages describe. Nothing about them changed in this pass.
+
+| Entry | Why the check is incomplete | Why it did not run now |
+| --- | --- | --- |
+| #009 [AL](../examples/%23009%20AL/README.md) | Microsoft's compiler compiled the file; an independent runner ran it. | Business Central runs in a container whose license must be accepted. |
+| #164 [DenizenScript](../examples/%23164%20DenizenScript/README.md) | The Denizen core ran with a console adapter, without a Minecraft server. | A Minecraft server needs the Minecraft EULA. |
+| #356 [KerboScript](../examples/%23356%20KerboScript/README.md) | The official kOS library ran the file in a test program. | kOS runs inside Kerbal Space Program, a paid game. |
+| #360 [Kickstart](../examples/%23360%20Kickstart/README.md) | Only the Kickstart parser read the file. | A corrected sample was tried in the Fedora 45 installer. A picture of its screen shows the greeting, but the check could not read the text and its control did not run, so nothing was changed. |
+| #397 [Logos](../examples/%23397%20Logos/README.md) | The file was preprocessed and compiled, not loaded into an app. | Theos built the tweak for the iOS Simulator, but the simulator did not start within 17 minutes. |
+| #511 [OverPy](../examples/%23511%20OverPy/README.md) | Only the compiler's output was read. | The result runs inside Overwatch. |
+| #610 [Redscript](../examples/%23610%20Redscript/README.md) | Only the compiler and a decompiler ran. | The result runs inside Cyberpunk 2077, a paid game. |
+| #826 [nesC](../examples/%23826%20nesC/README.md) | A test platform stood in for a TinyOS mote. | TinyOS for the MicaZ mote does not compile with the AVR library of Ubuntu 24.04. |
+
+Main samples after the twentieth pass: **813 / 836** with verified syntax and **809 / 836** with verified behavior, as before.

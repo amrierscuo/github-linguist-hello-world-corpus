@@ -1,0 +1,104 @@
+{
+  "schema_version": 1,
+  "ordinal": 210,
+  "language": "Filterscript",
+  "timestamp_utc": "2026-12-27T14:10:02Z",
+  "platform": "GitHub-hosted runner ubuntu-24.04, Ubuntu 24.04 LTS x86_64",
+  "scope": "Main sample, unchanged, with the official or reference program of its language or format.",
+  "toolchain": "llvm-rs-cc of the Android SDK build-tools 34.0.0 and Android 11 (image of the Android Open Source Project, x86_64) in Google's Android emulator",
+  "toolchain_detail": {
+    "source": "https://developer.android.com/guide/topics/renderscript/compute",
+    "license": "Android SDK License Agreement; Android itself: Apache-2.0",
+    "limits": [
+      "A kernel cannot run alone. The app of the check (tools/official/210.sh) creates the thirteen bytes, calls the kernel and shows the result. It adds nothing to the kernel.",
+      "Android compiled the bitcode again on the device, for its x86_64 processor.",
+      "The emulator and the Android image were installed under the license of the Android SDK that GitHub's runner had already accepted."
+    ]
+  },
+  "ci": {
+    "workflow": ".github/workflows/capture-screenshots.yml",
+    "workflow_commit": "0231e44f86b6cff46a1c955ba533a1dc22fb5d64",
+    "workflow_commit_note": "Commit of the temporary branch trial-sixteen-samples, which was deleted after the runs. The script of this sample was published unchanged.",
+    "script": "tools/official/210.sh",
+    "script_sha256": "c88689fd59ec7afbc42c5d76c5dc7949b213950056a93768dd1cb8ff9138c667",
+    "helper_sha256": {
+      "tools/official/android.sh": "41d348085545e9c762d2d6d43e27ec637e1dce95535c3e1b2f3293dad7220867"
+    },
+    "run_url": "https://github.com/amrierscuo/github-linguist-hello-world-corpus/actions/runs/52119836674",
+    "job_url": "https://github.com/amrierscuo/github-linguist-hello-world-corpus/actions/runs/52119836674/job/161161956363"
+  },
+  "cases": [
+    {
+      "extension": ".fs",
+      "folder": ".",
+      "files": [
+        "hello.fs"
+      ],
+      "sha256": {
+        "hello.fs": "b0fb2754c2cf9c225818ecca548cf8bc1cd6828d2ac1c47ffc4a6c323cfd7ea0"
+      },
+      "commands": [
+        "llvm-rs-cc -target-api 24 -O 3 -bitcode-storage jc -o a/raw -p a/gen hello.fs",
+        "adb install app.apk",
+        "adb shell am start -W -n org.corpus.greeting/.Main"
+      ],
+      "exit_code": 0,
+      "output": [
+        "I/Greeting: Hello, World!"
+      ],
+      "control": "The compiler refused a copy without a semicolon: expected ';' after return statement. It also refused a copy with a pointer: Pointers are forbidden in Filterscript.",
+      "expected": "The thirteen bytes that the kernel returns read Hello, World!.",
+      "result": "verified"
+    }
+  ],
+  "log": [
+    "libtinfo5.deb: OK",
+    "libncurses5.deb: OK",
+    "sample sha256: b0fb2754c2cf9c225818ecca548cf8bc1cd6828d2ac1c47ffc4a6c323cfd7ea0  hello.fs",
+    "warning: Renderscript is deprecated: Please refer to the migration guide (https://developer.android.com/guide/topics/renderscript/migration-guide) for the proposed alternatives.",
+    "a/gen/org/corpus/greeting/helloBitCode.java",
+    "a/gen/org/corpus/greeting/ScriptC_hello.java",
+    "a/raw/bc64/hello.bc",
+    "a/raw/bc32/hello.bc",
+    "12701",
+    "warning: Renderscript is deprecated: Please refer to the migration guide (https://developer.android.com/guide/topics/renderscript/migration-guide) for the proposed alternatives.",
+    "bad.fs:19:26: error: expected ';' after return statement",
+    "PASS: broken copy refused, exit code 1",
+    "warning: Renderscript is deprecated: Please refer to the migration guide (https://developer.android.com/guide/topics/renderscript/migration-guide) for the proposed alternatives.",
+    "pointer.fs:4:55: error: Pointers are forbidden in Filterscript: 'p'",
+    "PASS: broken copy refused, exit code 1",
+    "Loading package information...",
+    "Loading local repository...",
+    "* daemon not running; starting now at tcp:5037",
+    "* daemon started successfully",
+    "Android SDK built for x86_64, Android 11, Android/sdk_phone_x86_64/generic_x86_64:11/RSR1.210722.013.A2/10067904:userdebug/test-keys",
+    "Serving...",
+    "All files should be loaded. Notifying the device.",
+    "Performing Incremental Install",
+    "Success",
+    "Install command complete in 3124 ms",
+    "Starting: Intent { cmp=org.corpus.greeting/.Main }",
+    "Status: ok",
+    "LaunchState: COLD",
+    "Activity: org.corpus.greeting/.Main",
+    "TotalTime: 2595",
+    "WaitTime: 2597",
+    "Complete",
+    "--------- beginning of kernel",
+    "--------- beginning of system",
+    "--------- beginning of main",
+    "D/RenderScript: Setting cache dir: /data/user_de/0/org.corpus.greeting/code_cache",
+    "E/RenderScript: Unable to open shared library (/data/user_de/0/org.corpus.greeting/code_cache/com.android.renderscript.cache/librs.hello.so): (null)",
+    "V/RenderScript: Invoking /system/bin/bcc with args '/system/bin/bcc -unroll-runtime -scalarize-load-store -rs-global-info -rs-global-info-skip-constant -o hello -output_path /data/user_de/0/org.corpus.greeting/code_cache/com.android.renderscript.cache -bclib /system/lib64/libclcore_x86.bc -mtriple x86_64-unknown-linux -O 3 -fPIC -embedRSInfo /data/user_de/0/org.corpus.greeting/code_cache/com.android.renderscript.cache/hello.bc -build-checksum 92421c48'",
+    "W/bcc     : type=1400 audit(0.0:24): avc: denied { use } for path=\"socket:[29638]\" dev=\"sockfs\" ino=29638 scontext=u:r:rs:s0:c130,c256,c512,c768 tcontext=u:r:surfaceflinger:s0 tclass=fd permissive=0 app=org.corpus.greeting",
+    "V/RenderScript: Invoking /system/bin/ld.mc with args '/system/bin/ld.mc -shared -nostdlib /system/lib64/libcompiler_rt.so -mtriple=x86_64-unknown-linux --library-path=/system/vendor/lib64  --library-path=/system/lib64 -lRSDriver -lm -lc /data/user_de/0/org.corpus.greeting/code_cache/com.android.renderscript.cache/hello.o -o /data/user_de/0/org.corpus.greeting/code_cache/com.android.renderscript.cache/librs.hello.so'",
+    "I/Greeting: Hello, World!",
+    "PASS: exactly the expected output"
+  ],
+  "log_note": "Complete output of the check script.",
+  "syntax_verified": true,
+  "semantic_verified": true,
+  "screenshot": "native_20261227_official.png",
+  "screenshot_sha256": "8d131b11df4ed2983b9653a84911514d3aa2842e5f9e0dd4d4eac9e1280653c3",
+  "screenshot_note": "Complete screen of Android 11 in the Android emulator. The app of the check shows as text the thirteen bytes that the kernel of the sample returned. Android, © The Android Open Source Project, Apache License 2.0."
+}

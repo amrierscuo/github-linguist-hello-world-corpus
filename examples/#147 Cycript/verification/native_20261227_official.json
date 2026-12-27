@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "ordinal": 147,
+  "language": "Cycript",
+  "timestamp_utc": "2026-12-27T14:04:52Z",
+  "platform": "GitHub-hosted runner macos-15-intel, macOS 15.8.3 (24H241) x86_64",
+  "scope": "Main sample, unchanged, with the official or reference program of its language or format.",
+  "toolchain": "Cycript 0.9.594, the author's official package for the Mac, with Python 2.7.18 from python.org and the Ruby 2.6 of macOS in place of two libraries that macOS no longer has",
+  "toolchain_detail": {
+    "source": "https://www.cycript.org/",
+    "license": "GPL-3.0 and AGPL-3.0",
+    "limits": [
+      "The package of 2016 asks for Python 2.7 and Ruby 2.0 inside macOS, and macOS 15 no longer has them. The check pointed the two programs of the package to Python 2.7.18 from python.org and to the Ruby 2.6 of macOS, and signed them again. Their code is unchanged.",
+      "The package's own list of C functions already knows puts. The earlier check had to add it."
+    ]
+  },
+  "ci": {
+    "workflow": ".github/workflows/capture-screenshots.yml",
+    "workflow_commit": "0231e44f86b6cff46a1c955ba533a1dc22fb5d64",
+    "workflow_commit_note": "Commit of the temporary branch trial-sixteen-samples, which was deleted after the runs. The script of this sample was published unchanged.",
+    "script": "tools/official/147.mac.sh",
+    "script_sha256": "9650eb75afef42faefa038917e2e744fb58c236b40244878c19f5403d2fdd3ec",
+    "run_url": "https://github.com/amrierscuo/github-linguist-hello-world-corpus/actions/runs/52119836674",
+    "job_url": "https://github.com/amrierscuo/github-linguist-hello-world-corpus/actions/runs/52119836674/job/161161956244"
+  },
+  "cases": [
+    {
+      "extension": ".cy",
+      "folder": ".",
+      "files": [
+        "hello.cy"
+      ],
+      "sha256": {
+        "hello.cy": "f1b6565385b0e2c93a3f26e6a9cc845d7a27b344e0f5fb7760f82042b4adeb50"
+      },
+      "commands": [
+        "cycript hello.cy"
+      ],
+      "exit_code": 0,
+      "output": [
+        "Hello, World!"
+      ],
+      "control": "Cycript refused a copy without the closing quote: syntax error, invalid newline.",
+      "expected": "puts emits Hello, World! and a newline.",
+      "result": "verified"
+    }
+  ],
+  "log": [
+    "sample sha256: f1b6565385b0e2c93a3f26e6a9cc845d7a27b344e0f5fb7760f82042b4adeb50  hello.cy",
+    "ProductName: macOS ProductVersion: 15.8.3 BuildVersion: 24H241",
+    "x86_64",
+    "6e0ded92e03ea44651a26a23158f82d8c939020960fbb3b47102a6b73770d381  c.zip",
+    "greeting known to Cycript's own list of C functions: *(typedef int(char const*)).pointerTo()(dlsym(RTLD_DEFAULT,'puts'))",
+    "=== the package as it is",
+    "tools/official/147.mac.sh: line 7:  1325 Abort trap: 6           \"$@\" 2>&1",
+    "dyld[1325]: Library not loaded: /System/Library/Frameworks/Python.framework/Versions/2.7/Python",
+    "  Referenced from: <95CF08BF-1536-3F7E-B631-F201FC269E39> <work>/c/Cycript.lib/cycript-apl",
+    "  Reason: tried: '/System/Library/Frameworks/Python.framework/Versions/2.7/Python' (no such file), '/System/Volumes/Preboot/Cryptexes/OS/System/Library/Frameworks/Python.framework/Versions/2.7/Python' (no such file), '/System/Library/Frameworks/Python.framework/Versions/2.7/Python' (no such file, not in dyld cache), '/Library/Frameworks/Python.framework/Versions/2.7/Python' (no such file)",
+    "[exit code 134]",
+    "=== with Python 2.7.18 from python.org and the Ruby 2.6 of macOS, for the two libraries that macOS no longer has",
+    "c570f38b05dd8b112ad21b418cdf51a9816d62f9f44746452739d421be24d50c  p.pkg",
+    "installer: The upgrade was successful.",
+    "d/Cycript.lib/cycript-apl: replacing existing signature",
+    "d/Cycript.lib/libcycript.dylib: replacing existing signature",
+    "Hello, World!",
+    "PASS: exactly the expected output",
+    "=== broken copy",
+    "bad.cy:1.27: syntax error, invalid newline",
+    "bad.cy:1.27: syntax error, unexpected $end",
+    "[exit code 1]",
+    "PASS: no greeting from the broken copy"
+  ],
+  "log_note": "Complete output of the check script. Temporary paths were replaced by words in angle brackets.",
+  "syntax_verified": true,
+  "semantic_verified": true,
+  "screenshot": null
+}
