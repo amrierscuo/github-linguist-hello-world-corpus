@@ -2,7 +2,7 @@
 
 [Open Linguist Dex](https://amrierscuo.github.io/github-linguist-hello-world-corpus/) · [Pictures](https://amrierscuo.github.io/github-linguist-hello-world-corpus/#screenshots) · [Ranks](docs/RANKS.md)
 
-![The number 100% drawn with 836 small colored stamps, one for each entry. Below: 836 of 836, every entry of GitHub Linguist has its Hello World.](docs/images/complete-100.png)
+[![The number 100% made of the 836 emblems of the Dex, one for each entry, in the order of their numbers. Below: 836 of 836, every entry of GitHub Linguist has its Hello World.](docs/images/complete-100.png)](docs/images/complete-100.png)
 
 **The collection is complete: 836 of 836, 100%.** There is one Hello World for each entry of [GitHub Linguist](https://github.com/github-linguist/linguist), the list that GitHub uses to recognize languages. Each sample has a rank that says how strong its check is: a low rank can still rise, but no entry is missing. The Dex shows them all, with search, colors, pictures and filters.
 
@@ -84,6 +84,6 @@ On 2026-12-13 GitHub reported all 578 names for this repository. Only the sample
 
 The [MIT license](LICENSE) covers original project material. The [license scope](docs/LICENSING.md) distinguishes original material, imports, and trademarks. The Linguist reference retains its MIT license. Third party adaptations retain their licenses and notices in the relevant directories.
 
-The Dex includes **16 original logos with documented permissions** and screenshots of sample output, shown under the terms of the makers of the programs. The [attribution page](https://amrierscuo.github.io/github-linguist-hello-world-corpus/attributions.html) records the sources and conditions of the logos and the screenshots, along with the font and library licenses. The project MIT license does not cover logos, screenshots, trademarks, or other third party material.
+The Dex includes **16 original logos with documented permissions** and screenshots of sample output, shown under the terms of the makers of the programs. The [attribution page](https://amrierscuo.github.io/github-linguist-hello-world-corpus/attributions.html) records the sources and conditions of the logos and the screenshots, along with the font and library licenses. The 100% picture uses the same emblems: six of these logos, 68 screenshots, and drawings for the other entries. The project MIT license does not cover logos, screenshots, trademarks, or other third party material.
 
 This project is independent of GitHub and the language authors. Names and logos identify the technologies and do not imply endorsement.
