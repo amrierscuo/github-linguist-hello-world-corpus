@@ -4,7 +4,7 @@ Canonical entry from the corpus's `reference/languages.yml`. The reference and i
 
 ## Verification status
 
-Syntax and behavior: **pending**. A Roku device, the official toolchain, has not run this sample. Since 2026-12-17 the corpus counts only a language's official or reference toolchain as verification. The the brs 0.45.0 community interpreter run recorded below used an independent, unofficial implementation, so it is kept as reference evidence and is not counted (reopened on 2026-12-18).
+Rank **D** ([what the ranks mean](../../docs/RANKS.md)). The independent brs interpreter ran it; a Roku device did not. Original program still to run: A Roku device.
 
 ## Goal
 

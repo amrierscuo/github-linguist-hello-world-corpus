@@ -2,9 +2,9 @@
 
 ## Verification status
 
-Syntax and behavior: **pending**. the Call of Duty engine's own GSC compiler and runtime, the official toolchain, has not run this sample. Since 2026-12-17 the corpus counts only a language's official or reference toolchain as verification. The xensik GSC Tool 1.5.1.359 run recorded below used an independent, unofficial implementation, so it is kept as reference evidence and is not counted (reopened on 2026-12-18).
+Rank **E** ([what the ranks mean](../../docs/RANKS.md)). An independent compiler compiled it; no game ran it. Original program still to run: The Call of Duty engine's own GSC compiler and runtime.
 
-## Reference run on November 19, 2026 (unofficial, not counted)
+## Reference run on November 19, 2026 (by an independent program)
 
 The community IW5 PC compiler compiled the unmodified source. Its disassembler exposed the emitted string computation and println call, whose operand reconstructs the exact greeting. Scope is the generated instruction sequence.
 

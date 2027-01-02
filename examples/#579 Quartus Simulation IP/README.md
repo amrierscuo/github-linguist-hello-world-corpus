@@ -2,9 +2,9 @@
 
 ## Verification status
 
-Syntax and behavior: **pending**. Intel Quartus Prime, the official toolchain, has not run this sample. Since 2026-12-17 the corpus counts only a language's official or reference toolchain as verification. The Icarus Verilog 12.0 with a Tcl fixture run recorded below used an independent, unofficial implementation, so it is kept as reference evidence and is not counted (reopened on 2026-12-18).
+Rank **F** ([what the ranks mean](../../docs/RANKS.md)). Only a loader written for the test read it, so that run does not count. Original program still to run: Intel Quartus Prime.
 
-## Reference run on November 18, 2026 (unofficial, not counted)
+## Reference run on November 18, 2026 (not a valid check)
 
 Tcl evaluated the unchanged SIP with a fixture for Quartus assignment collection. The resolved unchanged simulation source ran in Icarus Verilog and printed the greeting.
 
@@ -31,7 +31,7 @@ Hello, World!
 
 ## Status
 
-Syntax and behavior verification pending.
+The rank at the top of this page says what was checked.
 
 MISC_FILE/file join/quartus(sip_path) follow the canonical sample format; the original testbench is the consumer of the reference.
 

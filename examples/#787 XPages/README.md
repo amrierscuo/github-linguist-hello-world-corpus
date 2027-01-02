@@ -2,9 +2,9 @@
 
 ## Verification status
 
-Syntax and behavior: **pending**. HCL Domino, the official toolchain, has not run this sample. Since 2026-12-17 the corpus counts only a language's official or reference toolchain as verification. The Mojarra JSF 2.2.20 with an XPages tag mapping run recorded below used an independent, unofficial implementation, so it is kept as reference evidence and is not counted (reopened on 2026-12-18).
+Rank **F** ([what the ranks mean](../../docs/RANKS.md)). It ran only with a tag mapping written for the test, so that run does not count. Original program still to run: HCL Domino.
 
-## Reference run on November 19, 2026 (unofficial, not counted)
+## Reference run on November 19, 2026 (not a valid check)
 
 The harness resolved the original custom control from its XPages configuration. The real JSF Facelets renderer loaded the unchanged view and returned the greeting in the component’s HTML using the recorded XPages tag mapping.
 

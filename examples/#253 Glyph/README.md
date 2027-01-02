@@ -16,7 +16,7 @@ The PWI_Glyph package loads; `puts` writes the greeting and a newline.
 
 ## Status
 
-Syntax and behavior verification pending.
+Rank **F** ([what the ranks mean](../../docs/RANKS.md)). The original program could not be reached, and nothing else runs it. Original program still to run: Cadence Fidelity Pointwise with PWI_Glyph 2.
 
 Glyph is the Tcl interface of the Pointwise mesher, as documented by the vendor. `package require PWI_Glyph 2` keeps a generic `tclsh` from being mistaken for the Glyph runtime.
 

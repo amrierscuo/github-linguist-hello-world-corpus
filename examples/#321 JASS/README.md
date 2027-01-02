@@ -2,9 +2,9 @@
 
 ## Verification status
 
-Syntax and behavior: **pending**. Warcraft III, the official toolchain, has not run this sample. Since 2026-12-17 the corpus counts only a language's official or reference toolchain as verification. The WurstScript 2.1.0 with an emulated debug callback run recorded below used an independent, unofficial implementation, so it is kept as reference evidence and is not counted (reopened on 2026-12-18).
+Rank **E** ([what the ranks mean](../../docs/RANKS.md)). The independent WurstScript parser read it. Its run used a game function supplied by the test, so the run does not count. Original program still to run: Warcraft III.
 
-## Reference run on November 18, 2026 (unofficial, not counted)
+## Reference run on November 18, 2026 (by an independent program)
 
 The Wurst JASS parser accepted the exact original source. A fixture passed the parsed call into the compatible execution AST and emulated the game debug callback. Invoking the original entry point produced the greeting.
 

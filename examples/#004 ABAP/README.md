@@ -2,9 +2,9 @@
 
 ## Verification status
 
-Syntax and behavior: **pending**. The SAP ABAP Platform, the official toolchain, has not run this sample. Since 2026-12-17 the corpus counts only a language's official or reference toolchain as verification. The the abaplint runtime 2.14.33 run recorded below used an independent, unofficial implementation, so it is kept as reference evidence and is not counted (reopened on 2026-12-18).
+Rank **D** ([what the ranks mean](../../docs/RANKS.md)). The independent abaplint runtime ran it; an SAP system did not. Original program still to run: The SAP ABAP Platform.
 
-## Reference run on November 18, 2026 (unofficial, not counted)
+## Reference run on November 18, 2026 (by an independent program)
 
 The compatible ABAP runtime executed the code generated from the exact original report and returned its WRITE output.
 

@@ -24,7 +24,7 @@ Then load the token file on a NetLinx controller and run DEFINE_START.
 
 The compiler reports 0 errors and 0 warnings and writes `hello.tkn`. On a controller, the diagnostic device 0 shows Hello, World!.
 
-Artifact created: yes. Syntax verified: yes. Behavior verified: no.
+Rank **B** ([what the ranks mean](../../docs/RANKS.md)). The original compiler compiled it; it did not run on an AMX controller.
 
 The compiler accepted `hello.axs` with 0 errors and 0 warnings (8629 bytes of compiled code). A copy with `SEND_STRING` misspelled was rejected with error C10233. See the [evidence](verification/native_20261213_nlrc_main.json).
 

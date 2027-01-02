@@ -2,9 +2,9 @@
 
 ## Verification status
 
-Syntax and behavior: **pending**. The Papyrus compiler of Bethesda's Creation Kit, the official toolchain, has not run this sample. Since 2026-12-17 the corpus counts only a language's official or reference toolchain as verification. The Caprica 0.3.0 run recorded below used an independent, unofficial implementation, so it is kept as reference evidence and is not counted (reopened on 2026-12-18).
+Rank **E** ([what the ranks mean](../../docs/RANKS.md)). The independent Caprica compiler compiled it; no game ran it. Original program still to run: The Papyrus compiler of Bethesda's Creation Kit.
 
-## Reference run on November 19, 2026 (unofficial, not counted)
+## Reference run on November 19, 2026 (by an independent program)
 
 The compatible native compiler compiled the unchanged event. Decompilation of the actual PEX verified that OnInit passes the exact greeting to the native Debug.Trace call.
 
@@ -37,7 +37,7 @@ Expected result: The conforming result contains Hello, World!, according to the 
 
 ## Status and evidence
 
-Artifact **created**; syntax verification **pending**; behavioral verification **pending**.
+The rank at the top of this page says what was checked.
 
 Original source; compiler and host runtime not available. The event and the Debug.Trace call are executable in their host.
 

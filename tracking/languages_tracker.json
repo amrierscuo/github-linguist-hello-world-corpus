@@ -11820,7 +11820,7 @@
           "eqc, the EQ compiler from the Eqela EDK, is no longer distributed; no syntax check or method call was made."
         ],
         "notes": "Identification is based on Linguist's own samples: a Jkop/Job and Esther Technologies header, a public class and public static methods with return(...). The syntax resembles C#, but it is not treated as C# and no console entry point is invented. The fragment is original.",
-        "obstacle": "The Eqela EDK is no longer distributed ([details](#help-wanted-routes-for-five-entries))",
+        "obstacle": "The Eqela EDK is no longer distributed ([details](HELP_WANTED.md#help-wanted-routes-for-five-entries))",
         "rank": {
           "grade": "F",
           "reason": "No program for this language could be found."
@@ -15507,7 +15507,7 @@
         "verified_artifact_sha256": {
           "examples/#233 GSC/hello.gsc": "5e9ac8a3cb1ea7b641fb0c97db83a8b3e931053546c93a702c7d1eed72aff3e2"
         },
-        "obstacle": "No route with suitable license terms was found ([details](#routes-checked-without-an-account-two-more-entries))",
+        "obstacle": "No route with suitable license terms was found ([details](HELP_WANTED.md#routes-checked-without-an-account-two-more-entries))",
         "rank": {
           "grade": "E",
           "reason": "An independent compiler compiled it; no game ran it."
@@ -16840,7 +16840,7 @@
           "Cadence Fidelity Pointwise with PWI_Glyph 2 not run: the academic Cadence OnCloud subscription starts no application."
         ],
         "notes": "Glyph is the Tcl interface of the Pointwise mesher, as documented by the vendor. package require PWI_Glyph 2 keeps a generic tclsh from being mistaken for the Glyph runtime.",
-        "obstacle": "The academic Cadence subscription starts no application ([details](#help-wanted-routes-for-five-entries))",
+        "obstacle": "The academic Cadence subscription starts no application ([details](HELP_WANTED.md#help-wanted-routes-for-five-entries))",
         "rank": {
           "grade": "F",
           "reason": "The original program could not be reached, and nothing else runs it."
@@ -22234,7 +22234,7 @@
         "verified_artifact_sha256": {
           "examples/#330 Jai/hello.jai": "6cb94314acaebba406846ca0442f613b9909a0d98a1a6285949efeb6937819cd"
         },
-        "obstacle": "Invitation-only closed beta ([details](#help-wanted-routes-for-five-entries))",
+        "obstacle": "Invitation-only closed beta ([details](HELP_WANTED.md#help-wanted-routes-for-five-entries))",
         "rank": {
           "grade": "D",
           "reason": "Jacket, an independent compiler, ran it; the original Jai compiler did not."
@@ -31189,7 +31189,7 @@
         "verified_artifact_sha256": {
           "examples/#465 NetLinx/hello.axs": "15301c39d67ffd79dc4f98490e07b56a710e75ee5ee63d842a4ce6c8a01dd08a"
         },
-        "obstacle": "No controller is available ([details](#help-wanted-routes-for-five-entries))",
+        "obstacle": "No controller is available ([details](HELP_WANTED.md#help-wanted-routes-for-five-entries))",
         "rank": {
           "grade": "B",
           "reason": "The original compiler compiled it; it did not run on an AMX controller."
@@ -46069,7 +46069,7 @@
         "verified_artifact_sha256": {
           "examples/#683 Stata/hello.do": "0e70a3f1e00757f9ecc1ceb7469df8778b2d9dd28726624b7b2028eea427fc19"
         },
-        "obstacle": "Commercial; an evaluation license needs approval ([details](#help-wanted-routes-for-five-entries))",
+        "obstacle": "Commercial; an evaluation license needs approval ([details](HELP_WANTED.md#help-wanted-routes-for-five-entries))",
         "rank": {
           "grade": "D",
           "reason": "OpenStat, an independent interpreter, ran it; Stata did not."
@@ -46916,7 +46916,7 @@
         "verified_artifact_sha256": {
           "examples/#696 TI Program/hello.8xp.txt": "089d30f526f98733ae6aaddaac77d099c7746da1e927b4491eb28cb4c75fad17"
         },
-        "obstacle": "No calculator is available and the software trial is unavailable ([details](#routes-checked-without-an-account-two-more-entries))",
+        "obstacle": "No calculator is available and the software trial is unavailable ([details](HELP_WANTED.md#routes-checked-without-an-account-two-more-entries))",
         "rank": {
           "grade": "D",
           "reason": "The independent ti842py translator ran it; a TI calculator did not."

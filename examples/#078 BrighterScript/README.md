@@ -4,7 +4,7 @@ Canonical entry from the corpus's `reference/languages.yml`. The reference and i
 
 ## Verification status
 
-Syntax: **verified** with BrighterScript 0.73.5 (bsc) ([evidence](verification/toolchain.json)). Behavior: **pending**: a Roku device, the official runtime, has not run this sample. Since 2026-12-17 the corpus counts only a language's official or reference toolchain as verification. The behavior check recorded below used brs 0.45.0, which is not the official runtime, so it is kept as reference evidence and is not counted (reopened on 2026-12-18).
+Syntax: **verified** with BrighterScript 0.73.5 (bsc) ([evidence](verification/toolchain.json)). Rank **B** ([what the ranks mean](../../docs/RANKS.md)). Only the original compiler checked it; the behavior ran on a third-party interpreter, not on a Roku device. Original program still to run: A Roku device.
 
 ## Goal
 

@@ -1,6 +1,6 @@
 # Agent guide
 
-This corpus helps agents locate small language examples, understand their native toolchains and distinguish recorded checks from pending work. It also measures actual GitHub Linguist recognition. The public [Linguist Dex](https://amrierscuo.github.io/github-linguist-hello-world-corpus/) presents 578 distinct language names and their colors. GitHub Pages deploys only `site/`.
+This corpus helps agents locate small language examples, understand their native toolchains and see how strong each recorded check is. It also measures actual GitHub Linguist recognition. The public [Linguist Dex](https://amrierscuo.github.io/github-linguist-hello-world-corpus/) lists all 836 entries in two categories: the 578 names that GitHub counts in its statistics and the 258 entries that it does not count under their own name. GitHub Pages deploys only `site/`.
 
 ## Reference and identifiers
 
@@ -29,10 +29,10 @@ python tools/query_corpus.py --name node --json
 python tools/query_corpus.py --extension .h --json
 python tools/query_corpus.py --filename Makefile --json
 python tools/query_corpus.py --contains lean --json
-python tools/query_corpus.py --type programming --status blocked --json
+python tools/query_corpus.py --type programming --rank D --json
 ```
 
-With no filters it returns a summary. Exact name searches also accept upstream aliases and ignore case. Extension lookup ignores case and returns every matching canonical entry, retaining each original suffix. `--contains` searches names and aliases. `--type` and `--status` can narrow any lookup. `pending` means syntax or semantics still needs verification; `unverified` means neither has been verified. No match exits with status 1; invalid arguments or inconsistent source metadata fail explicitly. JSON results include `match_count` and `entries`.
+With no filters it returns a summary. Exact name searches also accept upstream aliases and ignore case. Extension lookup ignores case and returns every matching canonical entry, retaining each original suffix. `--contains` searches names and aliases. `--type`, `--rank` and `--status` can narrow any lookup. The rank is the measure to use. `--status` reads the older flags, where `pending` means that the original program has not run the sample; `unverified` means that it has not even checked the syntax. No match exits with status 1; invalid arguments or inconsistent source metadata fail explicitly. JSON results include `match_count` and `entries`.
 
 Each detailed result includes the exact README and declared file paths, toolchain, build and run/check commands, expected result, sources, status, blockers, existing verification log and verified file hashes. `extension_variants` holds each suffix's own instructions and flags. Some commands describe an IDE action or prerequisite environment. Inspect the README rather than passing such text directly to a shell. Lookup never executes returned commands or downloads runtimes.
 
@@ -52,12 +52,12 @@ The imported baseline has 836 entries with artifacts or drafts, 518 syntax-verif
 | Field | What it establishes |
 | --- | --- |
 | `artifact_created` | A declared file exists, possibly a draft, template or container |
-| `syntax_verified` | The recorded validator accepted the specified sample/files |
-| `semantic_verified` | The recorded run or native semantic check met its declared goal |
+| `syntax_verified` | The original, reference or established program accepted the specified sample/files |
+| `semantic_verified` | Its recorded run or native semantic check met the declared goal. False does not mean unchecked: an independent program may have run the sample, and the rank says so |
 | `verification_status: documentary_closed` | The Verse example has a recorded syntax check and a conclusion based on published UEFN runs of comparable code |
 | `verification_log` and hashes | Evidence for exact recorded bytes and environment |
 | `blockers` | Missing runtime, host, license, resources or unresolved validation |
-| `obstacle` | One short sentence for the README pending table; required while behavior is pending, removed once it is verified |
+| `obstacle` | One short sentence for the table of the [rank page](RANKS.md) that lists the original programs still to run; removed once the program has run |
 | `rank` | Strength of the recorded check, from S to F, with its reason; the [rules](RANKS.md) explain each rank. Rank A also lists what is missing for S |
 
 Read `validation_mode` and `semantic_goal`: a data format may have a parse/render goal rather than print to a console. A container or projectional model is not interchangeable with a textual program. Verification scope and platform matter. A check runs the sample as it is: if the check itself adds a function or a declaration that the sample needs, it does not count.
@@ -103,7 +103,7 @@ python tools/corpus.py audit
 python tools/extension_coverage.py audit
 ```
 
-The audits verify references, declared files, flags, hashes, counters, the README pending-samples table and manifest integrity. They do not rerun hundreds of toolchains and are not a replacement for an edited sample's native check.
+The audits verify references, declared files, flags, hashes, counters, the ranks in the README, the rank page and the Dex, and manifest integrity. They do not rerun hundreds of toolchains and are not a replacement for an edited sample's native check.
 
 ## GitHub recognition and byte statistics
 
@@ -126,7 +126,7 @@ Further detail: [tracking/GITHUB_STATS.md](../tracking/GITHUB_STATS.md).
 
 The root [MIT license](../LICENSE) applies to original project material. See [license scope and third-party exclusions](LICENSING.md). The imported Linguist reference retains [its MIT license](../LICENSES/GitHub-Linguist-MIT.txt). Third-party adaptations retain their own licensing and provenance within the example folders. Review the relevant example's sources and license before reuse.
 
-The user authorized publication on 2026-10-09. The only logos in the public dashboard are 16 originals with documented permissions, sources, attribution and display conditions in [site/attributions.html](../site/attributions.html). Unapproved research logos and Windows folder icons remain in the separate local corpus. Keep logo bytes unchanged and preserve their individual terms. Official provenance alone does not grant redistribution permission. The dashboard's #001 through #578 IDs do not rename or replace the 836 canonical folder ordinals.
+The user authorized publication on 2026-10-09. The only logos in the public dashboard are 16 originals with documented permissions, sources, attribution and display conditions in [site/attributions.html](../site/attributions.html). Unapproved research logos and Windows folder icons remain in the separate local corpus. Keep logo bytes unchanged and preserve their individual terms. Official provenance alone does not grant redistribution permission. The Dex uses the 836 canonical folder ordinals.
 
 The dashboard also includes screenshots, only for samples that show something in a window, a page or an image of their own. To add one, put an exact copy of the evidence image in `site/screenshots/`. Record the captions in the `screenshot-data` block of [site/index.html](../site/index.html), the caption, terms and notices in the attribution page, and the source and hash in [site/asset-sources.json](../site/asset-sources.json). Never cut an image when the maker requires complete screenshots.
 

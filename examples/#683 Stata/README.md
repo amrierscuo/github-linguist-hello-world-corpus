@@ -6,7 +6,7 @@ Run a Stata do-file with a local macro and `display`.
 
 ## Status
 
-Syntax and behavior: **pending**. StataCorp Stata, the official runtime, is proprietary and has not run this sample. Since 2026-12-17 the corpus counts only a language's official or reference toolchain as verification, so the OpenStat run below is kept as reference evidence and is not counted.
+Rank **D** ([what the ranks mean](../../docs/RANKS.md)). OpenStat, an independent interpreter, ran it; Stata did not. Original program still to run: StataCorp Stata, a licensed runtime.
 
 Official check to run when a Stata license is available: `stata -b do hello.do`, then confirm that the log shows `Hello, World!`.
 
@@ -26,7 +26,7 @@ Expected result: exit code 0 and `Hello, World!` in the OpenStat report.
 
 ## Status and evidence
 
-Artifact **created**; syntax and behavior **pending** (OpenStat reference run only). The earlier [native tool availability check](verification/native.json) records that Stata itself was not installed. The [OpenStat run record](verification/openstat_20261215.json) contains the tool version, Git commit, commands, timestamps, exit codes, output reports and SHA-256 values.
+Only the OpenStat run is recorded. The earlier [native tool availability check](verification/native.json) records that Stata itself was not installed. The [OpenStat run record](verification/openstat_20261215.json) contains the tool version, Git commit, commands, timestamps, exit codes, output reports and SHA-256 values.
 
 ## Primary sources
 

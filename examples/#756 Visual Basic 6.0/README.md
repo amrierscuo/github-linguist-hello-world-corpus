@@ -2,9 +2,9 @@
 
 ## Verification status
 
-Syntax and behavior: **pending**. Microsoft Visual Basic 6.0, the official toolchain, has not run this sample. Since 2026-12-17 the corpus counts only a language's official or reference toolchain as verification. The VB6 Studio Web 0.6.0 run recorded below used an independent, unofficial implementation, so it is kept as reference evidence and is not counted (reopened on 2026-12-18).
+Rank **D** ([what the ranks mean](../../docs/RANKS.md)). VB6 Studio Web, an independent project, ran it; Visual Basic 6.0 did not. Original program still to run: Microsoft Visual Basic 6.0.
 
-## Reference run on November 18, 2026 (unofficial, not counted)
+## Reference run on November 18, 2026 (by an independent program)
 
 The published compatible tool read the original VBP and BAS, compiled the project and invoked its declared Sub Main. The virtual machine passed the exact greeting to the headless MsgBox callback.
 

@@ -2,7 +2,7 @@
 
 ## Verification status
 
-Syntax: **verified** on December 22, 2026 with Progress's CABL proparse 3.11.1. Behavior: **pending**: Progress OpenEdge, the official toolchain, has not run this sample. The corpus counts only a language's official or reference toolchain as verification. The Golden Code FWD 4.0.0 converter run recorded below used an independent, unofficial implementation, so it is kept as reference evidence and is not counted.
+Syntax: **verified** on December 22, 2026 with Progress's CABL proparse 3.11.1. Rank **B** ([what the ranks mean](../../docs/RANKS.md)). Only the original maker's parser checked it; OpenEdge itself did not run. Original program still to run: Progress OpenEdge.
 
 ## Syntax check on December 22, 2026
 
@@ -14,7 +14,7 @@ This is the parser Progress publishes for its code analysis plugin, not the Open
 
 ![Saved output of the OpenEdge ABL parser check](verification/native_20261222_proparse.png)
 
-## Reference run on November 19, 2026 (unofficial, not counted)
+## Reference run on November 19, 2026 (by an independent program)
 
 FWD converted the unchanged ABL program. The generated source and compiled JVM instructions bind the exact greeting to the informational message operation with its OK button. The check inspects compiled behavior and opens no dialog.
 

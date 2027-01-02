@@ -2,9 +2,9 @@
 
 ## Verification status
 
-Syntax and behavior: **pending**. The SAP ABAP Platform, the official toolchain, has not run this sample. Since 2026-12-17 the corpus counts only a language's official or reference toolchain as verification. The the abaplint transpiler 2.14.34 with SQLite run recorded below used an independent, unofficial implementation, so it is kept as reference evidence and is not counted (reopened on 2026-12-18).
+Rank **E** ([what the ranks mean](../../docs/RANKS.md)). The independent abaplint tools read and translated it; an SAP system did not run it. Original program still to run: The SAP ABAP Platform.
 
-## Reference run on November 19, 2026 (unofficial, not counted)
+## Reference run on November 19, 2026 (by an independent program)
 
 The abaplint parser and relational transpiler translated the original CDS to SQLite. A small adapter routes projected string literals through the transpiler’s existing SQL literal emitter. Querying the generated view after creating and populating its declared client table produced the expected client and greeting.
 

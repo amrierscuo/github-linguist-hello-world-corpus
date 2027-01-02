@@ -4,7 +4,7 @@
 
 ## Verification status
 
-Syntax and behavior: **pending**. The 1C:Enterprise 8 platform, the official toolchain, has not run this sample. Since 2026-12-17 the corpus counts only a language's official or reference toolchain as verification. The OneScript 2.2.0 run recorded below used an independent, unofficial implementation, so it is kept as reference evidence and is not counted (reopened on 2026-12-18).
+Rank **C** ([what the ranks mean](../../docs/RANKS.md)). OneScript, a compatible engine, ran it; the 1C:Enterprise platform did not. Original program still to run: The 1C:Enterprise 8 platform.
 
 ## Toolchain and commands
 
@@ -21,7 +21,7 @@ You do not need a separate compilation. The first command must end with code
 
 ## Status and limitations
 
-Syntax and behavior were checked with OneScript 2.2.0 (unofficial reference run, not counted) on Windows
+Syntax and behavior were checked with OneScript 2.2.0 (an independent program) on Windows
 x64. Effective recording, commands, output codes and source hash
 are in `verification/onescript.json`. The runtime used is isolated in the folder
 work outside the corpus and is not included in the examples.

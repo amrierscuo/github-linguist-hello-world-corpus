@@ -2,9 +2,9 @@
 
 ## Verification status
 
-Syntax and behavior: **pending**. Four Js Genero, the official toolchain, has not run this sample. Since 2026-12-17 the corpus counts only a language's official or reference toolchain as verification. The Aubit4GL fcompile run recorded below used an independent, unofficial implementation, so it is kept as reference evidence and is not counted (reopened on 2026-12-18).
+Rank **E** ([what the ranks mean](../../docs/RANKS.md)). The independent Aubit4GL form compiler compiled it; Genero did not. Original program still to run: Four Js Genero.
 
-## Reference run on November 19, 2026 (unofficial, not counted)
+## Reference run on November 19, 2026 (by an independent program)
 
 The compatible form compiler accepted the recorded legacy SCREEN specification. The static label positions in its compiled XML reconstruct the exact greeting, with no graphical front end.
 

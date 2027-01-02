@@ -2,9 +2,9 @@
 
 ## Verification status
 
-Syntax and behavior: **pending**. KX kdb+, the official toolchain, has not run this sample. Since 2026-12-17 the corpus counts only a language's official or reference toolchain as verification. The PeachQ run recorded below used an independent, unofficial implementation, so it is kept as reference evidence and is not counted (reopened on 2026-12-18).
+Rank **D** ([what the ranks mean](../../docs/RANKS.md)). PeachQ, an independent implementation, ran it; kdb+ did not. Original program still to run: KX kdb+.
 
-## Reference run on November 18, 2026 (unofficial, not counted)
+## Reference run on November 18, 2026 (by an independent program)
 
 The published PeachQ implementation executed the unchanged q script. Its console printed the exact greeting.
 
@@ -31,7 +31,7 @@ Hello, World!
 
 ## Status
 
-Syntax and behavior verification pending.
+The rank at the top of this page says what was checked.
 
 - 1 is the console text handle; the sample uses KX's canonical q language.
 

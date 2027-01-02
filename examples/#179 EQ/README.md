@@ -16,7 +16,7 @@ The `value` method returns exactly `Hello, World!`.
 
 ## Status
 
-Syntax and behavior verification pending.
+Rank **F** ([what the ranks mean](../../docs/RANKS.md)). No program for this language could be found. Original program still to run: The Jkop project's EQ compiler, eqc from the Eqela EDK.
 
 Linguist: Jkop/Job and Esther Technologies header, public class and public static methods with return(...). The syntax resembles C#, but is not treated as C# and does not invent a console entry point. The fragment is original and the EQ toolchain remains to be identified before any verification flag.
 
@@ -25,7 +25,7 @@ Remaining requirements:
 
 ## Documentary evidence (not a verification flag)
 
-These author sources support the form of `Greeting.eq`. They do not replace a compiler or parser check, so both flags stay pending.
+These author sources support the form of `Greeting.eq`. They do not replace a compiler or parser check, so the rank stays F.
 
 - **Same construct in the official framework source:** `eqela/jkop-eq`, [`src/eq.api/API.eq` lines 25-30](https://github.com/eqela/jkop-eq/blob/edfae7801e0c113c3d2758c661383a0fbdf50019/src/eq.api/API.eq#L25-L30) declares `public class API` with `public static String version()` returning `return(VALUE("version"));`. This has the same shape as `public class Greeting` / `public static String value()` / `return("Hello, World!");`.
 - **Official Hello World is graphical, not equivalent:** the Eqela sample "Graphical Hello World" ([archived page](https://web.archive.org/web/2015/http://www.eqela.com/develop/samples/eqela.samples.hello), Job and Esther Technologies, 2012-2013) defines `class Main : AlignWidget, EventReceiver` and shows `"Hello World"` in a `LabelWidget`. It has no console entrypoint or returned string, so it cannot be copied as the reference form.

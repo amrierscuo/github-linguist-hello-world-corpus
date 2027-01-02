@@ -2,9 +2,9 @@
 
 ## Verification status
 
-Syntax and behavior: **pending**. Microsoft QuickBASIC, the official toolchain, has not run this sample. Since 2026-12-17 the corpus counts only a language's official or reference toolchain as verification. The FreeBASIC 1.10.1 in QB mode run recorded below used an independent, unofficial implementation, so it is kept as reference evidence and is not counted (reopened on 2026-12-18).
+Rank **C** ([what the ranks mean](../../docs/RANKS.md)). FreeBASIC in its QuickBASIC mode ran it; Microsoft QuickBASIC did not. Original program still to run: Microsoft QuickBASIC.
 
-## Reference run on November 18, 2026 (unofficial, not counted)
+## Reference run on November 18, 2026 (by an independent program)
 
 FreeBASIC compiled the original in QuickBASIC compatibility mode. The resulting native executable printed the exact greeting.
 
@@ -31,7 +31,7 @@ Hello, World!
 
 ## Status
 
-Syntax and behavior verification pending.
+The rank at the top of this page says what was checked.
 
 Original source in the PRINT/END subset; a test with another BASIC is not counted as QuickBASIC verification.
 

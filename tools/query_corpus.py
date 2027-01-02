@@ -169,6 +169,7 @@ def parser() -> argparse.ArgumentParser:
     selector.add_argument("--filename", help="Canonical special filename such as Makefile")
     result.add_argument("--type", choices=("programming", "markup", "data", "prose"))
     result.add_argument("--status", choices=("pending", "blocked", "syntax-verified", "semantic-verified", "unverified"))
+    result.add_argument("--rank", choices=tuple("SABCDEF"), help="Strength of the recorded check")
     result.add_argument("--json", action="store_true", help="Structured UTF-8 JSON")
     operation = result.add_mutually_exclusive_group()
     operation.add_argument("--write-index", action="store_true", help="Refresh derived tracking/agent_index.json")
@@ -192,7 +193,7 @@ def main() -> int:
             args.extension = args.query
         else:
             args.name = args.query
-    has_filter = any(getattr(args, key) is not None for key in selector_fields) or args.type or args.status
+    has_filter = any(getattr(args, key) is not None for key in selector_fields) or args.type or args.status or args.rank
     if (args.write_index or args.check_index) and has_filter:
         cli.error("Index operations do not accept lookup filters")
     if args.ordinal is not None and not 1 <= args.ordinal <= COUNT:
@@ -230,6 +231,8 @@ def main() -> int:
             continue
         if args.type is not None and metadata["type"] != args.type:
             continue
+        if args.rank is not None and state["rank"]["grade"][0] != args.rank:
+            continue
         if args.status == "pending" and (
             state["semantic_verified"] or state["verification_status"] == "documentary_closed"
         ):
@@ -253,6 +256,7 @@ def main() -> int:
             state, example = entry["tracking"], entry["example"]
             print(f"#{entry['ordinal']:03d} {entry['name']} (language_id {entry['linguist']['language_id']})")
             print(f"  Type: {entry['linguist']['type']}; group: {entry['linguist']['group'] or entry['name']}")
+            print(f"  Rank: {state['rank']['grade']}: {state['rank']['reason']}")
             print(f"  Recorded: syntax={state['syntax_verified']}, semantics={state['semantic_verified']}, status={state['verification_status']}")
             print(f"  README: {entry['readme']}")
             for path in example["files"]:

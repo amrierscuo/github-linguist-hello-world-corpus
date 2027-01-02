@@ -2,7 +2,7 @@
 
 ## Verification status
 
-Syntax: **verified** on December 22, 2026 with NV5's IDL extension for VS Code 7.0.0 (parser). Behavior: **pending**: NV5 IDL, the official toolchain, has not run this sample. The corpus counts only a language's official or reference toolchain as verification. The GDL 1.0.4 (GNU Data Language) run recorded below used an independent, unofficial implementation, so it is kept as reference evidence and is not counted.
+Syntax: **verified** on December 22, 2026 with NV5's IDL extension for VS Code 7.0.0 (parser). Rank **B** ([what the ranks mean](../../docs/RANKS.md)). Only the original maker's parser checked it; IDL itself did not run. Original program still to run: NV5 IDL.
 
 ## Syntax check on December 22, 2026
 
@@ -14,7 +14,7 @@ This is the parser NV5 ships in its editor extension, not the IDL compiler. The 
 
 ![Saved output of the IDL parser check](verification/native_20261222_idl_parser.png)
 
-## Reference run on November 18, 2026 (unofficial, not counted)
+## Reference run on November 18, 2026 (by an independent program)
 
 GNU Data Language compiled the original IDL syntax and invoked the original hello procedure, which emitted the exact greeting.
 

@@ -11,7 +11,7 @@ python tools/query_corpus.py APL --json
 python tools/query_corpus.py --ordinal 14
 python tools/query_corpus.py --language-id 6 --json
 python tools/query_corpus.py --extension .h --json
-python tools/query_corpus.py --type programming --status pending --json
+python tools/query_corpus.py --type programming --rank F --json
 ```
 
 Use the returned README, files, toolchain commands, blockers and evidence paths. Lookup prints commands and never executes them. Shared extensions can belong to multiple languages. A language-level verification does not certify each extension variant.
@@ -38,13 +38,13 @@ python tools/corpus.py audit
 python tools/extension_coverage.py audit
 ```
 
-`corpus.py refresh` also rebuilds the pending-samples table and the two verification counts in `README.md`; `corpus.py audit` fails while they are stale.
+`corpus.py refresh` also rebuilds the ranks in `README.md`, `docs/RANKS.md` and the Dex; `corpus.py audit` fails while they are stale. It also fails if an entry of the Dex does not match the tracker.
 
 If extension coverage changes, follow `tools/extension_coverage.py --help` and the guide's refresh order. Do not alter counters to hide failed checks.
 
 ## Keep the repository's scope clear
 
-The user authorized public publication and GitHub Pages on 2026-10-09. Pages deploys only the committed `site/` directory. Preserve the 578-name dashboard numbering independently of the 836 canonical folders. Keep dashboard files excluded from GitHub language byte statistics.
+The user authorized public publication and GitHub Pages on 2026-10-09. Pages deploys only the committed `site/` directory. The Dex lists the 836 canonical entries with their own numbers, in two categories: counted by GitHub (578) and not counted (258). Keep dashboard files excluded from GitHub language byte statistics.
 
 Only the 16 original logos documented in `site/attributions.html` are included. Preserve their bytes, attribution, usage conditions and required links. Other research logos and Windows folder icons remain outside this repository. Do not add credentials, downloaded toolchains, generated build products or personal absolute paths in new support files.
 

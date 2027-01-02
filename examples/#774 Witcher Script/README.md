@@ -2,9 +2,9 @@
 
 ## Verification status
 
-Syntax and behavior: **pending**. The Witcher 3 script compiler (game or REDkit), the official toolchain, has not run this sample. Since 2026-12-17 the corpus counts only a language's official or reference toolchain as verification. The a tree-sitter WitcherScript grammar with a probe run recorded below used an independent, unofficial implementation, so it is kept as reference evidence and is not counted (reopened on 2026-12-18).
+Rank **E** ([what the ranks mean](../../docs/RANKS.md)). An independent grammar read it; no game ran it. Original program still to run: The Witcher 3 script compiler (game or REDkit).
 
-## Reference run on November 19, 2026 (unofficial, not counted)
+## Reference run on November 19, 2026 (by an independent program)
 
 The compatible native AST parser recognized the unchanged, parameterless callable. The semantic probe resolved the single reachable return and evaluated its string literal against the declared type, yielding the exact greeting.
 
@@ -37,7 +37,7 @@ Expected result: Compilation successful and CorpusGreeting() equal to Hello, Wor
 
 ## Status and evidence
 
-Artifact **created**; syntax verification **pending**; behavioral verification **pending**.
+The rank at the top of this page says what was checked.
 
 Proprietary environment absent: the function is created, but no generic or read-only parser is used to mark positive verifications.
 

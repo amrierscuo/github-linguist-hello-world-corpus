@@ -14,7 +14,7 @@ Earlier observation, 2026-10-09 after commit `a664768c794aa6d6a5ded3a412e748c589
 
 [REST response](github_languages_current.json), [observed GraphQL colors and IDs](github_catalog_live.json), [mapping of the 578 names](GITHUB_RECOGNITION_TARGETS.json).
 
-The local dashboard shows only aggregated programming and markup names, numbered #001..#578. Data, prose, variants, extensions and checks stay in the technical records. The numbers of the 836 canonical folders do not change. Aggregated statistics do not verify recognition of every individual file.
+The Dex shows all 836 entries and marks the 578 names that GitHub counts. Variants and extensions stay in the technical records. The numbers of the 836 canonical folders do not change. Aggregated statistics do not verify recognition of every individual file.
 
 GraphQL colors and global GitHub IDs were observed from the service. Numeric YAML `language_id` values and catalog numbers serve different purposes. The UI uses a neutral color for `color: null`. The compact bar may group some names under Other. REST and GraphQL do not expose the cache commit.
 

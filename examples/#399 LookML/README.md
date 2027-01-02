@@ -2,9 +2,9 @@
 
 ## Verification status
 
-Syntax and behavior: **pending**. Looker, the official toolchain, has not run this sample. Since 2026-12-17 the corpus counts only a language's official or reference toolchain as verification. The lkml 1.3.7 with SQLite run recorded below used an independent, unofficial implementation, so it is kept as reference evidence and is not counted (reopened on 2026-12-18).
+Rank **E** ([what the ranks mean](../../docs/RANKS.md)). An independent parser read it. The query was then run outside Looker by the test, so that run does not count. Original program still to run: Looker.
 
-## Reference run on November 19, 2026 (unofficial, not counted)
+## Reference run on November 19, 2026 (by an independent program)
 
 The compatible lkml parser loaded the original view. The test selected its declared greeting dimension by substituting the derived table alias for the documented TABLE reference and executing the resulting projected query in SQLite. The negative control confirms missing columns are rejected.
 
@@ -33,7 +33,7 @@ Parser accepts view/derived_table/dimension; SQL returns the greeting; Looker mu
 
 ## Status
 
-syntax checked only with lkml (unofficial, not counted); behavioral verification pending.
+syntax checked only with lkml (by an independent program); behavioral verification pending.
 
 lkml is an existing community parser, not a validator implemented here. SQLite executes the SQL extracted from the real AST and finds the greeting. The ${TABLE} substitution, connection and Looker semantics remain pending.
 

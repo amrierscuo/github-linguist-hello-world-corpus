@@ -2,17 +2,18 @@
 
 The rank says how strong the recorded check of a main sample is. It does not judge the language. `python tools/corpus.py refresh` rebuilds this page from the tracker.
 
-Every main sample has a rank: **836 / 836**.
+**836 / 836** entries have a sample and a rank. **831** have a valid check, from S to E. The other 5 are at F.
 
-| Rank | What it means | Samples |
-| :---: | --- | ---: |
-| <img src="images/ranks/S-turn.webp" width="48" height="48" alt="S"> | Everything in A, and a picture of the result, a public run that can be repeated, and a broken copy that was refused | 8 |
-| <img src="images/ranks/A-turn.webp" width="48" height="48" alt="A"> | The original, reference or an established program ran or read the sample, and the result was seen | 753 |
-| <img src="images/ranks/B-turn.webp" width="48" height="48" alt="B"> | The original program, but a partial check: outside its real environment, or only compiled or parsed | 16 |
-| <img src="images/ranks/C-turn.webp" width="48" height="48" alt="C"> | A compatible replacement, a fork or a continuation of the original program, and the result was seen | 20 |
-| <img src="images/ranks/D-turn.webp" width="48" height="48" alt="D"> | An independent program by someone else, and the result was seen | 26 |
-| <img src="images/ranks/E-turn.webp" width="48" height="48" alt="E"> | An independent program by someone else only compiled or read the sample | 8 |
-| <img src="images/ranks/F-turn.webp" width="48" height="48" alt="F"> | No valid check | 5 |
+| Rank | What it means | Counted | Not counted | Total |
+| :---: | --- | ---: | ---: | ---: |
+| <img src="images/ranks/S-turn.webp" width="48" height="48" alt="S"> | Everything in A, and a picture of the result, a public run that can be repeated, and a broken copy that was refused | 5 | 3 | 8 |
+| <img src="images/ranks/A-turn.webp" width="48" height="48" alt="A"> | The original, reference or an established program ran or read the sample, and the result was seen | 519 | 234 | 753 |
+| <img src="images/ranks/B-turn.webp" width="48" height="48" alt="B"> | The original program, but a partial check: outside its real environment, or only compiled or parsed | 15 | 1 | 16 |
+| <img src="images/ranks/C-turn.webp" width="48" height="48" alt="C"> | A compatible replacement, a fork or a continuation of the original program, and the result was seen | 17 | 3 | 20 |
+| <img src="images/ranks/D-turn.webp" width="48" height="48" alt="D"> | An independent program by someone else, and the result was seen | 13 | 13 | 26 |
+| <img src="images/ranks/E-turn.webp" width="48" height="48" alt="E"> | An independent program by someone else only compiled or read the sample | 7 | 1 | 8 |
+| <img src="images/ranks/F-turn.webp" width="48" height="48" alt="F"> | No valid check | 2 | 3 | 5 |
+| | **All** | **578** | **258** | **836** |
 
 ## Rules
 
@@ -22,7 +23,7 @@ Every main sample has a rank: **836 / 836**.
 - A translator whose product is a document, such as CSS, HTML or JSON, needs only that product. If the product is a program, the program must run.
 - A run does not count if the check itself adds something that the sample needs.
 - A plus or a minus marks a special case and is used only when its reason is written here.
-- Ranks C to F do not change the counts of verified samples by themselves. The pending table in the [README](../README.md) still lists every sample that waits for its original program.
+- Ranks C to E are valid checks by a program other than the original one. Rank F is not a check.
 
 The ranks were assigned on 2027-01-02 from the recorded evidence. No sample ran again for them.
 
@@ -144,6 +145,40 @@ The ranks were assigned on 2027-01-02 from the recorded evidence. No sample ran 
 | #429 [Microsoft Developer Studio Project](../examples/%23429%20Microsoft%20Developer%20Studio%20Project/README.md) | F | Only a reader written for the test read it, so that run does not count. |
 | #579 [Quartus Simulation IP](../examples/%23579%20Quartus%20Simulation%20IP/README.md) | F | Only a loader written for the test read it, so that run does not count. |
 | #787 [XPages](../examples/%23787%20XPages/README.md) | F | It ran only with a tag mapping written for the test, so that run does not count. |
+
+## Original program still to run (27)
+
+These entries would get a better rank if this program ran the sample.
+
+| Entry | Rank | Original program | Obstacle |
+| --- | --- | --- | --- |
+| #001 [1C Enterprise](../examples/%23001%201C%20Enterprise/README.md) | C | The 1C:Enterprise 8 platform | The free training version is offered through a login or registration form |
+| #004 [ABAP](../examples/%23004%20ABAP/README.md) | D | The SAP ABAP Platform | SAP withdrew the downloadable ABAP Platform trial; no SAP system is available |
+| #005 [ABAP CDS](../examples/%23005%20ABAP%20CDS/README.md) | E | The SAP ABAP Platform | SAP withdrew the downloadable ABAP Platform trial; no SAP system is available |
+| #028 [Altium Designer](../examples/%23028%20Altium%20Designer/README.md) | E | Altium Designer | Commercial; the 30-day trial has not been requested |
+| #078 [BrighterScript](../examples/%23078%20BrighterScript/README.md) | B | A Roku device | No Roku device is available |
+| #079 [Brightscript](../examples/%23079%20Brightscript/README.md) | D | A Roku device | No Roku device is available; Roku's own analysis tool did not detect syntax errors |
+| #179 [EQ](../examples/%23179%20EQ/README.md) | F | The Jkop project's EQ compiler, eqc from the Eqela EDK | The Eqela EDK is no longer distributed ([details](HELP_WANTED.md#help-wanted-routes-for-five-entries)) |
+| #233 [GSC](../examples/%23233%20GSC/README.md) | E | The Call of Duty engine's own GSC compiler and runtime | No route with suitable license terms was found ([details](HELP_WANTED.md#routes-checked-without-an-account-two-more-entries)) |
+| #237 [Genero 4gl](../examples/%23237%20Genero%204gl/README.md) | C | Four Js Genero | Commercial; the 30-day evaluation license needs a registration form |
+| #238 [Genero per](../examples/%23238%20Genero%20per/README.md) | E | Four Js Genero | Commercial; the 30-day evaluation license needs a registration form |
+| #253 [Glyph](../examples/%23253%20Glyph/README.md) | F | Cadence Fidelity Pointwise with PWI_Glyph 2 | The academic Cadence subscription starts no application ([details](HELP_WANTED.md#help-wanted-routes-for-five-entries)) |
+| #301 [IDL](../examples/%23301%20IDL/README.md) | B | NV5 IDL | Commercial; no license is available to run the program |
+| #321 [JASS](../examples/%23321%20JASS/README.md) | E | Warcraft III | No copy of the game is available for this check |
+| #330 [Jai](../examples/%23330%20Jai/README.md) | D | Thekla's official Jai compiler and Basic module, a closed beta | Invitation-only closed beta ([details](HELP_WANTED.md#help-wanted-routes-for-five-entries)) |
+| #399 [LookML](../examples/%23399%20LookML/README.md) | E | Looker | Needs a Looker instance on Google Cloud, free only as a trial |
+| #429 [Microsoft Developer Studio Project](../examples/%23429%20Microsoft%20Developer%20Studio%20Project/README.md) | F | Microsoft Visual C++ 6.0 (Developer Studio) | Withdrawn by Microsoft; no official download |
+| #465 [NetLinx](../examples/%23465%20NetLinx/README.md) | B | An AMX NetLinx controller | No controller is available ([details](HELP_WANTED.md#help-wanted-routes-for-five-entries)) |
+| #503 [OpenEdge ABL](../examples/%23503%20OpenEdge%20ABL/README.md) | B | Progress OpenEdge | Commercial; the free classroom edition needs a Progress account |
+| #525 [Papyrus](../examples/%23525%20Papyrus/README.md) | E | The Papyrus compiler of Bethesda's Creation Kit | No copy of a Bethesda game with its Creation Kit is available for this check |
+| #579 [Quartus Simulation IP](../examples/%23579%20Quartus%20Simulation%20IP/README.md) | F | Intel Quartus Prime | The download requires an Altera login; no official tool was confirmed to read a `.sip` file on its own |
+| #580 [QuickBASIC](../examples/%23580%20QuickBASIC/README.md) | C | Microsoft QuickBASIC | Withdrawn by Microsoft; no official download |
+| #683 [Stata](../examples/%23683%20Stata/README.md) | D | StataCorp Stata, a licensed runtime | Commercial; an evaluation license needs approval ([details](HELP_WANTED.md#help-wanted-routes-for-five-entries)) |
+| #696 [TI Program](../examples/%23696%20TI%20Program/README.md) | D | TI's calculators or official TI software | No calculator is available and the software trial is unavailable ([details](HELP_WANTED.md#routes-checked-without-an-account-two-more-entries)) |
+| #756 [Visual Basic 6.0](../examples/%23756%20Visual%20Basic%206.0/README.md) | D | Microsoft Visual Basic 6.0 | Withdrawn by Microsoft; no official download |
+| #774 [Witcher Script](../examples/%23774%20Witcher%20Script/README.md) | E | The Witcher 3 script compiler (game or REDkit) | No copy of the game is available for this check |
+| #787 [XPages](../examples/%23787%20XPages/README.md) | F | HCL Domino | Commercial; no license or Domino server is available |
+| #829 [q](../examples/%23829%20q/README.md) | D | KX kdb+ | The community license bars disclosing test results without KX's written consent |
 
 ## Rank A, one step from S (52)
 

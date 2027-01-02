@@ -2,11 +2,11 @@
 
 ## Verification status
 
-Syntax and behavior: **pending**. Microsoft Visual C++ 6.0 (Developer Studio), the official toolchain, has not run this sample. Since 2026-12-17 the corpus counts only a language's official or reference toolchain as verification. The a custom VC6 project reader with GCC run recorded below used an independent, unofficial implementation, so it is kept as reference evidence and is not counted (reopened on 2026-12-18).
+Rank **F** ([what the ranks mean](../../docs/RANKS.md)). Only a reader written for the test read it, so that run does not count. Original program still to run: Microsoft Visual C++ 6.0 (Developer Studio).
 
-On 2026-12-20 Visual Studio 2022 17.14 was tried on a GitHub-hosted runner. It did not recognize `hello.dsp` ("No migration was performed"), so the sample stays pending ([public run](https://github.com/amrierscuo/github-linguist-hello-world-corpus/actions/runs/50629064440)).
+On 2026-12-20 Visual Studio 2022 17.14 was tried on a GitHub-hosted runner. It did not recognize `hello.dsp` ("No migration was performed"), so the rank did not change ([public run](https://github.com/amrierscuo/github-linguist-hello-world-corpus/actions/runs/50629064440)).
 
-## Reference run on November 19, 2026 (unofficial, not counted)
+## Reference run on November 19, 2026 (not a valid check)
 
 A compatible reader resolved the original VC6 project configuration, selected its declared source and applied its preprocessor definitions. The generated C console program printed the exact greeting.
 

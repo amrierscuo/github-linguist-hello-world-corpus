@@ -13,8 +13,6 @@ ROOT = Path(__file__).resolve().parents[1]
 COUNT = 836
 REFERENCE_HASH = "183243e30496ba53f5f8743b0e39c9f0e0bccc5a32639f7b541cc2285db0e043"
 README = ROOT / "README.md"
-PENDING_START = "<!-- pending-samples:start -->"
-PENDING_END = "<!-- pending-samples:end -->"
 RANK_START = "<!-- ranks:start -->"
 RANK_END = "<!-- ranks:end -->"
 RANKS = ROOT / "docs/RANKS.md"
@@ -29,7 +27,7 @@ GRADES = {
     "F": "No valid check",
 }
 RANK_NEEDS = {"picture", "public run", "refused broken copy"}
-# The tracker states the toolchain in one of two forms; the README shows the part still to run.
+# The tracker states the toolchain in one of two forms; the rank page shows the part still to run.
 NEEDED = (
     re.compile(r"^Syntax: .+? \(official\)\. Behavior: (?P<needed>.+?) \(official, not yet run\)(?:; .+)?$"),
     re.compile(r"^(?P<needed>.+?) \(official toolchain, not yet run\)(?:; .+)?$"),
@@ -109,7 +107,7 @@ def load_and_audit() -> dict:
                     tracking["syntax_verified"] and not tracking["semantic_verified"] and not tracking["blockers"],
                     f"Invalid documentary closure: {label}")
         require(tracking["semantic_verified"] != bool(tracking.get("obstacle")),
-                f"An obstacle is required while behavior is pending, and only then: {label}")
+                f"An obstacle is required until the original program has run the sample, and only then: {label}")
         rank = tracking.get("rank") or {}
         grade = rank.get("grade", "")
         require(grade.rstrip("+-") in GRADES and len(grade) <= 2 and bool(rank.get("reason")),
@@ -202,57 +200,34 @@ def needed_toolchain(entry: dict) -> str:
     return text
 
 
-def pending_section(tracker: dict) -> str:
-    counts = progress(tracker)
-    pending = [entry for entry in tracker["entries"] if not entry["tracking"]["semantic_verified"]]
-    lines = [
-        f"### Main samples still pending ({len(pending)})",
-        "",
-        f"Syntax verified: **{counts['syntax_verified']} / {COUNT}**. "
-        f"Behavior verified: **{counts['semantic_verified']} / {COUNT}**. "
-        "Each row is a main sample that still needs a check with its official or reference toolchain. "
-        "`python tools/corpus.py refresh` rebuilds this table from the tracker, "
-        "so a sample leaves it once both checks are recorded.",
-        "",
-        "| Entry | Syntax | Behavior | Official toolchain needed | Obstacle |",
-        "| --- | --- | --- | --- | --- |",
-    ]
-    for entry in pending:
-        syntax = "Verified" if entry["tracking"]["syntax_verified"] else "Pending"
-        link = quote(entry["folder"]) + "/README.md"
-        lines.append(f"| #{entry['ordinal']:03d} [{cell(entry['name'])}]({link}) | {syntax} | Pending "
-                     f"| {cell(needed_toolchain(entry))} | {cell(entry['tracking']['obstacle'])} |")
-    return "\n".join(lines)
-
-
 def readme_with_status(tracker: dict) -> tuple[str, str]:
     current = README.read_bytes().decode("utf-8")
-    require(current.count(PENDING_START) == current.count(PENDING_END) == 1
-            and current.index(PENDING_START) < current.index(PENDING_END),
-            "README pending-samples markers are missing or out of order")
-    head, rest = current.split(PENDING_START)
-    tail = rest.split(PENDING_END)[1]
-    updated = f"{head}{PENDING_START}\n{pending_section(tracker)}\n{PENDING_END}{tail}"
-    require(updated.count(RANK_START) == updated.count(RANK_END) == 1, "README rank markers are missing")
-    updated = f"{updated.split(RANK_START)[0]}{RANK_START}\n{rank_section(tracker, 'docs/images/ranks')}\n{RANK_END}{updated.split(RANK_END)[1]}"
-    counts = progress(tracker)
-    for label, key in (("syntax", "syntax_verified"), ("behavior", "semantic_verified")):
-        updated, found = re.subn(rf"(\| Main samples with verified {label} \| )\d+( / {COUNT} \|)",
-                                 rf"\g<1>{counts[key]}\g<2>", updated)
-        require(found == 1, f"README coverage row missing: verified {label}")
-    return current, updated
+    require(current.count(RANK_START) == current.count(RANK_END) == 1
+            and current.index(RANK_START) < current.index(RANK_END), "README rank markers are missing or out of order")
+    head, rest = current.split(RANK_START)
+    return current, f"{head}{RANK_START}\n{rank_section(tracker, 'docs/images/ranks')}\n{RANK_END}{rest.split(RANK_END)[1]}"
 
 
-def rank_counts(tracker: dict) -> dict:
-    grades = [entry["tracking"]["rank"]["grade"][0] for entry in tracker["entries"]]
-    return {grade: grades.count(grade) for grade in GRADES}
+def counted(entry: dict) -> bool:
+    """GitHub counts programming and markup languages, except the ones that Linguist groups under another name."""
+    linguist = entry["linguist"]
+    return linguist["type"] in ("programming", "markup") and linguist["group"] in (None, entry["name"])
 
 
 def rank_section(tracker: dict, images: str) -> str:
-    counts = rank_counts(tracker)
-    lines = [f"Every main sample has a rank: **{sum(counts.values())} / {COUNT}**.", "",
-             "| Rank | What it means | Samples |", "| :---: | --- | ---: |"]
-    lines += [f'| <img src="{images}/{grade}-turn.webp" width="48" height="48" alt="{grade}"> | {meaning} | {counts[grade]} |' for grade, meaning in GRADES.items()]
+    entries = tracker["entries"]
+    groups = {grade: [entry for entry in entries if entry["tracking"]["rank"]["grade"][0] == grade] for grade in GRADES}
+    valid = COUNT - len(groups["F"])
+    total = sum(counted(entry) for entry in entries)
+    lines = [f"**{COUNT} / {COUNT}** entries have a sample and a rank. **{valid}** have a valid check, from S to E. "
+             f"The other {COUNT - valid} are at F.", "",
+             "| Rank | What it means | Counted | Not counted | Total |", "| :---: | --- | ---: | ---: | ---: |"]
+    for grade, meaning in GRADES.items():
+        inside_count = sum(counted(entry) for entry in groups[grade])
+        size = len(groups[grade])
+        lines.append(f'| <img src="{images}/{grade}-turn.webp" width="48" height="48" alt="{grade}"> | {meaning} '
+                     f"| {inside_count} | {size - inside_count} | {size} |")
+    lines.append(f"| | **All** | **{total}** | **{COUNT - total}** | **{COUNT}** |")
     return "\n".join(lines)
 
 
@@ -267,8 +242,7 @@ def ranks_page(tracker: dict) -> str:
              "- A translator whose product is a document, such as CSS, HTML or JSON, needs only that product. If the product is a program, the program must run.",
              "- A run does not count if the check itself adds something that the sample needs.",
              "- A plus or a minus marks a special case and is used only when its reason is written here.",
-             "- Ranks C to F do not change the counts of verified samples by themselves. "
-             "The pending table in the [README](../README.md) still lists every sample that waits for its original program.",
+             "- Ranks C to E are valid checks by a program other than the original one. Rank F is not a check.",
              "", "The ranks were assigned on 2027-01-02 from the recorded evidence. No sample ran again for them."]
     for grade in GRADES:
         group = [entry for entry in entries if entry["tracking"]["rank"]["grade"][0] == grade and entry["tracking"]["rank"]["grade"] != "A"]
@@ -280,6 +254,14 @@ def ranks_page(tracker: dict) -> str:
             link = "../" + quote(entry["folder"]) + "/README.md"
             rank = entry["tracking"]["rank"]
             lines.append(f"| #{entry['ordinal']:03d} [{cell(entry['name'])}]({link}) | {rank['grade']} | {cell(rank['reason'])} |")
+    better = [entry for entry in entries if not entry["tracking"]["semantic_verified"]]
+    lines += ["", f"## Original program still to run ({len(better)})", "",
+              "These entries would get a better rank if this program ran the sample.", "",
+              "| Entry | Rank | Original program | Obstacle |", "| --- | --- | --- | --- |"]
+    for entry in better:
+        link = "../" + quote(entry["folder"]) + "/README.md"
+        lines.append(f"| #{entry['ordinal']:03d} [{cell(entry['name'])}]({link}) | {entry['tracking']['rank']['grade']} "
+                     f"| {cell(needed_toolchain(entry))} | {cell(entry['tracking']['obstacle'])} |")
     close = [entry for entry in entries if len(entry["tracking"]["rank"].get("missing_for_s", [])) == 1]
     lines += ["", f"## Rank A, one step from S ({len(close)})", "", "| Entry | Missing |", "| --- | --- |"]
     for entry in close:
@@ -306,6 +288,16 @@ def tracked_files() -> list[Path]:
 def dex_with_ranks(tracker: dict) -> tuple[str, str]:
     """Return the Dex page as it is and with the ranks of the tracker. Entries of rank A are left out."""
     current = DEX.read_bytes().decode("utf-8")
+    block = re.search(r'<script id="catalog-data" type="application/json">(.*?)</script>', current)
+    require(bool(block), "The catalog data block of site/index.html is missing")
+    shown = json.loads(block[1])["entries"]
+    require(len(shown) == COUNT, "The Dex does not list every entry")
+    for item, entry in zip(shown, tracker["entries"]):
+        linguist = entry["linguist"]
+        under = linguist["group"] if linguist["type"] in ("programming", "markup") and not counted(entry) else None
+        require((item["number"], item["name"].casefold(), item["id"], item["type"], item.get("under"))
+                == (entry["ordinal"], entry["name"].casefold(), linguist["language_id"], linguist["type"], under),
+                f"The Dex entry does not match the tracker: {entry['name']}")
     ranked = [(str(entry["ordinal"]), entry["tracking"]["rank"]) for entry in tracker["entries"]
               if entry["tracking"]["rank"]["grade"] != "A"]
     data = json.dumps({"grades": GRADES, "entries": {number: rank["grade"] for number, rank in ranked},
@@ -356,7 +348,7 @@ def main() -> None:
     recorded = json.loads((ROOT / "tracking/progress.json").read_text(encoding="utf-8"))
     require(recorded == expected, "Progress counters are stale; run refresh")
     current, updated = readme_with_status(tracker)
-    require(current == updated, "README pending samples or verification counts are stale; run refresh")
+    require(current == updated, "The README ranks are stale; run refresh")
     require(RANKS.is_file() and RANKS.read_bytes().decode("utf-8") == ranks_page(tracker), "docs/RANKS.md is stale; run refresh")
     page, updated = dex_with_ranks(tracker)
     require(page == updated, "The ranks in site/index.html are stale; run refresh")

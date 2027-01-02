@@ -6,7 +6,7 @@ Print `Hello, World!` from the Jai `main` procedure using the `Basic` module.
 
 ## Status
 
-Syntax and behavior: **pending**. The sample has not been compiled with Thekla's official Jai compiler, which is distributed only as a closed beta. Since 2026-12-17 the corpus counts only a language's official or reference toolchain as verification, so the Jacket run below is kept as reference evidence and is not counted.
+Rank **D** ([what the ranks mean](../../docs/RANKS.md)). Jacket, an independent compiler, ran it; the original Jai compiler did not. Original program still to run: Thekla's official Jai compiler and Basic module, a closed beta.
 
 Official check to run when the compiler is available: `jai hello.jai`, then run the produced executable and confirm `Hello, World!` followed by a newline.
 

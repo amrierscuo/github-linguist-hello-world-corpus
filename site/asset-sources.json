@@ -425,6 +425,12 @@
       "sha256": "4efd8600f5056a34d196937d724ef3cd79e8fd21ab0d2390dcca17b6205865ca"
     },
     {
+      "file": "screenshots/254.png",
+      "source": "examples/#254 Glyph Bitmap Distribution Format/verification/native_20261224_official.png",
+      "bytes": 301,
+      "sha256": "cb71591088f2cc5e9876c825819cf683c106d7e00749b52e08fb52dfc8e791cf"
+    },
+    {
       "file": "screenshots/296.png",
       "source": "examples/#296 HolyC/verification/native_20261218_templeos_qemu.png",
       "bytes": 21725,
@@ -629,6 +635,12 @@
       "sha256": "b328afc2508e263c6180a7d2915bc5e5ed3e80e71d68cc21858e77b55413879b"
     },
     {
+      "file": "screenshots/641.png",
+      "source": "examples/#641 STL/verification/top-view.png",
+      "bytes": 19659,
+      "sha256": "5e2552dfe2b8dc182375d25cabdd5b370ae22e0ab14d47ed4bd9ddbd0f404284"
+    },
+    {
       "file": "screenshots/667.png",
       "source": "examples/#667 Slint/verification/screenshot_20261224.png",
       "bytes": 6157,
@@ -693,6 +705,12 @@
       "source": "examples/#754 Vim script/verification/screenshot_20261224.png",
       "bytes": 11161,
       "sha256": "87056e7ff2aba0ff8171d9609a21c29adcafd85e14285fdc76012e2425416738"
+    },
+    {
+      "file": "screenshots/781.png",
+      "source": "examples/#781 X PixMap/verification/native_20261224_official.png",
+      "bytes": 275,
+      "sha256": "46afdc56e154918b94f7246f895b32f2056f8df99b65da4a7a31b35bf7b4fb3b"
     },
     {
       "file": "screenshots/799.png",
