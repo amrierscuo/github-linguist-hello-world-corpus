@@ -194,19 +194,28 @@ footer a { color: #000; }
 footer :focus-visible { outline-color: #000; }
 .sr-only { position: absolute; width: 1px; height: 1px; margin: -1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
 
+.seal { position: absolute; left: 61.4%; top: 52px; display: grid; justify-items: center; margin: 0; padding: 7px 12px 8px; border: 3px solid; outline: 1.5px solid; outline-offset: 3px; border-radius: 7px; color: #b3202c; font-size: 13px; font-weight: 700; line-height: 1.15; letter-spacing: .07em; text-transform: uppercase; white-space: nowrap; rotate: -7deg; mix-blend-mode: multiply; opacity: .9; }
+.seal b { font-size: 61px; line-height: .92; letter-spacing: -.02em; }
 @media (min-width: 1241px) { .find { padding-right: 84px; } }
 @media (max-width: 1240px) {
   .face { grid-template: "title franking" auto "contents franking" auto "address address" auto / minmax(0, 1fr) auto; gap: 20px 30px; padding: 26px 30px 28px; }
   .contents { justify-self: start; width: min(250px, 100% - 130px); }
+  .seal { position: static; grid-area: contents; justify-self: end; align-self: center; margin-right: 108px; }
   .album { margin-top: -60px; padding-top: 92px; }
   .back { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
+}
+@media (max-width: 980px) {
+  .face { grid-template: "title franking" auto "contents franking" auto "seal seal" auto "address address" auto / minmax(0, 1fr) auto; }
+  .seal { position: static; grid-area: seal; justify-self: start; grid-template-columns: auto auto; align-items: center; column-gap: 14px; margin: 4px 8px; padding: 6px 14px; rotate: -1.6deg; }
+  .seal b { grid-area: 1 / 1 / 3 / 2; font-size: 46px; }
 }
 @media (max-width: 720px) {
   body { font-size: 16px; }
   .envelope { width: calc(100% - 20px); margin-top: 12px; padding: 9px; background-size: auto; }
   .face { gap: 14px 14px; padding: 18px 15px 20px; }
-  .face { grid-template: "title title" auto "dek franking" auto "contents franking" 1fr "address address" auto / minmax(0, 1fr) auto; }
+  .face { grid-template: "title title" auto "dek franking" auto "contents franking" 1fr "seal seal" auto "address address" auto / minmax(0, 1fr) auto; }
   .title { display: contents; }
+  .seal { justify-self: center; }
   h1 { grid-area: title; font-size: 20cqw; }
   .dek { grid-area: dek; margin-top: 0; font-size: min(19px, 5.4cqw); white-space: nowrap; }
   .dek span { display: block; margin: 0; }
@@ -267,6 +276,7 @@ footer :focus-visible { outline-color: #000; }
 <body>
 <header id="masthead" class="envelope"><div class="face">
   <div class="title"><h1>Linguist Dex</h1><p class="dek"><span>An inventory of code.</span> <span>One language at a time.</span></p></div>
+  <p class="seal"><span>Collection complete</span> <b>100%</b> <span>836 of 836</span></p>
   <div class="franking" id="franking" aria-hidden="true"></div>
   <div class="contents"><p class="contents-title">Contents</p><dl><div><dt>entries</dt><dd id="total-count">836</dd></div><div><dt>counted by GitHub</dt><dd id="counted-count"></dd></div><div><dt>not counted</dt><dd id="apart-count"></dd></div></dl></div>
   <div class="address" id="controls">

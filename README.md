@@ -2,7 +2,9 @@
 
 [Open Linguist Dex](https://amrierscuo.github.io/github-linguist-hello-world-corpus/) · [Pictures](https://amrierscuo.github.io/github-linguist-hello-world-corpus/#screenshots) · [Ranks](docs/RANKS.md)
 
-One Hello World for each of the **836 entries** of [GitHub Linguist](https://github.com/github-linguist/linguist), the list that GitHub uses to recognize languages. Every entry has a sample and a rank that says how strong its check is. The Dex shows them all, with search, colors, pictures and filters.
+![The number 100% drawn with 836 small colored stamps, one for each entry. Below: 836 of 836, every entry of GitHub Linguist has its Hello World.](docs/images/complete-100.png)
+
+**The collection is complete: 836 of 836, 100%.** There is one Hello World for each entry of [GitHub Linguist](https://github.com/github-linguist/linguist), the list that GitHub uses to recognize languages. Each sample has a rank that says how strong its check is: a low rank can still rise, but no entry is missing. The Dex shows them all, with search, colors, pictures and filters.
 
 ## Two categories
 
@@ -32,7 +34,7 @@ In the Dex the first are white stamps and the others are stamps on brown paper. 
 | | **All** | **578** | **258** | **836** |
 <!-- ranks:end -->
 
-A low rank means that the check can improve, not that the sample is missing. The [rank page](docs/RANKS.md) gives the rules, the reason for each rank and what would raise it. For some entries [help is wanted](docs/HELP_WANTED.md).
+The [rank page](docs/RANKS.md) gives the rules, the reason for each rank and what would raise it. For some entries [help is wanted](docs/HELP_WANTED.md).
 
 ## How to read an entry
 

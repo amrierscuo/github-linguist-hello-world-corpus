@@ -56,7 +56,7 @@ On 2026-12-27, eleven of those 16 entries ran again with the real programs, and 
 
 On 2027-01-02, every main sample received a [rank](../docs/RANKS.md) from S to F that says how strong its recorded check is. The ranks replace the short list of incomplete checks in the twentieth pass, which did not use the same measure for every entry. No sample ran again, and the counts of verified samples did not change. The status field of Elixir and Erlang, which still said blocked although both were verified, was corrected. The same day the ranks were added to the Dex, with a letter on every stamp and a filter.
 
-Later that day the rank became the only public measure. Until then 27 samples were called pending because their original program had not run them, although a valid check by another program existed for 22 of them. They now show that check through their rank, and only the five samples at F have none. The flags of the tracker did not change. The Dex now lists all 836 entries with the numbers of the corpus, in two categories: 578 names that GitHub counts and 258 entries that it does not count under their own name.
+Later that day the rank became the only public measure. Until then 27 samples were called pending because their original program had not run them, although a valid check by another program existed for 22 of them. They now show that check through their rank, and only the five samples at F have none. The flags of the tracker did not change. The Dex now lists all 836 entries with the numbers of the corpus, in two categories: 578 names that GitHub counts and 258 entries that it does not count under their own name. All 836 samples exist, so the Dex carries a seal and the README a picture that say 100%.
 
 ## Reference runs and earlier checkpoints
 
