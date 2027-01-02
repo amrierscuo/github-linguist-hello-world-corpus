@@ -37,9 +37,11 @@ h1, h2, p, dl, dd { margin: 0; }
 ::selection { background: var(--pencil); color: #000; }
 :focus-visible { outline: 3px solid var(--blue); outline-offset: 3px; }
 
-/* the envelope */
-.envelope { position: relative; z-index: 3; width: min(1200px, 100% - 64px); margin: 34px auto 0; padding: 13px; background: repeating-linear-gradient(-45deg, var(--red) 0 17px, var(--paper) 17px 34px, var(--blue) 34px 51px, var(--paper) 51px 68px); box-shadow: 0 1px 1px #0005, 0 14px 26px -8px #0009; }
-.face { display: grid; grid-template: "title title franking" auto "contents address franking" 1fr / 236px minmax(0, 1fr) auto; gap: 24px 44px; padding: 26px 34px 30px 36px; container-type: inline-size; background: var(--paper) url("textures/paper.webp") 0 0 / 420px; }
+/* the envelope: one large sheet with the teeth of a stamp and two printed lines */
+.envelope { position: relative; z-index: 3; width: min(1200px, 100% - 64px); margin: 34px auto 0; padding: 24px; }
+.envelope::before { content: ""; position: absolute; z-index: -1; inset: 0; border: 9.5px solid transparent; border-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='76' height='76'%3E%3Cpath fill='%23fdfcf9' d='M0 0H27.2a10.8 10.8 0 0 0 21.6 0H76V27.2a10.8 10.8 0 0 0 0 21.6V76H48.8a10.8 10.8 0 0 0 -21.6 0H0V48.8a10.8 10.8 0 0 0 0-21.6z'/%3E%3C/svg%3E") 19 / 9.5px round; background: var(--paper) url("textures/paper.webp") 0 0 / 420px padding-box; filter: drop-shadow(0 1px 1px #0007) drop-shadow(0 10px 12px #0007); }
+.envelope::after { content: ""; position: absolute; inset: 15px; border: 3px solid #1d3f73; outline: 1px solid #1d3f73; outline-offset: -7px; mix-blend-mode: multiply; pointer-events: none; filter: url("#ink"); }
+.face { display: grid; grid-template: "title title franking" auto "contents address franking" 1fr / 236px minmax(0, 1fr) auto; gap: 24px 44px; padding: 17px 23px 20px 25px; container-type: inline-size; background: var(--paper) url("textures/paper.webp") 0 0 / 420px; }
 .title { grid-area: title; }
 h1 { font-size: min(134px, calc((100cqw - 236px) / 4.95)); font-weight: 700; line-height: .84; letter-spacing: -.05em; margin-left: -.03em; }
 .dek { margin-top: 18px; font-size: 21px; line-height: 1.25; }
@@ -198,7 +200,7 @@ footer :focus-visible { outline-color: #000; }
 .seal b { font-size: 61px; line-height: .92; letter-spacing: -.02em; }
 @media (min-width: 1241px) { .find { padding-right: 84px; } }
 @media (max-width: 1240px) {
-  .face { grid-template: "title franking" auto "contents franking" auto "address address" auto / minmax(0, 1fr) auto; gap: 20px 30px; padding: 26px 30px 28px; }
+  .face { grid-template: "title franking" auto "contents franking" auto "address address" auto / minmax(0, 1fr) auto; gap: 20px 30px; padding: 17px 19px 18px; }
   .contents { justify-self: start; width: min(250px, 100% - 130px); }
   .seal { position: static; grid-area: contents; justify-self: end; align-self: center; margin-right: 108px; }
   .album { margin-top: -60px; padding-top: 92px; }
@@ -211,8 +213,10 @@ footer :focus-visible { outline-color: #000; }
 }
 @media (max-width: 720px) {
   body { font-size: 16px; }
-  .envelope { width: calc(100% - 20px); margin-top: 12px; padding: 9px; background-size: auto; }
-  .face { gap: 14px 14px; padding: 18px 15px 20px; }
+  .envelope { width: calc(100% - 20px); margin-top: 12px; padding: 17px; }
+  .envelope::before { border-width: 7px; border-image-width: 7px; }
+  .envelope::after { inset: 10px; border-width: 2px; outline-offset: -5px; }
+  .face { gap: 14px 14px; padding: 12px 8px 12px; }
   .face { grid-template: "title title" auto "dek franking" auto "contents franking" 1fr "seal seal" auto "address address" auto / minmax(0, 1fr) auto; }
   .title { display: contents; }
   .seal { justify-self: center; }
