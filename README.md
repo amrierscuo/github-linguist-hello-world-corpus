@@ -10,7 +10,28 @@ The latest GitHub observation (2026-12-13) found **all 578 names** in the reposi
 
 The **836 canonical entries** follow the order of the frozen [`languages.yml`](reference/languages.yml) snapshot, from `#001 1C Enterprise` to `#836 xBase`. Directory numbers, dashboard numbers, and Linguist language IDs are separate identifiers.
 
-Reference SHA-256: `183243e30496ba53f5f8743b0e39c9f0e0bccc5a32639f7b541cc2285db0e043`.
+Reference SHA-256: `183243e30496ba53f5f8743b0e39c9f0e0bccc5a32639f7b541cc2285db0e043`. It is the [file of Linguist commit 538da05](https://github.com/github-linguist/linguist/blob/538da05f034fa5c83bd81df128d144e208898da3/lib/linguist/languages.yml) of September 21, 2026.
+
+### How to read an entry
+
+Each language is a block of lines in that file. The picture explains every line of [ASP.NET](https://github.com/github-linguist/linguist/blob/538da05f034fa5c83bd81df128d144e208898da3/lib/linguist/languages.yml#L185-L202) and says what the project does with it.
+
+![The 18 lines of ASP.NET in languages.yml with their line numbers. A comment next to each line says what it means and how this project uses it.](docs/images/linguist-entry.png)
+
+<details>
+<summary>Other cases: a group, a file name, a first line, data and prose</summary>
+
+Source lines: [HTML+ERB](https://github.com/github-linguist/linguist/blob/538da05f034fa5c83bd81df128d144e208898da3/lib/linguist/languages.yml#L3150-L3166), [Dockerfile](https://github.com/github-linguist/linguist/blob/538da05f034fa5c83bd81df128d144e208898da3/lib/linguist/languages.yml#L1814-L1829), [fish](https://github.com/github-linguist/linguist/blob/538da05f034fa5c83bd81df128d144e208898da3/lib/linguist/languages.yml#L9448-L9458), [Gemfile.lock](https://github.com/github-linguist/linguist/blob/538da05f034fa5c83bd81df128d144e208898da3/lib/linguist/languages.yml#L2576-L2584), [RDoc](https://github.com/github-linguist/linguist/blob/538da05f034fa5c83bd81df128d144e208898da3/lib/linguist/languages.yml#L6575-L6583).
+
+![The blocks of HTML+ERB, Dockerfile, fish, Gemfile.lock and RDoc with their line numbers. Comments explain the lines that ASP.NET does not have.](docs/images/linguist-cases.png)
+
+</details>
+
+Each entry then has its Hello World. These are the samples of [ASP.NET](examples/%23017%20ASP.NET/README.md), [HTML+ERB](examples/%23283%20HTML%2BERB/README.md), [Dockerfile](examples/%23168%20Dockerfile/README.md) and [fish](examples/%23816%20fish/README.md).
+
+![Four Hello World files with a comment on every line, the result and the program that showed it.](docs/images/hello-world-samples.png)
+
+### Coverage
 
 The reference contains 563 programming, 71 markup, 184 data, and 18 prose entries. Linguist groups the 634 programming and markup entries into the 578 names in the dashboard. The trackers record extension coverage separately.
 
@@ -21,6 +42,24 @@ The reference contains 563 programming, 71 markup, 184 data, and 18 prose entrie
 | Main samples with verified behavior | 809 / 836 |
 | Language and extension pairs with a file | 1749 / 1749 |
 | Dex names reported in GitHub language statistics ([observation](tracking/GITHUB_CURRENT.md), 2026-12-13) | 578 / 578 |
+
+### How strong each check is
+
+<!-- ranks:start -->
+Every main sample has a rank: **836 / 836**.
+
+| Rank | What it means | Samples |
+| --- | --- | ---: |
+| **S** | Everything in A, and a picture of the result, a public run that can be repeated, and a broken copy that was refused | 8 |
+| **A** | The original, reference or an established program ran or read the sample, and the result was seen | 753 |
+| **B** | The original program, but a partial check: outside its real environment, or only compiled or parsed | 16 |
+| **C** | A compatible replacement, a fork or a continuation of the original program, and the result was seen | 20 |
+| **D** | An independent program by someone else, and the result was seen | 26 |
+| **E** | An independent program by someone else only compiled or read the sample | 8 |
+| **F** | No valid check | 5 |
+<!-- ranks:end -->
+
+The [list of ranks](docs/RANKS.md) explains the rules and gives the reason for every sample outside rank A.
 
 <!-- pending-samples:start -->
 ### Main samples still pending (27)

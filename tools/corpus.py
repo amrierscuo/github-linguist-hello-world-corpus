@@ -15,6 +15,19 @@ REFERENCE_HASH = "183243e30496ba53f5f8743b0e39c9f0e0bccc5a32639f7b541cc2285db0e0
 README = ROOT / "README.md"
 PENDING_START = "<!-- pending-samples:start -->"
 PENDING_END = "<!-- pending-samples:end -->"
+RANK_START = "<!-- ranks:start -->"
+RANK_END = "<!-- ranks:end -->"
+RANKS = ROOT / "docs/RANKS.md"
+GRADES = {
+    "S": "Everything in A, and a picture of the result, a public run that can be repeated, and a broken copy that was refused",
+    "A": "The original, reference or an established program ran or read the sample, and the result was seen",
+    "B": "The original program, but a partial check: outside its real environment, or only compiled or parsed",
+    "C": "A compatible replacement, a fork or a continuation of the original program, and the result was seen",
+    "D": "An independent program by someone else, and the result was seen",
+    "E": "An independent program by someone else only compiled or read the sample",
+    "F": "No valid check",
+}
+RANK_NEEDS = {"picture", "public run", "refused broken copy"}
 # The tracker states the toolchain in one of two forms; the README shows the part still to run.
 NEEDED = (
     re.compile(r"^Syntax: .+? \(official\)\. Behavior: (?P<needed>.+?) \(official, not yet run\)(?:; .+)?$"),
@@ -96,6 +109,15 @@ def load_and_audit() -> dict:
                     f"Invalid documentary closure: {label}")
         require(tracking["semantic_verified"] != bool(tracking.get("obstacle")),
                 f"An obstacle is required while behavior is pending, and only then: {label}")
+        rank = tracking.get("rank") or {}
+        grade = rank.get("grade", "")
+        require(grade.rstrip("+-") in GRADES and len(grade) <= 2 and bool(rank.get("reason")),
+                f"Missing or invalid rank: {label}")
+        require(tracking["semantic_verified"] or grade[0] not in "SA",
+                f"Ranks S and A require verified behavior: {label}")
+        require((grade == "A") == ("missing_for_s" in rank) and set(rank.get("missing_for_s", [])) <= RANK_NEEDS
+                and rank.get("missing_for_s") != [],
+                f"Rank A, and only rank A, lists what is missing for S: {label}")
         example = entry["example"]
         if tracking["artifact_created"]:
             require(folder.is_dir(), f"Missing example folder: {label}")
@@ -210,12 +232,59 @@ def readme_with_status(tracker: dict) -> tuple[str, str]:
     head, rest = current.split(PENDING_START)
     tail = rest.split(PENDING_END)[1]
     updated = f"{head}{PENDING_START}\n{pending_section(tracker)}\n{PENDING_END}{tail}"
+    require(updated.count(RANK_START) == updated.count(RANK_END) == 1, "README rank markers are missing")
+    updated = f"{updated.split(RANK_START)[0]}{RANK_START}\n{rank_section(tracker)}\n{RANK_END}{updated.split(RANK_END)[1]}"
     counts = progress(tracker)
     for label, key in (("syntax", "syntax_verified"), ("behavior", "semantic_verified")):
         updated, found = re.subn(rf"(\| Main samples with verified {label} \| )\d+( / {COUNT} \|)",
                                  rf"\g<1>{counts[key]}\g<2>", updated)
         require(found == 1, f"README coverage row missing: verified {label}")
     return current, updated
+
+
+def rank_counts(tracker: dict) -> dict:
+    grades = [entry["tracking"]["rank"]["grade"][0] for entry in tracker["entries"]]
+    return {grade: grades.count(grade) for grade in GRADES}
+
+
+def rank_section(tracker: dict) -> str:
+    counts = rank_counts(tracker)
+    lines = [f"Every main sample has a rank: **{sum(counts.values())} / {COUNT}**.", "",
+             "| Rank | What it means | Samples |", "| --- | --- | ---: |"]
+    lines += [f"| **{grade}** | {meaning} | {counts[grade]} |" for grade, meaning in GRADES.items()]
+    return "\n".join(lines)
+
+
+def ranks_page(tracker: dict) -> str:
+    entries = tracker["entries"]
+    lines = ["# Ranks", "", "The rank says how strong the recorded check of a main sample is. "
+             "It does not judge the language. `python tools/corpus.py refresh` rebuilds this page from the tracker.",
+             "", rank_section(tracker), "", "## Rules", "",
+             "- For data, configuration and markup, the result is seen when the program that the format is made for reads it correctly.",
+             "- When a language or a format has a public standard and no single original program, an established implementation counts as A. GCC for C is an example.",
+             "- A simulator or an emulator by the maker of the system counts as its real environment.",
+             "- A translator whose product is a document, such as CSS, HTML or JSON, needs only that product. If the product is a program, the program must run.",
+             "- A run does not count if the check itself adds something that the sample needs.",
+             "- A plus or a minus marks a special case and is used only when its reason is written here.",
+             "- Ranks C to F do not change the counts of verified samples by themselves. "
+             "The pending table in the [README](../README.md) still lists every sample that waits for its original program.",
+             "", "The ranks were assigned on 2027-01-02 from the recorded evidence. No sample ran again for them."]
+    for grade in GRADES:
+        group = [entry for entry in entries if entry["tracking"]["rank"]["grade"][0] == grade and entry["tracking"]["rank"]["grade"] != "A"]
+        if not group:
+            continue
+        lines += ["", "## Rank A, special cases" if grade == "A" else f"## Rank {grade} ({len(group)})", "",
+                  "| Entry | Rank | Reason |", "| --- | --- | --- |"]
+        for entry in group:
+            link = "../" + quote(entry["folder"]) + "/README.md"
+            rank = entry["tracking"]["rank"]
+            lines.append(f"| #{entry['ordinal']:03d} [{cell(entry['name'])}]({link}) | {rank['grade']} | {cell(rank['reason'])} |")
+    close = [entry for entry in entries if len(entry["tracking"]["rank"].get("missing_for_s", [])) == 1]
+    lines += ["", f"## Rank A, one step from S ({len(close)})", "", "| Entry | Missing |", "| --- | --- |"]
+    for entry in close:
+        link = "../" + quote(entry["folder"]) + "/README.md"
+        lines.append(f"| #{entry['ordinal']:03d} [{cell(entry['name'])}]({link}) | {entry['tracking']['rank']['missing_for_s'][0]} |")
+    return "\n".join(lines) + "\n"
 
 
 def tracked_files() -> list[Path]:
@@ -237,6 +306,7 @@ def refresh(tracker: dict) -> None:
     current, updated = readme_with_status(tracker)
     if updated != current:
         README.write_bytes(updated.encode("utf-8"))
+    RANKS.write_bytes(ranks_page(tracker).encode("utf-8"))
     (ROOT / "tracking/progress.json").write_text(
         json.dumps(progress(tracker), ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     manifest = "".join(f"{digest(path)}  {path.relative_to(ROOT).as_posix()}\n"
@@ -269,6 +339,7 @@ def main() -> None:
     require(recorded == expected, "Progress counters are stale; run refresh")
     current, updated = readme_with_status(tracker)
     require(current == updated, "README pending samples or verification counts are stale; run refresh")
+    require(RANKS.is_file() and RANKS.read_bytes().decode("utf-8") == ranks_page(tracker), "docs/RANKS.md is stale; run refresh")
     check_manifest()
     print(f"OK: {COUNT} canonical entries; immutable references, artifact files, evidence, counters, README status and checksums")
     print(json.dumps(expected, ensure_ascii=False, indent=2))

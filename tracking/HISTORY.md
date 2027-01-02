@@ -54,6 +54,8 @@ A review of the recorded evidence then found four samples that their own program
 
 On 2026-12-27, eleven of those 16 entries ran again with the real programs, and eight passed: AGS Script in the game engine, BlitzBasic in its window, Cycript on a Mac, Filterscript and RenderScript on Android, the Linux kernel module in a running kernel, Oz in its Browser and the Netlify rule in Netlify's own server. The Oz and BlitzBasic samples were corrected. The other eight entries keep an incomplete check: three did not pass and five need a paid game or a license. The [twentieth pass](AUDIT_20261218_OFFICIAL_TOOLCHAINS.md#twentieth-pass-the-entries-with-an-incomplete-check-2026-12-27) gives the details. The Screenshots view of the Dex now has 71 images, with new ones for AGS Script, BlitzBasic and Filterscript.
 
+On 2027-01-02, every main sample received a [rank](../docs/RANKS.md) from S to F that says how strong its recorded check is. The ranks replace the short list of incomplete checks in the twentieth pass, which did not use the same measure for every entry. No sample ran again, and the counts of verified samples did not change. The status field of Elixir and Erlang, which still said blocked although both were verified, was corrected.
+
 ## Reference runs and earlier checkpoints
 
 NetLinx behavior still needs a controller. See the [Jai reference run](VERIFICATION_20261215_JAI.md), the [Stata reference run](VERIFICATION_20261215_STATA_OPENSTAT.md), the [Clarion reference run](VERIFICATION_20261215_CLARION.md), the [NetLinx check](VERIFICATION_20261213_NETLINX.md), and the [546-example checkpoint](VERIFICATION_20261105_TARGET546.md).
