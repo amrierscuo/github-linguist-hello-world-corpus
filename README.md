@@ -4,7 +4,7 @@
 
 [![The number 100% made of the 836 emblems of the Dex, one for each entry, in the order of their numbers. Below: 836 of 836, every entry of GitHub Linguist has its Hello World.](docs/images/complete-100.png)](docs/images/complete-100.png)
 
-**The collection is complete: 836 of 836, 100%.** There is one Hello World for each entry of [GitHub Linguist](https://github.com/github-linguist/linguist), the list that GitHub uses to recognize languages. Each sample has a rank that says how strong its check is: a low rank can still rise, but no entry is missing. The Dex shows them all, with search, colors, pictures and filters.
+**The collection is complete: 836 of 836, 100%.** There is one Hello World for each entry of [GitHub Linguist](https://github.com/github-linguist/linguist), the list that GitHub uses to recognize languages. Each sample has a **reliability** rank that says how strong its check is: a low rank can still rise, but no entry is missing. The Dex shows them all, with search, colors, pictures and filters.
 
 ## Two categories
 
@@ -18,6 +18,8 @@ In the Dex the first are white stamps and the others are stamps on brown paper. 
 ![Oz, YAML and Bison in languages.yml with their line numbers, next to the same search in the Dex. GitHub counts Oz. It does not count YAML, which is data, and counts Bison as Yacc.](docs/images/dex-two-categories.png)
 
 ## Ranks
+
+The rank measures the **reliability** of each sample.
 
 <!-- ranks:start -->
 **836 / 836** entries have a sample and a rank. **831** have a valid check, from S to E. The other 5 are at F.
