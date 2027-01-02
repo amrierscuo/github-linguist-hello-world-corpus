@@ -45,7 +45,7 @@ h1 { font-size: min(134px, calc((100cqw - 236px) / 4.95)); font-weight: 700; lin
 .dek { margin-top: 18px; font-size: 21px; line-height: 1.25; }
 .dek span { display: inline-block; margin-right: .25em; }
 .franking { grid-area: franking; position: relative; --p: 14.5px; }
-.postmark { position: absolute; right: calc(12.2 * var(--p)); top: calc(11.4 * var(--p)); width: calc(9.2 * var(--p)); overflow: visible; color: #1e2436; mix-blend-mode: multiply; pointer-events: none; }
+.postmark { position: absolute; right: calc(12.2 * var(--p)); top: calc(11.4 * var(--p)); width: calc(9.2 * var(--p)); overflow: visible; color: #1b2138; mix-blend-mode: multiply; pointer-events: none; rotate: -7deg; transform-origin: 25% 50%; filter: url("#ink"); }
 .postmark text { font: 700 12.5px var(--times); letter-spacing: .06em; fill: currentColor; }
 .postmark .day { font-size: 19px; letter-spacing: 0; }
 .contents { grid-area: contents; align-self: end; border: 1.5px solid var(--green); background: #e4f1df; color: var(--green); font-size: 17px; rotate: -1.6deg; box-shadow: 0 1px 2px #0003; }
@@ -194,7 +194,7 @@ footer a { color: #000; }
 footer :focus-visible { outline-color: #000; }
 .sr-only { position: absolute; width: 1px; height: 1px; margin: -1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
 
-.seal { position: absolute; left: 61.4%; top: 52px; display: grid; justify-items: center; margin: 0; padding: 7px 12px 8px; border: 3px solid; outline: 1.5px solid; outline-offset: 3px; border-radius: 7px; color: #b3202c; font-size: 13px; font-weight: 700; line-height: 1.15; letter-spacing: .07em; text-transform: uppercase; white-space: nowrap; rotate: -7deg; mix-blend-mode: multiply; opacity: .9; }
+.seal { position: absolute; left: 61.4%; top: 52px; display: grid; justify-items: center; margin: 0; padding: 7px 12px 8px; border: 3px solid; outline: 1.5px solid; outline-offset: 3px; border-radius: 7px; color: #b3202c; font-size: 13px; font-weight: 700; line-height: 1.15; letter-spacing: .07em; text-transform: uppercase; white-space: nowrap; rotate: -7deg; mix-blend-mode: multiply; filter: url("#ink-red"); }
 .seal b { font-size: 61px; line-height: .92; letter-spacing: -.02em; }
 @media (min-width: 1241px) { .find { padding-right: 84px; } }
 @media (max-width: 1240px) {
@@ -274,6 +274,26 @@ footer :focus-visible { outline-color: #000; }
 </style>
 </head>
 <body>
+<!-- ink: rough edges, paper grain and uneven pressure for the rubber stamps -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><filter id="ink" x="-6%" y="-6%" width="112%" height="112%" color-interpolation-filters="sRGB">
+<feTurbulence type="fractalNoise" baseFrequency=".7" numOctaves="2" seed="3" result="grain"/>
+<feDisplacementMap in="SourceGraphic" in2="grain" scale="1.3" xChannelSelector="R" yChannelSelector="G" result="rough"/>
+<feGaussianBlur in="rough" stdDeviation=".28" result="soaked"/>
+<feColorMatrix in="grain" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -5 0 3.85" result="paper"/>
+<feTurbulence type="fractalNoise" baseFrequency=".021" numOctaves="3" seed="7"/>
+<feColorMatrix values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1.7 0 0 0 .12" result="pressure"/>
+<feComposite in="soaked" in2="paper" operator="in"/>
+<feComposite in2="pressure" operator="in"/>
+</filter><filter id="ink-red" x="-6%" y="-6%" width="112%" height="112%" color-interpolation-filters="sRGB">
+<feTurbulence type="fractalNoise" baseFrequency=".7" numOctaves="2" seed="11" result="grain"/>
+<feDisplacementMap in="SourceGraphic" in2="grain" scale="1.3" xChannelSelector="R" yChannelSelector="G" result="rough"/>
+<feGaussianBlur in="rough" stdDeviation=".28" result="soaked"/>
+<feColorMatrix in="grain" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -5 0 3.85" result="paper"/>
+<feTurbulence type="fractalNoise" baseFrequency=".021" numOctaves="3" seed="15"/>
+<feColorMatrix values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1.5 0 0 0 .27" result="pressure"/>
+<feComposite in="soaked" in2="paper" operator="in"/>
+<feComposite in2="pressure" operator="in"/>
+</filter></svg>
 <header id="masthead" class="envelope"><div class="face">
   <div class="title"><h1>Linguist Dex</h1><p class="dek"><span>An inventory of code.</span> <span>One language at a time.</span></p></div>
   <p class="seal"><span>Collection complete</span> <b>100%</b> <span>836 of 836</span></p>
