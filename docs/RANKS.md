@@ -5,14 +5,14 @@ The rank says how strong the recorded check of a main sample is. It does not jud
 Every main sample has a rank: **836 / 836**.
 
 | Rank | What it means | Samples |
-| --- | --- | ---: |
-| **S** | Everything in A, and a picture of the result, a public run that can be repeated, and a broken copy that was refused | 8 |
-| **A** | The original, reference or an established program ran or read the sample, and the result was seen | 753 |
-| **B** | The original program, but a partial check: outside its real environment, or only compiled or parsed | 16 |
-| **C** | A compatible replacement, a fork or a continuation of the original program, and the result was seen | 20 |
-| **D** | An independent program by someone else, and the result was seen | 26 |
-| **E** | An independent program by someone else only compiled or read the sample | 8 |
-| **F** | No valid check | 5 |
+| :---: | --- | ---: |
+| <img src="images/ranks/S-turn.webp" width="48" height="48" alt="S"> | Everything in A, and a picture of the result, a public run that can be repeated, and a broken copy that was refused | 8 |
+| <img src="images/ranks/A-turn.webp" width="48" height="48" alt="A"> | The original, reference or an established program ran or read the sample, and the result was seen | 753 |
+| <img src="images/ranks/B-turn.webp" width="48" height="48" alt="B"> | The original program, but a partial check: outside its real environment, or only compiled or parsed | 16 |
+| <img src="images/ranks/C-turn.webp" width="48" height="48" alt="C"> | A compatible replacement, a fork or a continuation of the original program, and the result was seen | 20 |
+| <img src="images/ranks/D-turn.webp" width="48" height="48" alt="D"> | An independent program by someone else, and the result was seen | 26 |
+| <img src="images/ranks/E-turn.webp" width="48" height="48" alt="E"> | An independent program by someone else only compiled or read the sample | 8 |
+| <img src="images/ranks/F-turn.webp" width="48" height="48" alt="F"> | No valid check | 5 |
 
 ## Rules
 

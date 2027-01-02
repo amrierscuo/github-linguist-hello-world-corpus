@@ -54,6 +54,219 @@
       "changes": "recolored, scaled down, saved as WebP"
     },
     {
+      "file": "ranks/S.webp",
+      "source": "drawn for this project",
+      "bytes": 4104,
+      "sha256": "88821b4afaa27bb67bde8d81562f20a20e0f254f1c4ed8a0b4f3ae5f95041610",
+      "uses": [
+        "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/8k/studio_small_09_8k.hdr"
+      ],
+      "uses_license": "CC0-1.0"
+    },
+    {
+      "file": "ranks/S-turn.webp",
+      "source": "drawn for this project",
+      "bytes": 112842,
+      "sha256": "37675165bf70fce504fdf07507a1d94b4095ca9533391b410b97a63d80692b67",
+      "uses": [
+        "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/8k/studio_small_09_8k.hdr"
+      ],
+      "uses_license": "CC0-1.0"
+    },
+    {
+      "file": "ranks/S-tumble.webp",
+      "source": "drawn for this project",
+      "bytes": 245110,
+      "sha256": "1a6c4ea5237ee923a1370105a62bc99deae0ce08e169ffa2fdf6f7de07cc765b",
+      "uses": [
+        "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/8k/studio_small_09_8k.hdr"
+      ],
+      "uses_license": "CC0-1.0"
+    },
+    {
+      "file": "ranks/A.webp",
+      "source": "drawn for this project",
+      "bytes": 3994,
+      "sha256": "3950376860dd993b41ef8c5f7d4bc996d46c43a6314e7ccb39b70afc47421117",
+      "uses": [
+        "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/8k/studio_small_09_8k.hdr"
+      ],
+      "uses_license": "CC0-1.0"
+    },
+    {
+      "file": "ranks/A-turn.webp",
+      "source": "drawn for this project",
+      "bytes": 108448,
+      "sha256": "2aba136aa49df5b0187c8ddc0c08c8bae6c91e0b8b49abd6ee7ac72fc7c6228d",
+      "uses": [
+        "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/8k/studio_small_09_8k.hdr"
+      ],
+      "uses_license": "CC0-1.0"
+    },
+    {
+      "file": "ranks/A-tumble.webp",
+      "source": "drawn for this project",
+      "bytes": 202656,
+      "sha256": "92784b9a9add0fddee5955dc616f5e476195b5c93eac72d1a9f2804e785a52ba",
+      "uses": [
+        "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/8k/studio_small_09_8k.hdr"
+      ],
+      "uses_license": "CC0-1.0"
+    },
+    {
+      "file": "ranks/B.webp",
+      "source": "drawn for this project",
+      "bytes": 4776,
+      "sha256": "a644fb88ad11c1606e4757259bb8df0012cbeeb1c36459d75db0680991d8f824",
+      "uses": [
+        "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/8k/studio_small_09_8k.hdr"
+      ],
+      "uses_license": "CC0-1.0"
+    },
+    {
+      "file": "ranks/B-turn.webp",
+      "source": "drawn for this project",
+      "bytes": 127140,
+      "sha256": "ef1aad0af09c8b526106a76d9ee80117534ddf70d1eb00225cecc3d589955e3d",
+      "uses": [
+        "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/8k/studio_small_09_8k.hdr"
+      ],
+      "uses_license": "CC0-1.0"
+    },
+    {
+      "file": "ranks/B-tumble.webp",
+      "source": "drawn for this project",
+      "bytes": 285262,
+      "sha256": "6a480d1c6ad0c163052406c1a26298cdfd17b49c4a7c0d59649b54fecd6a48e3",
+      "uses": [
+        "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/8k/studio_small_09_8k.hdr"
+      ],
+      "uses_license": "CC0-1.0"
+    },
+    {
+      "file": "ranks/C.webp",
+      "source": "drawn for this project",
+      "bytes": 3962,
+      "sha256": "2443f70474ab1e90f8de9e00d345af0e674c129486ba27ee88c342355d8be225",
+      "uses": [
+        "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/8k/studio_small_09_8k.hdr"
+      ],
+      "uses_license": "CC0-1.0"
+    },
+    {
+      "file": "ranks/C-turn.webp",
+      "source": "drawn for this project",
+      "bytes": 111868,
+      "sha256": "45dc5dac0f37d984c9ba62f48983e2fd5ffa8479dcfa7cbd4192d37739c38d4b",
+      "uses": [
+        "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/8k/studio_small_09_8k.hdr"
+      ],
+      "uses_license": "CC0-1.0"
+    },
+    {
+      "file": "ranks/C-tumble.webp",
+      "source": "drawn for this project",
+      "bytes": 224412,
+      "sha256": "4c22d4ef165bf032e57f5699868523a0ce9f1869126bee00c7a3832d086c7175",
+      "uses": [
+        "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/8k/studio_small_09_8k.hdr"
+      ],
+      "uses_license": "CC0-1.0"
+    },
+    {
+      "file": "ranks/D.webp",
+      "source": "drawn for this project",
+      "bytes": 4364,
+      "sha256": "08183921565178be0c7ab6d1a027f3b0f25080367a8a98d26bb52c98688e9b06",
+      "uses": [
+        "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/8k/studio_small_09_8k.hdr"
+      ],
+      "uses_license": "CC0-1.0"
+    },
+    {
+      "file": "ranks/D-turn.webp",
+      "source": "drawn for this project",
+      "bytes": 114610,
+      "sha256": "5891456b7552630a390c498e8e68c26ebf8e77c693c5f482a5c68eedc803e931",
+      "uses": [
+        "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/8k/studio_small_09_8k.hdr"
+      ],
+      "uses_license": "CC0-1.0"
+    },
+    {
+      "file": "ranks/D-tumble.webp",
+      "source": "drawn for this project",
+      "bytes": 250452,
+      "sha256": "bf8706f9a421215fbcad615556c228f4fbfef441d9d1542195b35ea879353ded",
+      "uses": [
+        "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/8k/studio_small_09_8k.hdr"
+      ],
+      "uses_license": "CC0-1.0"
+    },
+    {
+      "file": "ranks/E.webp",
+      "source": "drawn for this project",
+      "bytes": 4768,
+      "sha256": "53b49771e18eb802b8d8e323a9fecc3b6a54e217e136514c55ff63f58235b0d3",
+      "uses": [
+        "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/8k/studio_small_09_8k.hdr",
+        "https://polyhaven.com/a/rusty_metal_04"
+      ],
+      "uses_license": "CC0-1.0"
+    },
+    {
+      "file": "ranks/E-turn.webp",
+      "source": "drawn for this project",
+      "bytes": 124518,
+      "sha256": "973df01c95b3e466889da0d38c1931504d554f5dae4579b26769ee1750a14951",
+      "uses": [
+        "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/8k/studio_small_09_8k.hdr",
+        "https://polyhaven.com/a/rusty_metal_04"
+      ],
+      "uses_license": "CC0-1.0"
+    },
+    {
+      "file": "ranks/E-tumble.webp",
+      "source": "drawn for this project",
+      "bytes": 282560,
+      "sha256": "39449b4b7adfd17a176ad874d4171b515eff7385626c4f4889dab56f77c23694",
+      "uses": [
+        "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/8k/studio_small_09_8k.hdr",
+        "https://polyhaven.com/a/rusty_metal_04"
+      ],
+      "uses_license": "CC0-1.0"
+    },
+    {
+      "file": "ranks/F.webp",
+      "source": "drawn for this project",
+      "bytes": 3598,
+      "sha256": "e41b6342b59cd248040f424382088244e61e01760db615bedcae40027830a632",
+      "uses": [
+        "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/8k/studio_small_09_8k.hdr"
+      ],
+      "uses_license": "CC0-1.0"
+    },
+    {
+      "file": "ranks/F-turn.webp",
+      "source": "drawn for this project",
+      "bytes": 96234,
+      "sha256": "9fe51977e65b804396b256fd5ea7468bf0e7ea93b6d412390307f588b537b7f4",
+      "uses": [
+        "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/8k/studio_small_09_8k.hdr"
+      ],
+      "uses_license": "CC0-1.0"
+    },
+    {
+      "file": "ranks/F-tumble.webp",
+      "source": "drawn for this project",
+      "bytes": 239232,
+      "sha256": "5002f0c0d47d69032d507da050cc994a7017f0cc7bc3a3ed35046d0c745f364b",
+      "uses": [
+        "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/8k/studio_small_09_8k.hdr"
+      ],
+      "uses_license": "CC0-1.0"
+    },
+    {
       "file": "vendor/lenis.min.js",
       "bytes": 18722,
       "sha256": "53195c9797e7ce7bf9d7fa9242b08209e57f46de4c9dac126a6494fa780e3346",

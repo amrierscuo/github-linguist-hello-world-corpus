@@ -18,6 +18,7 @@ PENDING_END = "<!-- pending-samples:end -->"
 RANK_START = "<!-- ranks:start -->"
 RANK_END = "<!-- ranks:end -->"
 RANKS = ROOT / "docs/RANKS.md"
+DEX = ROOT / "site/index.html"
 GRADES = {
     "S": "Everything in A, and a picture of the result, a public run that can be repeated, and a broken copy that was refused",
     "A": "The original, reference or an established program ran or read the sample, and the result was seen",
@@ -233,7 +234,7 @@ def readme_with_status(tracker: dict) -> tuple[str, str]:
     tail = rest.split(PENDING_END)[1]
     updated = f"{head}{PENDING_START}\n{pending_section(tracker)}\n{PENDING_END}{tail}"
     require(updated.count(RANK_START) == updated.count(RANK_END) == 1, "README rank markers are missing")
-    updated = f"{updated.split(RANK_START)[0]}{RANK_START}\n{rank_section(tracker)}\n{RANK_END}{updated.split(RANK_END)[1]}"
+    updated = f"{updated.split(RANK_START)[0]}{RANK_START}\n{rank_section(tracker, 'docs/images/ranks')}\n{RANK_END}{updated.split(RANK_END)[1]}"
     counts = progress(tracker)
     for label, key in (("syntax", "syntax_verified"), ("behavior", "semantic_verified")):
         updated, found = re.subn(rf"(\| Main samples with verified {label} \| )\d+( / {COUNT} \|)",
@@ -247,11 +248,11 @@ def rank_counts(tracker: dict) -> dict:
     return {grade: grades.count(grade) for grade in GRADES}
 
 
-def rank_section(tracker: dict) -> str:
+def rank_section(tracker: dict, images: str) -> str:
     counts = rank_counts(tracker)
     lines = [f"Every main sample has a rank: **{sum(counts.values())} / {COUNT}**.", "",
-             "| Rank | What it means | Samples |", "| --- | --- | ---: |"]
-    lines += [f"| **{grade}** | {meaning} | {counts[grade]} |" for grade, meaning in GRADES.items()]
+             "| Rank | What it means | Samples |", "| :---: | --- | ---: |"]
+    lines += [f'| <img src="{images}/{grade}-turn.webp" width="48" height="48" alt="{grade}"> | {meaning} | {counts[grade]} |' for grade, meaning in GRADES.items()]
     return "\n".join(lines)
 
 
@@ -259,7 +260,7 @@ def ranks_page(tracker: dict) -> str:
     entries = tracker["entries"]
     lines = ["# Ranks", "", "The rank says how strong the recorded check of a main sample is. "
              "It does not judge the language. `python tools/corpus.py refresh` rebuilds this page from the tracker.",
-             "", rank_section(tracker), "", "## Rules", "",
+             "", rank_section(tracker, "images/ranks"), "", "## Rules", "",
              "- For data, configuration and markup, the result is seen when the program that the format is made for reads it correctly.",
              "- When a language or a format has a public standard and no single original program, an established implementation counts as A. GCC for C is an example.",
              "- A simulator or an emulator by the maker of the system counts as its real environment.",
@@ -302,11 +303,28 @@ def tracked_files() -> list[Path]:
     return sorted(files, key=lambda path: path.relative_to(ROOT).as_posix())
 
 
+def dex_with_ranks(tracker: dict) -> tuple[str, str]:
+    """Return the Dex page as it is and with the ranks of the tracker. Entries of rank A are left out."""
+    current = DEX.read_bytes().decode("utf-8")
+    ranked = [(str(entry["ordinal"]), entry["tracking"]["rank"]) for entry in tracker["entries"]
+              if entry["tracking"]["rank"]["grade"] != "A"]
+    data = json.dumps({"grades": GRADES, "entries": {number: rank["grade"] for number, rank in ranked},
+                       "reasons": {number: rank["reason"] for number, rank in ranked if rank["grade"] != "S"}},
+                      ensure_ascii=False, separators=(",", ":")).replace("<", "\\u003c")
+    updated, found = re.subn(r'(<script id="rank-data" type="application/json">).*?(</script>)',
+                             lambda match: match[1] + data + match[2], current)
+    require(found == 1, "The rank data block of site/index.html is missing")
+    return current, updated
+
+
 def refresh(tracker: dict) -> None:
     current, updated = readme_with_status(tracker)
     if updated != current:
         README.write_bytes(updated.encode("utf-8"))
     RANKS.write_bytes(ranks_page(tracker).encode("utf-8"))
+    page, updated = dex_with_ranks(tracker)
+    if updated != page:
+        DEX.write_bytes(updated.encode("utf-8"))
     (ROOT / "tracking/progress.json").write_text(
         json.dumps(progress(tracker), ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     manifest = "".join(f"{digest(path)}  {path.relative_to(ROOT).as_posix()}\n"
@@ -340,6 +358,8 @@ def main() -> None:
     current, updated = readme_with_status(tracker)
     require(current == updated, "README pending samples or verification counts are stale; run refresh")
     require(RANKS.is_file() and RANKS.read_bytes().decode("utf-8") == ranks_page(tracker), "docs/RANKS.md is stale; run refresh")
+    page, updated = dex_with_ranks(tracker)
+    require(page == updated, "The ranks in site/index.html are stale; run refresh")
     check_manifest()
     print(f"OK: {COUNT} canonical entries; immutable references, artifact files, evidence, counters, README status and checksums")
     print(json.dumps(expected, ensure_ascii=False, indent=2))

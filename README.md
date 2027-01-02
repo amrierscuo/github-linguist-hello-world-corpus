@@ -2,9 +2,13 @@
 
 [Open Linguist Dex](https://amrierscuo.github.io/github-linguist-hello-world-corpus/) · [Screenshots](https://amrierscuo.github.io/github-linguist-hello-world-corpus/#screenshots)
 
-Explore GitHub Linguist through small examples and recorded verification evidence. The dashboard lists **578 names**, numbered **#001 through #578**, with search, language colors, and detail views that work on phones. It opens in the full list by default; Compact view shows 60 names per page.
+Explore GitHub Linguist through small examples and recorded verification evidence. The dashboard lists **578 names**, numbered **#001 through #578**, with search, language colors, a rank for every sample, and detail views that work on phones. It opens in the full list by default; Compact view shows 60 names per page.
 
 The latest GitHub observation (2026-12-13) found **all 578 names** in the repository language statistics. Tree-sitter Query, which Linguist now classifies as data, is counted because its sample is marked detectable. These counts describe the snapshot and the observation.
+
+The corpus has 836 entries, and the Dex lists only the names that GitHub counts. The `type` line of `languages.yml` makes the first choice: `programming` and `markup` are in, `data` and `prose` are out. An entry that is out still has its sample, its check and its rank in the corpus.
+
+![Oz and YAML in languages.yml with their line numbers, next to the same search in the Dex. Oz has the type programming and its stamp appears. YAML has the type data and the Dex answers Address unknown.](docs/images/dex-listed-or-not.png)
 
 ## Corpus and reproducibility
 
@@ -49,14 +53,14 @@ The reference contains 563 programming, 71 markup, 184 data, and 18 prose entrie
 Every main sample has a rank: **836 / 836**.
 
 | Rank | What it means | Samples |
-| --- | --- | ---: |
-| **S** | Everything in A, and a picture of the result, a public run that can be repeated, and a broken copy that was refused | 8 |
-| **A** | The original, reference or an established program ran or read the sample, and the result was seen | 753 |
-| **B** | The original program, but a partial check: outside its real environment, or only compiled or parsed | 16 |
-| **C** | A compatible replacement, a fork or a continuation of the original program, and the result was seen | 20 |
-| **D** | An independent program by someone else, and the result was seen | 26 |
-| **E** | An independent program by someone else only compiled or read the sample | 8 |
-| **F** | No valid check | 5 |
+| :---: | --- | ---: |
+| <img src="docs/images/ranks/S-turn.webp" width="48" height="48" alt="S"> | Everything in A, and a picture of the result, a public run that can be repeated, and a broken copy that was refused | 8 |
+| <img src="docs/images/ranks/A-turn.webp" width="48" height="48" alt="A"> | The original, reference or an established program ran or read the sample, and the result was seen | 753 |
+| <img src="docs/images/ranks/B-turn.webp" width="48" height="48" alt="B"> | The original program, but a partial check: outside its real environment, or only compiled or parsed | 16 |
+| <img src="docs/images/ranks/C-turn.webp" width="48" height="48" alt="C"> | A compatible replacement, a fork or a continuation of the original program, and the result was seen | 20 |
+| <img src="docs/images/ranks/D-turn.webp" width="48" height="48" alt="D"> | An independent program by someone else, and the result was seen | 26 |
+| <img src="docs/images/ranks/E-turn.webp" width="48" height="48" alt="E"> | An independent program by someone else only compiled or read the sample | 8 |
+| <img src="docs/images/ranks/F-turn.webp" width="48" height="48" alt="F"> | No valid check | 5 |
 <!-- ranks:end -->
 
 The [list of ranks](docs/RANKS.md) explains the rules and gives the reason for every sample outside rank A.
